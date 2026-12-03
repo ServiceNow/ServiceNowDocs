@@ -7,7 +7,7 @@ release: brazil
 product: Identity
 classification: identity
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 keywords: [role masking, AI agents, Agent Access Role Configuration, Agent Access Permission Set Configuration, Limit To Roles, Allow all session roles]
 breadcrumb: [Role masking for AI agents, Identity]

@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 keywords: [outbound certificate policy, certificate validation, SSL, TLS]
 breadcrumb: [Outbound certificate policies, Authentication, Access Management]

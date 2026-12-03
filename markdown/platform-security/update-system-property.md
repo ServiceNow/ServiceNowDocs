@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/update-system-property.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Administer, Log Export Service \(LES\), Platform Security]
 ---

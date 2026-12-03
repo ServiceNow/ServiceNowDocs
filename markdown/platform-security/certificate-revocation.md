@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/certificate-revocation.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Configure, Code Signing, Platform Security]
 ---

@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 keywords: [Workload Identity Federation, WIF, outbound OAuth, JWKS, Key Management Framework, KMF]
 breadcrumb: [OAuth outbound, OAuth authentication, Authentication, Access Management]

@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 4
 keywords: [step-up authentication, AI voice agent, AI Voice Assistant Designer, caller verification]
 breadcrumb: [Authentication factor configuration for AI voice agents, Authentication factors, Authentication, Access Management]

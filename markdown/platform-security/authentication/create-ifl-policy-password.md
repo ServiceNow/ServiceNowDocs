@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 keywords: [create IFL policy, password authentication, Use Password, Authentication Console]
 breadcrumb: [Create an IFL policy, Manage IFL policies, Use the IFL policies, Authentication Console, Authentication, Access Management]

@@ -26,15 +26,15 @@ Role required: admin
 
 2.  Navigate to the Best Practices table and select the kebab menu of the field to filter, or the one with three vertical dots \[Omitted image "ellipsis-vertical-fill-24.svg"\] Alt text:.
 
-<table id="choicetable_k12_2fy_cbc"><thead><tr><th align="left" id="d180073e75">
+<table id="choicetable_k12_2fy_cbc"><thead><tr><th align="left" id="d180075e75">
 
 Fields
 
-</th><th align="left" id="d180073e78">
+</th><th align="left" id="d180075e78">
 
 Filter
 
-</th></tr></thead><tbody><tr><td id="d180073e84">
+</th></tr></thead><tbody><tr><td id="d180075e84">
 
 **Name**
 
@@ -42,7 +42,7 @@ Filter
 
 Combine a conditional operator with a string of text to return security best practices that match the name you entered.
 
-</td></tr><tr><td id="d180073e93">
+</td></tr><tr><td id="d180075e93">
 
 **Maturity level**
 
@@ -56,7 +56,7 @@ Apply a filter to return security best practices that match one or more of the f
 -   Add advanced features
 
 
-</td></tr><tr><td id="d180073e120">
+</td></tr><tr><td id="d180075e120">
 
 **Status**
 
@@ -70,7 +70,7 @@ Apply a filter to return security best practices that match one or more of the f
 -   Completed
 
 
-</td></tr><tr><td id="d180073e147">
+</td></tr><tr><td id="d180075e147">
 
 **Priority**
 
@@ -84,7 +84,7 @@ Apply a filter to return security best practices that match the following priori
 -   Not applicable
 
 
-</td></tr><tr><td id="d180073e175">
+</td></tr><tr><td id="d180075e175">
 
 **Goals**
 
@@ -100,7 +100,7 @@ Apply a filter to return security best practices that match one or more of the f
 -   Secure emails
  **Note**: Advanced filters are applied for goals by default. To modify them, select **Make changes** &gt; **Advanced view** &gt; **Select field goals** and then build the rest of the conditions and select **Update**.
 
-</td></tr><tr><td id="d180073e229">
+</td></tr><tr><td id="d180075e229">
 
 **First introduced**
 
@@ -108,7 +108,7 @@ Apply a filter to return security best practices that match one or more of the f
 
 Combine a conditional operator with a string of text to return best practices that were first introduced with the version you entered.
 
-</td></tr><tr><td id="d180073e238">
+</td></tr><tr><td id="d180075e238">
 
 **Changed**
 
@@ -116,7 +116,7 @@ Combine a conditional operator with a string of text to return best practices th
 
 Combine a conditional operator with a string of text to return security best practices that changed in the version you entered.
 
-</td></tr><tr><td id="d180073e247">
+</td></tr><tr><td id="d180075e247">
 
 **Removed**
 

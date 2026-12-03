@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/archive-tables-fe.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-03"
 reading_time_minutes: 6
 keywords: [archive tables, field encryption, encrypted field configuration]
 breadcrumb: [Using Field Encryption, Field Encryption, Encryption]
