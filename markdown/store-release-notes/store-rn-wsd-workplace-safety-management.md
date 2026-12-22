@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-safety-management.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 15
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Workplace Service Delivery Workplace Core application on
 
 ## Version history
 
+-   **Version 2.30.1 - December 2026**
+    -   Fixed:
+        -   Visitor registration could not be completed for users whose time zone the system did not recognise, such as IST. The date fields stayed empty, and Create Visit stayed disabled.
+        -   For a recurring visit registered with an all-day invitation, Edit details cleared the all-day box and changed the end to a number of days.
 -   **Version 2.29.9 - October 2026**
     -   New: New API to support artificial intelligence platforms
     -   Fixed:

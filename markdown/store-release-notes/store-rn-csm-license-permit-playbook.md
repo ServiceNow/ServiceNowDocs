@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-license-permit-playbook.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the License and Permit Administration application on the Ser
 
 ## Version history
 
+-   **Version 4.1.0 - December 2026**
+    -   New: Improved document verification workflow. Agents can now trigger requests for additional documents when verifying flagged documents, and users receive notifications to re-upload required documents. The verification process now requires review of re-uploaded documents before completion, ensuring all required documentation is properly submitted prior to case closure.
+    -   Fixed: The order of document verification tasks after document upload has been corrected to ensure consistent processing.
 -   **Version 4.0.1 - September 2026**
     -   L3 compliance support.The License and Permit Playbook now supports Level 3 compliance, enabling agencies to meet advanced regulatory requirements.
     -   Bug fixes.

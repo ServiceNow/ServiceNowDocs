@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-github-app-vuln-integration.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Github Application Vulnerability Integration application
 
 ## Version history
 
+-   **Version 30.3.0 - December 2026 \(USEM\)**
+    -   Changed: The GitHub severity map now uses numeric source values \(1 to 5\), which the GitHub processors set from the normalized severity. On upgrade, the previous label-based rows for the Github source \(critical, high, medium, low, and none\) are deleted and replaced with the numeric rows. If you customized those rows, review the severity map after the upgrade.
+    -   Fixed:
+        -   The source severity of application vulnerable items \(AVITs\) from GitHub Secret Scanning and Code Scanning now reflects the normalized severity. Previously, the risk score of some critical AVITs was calculated as 0.
+        -   GitHub Secret Scanning alerts that are resolved as used in tests are now imported as Closed AVITs with the Risk Accepted substate instead of Open AVITs.
+        -   The GitHub Code Scanning integration now imports only the alerts that changed since the previous run instead of the full alert list on every run. Previously, the full import could reopen AVITs that had been closed automatically.
+        -   Save and Test Credentials on the GitHub configuration page now works for basic authentication when a MID Server is configured. Previously, credential validation failed.
 -   **Version 30.2.8 - September 2026 \(USEM\)**
     -   Fixed:
         -   An issue with the GitHub Dependabot integration that created two separate, independently-tracked application vulnerable items \(AVITs\) for the same underlying security advisory. One was based on the GitHub Advisories \(GHSA\) identifier, the other on the CVE identifier in cases when GitHub later attached a CVE to an advisory originally reported with a GHSA ID. The GHSA and CVE entries are now linked, and the duplicate GHSA-identified item is automatically closed if a corresponding CVE-identified item exists for the same application.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ai-sgc-salesforce.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,14 @@ breadcrumb: [ServiceNow Store - Integration Hub version history release notes, S
 Version history for the ServiceNow® AI Service Graph Connector for Salesforce application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 1.4.2 - December 2026**
+    -   New:
+        -   Discovery of sub agents from Salesforce
+        -   Discovery of additional attributes
+-   **Version 1.3.101 - November 2026**
+
+    Defects fixed
 
 -   **Version 1.3.2 - November 2026**
     -   Fixed:

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-advanced-approval-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -15,6 +15,18 @@ breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version h
 Version history for the ServiceNow® Advanced Approval Management application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 2.9.0 - December 2026**
+    -   Fixed:
+        -   Partner \(external\) users can now submit and recall quote approvals.
+        -   Removing an approver's role now takes effect immediately, including in an open session.
+        -   New versions no longer create duplicate approval steps or reuse an approval from a previous approver.
+        -   The reason, state and approver for a rejected quote now show at the top of the approval header.
+        -   The Overridden, Overridden by and Override comments fields are now populated correctly.
+        -   Approval emails unrelated to Advanced Approval Management are no longer dropped.
+-   **Version 2.8.3 - November 2026**
+
+    Minor defect fixes
 
 -   **Version 2.8.1 - November 2026**
 

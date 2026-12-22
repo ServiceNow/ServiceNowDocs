@@ -38,6 +38,8 @@ Version history for the ServiceNow® Moveworks for Employee Center application o
 Version history for the Notifications for Employee Center application on the ServiceNow Store.
 -   **[ServiceNow Add-in for Microsoft 365 Office release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-esm-sn-addins-ms-office.md)**  
 Version history for the ServiceNow Add-in for Microsoft 365 Office application on the ServiceNow Store.
+-   **[ServiceNow EmployeeWorks Web App Extended release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-esm-sn-employeeworks-web-app-extended.md)**  
+Version history for the ServiceNow® ServiceNow® EmployeeWorks Web App Extended application on the ServiceNow Store.
 -   **[ServiceNow Store - Health and Safety version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-health-safety.md)**  
 The ServiceNow Store contains Health and Safety applications.
 -   **[ServiceNow Store - HR Service Delivery version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-hr.md)**  

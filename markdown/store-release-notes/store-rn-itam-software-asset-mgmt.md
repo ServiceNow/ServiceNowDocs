@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itam-software-asset-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 10
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - IT Asset Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,20 @@ Version history for the ITAM Software Asset Management application on the Servic
 
 ## Version history
 
+-   **Version 5.2.2 - December 2026 \(Brazil\)**
+    -   Discovery Model records now store a reference to their Software Component Model, so you can dot-walk from a Discovery Model to its related Software Installations for reporting and filtering.
+    -   The Software Component Model form now shows only relevant products in the Product field, making product selection faster and more accurate.
+    -   Normalized Publisher and Normalized Product records are now consistent. A data fix repairs integrity issues, improving reconciliation accuracy.
+    -   Normalized product type values are now accurate across SAM records. A data fix corrects inconsistent values, improving data quality.
+    -   Existing customer configurations are now preserved during upgrade. A fix script updates properties that may already exist in the instance.
+-   **Version 4.1.9 - December 2026 \(Australia\)**
+    -   VMware Per Core host counting is now accurate when hosts belong to multiple vCenter clusters. ESX hosts are now counted only once, eliminating duplicate licensing charges.
+    -   SaaS jobs now run without delay. A slow business rule has been optimized, improving job performance across the system.
+    -   The "Install Conditions Not Met" unlicensed reason now links to the correct page, helping users troubleshoot installation issues more quickly.
+    -   Unlicensed reasons are now displayed correctly. The "Install condition not met" reason appears only once when accompanied by the "No applicable entitlement" reason, reducing duplicate notifications.
+    -   The Software Component Model generator now creates records only when Manufacturer, Product, and Name fields have values, preventing incomplete records and improving data quality.
+    -   Deduplication task timeouts are now processed efficiently. Timed-out tasks are marked in a single bulk update, reducing system overhead.
+    -   The Software Lifecycle Report now matches editions regardless of letter case, ensuring accurate reporting across all data variations.
 -   **Version 5.1.3 - November 2026 \(Brazil\)**
     -   This release includes the following:
         -   Adds groundwork for the AI reclamation specialist capability.

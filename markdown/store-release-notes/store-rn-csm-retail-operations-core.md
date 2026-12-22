@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-retail-operations-core.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Retail version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,22 @@ Version history for the Retail Core on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 8.1.2 - December 2026 \(Brazil\)**
+    -   Fixed KPI card numbers in the Retail Service Portal overflowing their cards when navigating by keyboard.
+    -   Fixed an incorrect sys\_id = -1 filter on the Track Plan tab for store cases
+    -   Fixed the Retail Organization navigation menu item not appearing.
+    -   Added the missing option to assign a store manager for Franchise stores.
+    -   Fixed UI action and tab issues on the store plan.
+    -   Fixed a query-match error on the Task section of the RSP.
+-   **Version 7.6.3 - December 2026 \(Australia\)**
+    -   Changed:
+        -   The Retail Service Management menu and the Retail Organizations modules are now visible to users with the retail\_admin role
+        -   The Tasks tabs in the Retail portal are now hidden from users who don't have read access to tasks or the In-Store Operations task role.
+        -   The Store Manager member type can now be used for franchise stores.
+    -   Fixed:
+        -   Fixed missing translation prefixes in the Track Plan dashboard.
+        -   Fixed the Track Plan filter on the store case list, which returned incorrect results because of an invalid sys\_id
+        -   Fixed the KPI card numbers in the Retail Service Portal, which overflowed their boundaries \(accessibility\).
 -   **Version 8.1.0 - October 2026 \(Brazil\)**
     -   New
         -   Retail organization lookups can now be scoped to the current user's hierarchy, via a reusable hierarchy path query on RetailOrganizationUtilsSNC

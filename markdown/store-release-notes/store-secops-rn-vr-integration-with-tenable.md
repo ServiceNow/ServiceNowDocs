@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-integration-with-tenable.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 13
+last_updated: "2026-12-17"
+reading_time_minutes: 15
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,24 @@ Version history for the Security Operations Vulnerability Response Integration w
 
 ## Version history
 
+-   **Version 30.6.2 - December 2026 \(USEM\)**
+    -   Fixed:
+        -   Updated the Tenable integration to use the current Tenable VPR fields, replacing references to deprecated fields.
+        -   The Tenable.io integration now supports enhanced Tenable export APIs. A new Export Properties parameter lets you specify a comma-separated list of properties to limit the export payload. If left empty, all fields are requested, preserving the behavior of existing integrations after upgrade.
+        -   Tenable.sc asset and vulnerability imports now include additional attributes returned by the Tenable API, such as host and BIOS identifiers, ACR and asset exposure scores, key drivers, EPSS scores, CVSS v4 scores and vectors, and operating system details.
+        -   Tenable WAS imports no longer fail because of duplicate vulnerability IDs.
+        -   Tenable.cs imports no longer return HTTP 400 errors following Tenable's field rename, and the Last Scan Date and Last Found fields are populated correctly.
+        -   The Tenable.io integration now populates and updates the Last Pass field for passed configuration test results.
+        -   Source ratings are now calculated correctly when the Tenable risk score is 0.
+        -   Compliance authoritative source processing no longer generates excessive warning logs because existence checks now use the unique source key instead of the description.
+    -   Removed: Deprecated VPRv1 and VPRv2 risk score fields have been removed from the Tenable VR integration. These fields are no longer available, and Source Risk Score and Rating are now derived directly from VPR.
+-   **Version 6.2.6 - December 2026**
+    -   Fixed:
+        -   Updated the Tenable integration to use the current Tenable VPR fields, replacing references to deprecated fields.
+        -   The Tenable.io integration now supports enhanced Tenable export APIs. A new Export Properties parameter lets you specify a comma-separated list of properties to limit the export payload. If left empty, all fields are requested, preserving the behavior of existing integrations after upgrade.
+        -   Tenable.sc asset and vulnerability imports now include additional attributes returned by the Tenable API, such as host and BIOS identifiers, ACR and asset exposure scores, key drivers, EPSS scores, CVSS v4 scores and vectors, and operating system details.
+        -   Tenable WAS imports no longer fail because of duplicate vulnerability IDs.
+    -   Removed: Deprecated VPRv1 and VPRv2 risk score fields have been removed from the Tenable VR integration. These fields are no longer available, and Source Risk Score and Rating are now derived directly from VPR.
 -   **Version 30.5.3 - September 2026 \(USEM\)**
     -   New: Enhancements to reduce memory usage during Tenable ingestion by shrinking JSON payload sizes that might improve reliability for large scans.
     -   Fixed:
@@ -38,27 +56,27 @@ Version history for the Security Operations Vulnerability Response Integration w
         -   Resolved an issue where detection key-change reconciliation produced non-deterministic results when multiple detections shared the same first\_found timestamp, causing previously fixed detections to intermittently revert to an open state. Detection state handling is now stable across scans, and reconciliation consistently selects the correct record.
 -   **Version 30.3.3 - April 2026 \(USEM\)**
     -   New:
-        -   The Tenable.io Compliance Results integration is now split into separate Open and Fixed integrations, significantly reducing ingestion time for large environments.
+        -   The Tenable Vulnerability Management Compliance Results integration is now split into separate Open and Fixed integrations, significantly reducing ingestion time for large environments.
         -   You can now configure which identifier serves as the unique key for Tenable compliance tests, preventing test results from being unintentionally overwritten.
         -   Integration runs can now be split by severity levels \(Critical, High, Medium, Low\), for payload management and scalability for large data imports.
     -   Changed: Improved column sizing for JSON-based integrations to better accommodate data field lengths.
     -   Fixed:
         -   An issue where priority values from Tenable cloud findings \(Cloud security posture management \(CSPM\)\) were not imported into ServiceNow, causing inaccurate risk score calculations.
         -   Severity mapping for Tenable Web Application Scanning \(WAS\) integration and removed unnecessary setup assistant configuration.
-        -   A failure in the Tenable.cs Cloud Container Asset integration caused by a backward-incompatible API change.The "Agent Exists" field which was incorrectly set to true for all discovered items from Tenable Security Center, even when the value was not provided.
+        -   A failure in the Tenable Cloud Security Cloud Container Asset integration caused by a backward-incompatible API change.The "Agent Exists" field which was incorrectly set to true for all discovered items from Tenable Security Center, even when the value was not provided.
     -   Removed:
         -   3DES algorithm-based data from out-of-box records for improved security.
         -   Hardcoded colors from integration run reports for better theme consistency.
 -   **Version 6.1.3 - April 2026**
     -   New:
-        -   The Tenable.io Compliance Results integration is now split into separate Open and Fixed integrations, significantly reducing ingestion time for large environments.
+        -   The Tenable Vulnerability Management Compliance Results integration is now split into separate Open and Fixed integrations, significantly reducing ingestion time for large environments.
         -   Customers can now configure which identifier serves as the unique key for Tenable compliance tests, preventing test results from being unintentionally overwritten.
         -   Integration runs can now be split by severity levels \(Critical, High, Medium, Low\), for payload management and scalability for large data imports.
     -   Changed: Improved column sizing for JSON-based integrations to better accommodate data field lengths.
     -   Fixed:
         -   An issue where priority values from Tenable cloud findings \(Cloud security posture management \(CSPM\)\) were not imported into ServiceNow, causing inaccurate risk score calculations.
         -   Severity mapping for Tenable Web Application Scanning \(WAS\) integration and removed unnecessary setup assistant configuration.
-        -   A failure in the Tenable.cs Cloud Container Asset integration caused by a backward-incompatible API change.
+        -   A failure in the Tenable Cloud Security Cloud Container Asset integration caused by a backward-incompatible API change.
         -   The "Agent Exists" field which was incorrectly set to true for all discovered items from Tenable Security Center, even when the value was not provided.
     -   Removed:
         -   3DES algorithm-based data from out-of-box records for improved security.

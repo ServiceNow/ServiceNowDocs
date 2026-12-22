@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-setup-hub.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,29 @@ Version history for the ServiceNow® Setup Hub application on the ServiceNow Sto
 
 ## Version history
 
+-   **Version 7.0.2 - December 2026**
+    -   New:
+        -   A new section on Admin Home replaces the Otto for Setup banner and explains what you get when you install.
+        -   Entitled apps come pre-installed on newly provisioned sub-production instances for Impact, Vault, and ITSM.
+        -   For customers with AI-based products:
+            -   Otto can be enabled from a new banner on Admin Home.
+            -   Conversational support installs the apps you're entitled to. Setup Agent opens App Manager in a new window for installation, and the product card shows install progress when you return to Admin Home.
+            -   Conversational setup walks you through configuration step by step, based on what you describe. It explains each step and the roles it requires, and tells you what's required for steps that need AI.
+            -   Each product console has a Platform module, with Enable AI settings grouped underneath it.
+            -   Suite and AI apps can be installed directly from Product Hub, without going to App Manager.
+    -   Changed:
+        -   Setup experiences are now called Setup Agent \(AI\) and Setup Hub \(non-AI\).
+        -   Suite apps install with the correct default version.
+        -   On Admin Home, Product cards now have a separate title link and action button, and the title link always opens the Product Hub overview.
+            -   For most products, the action button shows Manage when the product is ready to install or needs attention.
+            -   When a product is ready to configure, Configure takes you straight to Configuration Console in the same window.
+        -   For customers entitled to Impact:
+            -   The Impact card is pinned at the top, followed by the other product cards in alphabetical order.
+            -   Before you install, the Impact card shows an Install button and a Start here pill to guide you.
+            -   Once Impact is ready to configure, the button changes to Configure and the Start here pill goes away.
+-   **Version 4.2.2 - November 2026**
+    -   New: Customer admins can enable AI capabilities for their org from 'enable AI' module in Otto for Setup.
+    -   Fixed: Chat experience enhancements with Otto for Setup
 -   **Version 4.1.1 - November 2026**
 
     No new features or updates were released in November.

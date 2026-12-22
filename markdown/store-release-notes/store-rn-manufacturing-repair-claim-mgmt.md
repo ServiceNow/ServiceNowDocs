@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-manufacturing-repair-claim-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Manufacturing version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Manufacturing Repair Claim Management release notes
@@ -17,6 +17,18 @@ Version history for the Manufacturing Repair Claim Management application on the
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 5.8.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 5.7.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 5.6.0 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 5.5.0 - November 2026 \(Brazil\)**
 
@@ -102,5 +114,5 @@ Version history for the Manufacturing Repair Claim Management application on the
         -   Manage recall campaigns efficiently by streamlining collaboration with dealers to resolve claims. Dealers are supported in submitting repair claims for work performed as part of recall campaigns. OEM assessors benefit from a playbook-guided experience that helps them review and resolve claims effectively.
         -   Oversee warranty repair claims through seamless collaboration with dealers. Dealers can submit, edit, and track claims related to warranty repairs, while OEM assessors follow a guided playbook process to evaluate and resolve claims consistently.
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-nowintel-process-optimization.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 20
+last_updated: "2026-12-17"
+reading_time_minutes: 23
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,48 @@ Version history for the Process Mining application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 30.7.8 - December 2026 \(Brazil\)**
+    -   What’s changed:
+        -   The Generate process configuration skill and the Generate state responsibility mapping skill are now turned off by default.
+        -   Removed the Open in workspace action from the process map in Opportunity details.
+        -   The Add from library option no longer appears when you set improvement opportunities for AI agent type projects.
+    -   What’s fixed:
+        -   Fixed an issue where rule-based finding fields loaded slowly when project activities used dot-walked fields on large tables.
+        -   Fixed an issue where the Improvement opportunities table on the Review and mine page displayed “No data to display” even though opportunities had been applied.
+        -   Generate configuration now reflects edited fields and values under Investigative features without requiring a page refresh.
+        -   Fixed an issue where field labels in the rule-based finding popover didn’t display correctly for Agentic AI projects. The popover now shows the full label instead of the underlying field name.
+        -   Fixed an issue where selecting the notes preview in Opportunity details did nothing.
+        -   Fixed an issue with upgrading process configurations that include a clustering definition.
+        -   Fixed an issue where the process graph didn’t update to match the finding selected on the Opportunity details page.
+        -   Fixed an issue where a filter applied by a template wasn’t visible on the Scope your analysis page.
+        -   Fixed an issue where the Show records action didn’t work for improvement opportunity actions.
+        -   Fixed an issue where breakdown recommendation pills didn’t work correctly.
+        -   Fixed an issue where a full mine with a capacity-based license didn’t behave as expected.
+        -   Fixed an issue where ITSM and CSM evaluation projects weren’t automatically mined.
+        -   Fixed an issue where, after you imported improvement opportunities in project setup, the page opened on the empty Rule based tab instead of the tab containing the imported items.
+-   **Version 29.7.22 - December 2026 \(Australia\)**
+    -   Fixed:
+        -   Fixed the issue where the Agentic AI log project didn't copy improvement opportunities when created from the template.
+        -   The set objectives page for no-role shared user will now be completely read-only.
+        -   Fixed the issue where the newly created dashboard is not visible in set-objectives page when there are more than 1000 KPI dashboards.
+        -   Fixed an issue where rule-based finding fields loaded slowly when project activities used dot-walked fields on large tables.
+        -   Generate configuration now reflects edited fields and values under Investigative features without requiring a page refresh.
+        -   Fixed an issue where field labels in the rule-based finding popover didn’t display correctly for Agentic AI projects.
+        -   Fixed an issue where selecting the notes preview in Opportunity details did nothing.
+        -   Fixed an issue where the process graph didn’t update to match the finding selected on the Opportunity details page.
+        -   Fixed an issue where, after you imported improvement opportunities in project setup, the page opened on the empty Rule based tab instead of the tab containing the imported items.
+        -   Fixed an issue where the Condition field under Criteria between steps automatically changed from “greater than or is” to “between.”
+    -   Changed:
+        -   The Generate process configuration skill and the Generate state responsibility mapping skill are now turned off by default.
+        -   Set improvement opportunities page now doesn't show "Add from library" for Agentic AI type projects.
+-   **Version 30.7.7 - November 2026 \(Brazil\)**
+    -   Fixes:
+        -   Process Mining projects with a null&amp;amp;nbsp;
+        -   The variant filters were not applied when clicking the "Preview" button in the Notes feature. This issue is now fixed.
+-   **Version 29.7.18 - November 2026 \(Australia\)**
+    -   Fixes:
+        -   The Improvement opportunities table on the Review and mine page of a draft project was empty despite the count displayed in the header. It now includes every improvement opportunity, with the header count matching the number of rows.
+        -   The variant filters were not applied when clicking the "Preview" button in the Notes feature. This issue is now fixed.
 -   **Version 30.7.6 - November 2026 \(Brazil\)**
     -   Changed: “Launch Process Mining” button in workspaces: The “Launch Process Mining” button no longer appears on tables that are not task-related. It now shows only where process mining can be used, which reduces clutter and avoids confusion.
     -   Fixed:

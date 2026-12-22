@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-business-loan-operations.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Financial Services Business Loan Operations on the Servi
 
 ## Version history
 
+-   **Version 4.3.0 - December 2026**
+    -   Fixed:
+        -   The "Mode of disbursement" field on business loan operations is now cleared when it is hidden in Workspace, Portal and mobile. Before, it kept its old value in those views, and only the desktop view cleared it.
+        -   Fixed several business loan operation problems:
+            -   The "Assigned to" choices on loan tasks now load correctly.
+            -   The default loan stage is now set on the right field.
+            -   The missed-installment check on submit now runs. Before, it never ran because the actions it relied on were published under names that don't exist.
 -   **Version 4.2.0 - October 2026**
     -   Fixed: Security ACLs, role assignments, UI actions, and event registrations that were missing after a fresh install or upgrade are now correctly applied, ensuring customers receive the complete intended permissions and event configuration.
 -   **Version 4.1.1 - September 2026**

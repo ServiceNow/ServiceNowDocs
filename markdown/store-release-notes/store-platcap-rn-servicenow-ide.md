@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-servicenow-ide.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 11
+last_updated: "2026-12-17"
+reading_time_minutes: 13
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,48 @@ Version history for the ServiceNow® IDE application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 5.2.1 - December 2026**
+    -   New: The scope name now appears in the app creation wizard, and you can edit it.
+    -   Changed: Build Agent starts faster in ServiceNow Studio.
+    -   Fixed:
+        -   App creation
+            -   App creation errors now describe the actual failure instead of always pointing to scope uniqueness.
+            -   Dismissing the “Scope already taken” alert no longer cancels the app you’re creating.
+            -   App Details refreshes after you add an app to the Explorer.
+            -   The record creation form now loads for all taxonomy types when you click + on App Details.
+            -   The App Details data empty state no longer mentions PDF upload.
+        -   Source control
+            -   Commit Changes no longer shows an endless loader when a change is missing its update set details.
+            -   Commit Changes is available the first time you open Source Control when there are pending changes.
+            -   Commits with an empty or whitespace-only message now show a message instead of failing silently.
+            -   Deleted apps no longer appear under Changes.
+            -   “Add app to explorer” is hidden when Fluent conversion is turned off.
+            -   A wrong remote origin URL now shows the remote URL and the matched credential.
+            -   Source control operations now work in French, and all Source Control text is translated.
+            -   “Show metadata type” and “Show parent categories” stay set after a reload.
+            -   The Changes section keeps its size.
+            -   Drag &amp; drop works in both directions.
+            -   Initialize repository is available again immediately after you exit it.
+            -   Accessibility fixes in the Source Control panel.
+        -   Navigation &amp; editing
+            -   “Go to list view” in search results opens the list instead of showing a “refused to connect” error.
+            -   The Dark theme stays selected in Preferences &gt; Appearance after a reload.
+            -   Browser shortcuts such as Cmd+F work in ServiceNow Studio and the Build Agent panel.
+            -   Flow Designer links inside ServiceNow Studio keep working after the first click.
+            -   Back on the UI16 Configure Table page returns you to where you started.
+            -   You can edit dictionary overrides on the State field without switching to Global scope.
+            -   You can create Many-to-Many Definition files from ServiceNow Studio.
+            -   Create file no longer shows an intermittent error.
+            -   Glide Instance Editor tabs load more smoothly.
+            -   Convert to Fluent banner links point to current documentation.
+            -   The ServiceNow IDE reopens your last workspace when it loads or refreshes.
+            -   Delegated developers can be granted update set management through App Collaboration.
+        -   Build Agent
+            -   UI Diagnostics no longer times out after 30 seconds.
+            -   Edit with Build Agent works on UI page previews in Safari.
+        -   Accessibility and security
+            -   The profile menu is keyboard accessible, and at low resolutions you no longer see two vertical scrollbars.
+            -   Security improvements.
 -   **Version 5.1.1 - October 2026**
     -   New: ServiceNow Studio supports the Delegated admin role for ServiceNow Otto for app summary generation.
     -   Changed

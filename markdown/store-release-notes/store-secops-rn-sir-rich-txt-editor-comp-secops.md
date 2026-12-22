@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sir-rich-txt-editor-comp-secops.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Rich Text Editor Component for Security Operations appli
 
 ## Version history
 
+-   **Version 2.0.2 - December 2026**
+    -   Fixed:
+        -   Edits to the Detailed assessment section of a Quality Assessment report are now saved and appear after you reload the page. This includes reports created with Duplicate as draft.
+        -   You can now type / in the handover notes of a Shift Handover to open the mention menu, so you can mention users and records.
 -   **Version 2.7.0 - September 2026**
 
     Fixed: Resolved Rich Text Editor component issues identified in Workspace testing to enhance reliability.

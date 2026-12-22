@@ -167,5 +167,5 @@ Version history for the Operational Technology Manager application on the Servic
         -   Renamed application menu from Unclassified OT to Unclassed OT
         -   Relabeled landing page “Unclassified” single score to “Unclassed”
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

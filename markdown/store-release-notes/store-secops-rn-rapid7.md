@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-rapid7.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Rapid7 Integration for Security Operations on the Servic
 
 ## Version history
 
+-   **Version 30.4.5 - December 2026 \(USEM\)**
+    -   Fixed:
+        -   Corrected the InsightVM site filter to exclude disabled sites.
+        -   Fixed the Rescan dialog to require a scan engine selection before submission.
+        -   Fixed the Rapid7 credential test so newly onboarded accounts without assets no longer show an authentication failure.
+        -   Restored the Rapid7 configuration page so that it loads when the vulnerability size limit is set above 500.
 -   **Version 30.4.2 - September 2026 \(USEM\)**
 
     Fixed: Corrected CVE source field population during Rapid7 vulnerability integration, ensuring consistent source attribution across applicable records.

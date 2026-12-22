@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-health-safety-incident-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Health and Safety version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,18 @@ Version history for the Health and Safety Core on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 13.5.3 - December 2026**
+    -   Fixed
+        -   Security
+            -   Users with limited permissions can no longer modify audit data on closed or cancelled safety observations.
+            -   Users with limited permissions can no longer view other users' job titles.
+            -   Incident writers can no longer change injured-person details on closed incidents.
+        -   Actions
+            -   Creating an action from a related list no longer adds an empty entry. Actions on People involved also work as expected.
+        -   Visitor profiles
+            -   Health and safety profile generation now completes even if the optional WSD Visitor app isn’t installed.
+        -   Involved parties
+            -   Incidents no longer end up with duplicate involved-party records when they are updated more than once.
 -   **Version 13.5.2 - November 2026**
     -   Changed: Converted the application to ServiceNow Fluent.
     -   Fixed:

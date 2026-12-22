@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-source-to-pay-integration-framework.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Sourcing and Procurement Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,18 @@ Version history for the Source-to-Pay Integration Framework application on the S
 
 ## Version history
 
+-   **Version 18.1.0 - December 2026 \(Brazil\)**
+
+    Changed: Remit-to party and location were added to the invoice creation API.
+
+-   **Version 17.1.0 - December 2026 \(Australia\)**
+
+    Changed: Remit-to party and location were added to the invoice creation API.
+
+-   **Version 16.1.0 - December 2026**
+    -   Changed:
+        -   Remit-to party and location were added to the invoice creation API.
+        -   API transformation rules were migrated to APO determination rules
 -   **Version 18.0.3 - September 2026 \(Brazil\)**
     -   Changed:
         -   Edit and Cancel options for purchase orders are now disabled for SAP Ariba and Coupa integrations in Shopping Hub and Employee Center. Users cannot edit or cancel purchase orders at the header or line level when associated with SAP Ariba or Coupa integrations.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-discovery-patterns.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Telecom Discovery Patterns application on the ServiceNow
 
 ## Version history
 
+-   **Version 4.3.0 - December 2026**
+    -   Now supported on the Zurich release.
+    -   Now requires TSOM Core 4.3.0.
+    -   No other functional changes.
 -   **Version 4.1.1 - October 2026**
 
     This is a maintenance release. Build, test, and release-readiness work bring this component to the same validated standard as the rest of the family, aligned with the October 2026 store release and current platform engine versions. SNMP-based discovery patterns for network devices, ports, cards, and slots are unchanged from the September 2026 release.

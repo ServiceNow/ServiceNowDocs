@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-industry-retail-playbook-store-plan.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Retail version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the ServiceNow® Retail Playbook for Store Plan application 
 
 ## Version history
 
+-   **Version 4.1.2 - December 2026 \(Brazil\)**
+    -   Fixed an issue where an already-added store remained selectable \(and showed an incorrect message when re-added\).
+    -   Questionnaire templates are now filtered by type when creating a store plan.
+-   **Version 4.0.5 - December 2026 \(Brazil\)**
+
+    Fixed: Dependency structure
+
+-   **Version 3.6.3 - December 2026 \(Australia\)**
+    -   Changed:
+        -   When adding stores from the Review step of the HQ Communications playbook, the store picker now shows only stores within the user's hierarchy and of the store subtype, and no longer offers stores already linked to the template item.
+        -   The questionnaire option on template items is now shown whenever the case type is a task-based record, regardless of whether the user has read access to questionnaire templates. Creating a questionnaire still requires create access.
 -   **Version 4.1.0 - October 2026 \(Brazil\)**
     -   New
         -   New cases and HQ task created from the Store Plan will populate Template item and Template execution columns.

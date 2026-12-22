@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-interaction-control-component.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,21 @@ Version history for the Interaction Control Component application on the Service
 
 ## Version history
 
+-   **Version 5.4.1 - December 2026**
+    -   New:
+        -   Customers can view order history directly in the portal. The portal displays a list of previous orders with status and details, enabling users to track and reference past purchases.
+        -   Admins can configure custom notification templates for order updates. Notification templates can be customized and assigned to specific order events, allowing tailored messaging for customers.
+    -   Changed:
+        -   Order search functionality has been improved. Users can filter orders by date range and status, making it easier to locate specific transactions.
+        -   Portal dashboard layout has been updated. The dashboard features a streamlined design with consolidated widgets for faster access to key information.
+    -   Fixed:
+        -   Order status updates display correctly in the portal. Previously, some orders showed outdated statuses.
+        -   Notification emails are sent reliably for all order events. Issues with missed notifications have been addressed.
+        -   UI improvements: Minor visual inconsistencies in the order history table have been corrected.
+-   **Version 5.4.0 - November 2026**
+    -   Fixed:
+        -   Fixed an issue where Phone Directory agent transfers used the wrong transfer type when the Queues tab is unavailable
+        -   Fixed an issue where the outbound queue toggle stayed locked on after an invalid queue name was entered
 -   **Version 5.3.0 - October 2026 \(Brazil\)**
 
     New: This release is a technical modernization update. No user-facing features, configuration changers or behavioral changes are introduced as part of the Fluent migration. Existing functionality remains unchanged.

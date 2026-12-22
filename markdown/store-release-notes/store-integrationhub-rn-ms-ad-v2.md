@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-ad-v2.html
 release: store
 topic_type: reference
-last_updated: "2026-05-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Microsoft AD v2 Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.5.4 - December 2026**
+    -   Fixed:
+        -   AI agents marked active=False, users can make them active for consumption
+        -   Errors from actions: Change User Password, Reset User Password, Look up Objects by Filter, Add Computer to Groups, Add Computers to Group, Add User to Groups, Add Users to Group, Look Up Manager SAM Account Name
+        -   Errors from powershell scripts: ActionAddUserToGroup\_AD\_v2.ps1, ActionAddUserstoGroup\_AD\_v2.ps1, ActionAddUserToGroups\_AD\_v2.ps1, ActionDeleteGroup\_AD\_v2.ps1
+        -   Errors from AI tool: Microsoft Active Directory object management AI agent
+        -   Errors from AI skills: Delete Object
 -   **Version 2.5.3 - May 2026**
 
     Fixed: Action: Look up User Password Expiration Details - Various date format support

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-privacy-mgmt-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history
 Version history for the ServiceNow® Privacy Management Advanced application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 23.2.1 - November 2026**
+
+    Fixed: Privacy Management is now a required dependency for Privacy Management Advanced.
 
 -   **Version 23.1.0 - October 2026 \(Brazil\)**
     -   New

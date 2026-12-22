@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-sales-territory-management.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,12 @@ Version history for the ServiceNow® Sales Territory Management application on t
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 2.7.9 - December 2026 \(Australia, Brazil\)**
+    -   New: There are no new features in this release.
+    -   Changed: Territory managers can see the territories they manage. In the Sales Territory Model, a territory manager can now see their managed territories and the child territories under them, even if they aren't a member of those territories. This requires the territory\_resource\_manager role and a manager record dated for today. Before this, a manager who also had the Sales role bundle \(SRA\) couldn't see their own territory unless they were also added as a member.
+    -   Fixed:
+        -   The "Sales Territory assignment has been completed" notification appeared after any background job finished. For example, it appeared alongside the forecast notification after Update Forecast. It now appears only when a territory assignment job completes.
+        -   The Run Assignment background job ran slowly on large territory models. The job repeated a database lookup each time it read a territory condition, which caused heavy overhead on deep hierarchies. In performance testing on the same dataset, the job finished about 80% faster with the fix, and no slow ACLs were recorded during the run.
 -   **Version 2.7.1 - September 2026 \(Australia, Brazil\)**
     -   New:
         -   Accounts are now automatically assigned to a sales territory at creation time when an active sales territory model is configured, removing the need for manual assignment.

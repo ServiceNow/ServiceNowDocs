@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-legal-request-management.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 17
+last_updated: "2026-12-17"
+reading_time_minutes: 18
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the Legal Request Management on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 10.3.9 - December 2026**
+    -   Fixed:
+        -   The Legal requests and Matters lists in Legal Counsel Center now load fully, with no Restricted Caller Access error.
+        -   The Record history tab on Legal requests, contract requests, and gifts disclosures now shows all history rows, with no Restricted Caller Access error.
+        -   Approval Hub now reads Legal Operations tables without generating new Restricted Caller Access requests.
+        -   Ethics Complaints request titles now keep the subcategory name after the subcategory is changed or the request is transferred.
+        -   Adding a new custodian and issuing a legal hold from the workspace now completes successfully, with no Query Range operation error.
+        -   Documents attached to requests raised from the Marketing and advertisement EMEA request form now move to the external storage folder.
+        -   Document Access records are now marked as processed when Box reports the user is already a collaborator, instead of showing "Error processing".
+        -   Approvals delegated to a Legal Admin now appear in their approvals list.
+        -   The Category field now filters its choices correctly, with a valid reference qualifier.
+        -   The Ask Legal Portal ticket details page now shows clean borders on the ticket header and the Approvals, Attachments, and Request Details tabs.
+        -   Legal Request notification emails now display comments as formatted text, with no code markers.
 -   **Version 10.3.7 - October 2026**
     -   Fixed:
         -   Uploading a file to external storage no longer produces an error message.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-mobile.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Workplace Service Delivery for Mobile application on the
 
 ## Version history
 
+-   **Version 1.17.13 - December 2026**
+    -   Fixed:
+        -   Now Mobile ignored the reservable module settings for floor-based search, requested for, required subject, and display sensitivity.
+        -   Now Mobile cancelled only the parent reservation when cancelling one day of a multi-space recurring reservation.
 -   **Version 1.17.9 - September 2026**
     -   Fixed:
         -   Reserving a space by scanning a QR code with Now Assist in Now Mobile returned a "space has been allocated to a different team" error.

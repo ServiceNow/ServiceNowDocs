@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-card-operations.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 17
+last_updated: "2026-12-17"
+reading_time_minutes: 20
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,32 @@ Version history for the Financial Services Operations Financial Services Card Op
 
 ## Version history
 
+-   **Version 14.5.0 - December 2026 \(Australia\)**
+    -   New: Added a daily count of Visa dispute cases to usage analytics, so teams can track dispute volume over time.
+    -   Fixed:
+        -   Disputes of $5,000 or less now get the outcome "Outgoing arbitration unsuccessful" when the case filing response is Unresolved. Before, the Outcome field stayed blank because the "Create appeal" field is not shown for smaller disputes.
+        -   The Mastercard "Reason for filing" rule no longer affects Visa dispute tasks. Before, the field could be hidden and optional on Visa tasks, and any value already entered was cleared.
+        -   Visa dispute investigations now follow the right path after the customer's decision, because the conditions in that step were corrected.
+-   **Version 15.5.0 - December 2026**
+    -   New: Added usage analytics counts for Card Disputes: a daily count of dispute cases, and total dispute case counts reported separately for instances with and without the Visa integration.
+    -   Changed:
+        -   Added an instruction line under the "Fill additional transaction questions" step of the Card dispute playbook, so users know what to do at that step.
+        -   Restricted who can edit dispute amounts and chargeback details on Card Disputes tasks. Dispute agents can now change refund, dispute, fee, interest, and write-off amounts only while the task is active and no approval is pending or complete. Before, these could be changed directly and skip the manager approval flow.
+    -   Fixed:
+        -   When the customer's decision is made on a Visa dispute investigation, the flow now follows the correct path, because the conditions in that step were corrected.
+        -   The Visa collaboration field rules now also apply when a dispute is in the "Awaiting External Info" state.
+        -   Disputes of $5,000 or less now get the outcome "Outgoing arbitration unsuccessful" when the case filing response is Unresolved. Before, the Outcome field stayed blank.
+        -   The Mastercard "Reason for filing" rule no longer affects Visa dispute tasks. Before, the field could be hidden and optional on Visa tasks, and any value already entered was cleared.
+        -   Transaction Inquiry requests now return their status and error message correctly. Before, the inquiry could succeed but show an empty status and an "Unexpected parameter" error.
+        -   Form error messages from field changes no longer show twice on the dispute widgets.
+        -   On the Submit Dispute step of dispute intake, submitting without accepting the disclaimer now highlights the unchecked box with a clear message. The message clears once the box is checked.
+        -   On the Initiate step of dispute intake, the "Select dispute reason" error now clears when the user changes the dispute category.
+        -   The Visa authorization question now follows the Visa authorization rule more closely. Whether the question is offered now depends on the network transaction ID length and the transaction type.
+        -   Accessibility on the card dispute pages is improved:
+            -   The heading order on the card dispute pages is corrected.
+            -   Screen readers no longer announce cards as buttons.
+            -   The small "Ineligible" icon and "Fill details" link are enlarged so they are easier to click.
+        -   Errors during store certification testing and installation, which came from clean-up steps that referenced document tables missing on some instances, are fixed
 -   **Version 15.4.1 - November 2026**
     -   New:
         -   Card dispute intake now offers three more Mastercard fraud type options, so agents can pick the fraud type that matches the case.

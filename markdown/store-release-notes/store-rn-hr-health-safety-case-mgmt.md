@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-health-safety-case-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Health and Safety version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Health and Safety Case Management application on the Ser
 
 ## Version history
 
+-   **Version 6.4.4 - December 2026**
+    -   Fixed:
+        -   Security: Restricted Health and Safety agents can now only edit Injury and Illness information on incidents assigned to them.
+        -   Employee Center: The "Requested For" picker now shows users with the same name as distinct entries.
 -   **Version 6.4.3 - November 2026**
     -   Changed: Converted the application to ServiceNow Fluent.
     -   Fixed: Resolved an issue where Health and Safety cases submitted through the Employee Center record producers did not appear under My Requests because the “Requested for” field was not set.

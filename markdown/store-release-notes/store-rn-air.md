@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-ai
 release: store
 topic_type: reference
 last_updated: "2025-10-16"
-reading_time_minutes: 6
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store version history release notes]
 ---
 
@@ -42,8 +42,6 @@ Version history for the ServiceNow® CPRO Dashboard application on the ServiceNo
 Version history for the ServiceNow® CRO Dashboard application on the ServiceNow Store.
 -   **[GC Dashboard release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-air-gc-dashboard.md)**  
 Version history for the ServiceNow® GC Dashboard application on the ServiceNow Store.
--   **[Conversation Improvement themes release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-conversation-improvement-themes.md)**  
-Version history for the ServiceNow® Conversation Improvement themes application on the ServiceNow Store.
 -   **[Conversation Insights release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-conversational-insights.md)**  
 Version history for the Conversation Insights application on the ServiceNow Store.
 -   **[Data Visualization components release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-data-visualization-components.md)**  
@@ -64,8 +62,6 @@ Version history for the External Content Connectors Application Suite applicatio
 Version history for the External Content Connectors Box application on the ServiceNow Store.
 -   **[External Content Connectors Confluence Cloud release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-confluence-cloud.md)**  
 Version history for the External Content Connectors Confluence Cloud application on the ServiceNow Store.
--   **[External Content Connectors Custom Connector release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-custom-connector.md)**  
-Version history for the ServiceNow® External Content Connectors Custom Connector application on the ServiceNow Store.
 -   **[External Content Connectors GitLab release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-gitlab.md)**  
 Version history for the External Content Connectors GitLab application on the ServiceNow Store.
 -   **[External Content Connectors Microsoft OneDrive release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-ms-onedrive.md)**  
@@ -76,12 +72,8 @@ Version history for the External Content Connectors Microsoft Teams application 
 Version history for the External Content Connectors ServiceNow Instance application on the ServiceNow Store.
 -   **[External Content Connectors Sharepoint Online release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-sharepoint-online.md)**  
 Version history for the External Content Connectors Sharepoint Online application on the ServiceNow Store.
--   **[External Content Connectors SN Docs release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-sn-docs.md)**  
-Version history for the ServiceNow® External Content Connectors SN Docs application on the ServiceNow Store.
 -   **[External Content Connectors Viva Engage release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-viva-engage.md)**  
 Version history for the External Content Connectors Viva Engage application on the ServiceNow Store.
--   **[External Content Connectors Web Crawler release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-web-crawler.md)**  
-Version history for the ServiceNow® External Content Connectors Web Crawler application on the ServiceNow Store.
 -   **[External Content Connectors Zendesk release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-external-content-connectors-zendesk.md)**  
 Version history for the External Content Connectors Zendesk application on the ServiceNow Store.
 -   **[Homepage deprecation help tool release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-nowintel-homepage-deprecation-tool.md)**  

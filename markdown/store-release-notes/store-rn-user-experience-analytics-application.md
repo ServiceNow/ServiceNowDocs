@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-user-experience-analytics-application.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,23 @@ Version history for the Usage Insights application on the ServiceNow Store.
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 6.5.5 - December 2026**
+    -   Fixes:
+        -   Dashboard Rendering: Fixed intermittent issues where filters and scorecards failed to load and display values correctly on the Usage Insights dashboard.
+        -   Date Filtering: Fixed an issue where the default Yesterday date filter did not work and display the expected data on the widgets when selected.
+        -   Usage Insights in Data Visualizations: Fixed an issue where event properties did not load correctly on the Group by configuration when using the Group By configuration on creating multi-dimensional visualizations on the PAR dashboard creation functionality.
+        -   Localization and Accessibility: Addressed localization inconsistencies and accessibility issues.
+        -   Metric Sorting: Fixed sorting issues affecting the "Percentage of Row" and "Resolutions per Week" metrics.
+        -   Funnel Analytics: Corrected inaccurate values when switching between session-based and user-based views.
+        -   Page Insights: Fixed metric calculation errors to improve data accuracy.
+        -   Retention Analytics: Corrected calculation issues that caused retention values to exceed 100%.
+        -   Tables: Fixed incorrect messages displayed when no records were available.
+        -   Country Code Display: Fixed an issue where records with empty or missing country codes were incorrectly labelled, ensuring accurate representation of location data.
+        -   UI Consistency: Improved wording consistency across the application.
+-   **Version 6.5.2 - November 2026**
+
+    Added additional querying support for application, event properties, funnel, retention, Usage Insights MCP features.
 
 -   **Version 6.3.14 - September 2026**
 

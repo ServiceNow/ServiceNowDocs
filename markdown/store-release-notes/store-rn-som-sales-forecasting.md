@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-sales-forecasting.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Sales Forecasting application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 4.6.0 - December 2026**
+    -   New:
+        -   Forecast submission is more reliable: Concurrent submissions, adjustments and calculations can run at the same time without conflicting and duplicate submission records are prevented.
+        -   If a forecast is locked because another action is running, an error message is displayed.
+        -   You can create Submitted Items directly from the form. Administrators can run a partial \(header-scoped\) Update Forecast refresh.
+    -   Fixes: A negative Owner Adjusted Value is now rejected. The past-window submission error shows the current submission window. Submission users can view the grouped Submitted Items list, and Forecast List alignment and the success notification icon have been corrected. Stale list and filter data no longer appear after you switch forecast models.
 -   **Version 4.5.2 - November 2026**
     -   New:
         -   Added new Submission Status column on the Sales Forecasting dashboard. Users can do submissions for future weeks also.

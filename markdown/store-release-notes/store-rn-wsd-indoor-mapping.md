@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-indoor-mapping.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Indoor Mapping application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 1.18.2 - December 2026**
+    -   Fixed:
+        -   Small spaces, such as single workstations, drew with skewed corners at the highest zoom levels.
+        -   Planners who selected several spaces on the Workplace Central floor map saw unexpected accessibility dialogs after returning from another browser tab.
+        -   Creating a campus in Map Studio failed only when the shared default address-lookup key reached its daily limit. Administrators can configure their own geocoding key.
 -   **Version 1.18.0 - October 2026**
     -   Changed: Performance enhancements to load data on demand.
     -   Fixed: Enhanced support for accessibility within Map Studio while creating new campuses and uploading floor plans.

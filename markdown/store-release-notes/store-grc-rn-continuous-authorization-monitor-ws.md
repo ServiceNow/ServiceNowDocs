@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-continuous-authorization-monitor-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the GRC: Continuous Authorization and Monitoring Workspace a
 
 ## Version history
 
+-   **Version 23.4.1 - December 2026 \(Brazil\)**
+    -   New:
+        -   You can now link a POA&amp;M to multiple objects, such as controls, control tests, authorization packages, and engagements.
+        -   You can now export and import CAM objects, including baseline controls, controls, evidence, and POA&amp;Ms.
 -   **Version 23.0.1 - September 2026 \(Brazil\)**
     -   New:
         -   Document versioning and approvals now available across authorization packages as shared resources.

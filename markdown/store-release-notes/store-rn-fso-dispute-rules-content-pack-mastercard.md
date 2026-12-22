@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-dispute-rules-content-pack-mastercard.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,49 @@ Version history for the Dispute Rules Content Pack for Mastercard application on
 
 ## Version history
 
+-   **Version 5.4.0 - December 2026 \(Australia\)**
+    -   New:
+        -   Added new chargeback eligibility rules:
+            -   Mastercard 4808 CAT 3 Devices: a 90-day timeframe rule and a transit aggregated rule.
+            -   Mastercard 4837 and 4870: new rules, including 4870 Maestro ATM Europe and non-China cases not reported as counterfeit.
+            -   Mastercard 4871: new contactless and PIN-preferring terminal rules.
+            -   Mastercard 4853: staged digital wallet rule for Refund Not Processed, and new Travel and Entertainment Services rules for automated fuel dispensers, cash disbursement, Brazil domestic and payment service providers.
+            -   Mastercard 4834 Unreasonable Amount: new rules for cards or merchants outside the EEA, Gibraltar and the UK, and for PIN authentication.
+        -   Added a "Dispute Intake" input to the Mastercard 4834 Cardholder Debited More than Once rules, so they can use the customer's questionnaire answers.
+    -   Changed:
+        -   Updated the Mastercard 4808 authorization chargeback eligibility rules for the Q4 2026 release:
+        -   Rules now read the new Mastercard processing code on the transaction.
+            -   Updated the Taiwan domestic rule and the non-India transit aggregated rule.
+            -   Refined several eligibility messages.
+        -   Updated the Mastercard 4834 eligibility rules across all nine reason code tabs:
+            -   Cardholder Debited More than Once
+            -   Transaction Amount Differs
+            -   Cash Not Properly Provided from Cash-Back
+            -   ATM Funds Not Dispensed
+            -   Charges for Loss, Theft, or Damages
+            -   Currency Errors
+            -   Improper Merchant Surcharge
+            -   Unreasonable Amount
+            -   Merchant Refund Correcting Error
+        -   The updates cover the 90-day and 120-day time frames and Maestro handling, plus clearer messages.
+        -   Updated the Mastercard 4853 cardholder dispute eligibility rules:
+            -   The rules now use the new Mastercard processing code, digital wallet identifier and cardholder present data on the transaction, instead of the authorization fields.
+            -   Several eligibility messages were updated to the approved wording.
+        -   Updated the Mastercard 4837, 4849, 4870 and 4871 fraud eligibility rules with refined conditions and messages. They now use the new transaction fields for cardholder present data, chip data and processing code.
+    -   Fixed:
+        -   Mastercard 4808 CAT 3 Devices cases now get an eligibility result and a dispute task. Before, an error in the gratuity calculation stopped these cases from getting either.
+        -   The Mastercard 4834 Merchant Refund Correcting Error rule now ignores the disputed transaction when it looks for the latest refund, and measures the 90-day time frame from that refund's processing date.
+        -   The Mastercard 4808 Expired Chargeback Protection Period rule now calculates the days between the credit voucher and the authorization date from the refund's authorization date. It also requires the account to be active as of the transaction date.
+        -   Fixed spacing in a Mastercard 4837 message and a condition in a Mastercard 4853 gambling and payment rule.
+    -   Removed:
+        -   Removed outdated eligibility rules:
+            -   4834 third-party travel payment rule and its related input.
+            -   4837 MAP commercial payments account rule.
+            -   4849 MAP commercial payments account rule.
+            -   Six outdated 4870 rules.
+            -   Six outdated 4871 rules.
+            -   "Days until Mastercard rule effective date" input on 4871.
+        -   Removed the unused gratuity percentage input from the 4808 CAT 3 Devices rules.
 -   **Version 5.3.2 - November 2026**
     -   Changed:
         -   The Mastercard chargeback eligibility checks now follow Mastercard's Q4 2026 rules for reason codes 4837 \(No Cardholder Authorization\), 4849 \(Questionable Merchant Activity\), 4853 \(Credit Posted as a Purchase\), 4870 \(Chip Liability Shift\), and 4871 \(Chip/PIN Liability Shift\). The reasons shown to agents when a dispute isn't eligible have been reworded to match.

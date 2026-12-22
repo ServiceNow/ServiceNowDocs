@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-wdf-rn-zero-copy-connector-erp.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Workflow Data Fabric version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Zero Copy Connector for ERP application on the ServiceNo
 
 ## Version history
 
+-   **Version 10.8.1 - December 2026**
+    -   What's new:
+        -   Operation-level permissions for models
+            -   Control who can run each model operation by assigning user roles and user groups. Roles and groups are checked each time the operation runs, for example, when a remote table is queried, an extraction runs, or a flow uses the Use ERP Data action. They don't control who can view, edit, or clone the operation. Existing operations are assigned the admin and erp\_user roles to ensure current access isn't interrupted.
+    -   Timeout for RFC extractions
+        -   RFC extractions that never receive a response from the MID Server are now set to Error after a timeout, rather than remaining in progress. Set the timeout with the sn\_erp\_integration.etl.rfc\_response\_timeout\_minutes system property. The default is 30 minutes, and a value of 0 or less turns it off. A MID Server response that arrives after the extraction is set to Error is ignored. OData and REST extractions aren't affected.
 -   **Version 10.7.1 - October 2026**
 
     Support for Workday RAAS.

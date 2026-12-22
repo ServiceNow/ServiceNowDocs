@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-integration-with-cornerstone-ondemand.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the HR Service Delivery Integration with Cornerstone OnDeman
 
 ## Version history
 
+-   **Version 1.5.3 - November 2026**
+    -   Fixed:
+        -   Translated text was not displaying correctly.
+        -   The utility class could not be customized.
 -   **Version 1.5.2 - September 2026**
 
     Fixed Minor Issues

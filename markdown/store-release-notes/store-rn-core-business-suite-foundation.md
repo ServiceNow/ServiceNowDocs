@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-core-business-suite-foundation.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Core Business version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the ServiceNow® Core Business Suite Foundation application 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 3.4.1 - December 2026**
+
+    New: CBS Foundation is now fully converted to Fluent syntax: The CBS Foundation app has been migrated from XML/Update Set format to Fluent \(@servicenow/sdk TypeScript\), preserving all existing tables, business rules, script includes, ACLs, UI policies, and artifacts with identical behavior. The Fluent build completes successfully with no errors or warnings, and baseline validation confirms no unintended functional changes. All automated tests continue to pass after conversion.
 
 -   **Version 3.3.2 - August 2026**
     -   Knowledge management

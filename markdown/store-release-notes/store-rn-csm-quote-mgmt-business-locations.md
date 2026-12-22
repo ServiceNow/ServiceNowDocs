@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-quote-mgmt-business-locations.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Quote Management for Business Locations application on t
 
 ## Version history
 
+-   **Version 2.6.2 - December 2026**
+    -   Fixed:
+        -   Quote-to-opportunity sync: Partner users can now enable synchronization between a quote and its opportunity without the process getting stuck.
+        -   Quote visibility for organization members: Authorized organization members can view the quotes they create.
 -   **Version 2.6.1 - October 2026**
     -   New:
         -   A Business Organization can now act as a Buyer organization. This enhancement enables Business Organizations to be designated as valid buyers on the quote entities, allowing internal users to create and manage quotes on behalf of Internal Organizations.

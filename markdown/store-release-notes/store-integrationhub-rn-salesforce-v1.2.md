@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-salesforce-v1.2.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -24,6 +24,14 @@ For users who have installed Salesforce spoke V1, you can't upgrade from Salesfo
 
 Salesforce spoke V1 is certified on New York and Salesforce spoke V1.2 is certified on Orlando and Paris.
 
+-   **Version 2.6.3 - December 2026**
+    -   Fixed:
+        -   Enhanced the Salesforce Spoke OAuth connection to extend the refresh token expiration period and Enhance PKCE Support
+        -   Update Record action sends empty field values and blanks existing Salesforce data
+        -   Organization Type output has a trailing space \("ENTERPRISE "\) for Get Organization Type action
+        -   User Role as mandatory even though Salesforce does not require a role for Create User action
+        -   Data mapping for Look up Contracts's Special Items and Customer Signed ID output fields
+        -   REST steps to refer to Base URLs defined in the connection alias instead
 -   **Version 2.6.2 - October 2026**
 
     Added PCKE support for OAuth authorization code grant type

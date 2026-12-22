@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-cmdb-class-models.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 53
+last_updated: "2026-12-17"
+reading_time_minutes: 56
 breadcrumb: [ServiceNow Store - ITOM Visibility version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the IT Operations Management CMDB CI Class Models on the Ser
 
 ## Version history
 
+-   **Version 1.96.4 - December 2026**
+    -   New:
+        -   OCI Exadata Infrastructure and BYOL Discovery CI classes: Five new classes are introduced. OCI Exadata Infrastructure \(cmdb\_ci\_oci\_exadata\_infrastructure\) and OCI Exadata DB Server \(cmdb\_ci\_oci\_exadata\_db\_server\) extend VM Object and represent the physical rack and its database servers. OCI Exadata Cluster \(cmdb\_ci\_oci\_exadata\_cluster\) extends Oracle Cluster. It represents the Oracle RAC VM cluster and carries the BYOL license\_model attribute \(License Included or Bring Your Own License\). OCI Exadata Cluster Node \(cmdb\_ci\_oci\_exadata\_cluster\_node\) extends Oracle Cluster Node and represents the VM nodes, which are hosted on DB servers. OCI DB Home \(cmdb\_ci\_oci\_db\_home\) extends Application and represents the Oracle Home software installation on a cluster.IRE rules: Every new class is identified by its provider-issued, immutable OCI OCID \(object\_id\), using a non-nullable independent rule. An exception is OCI Exadata Cluster, which has no rule of its own and inherits the Oracle Cluster parent rule. Oracle DB Instance keeps its existing independent rules on SID plus Class \(priority 100\) and SID plus TCP Port \(priority 200\), and adds a new independent rule on object\_id \(priority 300\). It also keeps its existing dependent identification on cmdb\_ci\_oracle\_cluster. CIs that OCI no longer reports are marked Retired rather than deleted, so their history and relationships are preserved.
+        -   AWS Outposts Hybrid Cloud CMDB Data Model: Four new CI classes and one child table are introduced. AWS Outpost Site \(cmdb\_ci\_aws\_outpost\_site\) extends VM Object and represents the physical customer facility, including the rack’s power, uplink and weight properties. AWS Outpost Infrastructure \(cmdb\_ci\_aws\_outpost\_infrastructure\) extends VM Object and represents a single Outpost anchored to one AWS Availability Zone. AWS Outpost Device \(cmdb\_ci\_aws\_outpost\_device\) extends VM Object and represents the compute, storage, switch, networking or power-shelf assets installed in the rack. AWS Outpost Catalog Item \(cmdb\_ci\_aws\_outpost\_catalog\_item\) extends the shared Hybrid Cloud SKU abstract class \(cmdb\_ci\_hybrid\_cloud\_sku\). Outpost Catalog EC2 Capacity \(cmdb\_aws\_outpost\_catalog\_ec2\_m2m\) is a standalone child table that holds the EC2 capacity available for each catalog SKU.IRE rules: Every new CI class is identified by a provider-issued, immutable identifier. AWS Outpost Site uses an independent rule on object\_id \(SiteArn\). AWS Outpost Infrastructure uses an independent rule on object\_id \(OutpostArn\). AWS Outpost Catalog Item uses an independent rule on catalog\_item\_id. AWS Outpost Device is the only class with a dependent rule: it uses object\_id \(AssetId\) and depends on AWS Outpost Infrastructure, because an AssetId is unique only within its Outpost.
+    -   Changed:
+        -   OCI Exadata Infrastructure and BYOL Discovery CI classes: Four existing classes are extended in place. VM Object \(cmdb\_ci\_vm\_object\) gets an Infrastructure Hosting Type attribute \(Cloud, On-Prem, Hybrid or Unknown\), with no default value for existing records. This attribute is used instead of a hybrid-cloud abstract class, because only the Cloud@Customer variant of Exadata is on-premises. Oracle Cluster \(cmdb\_ci\_oracle\_cluster\) and Oracle Cluster Node \(cmdb\_ci\_oracle\_cluster\_node\) each get Logical Datacenter \(OCI Region\) and Cloud Service Account \(OCI Compartment\) references. Oracle DB Instance \(cmdb\_ci\_db\_ora\_instance\) gets KMS Key ID, KMS Key Version ID, Storage Encrypted and Automated Backup attributes, along with a new identification entry on its existing Object ID field.
 -   **Version 1.95.2 - October 2026**
     -   New:
         -   Kong Data Plane Node Data Model update to Class Model: Updated the Kong Data Plane Node data model \(sn\_kong\_data\_plane\_node\) to extend the new common CMDB CI Class Models, replacing the previous custom project-specific class model.

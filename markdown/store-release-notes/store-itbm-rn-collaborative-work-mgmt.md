@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-collaborative-work-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 11
+last_updated: "2026-12-17"
+reading_time_minutes: 12
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,18 @@ Version history for the Collaborative Work Management application on the Service
 
 ## Version history
 
+-   **Version 11.0.2 - December 2026**
+    -   Fixed:
+        -   Security and access control: Stronger permission checks across APIs, data brokers, space-access requests \(including email approvals\), AI generation and system properties.
+        -   Boards and task creation: Fixed stories not showing on boards, boards not loading all tasks, "Add item" from the board header, inline and child-story creation, board duplication, and applying templates when creating a board.
+        -   Kanban: Fixed swimlane collapse, priority-lane drag-and-drop, adding scrum task cards, and filters.
+        -   List, Grid, and Gantt: Fixed Epic list grouping and My Epics, editing a story's Type, grid filters, copy/paste, ranking when dragging, date filtering, and copy link.
+        -   Sprint planning and scrum tasks: Fixed moving items from the backlog to a sprint, sprint name refresh, adding scrum tasks, form consistency, and sprint widgets wrongly counting scrum task points.
+        -   Side panel and task details: Fixed Sprint and Parent field handling, the Agile details form, unwanted activity log entries, and false "Leave without saving?" prompts.
+        -   Connected work, relationships, and import: Fixed import config visibility, count formatting, column types for imported custom labels, and the documentation link.
+        -   Automations, dashboards, and My Work: Fixed assignment-group notifications, burnup and burndown dates, widget access errors, and My Work hanging on saved date filters.
+        -   Localization: Dates now follow the user's format, missing translations were added, and Japanese text wraps correctly.
+        -   UI polish and stability: Consistent layout, spacing and modals, updated navigation icons, intermittent workspace list loading fixed, and Oracle database compatibility.
 -   **Version 11.0.1 - September 2026**
     -   New:
         -   Build multiple customizable dashboards per Board with real-time charts, scores, and widgets to track delivery health at a glance.

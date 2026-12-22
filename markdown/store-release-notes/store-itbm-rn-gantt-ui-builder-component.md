@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-gantt-ui-builder-component.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 26.1.10 - December 2026**
+    -   Fixed:
+        -   Resolved an issue where the Gantt chart in Portfolio Planning Workspace displayed grayed-out areas for timeline sections that had only one date. Sections with no dates are now skipped.
+        -   Resolved an issue where the capacity planning grid in Strategic Planning Workspace truncated row labels and displayed overlapping scroll bars at 400% browser zoom.
 -   **Version 26.1.6 - November 2026**
     -   Fixed: Resolved an issue where date filters applied through recordsFilterreturned incomplete results for users with the dd-mm-yyyy date format.
     -   Changed: Updated the data grid component to version 26.0.15.

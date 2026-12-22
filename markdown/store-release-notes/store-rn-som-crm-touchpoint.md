@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-crm-touchpoint.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,19 @@ Version history for the ServiceNow® CRM Touchpoint application on the ServiceNo
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 1.7.0 - December 2026**
+    -   New:
+        -   Users can now manually enter the 'Completed at' date when closing a CRM touchpoint. The 'Completed at' field accepts user input, retains the entered date when reopening or re-closing a touchpoint, and defaults to the current date if left blank. The field is editable unless the touchpoint is in a completed or cancelled state. Input validation prevents future dates.
+        -   Work notes on closed touchpoints. Users with write access can now add work notes to Completed and Cancelled touchpoints. All other fields stay read-only in those states. Admins \(sn\_crm\_touchpoint.admin\) can still edit the locked fields in any state. Users who can only read the touchpoint can't add work notes.
+    -   Changed:
+        -   Staging email support moved into Touchpoint. The staging email promotion rule and related support moved from the Outlook add-in into the Touchpoint application. Touchpoint now depends on the com.glide.email.user\_mailbox integration plugin. Associating an email still promotes it from staging to the email table, and doesn't create duplicate records.
+        -   Simpler side panel. The touchpoint side panel no longer shows the unrelated Template and Email Template icons. Only Attachments appear while you create a touchpoint. Attachments and Activity appear after you save it.
+        -   The touchpoint state "Canceled" spelling. The touchpoint state is now spelt "Cancelled", the same as in Lead Task and Opportunity Task. Existing records that used "Cancelled" are updated.
+    -   Fixed:
+        -   External contacts could be chosen as the Owner of a touchpoint. Owner is now limited to internal ServiceNow users.
+        -   A meeting occurrence created from a meeting's Occurrences tab didn't appear in the touchpoint's Meetings related list. Occurrences now inherit the parent meeting's touchpoint, as long as the user can read the parent meeting.
+        -   The All Touchpoints list in CRM Workspace showed internal table names in the Associated Entity column. That column is now hidden from the default list view.
+        -   The Delete action on the touchpoint related list in Workspace now checks permissions first: the user must be a touchpoint admin and allowed to delete the record. Lookups of the related opportunity or lead in the Account/Contact auto-populate rule now respect the user's access.
 -   **Version 1.6.1 - September 2026**
     -   Fixed:
         -   Performance improvements.

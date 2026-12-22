@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-unified-content-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -16,6 +16,21 @@ Version history for the ServiceNow® Unified Content Management application on t
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+    -   New:
+        -   Compliance content now delivered through UCM. Compliance content packs are now delivered through Unified Content Management \(UCM\), giving you a single source for regulatory content across your Risk applications. The following frameworks are available:
+            -   NIST CSF v2.0
+            -   NIST SP 800-53 Revision 5
+            -   FFIEC Architecture, Infrastructure, and Operations \(AIO\)
+            -   FFIEC Business Continuity Management \(BCM\)
+            -   FFIEC Development, Acquisition, and Maintenance \(DAM\)
+            -   FFIEC Cybersecurity Assessment Tool \(CAT\)
+            -   CSA CCM v4
+            -   Cyber Risk Institute \(CRI\) Profile v2.0
+            -   CIS Controls v8
+            -   NYDFS 23 NYCRR 500 \(Second Amendment\)
+            -   NIS2 Directive
+        -   Depending on the framework, content includes authority documents, citations, control objectives, policies, and indicator templates. You can view and manage this content from the Compliance workspace.
 -   **Version 23.0.5 - September 2026 \(Brazil\)**
     -   New:
         -   Regulatory content updates are now delivered dynamically via Content Delivery Service \(CDS\), decoupling content from UCM application upgrades Administrators can receive the latest regulatory framework content automatically, without manual upgrades or reconciliation.

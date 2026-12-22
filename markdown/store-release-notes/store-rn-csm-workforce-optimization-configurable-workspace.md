@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-workforce-optimization-configurable-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Customer Service Management Workforce Optimization for C
 
 ## Version history
 
+-   **Version 5.8.1 - December 2026**
+    -   New: Workforce Forecasting access is included with workspace roles. Users with the Manager role in the CSM Workforce Optimization Workspace now also have Workforce Forecasting user access, while users with the Admin role have Workforce Forecasting admin access. The forecasting roles no longer need to be assigned separately.
+    -   Changed:
+        -   Agent utilization drilldown shows both capacity values: When managers drill into agent utilization, the list displays each agent's Capacity and Applied Max Capacity values side by side, making it easier to compare the configured capacity with the effective limit.
+        -   Simplified agent presence list: The agent presence list on the Manager Dashboard now displays only each agent's name and current presence state, helping managers quickly identify available agents.
+    -   Fixed: Alert tile text is no longer cut off at high zoom: On the Manager Dashboard, the 'Assigned to' and 'Updated on' details on alert tiles were previously clipped at high browser zoom levels \(for example, 400%\). The tiles now resize to ensure that all text remains readable. This improves accessibility for users who rely on zoom.
 -   **Version 5.7.2 - October 2026**
 
     Fixed: Made minor defect fixes for this release.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-ibm-qradar-offense-ingestion.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the IBM QRadar Offense Ingestion for Security Operations on 
 
 ## Version history
 
+-   **Version 10.7.5 - December 2026**
+    -   Fixed:
+        -   Offenses that are triggered by more than one QRadar rule are now ingested during ongoing ingestion for profiles that filter on rules.
+        -   The four IBM QRadar actions in Security Incident Workspace \(Fetch Recent IBM QRadar Flows, Fetch Recent IBM QRadar Events, and two Create Security Incident actions\) are now available only to users with the sn\_si.analyst role. Users without this role no longer see these actions.
+        -   Fixed a ReferenceError that occurred when fetching recent IBM QRadar flows or events from Security Incident Workspace.
 -   **Version 10.7.4 - June 2026**
     -   Fixed:
         -   Duplicate SIR creation issue for single offense in IBM Qradar.

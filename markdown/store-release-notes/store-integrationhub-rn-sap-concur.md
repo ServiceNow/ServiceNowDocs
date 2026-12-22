@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-concur.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the SAP Concur spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.3.7 - December 2026**
+    -   Fixed:
+        -   Deactivated AI Agents by default
+        -   Error message in the HTML error responses for Get Purchase Order Details action
+        -   Attendee List Form Name output field's data type for Get Expense Group Configurations action
+        -   Error message for non-existent report id scenario for Look up Comments
 -   **Version 2.3.3 - August 2026**
 
     Fixed: Removed First and Last Name from the Lookup Comment Action per new API definition

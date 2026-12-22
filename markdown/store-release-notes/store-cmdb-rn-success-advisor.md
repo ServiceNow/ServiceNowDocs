@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-cmdb-rn-success-advisor.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,18 @@ breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) versi
 Version history for the ServiceNow® CMDB success advisor application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 3.3.1 - December 2026**
+    -   New: CMDB success advisor dashboards display a dismissible banner that identifies disabled AI features and directs users to ask an administrator to activate them.
+    -   Changed:
+        -   The Remediate with Otto button, formerly Ask Otto, is disabled when prerequisites are unmet. A reason icon next to the button explains which requirement is missing.
+        -   Charts on the Hardware Asset Management \(HAM\), Software Asset Management \(SAM\), and Data Foundations advisor dashboards load once with the final filters instead of reloading after each filter change.
+    -   Fixed:
+        -   The Otto panel starts the CMDB Staleness Agent and CMDB Duplicate CIs Agent reliably when you select Remediate with Otto.
+        -   The SAM advisor scope dialog box no longer stops responding when you set up or edit scope.
+-   **Version 3.2.2 - November 2026**
+
+    Fixed: No longer bypassing the AI agent when you selectAsk Otto on the Data Foundations advisor dashboard.
 
 -   **Version 3.2.1 - November 2026**
     -   Fixed:

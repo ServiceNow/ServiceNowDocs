@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-hcm-cloud-spoke.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the Oracle HCM Cloud spoke integration on the ServiceNow Sto
 
 ## Version history
 
+-   **Version 4.5.3 - December 2026**
+    -   Fixed:
+        -   Deactivated AI Agents by default
+        -   Updated more accurate HTTP status code and Action status code for Look up Absence Type, Update Personal Details, and Request Time Off actions
+        -   Error message output for Look up Absence Type Reason action
+        -   Update Personal Details action's mandatory Worker ID check
+        -   Restricted JWT provider property with Spoke Admin role
+        -   Look up Goals action: Error message for providing guidance about the missing BI report configuration
+        -   For instances with the Security Center application installed, now the template saves the connection attributes, the JWT keystore alias, and the JWT provider to establish connection successfully
 -   **Version 4.5.0 - June 2026**
 
     Security patch for non-glide ACLs

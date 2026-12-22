@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-ms-online.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Microsoft Exchange Online for Security Operations applic
 
 ## Version history
 
+-   **Version 10.7.5 - December 2026**
+    -   Fixed:
+        -   Removes unused PowerShell/MID Server components. Exchange Online integration continues to use OAuth and Microsoft Graph, with no MID Server or PowerShell required.
+        -   Upgrade note: On existing instances, 6 inactive legacy records \(4 PowerShell scripts, 1 MID capability, 1 scheduled job "Check PS Validation"\) may remain and can be deleted manually.
+        -   The Exchange Online integration configuration now includes a Microsoft Cloud Environment option \(Commercial, GCC High, DoD\), enabling integration with Microsoft sovereign clouds. Existing commercial configurations continue to work unchanged.
+        -   The outdated "activate workflows / Workflow Editor" message is removed from the Exchange Online configuration form.
+        -   Operational changes: report view access on the configuration table now requires sn\_si.admin; on the item IDs table, it requires sn\_si.analyst. The four updated system properties are readable by sn\_si.analyst and writable by sn\_si.admin.
 -   **Version 10.7.4 - June 2026**
 
     Fixed: Email search by subject line keywords returned no results because the Hunting API query used exact match \(==\) instead of keyword match \(has\) for the Subject field.

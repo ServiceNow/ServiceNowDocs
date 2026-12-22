@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-now-assist-error-framework.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the ServiceNow® ServiceNow Otto for Error Framework applica
 
 ## Version history
 
+-   **Version 1.3.5 - December 2026**
+    -   New: AI assistant on the Errors list itself.
+    -   Changed:
+        -   AI Skills are off by default.
+        -   Improved parsing for LLM Output for single stats per output.
+    -   Fixes:
+        -   AI Insights AMB Channel fixed to listen to only server sent messages.
+        -   High LLM Response Time for Error Analysis and Remediation Workflow.
 -   **Version 1.2.0 - September 2026**
 
     Changed: AI Insights now uses cache instead of refreshing every time

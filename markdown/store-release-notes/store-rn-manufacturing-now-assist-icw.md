@@ -7,7 +7,7 @@ release: store
 topic_type: reference
 last_updated: "2026-08-06"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Industrial Connected Workforce version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Now Assist for ICW release notes
@@ -29,5 +29,5 @@ Version history for the ServiceNow® Now Assist for ICW application on the Servi
         -   Read AI-generated summaries that explain why each document applies to the situation
         -   Generate a grounded, step-by-step resolution plan from the underlying documentation, with reasoning that can be reviewed against the source
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Industrial Connected Workforce version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-icw.md)
 

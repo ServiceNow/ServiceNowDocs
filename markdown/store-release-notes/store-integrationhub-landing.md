@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integ
 release: store
 topic_type: reference
 last_updated: "2025-10-16"
-reading_time_minutes: 22
+reading_time_minutes: 23
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -28,6 +28,10 @@ Version history for the Agent Client Collector Spoke on the ServiceNow Store.
 Version history for the Integration Hub Aha! spoke on the ServiceNow Store.
 -   **[AI Analytics release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-analytics.md)**  
 Version history for the ServiceNow® AI Analytics application on the ServiceNow Store.
+-   **[AI Passport release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-ai-passport.md)**  
+Version history for the ServiceNow® AI Passport application on the ServiceNow Store.
+-   **[AI Search LUX Components release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-ai-search-lux-components.md)**  
+Version history for the ServiceNow® AI Search LUX Components application on the ServiceNow Store.
 -   **[AI Service Graph Connector for GCP Vertex AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-ai-sgc-gcp-vertex-ai.md)**  
 Version history for the ServiceNow® AI Service Graph Connector for GCP Vertex AI application on the ServiceNow Store.
 -   **[AI Service Graph Connector for Microsoft release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-ai-sgc-ms.md)**  
@@ -66,6 +70,8 @@ Version history for the Integration Hub Amazon SQS Spoke application on the Serv
 Version history for the Integration Hub Amazon VPC spoke on the ServiceNow Store.
 -   **[Ansible spoke release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-ansible.md)**  
 Version history for the Integration Hub Ansible spoke on the ServiceNow Store.
+-   **[Apple Business Spoke release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-apple-business-spoke.md)**  
+Version history for the ServiceNow® Apple Business Spoke application on the ServiceNow Store.
 -   **[Asana Spoke release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-asana.md)**  
 Version history for the Asana Spoke on the ServiceNow Store.
 -   **[Automation Anywhere spoke release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-integrationhub-rn-automation-anywhere.md)**  

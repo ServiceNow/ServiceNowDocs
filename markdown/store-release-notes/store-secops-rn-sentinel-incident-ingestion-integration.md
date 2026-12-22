@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-sentinel-incident-ingestion-integration.html
 release: store
 topic_type: reference
-last_updated: "2026-05-05"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,21 @@ Version history for the Microsoft Azure Sentinel - Incident Ingestion Integratio
 
 ## Version history
 
+-   **Version 11.3.1 - December 2026**
+    -   Changed: The Azure Sentinel integration now allows unlimited Security Incident creation: the daily Security Incident creation limit defaults to no limit instead of 1000, so incidents previously skipped due to the daily limit will no longer be blocked in future pulls. Invalid limit values are treated as the default \(no limit\).
+    -   Fixed:
+        -   Customers whose Sentinel incidents get closed independently \(Microsoft 365 Defender automation, or their own SOAR/automation\) before ServiceNow's initial-status sync runs will no longer see that sync fail with HTTP 400—it now completes cleanly without attempting to regress the incident's status.
+        -   The two "Create Security Incident" Workspace actions for Azure Sentinel-aggregated incidents are now restricted to users with the sn\_si.analyst role plus read access to the record; previously, any authenticated user could invoke them.
+        -   The "Microsoft Azure Sentinel Integration" application menu is now restricted to sn\_si.analyst and sn\_si.ingestion\_profile\_admin roles, matching its modules.
+        -   Sentinel system properties no longer flush the entire system cache when updated.
+        -   The daily Security Incident creation limit no longer counts aggregated incident-to-task records, so the limit is no longer reached prematurely; more Security Incidents may be created per day than before, still within the configured limit.
+        -   Azure Sentinel integration now retries requests that Sentinel throttles with HTTP 429.
+        -   Comment sync no longer skips or double-sends comments added while a sync is in progress.
+        -   Reduced debug-logging overhead when flattening large Sentinel payloads.
+        -   Azure Sentinel integration honors its retry count setting for alert/entity fetch and incident-closure retries.
+        -   Clicking Finish on a Sentinel profile returns the user to the profile list, including when the form was opened directly or the profile is inactive.
+        -   A warning banner appears on the profile form while an ingestion pull is in progress.
+        -   Azure Sentinel profile forms no longer show duplicate Submit and Update header buttons. Use Save to create or update a profile while remaining on the form, and Finish to complete the profile. Delete remains available on existing profiles for authorized users.
 -   **Version 11.2.3 - May 2026**
 
     Fixed: Access issues for Security Analyst on querying tables.

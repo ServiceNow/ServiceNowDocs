@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-individual-life-servicing.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Individual Life Servicing application on the ServiceNow 
 
 ## Version history
 
+-   **Version 3.1.1 - December 2026**
+    -   Changed: Beneficiary allocation now shows "Allocation percentage must be greater than 0" instead of "cannot be less than 0".
+    -   Fixed:
+        -   A negative New premium is now cleared with "New premium must be zero or greater" on the case and coverage line forms, and the case cannot advance to Underwriter review while it holds a negative value.
+        -   Beneficiary allocations that are blank, zero, or negative are rejected on the Add and Update forms, and Mark complete is blocked while any beneficiary in a designation has an allocation of 0 or less.
 -   **Version 3.1.0 - September 2026**
 
     Changed: Updated internal application components to support ongoing platform enhancements

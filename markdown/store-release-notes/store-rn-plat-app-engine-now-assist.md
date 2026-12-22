@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-now-assist.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow Otto for App Engine application on the Servic
 
 ## Version history
 
+-   **Version 30.2.2 - December 2026**
+    -   Changed: Dependency sn\_genai\_platformupgraded from 13.1.0 to 14.0.0.
+    -   Changed: Dependency sn\_ae\_recsumupgraded from 30.2.3 to 30.2.6.
+    -   Changed: Supported platform versions \(engines.snc\) updated from ^28.13.0 \|\| ^29.7.0 \|\| ^30.1.0 to ^29.10.0 \|\| ^30.4.0. Now supports AP10 and BP4
 -   **Version 30.2.1 - October 2026**
 
     Changed: Maintenance release.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-contract-mgmt-pro-prime.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Legal Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,11 @@ Version history for the ServiceNow® Contract Management Pro - Prime application
 
 ## Version history
 
+-   **Version 1.0.25 - December 2026**
+    -   Changed:
+        -   AI skills, AI agents and agentic workflows are turned off by default starting with this release.If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the AI Admin Hub. To turn on AI agents, agentic workflows, or AI specialists, use Agent Studio.
+        -   Contract Management Pro - Prime now uses the latest versions of its dependent applications for the October 2026 release.
+    -   Fixed: Security fixes
 -   **Version 1.0.23 - October 2026**
     -   Changed:
         -   In conversational search, introduced an option to preform in-document search after the contract metadata search results are available.

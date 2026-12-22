@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-public-sector-tech-product-support-case.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,30 @@ Version history for the Technology Product Support Case application on the Servi
 
 ## Version history
 
+-   **Version 4.20.0 - December 2026 \(Brazil\)**
+    -   New:
+        -   Customers can now submit service requests directly from the portal. The portal interface enables users to initiate new requests and track their status without contacting support.
+        -   Admins can configure custom approval workflows for service requests. Approval steps and routing can be tailored to organizational requirements.
+    -   Changed:
+        -   The portal dashboard now displays real-time request status updates. Users see immediate changes as requests progress through workflow stages.
+        -   Notification settings have been updated to allow users to opt in or out of email alerts. Preferences can be managed from the user profile page.
+    -   Fixed:
+        -   Request submission errors have been resolved; users can now complete and submit forms without encountering validation failures.
+        -   Approval workflow routing issues have been corrected; requests now follow the configured approval sequence reliably.
+        -   UI improvements. Layout inconsistencies and display issues in the portal have been addressed.
+-   **Version 4.10.1 - December 2026 \(Zurich\)**
+    -   New:
+        -   Full version history and restore actions for Product Adoption Roadmaps. Users can now publish, view, and revert to previous versions of Product Adoption Roadmap records. Each version is tracked in a dedicated version history, and the UI provides a "Reverted to this" action. Versioning is enforced via granular access controls, and admins can manage permissions independently for each Use Case table.
+        -   Granular Use Case access control roles. Admins can now assign independent read, write, and delete permissions for Base Use Case, Supported Use Case, and Use Case Solution Map tables, decoupling these from broader capability roles. Audit logging and bulk role assignment are supported for streamlined administration.
+        -   PAR Kanban board auto-refresh. The PAR Kanban board now automatically refreshes to reflect the latest version status after changes, ensuring users always see current information.
+        -   Governed lifecycle management for business challenges, needs, expectations, and use cases. Customers can create, qualify, and publish Business Challenges, Business Needs, Business Expectations, and Customer Use Cases anchored to their customer relationships. Qualifying a Business Challenge automatically creates a linked Business Need in Draft state. Customer Use Cases can be mapped to product capabilities and published for broader visibility.
+        -   Role-based access control and query range coverage for Customer Discovery Hub tables. Viewer, writer, and delete roles are provided by default, with full access control and query range enforcement for compliance.
+        -   Extensible validation logic for Customer Discovery Hub. Customers can override specific out-of-box validation methods via a customer-editable script include without modifying platform code.
+    -   Changed:
+        -   PAR Versioning UI and workspace forms updated for improved clarity and workflow. The workspace view now restricts related lists to PAR Version records, and form layouts have been revised for easier navigation and visibility of version history. Confirmation dialogs and audit notes are provided for revert actions.
+        -   Use Case role containment chains and UI surfaces revised to reference new granular roles. All business rules and ACLs now enforce access based solely on the new Use Case role family, with UI hints and tooltips added for administrators.
+        -   SDWAN application files migrated to Telecom Core. All decision tree test files and related data have been moved, and SDWAN flow tests now run within the core app. The plugin name has been updated, and build errors have been resolved. The Fluent SDK framework is now used for the migrated files, with Jest and Mocha test runners integrated for both legacy and new code paths.
+    -   Removed: SDWAN-specific files removed from Telecom Core. Decision multi result and decision question files, as well as test files no longer relevant after the migration, have been deleted.
 -   **Version 4.5.0 - October 2026 \(Brazil\)**
 
     No new features are released.

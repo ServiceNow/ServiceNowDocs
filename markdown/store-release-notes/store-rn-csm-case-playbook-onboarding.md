@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-case-playbook-onboarding.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Customer Service Management Case Playbook for Onboarding
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 8.5.0 - December 2026**
+
+    Fixed: Customer rejection or agent Change Solution now restarts the Resolve stage, so a new solution can be proposed and the customer is notified again. The closed email is sent once instead of twice when "Onboarding Playbook with Self Service" is configured
 
 -   **Version 8.4.0 - September 2026**
     -   CSM &amp; Onboarding Improvements

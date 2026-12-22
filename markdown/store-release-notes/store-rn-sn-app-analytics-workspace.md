@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-sn-app-analytics-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 19
+last_updated: "2026-12-17"
+reading_time_minutes: 20
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,29 @@ Version history for the Platform Analytics Workspace on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 8.4.13 - December 2026**
+    -   Fixed:
+        -   Advanced dashboard state \(filters and other preferences\) is lost due to refresh-on-return behavior.
+        -   Unable to resize widgets on a single dashboard - issue intermittent.
+        -   Share Dashboard search returns no results for names with multi-byte or special characters.
+        -   The recipient field in the scheduled export form is empty when users have a different display value in the sys\_user table.
+        -   The widgets' dynamic reflow/responsiveness handling is not working in the Platform Analytics Dashboard in the Australia instance.
+        -   Navigation for dashboards/ data visualizations not working from overview page quick access section.
+        -   Dashboard layout becomes inconsistent after discarding changes in edit mode, causing widget gaps and overlaps until the page is refreshed.
+        -   In on-premises instances, User Experience Analytics is not available, so the widget "Usage and performance metrics" in overview page renders with "Unable to display content" message.
+        -   Dashboard export remains stuck at "Export Request Queued"
+        -   Ctrl+Middle \(mouse button\) click does not open Dashboard in new page in Platform analytics&gt; Library&gt;Dashboard
+-   **Version 9.1.4 - December 2026**
+    -   Fixed:
+        -   Unable to resize widgets on a single dashboard.
+        -   Data Visualisation guided tours errors, and next step was not found.
+        -   Recipient field in scheduled export form is empty when users have different display value in the sys\_user table.
+        -   Share Dashboard search returns no results for names with multi-byte or special characters.
+        -   Navigation for dashboards/data visualizations is not working from overview page quick access section.
+        -   The widgets' dynamic reflow/responsiveness handling is not working in the Platform Analytics Dashboard.
+        -   In an on-prem instance, when Usage Insights is not available, the widget "Usage and performance metrics" in overview page, renders with "Unable to display content" message.
+        -   Dashboard export remains stuck at "Export Request Queued".
+        -   Ctrl+Middle \(mouse button\) click does not open Dashboard in new page in Platform analytics&gt; Library&gt;Dashboard.
 -   **Version 9.1.2 - November 2026**
     -   Fixed:
         -   Additional filter condition in 'Group by' filter broken in bar chart visuals

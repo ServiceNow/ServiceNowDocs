@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-operations-core.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 16
+last_updated: "2026-12-17"
+reading_time_minutes: 18
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,29 @@ Version history for the Financial Services Operations Financial Services Operati
 
 ## Version history
 
+-   **Version 13.5.0 - December 2026**
+    -   New:
+        -   Added four new Mastercard clearing fields to the financial transaction record: processing code, digital wallet identifier, chip card data, and cardholder present data.
+        -   Added a new program registration ID value, "P72 - Specialty Merchant", to the financial transaction record for Mastercard specialty merchant transactions.
+    -   Changed: Updated the label for the "Cardholder present data" value 9 from "Unknown; data unavailable" to "Unknown - data unavailable", to match the latest Mastercard data field guidance.
+    -   Fixed:
+        -   Existing Mastercard transactions now have their authorization details copied onto the financial transaction record, so older records show the same details as new ones.
+        -   The digital wallet identifier field is now longer \(100 characters\), so longer identifiers are no longer cut off.
+        -   Cancelling a case now opens a "Cancel case" dialog that collects the work notes. Before, the Work notes field could stay mandatory after the cancel prompt was dismissed, which blocked Update and Assign to me until the page was refreshed.
+        -   The Task type column on service definitions is restored. It was missing after the app conversion.
+        -   Fourteen status and margin choice options that had been dropped on the credit card, business credit card, business checking account, and business savings account lists are restored. The State choices in the related flow input are restored too.
+        -   The link that gives the FNOL representative role the contributor role's access is restored.
+        -   The role links that give the agent role the Business Location viewer and Service Organization viewer roles are restored, but only on instances that have those plugins. Before, instances without those plugins hit an "Attempted to add black listed role" error that could block flows, such as claims case creation.
+        -   On new installs, the Policy Coverage rule now hides the characteristic and coverage value fields as intended. Before, a stray "&amp;" in its description meant its actions weren't installed.
+        -   Upgrades no longer risk duplicate fields on forms, because form layouts now keep their original identifiers.
+-   **Version 12.8.0 - December 2026 \(Australia\)**
+    -   New:
+        -   Added four new Mastercard clearing fields to the financial transaction record: processing code, digital wallet identifier, chip card data, and cardholder present data.
+        -   Added a new program registration ID value, "P72 - Specialty Merchant", to the financial transaction record for Mastercard specialty merchant transactions.
+    -   Changed:
+        -   Updated the label for the "Cardholder present data" value 9 from "Unknown; data unavailable" to "Unknown - data unavailable", to match the latest Mastercard data field guidance.
+        -   Raised the maximum length of the digital wallet identifier field to 100 characters, so longer identifiers are no longer cut off.
+    -   Fixed: Existing Mastercard transactions now have their authorization details moved onto the financial transaction record, so older records show the same details as new ones.
 -   **Version 13.3.1 - November 2026**
     -   New: A new FSO 24/7 schedule is available for SLAs. Now SLA timers can count every hour of every day instead of only business hours.
     -   Changed: The Visa issuer region field now ships in the core banking app instead of the Visa content pack, so it's available without that pack installed.

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-psm-procurement-common-architecture.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 18
+last_updated: "2026-12-17"
+reading_time_minutes: 19
 breadcrumb: [ServiceNow Store - Sourcing and Procurement Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,14 @@ Version history for the Source-to-Pay Common Architecture application on the Ser
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 25.2.0 - December 2026 \(Australia\)**
+
+    New: Added a system property to control mandatory invoice checks in the enhanced invoice flow.
+
+-   **Version 23.2.0 - December 2026 \(Zurich\)**
+
+    New: Introduced a field to capture extracted invoice source data in JSON format.
 
 -   **Version 25.0.3 - October 2026 \(Australia\)**
 

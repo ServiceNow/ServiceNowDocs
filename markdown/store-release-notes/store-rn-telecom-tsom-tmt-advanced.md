@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-tsom-tmt-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® TSOM for Telecommunications, Media and Tech
 
 ## Version history
 
+-   **Version 3.1.2 - December 2026**
+    -   New: The TSOM Connector Builder AI agent and its trigger are included.
+    -   Fixes, improvements and notes- Resolved unresolved application placeholders that could affect installation.
+    -   All AI agents and AI skills available in TSOM are turned off by default. A customer can enable each skill through Now Assist Admin, and it then runs from its UI entry point.
 -   **Version 3.0.5 - October 2026**
 
     There are no specific features on agentic AI part added to TSOM as part of this release

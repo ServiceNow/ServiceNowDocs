@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-cmdb-rn-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 16
+last_updated: "2026-12-17"
+reading_time_minutes: 17
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the CMDB Workspace application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 9.8.0 - December 2026**
+    -   New: Exposure snapshot dashboard: The Exposure snapshot dashboard provides security exposure insights in CMDB Workspace, built only from data already in your CMDB. This dashboard shows devices with no known or detected managed-endpoint agents, and software running with multiple versions across your estate. It also identifies installed software that matches CVEs with known active exploits. The dashboard supports locked, review-requested, and unlocked states, with detailed results available after environment review consent and unlock. Admins can request an environment review to unlock detailed Exposure Snapshot results and generate a Security Exposure Report PDF.
+    -   Fixed:
+        -   The Health Dashboard Sub Metrics page no longer logs "GlideRecord.setTableName - empty table name" warnings during normal page load.
+        -   Opening a CI from CMDB Health in the workspace now navigates correctly to the Workspace UI form instead of the classic UI form.
+        -   CMDB Data Foundation and CSDM Data Foundation pages now display data as expected and no longer show "Page not found" errors.
+        -   CMDB Workspace Intelligent Search no longer surfaces ACL banners when performing NLQ synonym lookup queries.
 -   **Version 9.7.1 - November 2026**
     -   New:
         -   Explore and Search: Improved way of exploring CMDB, users can now browse CMDB based on relevant context \(for example, Cloud, Networking, End user devices\) without worrying about actual underlying schema.
@@ -25,7 +32,7 @@ Version history for the CMDB Workspace application on the ServiceNow Store.
         -   For users with access to Otto, Search uses the agentic CMDB search solution. For users with no access to Otto, Search continues to work on the legacy NLQ solution.
     -   Changed:
         -   Intelligent Search has been removed from the home page in lieu of ‘Explore and Search’ mentioned above.
-        -   Important: With this release, users will be prompted to go back to the CMDB Workspace \(instead of Service Graph Workspace\). For users already using CMDB Workspace, this is not relevant. For users who have switched to Service Graph Workspace, they are encouraged to switch back to CMDB Workspace. With a new framework on the horizon, we want to minimize the user churn and not have users having to familiarize with yet another new UX for a short span of time, hence the push to continue using the CMDB Workspace for now.
+        -   Important: With this release, users will be prompted to go back to the CMDB Workspace \(instead of Service Graph Workspace\). For users already using CMDB Workspace, this is not relevant. For users who have switched to Service Graph Workspace, they are encouraged to switch back to CMDB Workspace. With a new framework on the horizon, we want to minimize the user churn and not have users having to familiarize with yet another new UX for a short span of time, hence the push to continue using the CMDB Workspace for now. Data Owner View and Insights view have been removed due to the update.
     -   Fixed: Fixes related to Certification/Attestation task reassignment; Security fix; Performance fix for slow query
 -   **Version 9.7.0 - October 2026**
     -   Fixed

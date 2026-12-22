@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-prime.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 24
+last_updated: "2026-12-17"
+reading_time_minutes: 28
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,57 @@ Version history for the ServiceNow® ITSM - Prime application on the ServiceNow 
 
 ## Version history
 
+-   **Version 2.4.7 - December 2026**
+    -   Changed:
+        -   AI agents, agentic workflows, and Now Assist skills ship inactive on new installs.
+        -   Problem summarization has default prompt configurations for Gemma 4, Claude Sonnet 4.6, and Gemini 3.5 Flash.
+        -   Chat summarization works in any session language, and the "Write with AI" header in chat reply recommendation is translated.
+        -   Wrap-up and resolve incident asks the user which knowledge base to use before it creates a knowledge article.
+        -   The Change request plans AI agent uses updated instructions, and the Change Readiness Manager agent configuration can be edited.
+        -   The Create incident AI agent uses an updated relevance threshold for similar knowledge articles.
+        -   AI agent collection skills appear under Platform &gt; Other in AI Skills.
+        -   Investigate and resolve ITSM incidents messages are localized. The agent also detects placeholder or too-short descriptions in any language.
+    -   Fixed:
+        -   Problem summarization
+            -   The root cause analysis summary no longer repeats the related incident count, and the Closed state prompt includes the originating task.
+        -   Requested item summarization includes work notes and comments.
+        -   The Generate Release Notes skill keeps its active status after an upgrade.
+        -   Activity response generation and resolve modals
+            -   The Activity response generation modal closes when you go to another record.
+            -   The incident form makes fewer Now Assist server calls when it loads, and the UI16 resolve modal is skipped when resolution fields are already filled.
+        -   Insights dashboards
+            -   Cluster summaries are relevant, the clustering job runs, and the All chat topics visualization shows data.
+            -   The Assign incident to cluster business rule no longer logs errors when the grouping skill is inactive.
+            -   The Chats with feedback indicator collects data, because its daily ITSM Conversational Analytics job ships active.
+        -   The Suggested steps skill stays visible after an upgrade and is labeled as deprecated.
+        -   Change risk explanation ships with the correct truncation strategy.
+        -   Triage and categorize ITSM incidents
+            -   Service desk agents without the itil role can run the workflow, and application upgrades no longer remove it from the Now Assist panel.
+            -   The Link major incident and link problem AI agent runs after Classify service and CI, and a prompt with two incident numbers no longer triages only the first one.
+            -   A duplicated workflow keeps the instructions from the base List of steps.
+        -   Wrap-up and resolve incident
+            -   An invalid duplicate incident number no longer ends the workflow and discards the resolution notes and code that were already approved.
+            -   Draft knowledge articles are no longer offered as similar articles, and attaching an article increases its use count.
+        -   Investigate and resolve ITSM incidents
+            -   The workflow starts in the workspace on upgraded instances, and the agent logs an error if it can't write the plan to the work notes.
+        -   Generate post incident reviews
+            -   The report no longer shows HTML tags, and its section headings and "No information available." text are translated.
+        -   Incident assist no longer mixes languages in a response.
+        -   Create incident AI agent in Virtual Agent
+            -   The agent returns articles from all knowledge bases and shows the correct error message when it can't create an incident.
+        -   Change
+            -   Assess quality of a Change Request fetches the change policy, starts the assessment, and no longer shows backend field names.
+            -   Generate change request plans starts when it is triggered manually.
+            -   Change Admin AI agents install only when Change Admin \(sn\_itsm\_chg\_admin\) is installed, with their role records.
+            -   ServiceNow Otto for Setup saves the days of the week on a CAB definition correctly.
+        -   Translation fixes added
+-   **Version 2.4.4 - November 2026**
+    -   Changed:
+        -   Now Assist Admins find the Problem Summarization skill off by default.
+        -   Now Assist Admins get new default prompt configurations for Claude Sonnet 4.6, Gemini 3.5 Flash, and Gemma 4 on deflection ticket responses, deflection query rephrasing, record status summaries, service disruption summaries, the ITSM interaction dashboard, and the incident assist task context, with the previous configurations kept at a lower priority.
+    -   Fixed:
+        -   Requested item summaries presented a zero price or recurring cost as real pricing for catalog items with no pricing configured, and worded unpriced items differently each time a summary was regenerated.
+        -   On a new install, topic clustering setup tried to activate its skills before they were active, so the clustering job was not created and an error was logged.
 -   **Version 2.4.3 - November 2026**
     -   Changed:
         -   Gemini 3.5 Flash and Claude Sonnet 4.6 model updates

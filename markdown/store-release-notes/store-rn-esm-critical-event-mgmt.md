@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-critical-event-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Health and Safety version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Critical Event Management application on the ServiceNow 
 
 ## Version history
 
+-   **Version 1.2.7 - December 2026**
+    -   Fixed:
+        -   Opening an emergency on the Critical Event Management portal before selecting an impacted person no longer causes an error. The User Profile panel now appears once you select a person.
+        -   On the Impacted people tab of an active critical event, the Accounted, Need help, and Unknown scores now update as soon as you mark a person, with no need to reload the form.
 -   **Version 1.2.6 - November 2026**
     -   Fixed:
         -   The Total Impacted list and loading bar no longer stop responding during impact calculations.

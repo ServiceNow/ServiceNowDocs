@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-log-export-service.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,16 @@ Version history for the Log Export Service on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 3.6.2 - December 2026**
+    -   New:
+        -   You can now replay historical log data to a Kafka destination. Select a log table, date range, target topic, batch size, and throttling for each run. Backfill run settings lock once a run begins, and live run status appears during processing.
+        -   Additional log source tables are now supported for export. Log Export Service can now export flow execution logs, user login history, and audit records for deletions and relationship changes.
+    -   Fixed:
+        -   Log sources created with a scope filter now export logs using specified configured settings, and not the default Syslog settings.
+        -   The Topic field now appears immediately when creating a Syslog or audit log source, without requiring the record to be saved and reopened.
+        -   Broken links in the Kafka and MID Server consumer guided setup screens have been resolved.
+        -   The Hermes Messaging Service setup step now displays the correct status and contains a working link.
+        -   The backfill run table now displays report visibility correctly for all users.
 -   **Version 3.6.0 - September 2026**
     -   New:
         -   Historical log backfill: You can now replay historical log data to your Kafka destination, in addition to live logs. A new setup screen lets you select the log table, date range, target topic, batch size, and throttling. Backfill settings are locked once a run begins to prevent accidental changes mid-run, and a live run status is displayed while the backfill is in progress.

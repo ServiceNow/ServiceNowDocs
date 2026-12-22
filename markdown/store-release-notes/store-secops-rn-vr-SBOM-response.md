@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-SBOM-response.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,20 @@ Version history for the Vulnerability Response Data Model for SBOM application o
 
 ## Version history
 
+-   **Version 6.8.0 - December 2026 \(USEM\)**
+    -   New: A one-time scheduled job, Recalculate stale and abandoned for existing SBOM components, recalculates the stale and abandoned indicators of existing components after you upgrade. After this initial run the job is then set to run on-demand.
+    -   Fixed:
+        -   The stale and abandoned indicators are now calculated for components that are added to an existing package group.
+        -   If an SBOM archival rule archives a BOM version, its application vulnerable items \(AVITs\) are closed, just like deleting a BOM entity, even if other BOMs still use its components.
+        -   Applying a filter to the BOM Entities list in the SBOM Workspace no longer removes personalized columns.
+        -   The Depends On tab of a BOM entity shows only active components.
+        -   The Components page and its cards in the SBOM Workspace include all components, not only components with the Library classifier. The All Components card drill-down matches its count, and the Vulnerable Components drill-down works as expected.
+        -   The Create remediation task action works on the AVIT lists of SBOM libraries in the SBOM Workspace.
+        -   Users with the App Sec Manager role can see the Active AVITs widget.
+        -   The SBOM cleanup dialogs have corrected layouts, labels, and warnings.
+        -   Text on the SBOM License page is translated correctly.
+        -   The Overview tab of the SBOM Workspace is readable if the instance uses the dark theme.
+        -   You might see improved performance for the OSV integration on instances with many SBOM components.
 -   **Version 6.7.3 - October 2026 \(USEM\)**
     -   Fixed:
         -   An issue preventing Licenses and Contacts from being marked as eligible for archival.

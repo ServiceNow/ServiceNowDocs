@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-now-assist-readiness-eval.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Now Assist Readiness Evaluation application on the Servi
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.5.3 - December 2026**
+
+    Fixed: PRB2086268 - AI Readiness Evaluation \(sn\_assess\) job "ServiceNow Otto for ITSM Assessment" fails for scopes that use roles not part of "admin" role
 
 -   **Version 1.5.2 - September 2026**
 

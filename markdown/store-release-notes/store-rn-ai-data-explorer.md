@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-ai-data-explorer.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -16,6 +16,16 @@ Version history for the ServiceNow® AI Data Explorer application on the Service
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 5.3.9 - December 2026**
+    -   New:
+        -   Agentic mode: AI Data Explorer can now work agentically — instead of a single query-response pass, it can break down complex analytical questions into multiple steps, pull in additional context as needed, and iterate on its own results before returning an answer. This means better handling of multi-part or ambiguous questions where a one-shot query wouldn't get you the full picture.
+        -   Added support for formula indicators in AI Data Explorer.
+    -   Changed:
+        -   Text editor usability improvements.
+        -   Skill configuration pages now show skill description, benefits, and dependencies.
+    -   Fixed:
+        -   Fixed an issue preventing editing of AI Data Explorer skills in child domains.
+        -   Fixed an issue where pressing Enter with no text change while editing a query would still send the query and return an error.
 -   **Version 5.2.14 - November 2026**
     -   Fixed:
         -   Edit Sources modal improvements:

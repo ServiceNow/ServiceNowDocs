@@ -16,14 +16,24 @@ Version history for Configuration Management Database \(CMDB\) releases on the S
 
 Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website to view all the available apps and for information about submitting requests to the store.
 
+-   **[AI Service Graph Connector for Anthropic release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-sgc-anthropic.md)**  
+Version history for the ServiceNow® AI Service Graph Connector for Anthropic application on the ServiceNow Store.
 -   **[AI Service Graph Connector for Databricks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-ai-sgc-databricks.md)**  
 Version history for the ServiceNow® AI Service Graph Connector for Databricks application on the ServiceNow Store.
 -   **[AI Service Graph Connector for HuggingFace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-sgc-huggingface.md)**  
 Version history for the ServiceNow® AI Service Graph Connector for HuggingFace application on the ServiceNow Store.
 -   **[AI Service Graph Connector for LangGraph release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-service-graph-connector-langgraph.md)**  
 Version history for the ServiceNow® AI Service Graph Connector for LangGraph application on the ServiceNow Store.
+-   **[AI Service Graph Connector for Moveworks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-sgc-moveworks.md)**  
+Version history for the ServiceNow® AI Service Graph Connector for Moveworks application on the ServiceNow Store.
 -   **[AI Service Graph Connectors for n8n release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-service-graph-connector-for-n8n.md)**  
 Version history for the ServiceNow® AI Service Graph Connector for n8n application on the ServiceNow Store.
+-   **[AI Service Graph Connector for OpenAI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-sgc-openai.md)**  
+Version history for the ServiceNow® AI Service Graph Connector for OpenAI application on the ServiceNow Store.
+-   **[AI Service Graph Connector for Wiz release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ai-sgc-wiz.md)**  
+Version history for the ServiceNow® AI Service Graph Connector for Wiz application on the ServiceNow Store.
+-   **[AINPX Live Agent Component Library release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-platcap-rn-ainpx-live-agent-component-library.md)**  
+Version history for the ServiceNow® AINPX Live Agent Component Library application on the ServiceNow Store.
 -   **[API Service Graph Connector for Apigee X release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-cmdb-api-sgc-agipgee-x.md)**  
 Version history for the API Service Graph Connector for Apigee X application on the ServiceNow Store.
 -   **[API Service Graph Connector for Apigee Edge release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-cmdb-rn-api-sgc-apigee-edge.md)**  

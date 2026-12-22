@@ -46,6 +46,8 @@ Version history for the Digital Integration Management application on the Servic
 Version history for the ServiceNow® Enterprise Architecture - Advanced application on the ServiceNow Store.
 -   **[Enterprise Architecture - Prime release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-spm-rn-enterprise-arch-prime.md)**  
 Version history for the ServiceNow® Enterprise Architecture - Prime application on the ServiceNow Store.
+-   **[Enterprise Change Governance release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-spm-enterprise-change-governance.md)**  
+Version history for the ServiceNow® Enterprise Change Governance application on the ServiceNow Store.
 -   **[Export to PowerPoint release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-itbm-rn-export-to-powerpoint.md)**  
 Version history for the Export to PowerPoint application on the ServiceNow Store.
 -   **[Export to PowerPoint for Enterprise Architecture release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-itbm-rn-export-to-powerpoint-apm.md)**  

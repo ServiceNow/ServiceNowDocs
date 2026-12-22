@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-service-reliability-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the ITSM Service Reliability Management application on the S
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 7.4.2 - December 2026**
+
+    Fixed issues: Alert processing no longer causes memory exhaustion on heavily connected CIs: Updating many alerts at once on a CI with a very large number of relationships could exhaust instance memory and block processing. Service metrics are now marked stale efficiently, so performance stays stable regardless of how many relationships a CI has.
 
 -   **Version 7.3.1 - October 2026**
     -   Changed: Improved alert visibility by including alerts from related configuration items in the alert count for technology management services.

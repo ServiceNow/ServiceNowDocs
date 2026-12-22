@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-network-inventory-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Network Inventory Advanced application on the ServiceNow
 
 ## Version history
 
+-   **Version 7.1.1 - December 2026**
+    -   Fixed the "SLA's at risk" and "Racks at capacity threshold" widgets, and removed references to the deleted GPON change model.
+    -   network\_viewer can now read the DCIM efficiency widget.
+    -   Collect Operational Data can be submitted again. SOW widgets and RRR strings are now localized.
 -   **Version 7.0.3 - September 2026**
 
     Fixed CI reference serialization crash in "Collect Operational Data" producer \(Next Experience workspace\)

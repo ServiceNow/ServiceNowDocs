@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-nowintel-task-intelligence-admin-console.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Platform Analytics version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Task Intelligence Admin Console application on the Servi
 
 ## Version history
 
+-   **Version 5.6.0 - December 2026**
+    -   Fixed:
+        -   Addressed JS Sandbox security directive making scripts compliant with the new KittyScript rules
+        -   Fixed duplicate scheduled retrain jobs created on a manual retrain
+        -   Fixed duplicate scheduled jobs overwriting the production model's UI config
+        -   Fixed WCAG contrast issues in link colors and the Coral dark theme
+        -   Fixed incorrect header color and Coral brand/theme detection on standalone pages
 -   **Version 5.5.1 - September 2026**
     -   Fixed:
         -   Addressed JS Sandbox security directive making scripts compliant with the new KittyScript rules

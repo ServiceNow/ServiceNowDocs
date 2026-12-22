@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-advanced-core.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the GRC: Advanced Core application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 23.4.1 - December 2026 \(Brazil\)**
+    -   New: Evidence creation process in 2 steps is supported. Evidence task can be created in 2 steps by bypassing collection details.
+    -   Fixed:
+        -   Source field is not populated in the native UI
+        -   Security bypass in Request revision, Request and Send information flows
 -   **Version 23.0.3 - September 2026 \(Brazil\)**
     -   New: Evidence creation process in 2 steps is supported. Evidence task can be created in 2 steps by bypassing collection details.
     -   Fixed:

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-performance-analyzer-page.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Performance Analyzer Page application on the ServiceNow 
 
 ## Version history
 
+-   **Version 3.2.3 - December 2026**
+    -   Major performance improvement in loading PA pages. Long page load time has been fixed now.
+        -   Initial page load time reduced to 1-2 mins from 20-30 mins.
+        -   Drill down of waterfall view has improved
 -   **Version 3.2.1 - August 2026**
 
     Fixed: Home page loading has been improved to handle large numbers of records more efficiently. Users now experience progressive loading, reducing delays and improving responsiveness when accessing the home page with extensive data.

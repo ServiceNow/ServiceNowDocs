@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-hr.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,12 +18,32 @@ Version history for the Integration Hub Workday HR Spoke on the ServiceNow Store
 
 ## Version history
 
+-   **Version 3.3.0 - December 2026**
+    -   New: Added 2 new actions for personal auth
+        -   Look up Leave of Absence Details Stream
+        -   Look up Time Off Details Stream
+    -   Fixed:
+        -   Mid Server Directive \(ECC Queue\)
+        -   Sanity check and fix between Step inputs and Action inputs data mapping
+        -   Contingent worker W-4 records are dropped while the action reports success for Manage Employee Skills and Get Total Benefit Enrollments by Employee ID actions
+        -   Compensation grade ID and description outputs mapping for Look up Compensation Grades Stream action
+        -   Output fields data mapping for Look up Workers Stream and Look up Work Schedule Calendars Stream actions
+        -   Provided more precise error message for Metadata actions
+        -   Error handling for unknown employee scenario forLook up Total Rewards using Report action
+        -   Error message for no report entry scenario for Look up Worker Time Off and Leave of Absence Request actions
+        -   SOAP error handler for Look up Direct Deposit Information Details action when the response body is empty
+        -   Page size validation logic for Look up Payslips Stream and Look up Time Off Details Stream actions
+        -   Error check and handling for Close Position action
+        -   Error message and handling for Create Job Requisition action
+        -   Date formatting for Create Position action's Actual End Date field
+        -   More precise error message and handling for 403/404 statuses for RaaS/REST actions
+        -   Deactivated AI Agents by default
+        -   Ran and fixed anything that is incompatible with the new Crypto/KMF plugin validation
+        -   Error message and handling for Look up Payslip action when no payslip is found scenario
 -   **Version 3.1.1 - October 2026**
-
-    Added 2 actions:
-
-    -   Look up Payslips Stream
-    -   Look up Authenticated User and Reportees Information. This action handles the personal auth scenario where the authenticated user can view his/herself and optional his/her direct report employee profile
+    -   Added 2 actions:
+        -   Look up Payslips Stream
+        -   Look up Authenticated User and Reportees Information. This action handles the personal auth scenario where the authenticated user can view his/herself and optional his/her direct report employee profile
 -   **Version 3.0.2 - August 2026**
 
     Enhanced security for OOTB sample webhook

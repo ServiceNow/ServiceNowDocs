@@ -103,5 +103,5 @@ Version history for the ISA Equipment Model application on the ServiceNow Store.
     Changed: Updated application menu name from "Equipment Models" to "Equipment Model Entities"
 
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

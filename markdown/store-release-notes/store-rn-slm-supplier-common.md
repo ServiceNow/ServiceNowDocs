@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-slm-supplier-common.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Supplier Lifecycle Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,17 @@ Version history for the Supplier Common Architecture on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 12.3.1 - December 2026 \(Australia+\)**
+    -   Changed:
+        -   Improved supplier legal entity mapping by introducing remit-to address as standard location reference.
+        -   Supplier locations is added as related list in default view.
+        -   Supplier location page is enhanced to include Remit-to as another location category.
+-   **Version 9.3.0 - December 2026**
+    -   Changed:
+        -   Improved supplier legal entity mapping by introducing remit-to address as standard location reference.
+        -   Supplier locations is added as related list in default view.
+        -   Supplier location page is enhanced to include Remit-to as another location category.
+        -   Introduced supplier third-party/related-parties information as separate table.
 -   **Version 12.0.0 - September 2026 \(Australia\)**
     -   Changed:
         -   Migration of code to Fluent

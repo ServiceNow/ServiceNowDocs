@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-mobile-publishing.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Mobile release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,11 @@ Version history for the Mobile Publishing on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 24.2.0 - December 2026**
+    -   New: Admins can now define trusted external domains and URLs that open directly within the mobile app.The build request form includes a new section to add, edit, and delete allow-listed domains and URLs, with validation and confirmation workflows. Allow-listed links open in-app without confirmation prompts.
+    -   Fixed:
+        -   The AASA download button now downloads the correct app request, not the most recent iOS app or cancelled builds.
+        -   The Mobile Publishing submission form loader no longer gets stuck and now displays correctly.
 -   **Version 24.1.0 - August 2026**
     -   New:
         -   Android Developer Verification snippet field added to the build request form for Android apps

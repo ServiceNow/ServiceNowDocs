@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 10
+last_updated: "2026-12-17"
+reading_time_minutes: 12
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,27 @@ Version history for the ServiceNow® ITOM - Advanced application on the ServiceN
 
 ## Version history
 
+-   **Version 1.1.8 - December 2026**
+    -   Changed:
+        -   Cryptographic Asset Compliance
+            -   Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade.
+        -   AI Agents for Service Level Objective
+            -   Renamed the Reliability tasks page in the Service Operations Workspace navigation to Reliability activity.Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade.
+        -   AI Agents for AIOps
+            -   Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade.Added functionality for the AIOps AI specialist to pull context from the observability tool that raised an alert, such as Datadog, Dynatrace, or AWS CloudWatch, for improved findings and next steps.
+        -   AI Agents for Discovery
+            -   Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade.
+        -   Learning Enhanced Automation Platform \(LEAP\)
+            -   Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. AI assets are activated when LEAP is activated.
+    -   Fixed:
+        -   AI Agents for Observability
+            -   Cross-service data no longer appears in Datadog agent results.
+            -   The Dynatrace MCP tools for Kubernetes events and vulnerabilities are more reliable.
+        -   AI Agents for Synthetic Monitoring
+            -   Coverage reports now include endpoints that were previously left out, and you're notified if any can't be covered. Incident summaries are returned in full when an incident can't be resolved, instead of an error. Users with no assigned roles no longer appear to have access to creating monitors from an incident.
+        -   AI Agents for Health Log Analytics
+            -   Fixed an issue where the AI parser could fail while processing streamed logs in certain attached log formats.
+            -   Fixed an issue where the AI parser processed log data slowly for certain log formats.
 -   **Version 1.1.7 - October 2026**
     -   New
         -   AI Agents for Observability: Added source-vendor tenant validation to the SRE investigate AI agent before processing alerts. Work notes are updated when a tenant mismatch prevents investigation.

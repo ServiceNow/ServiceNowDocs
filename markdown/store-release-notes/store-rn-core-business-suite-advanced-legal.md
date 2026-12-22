@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-core-business-suite-advanced-legal.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Core Business version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the ServiceNow® Core Business Suite Advanced for Legal appl
 
 ## Version history
 
+-   **Version 3.4.1 - December 2026**
+    -   New: Legal Advanced app fully converted to Fluent TypeScript syntax.
+    -   Removed: Documentation files related to the conversion process are no longer available.
 -   **Version 3.3.2 - August 2026**
 
     Updated to support the latest version of the dependent apps

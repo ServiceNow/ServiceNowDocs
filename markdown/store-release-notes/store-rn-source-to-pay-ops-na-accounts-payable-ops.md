@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-source-to-pay-ops-na-accounts-payable-ops.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Accounts Payable Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,14 @@ Version history for the ServiceNow Otto for Accounts Payable Operations \(APO\) 
 
 ## Version history
 
+-   **Version 9.1.3 - December 2026**
+    -   Duplicate invoice detection using AI
+    -   Improved Invoice PO line mapping using AI
+    -   Introduced AP AI Invoicing specialist foundations
+-   **Version 8.2.2 - December 2026 \(Zurich\)**
+    -   Duplicate invoice detection using AI
+    -   Improved Invoice PO line mapping using AI
+    -   Introduced AP AI Invoicing specialist foundations
 -   **Version 9.0.0 - September 2026**
     -   1. Case-to-Knowledge Article Generation
         -   Generate a knowledge article from a single resolved/closed case, with Otto AI drafting content for your review before publishing.

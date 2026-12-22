@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-retail-hq-ops.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Retail version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the Retail HQ Operations application on the ServiceNow Store
 
 ## Version history
 
+-   **Version 6.1.2 - December 2026 \(Brazil\)**
+    -   Fixed an issue where an already-added store remained selectable \(and showed an incorrect message when re-added\).
+    -   Fixed the Share button and the default "task plan template" getting-started panel incorrectly appearing on the store plan.
+    -   Fixed UI action and tab issues on the store plan.
+-   **Version 5.5.2 - December 2026 \(Australia\)**
+    -   Changed:
+        -   The Share action from Task Plan Templates is now hidden on store plans, on both the form and the store plan lists.
+        -   The OOB "Apply template" action is now hidden on the store plan view, so it can't be clicked repeatedly on a published store plan.
+        -   When an affected store or organization has already been added to a template item, the message now reads "Some of the selected organizations have already been added." It previously said "Some stores could not be added. Please try again later.
 -   **Version 6.1.0 - October 2026 \(Brazil\)**
 
     Removed: The existing Track Plan tab has been removed.

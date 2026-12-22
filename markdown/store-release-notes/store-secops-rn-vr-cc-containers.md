@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-cc-containers.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 20
+last_updated: "2026-12-17"
+reading_time_minutes: 22
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,18 @@ Version history for the Vulnerability Response and Configuration Compliance for 
 
 ## Version history
 
+-   **Version 30.11.1 - December 2026 \(USEM\)**
+    -   New: The Remediation Target Date is now recalculated when an Assignment Group is first assigned or changed. You can activate or deactivate this feature on the Remediation Target Rule form.
+    -   Fixed
+        -   Anissue where the Remediation Commitment Date was not updated on some container vulnerable items when the remediation task transitioned to the Awaiting Implementation state.
+        -   An issue where Wiz container image labels were appended to records from every run instead of replacing or updating them as required. This left outdated tags and malformed values on container vulnerable items created by Wiz.
+        -   An issue where Prisma container host information was simply added to existing values instead of updating it on each run.
+        -   An issue where container vulnerable items \(CVITs\) repeatedly transitioned between the Open and Closed because of an outdated value for “Last-found” value.
+        -   An issue where all ECS services in a cluster were linked to a Docker image, instead of only the matching service. Only matching services are linked to their corresponding Docker images so that CVITs are created specifically as expected by the image repository, vulnerability, and image data.
+-   **Version 2.21.5 - December 2026**
+    -   Fixed:
+        -   An issue where container vulnerable items repeatedly switched between Open and Closed because of an outdated last-found value.
+        -   An issue where all ECS services in a cluster were linked to a Docker image, instead of only the matching service.
 -   **Version 30.10.0 - November 2026 \(USEM\)**
     -   New: Added a Fix Intel section to the Details card on the container vulnerable item and container vulnerability overview tabs, so remediation guidance appears alongside the other finding details.
     -   Changed:

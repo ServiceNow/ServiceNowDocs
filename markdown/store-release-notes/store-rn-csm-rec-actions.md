@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-rec-actions.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the Recommended Actions application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 45.0.3 - December 2026**
+    -   Fixed:
+        -   The behavior of the 'Add link in worknote' action has changed. Opening the modal no longer completes the guidance.
+        -   The access issues for Recommended Actions in HR Service Delivery have been resolved when asynchronous processing is enabled. The cross-scope access now functions correctly for HRSD tables, and event handling logic has been updated to ensure reliable record lookup and processing.
+        -   The 'Open record' action in Recommended Actions now opens the correct case form for child case sub-types. The system accurately resolves the target table and handles upgrade scenarios to ensure the correct form is displayed.
+        -   A loading indicator now displays while search results are being retrieved, providing immediate feedback to users and improving the search experience.
+        -   The Search tab in the Recommended Actions contextual side panel now displays the result count when Top N is enabled.
 -   **Version 45.0.1 - November 2026**
     -   Fixed:
         -   Improved support for multiple contexts in Customer Relationship Management \(CRM\) use cases by fixing issues with the fallback logic for context selection.

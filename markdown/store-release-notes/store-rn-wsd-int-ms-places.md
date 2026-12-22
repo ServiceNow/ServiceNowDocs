@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-int-ms-places.html
 release: store
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Workplace Service Delivery integration with Microsoft Pl
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.2.16 - December 2026**
+
+    This release contains no code updates. The version number was updated to maintain compatibility with related Workplace Service Delivery applications.
 
 -   **Version 1.2.8 - March 2026**
 

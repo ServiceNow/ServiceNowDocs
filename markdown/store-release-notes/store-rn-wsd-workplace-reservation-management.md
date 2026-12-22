@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-reservation-management.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 63
+last_updated: "2026-12-17"
+reading_time_minutes: 66
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,57 @@ Version history for the Workplace Service Delivery Workplace Reservation Managem
 
 ## Version history
 
+-   **Version 3.8.0 - December 2026**
+    -   Changed:
+        -   The Waitlist tab in My Reservations now opens with View set to Queued instead of All
+        -   Waitlist emails are shipped active by default.
+    -   Fixed:
+        -   A reservation could be updated through the update API when no reservable\_module was sent in the request.
+        -   A reservation could be checked in through the update API when the reservation was still awaiting approval.
+        -   A recurring series showed "All resolved" while an occurrence was still Conflicted.
+        -   Automatic conflict resolution picked a larger room instead of the room with the closest capacity.
+        -   Only the first date was set a private in a recurring reservation.
+        -   The additional-details fields were empty on every date except the first within a recurring reservation.
+        -   Corrected issues while reservations were created around Day Light Saving changes.
+        -   A recurring reservation on a shift module booked from the portal created only the first date.
+        -   Recurring parent reservations with no active child reservations were not cleaned up.
+        -   An occurrence stayed in "Synchronization Not Required" after it was moved to a location with sync.
+        -   The Cancel Reservation button was shown for reservations that came from Google Calendar.
+        -   Invitees were removed from recurring reservations.
+        -   Canceling a series for someone said the room was not reserved.
+        -   Invitees now get an email when a multi-location booking is canceled.
+        -   Organizers saw the incorrect subject in reminder emails when the reservation was set as private.
+        -   Cancelling a group reservation would send duplicate emails.
+        -   Downloading the calendar file of a recurring reservation after the first date was changed produced a new UID, so the calendar added a second copy of the series.
+        -   Downloading the calendar file of still listed invitees and visitors who were removed from the reservation as attendees.
+        -   Downloading an calendar file could result in an error for all-day reservations.
+        -   A visitor invited from a reservation got the wrong visitor type.
+        -   A recurring reservation with an external visitor was missing the visitor on some dates.
+        -   Previous visitor options showed only the first name.
+        -   Canceling a reservation set visitor invitees to "Removed" instead of "Canceled".
+        -   Visitors were wrongly mapped as employees, removing the old registration on sync.
+        -   The Reservations list showed duplicate entries after "See More" when Reserved for and View were both set to All.
+        -   Quick reservation ignored a module's time slots.
+        -   Card and Schedule showed only the first page of spaces, and the rest never loaded when Browse near a person.
+        -   Space availability was greyed out when a floor other than the default was selected and the map was zoomed out to building level.
+        -   Browse by neighborhood, Map view, failed with an error when the module had Enable facet filter off.
+        -   The Now Mobile Neighborhood filter showed all buildings instead of the approved buildings.
+        -   Search returned no results when Recurring Score was enabled and a recurring series overlapped a block location with blocking reservations.
+        -   On the space details page, the "To" input did not work as expected when searching overnight.
+        -   Favorites did not filter or sort accordingly.
+        -   The time navigation arrows did not work for dates more than 2 months in the future.
+        -   The Workplace Central schedule view omitted reservations when the browser and building time zones differed.
+        -   In the event planner, the reservation details pop-up for a past reservation did not load when it was dragged and dropped.
+        -   Employees were not warned when they added too many attendees.
+        -   Checking in multiple spaces could change reservations to complete state.
+        -   The waitlist summary did not update automatically.
+        -   The update API incorrectly set the reservable module and approval was not triggered again when the reservation time changed.
+        -   Workplace Reservation remains in Awaiting Approval after approval.
+        -   The seat map intermittently stayed greyed out after the page loads.
+        -   Corrected accessibility issues.
+        -   Corrected translation issues.
+        -   Performance enhancements.
+        -   Security fixes.
 -   **Version 3.7.0 - October 2026**
     -   New: Create recurring reservations containing multiple spaces.
     -   Changed

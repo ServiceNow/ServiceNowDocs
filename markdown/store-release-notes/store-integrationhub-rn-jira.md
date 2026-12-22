@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Integration Hub Jira spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 6.1.4 - December 2026**
+    -   Fixed:
+        -   AI Agents marked active=false by default, users can mark them active before consumption
+        -   3LO OAuth errors
+        -   Filename errors in upgrade scripts
+        -   Actions: Create Group, Create Sprint, Create Story, Look up Authenticated User, Look up Fields, Look up Issue from Comment, Look up Issue Priorities, Update Issue, Update Story,
 -   **Version 6.1.3 - June 2026**
 
     Fixed: Streamline ACLs

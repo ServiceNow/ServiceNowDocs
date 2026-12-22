@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-personal-deposit-ops.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Financial Services Personal Deposit Operations applicati
 
 ## Version history
 
+-   **Version 4.2.1 - December 2026**
+    -   Changed: Renamed the contributor role in the Personal Deposit app, so the role name matches the updated naming used across the Financial Services apps.
+    -   Fixed:
+        -   The ownership percentage fields on the Add and Modify financial account relationship forms now check the value as it is entered. Before, they accepted any number.
+        -   The Originate form no longer includes an unnecessary rule that tried to fill in an interest rate field that doesn't exist on Personal Deposit accounts. The interest rate is still set automatically when the account is created.
 -   **Version 4.1.2 - September 2026**
 
     Changed: Updated internal application components to support ongoing platform enhancements

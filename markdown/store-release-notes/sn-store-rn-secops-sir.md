@@ -58,6 +58,8 @@ Version history for the Event and Alert Ingestion for Security Operations on the
 Version history for the File Explorer Component for Security Operations application on the ServiceNow Store.
 -   **[File Explorer for Security Incident Response release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-secops-rn-file-explorer-sir.md)**  
 Version history for the File Explorer for Security Incident Response application on the ServiceNow Store.
+-   **[Fix Intel for Security Exposure Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-secops-rn-fix-intel-sec-exposure-mgmt.md)**  
+Version history for the ServiceNow® Fix Intel for Security Exposure Management application on the ServiceNow Store.
 -   **[Have I been pwned? integration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-secops-rn-pwned.md)**  
 Version history for the Security Operations Have I been pwned? integration on the ServiceNow.
 -   **[Hybrid Analysis integration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-secops-rn-hybrid-analysis.md)**  

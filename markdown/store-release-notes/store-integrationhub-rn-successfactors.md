@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-successfactors.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,29 @@ Version history for the Integration Hub SuccessFactors spoke on the ServiceNow S
 
 ## Version history
 
+-   **Version 4.13.1 - December 2026**
+    -   New: Added a new action of Look up Employee Time off action using personal authentication
+    -   Fixed:
+        -   Brazil compatibility for Spoke Actions that contain input type as Date/Time input variables
+        -   Removed determine uniqueness check from SuccessFactors spoke subflows
+        -   Fixed the start date input query for Retrieve Effective Worker Profile action
+        -   Updated Look up Employee Jobs action with additional filter
+        -   Added Note to the SOAP action and Subflow with Input "Modified From" field. Last Modified Date/Time Should not be more than 3 months
+        -   Added User ID as an output field on Look up Worker Profile Stream action
+        -   Loop logic for actions that a person with 2 home addresses
+        -   Error handling for the Get Entities actions
+        -   queryMore page requests send 'undefined' as the query session id, Page 2+ query-more request sends querySessionId 'undefined'
+        -   Look up User by User ID action when a user has no hire date or date of birth
+        -   Look up Users action with the correct Is-Manager value and dates
+        -   Look up Worker Profiles Stream action's output field mapping for manager employment ID and primary address
+        -   Error handling for User Activity actions report Success after an Excel parse failure or when no file is found
+        -   Data mapping for the corner case of a user whose manager is null but secondManager is populated
+        -   Person ID optional and inserted unescaped into the SOAP envelope
+        -   Reports attachment saved without checking the data source or write result
+        -   Look up Todos Stream custom Filter drops the category 57 exclusion and breaks the modified-from condition
+        -   Actions with User input field is placed unescaped into OData filters, paths and request bodies
+        -   REST steps should refer to the Base URL from the connection alias
+        -   Deactivated AI Agents by default
 -   **Version 4.12.0 - October 2026**
     -   Added:
         -   OAuth API script to support personal authentication

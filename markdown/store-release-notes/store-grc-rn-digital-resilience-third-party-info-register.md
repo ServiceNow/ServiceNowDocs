@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-digital-resilience-third-party-info-register.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 2
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the Digital Resilience Third-party Information Register appl
 
 ## Version history
 
+-   **Version 23.4.0 - December 2026 \(Brazil\)**
+    -   Fixed:
+        -   Added option to export DORA RoI xBRL-CSV boolean values in lowercase \(PRB2139704\)
+        -   Included intra-group linked contracts in B\_02.01 contract export \(PRB2140340\)
+        -   B\_01.03 now lists all branches of in-scope financial entities \(PRB2140369\)
+        -   Populated B\_05.01 ultimate parent code type for Excel-uploaded parents \(PRB2147808\)
+        -   Limited Individual \(IND\) RoI reports to the entity maintaining the register \(PRB2151004\)
 -   **Version 23.1.0 - October 2026 \(Brazil\)**
 
     Fixed: Resolved duplicate supply chain detection in DORA contract CSV export \(PRB2078675\)- Corrected currency conversion exception for zero-amount TWD transactions \(PRB2079455\)- Fixed validation rule character encoding in information register \(PRB2074312\)

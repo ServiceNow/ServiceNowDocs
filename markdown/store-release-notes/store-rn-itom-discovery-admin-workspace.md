@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-discovery-admin-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 14
+last_updated: "2026-12-17"
+reading_time_minutes: 15
 breadcrumb: [ServiceNow Store - ITOM Visibility version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,20 @@ Version history for the Discovery Admin Workspace application on the ServiceNow 
 
 ## Version history
 
+-   **Version 1.24.0 - December 2026**
+    -   Fixed:
+        -   This release simplifies entering IP address lists in QuickDiscovery and locating IP-basedDiscovery schedules on the Schedules page.
+            -   Use more separators in Quick Discovery
+                -   In theEnter IP list field, separate IP addresses with commas, spaces, or new lines. You can enter a list or paste one copied from an exported list without reformatting it first. This change applies to QuickDiscovery on the Home and Schedules pages and in the Missing compute resources fromDiscovery report.
+            -   Filter the IP-based Discovery schedule list
+                -   Find the IP-basedDiscovery schedules you need by filtering the schedule list with the condition builder. The filter is available on theIP-based discovery tab of the Schedules page. By default, the list shows active schedules that discover configuration items. To include inactive schedules, change or remove thecondition.
+-   **Version 1.23.0 - November 2026**
+    -   New:
+        -   This release adds a read-only operator role and domain filtering for IP-based schedules in Discovery Admin Workspace.
+            -   Domain separation for IP-based schedules
+                -   Teams that use multiple domains, such as managed service providers \(MSPs\), can now limit IP-based schedule data, including detected anomalies, to the domains each user belongs to. Users see data from their current domain, its child domains, and the global domain. Domain filtering applies to the Home, Schedules, and Diagnostics tabs. Domain separation doesn't apply to the Settings and Tuning tabs, which show the same content in every domain. Cloud and certificate schedules, and the anomalies detected in them, aren't included in this release.
+            -   Read-only access for operators
+                -   The new discovery\_operator role lets team members monitor discovery without access to its configuration. Operators can view IP-based schedules, diagnostics, anomaly detection, insights, and installed apps across the workspace, which helps them track discovery health and investigate failures. Administrative, configuration, and app-install actions stay restricted to admins.
 -   **Version 1.20.0 - September 2026**
     -   New: This release expands Discovery Admin Workspace with certificate discovery management, Kubernetes resource exploration, and integrated Shazzam insights in IP Inventory.
         -   Certificate discovery

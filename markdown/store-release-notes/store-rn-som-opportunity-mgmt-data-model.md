@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-som-opportunity-mgmt-data-model.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Sales Customer Relationship Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,26 @@ Version history for the Opportunity Management Data Model application on the Ser
 
 ## Version history
 
+-   **Version 14.2.25 - December 2026**
+    -   Fixed:
+        -   Renewal lines are now removed from the opportunity when the related contract lines are disconnected
+        -   Improved Lead to Opportunity conversion, including how line items are processed and overall conversion performance
+        -   Guided Selling playbooks now load and stay visible on the Overview tab
+        -   The Owner column now appears in the Opportunity list for the Sales Manager persona
+        -   The option to create a new touchpoint is no longer offered on Closed Won opportunities
+        -   Fixed an issue where an incorrect default currency was populated when pricing failed in the Logik configurator.
+        -   Sellers can now move an opportunity to Closed Lost from any stage without stage validations blocking the change
+        -   Meeting start times in the Overview To-Dos now match the Meeting form and Meetings tab
+        -   Create Quote is no longer available on closed opportunities
+        -   Fixed inconsistent font styling in the error state of the Opportunity Summary Score and Insights card
+        -   The Set Forecast Baseline activity in Guided Selling no longer blocks the playbook when Forecasting is disabled
+        -   The Quotes list and count now refresh after a quote is created from the Opportunity Quotes tab
+        -   Fixed an issue that prevented creating a new opportunity from the AE landing page.
+        -   Fixed the close icon being hidden behind the container in the Create New Opportunity modal
+        -   "Summarize this opportunity" now returns a response consistent with the opportunity summary card
+        -   Create Task on the Overview tab now opens an editable form
+        -   Duplicate line items are no longer created on the opportunity during multiple repricing calls
+        -   Line items now stay consistent between the opportunity and its quote
 -   **Version 14.2.12 - October 2026 \(Australia\)**
     -   Fixed:
         -   Fixed Net New ACV not syncing correctly from Quote to Opportunity

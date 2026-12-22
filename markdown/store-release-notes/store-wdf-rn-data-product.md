@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-wdf-rn-data-product.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Workflow Data Fabric version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,13 @@ Version history for the ServiceNow® Data Product application on the ServiceNow 
 
 ## Version history
 
+-   **Version 1.3.0 - December 2026**
+    -   Fixed join queries in global scope returning empty results.
+    -   Fixed issue where data interface access requests were assigned to wrong groups
+    -   Locked downstream steps until join/union selection is made for multi-source flows.
+    -   Removed invalid and inactive connections from the connection picker.
+    -   Added loading state to Review page Save button to prevent duplicate submissions.
+    -   Improved preview error messaging when refreshing on Connect &amp; Verify and Review pages.
 -   **Version 1.2.9 - September 2026**
     -   Fixed join queries in global scope returning empty results.
     -   Fixed issue where data interface access requests were assigned to wrong groups

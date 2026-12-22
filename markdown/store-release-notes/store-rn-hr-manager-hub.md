@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-manager-hub.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Manager Hub application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 4.10.6 - December 2026**
+    -   Fixed:
+        -   The Upcoming Team Events card now updates event details correctly when navigating between events. Previously, the avatar updated, but the event details remained unchanged.
+        -   Team Members now displays profile photos correctly when a photo attachment is available, even if the main photo field is empty. Previously, initials appeared instead of the profile photos.
+        -   The "Generate" button on the Manager Hub overview now displays translated labels correctly in non-English languages. Localized quotation marks no longer cause rendering errors or expose raw bindings. The Expand and Collapse button labels now use server-provided translations.
+        -   UXA Dashboards now reports event-related data accurately, resolving an issue that caused a significant drop in reported data.
 -   **Version 4.10.5 - September 2026**
     -   Fixed:
         -   The employee details modal did not open correctly for indirect managers in the Your Team tab of the ESC portal, preventing access to employee information.

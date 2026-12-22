@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-service-bridge-order-mgmt-providers.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Technology Provider Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,121 @@ Version history for the Service Exchange Order Management for Providers applicat
 
 ## Version history
 
+-   **Version 2.5.2 - December 2026**
+    -   All apps — v2.5.2
+    -   Service Exchange \(SE\) Order Management for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Untranslated "Table loaded" message PRB2107403, PRB2104405
+    -   Foundation Data Sync for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   CMDB subscription issues PRB2100111
+            -   Untranslated sync text PRB2099681
+            -   Non-global entitlements missing PRB2099976
+    -   Foundation Data Sync for Consumers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   CMDB subscription issues PRB2100111
+            -   Untranslated sync text PRB2099681
+    -   Foundation Data Sync
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Reused cancelled data source PRB2137838
+            -   Request stuck in New PRB2135301
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   Untranslated sync text PRB2099681
+            -   Duplicate KB attachments PRB2099659
+            -   Unneeded item comment PRB2100069
+            -   Preview ignored conditions PRB2099780
+            -   SB Admin lacked FDS Admin PRB2099661
+            -   No sync if relationship empty PRB2098642
+    -   SE for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   Change parent remote task link PRB2101996
+            -   Wrong source on deleted parents PRB2104393
+            -   Non-global entitlements missing PRB2099976
+            -   Poorly formatted warnings PRB2138443
+        -   Changed
+            -   Catalog admin role notice
+        -   New
+            -   Sync when help text
+            -   2.5.x+ remote task definitions now resolve simultaneous updates to the same field: the conflict owner on the field mapping \(Provider, Consumer or Origin\) decides whose value is kept, and a work note records what was kept and discarded PRB2142061
+    -   SE for Consumers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   UI policy/client scripts dropped PRB2095895
+            -   Duplicate inactive RRPs PRB2120643
+            -   Empty persona group connection PRB2098545
+            -   Pre-flow blanked by revisions PRB2096212
+            -   Duplicate variable entries PRB2145186
+            -   Attachments missed on later sync PRB2129542
+            -   Change parent remote task link PRB2101996
+            -   Empty reference variables, 2.4.17 PRB2105440
+            -   User group view changed PRB2100205
+            -   Poorly formatted warnings PRB2138443
+            -   Default ACL on REST services PRB2028515
+        -   New
+            -   Sync when help text
+    -   SE Base
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   UI policy/client scripts dropped PRB2095895
+            -   Removals shown as skipped PRB2092285
+            -   Duplicate 2.3.x+ compatibility PRB2099719
+            -   Simple trigger broke on clone PRB2082960
+            -   HTML fields unsynced, RTD PRB2099922
+            -   Duplicate KB attachments PRB2099659
+            -   Off-boarding deleted other alias PRB2117972
+            -   Off-boarding failed, no company PRB2119092
+            -   State choices missing PRB2138204
+            -   OAuth API hardened PRB2130138
+        -   Changed
+            -   Clearer off-boarding logs
+        -   New
+            -   Sync when help text
+    -   SE Health
+        -   Fixed
+            -   UI policy/client scripts dropped PRB2095895
+            -   Removals shown as skipped PRB2092285
+            -   Protection policy read-only PRB2127494
+            -   Empty error code categories PRB2106591
+            -   Brazil onboarding images PRB2100444
+            -   Scan panel ACL bypass PRB2038484
+        -   Changed
+            -   Lower severity for slow findings
+        -   New
+            -   Slow connection banner
+            -   Errored queue records purged after 90 days
+    -   SE Remote Process Sync Transport
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Errors left records Running PRB2112987
+            -   Default ACL on REST services PRB2028515
+    -   Transporter
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+        -   New
+            -   Errored queue records purged after 90 days
 -   **Version 2.3.31 - October 2026 \(Brazil\)**
 
     Service Exchange Health v2.3.31

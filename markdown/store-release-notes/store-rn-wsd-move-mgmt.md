@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-move-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Workplace Move Management application on the ServiceNow 
 
 ## Version history
 
+-   **Version 1.14.21 - December 2026**
+    -   Fixed:
+        -   The Requested for column in the Move tasks related list of a move project was empty for every task.
+        -   Through certain paths, it was possible to edit variables for child cases.
+        -   Corrected translation issues
+        -   Security fixes
 -   **Version 1.14.13 - September 2026**
 
     Move cases on the schedule calendar view can now be dragged to a different date without triggering an error.

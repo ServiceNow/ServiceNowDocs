@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-app-engine-automation-center.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 12
+last_updated: "2026-12-17"
+reading_time_minutes: 14
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform App Engine version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the App Engine Automation Center application on the ServiceN
 
 ## Version history
 
+-   **Version 16.0.4 - December 2026**
+    -   AI skills, agents, and agentic workflows turned off by default
+    -   Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on AI agents, agentic workflows, or AI specialists, use theAI Agent Studio documentation. To turn on AI skills, use the Automation Center documentation.
+    -   Auto-onboarding of catalog items is turned off by default
+    -   When the sn\_ac.auto\_onboarding\_catalog\_itemsproperty is turned off, the Summary Configuration for Catalog item flow runs a cleanup. The cleanup deletes the attribute records \(sn\_ac\_ci\_attribute\) that auto-onboarding left behind and that have no cost or time savings. The cleanup keeps records onboarded through Explorer and records that have cost or time savings. The cleanup runs in batches to keep each flow step within transaction limits.
+    -   Two new system properties control batching:
+        -   sn\_ac.onboarding\_cleanup.batch\_size: Number of onboarded attribute records that cleanup reads and processes in each batch. The value must be a positive integer. If the value isn’t valid, cleanup uses the default value \(500\).
+        -   sn\_ac.onboarding\_cleanup.max\_batches: Maximum number of batches that cleanup runs in a single execution. The value must be a positive integer. If the value isn’t valid, cleanup uses the default value \(50\).
+-   **Version 16.0.3 - November 2026**
+    -   Catalog item auto-onboarding is now off by default
+    -   Automation Center no longer automatically onboards catalog items. The sn\_ac.auto\_onboarding\_catalog\_itemssystem property, which controls this behavior, now defaults to false. To turn on automatic onboarding of catalog items, set the property to true.
+    -   When the property is set to false, you can still onboard catalog items manually through Automation explorer.
+    -   For more information, see the Automation Center documentation.
 -   **Version 16.0.0 - October 2026**
     -   Migration Accelerator now supports Automation Anywhere
     -   With this release, Automation Center’s Migration Accelerator enables the migration of Automation Anywhere automations along with Blue Prism and UiPath automations into ServiceNow RPA Hub, optimizing costs and minimizing effort.

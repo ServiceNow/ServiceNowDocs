@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-major-issue-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [ServiceNow Store - Customer Service Management version history rele
 Version history for the ServiceNow® Major Issue Management application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 4.2.2 - December 2026**
+
+    Major Issue Management v4.2.2 includes the following fixes. When the sn\_majorissue\_mgt.enable\_case\_type\_for\_major\_case property was not set, which is the default, approving a Major Case Candidate or creating child cases from a Major Case still used case type–specific tables. Both actions now use the base Customer Service Case table \(sn\_customerservice\_case\) unless an admin explicitly turns that property on. Access to the child case creation confirmation page \(sn\_majorissue\_mgt\_childcase\_creation\_confirmation\) is now restricted to users with the sn\_majorissue\_mgt.major\_issue\_manager role, so other logged-in users can no longer open it or start child case creation.
 
 -   **Version 4.2.1 - September 2026**
     -   Changed:

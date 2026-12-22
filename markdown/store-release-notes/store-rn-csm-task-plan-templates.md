@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-task-plan-templates.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Task Plan Templates application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 5.0.1 - December 2026**
+    1.  Task plan dependencies: Users with the sn\_task\_plan.writerrole can create and delete task dependencies in task plan templates from Core UI or the workspace, without an admin.
+    2.  Dependency processing: You can now set how many jobs per node the dependency processing queue \(sn\_task\_plan.dependency\_processing\_queue\) runs.
 -   **Version 5.0.0 - September 2026**
     -   Admins and template authors can now configure advanced conditions on template items using referenced fields from parent or target tables. The Template Item Condition table supports both simple and advanced modes, enabling conditions based on related tables and mapping fields. Dynamic field visibility and mandatory validation are enforced, with error messages shown for missing required fields.
     -   Template authors can now define and propagate three new tracking fields for generated records. Template Item and Template Item Config forms expose item, execution, and business organization tracking fields, allowing authors to configure back-reference tracking for generated records. These fields are visible and editable in the UI, with dependent visibility and updated labels.

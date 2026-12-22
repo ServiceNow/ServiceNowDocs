@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-public-sector-info-request-playbook.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Public Sector Industry version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Information Request Administration on the ServiceNow Sto
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.15.1 - December 2026**
+
+    Maintenance release. Contains internal code updates.
 
 -   **Version 2.14.1 - September 2026**
     -   New: Information Request Playbook automation tests now verify that the Playbook Designer loads the PAD correctly. This ensures consistent behavior for users interacting with Information Request workflows.

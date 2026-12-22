@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-dlp-incident-response-integration-ms.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,15 @@ Version history for the Security Operations DLP Incident Response integration wi
 
 ## Version history
 
+-   **Version 1.5.8 - December 2026**
+    -   Fixed:
+        -   Fixed an issue where Target URL values from Microsoft Purview endpoint DLP events were dropped during import. Incident profiles now support filtering by Target URL.
+        -   Fixed an issue where Microsoft DLP alerts were skipped when content URI listing failed. Failed listings now retry for the same polling window, with a 60-second delay between retries. Retries also support paginated listings.
+        -   Fixed an issue where failed content URIs remained in the Queued state. Failed content URIs now move to the Error state, and the associated integration runs are marked as failed.
+        -   Fixed an issue where empty or unreadable match content caused errors. An informational message is now displayed instead.
+        -   Enabled evidence file preview by default. You can disable it using the evidence file preview property in System Properties.
+        -   Fixed an issue where duplicate content URIs caused child integration runs to remain in the Running state, preventing parent integration runs from completing.
+        -   Fixed an issue where integration runs completed without ingesting events when content URI records could not be stored. Affected runs now fail without advancing the polling window. If failures persist, check the System Log for "Failed to store" and "Creation contentURI record ... failed" errors.
 -   **Version 1.5.7 - October 2026**
     -   Fixed:
         -   Unique Blob Storage File Names for Microsoft DLP

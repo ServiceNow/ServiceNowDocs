@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira-service-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Jira Service Management spoke integration on the Service
 
 ## Version history
 
+-   **Version 2.0.2 - December 2026**
+    -   Fixed:
+        -   AI Agents marked active=false. Users can mark them active for consumption.
+        -   Status output field value marked appropriately for subsequent steps
+        -   3LO errors fixed
 -   **Version 2.0.1 - July 2026**
 
     Fixed: Jira SM Spoke now correctly handles Retry-After: 0responses by applying a minimum backoff interval, preventing zero-delay retry loops.

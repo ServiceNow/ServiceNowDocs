@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esm-employee-slate-for-moveworks.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,19 @@ Version history for the ServiceNow® Employee Slate for Moveworks application on
 
 ## Version history
 
+-   **Version 1.7.1 - December 2026**
+    -   New:
+        -   Favorites capability in EmployeeWorks. Employees can now favorite knowledge articles, catalog items, topic pages, and apps throughout EmployeeWorks, including references in assistant answers. A centralized Favorites page is available with search and filtering by type. Mobile support is included. Existing Employee Center favorites are available in EmployeeWorks from day one, and previously saved links continue to work. Admins can configure which content types are favoritable. Access rules are enforced on every view, and actions such as adding, opening, and removing favorites are tracked.
+        -   Header action buttons for Moveworks. Header action buttons are now available in the Moveworks experience, enabling quick access to key actions.
+        -   Delegate availability in preferences tab. The preferences tab in EmployeeWorks now displays delegate availability for the Moveworks experience.
+        -   Rewrite rules for catalog, knowledge, and topics. Rewrite rules have been created to ensure card clicks work correctly for catalog, knowledge, and topic pages.
+    -   Changed:
+        -   Enhanced Explore page and flyout coverage. End-to-end automated tests now validate the Browse features, ensuring reliability and consistent user experience. Visual automation coverage has been expanded for the Explore page and Explore flyout, including new scenarios and baseline updates.
+        -   ESLint plugin upgrades and configuration improvements. ESLint plugins for accessibility, style, translation, app, and SSR have been updated to the latest versions. Lint configurations are now seeded from plugin presets, and a custom-element tag prefix has been added for improved maintainability. The admin console description has been updated.
+-   **Version 1.6.6 - November 2026**
+    -   Added the EmployeeWorks experience in Now Mobile support
+    -   Fixed issues across the mobile experience, page loading, and navigation
+    -   Fixed accessibility issues across the sidebar, Browse, and catalog
 -   **Version 1.6.3 - November 2026**
     -   View tasks, requests, and topics from all connected ServiceNow instances in EmployeeWorks.
     -   See tasks and requests from connected instances in one place.• Browse topics from connected instances with admin settings for handling topic collisions.

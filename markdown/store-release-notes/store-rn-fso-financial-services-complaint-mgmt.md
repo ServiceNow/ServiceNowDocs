@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-complaint-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Financial Services Complaint Management application on t
 
 ## Version history
 
+-   **Version 3.2.0 - December 2026**
+    -   Fixed:
+        -   Business and consumer contributors now get access to Complaint Management features. Before, they didn't inherit the Complaint Management contributor role.
+        -   Marking a complaint as having legal impact no longer adds the "Task created" work note twice to the legal fulfillment task.
+        -   Two spelling mistakes in the Complaint Management workspace are corrected: the "Assigne to me" button is now "Assign to me," and the confirmation message now reads "created successfully" instead of "created sucessfully."
 -   **Version 3.1.1 - September 2026**
 
     Changed: Updated internal application components to support ongoing platform enhancements

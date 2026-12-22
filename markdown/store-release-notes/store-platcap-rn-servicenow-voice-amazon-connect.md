@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-servicenow-voice-amazon-connect.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Voice version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,24 @@ Version history for the ServiceNow Voice with Amazon Connect application on the 
 
 ## Version history
 
+-   **Version 5.9.0 - December 2026**
+    -   Changed:
+        -   Better logging for troubleshooting: Logging is now more thorough across client-side and server-side components, so call-handling issues are easier to diagnose.
+        -   Structured logging in the Amazon Connect Lambda: The Lambda now writes structured logs. It also records failures in communication with ServiceNow, in interaction creation, and in real-time transcription.
+        -   Desk phone configuration errors: If Amazon Connect rejects a desk phone number saved in Device Settings, the agent now sees an error. Before, the failure only appeared in the browser console.
+        -   Real-time transcription and AWA agent transfer now work when Voice AI is enabled.
+        -   Interactions created through the AI voice assistant now use the same provider application as the agent's external agent mapping, so transfer to an agent works correctly.
+        -   The out-of-box inbound contact flow now fills in client\_session\_id on the interaction. This stops duplicate interactions when interaction controls are enabled.
+        -   The interaction record and the global call control no longer show "Invalid time" during active calls.
+        -   The call timer no longer jumps to 15 seconds after an agent accepts a call.
+        -   Contact flow names for outbound and agent/queue transfer no longer show doubled prefix or suffix tags.
+        -   Setup labels now match the current Amazon Connect console: Approved origins, Flows, Application tools &gt; Parameters, and Function overview \(Configuration tab\).
+-   **Version 5.7.1 - November 2026**
+    -   Fixed:
+        -   Amazon Connect: Users who previously set themselves as available only for chat are no longer added to the phone queue.
+        -   Call Analysis: Phone-log resolution now correctly uses interaction\_related\_record when channel\_metadata\_table is not sys\_cs\_conversation. Previously this caused a silent, total failure.
+        -   AWS Deployment Artifact now shows its name instead of its version.
+        -   Amazon Voice: The "Queue Transfer" contact flow now deploys successfully from CSM publish when no default queue is assigned. Previously the deployment failed. The flow used to be assigned to the basic queue.
 -   **Version 5.7.0 - October 2026**
     -   Changed: Simplified the demo inbound contact flow for Voice AI-enabled Amazon Connect by removing unused blocks. The AI flow now connects to the existing flow at the live-agent transfer point.
     -   Fixed: Improved security for OAuth access token storage in the Voice AI AWS Lambda function.

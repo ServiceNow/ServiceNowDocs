@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-manufacturing-recall-claim-mgmt-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow Store - Operational Technology version history release notes, ServiceNow Store version history release notes]
+breadcrumb: [ServiceNow Store - Manufacturing version history release notes, ServiceNow Store version history release notes]
 ---
 
 # Manufacturing Recall Claim Management Advanced release notes
@@ -15,6 +15,18 @@ breadcrumb: [ServiceNow Store - Operational Technology version history release n
 Version history for the ServiceNow® Manufacturing Recall Claim Management Advanced application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 5.8.0 - December 2026 \(Brazil\)**
+
+    No release notes.
+
+-   **Version 5.7.0 - December 2026 \(Australia\)**
+
+    No release notes.
+
+-   **Version 5.6.1 - December 2026 \(Zurich\)**
+
+    No release notes.
 
 -   **Version 5.5.0 - November 2026 \(Brazil\)**
 
@@ -88,5 +100,5 @@ Version history for the ServiceNow® Manufacturing Recall Claim Management Advan
     -   A recall manager can initiate a product recall campaign, add impacted assets to the campaign record and corrective actions that need to be taken when the asset is brought in to the service center for repairs.  This campaign can be rolled out in multiple phases and sub-phases.  This application includes the user interface element that lets the recall manager define multiple levels of phases and sub-phases.  The recall manager assigns the impacted assets to these phases and sub-phases and this feature allows for a phased rollout of the recall campaign.
     -   Impacted assets can be assigned to phases or moved from one phase to another.
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Manufacturing version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
 

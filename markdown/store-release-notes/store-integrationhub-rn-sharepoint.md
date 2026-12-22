@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sharepoint.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Integration Hub Microsoft SharePoint Online Spoke on the
 
 ## Version history
 
+-   **Version 2.11.6 - December 2026**
+    -   Fixed:
+        -   AI Agents marked active=false by default, users can mark them active for consumption
+        -   Actions: Attach Sharepoint File To A Record, Check-in File, Create Modern Site, Create Subsite, Delete Group, Look Up Folder, Look up M365 Members by Site Group, Look up Site Collections, Look up Sites Stream , Share Folder With User, Update List Details
+        -   Error handling
+        -   OAuth Entity Profile
 -   **Version 2.11.5 - September 2026**
 
     Fixed: Action: Remove Role From Site - Defined Role - Choice field

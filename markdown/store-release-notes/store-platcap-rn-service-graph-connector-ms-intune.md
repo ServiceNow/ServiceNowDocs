@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-service-graph-connector-ms-intune.html
 release: store
 topic_type: reference
-last_updated: "2026-07-09"
-reading_time_minutes: 1
+last_updated: "2026-11-19"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Configuration Management Database \(CMDB\) version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the ServiceNow AI Platform capabilities Service Graph Connec
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.9.1 - November 2026**
+
+    Added an optional SG-Intune Software Removal import option that removes software that's no longer reported by Intune. It replaces the removal option that was performed by the Software and Software Reports post scripts, which can take a long time on large tenants. The new option can be enabled using the sn\_intune\_integrat.enable\_software\_removal\_importproperty \(deactivated by default\); when this option is deactivated, software removal works as it did earlier.
 
 -   **Version 2.9.0 - July 2026**
     -   Added support for configuring the user lookup field during connection setup, enabling user matching by using either user principal name \(UPN\) or email address.

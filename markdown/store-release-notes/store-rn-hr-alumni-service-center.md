@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-alumni-service-center.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the HR Service Delivery Alumni Center on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 4.3.6 - December 2026**
+    -   Fixed:
+        -   Alumni users can now update their personal details in their Alumni Portal profile.
+        -   The "Get Support" navigation item in the Alumni Service Center now appears in the correct position and opens the support modal as expected.
+        -   Alumni users can now view all their cases in the panel on the right side of an HR Case.
 -   **Version 4.3.5 - September 2026**
 
     Fixed: The alumni staging records flow, previously inactive with no option to activate, has been corrected. Customers now see configuration options to activate the flow. The flow logic has been moved to a subflow, and all subflows are set as read-only.

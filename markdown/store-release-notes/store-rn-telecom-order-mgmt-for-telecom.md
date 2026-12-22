@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-order-mgmt-for-telecom.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Technology Provider Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,13 @@ Version history for the Telecommunications Service Management Order Management f
 
 ## Version history
 
+-   **Version 15.0.6 - December 2026**
+    -   Fixed:
+        -   Create work order: when a template ID is present, work order item payload validation is removed.
+        -   The GET/LIST operation for Product Inventory Complex Characteristics now returns more than just the metadata.
+        -   Added support for V3 schema changes on the PATCH TMF622 V3 endpoint.
+        -   Added phone number validation for Account, Consumer, and Contact creation.
+        -   Legal name is now persisted during Account creation.
 -   **Version 15.0.4 - October 2026**
     -   Fixed:
         1.  Create work order: when a template ID is present, work order item payload validation is removed.

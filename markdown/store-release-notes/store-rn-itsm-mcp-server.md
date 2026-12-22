@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itsm-mcp-server.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - IT Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,25 @@ Version history for the ServiceNow® ITSM MCP Server application on the ServiceN
 
 ## Version history
 
+-   **Version 3.5.0 - December 2026**
+    -   New:
+        -   Create Incident tool
+            -   Requesters can log an incident for themselves in a single call, without going through an AI agent.
+            -   Description and urgency are required.
+            -   If the same short description was submitted in the last 5 minutes, the tool returns the existing incident number instead of creating a duplicate.
+            -   The tool ships disabled by default and must be enabled on the MCP server before use.
+    -   Fixed:
+        -   ITSM MCP tools
+            -   Assignees can now add comments to requested items and incidents. Previously only requesters could comment, and assignees got a misleading error.
+        -   Change tools
+            -   The Change Lifecycle tool now correctly updates change request states and assignments, and the upsert task operation works as expected.
+            -   The get\_state\_info operation of the change query tool now lists only the fields that can be edited in the current state.
+        -   Knowledge Graph
+            -   You can now update the itsm\_mcp\_base\_tag when the Knowledge Graph incident tag has more than one instruction marked Always include.
+    -   Removed:
+        -   Escalate Incident tool
+            -   The deprecated Escalate Incident tool has been removed, including from upgraded instances, so Dev and Sandbox show the same set of tools after upgrade.
+            -   To escalate an incident, use the Modify Incident tool.
 -   **Version 3.3.4 - November 2026**
 
     Changed: Version upgrades of dependent apps

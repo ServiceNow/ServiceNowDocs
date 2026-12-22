@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-mcafee-epo.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the McAfee ePO integration for Security Operations on the Se
 
 ## Version history
 
+-   **Version 10.6.2 - December 2026**
+    -   Fixed:
+        -   Users with only the sn\_si.read role can no longer write, create, or delete McAfee ePO threat event result summary records. These actions now require sn\_si.analyst. Read and report access for sn\_si.read is unchanged.
+        -   Behavior change on upgrade: any process that writes these records as an sn\_si.read-only user will be blocked.
 -   **Version 10.6.1 - June 2026**
 
     Fixed: Access issues for Security Analyst while querying tables.

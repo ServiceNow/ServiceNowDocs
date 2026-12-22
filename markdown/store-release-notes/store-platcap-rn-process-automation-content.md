@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-platcap-rn-process-automation-content.html
 release: store
 topic_type: reference
-last_updated: "2026-05-05"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Other ServiceNow AI Platform Capabilities applications version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Process Automation Content application on the ServiceNow
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 28.1.9 - November 2026 \(Zurich\)**
+
+    Fixed: The ad hoc approval playbook activity now correctly loads the approver list when the list is filtered by creation date. The query now uses a direct date comparison, so approval records load reliably regardless of date format or user locale.
 
 -   **Version 28.1.6 - May 2026 \(Zurich\)**
 

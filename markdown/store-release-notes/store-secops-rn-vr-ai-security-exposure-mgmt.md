@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-ai-security-exposure-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 5
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the ServiceNow® AI Security Exposure Management application
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 2.3.4 - December 2026**
+
+    New: Automated employee workflow integration between Workspace and Employee Center. Users can now create employee tasks directly from posture findings in the Workspace, with real-time synchronization of comments and work notes between Workspace and Employee Center. Resolving or closing findings in either interface automatically updates the corresponding task status, and exception requests can be submitted from Employee Center with immediate feedback.
 
 -   **Version 2.3.0 - October 2026**
     -   New

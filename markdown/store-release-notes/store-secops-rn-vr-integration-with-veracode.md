@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-integration-with-veracode.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 11
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Vulnerability Response Integration with Veracode on the 
 
 ## Version history
 
+-   **Version 30.3.3 - December 2026 \(USEM\)**
+    -   This release contains the following fixes:
+        -   Fixed the Veracode application list post-processing deactivating applications when the related property is disabled.
+        -   Removed the shipped api\_key / api\_id placeholder values from the Veracode configuration.
 -   **Version 30.3.1 - September 2026 \(USEM\)**
     -   Fixed:
         -   An issue with the Veracode application vulnerable item \(AVIT\) ingestion that generated a large volume of 'undefined' warnings in logs whenever a finding's found/last-found/last-updated date was missing from an API response. By checking for missing date values before constructing a date/time object, and defaulting to an empty value instead of passing undefined values, date fields on imported findings are populated as expected.

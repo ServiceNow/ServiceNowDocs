@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-accounts-payable-invoice-processing.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 8
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Accounts Payable Operations version history release notes, ServiceNow Store - Source-to-Pay Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,20 @@ Version history for the Accounts Payable Invoice Processing application on the S
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 13.3.4 - December 2026**
+    -   Determination Engine enhancements:
+        -   Remit-to location and party
+        -   Migration of transformation ingestion rules to the determination table including copying cost center, GL account, and unit of measure from PO lines to invoice lines
+    -   Exception engine enhancements:
+        -   New exceptions for invalid remit-to details, invalid bill-to details, legal entity mismatch between invoice and PO, and PO line mapping review
+        -   Missing invoice fields are now raised as exceptions when mandatory fields are removed
+    -   APO states removal or deprecation:
+        -   Invoice processing playbook changes \(Moved duplicate invoice detection and PO line mapping as states to exceptions\)
+        -   Migration script for customers opting in to the new invoice states flow
+-   **Version 11.5.2 - December 2026 \(Zurich\)**
+
+    The tabs for the invoice case were rearranged with minor updates.
 
 -   **Version 13.2.7 - September 2026**
 

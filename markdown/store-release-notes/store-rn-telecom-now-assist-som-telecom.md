@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-now-assist-som-telecom.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -15,6 +15,10 @@ breadcrumb: [ServiceNow Store - Telecommunications Service Management version hi
 Version history for the ServiceNow® ServiceNow Otto for Sales Automation for Telecommunications application on the ServiceNow Store.
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
+
+-   **Version 5.1.4 - December 2026**
+
+    Changed: All out-of-the-box agents, the workflow, their triggers, chat discovery and UI actions will be shipped as OFF from this release onwards.
 
 -   **Version 5.0.2 - October 2026**
 

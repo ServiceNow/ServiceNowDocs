@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-s4-hana-cloud.html
 release: store
 topic_type: reference
-last_updated: "2024-12-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the SAP S4 HANA Cloud Spoke application on the ServiceNow St
 
 ## Version history
 
+-   **Version 1.3.2 - December 2026**
+    -   Fixed:
+        -   Fixed the corner case of page size of 0 logic for any Look up...Streaming actions
+        -   to\_AddressUsage on an address without usage rows
+        -   Aligned Look up Invoices Stream action's output fields with the right data type
 -   **Version 1.3.0 - December 2024**
 
     Added 1 new spoke action.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-field-service-advanced-capacity-reservations-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -16,6 +16,12 @@ Version history for the ServiceNow® Field Service Advanced Capacity and Reserva
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 30.4.3 - December 2026**
+    -   Fixed:
+        -   Territory resource managers can create, change or delete territory resource demand channel association records only for territories they manage.
+        -   Creating capacity values and reservation overrides from the Capacity Console now requires the capacity write role.
+        -   When a technician hasAll eligible demand channel records across separate time periods, the system no longer treats the gap days as technician support for every demand channel.
+        -   Messages shown by client scripts are now translated.
 -   **Version 30.3.2 - October 2026**
     -   New: Contains internal code updates with no impact to existing functionality or user-facing behavior.
     -   Fixed: Warning message for manual scheduling with recurrence in the territory demand channel table.- Corrected dates in the Capacity Console CSP view \(double timezone conversion\).- Performance improvement — recurrence objects now cached during batch range processing in demand channel mapping.

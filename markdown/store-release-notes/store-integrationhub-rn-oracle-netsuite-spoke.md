@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-netsuite-spoke.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Oracle Netsuite Spoke application on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 1.1.3 - December 2026**
+    -   Fixed:
+        -   Error message to display the proper Object Name
+        -   Clearer error message with more accurate HTTP status code for Webhook authenticator on missing headers or empty stored token.
+        -   Clearer error message with more accurate HTTP status code for generic CRUD Record actions and Webhook operation on empty payload body or missing fields
 -   **Version 1.2.0 - June 2026**
 
     Security patch for non-glide ACLs

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-config-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,22 @@ Version history for the CSM Configurable Workspace application on the ServiceNow
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 26.5.6 - December 2026**
+    -   Defect fixes related to:
+        -   Translations on CRM Workspace
+        -   Lookup &amp; verify
+        -   Front-line case page \(resizable pane\)
+        -   Activity stream
+        -   Simple list
+        -   Live notifications on CRM Workspace
+-   **Version 26.3.11 - December 2026 \(Australia\)**
+
+    Customer contact logins no longer trigger AI Search index events. The last\_login and last\_login\_time fields on the customer\_contact table are now excluded from text indexing \(no\_text\_index\), matching sys\_user.This change reduces system event queue load and indexing overhead for CRM Workspace Foundation.
+
+-   **Version 26.0.5 - December 2026 \(Australia\)**
+
+    Backport of the defect fixwhere the dynamic translation button should be shown on the csm default record case page
 
 -   **Version 26.4.10 - September 2026**
 

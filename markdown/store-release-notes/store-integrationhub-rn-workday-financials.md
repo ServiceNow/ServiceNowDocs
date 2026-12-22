@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-financials.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,12 @@ Version history for the Workday Financials Spoke on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 2.2.3 - December 2026**
+    -   Fixed:
+        -   Update Receipt action's Receipt service line split with extended amount
+        -   Create Requisition action to support Requisition Reference edits
+        -   Error message for RaaS error handling never with 401 error
+        -   Pagination logic for Look up Organizations Stream action
 -   **Version 2.2.0 - June 2026**
 
     Security patch on non-glide ACLs

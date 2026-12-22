@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-ui-calendar-component.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - ServiceNow AI Platform UI version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the Calendar component application on the ServiceNow Store.
 
 ## Version history
 
+-   **Version 27.1.1 - December 2026**
+    -   New: Event Details for Multi-Day Events - Events that span the full selected period in Day, Work Week, and Week views now show their information correctly, including their titles.
+    -   Fixed: Localized Date Display - Calendar headers and date pickers now display dates in the format used by each language and region. For example, Japanese users will see dates in their local order and style. English display is unchanged.
 -   **Version 27.0.3 - September 2026**
     -   Fixed:
         -   Event times showing "Invalid Date" in Month ViewDragging and dropping events in the Month view caused all event time labels to incorrectly display "Invalid Date." This has been resolved — event times now display correctly after drag-and-drop operations without requiring a page reload.

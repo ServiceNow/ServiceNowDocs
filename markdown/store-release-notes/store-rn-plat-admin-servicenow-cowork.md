@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-plat-admin-servicenow-cowork.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Admin version history release notes, ServiceNow Store version history release notes]
 ---
@@ -16,6 +16,22 @@ Version history for the ServiceNow® ServiceNow Cowork application on the Servic
 
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
+-   **Version 2.0.0 - December 2026**
+    -   New:
+        -   MDM deployment on Mac and Windows
+        -   Multi-instance support
+        -   Localization and multiple language support
+        -   OOTB Zoom MCP server connection
+        -   Skill publishing by admins via policy
+        -   In app browser support
+    -   Changed:
+        -   Conversational onboarding experience
+        -   Arc policies in SICT now include controlling skills and MCP/connectors
+        -   Editing skills from Arc client
+        -   App development SDK integration and notifications support on Windows
+        -   Additional models support
+        -   Schedules enhancements
+        -   Additional M365 connector scopes and controls
 -   **Version 1.1.2 - November 2026**
 
     New: Initial ServiceNow Store release for ServiceNow Cowork

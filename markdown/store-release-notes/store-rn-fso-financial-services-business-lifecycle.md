@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fso-financial-services-business-lifecycle.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Financial Services version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,10 @@ Version history for the Financial Services Business Lifecycle application on the
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 4.2.2 - December 2026 \(Australia\)**
+
+    Fixed: Fixed the Business Lifecycle Operation so the National ID field is no longer required when creating a contact. That field was intentionally removed earlier, but the Create Contact form still enforced it. Users can now create contacts without being blocked by a field that no longer exists.
 
 -   **Version 4.2.1 - November 2026**
 

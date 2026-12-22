@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-csm-contact-center-int-core.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Customer Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Contact Center Integration Core application on the Servi
 
 ## Version history
 
+-   **Version 1.6.1 - November 2026**
+    -   Fixed:
+        -   Import stability: Made searching and selecting queues more robust for later phases of the import process.
+        -   Import resilience: Made large-volume imports more resilient.
 -   **Version 1.6.0 - September 2026**
     -   Fixed:
         -   Security fixes for this release:

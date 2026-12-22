@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-finance-common.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Finance Close Automation version history release notes, ServiceNow Store version history release notes]
 ---
@@ -17,6 +17,14 @@ Version history for the Finance Operations Management Finance Common Architectur
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 15.2.0 - December 2026 \(Australia\)**
+
+    New: Introduced a table to support legal entity-based confidence score overrides for Accounts Payable \(AP\) AI Specialist.
+
+-   **Version 13.3.0 - December 2026 \(Zurich\)**
+
+    New: Introduced a table to support legal entity-based confidence score overrides for Accounts Payable \(AP\) AI Specialist.
 
 -   **Version 15.0.0 - September 2026 \(Australia\)**
     -   New:

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-grc-rn-vendor-risk-mgmt-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Governance, Risk, and Compliance version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Vendor Risk Management Workspace application on the Serv
 
 ## Version history
 
+-   **Version 23.4.2 - December 2026**
+    -   New: Added support for company deduplication feature available through a new plugin "Company DeDuplication Management"
+    -   Changed: Generate predicted issues button now shows only when the issue recommendation skill is active
+    -   Fixed:
+        -   Restricted vendor contact Delete action in the workspace to vendor risk admins \(PRB2099837\)
+        -   Corrected untranslated labels in workspace actions and views
 -   **Version 23.0.5 - September 2026 \(Brazil\)**
     -   New:
         -   Added elements grid and element management.

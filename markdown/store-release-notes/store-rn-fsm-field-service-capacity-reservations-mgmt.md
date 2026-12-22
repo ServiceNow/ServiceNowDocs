@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-field-service-capacity-reservations-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 3
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,24 @@ Version history for the ServiceNow® Field Service Capacity and Reservations Man
 
 ## Version history
 
+-   **Version 30.3.1 - December 2026**
+    -   Changed:
+        -   When a task covers more than one capacity bucket, Appointment Booking offers a time slot only if every bucket has enough remaining capacity and there is no gap between them. When the appointment is booked, capacity is deducted from each of those buckets.
+        -   Appointments booked through capacity-based booking now hold capacity from the Draft state onward. You can change the states in which tasks hold capacity by overriding theFSMCapacityConstants script include.
+        -   Daily capacity assignment overrides start and end on the day in the capacity assignment's time zone, including days when daylight saving time starts or ends.
+    -   Fixed:
+        -   Territory managers can create capacity assignments only for the territories they manage.
+        -   When two capacity assignment overrides apply to the same day, availability, capacity demand metrics, and booking use the highest-ranked override.
+        -   Users with capacity roles but without the wm\_read role can now view and update the capacity bucket fields on capacity assignment overrides.
+        -   Rebuilding capacity demand metrics no longer incorrectly sets booked and assigned capacity to 0.
+        -   Availability and capacity calculations now use the override defined for each capacity bucket.
+        -   An issue where a reservation override used the capacity definition of another capacity assignment when a territory had more than one capacity assignment for the same dates. Capacity used by new tasks also didn't appear in the capacity demand metrics. Reservation overrides now use the capacity definition of their own capacity assignment, and new task capacity appears in the metrics as expected.
+        -   The capacity check on the work order task form no longer counts capacity assignments that start after the task.
+        -   The Travel outside of work hours setting is now applied when deciding whether travel time counts against capacity.
+        -   Form annotations in the workspace are now translated.
+    -   Removed:
+        -   The sample client scriptmy\_client\_script.
+        -   Business ruleLogStateChange.
 -   **Version 30.2.1 - October 2026**
     -   Audit of Capacity and Reservation Management usage patternsYou can access detailed metrics on how capacity and reservation management is configured and used, including assignment targeting, territory and group distribution, demand channels, and reservation rule configurations.
     -   Territory list filtering by active capacity assignmentsCapacity planners can filter the territory list to show only territories with active capacity assignments within a selected date range, reducing clutter and improving operational focus.

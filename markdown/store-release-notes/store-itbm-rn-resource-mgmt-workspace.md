@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-itbm-rn-resource-mgmt-workspace.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 10
+last_updated: "2026-12-17"
+reading_time_minutes: 13
 breadcrumb: [ServiceNow Store - Strategic Portfolio Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,27 @@ Version history for the Resource Management Workspace application on the Service
 
 ## Version history
 
+-   **Version 5.11.10 - December 2026**
+    -   Fixed:
+        -   Copy resource assignment with slashes in custom string fields: Using "Copy resource assignment" &gt; "Open in new tab" now retains all field values when a custom string field contains slashes \(/\).
+        -   Confirm button text in the Confirm Changes dialog: The "Confirm Changes to Resource Assignment?" dialog now displays the text of the Confirm button.
+        -   Realign Resources access for read-only users: Read-only users can no longer access the Realign Resources action on resource assignments in the Resources tab of Demand Workspace.
+        -   Declarative actions on first load of a time card: Declarative actions now appear the first time a time card loads in the workspace.
+        -   Allocations on the Project Workspace resource board: Allocations now display on the Project Workspace resource board when the project's actual start date is earlier than its planned start date.
+        -   Deleting a column in Resource Management Workspace: Deleting a column in Resource Management Workspace now completes without error.Deleting a column in Resource Management Workspace no longer throws an error.
+        -   Resource board rows for tasks the user can't access now show as restricted, read-only rows. Task and project details are hidden, and the effort still counts toward the resource's workload and utilization.
+        -   Restricted rows on the resource board: Resource board rows for tasks which your role doesn't have access to, now appear as restricted, read-only rows. Task and project details are hidden, and the effort continues to count toward the resource's workload and utilization.
+        -   Editability of rows with actuals: Rows with actuals no longer become editable after confidential assessment changes.
+        -   Realign Resources guidance in Demand Workspace: The Realign Resources icon, information message, and action in the Resources tab of Demand Workspace now more clearly explains what the realign operation does.
+        -   Operational resource assignments in Demand Workspace: Create operational resource assignments in Demand Workspace.
+        -   Personalize Columns panel in the Demand Workspace Resources tab: Selecting Personalize Columns now opens the Personalize Columns panel, even after the filter panel has been opened and closed.
+        -   New action for demands without planned dates: In the Resources tab of Demand Workspace, the New action is now disabled for demands without planned start and end dates. Previously, users could proceed only to fail at Submit with an "Invalid value on insert" error.
+        -   Group by values in Demand Workspace: Demand Workspace no longer displays the parent item and owner group "group by" values as selected.
+        -   Drilldown from the Resource Management report: Drilldown from the Resource Management report now displays the matching resource assignments in the grid.
+        -   Initial month effort on operational resource reassignment: Reassigning an operational resource assignment no longer truncates the effort for the initial month because of the client timezone offset.
+        -   Demand link on resource assignments: The demand link on a resource assignment now opens the new Demand Workspace instead of the previous demand interface, from both Resource Management Workspace and Demand Workspace.
+        -   Hours display for unassigned records: Unassigned records in Resource Management Workspace no longer display multiple decimal places in their hours when com.snc.resource\_management.first\_day\_of\_weekis set to 7.
+        -   Unassigned status badge color: The Unassigned status badge in the Resource status column of the Demand Resources grid now uses the same blue as the board header.
 -   **Version 5.11.3 - November 2026**
     -   Fixed:
         -   The allocation summary modal displayed for child user assignments is showing doubled value for parent assignment.

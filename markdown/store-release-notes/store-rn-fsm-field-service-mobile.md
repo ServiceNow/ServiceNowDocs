@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-fsm-field-service-mobile.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Field Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the ServiceNow® Field Service Mobile application on the Ser
 
 ## Version history
 
+-   **Version 31.1.2 - December 2026**
+    -   Fixed Use part screen when using parts with Enterprise Asset Management \(EAM\) installed
+    -   Two new optional system properties limit how many days ahead tasks and work orders are cached for offline use.
+    -   My Schedule now shows events when Shift Scheduling isn't installed.
 -   **Version 29.3.3 - November 2026**
 
     Extend break and break buffer support on Mobile

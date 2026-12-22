@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-docs.html
 release: store
 topic_type: reference
-last_updated: "2025-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,13 +18,17 @@ Version history for the Integration Hub Google Docs spoke on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 1.3.1 - December 2026**
+
+    Fixed: Deactivated AI Agents by default
+
 -   **Version 1.3.0 - September 2025**
 
-    Fixed - Required ACL\(s\) or Role\(s\) for agents.
+    Fixed: Required ACL\(s\) or Role\(s\) for agents.
 
 -   **Version 1.2.1 - August 2025**
 
-    Fixed - AI Agents - Renaming and Output transformation strategy
+    Fixed: AI Agents - Renaming and Output transformation strategy
 
 -   **Version 1.2.0 - March 2025**
 

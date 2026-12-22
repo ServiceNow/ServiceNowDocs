@@ -25,5 +25,5 @@ Version history for the ServiceNow® Service Graph Connector for ServiceNow® OT
     Integrate the ServiceNow OT Discovery engine with the ServiceNow Operational Technology Manager application to import and manage sites, devices and softwares discovered by ServiceNow’s OT Native Discovery.
 
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

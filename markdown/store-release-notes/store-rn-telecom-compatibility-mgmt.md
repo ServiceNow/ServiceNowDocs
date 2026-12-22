@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-compatibility-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Telecommunications Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,12 @@ Version history for the Compatibility Management application on the ServiceNow S
 
 ## Version history
 
+-   **Version 6.8.0 - December 2026**
+    -   Fixed:
+        -   Rules with two or more Requires targets now validate correctly.
+        -   A specification can now have more than one compatibility rule.
+        -   Compatibility error messages now name the conflict and are localized.
+        -   Creating compatibility records from the CRM Workspace no longer fails silently.
 -   **Version 6.7.0 - September 2026**
 
     Maintenance release. Contains internal code updates with no impact to existing functionality or user-facing behavior.

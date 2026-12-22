@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-esg-na-env-social-gov-mgmt.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Operational Sustainability Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,10 @@ Version history for the ServiceNow Otto for Operational Sustainability Managemen
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 23.4.1 - December 2026 \(Brazil\)**
+
+    Changed: AI skills and agents are inactive by default after installation or upgrade.No customer-facing AI features run unless the customer enables them. This applies to all out-of-the-box AI skills, including Document Intelligence for Utility Invoices.
 
 -   **Version 23.1.2 - October 2026 \(Brazil\)**
 

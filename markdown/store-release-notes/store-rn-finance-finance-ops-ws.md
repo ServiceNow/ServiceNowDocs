@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-finance-finance-ops-ws.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - Finance Close Automation version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,10 @@ Version history for the Finance Operations Workspace application on the ServiceN
 
 ## Version history
 
+-   **Version 1.7.0 - December 2026**
+    -   Fixed issues:
+        -   1. In the Finance Operations Workspace, Request info now confirms to the fulfiller that the action succeeded
+        -   2. Client scripts that hide form sections now also apply in the workspace
 -   **Version 1.6.8 - September 2026**
     -   Changed: Updated branding for ServiceNow Otto.
     -   Fixed: Fixed defects.

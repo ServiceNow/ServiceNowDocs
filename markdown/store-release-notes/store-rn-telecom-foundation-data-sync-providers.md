@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-foundation-data-sync-providers.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 6
+last_updated: "2026-12-17"
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Store - Technology Provider Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,61 +18,160 @@ Version history for the Foundation Data Sync for Providers application on the Se
 
 ## Version history
 
+-   **Version 2.5.2 - December 2026**
+    -   All apps — v2.5.2
+    -   Service Exchange \(SE\) Order Management for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Untranslated "Table loaded" message PRB2107403, PRB2104405
+    -   Foundation Data Sync for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   CMDB subscription issues PRB2100111
+            -   Untranslated sync text PRB2099681
+            -   Non-global entitlements missing PRB2099976
+    -   Foundation Data Sync for Consumers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   CMDB subscription issues PRB2100111
+            -   Untranslated sync text PRB2099681
+    -   Foundation Data Sync
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   Removals skipped on upgrade PRB2144828
+            -   Reused cancelled data source PRB2137838
+            -   Request stuck in New PRB2135301
+            -   Coalesce fields unvalidated PRB2099776
+            -   Publish blocked on mixed Maintain sys\_id PRB2130495
+            -   Untranslated sync text PRB2099681
+            -   Duplicate KB attachments PRB2099659
+            -   Unneeded item comment PRB2100069
+            -   Preview ignored conditions PRB2099780
+            -   SB Admin lacked FDS Admin PRB2099661
+            -   No sync if relationship empty PRB2098642
+    -   SE for Providers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   Change parent remote task link PRB2101996
+            -   Wrong source on deleted parents PRB2104393
+            -   Non-global entitlements missing PRB2099976
+            -   Poorly formatted warnings PRB2138443
+        -   Changed
+            -   Catalog admin role notice
+        -   New
+            -   Sync when help text
+            -   2.5.x+ remote task definitions now resolve simultaneous updates to the same field: the conflict owner on the field mapping \(Provider, Consumer or Origin\) decides whose value is kept, and a work note records what was kept and discarded PRB2142061
+    -   SE for Consumers
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   UI policy/client scripts dropped PRB2095895
+            -   Duplicate inactive RRPs PRB2120643
+            -   Empty persona group connection PRB2098545
+            -   Pre-flow blanked by revisions PRB2096212
+            -   Duplicate variable entries PRB2145186
+            -   Attachments missed on later sync PRB2129542
+            -   Change parent remote task link PRB2101996
+            -   Empty reference variables, 2.4.17 PRB2105440
+            -   User group view changed PRB2100205
+            -   Poorly formatted warnings PRB2138443
+            -   Default ACL on REST services PRB2028515
+        -   New
+            -   Sync when help text
+    -   SE Base
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Outbound vars overwritten PRB2126897
+            -   No OAuth scope \(pre-2.2.7\) PRB2140752
+            -   UI policy/client scripts dropped PRB2095895
+            -   Removals shown as skipped PRB2092285
+            -   Duplicate 2.3.x+ compatibility PRB2099719
+            -   Simple trigger broke on clone PRB2082960
+            -   HTML fields unsynced, RTD PRB2099922
+            -   Duplicate KB attachments PRB2099659
+            -   Off-boarding deleted other alias PRB2117972
+            -   Off-boarding failed, no company PRB2119092
+            -   State choices missing PRB2138204
+            -   OAuth API hardened PRB2130138
+        -   Changed
+            -   Clearer off-boarding logs
+        -   New
+            -   Sync when help text
+    -   SE Health
+        -   Fixed
+            -   UI policy/client scripts dropped PRB2095895
+            -   Removals shown as skipped PRB2092285
+            -   Protection policy read-only PRB2127494
+            -   Empty error code categories PRB2106591
+            -   Brazil onboarding images PRB2100444
+            -   Scan panel ACL bypass PRB2038484
+        -   Changed
+            -   Lower severity for slow findings
+        -   New
+            -   Slow connection banner
+            -   Errored queue records purged after 90 days
+    -   SE Remote Process Sync Transport
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+            -   Errors left records Running PRB2112987
+            -   Default ACL on REST services PRB2028515
+    -   Transporter
+        -   Fixed
+            -   RRP/RTD lost on clone PRB2111481
+        -   New
+            -   Errored queue records purged after 90 days
 -   **Version 2.3.31 - October 2026 \(Brazil\)**
-
-    Service Exchange Health v2.3.31
-
-    Fixed: Service Exchange Admin \(sn\_sb.admin\) can now deactivate a scan check from the scan\_check table view. \(PRB2082959\)
-
-    Service Exchange for Consumers v2.3.31
-
-    Fixed: Intermittent onboarding issues introduced in version 2.3.29 have been resolved. \(PRB2081177\)
-
+    -   Service Exchange Health v2.3.31
+        -   Fixed: Service Exchange Admin \(sn\_sb.admin\) can now deactivate a scan check from the scan\_check table view. \(PRB2082959\)
+    -   Service Exchange for Consumers v2.3.31
+        -   Fixed: Intermittent onboarding issues introduced in version 2.3.29 have been resolved. \(PRB2081177\)
 -   **Version 2.4.17 - October 2026**
-
-    Foundation Data Sync v2.4.15
-
-    Changed: Improved the attachment sync strategy between provider and consumer.
-
-    Service Exchange Remote Process Sync Transport v2.4.15
-
-    Fixed
-
-    -   Tightened OAuth client-credential token scope, limiting what a token can access. \(PRB2067950\)
-    -   Removed the snc\_internal role requirement from the REST API that failed if the role was missing \(PRB2076065\)
-    Service Exchange Health v2.4.15
-
-    -   New
-        -   When a connection goes down, some known issues are now auto-diagnosed and fixed, with the outcome logged on the resulting health issue.
-        -   Connection health now tracks slow/down occurrences, resetting monthly.
-        -   Overridden consumer updates now generate a visible error record instead of failing silently.
-        -   Existing error code 999 unknown health issues converted to known issue types
-    -   Changed: Stale slow/down status indicators now clear automatically once a connection recovers.
-    -   Fixed: Fixed translation issues in scan-suite filtering, offboarding, and a connection status label. \(PRB2038126\)
-
-    Service Exchange for Consumers v2.4.15
-
-    -   New: Error code 999 health issues now include more context on what's affected.
-    -   Fixed
-        -   Fixed a localization issue found during a routine scan. \(PRB2083235\)
-        -   Fixed embedded images appearing broken, or as raw HTML, when synced to the provider. \(PRB2076772\)
-    Service Exchange for Providers v2.4.15
-
-    -   New: Existing error code 999 unknown health issues converted to known issue types
-    -   Fixed: Fixed catalog item variable-set order not carrying over when published as a Remote Record Producer. \(PRB2074741\)
-    Service Exchange Base v2.4.15
-
-    -   New
-        -   Admins can upgrade a connection from legacy OAuth to Client Credentials directly from the connection record.
-        -   Sync job frequency is now configurable via a system property instead of fixed.
-    -   Fixed
-        -   Tightened OAuth client-credential token scope, limiting what a token can access. \(PRB2067950\)
-        -   Fixed an issue blocking simultaneous inbound and outbound transforms on the same field. \(PRB2075724\)
-        -   Fixed a Remote Record Producer publish issue where a dependent variable kept pointing to the prior version. \(PRB2074843\)
-        -   Fixed a missing translation label on the Case table. \(PRB2083234\)
-        -   The Service Exchange Admins group is no longer selectable as a task/problem assignment group. \(PRB2079342\)
-    v2.4.15 Foundation Data Sync for Consumers Foundation Data Sync for Providers, Service Exchange Order Management for Providers Transporter: These releases update the application to version 2.4.15 with no functional changes outside of the mentions above.
-
+    -   Foundation Data Sync v2.4.15
+        -   Changed: Improved the attachment sync strategy between provider and consumer.
+    -   Service Exchange Remote Process Sync Transport v2.4.15
+        -   Fixed
+            -   Tightened OAuth client-credential token scope, limiting what a token can access. \(PRB2067950\)
+            -   Removed the snc\_internal role requirement from the REST API that failed if the role was missing \(PRB2076065\)
+    -   Service Exchange Health v2.4.15
+        -   New
+            -   When a connection goes down, some known issues are now auto-diagnosed and fixed, with the outcome logged on the resulting health issue.
+            -   Connection health now tracks slow/down occurrences, resetting monthly.
+            -   Overridden consumer updates now generate a visible error record instead of failing silently.
+            -   Existing error code 999 unknown health issues converted to known issue types
+        -   Changed: Stale slow/down status indicators now clear automatically once a connection recovers.
+        -   Fixed: Fixed translation issues in scan-suite filtering, offboarding, and a connection status label. \(PRB2038126\)
+    -   Service Exchange for Consumers v2.4.15
+        -   New: Error code 999 health issues now include more context on what's affected.
+        -   Fixed
+            -   Fixed a localization issue found during a routine scan. \(PRB2083235\)
+            -   Fixed embedded images appearing broken, or as raw HTML, when synced to the provider. \(PRB2076772\)
+    -   Service Exchange for Providers v2.4.15
+        -   New: Existing error code 999 unknown health issues converted to known issue types
+        -   Fixed: Fixed catalog item variable-set order not carrying over when published as a Remote Record Producer. \(PRB2074741\)
+    -   Service Exchange Base v2.4.15
+        -   New
+            -   Admins can upgrade a connection from legacy OAuth to Client Credentials directly from the connection record.
+            -   Sync job frequency is now configurable via a system property instead of fixed.
+        -   Fixed
+            -   Tightened OAuth client-credential token scope, limiting what a token can access. \(PRB2067950\)
+            -   Fixed an issue blocking simultaneous inbound and outbound transforms on the same field. \(PRB2075724\)
+            -   Fixed a Remote Record Producer publish issue where a dependent variable kept pointing to the prior version. \(PRB2074843\)
+            -   Fixed a missing translation label on the Case table. \(PRB2083234\)
+            -   The Service Exchange Admins group is no longer selectable as a task/problem assignment group. \(PRB2079342\)
+    -   v2.4.15 Foundation Data Sync for Consumers Foundation Data Sync for Providers, Service Exchange Order Management for Providers Transporter: These releases update the application to version 2.4.15 with no functional changes outside of the mentions above.
 -   **Version 2.4.10 - September 2026**
     -   Foundation Data Sync for Providers — v2.4.10
         -   Fixed: Custom fields from a consumer are now preserved on offering/subscription items after provider acceptance.

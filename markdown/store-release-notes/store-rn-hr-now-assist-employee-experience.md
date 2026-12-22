@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-hr-now-assist-employee-experience.html
 release: store
 topic_type: reference
-last_updated: "2026-08-06"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Store - HR Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,9 @@ Version history for the ServiceNow Otto for Employee Experience on the ServiceNo
 
 ## Version history
 
+-   **Version 4.4.4 - November 2026**
+    -   Added support for Claude Sonnet 4.6 and Google Flash 3.5 models as the default for summarization skill
+    -   Retired the older models of Claude and Google Flash
 -   **Version 4.4.3 - August 2026**
 
     Otto rebranding: All references to AIA, Moveworks, or Now Assist are replaced with Otto throughout. You can see Otto as the assistant in all relevant interfaces and documentation.

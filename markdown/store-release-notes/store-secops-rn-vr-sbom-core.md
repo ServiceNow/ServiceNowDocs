@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-vr-sbom-core.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 7
+last_updated: "2026-12-17"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Store - Vulnerability Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the Vulnerability Response SBOM Core application on the Serv
 
 ## Version history
 
+-   **Version 6.6.0 - December 2026**
+    -   Changed:
+        -   CycloneDX uploads no longer need the top-level version field. The specVersion, metadata.component.name, and metadata.component.type fields are still required.
+        -   Optional strict validation is available for CycloneDX 1.6 payloads. It checks component types and scopes against the CycloneDX 1.6 values, requires every component to have a name, requires component lists to be arrays, and rejects components that are nested more than 50 levels deep. Because it can reject payloads that earlier releases accepted, strict validation is off by default. To turn it on, create the system property sn\_sbom\_core.cdx16\_strict\_validation and set it to true.
+        -   The Upload SBOM dialog now lists CycloneDX 1.5 and 1.6 as the supported versions.
+        -   All versions of an application are now processed on the same SBOM ingestion shard. This prevents duplicate application product models when several versions of an application are ingested at the same time.
+    -   Fixed:
+        -   SBOM Core no longer requires the Vulnerability Response software table \(sn\_vul\_software\). CPE software mapping is skipped while the table doesn't exist, and the affected components are processed again after it's available.
+        -   Uploading a CycloneDX file that contains vulnerability analysis details together with a business application no longer fails when the application component vulnerabilities are updated.
+        -   When SBOM Response is installed, the stale and abandoned indicators are now calculated for a component that joins an existing package group during ingestion.
+        -   More user-visible messages in SBOM Core can now be translated.
 -   **Version 6.5.3 - November 2026**
     -   Fixed:
         -   The "Parse BOM" asynchronous business rule has been removed, resolving slow code execution during SBOM ingestion.

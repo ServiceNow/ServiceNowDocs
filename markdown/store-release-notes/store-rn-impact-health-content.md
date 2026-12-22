@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-impact-health-content.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 3
+last_updated: "2026-12-17"
+reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - Impact version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,33 @@ Version history for the ServiceNow® Impact Health Content application on the Se
 
 ## Version history
 
+-   **Version 8.0.2 - December 2026**
+    -   Changed:
+        -   Changed the finding level for sn\_SE11309 \(Avoid Deep Dot-Walking Through Reference Fields\) from Recommend to Suggest.
+        -   Consolidated the overlapping "Differs from Baseline" checks into shared baseline-diff logic.
+    -   Fixed:
+        -   Reduced false positives in sn\_SE10543 for unmodified out-of-box ACLs.
+        -   Reduced false positives in sn\_SE10034 for hardcoded sys\_id values used as gs.getProperty default values.
+        -   Reduced false positives in sn\_SE10277 when glide.security.strict.user\_image\_upload is missing, since the platform default is true.
+        -   Reduced false positives in sn\_SE10961 for dot-walked condition fields, and corrected parsing of OR and whitespace terms.
+        -   Reduced false positives in sn\_SE11182 for write assignments to GlideRecord fields.
+        -   Reduced false positives in sn\_SE11586 and sn\_SE11584 for out-of-box catalog items and record producers.
+        -   Fixed sn\_SE11006 throwing a RhinoEcmaError during scans.
+        -   Fixed the sn\_SE11256 custom function failing with "Cannot find function getUniqueValue".
+        -   Fixed sn\_SE11310 so it can generate findings.
+        -   Updated sn\_SE10899 to remove the outdated glide.script\_processor.admin recommendation.
+        -   Updated sn\_SE10192 to remove the reference to the deprecated glide.login.no\_blank\_password property.
+        -   Resolved overlapping checks sn\_SE10761 and sn\_SE10486, which covered a similar use case.
+        -   Fixed the duplicate-name check in sn\_SE10564.
+        -   Reviewed high-volume definitions sn\_SE10564, sn\_SE10534, sn\_SE11729, and sn\_SE11221 for accuracy.
+        -   Fixed hash generation logic for definitions.
+    -   Removed:
+        -   Removed sn\_SE10292, which duplicated sn\_SE10977.
+        -   Removed sn\_SE10192, which referenced the deprecated glide.login.no\_blank\_password property.
+        -   Removed the redundant checks sn\_SE10761 \(Script Includes\), sn\_SE10762 \(UI Actions\), sn\_SE10764 \(Business Rules\) and sn\_SE10795 \(UI Macros and UI Pages\), now covered by the shared baseline-diff logic.
+-   **Version 7.2.1 - November 2026**
+    -   Changed: Faster CMDB definition scans: Improved scan performance for the sn\_SE11144 and sn\_SE10769 CMDB definitions.
+    -   Fixed: Fixed an issue where the sn\_SE10995 definition generated findings for base system Cost Plan business rules when certain plugins were installed.
 -   **Version 7.1.4 - November 2026**
     -   New:
         -   This release adds 460 Scan Engine definitions as part of the ongoing Health Assessment migration initiative. The new definitions include both global and application-specific health checks across areas such as Performance Analytics, Vulnerability Response, Customer Service Management, HR Service Delivery, GRC, Risk Management, Security Operations, Discovery, Service Mapping, and more.

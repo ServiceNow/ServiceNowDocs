@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-now-assist-itom.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 9
+last_updated: "2026-12-17"
+reading_time_minutes: 10
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,14 @@ Version history for the ServiceNow Otto for ITOM application on the ServiceNow S
 
 ## Version history
 
+-   **Version 2.10.5 - December 2026**
+    -   New:
+        -   AI Specialist onboarding now allows the use of Observability tools for extending investigation and retrieving data, like impact and RC, from 3rd party sources.
+        -   AI Specialist onboarding now notifies admins and managers when required AI skills and agents are turned off. It lists the missing skills and agents and explains how to ask a system administrator to activate them. Actions stay disabled until the skills are activated.
+    -   Changed: All AI skills and agents are now turned off by default for new customers.
+    -   Fixed:
+        -   Fixed the "Closed by AI" alert count \(last 24 hours\) on the AI Specialist card
+        -   Alert insights in the Preview panel and Alert Overview now display consistently for Event Management users and team operators.
 -   **Version 2.10.0 - November 2026**
 
     New: Added the AIOps AI Specialist, now generally available. The specialist triages alerts, investigates probable cause using your CMDB, topology, and operational context, and closes noisy alerts so operators can focus on issues requiring human attention.

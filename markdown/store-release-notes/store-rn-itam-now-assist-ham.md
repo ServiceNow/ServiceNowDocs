@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itam-now-assist-ham.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - IT Asset Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,14 @@ Version history for the ServiceNow Otto for Hardware Asset Management \(HAM\) on
 
 ## Version history
 
+-   **Version 5.2.101 - December 2026**
+
+    AI skills, agents, and workflows now install as inactive by default, so you must activate them before use.
+
+-   **Version 5.2.1 - November 2026**
+    -   To maintain platform reliability and performance, several legacy models that have reached end of support are being retired. Each retired model has been replaced with its current, fully supported successor.
+    -   Retired models: Claude \(small\), GPT \(small\), and Gemini \(small\)
+    -   Replacement models: Claude Haiku 4.5, GPT-5.4 mini, and Gemini 3.5 Flash
 -   **Version 5.1.0 - October 2026**
     -   Updates in this version:
         -   Fixed issues in mixed AI Native SKU scenarios

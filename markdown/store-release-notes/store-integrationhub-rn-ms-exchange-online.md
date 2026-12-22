@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-exchange-online.html
 release: store
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 5
+last_updated: "2026-12-17"
+reading_time_minutes: 7
 breadcrumb: [ServiceNow Store - Integration Hub version history release notes, ServiceNow Store - ServiceNow AI Platform Capabilities version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,44 @@ Version history for the Integration Hub Microsoft Exchange Online Spoke on the S
 
 ## Version history
 
+-   **Version 4.2.1 - December 2026**
+    -   Enhanced:
+        -   Add a flag to skip the unused calendar ID lookup when processing a calendar event
+        -   Thread rich-notification inputs through subscription creation
+        -   Validate and decrypt a rich notification's encrypted event payload
+        -   Ship the rich-notification KMF module, spec, and access grants OOB
+        -   Run subscription renewal more often, so each subscription gets more than one chance before it expires
+        -   Rich Notifications: Capture Event Last Modified Time and Skip Stale Notifications
+        -   Queue and process a rich notification: decrypt, then create or update the event
+        -   A rich notification creates, updates and deletes events and related records
+    -   Fixed:
+        -   Deactivated AI Agents by default
+        -   Look up Messages by User ID action fails on messages without a sender \(drafts\) and its description says 'inbox folder'
+        -   Create Recurring Calendar Events sends start and end date-times unnormalised
+        -   Recurrence Pattern JSON is sent to Graph as a string, not an object
+        -   Look up Schedules action reports 'Time window must not exceed 62 days.' for any unmatched 400
+        -   List actions return only the first Graph page and ignore @odata.nextLink
+        -   Certificate-based authentication enhancements for Mailbox related actions
+        -   Look up MailBox action hides the real failure and mis-handles a single mailbox
+        -   Delete MailBox action's PowerShell script never reads its Display Name input
+        -   Add a hint for "exclude\_attachments" field in Subscriptions table
+        -   Create Calendar Event and Update Calendar Event actions fail on ISO 8601 date-times with 'T'
+        -   Create Recurring Calendar Events action reports 'Provided Recurring Interval in invalid.' for any unmatched 400
+        -   Look up Messages by User ID action uses the Mail Folder ID error handler
+        -   Create Recurring Calendar Events action sends Recurring Start Date and Recurring End Date unconverted
+        -   Look up Schedules action sends Start Date and End Date unconverted
+        -   Subscriptions form does not show Exclude Attachments and Exclude Calendar ID Lookup
+        -   User with an import role can now read the import set and run the Load Data subflow as the user
+        -   User who has sn\_wsd\_rsvsync.admin role can see, run Retrieve reservations, and complete it now
+        -   Error in logs for subscribe webhook action
+        -   User not authorized Error while Testing Subscription Lifecycle Management subflow
+        -   Security constraints prevent displaying information Error in Logs
+        -   Webhook clientState secret stored in plain text in the unprotected notification table
+        -   Batched webhook notifications lose every item after the first
+        -   Malformed webhook body crashes the handler with HTTP 500
+        -   Create or Update Subscription Record never sets the Subscription Created output
+        -   Subscribe Webhook fails when Include Resource Data is not provided
+        -   Webhook handler runs the client state check for every item without a limit
 -   **Version 4.1.3 - November 2026**
 
     Fixed: frequency of scheduled jobs, all day event timezone, and run flow as user

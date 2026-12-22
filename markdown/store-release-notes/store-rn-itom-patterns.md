@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-patterns.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 104
+last_updated: "2026-12-17"
+reading_time_minutes: 107
 breadcrumb: [ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -22,7 +22,36 @@ The ServiceNow Store documentation for IT Operations Management patterns is now 
 
 ## Version history
 
--   **Version 1.35.1 - September 2026**
+-   **Version 1.37.0 - December 2026**
+    -   New:
+        -   Discover AWS Outposts, Outposts sites, and hardware assets, along with their relationships to the virtual machines, storage, subnets, and databases hosted on them.
+        -   Discover Oracle Cloud Infrastructure \(OCI\) Exadata infrastructure, database servers, clusters, nodes, DB homes, and database instances. To store Exadata DB homes and databases in the new classes, set the sn\_itom\_pattern.oci\_exadata\_use\_exadata\_db\_classesproperty to true.
+        -   Discover Oracle databases running on Linux- or UNIX-based operating systems by using a single Oracle Wallet on the MID Server host rather than a wallet on each database host. The MID Server must run on Windows. You can still use a wallet on each database host, but you cannot use both methods at the same time.
+    -   Changed:
+        -   The Oracle HTTP Server pattern populates the Web Server \[cmdb\_ci\_web\_server\] table instead of the Application \[cmdb\_ci\_appl\] table. The pattern also requires permissions to read the application executable and its version.
+        -   The Oracle TNS Listener pattern populates the Oracle Database Listener \[cmdb\_ci\_db\_ora\_listener\] table instead of Application \[cmdb\_ci\_appl\].
+    -   Fixed:
+        -   The Owned By Configuration Item field in the IP Address \[cmdb\_ci\_ip\_address\] table isn't populated with the main CI for HP-UX, Solaris, and Linux servers. \(PRB2097694\)
+        -   The "Oracle OCI - Set API And API Version" pattern builds an incorrect API endpoint for OCI data centers that use a domain other than oraclecloud.com, such as oraclegovcloud.uk. \(PRB2058878\)
+        -   The post sensor in application patterns fails when it creates Software Installation \[cmdb\_sam\_sw\_install\] records on instances where the SAM plugin isn't installed. This fix requires at least Visibility Content version 6.36.0. \(PRB2090541\)
+        -   The "Google Cloud Platform \(GCP\) - Cloud SQL DB" pattern populates the Type field in the Database \[cmdb\_ci\_database\] table with an incorrect value. \(PRB2100842\)
+        -   Discovery of OCI resources writes a very large entry to the MID Server log, causing out-of-memory errors and restarts on instance nodes. \(PRB2099147\)
+        -   The "Oracle - HTTP Server" pattern creates duplicate Oracle HTTP Server CIs and prevents Traffic-Based Discovery from traversing downstream application dependencies. \(PRB2093077\)
+        -   The "Amazon AWS - Managed Workflows for Apache Airflow Environment - Extended Inventory \(LP\)" pattern doesn't create AWS Managed Workflows for Apache Airflow Environment \[cmdb\_aws\_managed\_workflows\_for\_apache\_airflow\_environment\] records for AWS accounts that have more than one environment. \(PRB2076812\)
+        -   In Azure Change Processing, Azure Databricks virtual machines are inserted into the Virtual Machine Instance \[cmdb\_ci\_vm\_instance\] table even when the Databricks exclusion is enabled. \(PRB2091035\)
+        -   Azure uniform scale set VM CIs keep outdated records in the Key Value \[cmdb\_key\_value\] table after a tag value changes, leaving two records for the same tag key. \(PRB2079209\)
+        -   The "IBM Flash System" pattern fails during payload pre-processing when the model can't be resolved, and fails to insert or update Storage Disk \[cmdb\_ci\_storage\_disk\] records for disks that have the same name. \(PRB2091885\)
+        -   The "Azure - Virtual Machine \(LP\)" pattern deletes valid relationships between virtual machines and their network interfaces when the discovery payload spans multiple pages, so the affected virtual machines aren't resolved to an IP and their servers aren't discovered. \(PRB2083737\)
+        -   AWS cloud discovery sensor transactions time out when the deletion strategy removes Subnet Endpoint \[cmdb\_ci\_endpoint\_subnet\] records for a datacenter with a large number of virtual machine instances. \(PRB2089359\)
+        -   The "Oracle - TNS Listener" pattern doesn't populate the Version field on Windows hosts. \(PRB2082012\)
+        -   The "UNIX Cluster - Pacemaker Cluster" pattern sends cluster nodes with no name and cluster resources with no cluster, causing IRE errors during Linux server discovery. \(PRB2150548\)
+        -   The "UNIX Cluster - Pacemaker Cluster" pattern sends cluster resources with no name when a cluster has both grouped and standalone resources, causing MISSING\_MATCHING\_ATTRIBUTES IRE errors during Linux server discovery. \(PRB2102470\)
+        -   Security fixes. \(PRB2118679\)
+        -   The Default view of the Image Registry to Mid Server Mapping \[sn\_itom\_pattern\_image\_registry\_mid\_server\_mapping\] table doesn't show the MID Server field and shows the unused MID servers and Applies to fields instead. \(PRB2074783\)
+        -   The "Amazon AWS - Linux Server \(LP\)" and "Amazon AWS - Windows Server \(LP\)" patterns don't create Linux Server \[cmdb\_ci\_linux\_server\] and Windows Server \[cmdb\_ci\_win\_server\] records for some healthy instances when another instance in the same batch fails the SSM command. \(PRB2142948\)
+        -   The "Oracle - HTTP Server" pattern populates the Version field with an invalid string instead of the Oracle HTTP Server version. \(PRB2093072\)
+        -   The "Next Generation Palo Alto Firewall" pattern uses a DNS-derived hostname instead of the SNMP hostname when the glide.discovery.hostname.dns\_nbt\_trusted property is false. \(PRB2078238\)
+-   **Version 1.35.2 - November 2026**
     -   New:
         -   Discover the following resources:
             -   IBM FlashSystem storage servers, pools, volumes, network adapters, Fibre Channel ports, and controllers
@@ -59,6 +88,7 @@ The ServiceNow Store documentation for IT Operations Management patterns is now 
         -   The "Oracle OCI - Virtual Machine \(LP\)" pattern now discovers the Windows license type for OCI virtual machines \(VMs\), including Bring Your Own License \(BYOL\) and License Included.
         -   The Populate SA and LDC IN CMDB job supports a full resync to reprocess all configuration item \(CI\) records. Configure the sn\_itom\_pattern.populate\_saldc\_full\_resync system property when service accounts or logical datacenters have incorrect or corrupted values for a CI.
     -   Fixed:
+        -   The serial number of a Linux Server CI changes on every Discovery run, which creates duplicate CIs when other sources match on serial number. \(PRB2141298, PRB2128486\)
         -   Kubernetes Pattern Discovery consumed excessive memory on application nodes while retiring stale containers after a restart. Discovery now processes container data page by page, so cleanup completes in large Kubernetes environments. \(PRB2094528\)
         -   Cloud Discovery — Some cloud resource types are missing from the cloud resource type table, so some cloud resources aren't classified during discovery. \(PRB1899462\)
         -   Clustered Fortinet firewalls return incorrect individual IP addresses during discovery. \(PRB1967887\)

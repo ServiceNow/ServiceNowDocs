@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-wsd-workplace-services-kiosk.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - Workplace Service Delivery version history release notes, ServiceNow Store - Employee Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,10 @@ Version history for the Workplace Services Kiosk application on the ServiceNow S
 
 ## Version history
 
+-   **Version 1.5.10 - December 2026**
+    -   Fixed:
+        -   The kiosk could show an error message while setting up the devices.
+        -   An incorrect font was used when the Kiosk device was not yet set up.
 -   **Version 1.5.9 - October 2026**
     -   Fixed
         -   Kiosk devices could be timed out if the session expired prematurely.

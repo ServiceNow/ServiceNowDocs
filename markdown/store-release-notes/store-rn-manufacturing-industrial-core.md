@@ -47,5 +47,5 @@ Version history for the Industrial Core on the ServiceNow Store.
     Industrial Core plugin allows to package pre-requisite tables for integrations and OT licensing. The Industrial core plugin serves as a centralized solution for OT-specific utilities and data model changes. For example, the ot\_class\_mapping\_base is specifically required for OT SGC connectors who want to leverage the class mappings in a table.
 
 
-**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-manufacturing-highlights.md)
+**Parent Topic:**[ServiceNow Store - Operational Technology version history release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-rn-operational-technology.md)
 

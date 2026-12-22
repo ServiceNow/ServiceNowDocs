@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-telecom-proactive-service-exp-workflows.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 14
+last_updated: "2026-12-17"
+reading_time_minutes: 17
 breadcrumb: [ServiceNow Store - Technology Provider Service Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,31 @@ Version history for the Proactive Service Experience Workflows application on th
 
 ## Version history
 
+-   **Version 8.20.0 - December 2026 \(Brazil\)**
+    -   New:
+        -   Customers can now view order history directly in the portal. The portal displays a list of past orders with status and details, allowing users to track and reference previous purchases.
+        -   Admins can now configure notification preferences for portal users. Notification settings are available in the admin panel, enabling tailored alerts for order updates and account changes.
+    -   Changed:
+        -   Order tracking now updates in real time. The portal reflects order status changes immediately, improving visibility for customers monitoring shipments.
+        -   The portal dashboard layout has been revised for easier navigation. Key actions and information are now grouped more intuitively, reducing steps to access common features.
+    -   Fixed:
+        -   Duplicate orders no longer appear in the order history list. The issue causing repeated entries has been resolved.
+        -   Notification emails now send reliably when orders are shipped. Delivery failures have been addressed.
+        -   The dashboard no longer displays incorrect account balances. Account information updates accurately after transactions.
+-   **Version 8.10.0 - December 2026 \(Zurich\)**
+    -   New:
+        -   Product Adoption Roadmap Versioning enables full version history and restore actions. Users can now publish, view, and revert to previous versions of Product Adoption Roadmap records, with each version tracked in a dedicated version history. The UI provides a "Reverted to this" action, and version lists display all available versions. Versioning is enforced via granular access controls, and admins can manage permissions independently for each Use Case table.
+        -   Granular Use Case access control allows independent role assignment for Use Case tables. Admins can now assign read, write, and delete permissions specifically for Base Use Case, Supported Use Case, and Use Case Solution Map tables, decoupling these from broader capability roles. Audit logging and bulk role assignment are supported for streamlined administration.
+        -   Customer Discovery Hub introduces governed lifecycle management for business challenges, needs, expectations, and use cases. Customers can now create, qualify, and publish Business Challenges, Business Needs, Business Expectations, and Customer Use Cases anchored to their customer relationships. Qualifying a Business Challenge automatically creates a linked Business Need in Draft state. Customer Use Cases can be mapped to product capabilities and published for broader visibility.
+        -   Role-based access control and query range coverage are now available for all new Customer Discovery Hub tables. Viewer, writer, and delete roles are provided out of the box, with full access control and query range enforcement for compliance.
+        -   Validation logic is extensible via a customer-editable script include. Customers can override specific out-of-box validation methods without modifying platform code.
+    -   Changed:
+        -   PAR Versioning UI and workspace forms have been updated for improved clarity and workflow. The workspace view now restricts related lists to PAR Version records, and form layouts have been revised for easier navigation and visibility of version history. Confirmation dialogs and audit notes are provided for revert actions.
+        -   PAR Version auto-refresh updates the Kanban board in real time. The PAR Kanban board now automatically refreshes to reflect the latest version status after changes, ensuring users always see current information.
+        -   Use Case role containment chains and UI surfaces have been revised to reference new granular roles. All business rules and ACLs now enforce access based solely on the new Use Case role family, with UI hints and tooltips added for administrators.
+        -   SDWAN application files have been migrated to Telecom Core. All decision tree test files and related data have been moved, and SDWAN flow tests now run within the core app. The plugin name has been updated, and build errors have been resolved. The Fluent SDK framework is now used for the migrated files, with Jest and Mocha test runners integrated for both legacy and new code paths.
+        -   PAR Versioning &amp; Use Case Access Control foundational data model introduced. Product Achievement Records can now track which published version is currently active, and Use Case access is managed through a dedicated role family, independent of broader capability roles.
+    -   Removed: SDWAN-specific files, including decision multi result and decision question files, have been removed from Telecom Core. Test files that are no longer relevant after the migration have also been deleted.
 -   **Version 8.8.0 - October 2026 \(Brazil\)**
 
     No new features are released.

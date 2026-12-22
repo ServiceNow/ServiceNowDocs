@@ -218,6 +218,8 @@ Version history for the ServiceNow® Integrated Risk Management Standard applica
 Version history for the Matrix report application on the ServiceNow Store.
 -   **[ServiceNow Otto for Third-party Risk Management \(TPRM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-now-assist-tprm.md)**  
 Version history for the ServiceNow® ServiceNow Otto for Third-party Risk Management \(TPRM\) application on the ServiceNow Store.
+-   **[Now Assist Virtual Agent Web App Extended release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-na-va-web-app-extended.md)**  
+Version history for the ServiceNow® Now Assist Virtual Agent Web App Extended application on the ServiceNow Store.
 -   **[Operational Sustainability Integration with Socialsuite release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-operational-sustainability-int-socialsuite.md)**  
 Version history for the ServiceNow® Operational Sustainability Integration with Socialsuite application on the ServiceNow Store.
 -   **[Operational Sustainability Integration with Workday release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-operational-sustainability-int-workday.md)**  
@@ -266,7 +268,7 @@ Version history for the ServiceNow® smart-assessment-designer application on th
 Version history for the Smart Assessment Migration tools application on the ServiceNow Store.
 -   **[Third-party Risk Management Advanced release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-third-party-risk-mgmt-advanced.md)**  
 Version history for the ServiceNow® Third-party Risk Management Advanced application on the ServiceNow Store.
--   **[Third-party Risk Management Prime release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-third-party-risk-mgmt-prime.md)**  
+-   **[Third-party Risk Management Prime release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-mgmt-prime.md)**  
 Version history for the ServiceNow® Third-party Risk Management Prime application on the ServiceNow Store.
 -   **[Third-party Risk Management Professional Plus release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/store/markdown/store-release-notes/store-grc-rn-third-party-risk-management-professional-plus.md)**  
 Version history for the ServiceNow® Third-party Risk Management Professional Plus application on the ServiceNow Store.

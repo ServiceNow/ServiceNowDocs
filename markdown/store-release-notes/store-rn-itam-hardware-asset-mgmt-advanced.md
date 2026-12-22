@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itam-hardware-asset-mgmt-advanced.html
 release: store
 topic_type: reference
-last_updated: "2026-10-08"
-reading_time_minutes: 1
+last_updated: "2026-12-17"
+reading_time_minutes: 2
 breadcrumb: [ServiceNow Store - IT Asset Management version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -17,6 +17,13 @@ Version history for the ServiceNow® Hardware Asset Management - Advanced applic
 **Important:** For details on system requirements and family compatibility, view the application listing on the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website.
 
 ## Version history
+
+-   **Version 1.2.0 - December 2026**
+    -   AI skills, AI agents, and agentic workflows install as inactive by default, so you must activate them before use.
+    -   Note: When you upgrade from an earlier version, existing activation settings remain unchanged.
+-   **Version 1.1.1 - November 2026**
+
+    To improve transparency and consistency, Hardware Asset Management \(Prime\) no longer uses generic model references \(such as “small” or “large”\). All model prompts and configurations now reference specific model versions.
 
 -   **Version 1.0.16 - October 2026**
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-secops-rn-dlp-incident-response-integration-symantec.html
 release: store
 topic_type: reference
-last_updated: "2026-06-11"
-reading_time_minutes: 4
+last_updated: "2026-12-17"
+reading_time_minutes: 6
 breadcrumb: [ServiceNow Store - Security Incident Response version history release notes, ServiceNow Store - Security Operations version history release notes, ServiceNow Store version history release notes]
 ---
 
@@ -18,6 +18,17 @@ Version history for the DLP Incident Response integration with Symantec applicat
 
 ## Version history
 
+-   **Version 1.3.3 - December 2026**
+    -   Fixed:
+        -   Matched content from a Symantec DLP incident is now returned only to users who can read that DLP incident \(whether live or archived\).
+        -   Users who can open the incident, including DLP analysts, assignees, delegates, and approvers, still see matched content as before.
+        -   Saving a profile with One-Time Retrieval on now validates Since Date: an empty date, a future date, or one older than 3 months is rejected, and the form clears an out-of-range date. The error now shows under Since Date.
+        -   Download File and evidence preview failures for Symantec DLP incidents are now logged in System Logs with the incident number, Symantec incident ID, and failure reason, including when evidence is not available in Symantec.
+        -   Improved error logging in the Symantec DLP integration. System logs now include the exception reason and corrected method prefixes, which makes troubleshooting easier.
+        -   Fixed an issue where Validate Filter on a Symantec DLP Incident Profile failed for a valid API filter pasted from documentation or other rich-text sources. Scheduled ingestion also failed for a saved filter containing these characters, and now works. The stored filter is not changed.
+        -   Invalid filters now show “Validation failure: API filter is not valid JSON” instead of a generic validation failure. Other API validation errors are logged in System Logs with the response code and error message.
+        -   Fixed an intermittent issue where Symantec DLP custom attributes were sometimes not imported after a new DLP Incident Response Integration with Symantec configuration was saved. The version and custom-attribute fetch now starts only after all configuration details \(endpoint URL, username, password, deployment type, and MID application\) are saved, so attributes are imported every time.
+        -   For Symantec DLP integrations using on-premises \(MID server\) deployment, DLP incidents now have File Permissions populated, and custom attributes are enriched when Symantec reports them. Previously, enrichment failed without any visible error in the flow, and the only trace was a ReferenceError: "gs" is not defined entry in the syslog and MID server logs. Cloud deployments are not affected.
 -   **Version 1.3.2 - June 2026**
     -   Fixed:
         -   Fixed the issue of the bi-directional synchronization not functioning correctly from ServiceNow to Symante

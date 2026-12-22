@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/store-release-notes/store-rn-itom-service-observability.html
 release: store
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-17"
 reading_time_minutes: 4
 breadcrumb: [ServiceNow Store - ITOM AIOps version history release notes, ServiceNow Store - IT Operations Management version history release notes, ServiceNow Store version history release notes]
 ---
@@ -18,6 +18,11 @@ Version history for the Service Observability application on the ServiceNow Stor
 
 ## Version history
 
+-   **Version 1.17.7 - December 2026**
+    -   Fixed:
+        -   Fixed the entity name shown in tooltips on Dynatrace-based charts.
+        -   Improved error handling for edge cases in Analyze Service and Analyze dashboard.
+        -   Aligned chart titles across Prometheus and overview charts for a consistent display.
 -   **Version 1.16.11 - September 2026**
 
     Fixed: Small cosmetic updates to the "Recommended" tab of the data mapping experience.
