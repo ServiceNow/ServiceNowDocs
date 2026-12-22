@@ -114,6 +114,8 @@ Customers can extend the Case table to handle different types of cases. Each ext
 
 When creating cases, customer service agents select the case type that corresponds to the customer issue.
 
+**Note:** After a case is created, you can't change its case type. Make sure that the correct case type is selected when the case is created, whether an agent creates it, a customer submits it from the portal, or it's generated from an email.
+
 -   In CSM Configurable Workspace and CSM Agent Workspace, agents select a case type from the [case type selector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-case-type-select-modals.md).
 -   In the platform interface, agents select a case type from an interceptor.
 

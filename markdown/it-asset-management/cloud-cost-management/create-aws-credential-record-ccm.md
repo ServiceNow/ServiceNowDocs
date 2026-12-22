@@ -18,7 +18,7 @@ Create a record of the AWS credentials in Cloud Cost Management.
 
 ## Before you begin
 
-Role required: insights\_admin \[sn\_clin\_core.insights\_admin\] or admin
+Role required: discovery\_admin
 
 ## Procedure
 
@@ -33,7 +33,7 @@ Role required: insights\_admin \[sn\_clin\_core.insights\_admin\] or admin
     |Field|Description|
     |-----|-----------|
     |Name|Unique and descriptive name for the AWS credentials.|
-    |Active|Option to use the credential.|
+    |Active|Option to enable the credentials for use.|
     |Access Key ID|The Access key ID that you generated on the AWS Management Console.|
     |Secret Access Key|The Secret access key that you generated on the AWS Management Console.|
 

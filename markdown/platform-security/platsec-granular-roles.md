@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/pla
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [Granular admin roles, platform security admin roles, ServiceNow security admin roles, security admin, security roles, access management, security assigning roles, maintain security, enforce conformance]
 breadcrumb: [Granular admin roles]
 ---
@@ -250,7 +250,7 @@ privileged\_role\_config\_admin
 
 </td><td>
 
-Role required to grants full access to manage role configurations in the Identity Center, including adding, deleting, creating, reading, and viewing reports in the **sys\_icenter\_role\_config** table. To learn more, see [Identity Metrics for administrators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/identity/identity-center-for-admin.md).
+Role required to grants full access to manage role configurations in the Identity Center, including adding, deleting, creating, reading, and viewing reports in the **sys\_icenter\_role\_config** table. To learn more, see [Identity Metrics for administrators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/identity/identity-center-for-admin.md). For the list of high privilege roles, see [High privilege roles in Identity Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/identity/identity-center-high-privilege-roles.md).
 
 </td></tr><tr><td>
 
@@ -384,7 +384,7 @@ Self-Register to ServiceNow instance
 
 </td><td>
 
-external\_user\_self\_registration\_admin
+user\_registration\_admin
 
 </td><td>
 

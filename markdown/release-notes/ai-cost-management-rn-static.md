@@ -1,13 +1,14 @@
 ---
 title: AI Cost Management release notes
-description: The ServiceNow AI Cost Management application gives you comprehensive visibility and control over your AI spend and usage. The application consolidates cost and usage data from your external AI accounts, helping you track and optimize the total AI spend across your organization. See the following sections for release notes by version.Version 1.0 is the initial release of AI Cost Management.
+description: The ServiceNow AI Cost Management application gives you comprehensive visibility and control over your AI spend and usage. The application consolidates cost and usage data from your external AI accounts, helping you track and optimize the total AI spend across your organization. See the following sections for release notes by version.Version 2.0 of AI Cost Management brings OpenAI and Amazon Web Services \(AWS\) AI spend alongside your existing AI vendors. A new user role gives users outside the admin group a view of the AI spend for themselves and their team.Version 1.0 is the initial release of AI Cost Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/ai-cost-management-rn-static.html
 release: australia
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Asset Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 3
+keywords: [OpenAI, AWS, Amazon Bedrock, Amazon SageMaker, spend limits, manager hierarchy]
+breadcrumb: [Asset Management release notes, Product release notes]
 ---
 
 # AI Cost Management release notes
@@ -33,6 +34,25 @@ See [AI Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 **Parent Topic:**[Asset Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/it-asset-management-rn-landing.md)
 
+## Version 2.0
+
+Version 2.0 of AI Cost Management brings OpenAI and Amazon Web Services \(AWS\) AI spend alongside your existing AI vendors. A new user role gives users outside the admin group a view of the AI spend for themselves and their team.
+
+### What's new
+
+-   **[OpenAI ChatGPT Enterprise integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/add-integration-openai.md)**
+
+    Import cost and usage data from a ChatGPT Enterprise account and review it on the Home view and Spend page. Set OpenAI spend limits at the department, cost center, and user level, and see spend and tokens for each user based on the user attribution that OpenAI reports
+
+-   **[AWS AI services integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/add-integration-aws.md)**
+
+    Bring spend for Amazon Bedrock, Amazon SageMaker, and other AWS AI services into AI Cost Management. Analyze AWS AI spend for each service account by product, model, model provider, service account, and region, and break down consumption spend over time by charge type or cost category. Drill into dedicated pages for Amazon Bedrock, Amazon SageMaker, and other AWS AI services.
+
+-   **[Team spend for AI Cost Management users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/view-team-ai-spend.md)**
+
+    Give people outside your AI cost admin group a view of their own AI spend plus the spend of everyone who reports to them, based on the manager hierarchy in the user table. Users with the AI Cost Management user role see the Home view, Spend page, user alerts, and assigned subscription seats scoped to their team, while admin-only areas stay hidden.
+
+
 ## Version 1.0
 
 Version 1.0 is the initial release of AI Cost Management.
@@ -47,7 +67,7 @@ Version 1.0 is the initial release of AI Cost Management.
 
     Use the Home view to review active alerts, total AI spend across Claude and Copilot, and top spenders for a given time period.
 
--   **[View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/view-ai-usage-spend.md)**
+-   **[View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/view-ai-usage-spend.md)**
 
     Review month-over-month trends and see spend attributed to products, models, cost centers, departments, and users. Drill down to view spend broken down even further.
 

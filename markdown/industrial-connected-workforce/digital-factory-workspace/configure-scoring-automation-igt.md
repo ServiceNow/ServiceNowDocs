@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Industrial Guided Tasks, Configure, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Configure scoring and automation in Industrial Guided Tasks

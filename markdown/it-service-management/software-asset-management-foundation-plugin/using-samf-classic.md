@@ -16,8 +16,6 @@ breadcrumb: [Basic Software Asset Management, ITSM Software Asset Management, As
 
 Using Basic Software Asset Management classic.
 
--   **[Software Asset Management Foundation dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/software-asset-management-foundation-plugin/c_SAMDashboardSAMF.md)**  
-View compliance and true-up cost trend charts on the Software Asset Management Foundation dashboard.
 -   **[Run Basic Software Asset Management software reconciliation in classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/software-asset-management-foundation-plugin/t_RunReconciliationSAMF.md)**  
 Reconciliation is run as a scheduled job \(default is weekly\), but you can also run reconciliation manually to reconcile software products in your environment on demand.
 -   **[View Basic Software Asset Management software model results in classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/software-asset-management-foundation-plugin/t_ViewSWModelResultsSAMF.md)**  

@@ -14,7 +14,7 @@ breadcrumb: [Reference, Workflow Data Fabric Home, Workflow Data Fabric]
 
 ServiceNow Otto for Workflow Data Fabric \(WDF\) includes the oneExtend LLM skill that guides you through integration setup.
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 The oneExtend LLM skill is included with the ServiceNow Otto for WDF experience. Follow the instructions in [Configure ServiceNow Otto for Workflow Data Fabric \(WDF\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/configure-now-assist-for-workflow-data-fabric.md) to install the plugin.
 

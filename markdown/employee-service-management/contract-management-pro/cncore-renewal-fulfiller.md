@@ -11,6 +11,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 4
 keywords: [Renewal request, Fulfiller, Renewal workflow, Executed renewal contract]
 breadcrumb: [Contract renewals, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a renewal request

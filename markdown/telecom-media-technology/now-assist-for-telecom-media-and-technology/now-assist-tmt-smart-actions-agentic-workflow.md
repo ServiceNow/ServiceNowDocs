@@ -31,13 +31,13 @@ The Smart Actions for Telecom agentic workflow supports these tables:
 
 Role required: `sn_tmt_agentic_ai.smart_actions_agent`
 
-**Note:** The Smart Actions for Telecom agentic workflow is available in read-only mode. Before using the workflow, you must make a copy and adjust the settings according to your requirements. See  for details.
+**Note:** The Smart Actions for Telecom agentic workflow is available in read-only mode. Before using the workflow, you must make a copy and adjust the settings according to your requirements. See [Duplicate an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/clone-aia-usecase.md) for details.
 
 ## Role masking
 
 Required role: `sn_tmt_agentic_ai.smart_actions_agent`
 
-Agentic workflows and their AI agents use role masking to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see Define security controls for an agentic workflow.
+Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/implement-aias-security-new.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
 ## Access the Smart Actions for Telecom agentic workflow
 
@@ -46,7 +46,7 @@ To access the agentic workflow:
 1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage**.
 2.  Select **Smart Actions for Telecom**.
 
-To create an agentic workflow, see .
+To create an agentic workflow, see [Create an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-use-case-ai-agents.md).
 
 ## Test the agentic workflow
 
@@ -55,13 +55,13 @@ To access the use case testing page:
 1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Testing**.
 2.  On the Overview page, select **Smart Actions for Telecom**.
 
-To test the use case, see .
+To test the use case, see [Manually test the execution of an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/test-aia-use-case.md).
 
 ## AI agents used in the Smart Actions for Telecom agentic workflow
 
 The following AI agent is used to execute the instructions for the agentic workflow.
 
-To create an AI agent, see .
+To create an AI agent, see [Create an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-next-best-action-agent.md).
 
 |AI agent|AI agent role|
 |--------|-------------|

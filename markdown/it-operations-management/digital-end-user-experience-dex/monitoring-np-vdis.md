@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [non-persistent vdi, vdi monitoring, agent client collector, acc, golden image, logon script, logoff script, vmware, persistent storage, certificate registration, desktop session monitoring]
 audience: administrator
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+category: Digital End User Experience
 ---
 
 # Non-persistent VDI monitoring configuration

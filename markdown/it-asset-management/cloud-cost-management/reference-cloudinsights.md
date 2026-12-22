@@ -19,7 +19,7 @@ Reference topics provide additional information about the lists and forms that y
 -   **[Domain separation and Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/domain-separation-cloudin.md)**  
 Domain separation is unsupported for Cloud Cost Management. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
 -   **[Cloud Cost Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/cloud-insights-roles.md)**  
-You assign Cloud Cost Management roles to user groups and to individual users based on user activities and responsibilities.
+Roles are installed with the activation of the Cloud Cost Management application.
 -   **[Components installed with Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/installed-with-ci.md)**  
 Several types of components are installed with activation of the Cloud Cost Management application, including tables, user roles, and scheduled jobs.
 -   **[System properties for Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/sys-pro-ci.md)**  

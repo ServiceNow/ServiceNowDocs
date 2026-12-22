@@ -1,21 +1,25 @@
 ---
 title: Azure SQL Server pattern-based discovery
-description: Discovery and Service Mapping Patterns finds Azure SQL Server virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+description: Discovery and Service Mapping Patterns finds Azure SQL Server on virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/discovery-and-service-mapping-patterns/azure-sql-server-pattern.html
 release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-17"
-reading_time_minutes: 1
+last_updated: "2026-11-16"
+reading_time_minutes: 2
 keywords: [Azure SQL Server, Azure discovery, Azure patterns, SQL Server pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
 
 # Azure SQL Server pattern-based discovery
 
-Discovery and Service Mapping Patterns finds Azure SQL Server virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+Discovery and Service Mapping Patterns finds Azure SQL Server on virtual machines in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+
+The Azure - SQL Server \(LP\) pattern discovers SQL Server on Azure virtual machines, an infrastructure as a service \(IaaS\) offering.
+
+The Azure DataBase \(LP\) pattern discovers Azure platform as a service \(PaaS\) databases, such as Azure SQL Database and Azure SQL Managed Instance. For more information, see [Azure Database pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/azure-database-pattern.md).
 
 ## Pattern-based discovery and mapping requirements
 

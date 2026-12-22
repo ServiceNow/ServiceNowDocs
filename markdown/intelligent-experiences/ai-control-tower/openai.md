@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for OpenAI
-description: The AI Service Graph Connector for OpenAI enables you to discover and import AI models and track model usage from your OpenAI environment into ServiceNow Control Tower.
+description: The AI Service Graph Connector for OpenAI enables you to discover and import AI models and track model usage from your OpenAI environment into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/openai.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-06-30"
 reading_time_minutes: 1
-breadcrumb: [Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for OpenAI
 
-The AI Service Graph Connector for OpenAI enables you to discover and import AI models and track model usage from your OpenAI environment into ServiceNow Control Tower.
+The AI Service Graph Connector for OpenAI enables you to discover and import AI models and track model usage from your OpenAI environment into ServiceNow Super Intelligence Control Tower.
 
 ## Download apps from the Store
 

@@ -7,7 +7,7 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Manage lookups and scans, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -41,9 +41,9 @@ Use this catalog item to trigger a vulnerability scan on one or more configurati
     |Configuration item|In the **Configuration Item to scan** field, select the CI to be scanned.|
     |IP addresses|In the **IP addresses to scan** field, enter the IP addresses, separated by commas.|
 
-5.  When you have made your selections, click **Submit**.
+5.  When you have made your selections, select **Submit**.
 
-    If an observable is found, an indicator is created, according to STIXX standards.
+    If an observable is found, an indicator is created, according to STIX standards.
 
 6.  To view the status and/or results of the scans, navigate to **Self-Service** &gt; **My Requests**.
 

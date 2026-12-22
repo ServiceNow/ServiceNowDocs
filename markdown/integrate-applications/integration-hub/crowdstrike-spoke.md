@@ -38,6 +38,9 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 
 -   ServiceNow Integration Hub Runtime \(com.glide.hub.integration.runtime\)
 -   ServiceNow Integration Hub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
 
 **Note:** Some of these plugins are licensable features and require appropriate licenses when used outside the spoke implementation.
 

@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 6
 keywords: [Exploring, Now Assist, Virtual Agent, LLM, NLU, Natural Language Understanding, Large language model, skills]
 breadcrumb: [ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring ServiceNow Otto for Virtual Agent

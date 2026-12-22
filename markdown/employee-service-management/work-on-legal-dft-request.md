@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-mana
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Manage, Legal Digital Forensics, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a digital forensic request

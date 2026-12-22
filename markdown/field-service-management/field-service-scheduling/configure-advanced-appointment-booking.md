@@ -28,3 +28,10 @@ The steps for configuring Advanced Appointment Booking are:
 4.  [Create an Appointment schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-sched.md)
 5.  \(Optional\) [Create an Appointment Schedule Override](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-sched-override.md)
 
+**Related topics**  
+
+
+[Configure Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/configure-appointment-booking.md)
+
+[Managing appointments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/appointment-booking/managing-appointments.md)
+

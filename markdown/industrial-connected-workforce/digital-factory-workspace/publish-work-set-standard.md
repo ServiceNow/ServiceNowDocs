@@ -11,6 +11,7 @@ last_updated: "2026-09-03"
 reading_time_minutes: 1
 keywords: [publish work set standard, create work set]
 breadcrumb: [Standard and task life cycles, Industrial Standards, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Publish a work set standard

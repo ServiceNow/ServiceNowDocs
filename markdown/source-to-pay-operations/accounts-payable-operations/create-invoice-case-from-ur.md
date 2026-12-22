@@ -23,8 +23,8 @@ Role required: Users must be part of the Accounts Payable Universal Request grou
 
 Plugins required:
 
--   Universal Request for Source-to-Pay Operations Plugin \[sn\_fsc\_ur\_common\] plugin \(contains dependent plugin Universal Request Plugin \[com.snc.universal\_request\]\)
--   Invoice Case Management \[com.sn\_ap\_cm\].
+-   Universal Request for Source-to-Pay Operations Plugin \[sn\_fsc\_ur\_common\] plugin \(contains dependent plugin Universal Request Plugin \[snc.universal\_request\]\)
+-   Invoice Case Management \[sn\_ap\_cm\].
 
 Users can also create own groups. For more information on creating own service- specific-assignment groups see, Universal Request is raised in the Employee Center or Supplier portal.
 

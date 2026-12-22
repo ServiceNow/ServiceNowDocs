@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Approving orders, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Validate the related items of a customer order for its compatibility
@@ -48,7 +50,7 @@ Validations occur at two levels:
 
 5.  To validate the related items of the customer order, select the more actions icon \[Omitted image "more-options.png"\] Alt text: and select **Validate Related Items**.
 
-<table id="choicetable_xbn_3v1_c5b"><tbody><tr><td id="d73979e160">
+<table id="choicetable_xbn_3v1_c5b"><tbody><tr><td id="d75867e164">
 
 **If the validation is successful**
 
@@ -58,7 +60,7 @@ The ServiceNow AI Platform displays the following message:Provided related inven
 
 This message confirms that the order information doesn't require any additional input and you can proceed to the next steps of the order fulfillment.
 
-</td></tr><tr><td id="d73979e175">
+</td></tr><tr><td id="d75867e179">
 
 **If the validation is unsuccessful**
 

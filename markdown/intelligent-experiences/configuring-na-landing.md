@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-10-22"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, Admin, HRSD, HR Service Delivery, Creator]
 breadcrumb: [AI Admin Hub, Enable AI experiences]
 ---
@@ -34,9 +34,7 @@ You must activate ServiceNow Otto panel assistants before using them.
 -   **[Enable voice input for ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-voice-input-for-now-assist-panel.md)**  
 Give users the option to use their voice when interacting with the ServiceNow Otto panel to make the panel more accessible. Voice input enables you to use the panel without needing to use a keyboard.
 -   **[Configure disambiguation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/nava-configure-disambiguation-manually.md)**  
-Configure the disambiguation property that controls when the assistant asks clarifying questions before responding to a ServiceNow Otto for Virtual Agent or ServiceNow Otto panel user request.
--   **[Configure response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/nava-configure-response-feedback-manually.md)**  
-Configure the response feedback options that appear when users select thumbs up or thumbs down on a ServiceNow Otto for Virtual Agent or ServiceNow Otto panel response.
+Configure the disambiguation property or attribute that controls when the assistant asks clarifying questions before responding to a ServiceNow Otto for Virtual Agent or ServiceNow Otto panel user request.
 -   **[Configure processing messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/nava-configure-processing-messages-manually.md)**  
 For ServiceNow Otto panel premium chat, configure processing messages to control the status updates that appear in the chat interface while ServiceNow Otto works on a request. You can customize the text of processing messages to better reflect your organization's terminology or the specific actions your AI agents perform.
 

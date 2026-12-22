@@ -1,39 +1,39 @@
 ---
-title: Security Attributes Fundamentals
-description: A Security Attribute is highly configurable piece of information about a Subject or it’s Environment, when used in access controls, enables fine grain security configuration in a non-complex way.
+title: Security attributes fundamentals
+description: Security attributes are highly configurable pieces of information about a user or their session, When used in access controls, security attributes enable fine grained security configuration in a non-complex way.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/access-control/security-attribute-fundamentals.html
 release: australia
 product: Access Control
 classification: access-control
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-18"
 reading_time_minutes: 1
 breadcrumb: [Security Attributes, Access Management]
 ---
 
-# Security Attributes Fundamentals
+# Security attributes fundamentals
 
-A Security Attribute is highly configurable piece of information about a Subject or it’s Environment, when used in access controls, enables fine grain security configuration in a non-complex way.
+Security attributes are highly configurable pieces of information about a user or their session, When used in access controls, security attributes enable fine grained security configuration in a non-complex way.
 
 ## Overview
 
-Security Attributes offer an alternative method for access control via role definitions to currently practiced ACL\(Access Control Lists\) configuration. Security Attributes offer several advantages to ACL-based configurations:
+Security attributes offer an alternative to Access Control List \(ACL\) methods for configuring access control via role definitions. Using security attributes offers the following advantages over ACL-based configurations:
 
--   **Better Security**
+-   **Better security**
 
-    Improved permissions evaluation obfuscation ensures that your organization remains secure.
+    Improved permissions evaluation obfuscation helps keep your organization secure.
 
--   **Human Readable**
+-   **Human readable**
 
-    Security Attributes are designed to simplify the creation and ease of use of security permissions.
+    Security attributes are designed to simplify the creation and ease of use of security permissions.
 
--   **Flexible Security**
+-   **Flexible security**
 
     Build persona definitions from both Out-of-Box configuration in combination with customer defined personas.
 
--   **Logging and Auditing**
+-   **Logging and auditing**
 
-    Security Attributes offer detailed auditing and logging to give more insight to security measures and theory.
+    Security attributes offer detailed auditing and logging to give more insight to security measures and theory.
 
 

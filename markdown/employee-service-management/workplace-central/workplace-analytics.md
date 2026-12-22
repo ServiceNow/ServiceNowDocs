@@ -70,3 +70,5 @@ For more information about how to use Workplace Analytics, see [Working with Wor
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

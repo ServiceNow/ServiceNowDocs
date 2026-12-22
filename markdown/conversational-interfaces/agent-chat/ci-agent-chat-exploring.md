@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Agent Chat, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Agent Chat
@@ -35,7 +36,7 @@ Virtual chat conducts a survey before and after the Agent Chat conversation. The
 |Download a transcript of the conversation between the agent and the requester.|[Chat transcript downloads for requesters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/agent-chat/ci-chat-transcripts.md)|Requester|
 |Carry out a conversation in another language.|[Dynamic Translation for Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/agent-chat/ci-dtac-overview.md)|Agent, requester|
 |Start conversations with requesters on the messaging app they choose.|[Agent-Initiated Messaging Interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/agent-chat/agent-init-messg-interface.md)|Agent, requester|
-|Read a summary of the chat. Available only if you have Now Assist installed.||Agent|
+|Read a summary of the chat. Available only if you have Now Assist installed.|[Configure chat summarization and chat reply recommendation skills in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-chat-summarization-in-the-now-assist-admin-console.md)|Agent|
 
 ## Routing chats
 

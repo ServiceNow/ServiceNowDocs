@@ -1,5 +1,5 @@
 ---
-title: Add an OT group with ServiceNow Otto for Setup
+title: Add an OT group with Setup Agent
 description: Add an Operational Technology \(OT\) group so you can organize users and assign roles per group.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/add-users-assignment-group-sn-otto-setup-ot.html
@@ -10,7 +10,7 @@ reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Setup, Operational Technology]
 ---
 
-# Add an OT group with ServiceNow Otto for Setup
+# Add an OT group with Setup Agent
 
 Add an Operational Technology \(OT\) group so you can organize users and assign roles per group.
 
@@ -57,7 +57,7 @@ Role required: admin
 
 ## What to do next
 
-[Assign OT roles to a user or group with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/assign-roles-sn-otto-setup-ot.md)
+[Assign OT roles to a user or group with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/assign-roles-sn-otto-setup-ot.md)
 
 **Parent Topic:**[Use Operational Technology Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/use-ot-setup.md)
 

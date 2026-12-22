@@ -124,7 +124,5 @@ Not applicable.
 **Related topics**  
 
 
-[Microsoft Active Directory v2 Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/ms-ad-v2-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.ms-ad-v2-spoke]
 

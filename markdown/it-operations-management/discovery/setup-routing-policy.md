@@ -1,20 +1,20 @@
 ---
 title: Set up routing policy for automated certificate management
-description: Set up a routing policy to automate your Certificate Inventory and Management. Creating a policy based on Certificate Authority \(CA\), environment, and other features confirms efficient TLS certificate management.
+description: Set up a routing policy to automate your Certificate Inventory and Management. Creating a policy based on Certificate Authority \(CA\), environment, and other features confirm efficient TLS certificate management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/discovery/setup-routing-policy.html
 release: australia
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 3
+last_updated: "2026-09-10"
+reading_time_minutes: 4
 breadcrumb: [Automated certificate management for TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
 # Set up routing policy for automated certificate management
 
-Set up a routing policy to automate your Certificate Inventory and Management. Creating a policy based on Certificate Authority \(CA\), environment, and other features confirms efficient TLS certificate management.
+Set up a routing policy to automate your Certificate Inventory and Management. Creating a policy based on Certificate Authority \(CA\), environment, and other features confirm efficient TLS certificate management.
 
 ## Before you begin
 
@@ -24,12 +24,19 @@ Role required: pki\_admin or admin
 
 Use the routing policy to determine which CA must be contacted for certificate operations. It contains the CA, CA URL, Credential, Approval Group, Assignment Group, and CSR attributes. The routing policy triggers the flow for requesting certificates for specific CAs.
 
-A certificate request is considered a duplicate if there is another certificate task with the same domain name that is still in progress. Duplicate certificate requests aren't allowed. However, you can override this setting by checking the Allow duplicate requests check box.
+A certificate request is considered a duplicate if there is:
+
+-   an in-progress task of the same type with the same subject common name
+-   only one matching routing policy
+
+Duplicate certificate requests aren't allowed by default. To allow them, select the **Allow Duplicate Request** check box.
+
+**Note:** Routing policies cannot be deleted. To deactivate a routing policy, clear the **Is active** check box for the routing policy.
 
 **Note:**
 
 -   Approvals are only supported in the Fulfiller approval experience at this time. See a table of fields that go into the routing policies at, [Certificate routing policy form for EJBCA ACME](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/certificate-routing-policy-form-table.md).
--   When the CA's certificates needs to be picked up by Discovery, the same credential alias must be set as the CredentialAlias argument on the corresponding CA discovery pattern. Both associations use the identical alias value, one enables authentication for discovery, the other for automated certificate requests.
+-   When the CA's certificates needs to be picked up by Discovery, the same credential alias must be set as the `CredentialAlias` argument on the corresponding CA discovery pattern. Both associations use the identical alias value, one enables authentication for discovery, the other for automated certificate requests.
 
 ## Procedure
 
@@ -45,8 +52,8 @@ A certificate request is considered a duplicate if there is another certificate 
 
     -   It should not contain commas.
     -   It should not start and end with a forward slash \(/\) and \* matches any.
-    -   For more inforamtion about the fields and values on a routing policy form, see [.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/certificate-routing-policy-form-table.md)
-3.  The following CSR attributes are matched with the entries in the Routing Policy \[sn\_disco\_certmgmt\_routing\_policy\] table:
+    -   For more information about the fields and values on a routing policy form, see [.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/certificate-routing-policy-form-table.md)
+3.  The system matches the following CSR attributes with the entries in the Routing Policy \[sn\_disco\_certmgmt\_routing\_policy\] table:
 
     -   Organization
     -   Organizational Unit
@@ -58,11 +65,23 @@ A certificate request is considered a duplicate if there is another certificate 
     -   Certificate Purpose\(internal/external\)
     -   Subject common name
     -   Subject alternative name
-    **Note:** For Entrust CA Gateway, there are also these fields: Certificate Authority Identifier, Certificate Profile, and Certificate Format. For Microsoft CA also use these fields: Certificate Authority, CA template name, CA Host IP, Credential, and CSR attributes. For DigiCert, the routing policy also requires a Certificate Authority API URL field to handle automated processes and revocation flows.
+    **Note:**
 
+    Some CAs require additional routing policy fields:
+
+    -   Entrust CA Gateway: Certificate Authority Identifier, Certificate Profile, and Certificate Format \(general certificate format, not file format\).
+    -   Microsoft CA: Certificate Authority, CA template name, CA Host IP, Credential, and CSR attributes.
+    -   DigiCert: Certificate Authority API URL, required to handle automated processes and revocation flows.
+    -   CyberArk: Refer to your CyberArk documentation for required routing policy fields.
+    The system matches CSR attributes against active routing policies only. Matching rules:
+
+    -   Fields must match exactly, including case.
+    -   Enclose values that contain spaces or special characters in quotation marks.
+    -   Leave a field blank to match any value for that field.
+    -   Enter `*` as a wildcard to match any value for that field.
 4.  The following options may occur.
 
-<table id="choicetable_ccx_lnc_nqb"><tbody><tr><td id="d83304e198">
+<table id="choicetable_ccx_lnc_nqb"><tbody><tr><td id="d88366e251">
 
 **If a single routing policy matches**
 
@@ -73,7 +92,7 @@ Verify the following conditions: -   Validate the subject common name using the 
 -   Check for duplicate Certificate Request is allowed flag in the Routing Policy table.
 
 
-</td></tr><tr><td id="d83304e219">
+</td></tr><tr><td id="d88366e272">
 
 **If multiple routing policies are eligible**
 
@@ -81,7 +100,7 @@ Verify the following conditions: -   Validate the subject common name using the 
 
 The task is assigned to the default approver group.
 
-</td></tr><tr><td id="d83304e228">
+</td></tr><tr><td id="d88366e281">
 
 **If there is no routing policy found**
 
@@ -89,7 +108,7 @@ The task is assigned to the default approver group.
 
 The task is assigned to the default approver group.
 
-</td></tr><tr><td id="d83304e237">
+</td></tr><tr><td id="d88366e290">
 
 **If single policy matches and approval needed flag is true**
 
@@ -114,4 +133,6 @@ For Entrust, see [\[Entrust\] Configure automated certificate management for TLS
 For Let's Encrypt, see [\[Let's Encrypt - ACME\] Configure automated certificate management for TLS certificates \[KB2197962\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2197962).
 
 For Microsoft CA, see [\[Microsoft CA\] Configure automated certificate management for TLS certificates \[KB2198094\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2198094).
+
+For CyberArk, refer to your CyberArk documentation for configuring automated certificate management.
 

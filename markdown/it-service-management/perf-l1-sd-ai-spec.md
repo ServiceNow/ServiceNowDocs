@@ -34,7 +34,7 @@ With the performance analytics information provided, you can make choices about 
 
     Performance visualizations for the L1 IT Service Desk AI Specialist use the ZTSD Worker Template for the IT Service Management AI agent collection. You can get the agent collection by installing ServiceNow Otto for IT Service Management \(ITSM\).
 
-    **Note:** Selecting a coaching opportunity from the **Quality** tab opens a read-only record page tailored for SOW. This page excludes some fields, such as Frequency, Related KPIs, and Snapshot Settings, but retains the **Quality metric type** field from Surveys. If you instead open the coaching opportunity record from AI Agent Studio, it opens in the standard record form.
+    **Note:** Selecting a coaching opportunity from the **Quality** tab opens a read-only record page tailored for SOW. This page excludes some fields, such as Frequency, Related KPIs, and Snapshot Settings, but retains the **Quality metric type** field from Surveys. If you instead open the coaching opportunity record from AI Agent Studio, it opens in the record form, using the Service Operations Workspace view.
 
     **Note:** The Analytics tab isn't visible if you open the coaching opportunity record from AI Agent Studio.
 

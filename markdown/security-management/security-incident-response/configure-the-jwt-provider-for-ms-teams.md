@@ -38,7 +38,7 @@ Add a JSON Web Token \(JWT\) provider to your ServiceNow instance.
     |iss|**Application \(client\) ID** of the application you had registered in Azure portal.|
     |sub|**Application \(client\) ID** of the application you had registered in Azure portal.|
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 
 **Parent Topic:**[Using Certificates for authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/using-certificates-for-authentication.md)

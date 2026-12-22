@@ -18,7 +18,7 @@ Configure on-call scheduling to use Notify to send SMS alerts and assign users t
 
 ## Before you begin
 
-Ensure that the Notify and On-Call Scheduling plugins on your instance are activated.
+The Notify and On-Call Scheduling plugins must be activated on your instance.
 
 Role required: notify\_view, or notify\_setup\_admin
 
@@ -34,13 +34,13 @@ Set up Notify with On-Call Scheduling for the first time or migrate from On-Call
 
 3.  In the **Notify group** field, select the **On-Call Group**.
 
-    The On-Call Group is configured with the on-call workflows: **On-Call: Check Assignment Response**and **On-Call: Assign by Acknowledgement Voice** by default.
+    The On-Call Group is configured with the on-call workflows: **On-Call: Check Assignment Response** and **On-Call: Assign by Acknowledgement Voice** by default.
 
 4.  Navigate to **Workflow** &gt; **Workflow Editor**.
 
 5.  Select the **On-Call: Assign by Acknowledgement** workflow.
 
-6.  Click the workflow menu icon in the title bar and select **Copy** to copy the **On-Call: Assign by Acknowledgement per rota** workflow.
+6.  Select the workflow menu icon in the title bar and select **Copy** to copy the **On-Call: Assign by Acknowledgement per rota** workflow.
 
     Save the copied workflow under a different name than what it is named by default.
 
@@ -58,13 +58,13 @@ Set up Notify with On-Call Scheduling for the first time or migrate from On-Call
 
 12. In the **Trigger action** field, select **Workflow**.
 
-13. In the **Trigger workflow** field, select the On-call: Assign by Acknowledgement workflow.
+13. In the **Trigger workflow** field, select the **On-call: Assign by Acknowledgement** workflow.
 
-14. Click **Update.**
+14. Select **Update**.
 
 15. Repeat the previous 3 steps for each assignment trigger rule.
 
-    Each time the conditions for one of these trigger rules is met, the On-call: Assign by Acknowledgement workflow runs.
+    Each time the conditions for one of these trigger rules are met, the On-call: Assign by Acknowledgement workflow runs.
 
 
 **Parent Topic:**[Using Notify with On-Call Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/c_NotifyWithOnCall.md)

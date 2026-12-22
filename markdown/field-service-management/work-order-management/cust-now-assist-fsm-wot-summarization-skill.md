@@ -8,8 +8,8 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 4
-breadcrumb: [Customizing a skill, Configure, Set up work orders and tasks, Configure, Field Service Management]
+reading_time_minutes: 5
+breadcrumb: [Customizing a skill, Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
 ---
 
 # Customize a ServiceNow Otto for Field Service Management \(FSM\) work order task summarization skill
@@ -18,7 +18,7 @@ As an admin you can clone the Work order task summarization skill, then access t
 
 ## Before you begin
 
-Role required: wm\_admin
+Role required: admin
 
 ## About this task
 
@@ -26,7 +26,7 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **AI Admin Hub** &gt; **AI Skills**.
+1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
 2.  In the product panel, select **FSM** under **Customer**.
 
@@ -38,11 +38,15 @@ From the AI Admin Hub console, you can select the input tables, related lists, a
 
     2.  On the skill card select **Activate skill**.
 
-    3.  To make a copy of the skill before activating it, select the more actions icon \[Omitted image "more\_actions.png"\] Alt text: and select **Make a copy**.
+    3.  Change the **Application scope** to **Global**, or to an application that you want to activate the skill in.
+
+        The copied skill in only available the selected scope. For more information about application scopes, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/c_ApplicationScope.md).
+
+    4.  To make a copy of the skill before activating it, select the more actions icon \[Omitted image "more\_actions.png"\] Alt text: and select **Make a copy**.
 
         The copied skill is displayed in the Active skills section.
 
-    4.  Select the copied skill from the Active skills section to open it.
+    5.  Select the copied skill from the Active skills section to open it.
 
         A guided setup leads you through the configuration of the general details, input, availability, display, review, and activation of the customized skill. When you complete the entire walk-through, the skill is activated.
 
@@ -209,7 +213,17 @@ Closed
 
     2.  Select **Save and continue**.
 
-8.  Select the **Select display** tab.
+8.  Define access.
+
+    Define which users who can access the skill and what roles are applied to the skill.
+
+    1.  In the User access - Access Control List \(ACL\) section, specify the roles that can access the skill.
+
+    2.  In the Role restrictions to skill section, specify what roles are used to restrict access to resources.
+
+        For example, entering `wm_read` restricts the skill to resources \(like tables and APIs\) that the wm\_read role can access.
+
+9.  Select the **Select display** tab.
 
     1.  Select either **In-product**, or **Servicenow Otto panel**.
 
@@ -225,7 +239,7 @@ Closed
 
     2.  Select **Save and continue**.
 
-9.  In the **Review and activate** page, review your choices and select **Activate** to complete the skill customization.
+10. In the **Review and activate** page, review your choices and select **Activate** to complete the skill customization.
 
 
 ## Result

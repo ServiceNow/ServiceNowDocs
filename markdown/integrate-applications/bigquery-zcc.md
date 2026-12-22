@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/bigquery-zcc.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
@@ -37,15 +37,23 @@ The connector has been enhanced to improve the performance of the following Glid
 
 The following table lists supported Google BigQuery data types and the default matching data types in a data fabric table.
 
-**Important:** Google BigQuery data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
+**Note:** Google BigQuery data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Google BigQuery|Data fabric table|
-|---------------|-----------------|
-|date|Date|
-|numeric|Decimal|
-|string|String|
-|int64|Long Integer String|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
 |boolean|True/False|
+|char|String|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|longnvarchar|String|
+|longvarchar|String|
+|nvarchar|String|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Retail case types, Explore, Retail]
+category: translation-type:source
 ---
 
 # Retail case overview
@@ -20,7 +21,9 @@ The abstract Retail case will include only the shared logic such as common field
 
 The retail case type introduced within retail builds on existing Customer Service Management case functionality to provide users with retail-specific fields. For more information on these changes, see the [Impact analysis and guidance: Retail case table updates \[KB2216547\]](https://support.servicenow.com/nav_to.do?uri=%2Fkb_knowledge.do%3Fsys_id%3Da312916e978aa650f03d739c1253af88%26sysparm_view%3D%26sysparm_domain%3Dnull%26sysparm_domain_scope%3Dnull) article in the Now Support Knowledge Base.
 
-You can extend your own case types. For information on using retail case types, see [Manage customer complaints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-customer-complaints.md) and [Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md).
+Don't use retail cases or case tasks for work that technicians do, such as HVAC or plumbing repairs. Use Field Service Management work orders and work order tasks for this work.
+
+You can extend your own case types. For information on using retail case types, see [Manage customer complaints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-customer-complaints.md) and [Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md).
 
 For retail case table attributes, see [Retail organization data model tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-operations-data-model-tables.md). For unified data model of cases and tasks, see [Retail unified case and task data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-retail-unified-cas-task-data-model.md).
 

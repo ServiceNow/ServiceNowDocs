@@ -20,6 +20,8 @@ Reference topics provide additional information about Discovery lists and forms.
 Reference topics provide additional information about the lists, forms, and cloud settings used in Cloud Discovery.
 -   **[Command Validation Tasks form for pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/command-validation-reference.md)**  
 **Command Validation Tasks** form displays the fields that you must fill when you create or modify a task for testing a pattern command.
+-   **[Command Validation Task Results form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/command-validation-task-results-form.md)**  
+The Command Validation Task Results form displays the outcome of a pattern command test, including the command, the tested IP address, and the result details.
 -   **[Command List form for pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/commands-list-discovery.md)**  
 The **Command List** form contains all commands used in discovery by infrastructure or application type patterns.
 -   **[Discovery log details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/discovery-log.md)**  

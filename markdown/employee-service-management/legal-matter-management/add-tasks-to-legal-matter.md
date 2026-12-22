@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a task for a legal matter
@@ -32,15 +34,15 @@ As a collaborator added to a legal matter, you can access and work on the legal 
 
 3.  In the **Lists** tab, open a legal matter by selecting an option under **Matters**.
 
-<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d584252e105">
+<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d593424e109">
 
 Option
 
-</th><th align="left" id="d584252e108">
+</th><th align="left" id="d593424e112">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d584252e114">
+</th></tr></thead><tbody><tr><td id="d593424e118">
 
 **As an assignee**
 
@@ -52,7 +54,7 @@ Steps
 
 The state of the legal matter updates to Work in Progress.
 
-</td></tr><tr><td id="d584252e143">
+</td></tr><tr><td id="d593424e147">
 
 **As a collaborator**
 

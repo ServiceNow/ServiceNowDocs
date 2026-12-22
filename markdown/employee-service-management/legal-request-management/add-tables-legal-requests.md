@@ -7,10 +7,12 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, ServiceNow Otto, Configure AI Agents]
-breadcrumb: [Configure agentic workflow, Configure AI capabilities for LSD, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Configure Triage request agentic workflow, Configure AI capabilities, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add legal request tables for data indexing

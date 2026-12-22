@@ -56,7 +56,7 @@ Role required: admin
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Configure smart assessments]()
 

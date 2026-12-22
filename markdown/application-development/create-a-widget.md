@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-developme
 release: australia
 topic_type: task
 last_updated: "2026-10-01"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Create a widget, Create with AI chat, Accept or decline a chat-driven change, Clone an existing widget]
 breadcrumb: [Lux widgets, Build with Lux, Lux Development, Building pro-code applications, Developing your application, Building applications]
 ---
@@ -33,6 +33,22 @@ To use AI chat, ServiceNow Otto for Platform version 13.2.0 or later must be act
 
     3.  The ServiceNow Otto chat shows a collapsible **AI Steps** list that tracks its progress while the widget is generated, and confirms when the widget is ready.
 
+        While the widget is generated, the **Preview** tab shows a **Creating your widget** progress card with the current status of each step. You can leave the tab and return. The preview loads on its own when the widget is ready.
+
+        The last step of the card includes the following sub-steps:
+
+        -   **Building**
+
+            Compiles the widget code.
+
+        -   **Publishing**
+
+            Deploys the widget to the instance.
+
+        -   **Loading preview**
+
+            Renders the widget in the **Preview** tab.
+
     4.  When generation finishes, Widget Builder builds and deploys the widget automatically.
 
         The URL updates to the new widget's ID, and the **Preview** tab shows the result.
@@ -45,6 +61,10 @@ To use AI chat, ServiceNow Otto for Platform version 13.2.0 or later must be act
 
     You can also ask ServiceNow Otto chat questions about a widget, for example, what it displays.
 
+    When you ask ServiceNow Otto chat to change an existing widget or ask a question about it, the widget stays visible with an **Analyzing your request...** label while ServiceNow Otto determines which you meant.
+
+    -   If you asked a question, the label and widget stay in place until the answer appears in chat.
+    -   If you asked for a change, the label and widget go away and an **Updating your widget** progress card appears. In this case, the Publishing sub-step is replaced by a Saving sub-step, which saves your changes as a draft without deploying them.
 -   Accept or decline a chat-driven change
 
     After chat makes a change, it shows **Accept changes** and **Decline changes**. The preview reflects the change right away, but the change isn't applied until you select **Accept changes**.

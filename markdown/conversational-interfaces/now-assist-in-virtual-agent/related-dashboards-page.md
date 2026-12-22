@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-02-17"
 reading_time_minutes: 2
 breadcrumb: [Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Related dashboards page

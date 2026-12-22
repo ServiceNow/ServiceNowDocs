@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-09-03"
 reading_time_minutes: 1
 breadcrumb: [Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # MCP server approval playbook workflow

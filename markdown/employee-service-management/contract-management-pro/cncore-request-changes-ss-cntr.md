@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reviewing and finalizing a self-serve contract document, Own paper contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review a contract document in your workspace
@@ -30,15 +32,15 @@ Role required: sn\_cm\_core.contract\_user
 
 1.  Open the contract request from the workspace that you’re using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d489571e69">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d497978e73">
 
 Method
 
-</th><th align="left" id="d489571e72">
+</th><th align="left" id="d497978e76">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d489571e78">
+</th></tr></thead><tbody><tr><td id="d497978e82">
 
 **Contract Workspace listing**
 
@@ -50,7 +52,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d489571e125">
+</td></tr><tr><td id="d497978e129">
 
 **Workspace used by your application**
 
@@ -66,15 +68,15 @@ Steps
 
 3.  Access the contract document.
 
-<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d489571e164">
+<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d497978e168">
 
 Location
 
-</th><th align="left" id="d489571e167">
+</th><th align="left" id="d497978e171">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d489571e173">
+</th></tr></thead><tbody><tr><td id="d497978e177">
 
 **From internal storage**
 
@@ -85,7 +87,7 @@ Action
 3.  Select **Preview** to view the document.
 
 
-</td></tr><tr><td id="d489571e200">
+</td></tr><tr><td id="d497978e204">
 
 **From external storage**
 
@@ -96,15 +98,15 @@ Select the link in the **URL** column. The document opens from the external stor
 </td></tr></tbody>
 </table>4.  Review the contract document.
 
-<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d489571e223">
+<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d497978e227">
 
 Review result
 
-</th><th align="left" id="d489571e226">
+</th><th align="left" id="d497978e230">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d489571e232">
+</th></tr></thead><tbody><tr><td id="d497978e236">
 
 **No change is required**
 
@@ -112,7 +114,7 @@ Action
 
 Send the document for signature. For more information, see [Send a contract document for signature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-send-doc-signature.md).
 
-</td></tr><tr><td id="d489571e250">
+</td></tr><tr><td id="d497978e254">
 
 **Changes are required**
 

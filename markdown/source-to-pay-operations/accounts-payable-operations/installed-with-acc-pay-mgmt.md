@@ -19,12 +19,12 @@ Reference information for the roles, flows, scheduled jobs, and tables installed
 
 ## Roles installed
 
-**Note:** The following roles are installed with Finance Common Architecture \(com.sn\_fin\), which is installed as a dependent plugin:
+**Note:** The following roles are installed with Finance Common Architecture \(sn\_fin\), which is installed as a dependent plugin:
 
 -   sn\_fin.supplier\_payment\_info\_read: Provides read access to supplier details and supplier payment information tables
 -   sn\_fin.supplier\_payment\_info\_write: Provides write access to supplier details and supplier payment information tables
 
-The sn\_shop.invoice\_owner role is installed with Source-to-Pay Common Architecture \(com.snc.sn\_shop\), which is installed as a dependent plugin.
+The sn\_shop.invoice\_owner role is installed with Source-to-Pay Common Architecture \(snc.sn\_shop\), which is installed as a dependent plugin.
 
 For information about the components installed with Invoice Case Management, see [Components installed with Invoice Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/installed-with-invoice-case-mgmt.md).
 

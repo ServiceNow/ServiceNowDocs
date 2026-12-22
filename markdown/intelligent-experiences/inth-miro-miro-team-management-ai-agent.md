@@ -124,7 +124,5 @@ Not applicable.
 **Related topics**  
 
 
-[Miro Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/miro-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.miro-spoke]
 

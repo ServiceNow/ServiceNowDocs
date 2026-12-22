@@ -9,8 +9,8 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-05-12"
 reading_time_minutes: 2
-keywords: [SAP clients, RFC connection, ABAP program, SAP data import]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+keywords: [SAP clients, RFC connection, ABAP program, SAP data import, Remote Function Call, SM59, central system, RFC list, indirect access, SAP Solution Manager, custom RFC table, /NOW/SAMP\_RFC\_DETAILS, RFC connection test]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Select SAP clients to import data
@@ -19,13 +19,13 @@ Select the Remote Function Call \(RFC\) connections that the SAP ABAP program us
 
 ## Before you begin
 
-RFC connections must be configured and active in transaction **SM59** before selecting clients. The creation and configuration of RFC connections is a standard SAP Basis procedure performed by the SAP Basis team.
+RFC connections must be configured and active in transaction **SM59** before you select clients. The creation and configuration of RFC connections is a standard SAP Basis procedure performed by the SAP Basis team.
 
 Role required: SAP Basis administrator
 
 ## About this task
 
-The Advanced Business Application Programming \(ABAP\) program is a centralized solution that establishes a connection between your SAP system and your ServiceNow instance. After you import the transport files into an SAP client, then that client becomes the central system. The central system uses RFC connections to connect with all other clients and fetch data into the ServiceNow custom tables.
+The Advanced Business Application Programming \(ABAP\) program is a centralized solution that establishes a connection between your SAP system and your ServiceNow instance. After you import the transport files into an SAP client, that client becomes the central system. The central system uses RFC connections to connect with all other clients and fetch data into the ServiceNow custom tables.
 
 The central system can be an SAP Solution Manager or any other SAP client with an active RFC connection.
 
@@ -41,7 +41,7 @@ The central system can be an SAP Solution Manager or any other SAP client with a
 
     \[Omitted image "sap-client-rfc.png"\] Alt text: Options to select RFC connections that can import data into your ServiceNow instance
 
-3.  If you want indirect access data from that RFC system, then select the **Is Indirect Access?** after selecting an RFC list.
+3.  To collect indirect access data from that RFC system, select the **Is Indirect Access?** check box after selecting an RFC list.
 
     \[Omitted image "sap-client-indirect-access.png"\] Alt text: Report to get the RFC list for ServiceNow showing all the options
 
@@ -49,7 +49,7 @@ The central system can be an SAP Solution Manager or any other SAP client with a
 
 5.  Select **Save to ServiceNow RFC List** to store the selected RFCs in the custom RFC table.
 
-    After saving, the RFC is visible under the **Display RFC List ServiceNow** option in the `/NOW/SAMP_RFC` transaction code.
+    The RFC is visible under the **Display RFC List ServiceNow** option in the `/NOW/SAMP_RFC` transaction code.
 
 
 ## What to do next

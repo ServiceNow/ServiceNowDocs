@@ -30,7 +30,7 @@ If you have not enabled automatic rollup of MITRE-ATT&amp;CK information or MITR
 Correlate and perform link analysis of observables, security incidents, and MITRE-ATT&amp;CK related information so that your organization can start hunting for threats.
 -   **[MITRE-ATT&amp;CK heat map and navigator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md)**  
 You can use the MITRE-ATT&amp;CK heat map and navigator for basic navigation and to visualize your overall technique detection coverage.
--   **[Using the MITRE-ATT&amp;CK dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-dashboards.md)**  
+-   **[Use the MITRE-ATT&amp;CK dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-dashboards.md)**  
 The MITRE-ATT&amp;CK dashboard provides an executive view of the data source coverage, tactics, and techniques that are used in your organization.
 
 **Parent Topic:**[MITRE-ATT&amp;CK framework overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/about-mitre-attack.md)

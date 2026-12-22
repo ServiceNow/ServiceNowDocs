@@ -38,6 +38,8 @@ Each alert displays the following information:
 -   The affected entity, such as a specific user or cost center.
 -   The amount spent against the spend limit, in both percentage and dollars.
 
+If you have the AICM user role, the Alerts center view shows only user spend-limit alerts for you and everyone who reports to you, directly or indirectly. Account, cost center, department, and organization alerts aren't shown, and actions that only AI cost administrators can take aren't available to you.
+
 Filter the alerts that appear in this view by selecting the Filter icon. When the Refine list window opens, you can select filter by entity type such as the entire organization or users, and also by criticality.
 
 Select **Open** to take remedial actions.

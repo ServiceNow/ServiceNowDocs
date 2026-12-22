@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 7
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Impact release notes
@@ -49,7 +49,7 @@ See [Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/austral
     The Impact Store Application configuration requires a sequence of tasks in a unified registration process. See [Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/impact/configuring-impact-platform.md).
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 
 ## August 2026
 

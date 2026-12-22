@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-resiliency.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-06"
+last_updated: "2026-11-18"
 reading_time_minutes: 2
 keywords: [Autonomous Engineer, resiliency, stuck agent, automatic retry, background agents, work items, execution]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Resilience in Autonomous Engineer
@@ -29,6 +30,10 @@ When a work item is retried, Autonomous Engineer generates a new background agen
 Autonomous Engineer attempts three retry cycles for each work item. Work items that can't be resolved after all of the retry attempts appear in the plan dashboard and the chat panel for your review. You can edit the work item content and ask Autonomous Engineer to retry manually, or you can roll back the work item.
 
 When a work item reaches the stopped state, Autonomous Engineer retries it automatically before surfacing it for manual intervention. If the work item can't be resolved within the automatic retry limit, it appears in the plan dashboard and the chat panel for your review.
+
+While Autonomous Engineer retries a work item automatically, the work item displays the **Retrying** state. If the work item can't be resolved within the automatic retry limit, it moves to the **Stopped** state. The stopped work item then appears in the plan dashboard and the chat panel for your review.
+
+When a work item stops because of an error, the chat panel displays a card that summarizes what went wrong and suggests a next action.For information on editing a stopped work item, see [Manage work items during execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/manage-autonomous-engineer-work-items.md).
 
 ## Interrupted and long-running jobs
 

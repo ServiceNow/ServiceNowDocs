@@ -9,6 +9,7 @@ last_updated: "2026-09-23"
 reading_time_minutes: 4
 keywords: [Retail MCP Server, MCP, Model Context Protocol, AI assistant, break-fix, store inquiry]
 breadcrumb: [Configure, Retail]
+category: translation-type:source
 ---
 
 # Retail MCP Server

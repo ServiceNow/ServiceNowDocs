@@ -40,7 +40,7 @@ Role required:
     3.  In Action 6, if the user has not been identified from the CMDB, perform the following steps:
 
         1.  In Action 7, create an incident to identify the system owner and the individual who deleted the logs.
-        2.  In Action 8, check whether the user been identified after raising an incident or not.
+        2.  In Action 8, check whether the user has been identified after raising an incident or not.
 
             If the user has been identified after raising an incident, a manual response task is created in Action 8 and the flow ends.
 

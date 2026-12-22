@@ -17,6 +17,8 @@ Adaptive path desktop actions automatically adjust their behavior based on user 
 
 -   **[Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-install-browser-extension.md)**  
 Install the ServiceNow Web Automation Chrome extension to the Google Chrome browser. The browser extension enables AI agents to interact with web applications during task execution.
+-   **[Clear Chrome extension data for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-clear-browser-extension-data.md)**  
+Remove the saved instance URL and other data from the ServiceNow Web Automation Chrome extension, or remove the extension from Chrome. Clear the data before you connect the extension to a different instance.
 -   **[Configure allowed websites for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-configure-allowed-websites.md)**  
 Specify a list of websites that AI agents configured with adaptive desktop actions are permitted to open and perform tasks.
 -   **[File upload and download in adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/upload-download-file.md)**  

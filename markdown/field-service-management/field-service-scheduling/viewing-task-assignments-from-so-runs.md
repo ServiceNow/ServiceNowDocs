@@ -8,7 +8,7 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Scheduling and dispatching, Use, Field Service Management]
 ---
 
@@ -73,7 +73,7 @@ Each run summary provides:
     -   Optimized: The task was sent to the optimization engine for processing.
     -   Assigned: The task was assigned to a technician.
     -   Unassigned: The task wasn’t assigned to a technician.
-    -   Unchanged: The task wasn’t modified during the optimization run.
+    -   Unchanged: The task wasn’t modified during the optimization run. Tasks with Schedule lock selected on the work order task record remain Unchanged.
     -   Error: The task encountered an error during optimization.
     **Note:**
 

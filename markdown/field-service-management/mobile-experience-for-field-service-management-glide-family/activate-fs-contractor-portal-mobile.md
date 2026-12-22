@@ -30,7 +30,7 @@ Role required: admin
 
 ## About this task
 
-My work, Articles, Notifications, My Incidentals and More applets, navigation tabs are activated by default for both new and upgrade customers when they activate using the Field Service Contractor for mobile plugin \(com.snc.fsm\_ext\_mobile\).
+The My Work, Articles, Notifications, My Incidentals, and More applets and navigation tabs are activated by default. They are activated for both new and upgrade customers when activating the Field Service Contractor for mobile plugin \(com.snc.fsm\_ext\_mobile\).
 
 ## Procedure
 

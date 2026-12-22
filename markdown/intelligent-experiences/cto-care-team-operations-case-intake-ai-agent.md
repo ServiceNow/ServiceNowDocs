@@ -16,6 +16,8 @@ This workflow guides users through submitting operational issues by prompting fo
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent helps users complete tasks related to care team operations case intake.
 
 1.  Fetch requesting units.

@@ -33,7 +33,7 @@ You may have configuration items \(CIs\) classed as IT hardware that you want to
 -   Use the **Preview** button to verify the records selected for further review in step 4.
 -   Verify the data in the **OT Entity Default Configuration** tab in step 5. The OT entity records are created using these default values.
 
-You can also manually convert the IT hardware to the OT devices. For more information, see [Convert IT hardware to OT devices in a bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/bulk-edit-to-convert-it-records-into-ot-records.md).
+You can also manually convert the IT hardware to the OT devices. For more information, see [Contextualize IT hardware to OT devices in a bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/bulk-edit-to-convert-it-records-into-ot-records.md).
 
 ## Procedure
 

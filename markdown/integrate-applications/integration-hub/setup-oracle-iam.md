@@ -159,7 +159,7 @@ Role required: admin.
     |Name|Name to uniquely identify the record. For example, `Oracle IAM conn`.|
     |Credential|Credential record created for Oracle Autonomous DB spoke. For example, `Oracle IAM Cred`.|
     |Connection alias|Alias record associated with this connection. Search and select `sn_oci_iam_spoke.OracleIAM_credentialAN`|
-    |Connection URL|Base URL to connect to **Oracle Cloud IAM**. For example, `https://database.ap-mumbai-1.oraclecloud.com`.|
+    |Connection URL|Base URL to connect to **Oracle Cloud IAM**. For example, `https://identity.ap-mumbai-1.oci.oraclecloud.com`.|
     |Active|Option to actively use the connection record.|
     |Domain|Domain that the action runs in.|
 

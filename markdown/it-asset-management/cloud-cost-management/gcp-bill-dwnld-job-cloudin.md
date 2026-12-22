@@ -25,7 +25,7 @@ Billing Download jobs download, organize, and store billing data for your payer 
 Roles required:
 
 -   On the Google Cloud Console: Google Cloud administrator.
--   Cloud Cost Management: insights\_admin \[sn\_clin\_core.insights\_admin\] or admin.
+-   Cloud Cost Management: Insights admin \(sn\_clin\_core.insights\_admin\) or admin.
 
 ## About this task
 

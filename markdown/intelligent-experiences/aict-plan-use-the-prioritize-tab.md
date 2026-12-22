@@ -1,5 +1,5 @@
 ---
-title: Prioritizing AI plan in Control Tower
+title: Prioritizing AI plan
 description: View and manage AI-related intake items, demands, product ideas, and product feedback, through analytics tiles, contextual filters, and filterable lists in Prioritize tab. All three lists support creation of new records from this tab.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-plan-use-the-prioritize-tab.html
@@ -8,9 +8,10 @@ topic_type: concept
 last_updated: "2026-04-23"
 reading_time_minutes: 2
 breadcrumb: [Use, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Prioritizing AI plan in Control Tower
+# Prioritizing AI plan
 
 View and manage AI-related intake items, demands, product ideas, and product feedback, through analytics tiles, contextual filters, and filterable lists in Prioritize tab. All three lists support creation of new records from this tab.
 
@@ -114,5 +115,5 @@ sn\_align\_core\_feedback
 
 [AI Plan configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-configuring.md)
 
-[Planning and tracking AI work in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
+[Planning and tracking AI work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
 

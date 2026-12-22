@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [system layers, raw database entries, dashboard visuals]
 breadcrumb: [Implement Performance Analytics, Explore, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

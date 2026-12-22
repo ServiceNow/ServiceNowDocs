@@ -1,27 +1,35 @@
 ---
-title: Best practices for AI agents configuration
-description: AI agents can dynamically adjust the actions that are based on the progress and changing conditions of incidents or cases to help ensure that they stay focused on achieving their objectives.
+title: Guidelines for AI agents configuration
+description: Follow these general guidelines when you configure AI agents, tools, and agentic workflows.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aia-best-practices.html
 release: australia
 topic_type: concept
-last_updated: "2025-10-23"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
-breadcrumb: [Explore, AI Agent Studio \(legacy\), Enable AI experiences]
+keywords: [ai agents]
+breadcrumb: [Explore, AI Agent Studio, Enable AI experiences]
 ---
 
-# Best practices for AI agents configuration
+# Guidelines for AI agents configuration
 
-AI agents can dynamically adjust the actions that are based on the progress and changing conditions of incidents or cases to help ensure that they stay focused on achieving their objectives.
+Follow these general guidelines when you configure AI agents, tools, and agentic workflows.
 
-AI agents can dynamically adjust the actions that are based on the progress and changing conditions of incidents or cases to help ensure that they stay focused on achieving their objectives.
+AI agents can dynamically adjust actions based on the progress and changing conditions of incidents or cases to help ensure that they stay focused on achieving their objectives.
 
--   You can create, duplicate, and modify AI agents and agentic workflows. The default AI agents and agentic workflows are available in read only mode and to utilize them, you are required to duplicate these resources.
-    -   For more information about duplicating an AI agent, see [Duplicate an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/clone-ai-agent.md).
-    -   For more information about duplicating an agentic workflow, see [Duplicate an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/clone-aia-usecase.md).
+-   You can create, duplicate, and modify AI agents and agentic workflows. Default AI agents and agentic workflows installed with applications are read-only. To use them, duplicate them first. For more information about duplicating an agentic AI asset, see [Duplicate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/clone-ai-asset-new.md).
 -   You can also modify the duplicated AI agent and agentic workflow to meet your requirements.
-    -   For more information about modifying an AI agent, see [Modify an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/modify-ai-agent.md).
-    -   For more information about modifying an agentic workflow, see [Modify an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/modify-aia-use-case.md).
+    -   For more information about modifying an AI agent, see [Modify an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/modify-ai-agent-new.md).
+    -   For more information about modifying an agentic workflow, see [Modify an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/modify-aw-new.md).
 
-**Note:** The agentic workflows available by default in the system are inactive and you must activate them to utilize. For more information about activating an agentic workflow, see [agentic workflow template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/activate-aia-use-case.md).
+## General guidelines
+
+Follow these guidelines when you configure AI agents and agentic workflows.
+
+-   Use one AI agent for each task. A focused AI agent has a narrow set of instructions and tools, which makes its behavior easier to predict, test, and troubleshoot. An AI agent that handles several unrelated tasks has more opportunities to choose the wrong action or tool.
+
+-   Give each tool a clear name and a single purpose. An AI agent uses the name and description of a tool to decide which tool to call. Vague names, or tools that overlap or do several things, make it harder for the AI agent to choose the right tool.
+
+-   Use agentic workflows to coordinate complex tasks. Instead of configuring one AI agent to handle every step of a complex task, assign each step to a focused AI agent and use an agentic workflow to coordinate them. This keeps each AI agent limited to one task.
+
 

@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/applica
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 2
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 1
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Application Manager release notes
@@ -30,7 +30,7 @@ See [Application Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
 -   **Upgrade information**
 
-    Application Manager is active by default on instances on the Australia release. Upgrade your instance to Australia patch 4 or later to use the latest features. For information about upgrading your ServiceNow AI Platform instance, see [Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/rn-prepare-landing-page.md).
+    Application Manager is active by default on instances on the Australia release. Upgrade your instance to Australia patch 4 or later to use the latest features. For information about upgrading your ServiceNow AI Platform instance, see .
 
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-platform-admin-rn-landing.md)

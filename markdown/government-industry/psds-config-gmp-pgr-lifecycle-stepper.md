@@ -75,5 +75,5 @@ The program lifecycle stepper is now visible on all Grant Program record pages i
 
 **Previous topic:**[Configure the Spending Overview Widget and Filter pills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/psds-gm-config-spending-overview-widget.md)
 
-**Next topic:**[Install and configure the Social Benefits Playbook application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/configuring-social-benefit-playbook.md)
+**Next topic:**[Install and configure the License and Permit Administration application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/configuring-license-permit-playbook.md)
 

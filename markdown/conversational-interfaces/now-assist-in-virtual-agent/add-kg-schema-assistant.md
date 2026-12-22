@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-03-18"
 reading_time_minutes: 2
 breadcrumb: [Create a chat assistant, View assistants, Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add a Knowledge Graph schema to a chat assistant
@@ -50,7 +51,7 @@ An empty Knowledge Graph page is shown if the Knowledge Graph app isn’t instal
 
     **Note:** For ServiceNow Otto panel - Platform \(default\) assistant, if Enterprise Graph and Enterprise Graph \(Small\) are selected within the NLQ schema, tags can be selected for specific workspaces that are active on the instance.
 
-    For more information about Knowledge Graph tags, see [Tagging in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md).
+    For more information about Knowledge Graph tags, see [Tags in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md).
 
     \[Omitted image "sno-kg-workspace-tags-0826.png"\] Alt text: Fields to add workspace tags.
 

@@ -37,7 +37,7 @@ Settings include three configuration areas: cost and time savings estimation, AI
 2.  On the settings page, choose one of the following options:
 
     -   Fresh Install
-        1.  Select **Configure settings**.\[Omitted image "image.leap-settings"\] Alt text: Configure LEAP settings
+        1.  Select **Configure settings**.\[Omitted image "leap-settings.png"\] Alt text: Configure LEAP settings
         2.  Review the default values for each property.
 
             For details on each field, see [LEAP settings fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/aiops-leap-settings-fields.md).

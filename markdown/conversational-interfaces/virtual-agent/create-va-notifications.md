@@ -7,9 +7,10 @@ release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Configuring Virtual Agent notifications, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create Virtual Agent notifications
@@ -24,7 +25,7 @@ Role required: virtual\_agent\_admin or admin
 
 1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications** and select **New**.
 
-2.  On the form, fill in the fields.
+2.  In the form, fill in the fields.
 
 <table id="table_k4y_lcw_znb"><thead><tr><th>
 

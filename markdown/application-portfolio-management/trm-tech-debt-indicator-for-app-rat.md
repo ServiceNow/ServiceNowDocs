@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Rationalization of business applications, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Tech debt indicator score for application rationalization
@@ -88,6 +88,4 @@ The Technical Debt indicator score is available as a column on the Application R
 ## Technical Debt indicator as bubble size on the Application Rationalization Bubble Chart page
 
 The Technical Debt indicator is listed in the Bubble Size list under the Settings of the Bubble Chart page. You can select the indicator from the Bubble Size list to see its score for business applications in the X and Y axes.\[Omitted image "eaw-tech-debt-indicator-bubble-chart.png"\] Alt text: Selecting Technical Debt score as a bubble size on the Bubble Chart page of the Application Rationalization
-
-**Parent Topic:**[Rationalization of business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-rationalize-business-applications.md)
 

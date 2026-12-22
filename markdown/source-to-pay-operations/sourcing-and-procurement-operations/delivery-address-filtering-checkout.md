@@ -1,46 +1,58 @@
 ---
 title: Delivery address filtering at checkout
-description: When a shopper removes a saved delivery address, the Deleted column in the Delivery locations table is set to true for that address record. The Shopping Hub checkout flow automatically filters out all addresses where the Deleted column is true, so those addresses do not appear as options during checkout.
+description: Removed delivery addresses are automatically filtered from the checkout address picker, ensuring shoppers see only active addresses when selecting delivery locations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/sourcing-and-procurement-operations/delivery-address-filtering-checkout.html
 release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [address suppression, checkout, deleted addresses]
 breadcrumb: [Saved delivery addresses, Shopping Hub, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Delivery address filtering at checkout
 
-When a shopper removes a saved delivery address, the Deleted column in the Delivery locations table is set to **true** for that address record. The Shopping Hub checkout flow automatically filters out all addresses where the Deleted column is **true**, so those addresses do not appear as options during checkout.
+Removed delivery addresses are automatically filtered from the checkout address picker, ensuring shoppers see only active addresses when selecting delivery locations.
 
 ## How address filtering works
 
-When you remove a delivery address, it is no longer available at checkout. The checkout address picker shows only active delivery addresses \(addresses you have not removed\).
+When a shopper removes a delivery address from their saved addresses, Shopping Hub marks the address record as deleted in the delivery locations table. The checkout address picker automatically filters out all addresses marked as deleted.
+
+The checkout address picker displays only active delivery addresses:
+
+-   Removed addresses do not appear in the picker
+-   Active addresses appear without disruption
+-   Filtering occurs automatically without shopper action
+
+## Address visibility and restoration
+
+Address visibility depends on the deletion status and context:
 
 -   Removed addresses do not appear in the checkout address picker
--   Active saved addresses continue to appear without disruption
--   Filtering happens automatically
-
-## Checkout address visibility
-
--   Deleted addresses do not appear: When shopping at checkout, deleted addresses do not appear to the user.
--   Non-deleted addresses display normally: All active saved addresses appear in the delivery location picker.
--   Work address directory is unaffected: When adding a new work address from the org directory, previously deleted addresses are visible and can be re-added to the saved list.
--   Re-addition restores functionality: If a user re-adds a previously removed address from the work picker, the Deleted column is set to **false** and the address reappears as an available option.
+-   Active addresses appear in the delivery location picker
+-   Removed addresses remain visible in the organization address directory and can be re-added to the saved address list
+-   Re-adding a removed address restores it as an active delivery option
 
 ## Cart line address reassignment
 
-If a cart line is assigned to a delivery address that is deleted, Shopping Hub automatically reassigns the line to a fallback address:
+When a shopper removes a delivery address that is assigned to cart lines, Shopping Hub automatically reassigns those cart lines to a fallback address:
 
--   Preferred fallback: The user's session deliver-to location \(if still active\)
--   Secondary fallback: The user's account default delivery location
--   Scope: Only applied to cart lines in draft or active status; lines in other states or tied to completed orders are left untouched
+-   Primary fallback: The shopper's session deliver-to location \(if active\)
+-   Secondary fallback: The shopper's account default delivery location
 
-No cart line references an invalid or deleted address when the shopper proceeds to checkout.
+Reassignment applies only under these conditions:
+
+-   The cart line is owned by the shopper
+-   The cart line has a status of **Visible in cart** or **Purchasing later**
+-   The cart has no cart header, or the cart header is in **Draft** or **Active** state
+
+Carts in other states remain unchanged. Cart delivery records in the **sn\_shop\_cart\_delivery** table are not modified by the reassignment.
+
+This ensures that no cart line references an invalid or deleted address when the shopper proceeds to checkout.
 
 **Parent Topic:**[Managing saved delivery addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/address-deletion-overview.md)
 

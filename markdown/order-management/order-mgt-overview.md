@@ -7,6 +7,8 @@ release: australia
 topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 1
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sales Customer Relationship Management

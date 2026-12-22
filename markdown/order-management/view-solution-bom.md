@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [view solution BOM, bill of materials, View Full Solution, buyer]
 breadcrumb: [Using ServiceNow CPQ, ServiceNow CPQ Configurator, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View the solution bill of materials

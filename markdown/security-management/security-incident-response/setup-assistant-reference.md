@@ -1,6 +1,6 @@
 ---
 title: Setup Assistant reference
-description: The Setup Assistant walks you through the steps you need to perform to set up the Security Incident Response base system. This section provides additional information on the complicated steps for which you may require more explanation.You can create a process definition to define the way security incidents transition from one state to the next. Process definitions give service desks and end users help tracking the problem throughout its life cycle.Security Incident Response Process Definition replaces state flows and provides end users and service desks with the status of a problem. A process definition helps track the problem through its life cycle. Security Incident Response is a Service Management \(SM\) application, which has its own set of states. Invalid states are reported as part of Process Selection.Security Incident Response Process Selection lists processes with invalid states for security incidents and response tasks.You can select the process definition to use for the appropriate states for your company security incidents and response tasks.Create a custom Process Definition script for the appropriate states for your company security incidents and response tasks.The Process Definition script include provides methods for defining a process definition.An administrator can correct the security incident or task to valid states, either manually or using a script. Available states vary based on the current state of the incident.Set up a security incident group and assign the appropriate roles and users to the group.Security incident calculator groups are used to group calculators.Security incident calculators allow you to calculate the severity of a security incident based on pre-defined formulas. You can define your own security incident calculators, as needed.Security incident calculators are used to update record values when pre-defined conditions are met. The calculators are grouped based on the criteria used to determine how the records are updated.The risk score is calculated as an arithmetic mean that represents the risk based on the priority of a security incident, the type of security incident \(Denial of Service, Spear Phishing, or Malicious code activity\), and the number of sources that triggered a failed reputation score on an indicator.The risk score weights used to calculate risk scores in security incidents can be removed or updated on an individual basis. They can also be removed or updated for all security incidents. The ability to remove them from security incidents is useful when changing weight values.You can define a Service Level Agreement \(SLA\) for Security Incident Response.You can repair SLA records to ensure that SLA timing and duration information is accurate.A runbook is an association between a published knowledge article and a specific task. While you are performing the task, a knowledge article in the runbook automatically opens, providing information pertinent to the task.When your employees receive emails that appear to be phishing attacks, they can report them to you using a phishing email address. The suspicious email is validated using rules defined by your organization.
+description: The Setup Assistant walks you through the steps you need to perform to set up the Security Incident Response base system. This section provides additional information on the complicated steps for which you may require more explanation.You can create a process definition to define the way security incidents transition from one state to the next. Process definitions give service desks and end users help tracking the problem throughout its life cycle.Security Incident Response Process Definition replaces state flows and provides end users and service desks with the status of a problem. A process definition helps track the problem through its life cycle. Security Incident Response is a Service Management \(SM\) application, which has its own set of states. Invalid states are reported as part of Process Selection.Security Incident Response Process Selection lists processes with invalid states for security incidents and response tasks.You can select the process definition to use for the appropriate states for your company security incidents and response tasks.Create a custom Process Definition script for the appropriate states for your company security incidents and response tasks.The Process Definition script include provides methods for defining a process definition.An administrator can correct the security incident or task to valid states, either manually or using a script. Available states vary based on the current state of the incident.Set up a security incident group and assign the appropriate roles and users to the group.Security incident calculator groups are used to group calculators.Security incident calculators allow you to calculate the severity of a security incident based on pre-defined formulas. You can define your own security incident calculators, as needed.Security incident calculators are used to update record values when pre-defined conditions are met. The calculators are grouped based on the criteria used to determine how the records are updated.The risk score is the average of the weights for the populated risk parameters of a security incident, rounded up to the next whole number.The risk score weights used to calculate risk scores in security incidents can be removed or updated on an individual basis. They can also be removed or updated for all security incidents. The ability to remove them from security incidents is useful when changing weight values.You can define a Service Level Agreement \(SLA\) for Security Incident Response.You can repair SLA records to ensure that SLA timing and duration information is accurate.A runbook is an association between a published knowledge article and a specific task. While you are performing the task, a knowledge article in the runbook automatically opens, providing information pertinent to the task.When your employees receive emails that appear to be phishing attacks, they can report them to you using a phishing email address. The suspicious email is validated using rules defined by your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/setup-assistant-reference.html
 release: australia
@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 30
+keywords: [risk score, security incident risk score, how risk score is calculated, risk score weights, change risk score weights, update risk weights, remove risk weights, phishing email matching rules, validate phishing emails, email matching rules, phishing report mailbox]
 breadcrumb: [Install and configure Security Incident Response, Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -43,7 +44,7 @@ Role required: sn\_si.admin
 
 1.  Navigate to **All** &gt; **Security Incident** &gt; **Administration** &gt; **Process Definition**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Fill in the fields, as appropriate.
 
@@ -55,7 +56,7 @@ Role required: sn\_si.admin
     |Order|Determines the position in the process definition list.|
     |Active|When checked, it makes this process definition selectable from the **Process Definition Selector** page.|
 
-4.  Click **Submit.**
+4.  Select **Submit.**
 
 
 **Related topics**  
@@ -63,9 +64,9 @@ Role required: sn\_si.admin
 
 [Security Incident Response Process Selection]()
 
-[Understanding Security Incident Response process definition]()
+[Understand Security Incident Response process definition]()
 
-### Understanding Security Incident Response process definition
+### Understand Security Incident Response process definition
 
 Security Incident Response Process Definition replaces state flows and provides end users and service desks with the status of a problem. A process definition helps track the problem through its life cycle. Security Incident Response is a Service Management \(SM\) application, which has its own set of states. Invalid states are reported as part of Process Selection.
 
@@ -101,13 +102,24 @@ NIST supports the following two models:
 
 -   **NIST Stateful**
 
-    This process definition enables analysts to move from one state to another in a sequential order without skipping any step. For example, if the Analyst starts with the **Draft** state, then the sequential order of this process definition is **Draft**&gt;**Analysis**&gt;**Contain**&gt;**Eradicate**&gt;**Recover**. So, the NIST Stateful process definition is unidirectional and enables analysts only to progress only to the forward states.
+    This process definition limits the **State** choices to the states that are valid from the current state. Analysts can skip states and can make some backward moves. The following table lists the states that are available from each state.
 
-    Here’s another example, if the Analyst starts with the Analysis state, then the sequential order of this process definition is **Analysis**&gt;**Contain**&gt;**Eradicate**&gt;**Recover**.
+    |Current state|States available next|
+    |-------------|---------------------|
+    |Draft|Analysis, Contain, Eradicate, Recover|
+    |Analysis|Contain, Eradicate, Recover|
+    |Contain|Eradicate, Recover, Review, Closed|
+    |Eradicate|Contain, Recover, Review, Closed|
+    |Recover|Eradicate, Review, Closed|
+    |Review|Closed|
+    |Closed|None|
+    |Cancelled|None|
+
+    When you assign a security incident that is in the **Draft** state, the state changes to **Analysis** automatically.
 
 -   **NIST Open**
 
-    This process definition enables analysts to move from one state to another, either forward or backward. For example, if the Analyst starts with the **Analysis** state, then the order of the process definition can either be **Analysis**&gt;**Contain**&gt;**Eradicate**&gt;**Recover** or **Analysis**&gt;**Draft**. So, the NIST Open process definition is bidirectional and enables analysts to move to the forward or backward states depending on their requirements.
+    This process definition enables analysts to move from one state to another, either forward or backward. For example, if the Analyst starts with the **Analysis** state, then the order of the process definition can either be **Analysis**&gt;**Contain**&gt;**Eradicate**&gt;**Recover** or **Analysis**&gt;**Draft**. So, the NIST Open process definition is bidirectional and enables analysts to move to the forward or backward states depending on their requirements. The **State** field shows all states.
 
 
 #### Security Incident Response Process Selection
@@ -387,7 +399,9 @@ An administrator can correct the security incident or task to valid states, eith
 
 ##### Before you begin
 
-Role required: admin
+Role required: sn\_si.basic
+
+**Note:** To change the state of a closed security incident, you need the sn\_si.admin role.
 
 ##### About this task
 
@@ -397,15 +411,19 @@ To change states in bulk, do the following:
 
 ##### Procedure
 
-1.  Navigate to **All** &gt; **Security Incident** &gt; **Administration** &gt; **Process Selection**.
+1.  In Security Incident Response Workspace, select **Security Incidents**.
 
-2.  Highlight the **State** field for the incidents or tasks you want to change.
+2.  On the **Lists** tab, select **Security Incidents** &gt; **All**.
 
-3.  Double-click the **State** field in the first record, select the new **State,** and select the green check mark \(\[Omitted image "GreenCheckMarkIcon.png"\] Alt text: Green check mark\) to complete the change.
+    To correct task states, select **Response Tasks** &gt; **All** instead.
+
+3.  Use the filter to show the incidents or tasks that have an invalid state.
+
+4.  Double-select the **State** field in a record, select the new state.
 
     \[Omitted image "CorrectedDefinition.png"\] Alt text: Corrected definition example
 
-4.  Select **Update**.
+5.  Select **OK**.
 
 
 ## Create a security incident group
@@ -421,7 +439,7 @@ Roles required:
 
 ### About this task
 
-Users in a group inherit the roles of the group, so you do not have to assign roles to each user separately.
+Users in a group inherit the roles of the group, so you don't have to assign roles to each user separately.
 
 It is a good practice to create as many groups as needed in your organization. It is also a good practice to create one group for administrators and assign the admin role to this group only.
 
@@ -470,7 +488,7 @@ Role required: sn\_si.admin
 
 1.  Navigate to **All** &gt; **Security Incident** &gt; **Setup** &gt; **Security Incident Calculator Groups**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Fill in the fields on the form, as appropriate.
 
@@ -482,7 +500,7 @@ Role required: sn\_si.admin
     |Description|A description of this calculator group.|
     |Created by|Enter the name of the user who created|
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ### Create a security incident calculator
@@ -497,9 +515,9 @@ Role required: sn\_si.admin
 
 1.  Navigate to **All** &gt; **Security Incident** &gt; **Setup** &gt; **Security Incident Calculator Groups**.
 
-2.  Click the name of the group for which you want to create a calculator, or you can [create a calculator group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md).
+2.  Select the name of the group for which you want to create a calculator, or you can [create a calculator group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md).
 
-3.  Click **New**.
+3.  Select **New**.
 
 4.  Fill in the fields on the form, as appropriate.
 
@@ -623,7 +641,7 @@ Condition
 Defines basic filter conditions for determining whether the calculator is used. If you selected either of the **Use filter group** or **Use advanced conditions** check boxes, this field is hidden.
 
 </td></tr></tbody>
-</table>7.  Click the **Values to Apply** tab and fill in the fields on the form, as appropriate.
+</table>7.  Select the **Values to Apply** tab and fill in the fields on the form, as appropriate.
 
     You have the choice of creating a script for defining the values to apply to the calculation or defining a template based on fields in the selected table.
 
@@ -660,7 +678,7 @@ Template
 Right-click the form header and select **Save**. Select the fields and values you want to use for the calculator.
 
 </td></tr></tbody>
-</table>8.  When you have completed all entries, click **Submit**.
+</table>8.  When you have completed all entries, select **Submit**.
 
 
 ### Understanding security incident calculators
@@ -780,7 +798,7 @@ Get user group criticality
 
 </td><td>
 
-This severity calculator defines its selection criteria using an advanced condition builder. This severity calculator provides example of a calculator that runs on data in a related list.
+This severity calculator defines its selection criteria using an advanced condition builder. This severity calculator provides an example of a calculator that runs on data in a related list.
 
 </td></tr></tbody>
 </table>#### Severity calculators
@@ -815,7 +833,7 @@ The **Get user group criticality** calculator causes user business criticality t
 
 #### Security incident risk score calculations
 
-The risk score is calculated as an arithmetic mean that represents the risk based on the priority of a security incident, the type of security incident \(Denial of Service, Spear Phishing, or Malicious code activity\), and the number of sources that triggered a failed reputation score on an indicator.
+The risk score is the average of the weights for the populated risk parameters of a security incident, rounded up to the next whole number.
 
 The risk score aids in prioritizing security incident work for the analysts.
 
@@ -884,21 +902,21 @@ Role required: sn\_sec\_cmn.admin
 
     **Note:** Users with the sn\_si.read role can view the risk score configuration by navigating to **Security Incident** &gt; **Alerts &amp; Events** &gt; **Risk Score Configuration**.
 
-2.  To add a new risk score weight, click **New** and enter information in the fields.
+2.  To add risk score weight, select **New** and enter information in the fields.
 
     |Field|Description|
     |-----|-----------|
-    |Type|Select the type of risk score you are defining.|
+    |Type|Select the type of risk score you're defining.|
     |Value|Specify the value associated with the selected type. If multiple values are available for the type, you may want to define multiple risk score weight records. Example: Security Incident Priority with a value of 1, Security Incident Priority with a value of 2, and so forth.|
-    |Weight|The weight associated with the selected type/value pair. Valid entries are between 0 through 100, with 0 being the lowest weight and 100 the highest.|
+    |Weight|The weight associated with the selected type/value pair. Valid entries are between 0 and 100, with 0 being the lowest weight and 100 the highest.|
 
-3.  Click **Submit**.
+3.  Select **Submit**.
 
 4.  Perform any of these steps, as needed.
 
-    -   To clear a risk score weight record, open it from the list and click **Delete**.
-    -   To clear all risk score weight records, click **Clear All Risk Scores**.
-    -   To update all risk score weight records, click **Update All Risk Scores**.
+    -   To clear a risk score weight record, open it from the list and select **Delete**.
+    -   To clear all risk score weight records, select **Clear All Risk Scores**.
+    -   To update all risk score weight records, select **Update All Risk Scores**.
 
 ## Create a Security Incident Response SLA
 
@@ -912,7 +930,7 @@ Role required: sn\_si.admin
 
 1.  Navigate to **All** &gt; **Security Incident** &gt; **Setup** &gt; **SLAs**.
 
-2.  Click **New**.
+2.  Select **New**.
 
     For field descriptions and detailed instructions, see [Create an SLA definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/t_CreateAnSLADefinition.md).
 
@@ -1017,11 +1035,11 @@ Set the conditions that connect this runbook to the incident or task.If you sele
 
     The Knowledge Article Details tab and a series of buttons appear.
 
-4.  To view the details of the runbook, click the **Knowledge Base Details** tab.
+4.  To view the details of the runbook, select the **Knowledge Base Details** tab.
 
-5.  To see the knowledge article as it would appear to the user, click **View Article**.
+5.  To see the knowledge article as it would appear to the user, select **View Article**.
 
-6.  To [edit the details of the knowledge article](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-knowledge-article.md), click **Edit Article**.
+6.  To [edit the details of the knowledge article](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-knowledge-article.md), select **Edit Article**.
 
 
 ## Create rules to validate user-reported phishing attacks

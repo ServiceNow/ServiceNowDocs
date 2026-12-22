@@ -19,6 +19,8 @@ Use the Post-incident review AI agent to generate a review report after a major 
 
 ## Generate post incident reviews agentic workflow overview
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 Using the Generate post incident reviews agentic workflow, generate reports after an incident is resolved. The report includes the following sections:
 
 -   Executive Summary

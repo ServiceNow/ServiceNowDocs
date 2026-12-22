@@ -1,20 +1,20 @@
 ---
 title: Benchmarks roles
-description: The Benchmarks admin and the viewer roles are introduced with Benchmarks.
+description: The Benchmarks admin role sets up the program and manages KPIs. The viewer role views benchmark reports and data visualizations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/benchmarks/c\_BenchRoles-cf.html
 release: australia
 product: Benchmarks
 classification: benchmarks
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Benchmarks, IT Service Management]
 ---
 
 # Benchmarks roles
 
-The Benchmarks admin and the viewer roles are introduced with Benchmarks.
+The Benchmarks admin role sets up the program and manages KPIs. The viewer role views benchmark reports and data visualizations.
 
 <table id="table_ukk_4pn_b1b"><thead><tr><th>
 
@@ -54,7 +54,6 @@ sn\_bm\_client.benchmark\_data\_viewer
 -   View data visualizations and drill-downs for analyzing trends \(not PA scorecards\)
 -   Download visualizations
 -   View industry category or size comparisons
--   Receive email notification when new aggregate monthly data is available
 
 </td><td>
 

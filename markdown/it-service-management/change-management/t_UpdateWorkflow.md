@@ -7,8 +7,8 @@ release: australia
 product: Change Management
 classification: change-management
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 breadcrumb: [Tutorial: add a new change management state, Reference, Change Management, IT Service Management]
 ---
 
@@ -22,13 +22,17 @@ Role required: admin
 
 ## About this task
 
-The Change Request – Normal workflow for the **Normal** type change request must be updated to progress the change request to **Complete** instead of **Review**.
+Update the Change Request-Normal workflow for the **Normal** type change request to **Complete** instead of **Review**.
+
+**Important:** These steps apply only to the legacy Change Request - Normal workflow, which runs on change requests that don't have a change model. Change requests that use a change model run flows in Workflow Studio instead. For more information, see [Change flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/change-flows.md).
+
+To make the same update on change requests that use a change model, open the Change-Normal-Implement flow in Workflow Studio. Change the post-implementation state action from **Complete** to **Review**, and then activate the flow. For more information, see [Change flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/change-flows.md)
 
 In case of a change request of type **Normal**, in the **Assess** state, any user from the **Assignment group** can approve the change request. When the value of **Risk** is **Moderate** or **High**, a CAB approval is initiated in the **Authorization** state. In case the **Risk** is **Low**, an approval from the CAB team is not required. Instead, the manager of the assignment group can approve the change request.
 
 **Note:** If the manager of the assignment group also happens to be the user who had approved the change request in the **Assess** state, the **Authorize** state is skipped and the state of the change request is set to **Scheduled**.
 
-The functionality is available only for the new customers.
+New instances use change models and flows by default, so the Change Request-Normal workflow isn't used unless a change request has no change model.
 
 ## Procedure
 
@@ -45,7 +49,7 @@ The functionality is available only for the new customers.
     |Name|Move to Complete|
     |Set these values|State = Complete|
 
-5.  Click **Update**.
+5.  Select **Update**.
 
 6.  Open the **Wait for conditions** activity that transitions to the End activity and modify the following fields.
 
@@ -56,9 +60,9 @@ The functionality is available only for the new customers.
 
     \[Omitted image "Change\_Workflow1.png"\] Alt text: Editing the condition
 
-7.  Click **Update**.
+7.  Select **Update**.
 
-8.  Open the Workflow Actions menu and click **Publish**.
+8.  Open the Workflow Actions menu and select **Publish**.
 
 
 **Parent Topic:**[Tutorial: add a new change management state](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/t_AddNewStateTutorial.md)

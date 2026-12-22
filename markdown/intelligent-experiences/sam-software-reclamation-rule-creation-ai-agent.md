@@ -116,7 +116,7 @@ Used in agentic workflows
 Create software reclamation rule Agentic workflow
 
 </td></tr></tbody>
-</table>Learn more about Software Asset Management at [Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/c_SoftwareAssetMgmt.md).
+</table>Learn more about Software Asset Management at .
 
 **Parent Topic:**[Software Asset Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/sam-ai-agents-overview.md)
 

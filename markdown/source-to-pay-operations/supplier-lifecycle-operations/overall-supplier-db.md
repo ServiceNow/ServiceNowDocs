@@ -40,7 +40,7 @@ The Overall supplier dashboard offers the following key benefits:
 -   Review action plans for suppliers with elevated risk levels.
 
 -   **[View Overall supplier dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/view-overall-supp-db.md)**  
-You can view the Overall supplier dashboard to get the enterprise-wide insights for the entire suppliers base.
+View the Overall supplier dashboard to get enterprise-wide insights for your entire supplier base.
 
 **Parent Topic:**[Using Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/use-supp-mgr-wsp.md)
 
@@ -49,13 +49,13 @@ You can view the Overall supplier dashboard to get the enterprise-wide insights 
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

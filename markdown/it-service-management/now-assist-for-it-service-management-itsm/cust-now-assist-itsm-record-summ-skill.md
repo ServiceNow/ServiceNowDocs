@@ -1,21 +1,21 @@
 ---
 title: Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident Summarization skill
-description: If you have the admin role, you can customize a ServiceNow Otto for IT Service Management \(ITSM\) skill so that agents can use the generative AI skills in Service Operations Workspace for ITSM and in Core UI. Use the AI Skill Kit to customize your prompts.
+description: Enhance the efficiency of the incident summarization skill by customizing it with different inputs and prompts using the skill configuration guided setup.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-record-summ-skill.html
 release: australia
 product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 7
+last_updated: "2026-09-10"
+reading_time_minutes: 8
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
 ---
 
 # Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident Summarization skill
 
-If you have the admin role, you can customize a ServiceNow Otto for IT Service Management \(ITSM\) skill so that agents can use the generative AI skills in Service Operations Workspace for ITSM and in Core UI. Use the AI Skill Kit to customize your prompts.
+Enhance the efficiency of the incident summarization skill by customizing it with different inputs and prompts using the skill configuration guided setup.
 
 ## Before you begin
 
@@ -25,19 +25,23 @@ You need the sn\_skill\_builder.admin role to customize the prompt in the AI Ski
 
 ## About this task
 
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+The Incident Summarization skill enables you to generate an incident information summary for Incident records in Core UI. For Service Operations Workspace \(SOW\) for ITSM incident records, along with this skill, you must also activate the Summarize and generate plan in NACM configuration. This enables you to summarize the incident information, generate resolution plan and suggested steps. Activate it from the **AI Experience** tab in AI Admin Hub. For more information, see [Customize the summarize and generate plan in NACM configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/cus-now-assist-itsm-summ-gen-plan-nacm.md).
+
 Before customizing, verify the agent access and role masking configuration record for the Incident Summarization skill. For more information on role masking, see the Role masking for ServiceNow Otto for ITSM agentic workflows, AI agents, and skills section in [Supporting information for ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/supporting-information-now-assist-itsm.md).
 
 **Important:** For agent access role configuration, verify that you are using the default sys\_id of the itil role available in the base system. If the sys\_id of that role is different, contact ServiceNow® Customer Support to get it resolved.
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **AI Admin Hub**.
+1.  Navigate to **Admin Center** &gt; **AI Admin Hub**.
 
 2.  Select the **AI Skills** tab.
 
 3.  In the **Technology** feature group, select **ITSM** from the product list.
 
-4.  Activate and copy the ServiceNow Otto for ITSM feature skill for customization.
+4.  Activate and copy the ServiceNow Otto for ITSM Incident Summarization feature skill for customization.
 
     1.  On the feature card that is associated with the skill that you would like to activate, select **View details**.
 
@@ -177,15 +181,15 @@ When you use [translate with Dynamic Translation](https://raw.githubusercontent.
 
     **Important:** You need the sn\_skill\_builder.admin role to activate and customize the prompt in the AI Skill Kit .
 
-<table id="choicetable_ipx_pkr_2hc"><thead><tr><th align="left" id="d396295e591">
+<table id="choicetable_ipx_pkr_2hc"><thead><tr><th align="left" id="d431796e619">
 
 To
 
-</th><th align="left" id="d396295e594">
+</th><th align="left" id="d431796e622">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d396295e600">
+</th></tr></thead><tbody><tr><td id="d431796e628">
 
 **Evaluate a prompt for each input template**
 
@@ -199,7 +203,7 @@ Do this
 2.  Select **Run Test**.\[Omitted image "now-assist-itsm-evaluate-prompt.png"\] Alt text: Run test for the selected incident record
 Review and test the prompt for each input template configuration and make sure it meets your expectations.The prompt response is shown. You can make changes to the incident state selections and retest as needed.
 
-</td></tr><tr><td id="d396295e639">
+</td></tr><tr><td id="d431796e667">
 
 **Edit the prompt in the AI Skill Kit and test the prompt**
 
@@ -212,7 +216,7 @@ Review and test the prompt for each input template configuration and make sure i
 
 In the AI Skill Kit, you can select the more actions icon \[Omitted image "more-actions-icon.png"\] Alt text: More actions icon.and select **Clone** to make a copy of the prompt configuration and edit as needed.
 
-3.  In the **Skill contents** pane, select the**Inputs** edit icon and add any inputs that you'd like to add to the prompt.\[Omitted image "now-assist-itsm-edit-skill-input.png"\] Alt text: Edit prompt input screen in the AI Skill Kit
+3.  In the **Skill contents** pane, select the **Inputs** edit icon and add any inputs that you'd like to add to the prompt.\[Omitted image "now-assist-itsm-edit-skill-input.png"\] Alt text: Edit prompt input screen in the AI Skill Kit
 4.  In the **Prompt** screen, select the edit icon and add the desired inputs to the prompt.\[Omitted image "now-assist-itsm-edit-prompt-window.png"\] Alt text: Add inputs for the skill
 5.  Select **Run test**.
 
@@ -251,9 +255,7 @@ The prompt displays in the Test prompt screen where you can run the test.
 
 11. Review and activate.
 
-    Review your choices and select **Activate** to complete the skill customization.
-
-    You can now select **Summarize** in an incident and generate the custom incident summary.
+    Review your choices and select **Activate** to complete the skill customization. After activating the skill, you can select **Summarize** in an incident record and generate the custom incident summary for Incident record in Core UI. For incident records in SOW for ITSM, you must also enable the **Summarize and Generate Plan in NACM** configuration to summarize incident information,generate resolution plan and suggested steps. For more information, see [Customize the summarize and generate plan in NACM configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/cus-now-assist-itsm-summ-gen-plan-nacm.md).
 
 
 **Troubleshooting:** Summarize button not visible

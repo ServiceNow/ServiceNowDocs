@@ -9,6 +9,7 @@ last_updated: "2026-11-02"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring ServiceNow AI settings, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configuring AI model providers

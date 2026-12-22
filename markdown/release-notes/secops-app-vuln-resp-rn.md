@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-07-31"
 reading_time_minutes: 7
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Application Vulnerability Response release notes
@@ -16,6 +16,7 @@ The ServiceNow® Application Vulnerability Response application brings security 
 
 ## About Application Vulnerability Response
 
+-   Import Wiz Code SAST findings from your repositories. Findings are mapped to application vulnerable items \(AVITs\) within the Application Vulnerability Response application to support triage and remediation of static code vulnerabilities. Use the Comprehensive variant for a full pull of all SAST findings.
 -   Import application vulnerability response data that includes application, Software Composition Analysis \(SCA\) and secrets data with the Wiz Application Vulnerability Response Integration.
 -   If you're currently using Application Vulnerability Response and you want to upgrade to Unified Security Exposure Management \(USEM\), see [Unified Security Exposure Management \(USEM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/secops-sem-rn.md) for more information about USEM and the Unified Security Exposure Management migration.
 -   Integrate with supported third-party scanners to import vulnerability data and use automated workflows to prioritize, remediate, and manage findings \(application vulnerable items \(AVITs\)\). Each application vulnerability represents a vulnerability entry in the Common Weakness Enumeration \(CWE\) or third-party libraries.

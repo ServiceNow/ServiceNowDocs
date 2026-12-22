@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/security-management/s
 release: australia
 topic_type: reference
 last_updated: "2026-10-08"
-reading_time_minutes: 4
-breadcrumb: [Using bulk edit in the Security Exposure Management Workspace, Bulk edit in the Security Exposure Management Workspace, Use, Unified Security Exposure Management, Security Operations]
+reading_time_minutes: 5
+breadcrumb: [Using bulk edit, Bulk edit in the Security Exposure Management Workspace, Use, Unified Security Exposure Management, Security Operations]
 ---
 
 # Bulk edit form fields
@@ -87,6 +87,18 @@ Date on which the modified risk rating expires. This field appears only when **R
 
 </td></tr><tr><td>
 
+Priority rating
+
+</td><td>
+
+Priority rating to set on the selected records. The choices are **Do not update**, **None**, and **P1** through **P6**. Select **Do not update**, or leave this field empty, to keep the current priority rating. Select **None** to set the priority rating to None.**Note:**
+
+-   This field appears only when the findings table has an active prioritization calculator with at least one active prioritization rule, and **State** is set to **Open**, **Under Investigation**, or **Awaiting Implementation**.
+-   If you select a priority rating without changing **State**, all the selected records must be in the Open, Under Investigation, or Awaiting Implementation state. Otherwise, you can't update the records.
+-   The change is recorded as a manual change, so prioritization rules don't overwrite it. Work notes are required, and the system adds a work note to each updated record that shows the new priority rating and the user who made the change.
+
+</td></tr><tr><td>
+
 Preferred solution
 
 </td><td>
@@ -145,7 +157,7 @@ Until
 
 </td><td>
 
-Date till which the record remains deferred.**Note:** This field appears when you select the State as Deferred.
+Date until which the record remains deferred.**Note:** This field appears when you select the State as Deferred.
 
 </td></tr><tr><td>
 

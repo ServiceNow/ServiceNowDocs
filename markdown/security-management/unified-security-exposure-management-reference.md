@@ -20,6 +20,8 @@ Tools, agents, and AI agent collection information for ServiceNow Otto for Unifi
 When you activate the Unified Security Exposure Management \(USEM\) and Security Exposure Management Workspace applications, the system installs specific key components including tables, user roles, and scheduled jobs to support the operations required for assessing and managing security exposures.
 -   **[Security Exposure Management Knowledge Base articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-kb-list.md)**  
 This section provides a curated list of essential ServiceNow Knowledge Base \(KB\) articles related to Security Exposure Management. These resources cover best practices, compatibility details, and workflow guidance for managing security exposures effectively.
+-   **[Security Exposure Management Workspace remediation task rule examples](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-rem-target-rules-examples.md)**  
+Examples of remediation task rules using vulnerability and risk, or impact, or configuration item \(CI\).
 -   **[Migration upgrade reference information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-migration-prereq-reference-data.md)**  
 Lists and tables of scheduled jobs, table deprecations, and new columns added to existing tables for migration to Security Exposure Management Workspace.
 -   **[Security Exposure Management Workspace Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-new-roles-installed.md)**  

@@ -8,6 +8,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Integrating Order Management with FSM, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring automatic creation of work orders
@@ -49,7 +55,7 @@ Customer Orders have multiple order line items that have multiple domain orders,
 
 ### Result
 
-A condition is added in the decision table. If this condition in the decision table is met, a work order is automatically created for a domain order. For more information on decision tables, see [Use decision tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/use-decision-tables.md).
+A condition is added in the decision table. If this condition in the decision table is met, a work order is automatically created for a domain order. For more information on decision tables, see .
 
 ## Configure work order creation for order task
 
@@ -84,5 +90,5 @@ For the automatic creation of work orders for order tasks, the conditions are de
 
 ### Result
 
-A condition is added in the decision table. If this condition in the decision tree is met, a work order is automatically created for an order task. For information, see [Decision Builder user interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/decision-builder-user-interface.md).
+A condition is added in the decision table. If this condition in the decision tree is met, a work order is automatically created for an order task. For information, see .
 

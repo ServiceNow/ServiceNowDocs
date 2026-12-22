@@ -22,7 +22,7 @@ Predictive Intelligence for Change Management delivers the following benefits:
 -   Enhanced change risk calculation using machine-learning algorithms to assess change risk.
 -   Uses Predictive Intelligence clustering capability to identify and suggest Standard Change templates to create a change.
 
-Confirm that you have the admin role to configure the intelligent solution definitions and system properties. Users with itil or sn\_change\_write role view the resulting risk predictions and standard change suggestions on the change request. For the full list of roles installed with Change Management, see [Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/installed-with-cm-itsm-roles.md).
+Confirm that you have the admin role to configure the intelligent solution definitions and system properties. Users with itil or sn\_change\_write role view the resulting risk predictions and standard change suggestions on the change request. For the full list of roles installed with Change Management, see [Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/installed-with-cm-itsm-roles.md).
 
 ## Roles and access for intelligent solutions
 

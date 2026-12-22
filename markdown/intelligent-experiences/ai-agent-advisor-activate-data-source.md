@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-agent-advisor-activate-data-source.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Agent Advisor]
 breadcrumb: [Setting up automation opportunity discovery, Configure, AI Agent Advisor, AI Admin Center, Enable AI experiences]
@@ -43,17 +43,17 @@ Role required: sn\_na\_center.nac\_admin
 
     The AI Agent Advisor setup page opens showing a separate card for each data source configuration.
 
-    A deactivated data source analysis displays an Inactive status and an **Activate** button.
+    A deactivated data source analysis displays an Inactive status and a **More options** button \(\[Omitted image "icon-now-assist-center-options.png"\] Alt text: More options icon.\) oran **Activate** button.
 
-4.  Select **Activate** on the data source analysis you want to reactivate.
+4.  In the Lux UI experience, select **More options** \(\[Omitted image "icon-now-assist-center-options.png"\] Alt text: More options icon.\) on the data source analysis you want to activate.
 
-    The AI Agent Advisor setup page opens showing the configuration details.
+    In the legacy AI Admin Center workspace, proceed to the next step.
 
-5.  Review the completed fields and edit as needed.
+5.  Select **Activate**.
 
-6.  Select **Save and activate**.
+6.  In the Lux UI experience, select **Activate** in the confirmation box.
 
-7.  Select **Execute now** to run the analysis.
+    In the legacy AI Admin Center workspace, select **Save and activate**.
 
 
 ## Result

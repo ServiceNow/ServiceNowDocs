@@ -1,6 +1,6 @@
 ---
 title: Viewing conference call information
-description: Conference calls are listed as system activities in the Activity section of the Incident Communication Plan form and also are listed in the Conference Calls related list.
+description: View conference calls in the Activity section and Conference Calls related list of an incident communication plan.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_IAViewConferenceCallInformation.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Using Notify for making conference calls, Using Notify, Notify, Man
 
 # Viewing conference call information
 
-Conference calls are listed as system activities in the **Activity** section of the Incident Communication Plan form and also are listed in the **Conference Calls** related list.
+View conference calls in the **Activity** section and **Conference Calls** related list of an incident communication plan.
 
 \[Omitted image "ViewConfCall.png"\] Alt text: View conference call information from incident communication plan
 

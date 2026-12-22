@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/fsm-audit-t-grant-roles.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure, Retail]
+category: translation-type:source
 ---
 
 # Grant Field Service for Audit roles

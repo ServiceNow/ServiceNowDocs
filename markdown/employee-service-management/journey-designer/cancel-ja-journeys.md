@@ -1,6 +1,6 @@
 ---
-title: Cancel Journey Accelerator Journeys
-description: You can now cancel Journey Accelerator only journeys from the Employee Center portal.
+title: Cancel Journeys
+description: You can cancel journeys from the Employee Center portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/journey-designer/cancel-ja-journeys.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 1
 breadcrumb: [Work with journeys in Employee Center, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
 ---
 
-# Cancel Journey Accelerator Journeys
+# Cancel Journeys
 
-You can now cancel Journey Accelerator only journeys from the Employee Center portal.
+You can cancel journeys from the Employee Center portal.
 
 ## Before you begin
 
@@ -24,7 +24,7 @@ Role required: sn\_jny.admin
 
 1.  Navigate to **All** &gt; **Employee Center** &gt; **My tasks**.
 
-2.  Select a Journey Accelerator journey.
+2.  Select a journey.
 
 3.  Select **Cancel**.
 

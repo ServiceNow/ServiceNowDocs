@@ -7,9 +7,9 @@ release: australia
 product: Team Development
 classification: team-development
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-07"
 reading_time_minutes: 1
-breadcrumb: [Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development, Application planning, Building applications]
 ---
 
 # Exploring Team Development
@@ -18,7 +18,7 @@ Team Development supports parallel development on multiple, non-production Servi
 
 ## Team Development overview
 
-Team Development allows developers to work on separate development instances while sharing code and resolving collisions throughout the development process.
+Team Development enables developers to work on separate development instances while sharing code and resolving collisions throughout the development process.
 
 After setting up the instance hierarchy, you can develop changes on your local development instance. Use the team dashboard to manage Team Development activities, such as:
 

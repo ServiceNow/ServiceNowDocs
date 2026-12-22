@@ -24,5 +24,11 @@ The milestones that are out of sync with the item's schedule can be viewed from 
 
 **Note:** You can’t update a project milestone from the roadmap view. Updating project milestones may impact the associated cost and resource plans of the project. So, it’s recommended to update project milestones using Project Workspace in Project Portfolio Management \(PPM\).
 
+## Milestones from integrations
+
+Milestones that come in through an integration must also meet the date range condition. If a milestone's due date falls outside the approved start and end dates of its project, the milestone isn't created in the planning item. Instead, the Integrations Errors tab records the Restrict planning item milestone business rule.
+
+Changing the approved start or end date of a project doesn't update existing milestone dates. Update those milestones in Project Workspace so they fall within the approved range, then run the import again.
+
 **Parent Topic:**[Portfolio Planning reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/portfolio-planning/portfolio-planning-reference.md)
 

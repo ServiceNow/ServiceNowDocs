@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Design Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Customizing the Playbook Experience

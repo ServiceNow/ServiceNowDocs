@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-07"
+last_updated: "2026-11-23"
 reading_time_minutes: 3
-breadcrumb: [Complete your checkout, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Additional information configuration, ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure line-level questions in ShoppingHub
@@ -18,7 +19,7 @@ Create configurable, line-level questions for shoppers to provide the informatio
 
 ## Before you begin
 
-Role required: sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## About this task
 
@@ -48,9 +49,9 @@ For example, if a configuration has **Product category** set to Name Badge and *
 
 1.  Navigate to one of the following:
 
-    -   **All** &gt; **Sourcing and Purchasing Automation**, **Primary Data**, or **Supplier Product**
-    -   **All** &gt; **Product Catalog** &gt; **Product Models** &gt; **Model Categories**
-    -   **All** &gt; **Product Catalog** &gt; **Product Models** &gt; **All Models**
+    -   **All** &gt; **Sourcing and Purchasing Automation** &gt; **Primary Data** &gt; **Supplier Product**.
+    -   **All** &gt; **Product Catalog** &gt; **Product Models** &gt; **Model Categories**.
+    -   **All** &gt; **Product Catalog** &gt; **Product Models** &gt; **All Models**.
 2.  Select and open a record for a supplier product, product model, or a model category.
 
 3.  In the **Related Links** section, select **Add additional information**.
@@ -88,5 +89,5 @@ For example, if a configuration has **Product category** set to Name Badge and *
     The questions added in the record producer for a specific product, product model, or product category appear during checkout in Shopping Hub.
 
 
-**Parent Topic:**[Complete your checkout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/complete-your-checkout.md)
+**Parent Topic:**[Additional information configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-additional-information-configuration.md)
 

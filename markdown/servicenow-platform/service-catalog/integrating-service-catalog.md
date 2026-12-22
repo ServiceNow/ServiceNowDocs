@@ -27,7 +27,7 @@ You can integrate Service Catalog with other applications, such as Service Porta
 -   **[Service Catalog in Employee Center portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/service-catalog-in-ec.md)**  
 Employees can submit requests for service and product offerings using catalog items from the Employee Center portal.
 -   **[Service Catalog in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/catalog-on-portal.md)**  
-Use Service Portal to configure an improved version of Catalog. You can customize Service Portal where your customers can request catalog items such as service and product offerings. You can use the Service Catalog widgets to build a catalog for your portal.
+Use Service Portal to configure an improved version of Catalog. You can customize Service Portal where your users can request catalog items such as service and product offerings. You can use the Service Catalog widgets to build a catalog for your portal.
 -   **[Service Catalog in mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/catalog-experience-mobile.md)**  
 You can use a mobile and track request and approval flows of Service Catalog.
 -   **[Service Catalog configuration for Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/ur-catalog-config.md)**  

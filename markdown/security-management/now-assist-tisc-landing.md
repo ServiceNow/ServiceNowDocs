@@ -34,7 +34,7 @@ For more information, see [ServiceNow product tiers](https://raw.githubuserconte
 
 </td><td>
 
-[Configure \[Omitted image "bus-sdlc.svg"\] Alt text: Configure the skills for ServiceNow Otto for Threat Intelligence Security Center \(TISC\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/configuring-now-assist-tisc.md)
+[Configure \[Omitted image "bus-sdlc.svg"\] Alt text: Configure the skills for ServiceNow Otto for Threat Intelligence Security Center \(TISC\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/threat-intelligence-security-center/configuring-now-assist-tisc.md)
 
 </td><td>
 

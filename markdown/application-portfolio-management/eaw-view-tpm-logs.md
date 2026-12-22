@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [TPM logs, TLM logs, Technology Lifecycle Management logs, Technology Portfolio Management logs, TPM Discovered Technology Run Logs, sn\_apm\_tpm\_discovered\_technology\_run\_log, TPM analysis, Enterprise Architecture Workspace, view logs, analysis run logs]
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # View Technology Lifecycle Management logs

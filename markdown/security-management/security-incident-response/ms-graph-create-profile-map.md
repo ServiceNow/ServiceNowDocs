@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 9
+keywords: [Microsoft Graph Security API, field mapping, integration profile]
 breadcrumb: [Map alert fields, Create a profile, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -20,7 +21,7 @@ Map individual alert fields from triggered alerts to fields on a ServiceNow AI P
 
 As a user with the sn\_si.admin role, use the fields from the Sample Alerts section on the left and map them to the security incident fields in the SIR Incident Field Mapping column on the right panel. Edit the mapping configuration by dragging alert fields from the left side and dropping them on the SIR incident mapping section on the right. The mapping on the right associates the incoming alert field with an outgoing security incident field.
 
-1.  After you have fetched the sample data, the next step is map the alert fields to the security incident. To map a field value from the left side of the form to a field on the security incident on the right side of the form, click-hold a blue field name on the left side of the form.
+1.  After you have fetched the sample data, the next step is to map the alert fields to the security incident. To map a field value from the left side of the form to a field on the security incident on the right side of the form, click-hold a blue field name on the left side of the form.
 2.  Drag the field name, for example, `category`, and drop it on a field in the Input Expression column next to a field name in the Security Incident column.
 
     The field value is displayed in the Input Expression column. In the following image, `category` is mapped to the `Category` field on the security incident.

@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-05-05"
 reading_time_minutes: 1
-breadcrumb: [Snowflake, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Snowflake, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Snowflake Statements API Reference

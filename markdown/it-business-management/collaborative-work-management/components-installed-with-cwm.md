@@ -7,9 +7,9 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: reference
-last_updated: "2026-04-02"
-reading_time_minutes: 2
-breadcrumb: [Reference, Collaborative Work Management, Strategic Portfolio Management]
+last_updated: "2026-09-10"
+reading_time_minutes: 3
+breadcrumb: [Reference, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Components installed with Collaborative Work Management
@@ -370,7 +370,7 @@ Stores information of tasks within Board templates.
 
 CWM User Preference
 
- sn\_cwm\_user\_preference
+ \[sn\_cwm\_user\_preference\]
 
 </td><td>
 
@@ -390,7 +390,7 @@ Stores information of view preferences for Boards.
 
 CWM Views
 
- sn\_cwm\_view
+ \[sn\_cwm\_view\]
 
 </td><td>
 
@@ -415,6 +415,46 @@ MyWork Table Mapping
 </td><td>
 
 Stores information of tasks shown in My Work such as dates, states, and assigned users.
+
+</td></tr><tr><td>
+
+CWM Dashboard
+
+ \[sn\_cwm\_dashboard\]
+
+</td><td>
+
+Stores the dashboards created for Boards, including their name and owner.
+
+</td></tr><tr><td>
+
+CWM Dashboard Widget
+
+ \[sn\_cwm\_dashboard\_widget\]
+
+</td><td>
+
+Stores the widgets on a dashboard, such as bar, pie, line, and sprint charts, along with their type, configuration, and display order.
+
+</td></tr><tr><td>
+
+CWM External Import
+
+ \[sn\_cwm\_ext\_import\]
+
+</td><td>
+
+Stores the requests to create or import tasks into a Board from external sources, including their status, payload, and import summary.
+
+</td></tr><tr><td>
+
+CWM Import Configuration Lock
+
+ \[sn\_cwm\_import\_lock\]
+
+</td><td>
+
+Stores a lock for each Board so that only one task import can run on it at a time.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Collaborative Work Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/reference-cwm.md)

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure Virtual Agent for Microsoft Teams
@@ -34,7 +35,7 @@ Role required: admin
 
     For more information about enabling link authentication for your Microsoft Teams bots, see [Configure link authentication and opening experience in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/link-opening-authentication-msteams.md).
 
-6.  Swipe to the left the **Enable Notification for all users** toggle button to disable notifications for the linked users.
+6.  Disable the **Enable Notification for all users** toggle button to disable notifications for the linked users.
 
     **Note:** The **Enable Notification for all users** toggle button is selected by default.
 
@@ -60,8 +61,8 @@ The Virtual Agent bot and Microsoft Teams tenant are now integrated for use on y
 -   Notify your users that the Virtual Agent bot for Microsoft Teams is available for use.
 -   To improve the live agent experience for your users, you can activate the display of the estimated wait time for live chat support. When a user asks to chat with a live agent, a card shows the approximate wait time to talk with an agent, and gives the user the option to cancel the chat. For details on activating this feature, see [Configure Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/agent-chat/ac-configure-agent-chat.md).
 
--   **[Configure branding for your ServiceNow Virtual Agent bot in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-msteams-branding.md)**  
-Enable users to configure branding for the published Microsoft Teams bot app, the ServiceNow® Virtual Agent. Users are provided with the flexibility to customize the default ServiceNow branding for the Microsoft Teams production bot name and icon.
+-   **[Configure branding for ServiceNow Otto for Virtual Agent bot in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-msteams-branding.md)**  
+Enable users to configure branding for the published Microsoft Teams bot app, the ServiceNow Otto for Virtual Agent. Users are provided with the flexibility to customize the default ServiceNow branding for the Microsoft Teams production bot name and icon.
 -   **[Configure link authentication and opening experience in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/link-opening-authentication-msteams.md)**  
 Link authentication and opening experience in Microsoft Teams provides a seamless experience for end users to interact with ServiceNow links when you use Virtual Agent on Microsoft Teams.
 -   **[Installing Microsoft Teams for all Virtual Agent users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/prelink-va-users-integ-msteams.md)**  

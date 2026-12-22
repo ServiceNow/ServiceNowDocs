@@ -36,7 +36,7 @@ Role required: admin, Azure admin
 
 4.  Select the respective **Supported account types** option whichever is applicable to your organization.
 
-    For example, select **Accounts in this organizational directory only \(Service Now only - Single tenant\)** option.
+    For example, select **Accounts in this organizational directory only \(ServiceNow only - Single tenant\)** option.
 
     **Note:** For information on supported account types, see [Register an application with the Microsoft identity platform](https://docs.microsoft.com/en-us/graph/auth-register-app-v2).
 

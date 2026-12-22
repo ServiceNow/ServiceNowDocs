@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Proactive triggers, Notifications, genius results, generative AI]
 breadcrumb: [Enhanced chat, Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Proactive triggers and Virtual Agent notifications in enhanced chat

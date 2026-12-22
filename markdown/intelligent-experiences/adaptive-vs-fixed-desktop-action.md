@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/adaptive-vs-fixed-desktop-action.html
 release: australia
 topic_type: concept
-last_updated: "2026-04-27"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [adaptive desktop action, defined desktop action, deterministic desktop action, probabilistic desktop action]
 breadcrumb: [Explore, AI Desktop Actions, Enable AI experiences]
@@ -97,7 +97,7 @@ Result consistency
 
 </td><td>
 
-Consistent and repeatable — steps execute in the same order every time
+Consistent and repeatable, steps execute in the same order every time
 
 </td><td>
 

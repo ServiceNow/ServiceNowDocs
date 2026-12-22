@@ -27,11 +27,11 @@ Role required:
 
 1.  When the playbook is triggered and starts executing, in Action 1, you need to check if there are any continuous spoofed emails in Proofpoint.
 
-2.  In Action 2, if there are continuous emails in Proofpoint, then check whether this an internal spoofed email or not.
+2.  In Action 2, if there are continuous emails in Proofpoint, then check whether this is an internal spoofed email or not.
 
 3.  In Action 3, if this is an internal spoofed email, perform the following actions:
 
-    1.  In Action 5, you need to perform URL analysis using any sources like Virus Total, Anomali Threat stream Sandbox, urlquery.net, PhishTank \(For example, check PhiskTank and Anomali\).
+    1.  In Action 5, you need to perform URL analysis using any sources like Virus Total, Anomali Threat stream Sandbox, urlquery.net, PhishTank \(For example, check PhishTank and Anomali\).
 
     2.  In Action 6, you need to investigate the URL on a Linux VM \(For example, Ubuntu\).
 

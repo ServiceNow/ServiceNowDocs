@@ -1,49 +1,51 @@
 ---
-title: Configure Lookup and Verify
-description: Lookup and Verify helps agents identify and authenticate a caller at the start of an interaction. It has only limited support in CSM Agent Workspace, so configure it in CSM Configurable Workspace so that agents verify customers consistently.
+title: Lookup and Verify
+description: Lookup and Verify helps agents identify and authenticate a caller at the start of an interaction.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/migration-lookup-and-verify.html
 release: australia
 topic_type: task
-last_updated: "2026-10-25"
+last_updated: "2026-11-13"
 reading_time_minutes: 1
-breadcrumb: [Migrate to CSM Configurable Workspace, Migrating to CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
+breadcrumb: [Migrate Agent Workspace features to CSM/FSM Configurable Workspace, Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
-# Configure Lookup and Verify
+# Lookup and Verify
 
-Lookup and Verify helps agents identify and authenticate a caller at the start of an interaction. It has only limited support in CSM Agent Workspace, so configure it in CSM Configurable Workspace so that agents verify customers consistently.
+Lookup and Verify helps agents identify and authenticate a caller at the start of an interaction.
 
 ## Before you begin
 
-Role required: admin
+Role required: workspace\_admin or admin
 
--   Confirm that the CSM Configurable Workspace Lookup and Verify plugin \(com.snc.uib.lookup\_verify\) is active. It's installed automatically with the Customer Service plugin. For more information, see [Install CSM Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/migration-install-csm-config-ws.md).
--   Determine whether caller verification already happens earlier in your process, for example in an IVR system, so that you don't duplicate it.
+-   Confirm that CRM Workspace Lookup and Verify is active. It's installed with the Customer Service plugin. For more information, see [Install CSM/FSM Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/migration-install-csm-config-ws.md).
+-   Determine whether caller verification already happens earlier in your process, for example in an IVR system. Where possible, use an automated authentication method to select the **Verified** check box on the interaction record, because it's the most reliable way to verify callers.
 -   Decide which users the feature applies to: contacts, consumers, or both.
 
 ## About this task
 
-Lookup and Verify gives agents a guided way to find a caller's record and confirm their identity before discussing account details, for example on a phone interaction. It records that verification took place.
+Lookup and Verify gives agents a guided way to find a caller's record and confirm their identity, for example on a phone interaction. It records that verification took place.
+
+**Procedure**
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Now Experience Framework** &gt; **UI Builder**. On the **Experiences** tab, select **CSM/FSM Configurable Workspace**.
+1.  Navigate to **All** &gt; **Workspace Experience** &gt; **Lookup and Verify** &gt; **Configuration**.
 
-2.  Open the record page where agents handle interactions, such as the interaction or case record page.
+2.  Open the configuration for the users that the feature applies to: **Contact lookup**, **Consumer lookup**, or both.
 
-3.  Confirm that the contextual side panel includes the Lookup and Verify screen collection.
+    Both configurations are inactive in the base system.
 
-    The screen collection is provided in the base system as part of the UX screen collection configuration.
+3.  Select the **Active** check box, and then select **Update**.
 
-4.  Where possible, use an automated authentication method to select the **Verify** check box instead of relying on manual verification.
+    The verification screens for contacts and consumers are provided in the base system for CSM Configurable Workspace, so you don't need to build them.
 
-    Automated authentication is the most reliable way to verify callers.
+4.  Open an interaction record in CSM Configurable Workspace as an agent and confirm that you can find and verify the caller.
 
-5.  Open an interaction as an agent and confirm that Lookup and Verify appears and that you can find and verify the caller.
+    Agents open Lookup and Verify from the **Verify Contact** or **Verify Consumer** icon in the contextual side panel. On some interaction record pages, such as chat, voice, and email, the Lookup card on the record page replaces the side panel option.
 
 
 ## What to do next
 
-For full configuration details, including building the screen collection, see [Lookup and verify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/lookup-and-verify-overview.md).
+For full configuration details, see [Lookup and verify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/lookup-and-verify-overview.md).
 

@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -130,16 +130,19 @@ Description \[short\_description\]
 Type of resource. The value is set to **microsoft.network/applicationgatewaywebapplicationfirewallpolicies**.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Azure - Web Application Firewall Policy - Extended Inventory\(LP\) pattern creates these relationships to support Azure Web Application Firewall Policy discovery.
+The Azure - Web Application Firewall Policy - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Web Application Firewall Policy discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|Protected by::Protects|Web ACL \[cmdb\_ci\_web\_acl\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Web ACL \[cmdb\_ci\_web\_acl\]|
 |Web ACL \[cmdb\_ci\_web\_acl\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Web Application Firewall - Policy \[cmdb\_azure\_web\_application\_firewall\_policy\]|References|Web ACL \[cmdb\_ci\_web\_acl\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Web Application Firewall - Policy \[cmdb\_azure\_web\_application\_firewall\_policy\]|Configuration Item \[configuration\_item\]|Web ACL \[cmdb\_ci\_web\_acl\]|
 
 ## Azure tag discovery
 

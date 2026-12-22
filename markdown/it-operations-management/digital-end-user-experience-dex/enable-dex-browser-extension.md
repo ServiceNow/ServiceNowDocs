@@ -7,7 +7,7 @@ release: australia
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [enable browser extension, dex browser extension, chrome extension, edge extension, web application monitoring]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
@@ -33,15 +33,15 @@ Role required: sn\_dex.admin
 
 1.  Perform the following steps to install DEX Browser Extension based on your browser.
 
-<table id="choicetable_hcv_5qt_fgc"><thead><tr><th align="left" id="d559956e99">
+<table id="choicetable_hcv_5qt_fgc"><thead><tr><th align="left" id="d577332e99">
 
 Browser
 
-</th><th align="left" id="d559956e102">
+</th><th align="left" id="d577332e102">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d559956e108">
+</th></tr></thead><tbody><tr><td id="d577332e108">
 
 **Google Chrome**
 
@@ -52,7 +52,7 @@ Steps
 3.  On the confirmation window, select **Add extension**.
 
 
-</td></tr><tr><td id="d559956e142">
+</td></tr><tr><td id="d577332e142">
 
 **Microsoft Edge**
 

@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2025-09-05"
 reading_time_minutes: 2
 keywords: [Google chrome extension]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Enable AI experiences]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Enable AI experiences]
 ---
 
 # Install the Google Chrome extension for adaptive desktop actions
@@ -17,8 +17,6 @@ Install the ServiceNow Web Automation Chrome extension to the Google Chrome brow
 
 ## Before you begin
 
--   At least one AI agent that uses one or more adaptive desktop actions must exist in the ServiceNow® instance you plan to connect to.
--   You must be logged in to your ServiceNow® instance.
 -   You must have permissions to install browser extensions in Chrome.
 
 Role required: none
@@ -28,10 +26,6 @@ Role required: none
 Follow the procedure to download and install the extension from the Google Chrome webstore. Install the Google Chrome browser extension on each device where you want to invoke an AI agent to automate tasks.
 
 Using the ServiceNow Web Automation browser extension, an AI agent opens a browser tab to navigate to web applications.
-
-When you log out of the ServiceNow instance, the message `Disconnected` appears in the browser extension. This message also appears when any browser window to your instance is inactive. The extension must be connected for AI agents to interact with the web applications.
-
-**Note:** Verify that you open only one tab with active ServiceNow® instance.
 
 ## Procedure
 
@@ -49,9 +43,17 @@ When you log out of the ServiceNow instance, the message `Disconnected` appears 
 
     The extension icon appears in the Chrome toolbar.
 
-6.  Select the **ServiceNow Web Automation** extension icon \[Omitted image "ad-web-automation-pinned-icon.png"\] Alt text: in the browser toolbar.
+6.  If your AI agents upload or download files, turn on **Allow access to file URLs**.
 
-7.  In the **Enter your instance URL** field, enter the ServiceNow instance you want to connect to, in the format `https://<instance-name>.service-now.com/`.
+    The file upload and download feature works only after you turn on this setting. For more information, see [File upload and download in adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/upload-download-file.md).
+
+7.  Turn on **Collect errors**.
+
+    When you turn this on, the extension records errors, and you can review them on the **Errors** tab.
+
+8.  Select the **ServiceNow Web Automation** extension icon \[Omitted image "ad-web-automation-pinned-icon.png"\] Alt text: in the browser toolbar.
+
+9.  In the **Enter your instance URL** field, enter the ServiceNow instance you want to connect to, in the format `https://<instance-name>.service-now.com/`.
 
     The confirmation message appears in the browser extension: `Connected`.
 
@@ -61,7 +63,7 @@ When you log out of the ServiceNow instance, the message `Disconnected` appears 
 
     **Note:** If any browser windows were already open with the instance, you must reload the windows to connect successfully to the browser extension.
 
-8.  In the browser extension panel, select **Save**.
+10. In the browser extension panel, select **Save**.
 
 
 ## What to do next

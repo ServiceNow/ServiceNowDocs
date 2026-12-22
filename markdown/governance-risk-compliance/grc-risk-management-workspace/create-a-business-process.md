@@ -20,7 +20,7 @@ Create a business process and define the owners, approvers, business criticality
 
 Business processes are a foundational component of the Common Services Data Model \(CSDM\) design framework within GRC Risk Management. They represent key operational processes within your organization that support business objectives and are subject to risk assessment and governance.
 
-The criticality assessment captured when creating a business process provides an initial subjective evaluation of the process's importance to your organization. This assessment complements the formal Business Impact Analysis \(BIA\) process performed by your risk and business continuity teams, which occurs separately as part of your broader business impact assessment workflow. The system automatically computes a "determined" criticality based on subprocess assessments, which can differ from your initial declared assessment.
+The criticality assessment captured when creating a business process provides an initial subjective evaluation of the process's importance to your organization. This assessment complements the formal Business Impact Analysis \(BIA\) process performed by your risk and business continuity teams, which occurs separately as part of your broader business impact assessment workflow. The system determines a "determined" criticality for the process, which can differ from your initial declared assessment. Saving a subprocess does not change it.
 
 **Note:** Organizational context such as Business Unit, Department, and Location are captured in the CSDM Entity records rather than in the Business Process form itself. When setting up process ownership and governance, ensure these organizational entities are properly configured to link to your business processes.
 
@@ -106,6 +106,14 @@ Ownership
 
 </td></tr><tr><td>
 
+Managed by
+
+</td><td>
+
+The user who manages the business process.
+
+</td></tr><tr><td>
+
 Managed by group
 
 </td><td>
@@ -126,7 +134,7 @@ Owned by
 
 </td><td>
 
-User responsible for the business process. This user is a member of the Managed by group.
+The user who owns the business process.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -172,7 +180,7 @@ Business criticality determined
 
 </td><td>
 
-System-computed criticality based on the aggregate assessment of all subprocesses using the same scale \(1- most critical through 4- not critical\). This calculated value may differ from your initially declared criticality and provides a data-driven perspective on process importance across your process hierarchy. The determined value is updated automatically when subprocess assessments change.
+Criticality of the business process as determined by the system. This value is not set when you save a subprocess, so you set the impact fields and the declared criticality yourself.
 
 </td></tr><tr><td>
 

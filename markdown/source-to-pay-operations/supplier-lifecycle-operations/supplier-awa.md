@@ -61,7 +61,7 @@ Enables supplier contacts to interact with supplier owners and resolve their iss
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 

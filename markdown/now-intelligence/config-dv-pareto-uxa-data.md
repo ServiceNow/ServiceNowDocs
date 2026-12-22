@@ -7,6 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [Usage Insights Pareto bar data options, Usage Insights data source, data configuration]
 breadcrumb: [Pareto bar visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -114,5 +114,5 @@ Approval Status Lookup and Creation
 
 [SAP Ariba Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/sap-ariba-spoke.md)
 
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.spokes-list]
 

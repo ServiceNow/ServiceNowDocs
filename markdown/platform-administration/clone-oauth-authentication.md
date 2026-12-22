@@ -32,7 +32,7 @@ During setup, the target instance generates a Client ID that uniquely identifies
 
 After setup is complete, Instance Clone uses a short-lived JSON Web Token \(JWT\) access token to authenticate each clone request to the target. The source instance obtains this token automatically before each clone operation.
 
-The clone\_admin role is required on the source instance to request clones. The oauth\_admin role is required on the target instance during initial setup only.
+The required roles differ by instance and by setup phase. For the roles that each instance needs, see [Set up OAuth authentication for a clone target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/setup-clone-oauth.md).
 
 ## Token lifecycle
 

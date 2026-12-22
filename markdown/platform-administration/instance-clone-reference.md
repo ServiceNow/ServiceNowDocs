@@ -25,7 +25,7 @@ A reference topic that includes general guidelines to optimize your clone durati
 -   **[Troubleshooting for registering target instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/register-target-instance-troubleshooting.md)**  
 A reference topic that includes troubleshooting to try to resolve errors that occur while registering a target instance.
 -   **[General guidelines for excluding a table from cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/clone-exclusions-guidelines.md)**  
-A reference topic that includes general guidelines to exclude a table from cloning.
+Exclude tables safely by following the rules for workflow data, task child tables, wildcards, user tables, and required system tables.
 
 **Parent Topic:**[Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)
 

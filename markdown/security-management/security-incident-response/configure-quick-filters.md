@@ -35,7 +35,7 @@ The base system provides the following quick filters for each response task:
 -   **Tasks open &gt; 24h**
 -   **Open Tasks with Priority = Critical**
 
-**Note:** An admin can configure the required list of quick filters according to the organization need.
+**Note:** An admin can configure the required list of quick filters according to the organization's needs.
 
 ## Procedure
 
@@ -62,11 +62,11 @@ The base system provides the following quick filters for each response task:
 
     \[Omitted image "quick-filters-list-view.png"\] Alt text: Quick filters list view
 
-4.  Click **New** to create a new filter.
+4.  Select **New** to create a new filter.
 
 5.  Enter a name for the filter, select the Table, specify the filter condition.
 
-6.  Click **Submit** to return to the previous list page.
+6.  Select **Submit** to return to the previous list page.
 
     You will see the newly added filter listed on the page.
 
@@ -81,7 +81,7 @@ The base system provides the following quick filters for each response task:
 
 8.  Modify the name and filter condition.
 
-9.  Click **Update**.
+9.  Select **Update**.
 
 
 -   **[Add or modify quick filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/add_quick_filters.md)**  

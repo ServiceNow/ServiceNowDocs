@@ -1,18 +1,19 @@
 ---
 title: Value calculation and value jobs
-description: Value jobs calculate the productivity value of your AI systems on a schedule. Automated jobs run each night, and manual jobs run monthly or quarterly for AI systems that you onboard manually.
+description: Value jobs in Super Intelligence Control Tower calculate the productivity value of your AI systems on a schedule. Automated jobs run each night, and manual jobs run monthly or quarterly for AI systems that you onboard manually.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mv-value-calculation-value-jobs.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Value, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Value calculation and value jobs
 
-Value jobs calculate the productivity value of your AI systems on a schedule. Automated jobs run each night, and manual jobs run monthly or quarterly for AI systems that you onboard manually.
+Value jobs in Super Intelligence Control Tower calculate the productivity value of your AI systems on a schedule. Automated jobs run each night, and manual jobs run monthly or quarterly for AI systems that you onboard manually.
 
 ## Value jobs overview
 

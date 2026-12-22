@@ -33,8 +33,10 @@ As a consumer, you can integrate tasks like incidents, cases, and service reques
 
 3.  In the Related Links section, select the **Create Remote Task for Provider** related link.
 
-    **Note:** The **Create Task for Provider** related link appears in this section only if at least one active and valid remote task definition is available for the provider table associated with the task.
+    **Note:** The **Create Remote Task for Provider** related link appears in this section only when both of the conditions are set:
 
+    -   The parent task record is saved.
+    -   At least one active and valid remote task definition is available for the provider table associated with the task.
 4.  The Remote Task page appears.
 
     The **Parent** field is populated with the task record and the **Status** field is set to **New**.

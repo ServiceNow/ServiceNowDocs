@@ -46,6 +46,8 @@ The Sentiment Reasoning field in the record provides details on which factors we
 -   Feedback in recent comment.
 -   Task priority.
 
+**Note:** Sentiment is generated only for cases that the scheduler job processes after the Sentiment Analysis Case skill is activated. Cases created before activation have no sentiment value until you run the historical update. You run the historical update through the scheduled job "UpdateSentimentHistoricalRecords," which ships inactive. Go to &gt; &gt; **All** &gt; **System Definition** &gt; **Scheduled Jobs**, open "UpdateSentimentHistoricalRecords" and set Active to true.
+
 ## Procedure
 
 1.  Navigate to **Admin &gt; AI Admin Hub&gt; AI Skills**.

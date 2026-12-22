@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [Process Mining map, process optimization, dashboards, map component]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

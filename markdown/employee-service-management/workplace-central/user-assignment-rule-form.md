@@ -135,5 +135,9 @@ Conditions used to filter users from the selected table. For more information ab
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-07-13"
 reading_time_minutes: 3
 breadcrumb: [Primary data tables, Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Organization \[sn\_fin\_organization\] table

@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-09-27"
 reading_time_minutes: 1
 keywords: [approvals, standing approvals, Always Allow, revoke approval]
-breadcrumb: [Use, ServiceNow Arc, Enable AI experiences]
+breadcrumb: [Approvals in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Review and revoke standing approvals
@@ -21,7 +21,7 @@ Role required: sn\_app\_arc.user
 
 ## About this task
 
-A standing approval exists only after you select **Always Allow** on an approval card when Arc asks permission for an action.
+A standing approval exists only after you select **Always Allow** on an approval card when Arc asks for approval for an action.
 
 ## Procedure
 
@@ -33,10 +33,10 @@ A standing approval exists only after you select **Always Allow** on an approval
 
     Approvals for accessing folders outside your workspace appear with a label such as **Allow read access to this path outside workspace**.
 
-3.  Select **Revoke** for each approval to remove the approval.
+3.  To remove an approval, select **Revoke** next to it.
 
-    If you revoke the permission, Arc requests permission again before running the action.
+    After you revoke an approval, Arc asks for approval again before it runs the action.
 
 
-**Parent Topic:**[Using ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-cowork-using.md)
+**Parent Topic:**[Approvals in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/approvals-arc.md)
 

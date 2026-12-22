@@ -7,7 +7,7 @@ release: australia
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2026-07-25"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [View cryptographic asset details, Monitor, Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
 ---
@@ -16,15 +16,17 @@ breadcrumb: [View cryptographic asset details, Monitor, Cryptographic Asset Comp
 
 Analyze an individual cryptographic asset with AI insights powered by ServiceNow Otto and a dependency graph, which shows where the asset is used.
 
-## AI Insights
+## AI insights
 
-The AI Insights section in the **Details** tab of an asset displays an AI-generated analysis. It includes an overview of the risk on the asset, the probable cause of each risk indicator, and recommended actions to address it. You can refresh these insights to reflect the latest state of an asset.
+The AI Insights section in the **Details** tab displays an AI-generated analysis of an asset. It includes an overview of the risk on the asset, the probable cause of each risk indicator, and recommended actions to address it. You can refresh these insights to reflect the latest state of an asset.
+
+**Note:** The AI Insights section is displayed only when the Cryptographic Asset Details Summarizer skill is turned on. For more information, see [Configure AI insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/turn-on-ai-insights.md).
 
 You can copy these insights to the clipboard for reuse.
 
 ## Dependency graph
 
-The **Dependency graph** tab of an asset displays a graph that shows where a cryptographic asset is used. For example, the graph shows the infrastructure on which the asset is deployed on and the applications that use it. You can search the nodes in the graph by their label. The relationships displayed depend on the asset type.
+The **Dependency graph** tab of an asset displays a graph that shows where a cryptographic asset is used. For example, the graph shows the infrastructure on which the asset is deployed and the applications that use it. You can search the nodes in the graph by their label. The relationships displayed depend on the asset type.
 
 For Azure Key Vault keys, the relationships displayed are:
 

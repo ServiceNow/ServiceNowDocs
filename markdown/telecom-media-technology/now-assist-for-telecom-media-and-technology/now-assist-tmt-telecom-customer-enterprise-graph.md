@@ -23,7 +23,7 @@ The Telecom Customer Enterprise Graph is an enterprise graph tag available in th
 
 The Smart Actions for Telecom agentic workflow uses this graph to enrich customer context at runtime. When the workflow runs, it queries the graph to retrieve service-related data such as service problem cases and sold product details.
 
-You can use the Telecom Customer Enterprise Graph as a starting point for your own knowledge graph. To add tables, modify paths, or create a custom graph tag based on this one, see .
+You can use the Telecom Customer Enterprise Graph as a starting point for your own knowledge graph. To add tables, modify paths, or create a custom graph tag based on this one, see [Using Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/using-knowledge-graph-designer.md).
 
 ## Tables tagged in the Telecom Customer Enterprise Graph
 

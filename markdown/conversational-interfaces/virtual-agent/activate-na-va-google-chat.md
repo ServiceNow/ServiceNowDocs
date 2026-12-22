@@ -11,6 +11,7 @@ last_updated: "2026-07-16"
 reading_time_minutes: 1
 keywords: [Now, Assist, Otto, Microsoft, Teams, Virtual, Agent, Integration, MS, MSTeams]
 breadcrumb: [Install Conversational Integration with Google Chat, Conversational Integration with Google Chat, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Activate ServiceNow Otto for Virtual Agent for Google Chat

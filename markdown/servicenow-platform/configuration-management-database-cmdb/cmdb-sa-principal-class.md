@@ -7,8 +7,8 @@ release: australia
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: concept
-last_updated: "2026-09-28"
-reading_time_minutes: 4
+last_updated: "2026-11-10"
+reading_time_minutes: 5
 keywords: [principal classes, cmdb\_class\_info, principal class filter, task forms]
 breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -79,6 +79,15 @@ Keyword value \(`PREDEFINED`\) that displays a standard set of commonly managed 
 
 </td></tr></tbody>
 </table>The **sn\_cmdb\_advisor.principal\_class\_recommendation\_criteria** property is optional. Create it on instances with no prior task activity where task-based recommendations produce no results. Setting the value to `PREDEFINED` displays a standard set of commonly managed CI classes as recommendations. For instructions, see [Create the principal class recommendation criteria property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-rec-criteria.md).
+
+## Principal class selection limits
+
+The Set principal classes dialog box for the Data Foundations advisor limits the number of selected classes.
+
+-   Maximum: 200 principal classes by default. The limit is stored in the **Scope Limit** field of the Data Foundations record in the CMDB Advisor Content Template \[sn\_cmdb\_advisor\_content\_template\] table. When a selection exceeds the limit, the dialog box displays a message indicating that the limit is exceeded.
+-   Minimum: one principal class. A selection with no classes isn't valid.
+
+To change the maximum, see [Change the principal class selection limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-change-scope-limit.md).
 
 ## Principal class synchronization
 

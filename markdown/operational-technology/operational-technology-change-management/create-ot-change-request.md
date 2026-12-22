@@ -7,7 +7,7 @@ release: australia
 product: Operational Technology Change Management
 classification: operational-technology-change-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Change Management, Operational Technology]
 ---
@@ -22,7 +22,7 @@ Role required: sn\_ot\_change\_write
 
 ## About this task
 
-For a walkthrough of how to create an OT change request, watch this video.\[Omitted video\] Description: Creating an OT change request in the Industrial Workspace
+For a walk through of how to create an OT change request, watch this video.\[Omitted video\] Description: Creating an OT change request in the Industrial Workspace
 
 ## Procedure
 
@@ -38,6 +38,10 @@ For a walkthrough of how to create an OT change request, watch this video.\[Omit
 
 6.  Complete the playbook as needed as your team works on the change request.
 
+    The fields available on the OT change record are dependent on the playbook you select. The following playbooks are available:
+
+    -   Basic OT Change Model
+    -   Advanced OT Change Model
     For more information about the Basic OT Change Model playbook, see [Basic OT Change Model playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/basic-ot-change-model.md). For more information about the Advanced OT Change Model playbook, see [Advanced OT Change Model playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/advanced-ot-change-model.md).
 
     **Note:** If you don't have Playbook enabled, you can only view the **Details** and **Related Records** tabs in the OT change request record.

@@ -9,6 +9,7 @@ last_updated: "2026-08-17"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure evaluation scoring for ServiceNow AI systems

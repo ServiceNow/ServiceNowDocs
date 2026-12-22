@@ -214,7 +214,7 @@ Install patches and platform updates as soon as possible help ensure the highest
 
  Security fixes are routinely released for the Now Platform via the patches and hot fixes that accompany product feature updates. Upgrading when new patches and hot fixes are available helps reduce the risk of potential vulnerabilities.
 
- Information about Now Platform releases, patches, and hot fixes can be found in the Release Notes section of the product documentation. For more information, see [Phase 1 -](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/upgrades-phase-1.md).
+ Information about Now Platform releases, patches, and hot fixes can be found in the Release Notes section of the product documentation. For more information, see .
 
 </td></tr><tr><td>
 
@@ -384,9 +384,9 @@ Use encryption modules with RBAC to further enhance data access control
 
 Learn how to use the Key Management Framework \(KMF\) to protect the data on your instance using Role-Based Access Control \(RBAC\). KMF uses cryptographic modules, which enable you to define what data on your instance is encrypted, and what method of encryption to use. Using multiple modules, you can encrypt different areas of your instance with different specifications.
 
- Learn how KMF and its components are used to encrypt your data at [Exploring the Key Management Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/explore-kmf.md).
+ Learn how KMF and its components are used to encrypt your data at .
 
- Learn about cryptographic modules in [Cryptographic module overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/crypto-module-overview.md).
+ Learn about cryptographic modules in .
 
 </td></tr><tr><td>
 

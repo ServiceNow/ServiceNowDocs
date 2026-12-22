@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/now-assist-glossary.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-09"
-reading_time_minutes: 7
+last_updated: "2026-11-18"
+reading_time_minutes: 6
 breadcrumb: [Enable AI experiences]
 ---
 
@@ -52,13 +52,9 @@ The AI agent is a virtual worker that performs specific tasks leveraging tools f
 
 AI compliance refers to the adherence to regulatory requirements, standards, and guidelines governing the development, deployment, and use of artificial intelligence systems. It involves ensuring that AI systems are designed and implemented in a way that meets legal, ethical, and organizational standards. This includes addressing issues related to data privacy, bias, transparency, and accountability. You can manage it through audit trails, model life cycle management, and data masking by using Control Tower in ServiceNow AI Platform.
 
-## AI Control Tower
-
-AI Control Tower is a centralized governance location for managing AI models, agents, and compliance across the ServiceNow AI Platform. It provides visibility into model usage, performance, and risk and compliance.
-
 ## AI governance
 
-AI governance refers to the set of policies, procedures, and standards that guide the development, deployment, and use of AI systems within an organization. Its purpose is to help keep AI systems aligned with organizational values and regulatory requirements, and used in a responsible and transparent manner. In ServiceNow AI Platform, you can manage AI governance with AI Control Tower.
+AI governance refers to the set of policies, procedures, and standards that guide the development, deployment, and use of AI systems within an organization. Its purpose is to help keep AI systems aligned with organizational values and regulatory requirements, and used in a responsible and transparent manner. In ServiceNow AI Platform, you can manage AI governance with Super Intelligence Control Tower.
 
 ## AI steward
 
@@ -98,7 +94,7 @@ A mechanism that monitors and evaluates user input and AI-generated response to 
 
 ## Knowledge Graph
 
-Knowledge Graph organizes structured and unstructured enterprise data into a semantic network that AI agents can query. The ServiceNowKnowledge Graph application enhances the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills by leveraging structured and unstructured data from various sources. It provides a customized user experience by creating and managing Knowledge Graph schemas through a user-friendly interface. The application integrates with AI agents and Virtual Agent, offering prebuilt integrations for seamless functionality.
+Knowledge Graph organizes structured and unstructured enterprise data into a semantic network that AI agents can query. The ServiceNow Knowledge Graph application enhances the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills by leveraging structured and unstructured data from various sources. It provides a customized user experience by creating and managing Knowledge Graph schemas through a user-friendly interface. The application integrates with AI agents and Virtual Agent, offering prebuilt integrations for seamless functionality.
 
 ## large language model \(LLM\)
 
@@ -106,7 +102,7 @@ A complex machine-learning model trained on large datasets to generate human-lik
 
 ## multi-turn catalog ordering
 
-A feature in ServiceNow Otto for Virtual Agent that allows users to order catalog items from the service catalog through a conversational interface.
+A feature in ServiceNow Otto for Virtual Agent that allows users to order catalog items from the Service Catalog through a conversational interface.
 
 ## native translation
 
@@ -124,17 +120,13 @@ The AI agent orchestrator is a specialized agent that plans, coordinates, and ma
 
 A security feature in AI Guardian that identifies and prevents malicious inputs from being used to manipulate AI-generated responses.
 
-## Q&amp;A genius result
+## Q&amp;A Genius Results
 
-Q&amp;A Genius Results in ServiceNow Otto provide users with concise, actionable answers generated from relevant knowledge articles and other sources. These results are displayed as actionable cards, each including a link to the source knowledge article for further reference.
+Q&amp;A Genius Results in ServiceNow Otto provide users with concise, actionable answers generated from relevant knowledge articles. These answers are displayed as actionable cards, each including a link to the source knowledge article for further reference.
 
 ## Retrieval Augmented Generation
 
 Retrieval Augmented Generation is a generative AI technique that enhances large language model \(LLM\) outputs by retrieving relevant enterprise content, such as knowledge articles or records and using it as context to generate more accurate and actionable responses. Within ServiceNow, RAG is implemented in products like ServiceNow Otto for AI Search, where it powers Genius Results cards by combining AI Search with generative responses. It is also configurable in AI Agent Studio, allowing admins to define RAG based tools that retrieve external or internal data to support autonomous or supervised agentic workflows.
-
-## ServiceNow Otto
-
-ServiceNow Otto refers to generative AI experiences on the ServiceNow AI Platform. With ServiceNow Otto, you can improve productivity and efficiency in your organization with better self-service, faster answers and recommended actions, and empower users to search more effectively.
 
 ## ServiceNow Otto context menu
 
@@ -143,4 +135,8 @@ A generative AI feature that assists agents in creating and editing emails and c
 ## ServiceNow Otto panel
 
 A conversational interface to summarize chat, case, or incident or generate resolution notes so that you can get the context of the information more quickly.
+
+## Super Intelligence Control Tower
+
+Provides centralized visibility and governance across your organization's AI portfolio, connecting AI asset discovery, monitoring, risk and compliance, security, and value measurement in a single workspace.
 

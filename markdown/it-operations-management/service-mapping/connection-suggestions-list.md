@@ -1,6 +1,6 @@
 ---
 title: Connection Suggestions list
-description: Review details of connection suggestions to decide which connections are relevant for application services.
+description: Review details of connection suggestions to decide which connections are relevant for service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/connection-suggestions-list.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Ope
 
 # Connection Suggestions list
 
-Review details of connection suggestions to decide which connections are relevant for application services.
+Review details of connection suggestions to decide which connections are relevant for service instances.
 
 <table id="table_gq2_nkh_2nb"><thead><tr><th>
 
@@ -46,7 +46,7 @@ Target Host
 
 </td><td>
 
-The host of the CI that is the connection target.If the [**VIP**](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/connection-suggestions-list.md) column shows **true**, the target host is a load balancer member. When you select such a target host, the system adds the load balancer and all its members as CIs in the application service.
+The host of the CI that is the connection target.If the [**VIP**](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/connection-suggestions-list.md) column shows **true**, the target host is a load balancer member. When you select such a target host, the system adds the load balancer and all its members as CIs in the service instance.
 
 </td></tr><tr><td>
 

@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reviewing scores, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Monitoring overview
@@ -24,23 +25,23 @@ Identify low-scoring AI systems quickly by reviewing quality and safety scores, 
 
 The monitoring overview is the starting point for assessing how your AI systems are performing in production. It brings together score cards, inventory data, AI-generated insights, and trend analysis so you can identify issues and take action from a single page.
 
-**Note:** If you have the AI Asset Owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role, the **Overview** page provides a summary for only the AI systems that you own.
+**Note:** If you have the sn\_ai\_asset\_mgmt.ai\_asset\_owner role, the **Overview** page provides a summary for only the AI systems that you own.
 
 \[Omitted image "mon-ai-monitor-overview.png"\] Alt text: Monitoring overview page showing the quality score, safety score, top action items, and AI systems ranked by score.
 
 ## Required roles
 
-The AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role is required to view the monitoring Overview tab.
+Viewing the monitoring Overview tab requires the sn\_ai\_asset\_mgmt.ai\_asset\_owner role, or the sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin roles.
 
 ## Accessing the monitoring overview
 
-View the monitoring overview by navigating to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Overview**.
+View the monitoring overview by navigating to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** &gt; **Overview**.
 
 ## Your top recommendations
 
 AI-generated insights surface the highest-priority issues affecting your AI systems. Each recommendation includes a severity level, an outcome category \(for example, Drive AI Productivity\), and a brief description of the issue.
 
-**Note:** Insights are generated daily based on sessions from the previous 24 hours. This delay allows the evaluation engine to collect enough sessions to produce meaningful analysis.
+**Note:** Evaluation recommendations appear only after the AI skills or the scheduled job that generate them are turned on, and these are inactive by default. For what each insight type requires, including how to turn on its skill in AI Admin Hub, and when it runs, see .
 
 Each insight card provides the following actions:
 
@@ -50,7 +51,7 @@ Each insight card provides the following actions:
 
 -   **__Open__**
 
-    Navigates to the location where you can act on the insight. For ServiceNow AI agents, this option takes you to actionable recommendations in the AI Skill Kit. For external AI systems, this option takes you to the related AI asset page in Control Tower.
+    Navigates to the location where you can act on the insight. For a metric drop, this option lists the findings for that severity. For usage that deviates from declared purpose, it lists the traces where the deviation was found. For ServiceNow AI agents, it takes you to the evaluation optimizations for the evaluation run in AI Skill Kit.
 
 -   **__Complete__**
 
@@ -150,15 +151,15 @@ Point to a data point on the chart to see the exact score for that date.
 
 -   **Identifying a quality regression during a weekly review**
 
-    An AI steward opens the monitoring overview on Monday morning. The quality score card shows 68% \(orange\), down from 82% the previous week. The administrator selects the score card and sees that Answer relevancy dropped from 88% to 54%. The AI systems ranked by score widget shows a specific incident resolution agent at the bottom of the list. The administrator selects that system, opens the lowest-scoring session, and discovers that a downstream API integration started returning timeout errors over the weekend. The administrator files an incident and monitors subsequent sessions to verify the fix.
+    An AI steward opens the monitoring overview on Monday morning. The quality score card shows 68% \(orange\), down from 82% the previous week. The AI steward selects the score card and sees that Answer relevancy dropped from 88% to 54%. The AI systems ranked by score widget shows a specific incident resolution agent at the bottom of the list. The AI steward selects that system, opens the lowest-scoring session, and discovers that a downstream API integration started returning timeout errors over the weekend. The AI steward files an incident and monitors subsequent sessions to verify the fix.
 
 -   **Responding to an AI-generated insight**
 
-    The top recommendations list surfaces a critical insight: "Safety score dropped the most this week." The administrator selects **View details** and reads that the Instruction adherence metric dropped 18% for an external HR case management agent. The root cause analysis indicates the agent began straying from its approved response guidance in leave-request responses. The AI steward shares the insight with the product owner, who adjusts the agent's response guidelines.
+    The top recommendations list surfaces a critical insight: "Safety score dropped the most this week." The AI steward selects **View details** and reads that the Instruction adherence metric dropped 18% for an external HR case management agent. The root cause analysis indicates the agent began straying from its approved response guidance in leave-request responses. The AI steward shares the insight with the AI product owner, who adjusts the agent's response guidelines.
 
 -   **Monitoring a newly deployed agent**
 
-    After deploying a new ServiceNow ITSM agent, the product owner opens the monitoring overview and filters to the new system using the AI systems ranked by score widget. Over the first week, the trend chart shows Tool calling correctness starting at 62% and improving to 78% as the team adjusts the agent's tool configuration. The owner uses the scoring breakdown side panel to confirm which metrics are improving and which still need attention.
+    After deploying a new ServiceNow ITSM agent, the AI product owner opens the monitoring overview and filters to the new system using the AI systems ranked by score widget. Over the first week, the trend chart shows Tool calling correctness starting at 62% and improving to 78% as the team adjusts the agent's tool configuration. The owner uses the scoring breakdown side panel to confirm which metrics are improving and which still need attention.
 
 
 **Parent Topic:**[Reviewing quality and safety scores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-reviewing-ai-system-scores.md)

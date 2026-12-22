@@ -22,7 +22,7 @@ Set up message and topic replications to replicate data between your Apache Kafk
 -   This feature requires a subscription. For more information, see [Using Stream Connect for Apache Kafka](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/stream-connect-apache-kafka.md).
 -   Verify the Hermes Messaging Service and Instance PKI Certificate Generator are working.
     -   [Check the status of and connection to the Hermes Kafka cluster](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/run-hermes-messaging-service-diagnostics.md).
-    -   Check the [Key Management Framework Health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/kmf_diagnostics.md) to verify that all three items in the Instance PKI section are operational.
+    -   Check the  to verify that all three items in the Instance PKI section are operational.
 -   Configure and start a MID Server or MID Server cluster. For more information, see [Configuring MID Servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/c_MIDServerConfiguration.md) and [Configure a MID Server cluster](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/t_ConfigureAMIDServerCluster.md).
 
     The MID Server must be able to access Hermes endpoints through the firewall. Work with your network administrator to make sure that the following port ranges are open.
@@ -51,14 +51,68 @@ A Kafka Topic Replication record specifies the replication from a single source 
 
 2.  On the Message Replication form, fill in the fields.
 
-    |Field|Description|
-    |-----|-----------|
-    |Name|Name of the message replication.|
-    |Messaging service connection|Connection &amp; Credential alias specifying which messaging service to connect to.|
-    |Application|Application scope for the message replication. This field is automatically set.|
-    |Active|Option to activate the message replication.|
+<table id="table_icx_wyc_hzb"><thead><tr><th>
 
-3.  Select **Save**.
+Field
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Name
+
+</td><td>
+
+Name of the message replication.
+
+</td></tr><tr><td>
+
+Messaging service connection
+
+</td><td>
+
+Connection &amp; Credential alias specifying which messaging service to connect to.
+
+</td></tr><tr><td>
+
+Override Consumer Group ID
+
+</td><td>
+
+Option to override the default consumer group ID. The consumer group ID is the identifier for a group of consumers that coordinate to consume messages from Kafka topics collectively, enabling load balancing and fault tolerance. Consumer groups enable multiple consumers to read from the same topic without duplicating the message processing.
+
+**Note:** Changing the consumer group ID after message replication has started can result in skipped or duplicated messages.
+
+</td></tr><tr><td>
+
+Consumer Group ID
+
+</td><td>
+
+The ID for the group of Kafka consumers. If not provided, the default value is created with the format `{instance_name}-consumer-{kafka_connection.sys_id}`
+
+ This field only appears when **Override Consumer Group ID** is selected.
+
+</td></tr><tr><td>
+
+Application
+
+</td><td>
+
+Application scope for the message replication. This field is automatically set.
+
+</td></tr><tr><td>
+
+Active
+
+</td><td>
+
+Option to activate the message replication.
+
+</td></tr></tbody>
+</table>3.  Select **Save**.
 
     After you save the form, the Message Replication Statuses and Kafka Topic Replications tabs appear at the bottom of the page.
 

@@ -123,7 +123,7 @@ Register each participating ServiceNow instance in the My SN Instances table bef
 -   **[Definitions integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/impact/definitions-integrations.md)**  
 The Definitions integration synchronizes new, customized, and overridden definitions between non-production and production instances.
 -   **[Exception reason integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/impact/exception-reason-integration.md)**  
-You can synchronize exception reasons from non-production to Production instances once a record is created or updated.
+You can synchronize exception reasons from non-production to Production instances after a record is created or updated.
 -   **[User story integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/impact/user-story-integration-properties.md)**  
 The User story integration creates agile tasks and stories directly from Scan Engine finding records in ServiceNow, Azure DevOps, or any external system.
 -   **[Deployment and synchronization integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/impact/deployment-sync-integrations.md)**  

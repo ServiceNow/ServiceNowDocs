@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-28"
 reading_time_minutes: 2
 breadcrumb: [Select a payment method, Complete your checkout, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Payment method options

@@ -20,17 +20,47 @@ Download ODBC and JDBC drivers to enable third-party Business Intelligence tools
 
 Verify that your client machine meets the following requirements:
 
-|Requirement|Description|
-|-----------|-----------|
-|Operating system|Windows with administrator permissions. For supported versions and troubleshooting guidance, see [Troubleshooting Live Connect — Connection, Authentication, and Query Errors](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2917911) \[KB2917911\] in the Now Support Knowledge Base.|
-|Java Development Kit \(JDK\)|JDK 17. Using a different JDK version may cause installation or configuration issues.|
-|Microsoft Visual C++ Redistributable|Required dependency for the ODBC driver.|
+<table><thead><tr><th>
 
-Role required: admin
+Requirement
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Operating system
+
+</td><td>
+
+-   ODBC driver: Windows with administrator permissions.
+-   JDBC driver: Windows, macOS, or Linux.
+
+ For supported versions and troubleshooting guidance, see [Troubleshooting Live Connect — Connection, Authentication, and Query Errors](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2917911) \[KB2917911\] in the Now Support Knowledge Base.
+
+</td></tr><tr><td>
+
+Java Development Kit \(JDK\)
+
+</td><td>
+
+JDK 21 \(recommended\). JDK 17 is supported for driver versions earlier than v4.2.0. In the [ServiceNow Store](https://store.servicenow.com/store), driver v4.2.0 is listed as Live Connect app version 3.0.
+
+</td></tr><tr><td>
+
+Microsoft Visual C++ Redistributable
+
+</td><td>
+
+Required dependency for the ODBC driver.
+
+</td></tr></tbody>
+</table>Role required: admin
 
 ## Procedure
 
-1.  Navigate to [store.servicenow.com](https://store.servicenow.com).
+1.  Navigate to [ServiceNow Store](https://store.servicenow.com/store).
 
 2.  Search for `Live Connect`.
 
@@ -48,7 +78,7 @@ Role required: admin
 
     |Folder|Contents|
     |------|--------|
-    |`ServiceNow Live Connect - ODBC driver`|ODBC driver executables for 32-bit and 64-bit architectures, and a dependencies folder with BCFIPS JAR files.|
+    |`ServiceNow Live Connect - ODBC driver`|ODBC driver executables for 32-bit and 64-bit architectures, and a dependencies folder with BCFIPS JAR files. The BCFIPS JAR files are needed only when the ODBC driver runs in SOAP mode.|
     |`ServiceNow Live Connect - JDBC driver`|JDBC driver JAR files.|
 
 

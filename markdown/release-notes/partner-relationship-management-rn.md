@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-06-05"
 reading_time_minutes: 3
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Partner Relationship Management

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/configure-act-type-templates-ca.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Configure the Customer History view, Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -13,8 +13,6 @@ breadcrumb: [Configure the Customer History view, Configure Customer Central, Ag
 # Configure activity type templates for the Customer History view
 
 Create an activity type template to define how to display the activity type data on each of the activity tiles in the activity feed.
-
-Learn more about configuring activity type templates from the following video tutorial.
 
 ## Before you begin
 

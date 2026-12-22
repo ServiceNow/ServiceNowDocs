@@ -17,9 +17,9 @@ breadcrumb: [Notify reference, Notify, Manage service capabilities, Extend Servi
 Several types of components are installed with the Twilio Direct driver for integration with Notify.
 
 -   **[Business rules installed with Twilio Direct driver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/twilio-business-rules.md)**  
-Twilio installs the following business rules.
+Review the business rules that the Twilio Direct driver installs, such as those that verify configuration and check the machine detection timeout.
 -   **[Tables installed with Twilio Direct driver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/tables-twilio.md)**  
-The tables installed with Twilio Direct driver are described below.
+Review the tables that the Twilio Direct driver installs, such as the callback processor table that handles Twilio callback payloads.
 
 **Parent Topic:**[Notify reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/notify-reference-section.md)
 

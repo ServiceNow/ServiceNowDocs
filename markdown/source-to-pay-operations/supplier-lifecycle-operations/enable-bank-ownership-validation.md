@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-08-19"
 reading_time_minutes: 1
 keywords: [bank ownership validation, bank validation, relish]
-breadcrumb: [Verify banking information, Review supplier information using Relish, Manage supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Verify banking information, Review supplier information using Relish, Managing supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Enable bank account ownership validation

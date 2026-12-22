@@ -39,7 +39,7 @@ The CISO Reporting Overview dashboard provides key insights about the security i
 
 1.  Navigate to **All** &gt; **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click the **SIR Dashboards** icon on the left side of the workspace homepage.
+2.  Select the **SIR Dashboards** icon on the left side of the workspace homepage.
 
 3.  Select **CISO Reporting Overview** from the drop-down list.
 

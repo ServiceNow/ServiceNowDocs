@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-06-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [product category prediction, classification solution, AI Search, machine learning solution, Product Category Classification For PRL, Product Category Classification For POL]
-breadcrumb: [Activate the Spend categorization agent, Configure ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Activate the Spend categorization agent, Configure AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm product category classification solutions
@@ -34,23 +35,21 @@ The following classification solutions have been added for product category pred
 
 1.  Navigate to **All** &gt; **Predictive Intelligence** &gt; **Classification** &gt; **Solution Definitions**.
 
-2.  Locate **Product Category Classification For PRL**.
+2.  Locate **Product Category Classification For PRL** or **Product Category Classification For POL**.
 
-    This solution classifies purchase request lines into a product category based on product-related attributes such as product name, supplier product, and supplier.
+    **Product Category Classification For PRL** solution classifies purchase request lines into a product category based on product-related attributes such as product name, supplier product, and supplier.
+
+    **Product Category Classification For POL** solution performs the same classification for purchase order lines.
 
 3.  Confirm that the solution status indicates a completed, trained version.
 
     A trained solution is available to generate predictions.
 
-4.  Locate **Product Category Classification For POL** and confirm that it is also trained and active.
-
-    This solution performs the same classification for purchase order lines.
-
-5.  Confirm that the AI Search configuration for product category classification on purchase lines is published.
+4.  Confirm that the AI Search configuration for product category classification on purchase lines is published.
 
     The AI Search configuration provides the semantic index that supports product category prediction.
 
-6.  Review the prediction results or test output to confirm the solutions are ready.
+5.  Review the prediction results or test output to confirm the solutions are ready.
 
     The solutions return product category predictions with confidence scores, which confirms they are ready for use by the agent.
 

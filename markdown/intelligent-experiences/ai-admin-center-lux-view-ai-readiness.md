@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-admin-center-lux-view-ai-readiness.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Increasing AI readiness, AI Admin Center, Enable AI experiences]
@@ -39,25 +39,25 @@ Follow these steps to review and evaluate the readiness of your instance for AI 
 
     The AI Admin Center opens to the home page.
 
-2.  Review the **Readiness** section of the home page to see the overall AI readiness for the instance.
+2.  Review the **AI readiness** section of the home page to see the overall AI readiness for the instance.
 
     The section displays data visualizations for overall instance health and data quality.
 
-    \[Omitted image "ai-admin-center-lux-home-readiness.png"\] Alt text: Readiness section of the AI Admin Center home page.
+    \[Omitted image "ai-admin-center-lux-home-readiness-2.png"\] Alt text: AI readiness section of the AI Admin Center home page.
 
-3.  Select **View all** in the **Readiness** section or select **Readiness** \(\[Omitted image "icon-aiac-lux-nav-readiness.png"\] Alt text: Readiness icon.\) in the side navigation panel to view the complete list of AI readiness checks.
+3.  Select **View all** in the **AI readiness** section or select **AI readiness** \(\[Omitted image "icon-aiac-lux-nav-readiness.png"\] Alt text: Readiness icon.\) in the side navigation panel to view the complete list of AI readiness checks.
 
-    The AI readiness page opens showing tabs for **Instance health** and **Data quality**.
+    The AI readiness page opens showing tabs for **Adoption health** and **Data quality**.
 
-    Each tab shows a general assessment summary and a list of checks performed for individual product areas.
+    Each tab shows a general assessment summary and a list of assessment results.
 
-    \[Omitted image "ai-admin-center-lux-readiness-page.png"\] Alt text: AI readiness page showing the Instance health tab.
+    \[Omitted image "ai-admin-center-lux-readiness-page-2.png"\] Alt text: AI readiness page showing the Adoption health tab.
 
 4.  Select a tab to view the check results.
 
-    -   Select the **Instance health** tab to view the results of checks performed for the applications installed on your instance.
+    -   Select the **Adoption health** tab to view the results of checks performed for the applications installed on your instance.
     -   Select the **Data quality** tab to view the results of checks performed for the data in your instance.
-    \[Omitted image "ai-admin-center-lux-readiness-data-quality.png"\] Alt text: Data quality tab on the AI readiness page.
+    \[Omitted image "ai-admin-center-lux-readiness-data-quality-2.png"\] Alt text: Data quality tab on the AI readiness page.
 
 5.  Select a combination of the filter option buttons to filter by rating and product area.
 

@@ -1,6 +1,6 @@
 ---
 title: Tag-based discovery for the Service Mapping Workspace
-description: If your organization uses tags for asset management, you can use the Service Mapping workspace to manage these tags and create tag-based application services.
+description: If your organization uses tags for asset management, you can use the Service Mapping workspace to manage these tags and create tag-based service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/tag-discovery-service-mapping-workspace.html
 release: australia
@@ -14,9 +14,9 @@ breadcrumb: [Choose the right method for discovering and mapping services, Explo
 
 # Tag-based discovery for the Service Mapping Workspace
 
-If your organization uses tags for asset management, you can use the Service Mapping workspace to manage these tags and create tag-based application services.
+If your organization uses tags for asset management, you can use the Service Mapping workspace to manage these tags and create tag-based service instances.
 
-A tag is a label that consists of a key-value pair, used to categorize and organize assets within your organization. Tags enhance query and reporting capabilities, making it easier to manage and track resources. Unlike other mapping methods, tag-based mapping does not require configuring credentials or providing users with elevated rights. You can effectively use tags to map multiple service instances. Discovery and Cloud Provisioning and Governance can automatically detect tags from all major cloud providers and container ecosystems. Once these tags are discovered, Service Mapping can leverage them to create and manage application services. This approach is useful for resource management in virtualized, hyper-converged, and multi-cloud environments.
+A tag is a label that consists of a key-value pair, used to categorize and organize assets within your organization. Tags enhance query and reporting capabilities, making it easier to manage and track resources. Unlike other mapping methods, tag-based mapping does not require configuring credentials or providing users with elevated rights. You can effectively use tags to map multiple service instances. Discovery and Cloud Provisioning and Governance can automatically detect tags from all major cloud providers and container ecosystems. Once these tags are discovered, Service Mapping can leverage them to create and manage service instances. This approach is useful for resource management in virtualized, hyper-converged, and multi-cloud environments.
 
 For information about the traditional tag-based discovery process, see [Tag-based discovery in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping.md). Tag-based discovery for the Service Mapping workspace operates differently and consists of the following stages:
 
@@ -30,9 +30,9 @@ Access to tag-based service mapping in the Service Mapping workspace requires th
     **Note:** Starting with version 1.7.0, Tag Governance offers five predefined categories that you can use without modification. Administrators can also modify these categories or add new ones.
 
 3.  The process begins with the selection of a tag category from the available categories or a category that the administrator creates.
-    -   Only CIs with discovered tag keys for the selected tag categories become part of application services.
+    -   Only CIs with discovered tag keys for the selected tag categories become part of service instances.
     -   The administrator can narrow the criteria by defining specific tag values in addition to tag categories.
-    -   Service Mapping uses only CIs that have the matching values to create application services with the service family being created automatically.
+    -   Service Mapping uses only CIs that have the matching values to create service instances with the service family being created automatically.
 4.  Service Mapping queries the CMDB for CIs with tag values that match the tag definitions for the selected categories.
 5.  Service Mapping creates service candidates based on the defined tags.
 6.  The administrator selects the service candidates to map, starts the mapping process, and names the tag-based service family. This record is saved so the administrator can return at any time to monitor or continue the process later.
@@ -52,7 +52,9 @@ Access to tag-based service mapping in the Service Mapping workspace requires th
 **Related topics**  
 
 
+[Classic and workspace tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping-classic-vs-workspace.md)
+
 [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping-dashboard.md)
 
-[Map your application services using tags in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/map-tag-based-services-workspace.md)
+[Map your service instances using tags in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/map-tag-based-services-workspace.md)
 

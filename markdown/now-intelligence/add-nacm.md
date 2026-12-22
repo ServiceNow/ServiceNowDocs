@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/add-
 release: australia
 topic_type: task
 last_updated: "2026-05-05"
-reading_time_minutes: 1
+reading_time_minutes: 2
+keywords: [context menu, Dashboard Summary, AI skills, inline dashboard]
 breadcrumb: [Add elements, Edit a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

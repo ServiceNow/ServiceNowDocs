@@ -1,6 +1,6 @@
 ---
-title: Set up the Office Malicous File Detected playbook
-description: Use the following steps to set up the Office Malicous File Detected playbook.
+title: Set up the Office Malicious File Detected playbook
+description: Use the following steps to set up the Office Malicious File Detected playbook.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/playbook-setup-office-malicous-file-detected.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 1
 breadcrumb: [Playbook for Office 365 - Malicious File Detected, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
-# Set up the Office Malicous File Detected playbook
+# Set up the Office Malicious File Detected playbook
 
-Use the following steps to set up the Office Malicous File Detected playbook.
+Use the following steps to set up the Office Malicious File Detected playbook.
 
 ## Before you begin
 

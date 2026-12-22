@@ -1,21 +1,22 @@
 ---
 title: Domain separation and Virtual Agent
-description: Domain separation is supported in the Virtual Agent application. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
+description: The Virtual Agent application supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. All display experiences for ServiceNow Otto for Virtual Agent, including premium chat, have the Standard support level.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/conversational-interfaces/virtual-agent/domain-separation-virtual-agent.html
 release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-10"
 reading_time_minutes: 8
 keywords: [Virtual Agent, domain, separation, support]
 breadcrumb: [Virtual Agent technical reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Domain separation and Virtual Agent
 
-Domain separation is supported in the Virtual Agent application. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data.
+The Virtual Agent application supports domain separation. Domain separation enables you to separate data, processes, and administrative tasks into logical groupings called domains. You can control several aspects of this separation, including which users can see and access data. All display experiences for ServiceNow Otto for Virtual Agent, including premium chat, have the Standard support level.
 
 ## Support level: Standard
 

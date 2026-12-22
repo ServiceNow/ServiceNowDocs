@@ -33,7 +33,7 @@ Role required: admin
 
 ## What to do next
 
-[Log in to an instance with a mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/mobile/login-end-user.md).
+Log in to an instance with a mobile app.
 
 **Parent Topic:**[Install Mobile Time Sheets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/install-timesheet-mobile.md)
 

@@ -1,5 +1,5 @@
 ---
-title: Manage supplier details
+title: Managing supplier details
 description: As a supplier manager, view all the information about a supplier, view supplier locations, manage cases, and view procurement information.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.html
@@ -7,12 +7,12 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 16
+last_updated: "2026-09-10"
+reading_time_minutes: 17
 breadcrumb: [Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
-# Manage supplier details
+# Managing supplier details
 
 As a supplier manager, view all the information about a supplier, view supplier locations, manage cases, and view procurement information.
 
@@ -20,7 +20,7 @@ Open the Source-to-Pay Workspace Details page by navigating to **All** &gt; **Su
 
 Under Quick Actions, select **Manage my suppliers**, and then in the Legal name column of the My suppliers form, select the link to the legal name of the supplier to view more details about the supplier.
 
-The Details page contains the following tabs that display relevant information related to the supplier.
+The Details page contains the following tabs that display relevant information related to the supplier:
 
 -   **About**
 -   **Details**
@@ -46,11 +46,7 @@ Title
 
 Description
 
-</th></tr></thead><tbody><tr><td class="sub-head" colspan="2">
-
-Sections
-
-</td></tr><tr><td>
+</th></tr></thead><tbody><tr><td>
 
 Supplier details
 
@@ -72,7 +68,7 @@ Relationship manager
 
 </td><td>
 
-Person responsible for managing the relationship with this supplier. Select the email icon \(\[Omitted image "email-icon.png"\] Alt text: Email icon.\) to send an email to the relationship manager.
+Person responsible for managing the relationship with this supplier. Select the email icon \[Omitted image "email-icon.png"\] Alt text: to send an email to the relationship manager.
 
 </td></tr><tr><td>
 
@@ -103,7 +99,7 @@ Displays links that enable you to view additional information pertaining to supp
 -   Email domains
 -   Contracts
 -   Supplier products
--   Tax information \(from September 2026 release onwards\)
+-   Tax information
 
 </td></tr><tr><td>
 
@@ -113,13 +109,13 @@ Supplier locations
 
 Displays the geographical location of the suppliers on a map.
 
- **Note:** The Map UI component for threat and alert data feeds \(com.sn\_fam\_map\) plugin enables you to view and manage this section. Verify that you have configured the FAM map properties. For more information, see [Configure properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
+ **Note:** The Map UI component for threat and alert data feeds \(com.sn\_fam\_map\) plugin enables you to view and manage this section. Verify that you have configured the FAM map properties. For more information, see [Properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
 
  You can do the following:
 
--   Select the add supplier location icon \(\[Omitted image "add-key-contacts.png"\] Alt text: Add supplier location icon.\) to add a supplier location. For more information, see [Add a supplier location from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/add-supplier-location.md).
--   Select the toggle list view icon \(\[Omitted image "location-list-icon.png"\] Alt text: Toggle list view icon.\) to open the list view, which displays a list of all the supplier locations. Select the toggle map view icon \(\[Omitted image "location-map-icon.png"\] Alt text: Toggle map view icon.\) to return to the map view.
--   Select the toggle full screen view icon \(\[Omitted image "toggle-full-icon.png"\] Alt text: Toggle fullscreen view icon.\) to view the map in full screen. Select the toggle full screen view icon \(\[Omitted image "toggle-exit-full-icon.png"\] Alt text: Toggle fullscreen view icon.\) to exit the full screen mode.
+-   Select the add supplier location icon \[Omitted image "add-key-contacts.png"\] Alt text: to add a supplier location. For more information, see [Add a supplier location from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/add-supplier-location.md).
+-   Select the toggle list view icon \[Omitted image "location-list-icon.png"\] Alt text: to open the list view, which displays a list of all the supplier locations. Select the toggle map view icon \[Omitted image "location-map-icon.png"\] Alt text: to return to the map view.
+-   Select the toggle full screen view icon \[Omitted image "toggle-full-icon.png"\] Alt text: to view the map in full screen. Select the toggle full screen view icon \[Omitted image "toggle-exit-full-icon.png"\] Alt text: to exit the full screen mode.
 
 </td></tr><tr><td>
 
@@ -131,24 +127,29 @@ Displays internal stakeholders and supplier contacts associated with a supplier.
 
 **Note:** The **View stakeholders** and **View supplier contacts** links are displayed only if the supplier has more than five internal stakeholders or supplier contacts respectively.
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr></tbody>
+</table><table id="table_gzt_tfd_jsb_a11y1"><thead><tr><th>
 
-Option
+Title
 
-</td></tr><tr><td>
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
 
 Contextual side panel
 
 </td><td>
 
-This panel appears below the UI actions. Select the supplier overview icon \(\[Omitted image "supp-overview-icon.png"\] Alt text: Supplier overview icon.\) to open the following panels:
+This panel provides access to supplier information, attachments, and Agent Assist. Select the supplier overview icon \[Omitted image "supp-overview-icon.png"\] Alt text: to open the following panels:
 
 -   Supplier overview: Displays information about the supplier.
 -   Supplier contacts: Displays information about the supplier contacts. An Admin label next to the contact's name indicates that the contact is a primary contact. If a supplier has more than 5 supplier contacts, the **View all** option is displayed. Select **View all** to view a list of all the contacts for the supplier.
 
- Select the attachments icon \(\[Omitted image "attachments-icon.png"\] Alt text: Attachments icon.\) to open the Attachments panel, which enables you to attach documents to the case.
+ Select the attachments icon \[Omitted image "attachments-icon.png"\] Alt text: to open the Attachments panel, which enables you to attach documents to the case.
 
- Select the agent assist icon \(\[Omitted image "agent-assist-icon.png"\] Alt text: Agent Assist icon.\) to open the Agent Assist panel, which enables you to search for information across multiple sources such as catalog items, knowledge articles, supplier cases, problems, and open incidents.
+ Select the agent assist icon \[Omitted image "agent-assist-icon.png"\] Alt text: to open the Agent Assist panel, which enables you to search for information across multiple sources such as catalog items, knowledge articles, supplier cases, problems, and open incidents.
 
 </td></tr><tr><td>
 
@@ -183,7 +184,7 @@ Options to create supplier cases and supplier tasks
 </td><td>
 
 Select the **Create** drop-down list to view these options:-   **Create supplier case**: Enables you to create a supplier case.
--   **Create supplier task**: Enables you to create a task for a supplier case. For more information, see [Create a task for a supplier case from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-new-task-for-supp-case.md)
+-   **Create supplier task**: Enables you to create a task for a supplier case. For more information, see [Create a task for a supplier case from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-new-task-for-supp-case.md).
 
 </td></tr><tr><td>
 
@@ -199,7 +200,7 @@ Option to delete a supplier
 
 </td><td>
 
-Select the see actions icon \(\[Omitted image "see-actions-icon.png"\] Alt text: See actions icon.\) and select **Delete** to delete a supplier.
+Select the see actions icon \[Omitted image "see-actions-icon.png"\] Alt text: and select **Delete** to delete a supplier.
 
 </td></tr></tbody>
 </table>## Details tab
@@ -210,7 +211,6 @@ The **Details** tab displays information about the supplier.
 
 |Field|Description|
 |-----|-----------|
-|Supplier|
 |Number|An auto-generated number that uniquely identifies a supplier.|
 |Legal name|Name of the supplier.|
 |ERP supplier code|Company code of the supplier in the ERP system.|
@@ -220,7 +220,9 @@ The **Details** tab displays information about the supplier.
 |Relationship status|Business relationship that is designated to the supplier. The options are Strategic, Valued, Tactical, or Excluded.|
 |Onboarded|Whether the supplier is onboarded. The options are Yes or No.|
 |Preferred|Whether the supplier is preferred. The options are Yes or No.|
-|General|
+
+|Field|Description|
+|-----|-----------|
 |Street address|Street where the supplier is located.|
 |City|City where the supplier is located.|
 |State / Province|State or province where the supplier is located.|
@@ -237,7 +239,7 @@ The **Emails** tab displays the list of emails sent to and received from the sup
 
 The **Related work** tab displays information about cases, tasks, sourcing requests, risk assessments, purchase requisitions, and shipments.
 
-The **Related work** tab contains the Lists section on the left, which contains the modules that display information about cases, tasks, sourcing requests, risk assessments, purchase requisitions, and shipments. The Lists section displays the count of records in each module. You can select a module to view a list of records in that module.
+The **Related work** tab contains the Lists section, which contains the modules that display information about cases, tasks, sourcing requests, risk assessments, purchase requisitions, and shipments. The Lists section displays the count of records in each module. You can select a module to view a list of records in that module.
 
 In the Number column, select the record number link to view more details pertaining to that record.
 
@@ -334,7 +336,31 @@ For detailed information about each component, select an individual widget or ch
 
 \[Omitted image "ws-details-spend.png"\] Alt text: Spend tab on the Details page
 
-<table id="table_mhj_dkb_zsb"><thead><tr><th>
+|Title|Type|Description|
+|-----|----|-----------|
+|All Time|Widget|View the total spend till date for the supplier. The value is the sum of the total amount of the supplier's purchase orders. It doesn't include orders that are in Closed Canceled state. It is updated daily.|
+|This Year|Widget|View the total spend for the year for the supplier.|
+|This Quarter|Widget|View the total spend for the quarter for the supplier.|
+|This Month|Widget|View the total spend for the month for the supplier.|
+
+|Title|Type|Description|
+|-----|----|-----------|
+|All Time|Widget|View the total savings till date for the supplier. The value is the sum of the negotiated savings on the supplier's purchase order lines. It doesn't include purchase orders that are in Closed Canceled state. It is updated daily.|
+|This Year|Widget|View the total savings for the year for the supplier.|
+|This Quarter|Widget|View the total savings for the quarter for the supplier.|
+|This Month|Widget|View the total savings for the month for the supplier.|
+
+|Title|Type|Description|
+|-----|----|-----------|
+|Spend vs. Savings over time|Graph|Displays a graphical presentation of spend versus savings over a given period of time.|
+
+|Title|Type|Description|
+|-----|----|-----------|
+|Last saved estimate|View|Displays the value of the last estimate of potential savings from credit card payments calculated using the savings calculator.|
+|View previous estimates|Widget|Displays a list of the last estimates calculated using the savings calculator.|
+|Launch savings estimator|Widget|Launches the commercial card savings value calculator. You can use the savings estimation tool to calculate potential savings from credit card payments. The tool uses default values and enables you to modify billing cycles and other parameters to create new estimates.|
+
+<table id="table_mhj_dkb_zsb_a11y4"><thead><tr><th>
 
 Title
 
@@ -346,171 +372,7 @@ Type
 
 Description
 
-</th></tr></thead><tbody><tr><td class="sub-head" colspan="3">
-
-Summary - Total Spend
-
-</td></tr><tr><td>
-
-All Time
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total spend till date.
-
-</td></tr><tr><td>
-
-This Year
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total spend for the year.
-
-</td></tr><tr><td>
-
-This Quarter
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total spend for the quarter.
-
-</td></tr><tr><td>
-
-This Month
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total spend for the quarter.
-
-</td></tr><tr><td class="sub-head" colspan="3">
-
-Summary - Total Savings
-
-</td></tr><tr><td>
-
-All Time
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total savings till date.
-
-</td></tr><tr><td>
-
-This Year
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total savings for the year.
-
-</td></tr><tr><td>
-
-This Quarter
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total savings for the quarter.
-
-</td></tr><tr><td>
-
-This Month
-
-</td><td>
-
-Widget
-
-</td><td>
-
-View the total savings for the quarter.
-
-</td></tr><tr><td class="sub-head" colspan="3">
-
-Summary
-
-</td></tr><tr><td>
-
-Spend vs. Savings over time
-
-</td><td>
-
-Graph
-
-</td><td>
-
-Displays a graphical presentation of spend versus savings over a given period of time.
-
-</td></tr><tr><td class="sub-head" colspan="3">
-
-Credit card savings estimator
-
-</td></tr><tr><td>
-
-Last saved estimate
-
-</td><td>
-
-View
-
-</td><td>
-
-Displays the value of the last estimate of potential savings from credit card payments calculated using the savings calculator.
-
-</td></tr><tr><td>
-
-View previous estimates
-
-</td><td>
-
-Widget
-
-</td><td>
-
-Displays a list of the last estimates calculated using the savings calculator.
-
-</td></tr><tr><td>
-
-Launch savings estimator
-
-</td><td>
-
-Widget
-
-</td><td>
-
-Launches the commercial card savings value calculator. The saving estimation tool can be used to calculate potential savings from credit card payments. The tool uses default values and allows users to modify billing cycles and other parameters to create new estimates.
-
-</td></tr><tr><td class="sub-head" colspan="3">
-
-Purchase orders
-
-</td></tr><tr><td>
+</th></tr></thead><tbody><tr><td>
 
 Number
 
@@ -582,11 +444,20 @@ Column
 
 Person who created the purchase order.
 
-</td></tr><tr><td class="sub-head" colspan="3">
+</td></tr></tbody>
+</table><table id="table_mhj_dkb_zsb_a11y5"><thead><tr><th>
 
-Invoices
+Title
 
-</td></tr><tr><td>
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
 
 Number
 
@@ -646,11 +517,20 @@ Column
 
 Person who created the invoice.
 
-</td></tr><tr><td class="sub-head" colspan="3">
+</td></tr></tbody>
+</table><table id="table_mhj_dkb_zsb_a11y6"><thead><tr><th>
 
-Contracts
+Title
 
-</td></tr><tr><td>
+</th><th>
+
+Type
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
 
 Number
 
@@ -732,28 +612,28 @@ Column
 
 </td><td>
 
-Date on which the contract expires
+Date on which the contract expires.
 
 </td></tr></tbody>
 </table>## Risk tab
 
 The **Risk** tab displays third-party name and process information, summary reports, risk intelligence scores, and tracking data for issues and tasks. On most reports, you can select an item to view the underlying data.
 
-The **Risk** tab is displayed only if you have installed the Third-party Risk Management \[com.sn\_vdr\_risk\_asmt\] and GRC: Vendor Risk Management Workspace \(com.sn\_vdr\_risk\_asmt\_workspace\) plugins.
+The **Risk** tab is displayed only if you have installed the Third-party Risk Management \(com.sn\_vdr\_risk\_asmt\) and GRC: Vendor Risk Management Workspace \(com.sn\_vdr\_risk\_asmt\_workspace\) plugins.
 
-To know more about the information displayed on the **Risk** tab, see [Viewing summarized risk information for a third party](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/tprm-ws-tab-tp-risk-overview.md).
+To learn more about the information displayed on the **Risk** tab, see [Viewing summarized risk information for a third party](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/tprm-ws-tab-tp-risk-overview.md).
 
 ## Performance
 
-The **Performance** tab displays the Dashboard which enables monitoring and managing supplier performance effectively and making data-driven decisions. You can view the overall supplier score, risk score, individual KPI scores, and domain-specific scores.
+The **Performance** tab displays a dashboard that you can use to monitor and manage supplier performance. You can view the overall supplier score, risk score, individual KPI scores, and domain-specific scores.
 
 The **Performance** tab is displayed only if you have installed the KPI Framework \(com.snc.sn\_kpi\) and Supplier Relationship and Performance Management \(com.snc.sn\_slm\_perf\) plugins.
 
 \[Omitted image "kpi-dashboard.png"\] Alt text: Performance dashboard details page
 
-To know more about the information displayed on the **Performance** tab, see [View supplier performance dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/view-supplier-performance-dashboard.md).
+To learn more about the information displayed on the **Performance** tab, see [View supplier performance dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/view-supplier-performance-dashboard.md).
 
-## KPI Management
+## KPI management
 
 The **KPI Management** tab provides comprehensive visibility into the performance scores of all KPIs. KPIs are grouped by domains \(such as Inventory and Quality\) and include critical details such as weight, frequency, and status.
 
@@ -761,7 +641,7 @@ The **KPI Management** tab is displayed only if you have installed the KPI Frame
 
 \[Omitted image "kpi-mgmt-tab.png"\] Alt text: KPI Management tab details page
 
-To know more about the information displayed on the **KPI Management** tab, see [Manage supplier KPIs from the supplier record page of the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/kpi-mgmt-tab-supplier.md).
+To learn more about the information displayed on the **KPI Management** tab, see [Manage supplier KPIs from the supplier record page of the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/kpi-mgmt-tab-supplier.md).
 
 ## Subsidiaries tab
 
@@ -779,9 +659,9 @@ The **Stakeholders** tab helps you manage internal stakeholders and supplier con
 -   Add, remove, or update supplier contacts
 -   Manage access for primary contact role
 
-\[Omitted image "stakeholders-overview.png"\] Alt text: Stakeholders details tab.
+\[Omitted image "stakeholders-overview.png"\] Alt text: Stakeholders tab listing internal stakeholders with their department, relationship type, and importance.
 
-For more information on the stakeholders tab, see [Manage internal stakeholders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/manage-internal-stakeholders.md) and [Manage supplier contacts from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-contacts-smw.md).
+For more information on the **Stakeholders** tab, see [Manage internal stakeholders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/manage-internal-stakeholders.md) and [Manage supplier contacts from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-contacts-smw.md).
 
 ## Documents tab
 
@@ -809,7 +689,7 @@ Source-to-Pay Workspace includes a playbook that you use for updating the suppli
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

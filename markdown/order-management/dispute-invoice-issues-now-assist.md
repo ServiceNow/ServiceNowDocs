@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Invoice case self-service, Business Portal, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dispute invoice issues using ServiceNow Otto Virtual Agent

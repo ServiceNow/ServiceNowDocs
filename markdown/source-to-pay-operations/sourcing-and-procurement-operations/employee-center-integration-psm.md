@@ -1,20 +1,21 @@
 ---
 title: Sourcing and Procurement Operations integration with Employee Center
-description: As an employee, shopper, or requester, you can view all procurement case types available to you, knowledge articles, open to-dos and purchasing tasks assigned to you, track your requests, and even access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
+description: As an employee, shopper, or requester, you can view procurement case types, knowledge articles, open to-dos, and purchasing tasks assigned to you. You can also track your requests and access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/sourcing-and-procurement-operations/employee-center-integration-psm.html
 release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing and Procurement Operations integration with Employee Center
 
-As an employee, shopper, or requester, you can view all procurement case types available to you, knowledge articles, open to-dos and purchasing tasks assigned to you, track your requests, and even access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
+As an employee, shopper, or requester, you can view procurement case types, knowledge articles, open to-dos, and purchasing tasks assigned to you. You can also track your requests and access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
 
 Ensure that your admin has installed Employee Center, which is available as a zBoot plugin, for you to enjoy the seamless unified employee portal experience. Further, they may choose to install the employee content taxonomy plugin to access a prebuilt taxonomy for your service catalog, including the Purchases and Expenses topic.
 
@@ -30,13 +31,13 @@ You can view the following subtopics from the **Purchase and Expense** tab:
 -   Purchase Requests
 -   Travel and Expenses
 
-Each subtopic includes both catalog items and knowledge articles. Procurement Service Management’s applications pre-populate some of these subtopics with content.
+Each subtopic includes both catalog items and knowledge articles. Sourcing and Procurement Operations’s applications pre-populate some of these subtopics with content.
 
 Select **Browse all** to view all the above subtopics across categories. These include invoices, supplier services, third-party supplier sites, catalog and off-catalog products and services, knowledge base articles, travel and expenses, and so on. You can set filters and avail the sorting options to refine your search results.
 
 **Note:** These subtopics are configured by the admin from the Employee taxonomy, where the search items are mapped to relevant connected content.
 
-From **Purchase Requests** in particular, you can do a bunch of things that include editing, canceling, or returning a purchase, buying something, requesting for a product or service, submitting a quote, requesting a copy of a contract, asking any queries to the procurement team, understanding what a sourcing request or purchase order is, and so on.
+From **Purchase Requests** in particular, you can perform various actions. These include editing, canceling, or returning a purchase, buying something, and requesting a product or service. You can also submit a quote, request a copy of a contract, and ask queries to the procurement team. Additionally, you can learn about sourcing requests and purchase orders.
 
 From **Quick links**, you can directly go to the list of third-party supplier sites, or visit Shopping Hub.
 

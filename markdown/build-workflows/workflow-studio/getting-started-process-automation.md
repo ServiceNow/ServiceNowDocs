@@ -55,7 +55,7 @@ To find out more about how you can use Workflow Studio and Playbooks to digitize
 
 -   [Flow Designer fundamentals course](https://nowlearning.service-now.com/lxp?id=overview&sys_id=af2b04171b6f80905c28997fbd4bcb05&type=course)
 -   [Exploring flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/exploring-flows.md)
--   [Building your first playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/getting-started-processes.md)
+-   
 
 **Parent Topic:**[Exploring Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/exploring-workflow-studio.md)
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/now-assist-for-usem-landing-ties.html
 release: australia
 topic_type: reference
-last_updated: "2026-07-29"
+last_updated: "2026-12-02"
 reading_time_minutes: 3
 breadcrumb: [Security Operations]
 ---
@@ -28,7 +28,7 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
 </td><td>
 
-[Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Learn how to configure the generative AI skills and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/configuring-now-assist-for-vulnerability-response.md)
+[Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Learn how to activate and configure the generative AI skills, agents, and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/configuring-now-assist-for-vulnerability-response.md)
 
 </td></tr><tr><td>
 
@@ -36,7 +36,7 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
 </td><td>
 
-[\[Omitted image "bus-ai-otto.svg"\] Alt text:Get supporting information about the AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/now-assist-vulnerability-response-reference.md)
+[\[Omitted image "bus-ai-otto.svg"\] Alt text:Get supporting information about the AI agents, agents, and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/now-assist-vulnerability-response-reference.md)
 
 </td><td>
 
@@ -83,6 +83,7 @@ For more information, see the [ServiceNow AI documentation](https://raw.githubus
 
 Some ServiceNow resources that can provide you with helpful information are:
 
+-   See the Unified Security Exposure Management \(USEM\) Foundation, Advanced, and Prime app listings on the [ServiceNow Store](https://store.servicenow.com/store) for descriptions of the key features.
 -   [Security Operations Resource Library](https://www.servicenow.com/community/secops-articles/security-operations-resource-library/ta-p/3120885)
 -   [Security Operations community](https://www.servicenow.com/community/secops/ct-p/security-operations)
 -   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)

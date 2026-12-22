@@ -9,6 +9,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [use]
 breadcrumb: [AI Enhanced Recommended Actions for ICW, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Using AI Enhanced Recommended Actions for Industrial Connected Workforce

@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring product capabilities
@@ -31,8 +31,6 @@ To fulfill this business capability, the organization uses an attendance and pay
 
 -   Payroll calculation: Computes salary based on attendance, leaves taken, and applicable tax laws.
 -   conformance reporting: Generates reports for tax and labor law conformance.
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Zoom spoke v5.0.0 is the latest version. For version history of the spoke, see [Zoom spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-zoom.html).
+Zoom spoke v5.0.3 is the latest version. For version history of the spoke, see [Zoom spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-zoom.html).
 
 ## Supported versions
 

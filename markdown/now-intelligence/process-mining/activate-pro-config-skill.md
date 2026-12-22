@@ -20,6 +20,8 @@ Use AI to generate a suggestion for the process configuration fields for a table
 
 Role required: admin
 
+**Note:** This skill is turned on by default if the subscription is available.
+
 ## About this task
 
 AI analyzes your table's fields and how frequently they change, then suggests which fields to use for your control flow \(state\), team, and agent definitions, along with suggested breakdown, work notes, and root-cause-analysis fields.

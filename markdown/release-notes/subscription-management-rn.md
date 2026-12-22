@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-08-21"
 reading_time_minutes: 2
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Subscription Management release notes

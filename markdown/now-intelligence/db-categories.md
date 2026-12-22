@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [category filtering, dashboard categories, dashboard library, category creation, dashboard categories, analytics\_categories\_admin, category assignment, dashboard categories, dashboard library]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

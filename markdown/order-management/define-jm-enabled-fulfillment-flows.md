@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2025-12-09"
 reading_time_minutes: 2
 breadcrumb: [Configuring Jeopardy Management, Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Define Jeopardy-enabled fulfillment workflows
@@ -97,7 +99,7 @@ The flow action checks if an order task has a previous state value and uses the 
  The Set the Order Task State action checks to see if an order task has a previous state value and uses the previous state to update the order task state during inflight state changes.
 
 </td></tr></tbody>
-</table>    **Note:** For more information about building subflows, see [Building subflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/subflows.md).
+</table>    **Note:** For more information about building subflows, see .
 
 7.  Test the flow by selecting **Test**.
 

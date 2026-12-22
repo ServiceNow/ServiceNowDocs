@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-06-19"
 reading_time_minutes: 1
+keywords: [AI Data Explorer, indicator support, deactivation, data source]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 

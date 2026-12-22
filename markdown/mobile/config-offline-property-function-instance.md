@@ -34,15 +34,15 @@ Function instances define the location of the function within the screen. For ex
 
 3.  Select one of the following methods to access a function instance.
 
-<table><thead><tr><th align="left" id="d84131e98">
+<table><thead><tr><th align="left" id="d84994e98">
 
 Method
 
-</th><th align="left" id="d84131e101">
+</th><th align="left" id="d84994e101">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d84131e107">
+</th></tr></thead><tbody><tr><td id="d84994e107">
 
 **From an existing screen**
 
@@ -54,7 +54,7 @@ Procedure
 
 **Note:** The default value of the **Disable Offline** field is turned off.
 
-</td></tr><tr><td id="d84131e136">
+</td></tr><tr><td id="d84994e136">
 
 **From the function instance table**
 

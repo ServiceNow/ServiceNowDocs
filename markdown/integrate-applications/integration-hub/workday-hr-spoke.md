@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Workday HR spoke v3.1.1 is the latest version. For version history of the spoke, see [Workday HR spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-hr.html).
+Workday HR spoke v3.3.0 is the latest version. For version history of the spoke, see [Workday HR spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-hr.html).
 
 ## Supported versions
 

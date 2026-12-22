@@ -7,9 +7,10 @@ release: australia
 product: Advanced Work Assignment
 classification: advanced-work-assignment
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-12-13"
+reading_time_minutes: 2
 breadcrumb: [Use, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Check unassigned task work items
@@ -146,7 +147,7 @@ Cancelled reason
 
 Reason that the task was canceled:
 
--   Disqualified from service channel
+-   Disqualified from service channel - the work item matched the conditions of more than one service channel on the same table and was disqualified from one of them. For information about avoiding overlapping channels, see [Create or configure a service channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-create-service-channel.md).
 -   Manually assigned
 -   Time out
 -   Transfer was cancelled or rejected

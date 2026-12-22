@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-07-28"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 keywords: [AI agents, agentic AI]
 breadcrumb: [Use agentic workflows in ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Enable AI agents for the Conversational intake for sourcing and procurement agentic workflow in the ServiceNow Otto panel
@@ -20,6 +21,8 @@ Enable AI agents in the ServiceNow Otto panel to help you manage procurement req
 ## Before you begin
 
 Role required: admin
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 ## Procedure
 

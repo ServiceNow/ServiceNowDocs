@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-07-14"
 reading_time_minutes: 2
 breadcrumb: [Manage allocations, Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add or edit opportunity allocations

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Engage with outside counsel, Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Delete outside counsel engagement request
@@ -24,15 +26,15 @@ Role required: sn\_lg\_ops.legal\_fulfiller, sn\_lg\_matter.matter\_fulfiller
 
 1.  Open a legal matter.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d539253e51">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d547907e55">
 
 Method
 
-</th><th align="left" id="d539253e54">
+</th><th align="left" id="d547907e58">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d539253e60">
+</th></tr></thead><tbody><tr><td id="d547907e64">
 
 **Using Legal Counsel Center homepage**
 
@@ -44,7 +46,7 @@ Action
 4.  Select the **Outside Counsels** tab.
 
 
-</td></tr><tr><td id="d539253e104">
+</td></tr><tr><td id="d547907e108">
 
 **Using Legal Counsel Center lists**
 
@@ -57,7 +59,7 @@ Action
 5.  Select the **Outside Counsels** tab.
 
 
-</td></tr><tr><td id="d539253e163">
+</td></tr><tr><td id="d547907e167">
 
 **Using platform view**
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [visualization designer, dashboard data visualizations, visualization opening]
 breadcrumb: [Edit a data visualization in an inline dashboard, Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

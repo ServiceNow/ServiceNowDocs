@@ -95,13 +95,13 @@ Role required: sn\_oper\_res.manager
 
     When you initiate a search, the corresponding node is highlighted in the map, and you can select it for further actions. Clearing the search returns the map to its previous state. You can also designate the searched node as the primary node. This updates the map to display the node as the root, along with its upstream and downstream connections.
 
-9.  To view the list of grouped nodes or expand them individually, right-select on the grouped nodes.
+9.  To view the list of grouped nodes or expand them individually, select and hold \(or right-click\) on the grouped nodes.
 
     The node map displays grouped nodes, such as first node, second node, and third group as expandable.
 
     \[Omitted image "expand-fun-node.png"\] Alt text: Grouped node.
 
-    Right-selecting on the grouped node provides options to either view the open list, which lists the number of nodes grouped at that point, or expand the node.
+    Selecting and holding \(or right-clicking\) on the grouped node provides options to either view the open list, which lists the number of nodes grouped at that point, or expand the node.
 
     \[Omitted image "open-list-option.png"\] Alt text: Open list option.
 
@@ -119,7 +119,7 @@ Role required: sn\_oper\_res.manager
 
     This action aggregates the nodes at the selected level, providing a more consolidated view.
 
-12. To open the grouped nodes in the list format, right-select on the grouped node and select **Open list**.
+12. To open the grouped nodes in the list format, select and hold \(or right-click\) on the grouped node and select **Open list**.
 
     This action lists the entities that have been aggregated at that point, giving you a clear understanding of the nodes involved.
 

@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Contract analysis, Create use case, Contract analysis use case, Now Assist use cases, Now Assist in contract management pro, ServiceNow Otto for contract management pro, AI for contract management pro]
 breadcrumb: [Configure contract analysis, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create use cases for contract analysis
@@ -83,7 +85,7 @@ Language of the files
 
 </td><td>
 
-Language of the contract documents this is by AI.For more information on supported languages, see [Languages supported by Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/languages-supported-by-document-intelligence.md).
+Language of the contract documents this is by AI.For more information on supported languages, see [Languages supported by Content Understanding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/languages-supported.md).
 
 </td></tr><tr><td>
 
@@ -161,7 +163,7 @@ This field should be left empty.
 
     4.  Enter details for the field.
 
-        For more information on the field form, see [Question form for use case setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/document-qna-single-field-form.md).
+        For more information on the field form, see [Question form fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/question-form.md).
 
         \[Omitted image "cmpro-na-add-fields.png"\] Alt text: Question details in the fields page.
 
@@ -204,6 +206,8 @@ The use case for Contract analysis skill is created.
 
 **Related topics**  
 
+
+[Activate the Contract Analysis skill]()
 
 [Map a field group to a clause]()
 

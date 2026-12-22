@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Create, bot, Microsoft Teams, MSTeams, GCC-H, DoD]
 breadcrumb: [Integrate VA with MS Teams for GCC-H, Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a bot in Microsoft Teams for GCC-Hor DoD
@@ -37,11 +38,9 @@ Role required: none
 
 4.  On the form, fill in the **Bot Handle**, **Subscription**, **Resource group**, **New resource group location**, and **Pricing** details.
 
-    \[Omitted image "create-bot.png"\] Alt text: Create an Azure bot form. Azure Government Enterprise subscription option, Multi Tenant type of app option, and Create new Microsoft App ID radio button are selected.
+    \[Omitted image "create-bot.png"\] Alt text: Create an Azure bot form. Azure Government Enterprise subscription option, Multi Tenant type of app option, and Create Microsoft App ID radio button are selected.
 
 5.  Under **Microsoft App ID**, select the type of application from the Type of App list.
-
-    You can create a multi tenant app or a single tenant app.
 
 6.  Select the **Creation type** radio button.
 
@@ -71,7 +70,7 @@ Role required: none
 
     The domain might not be `service-now.com` and could be different. For example, the domain for GCC is `servicenowservices.com`.
 
-    Replace the &lt;instancename&gt; with the name of your ServiceNow instance where you are integrating with Microsoft Teams.
+    Replace the &lt;instancename&gt; with the name of your ServiceNow instance where you're integrating with Microsoft Teams.
 
 12. On the left navigation, select **Overview**.
 

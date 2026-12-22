@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Configure application total cost of ownership \(TCO\) in Enterprise Architecture Workspace
@@ -25,7 +25,7 @@ Create a cost type as capital expense \(Capex\) or operating expense \(Opex\) fo
 -   **[Set the fiscal period property for TCO dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-set-property-tco-dashboards.md)**  
 Set the system property \(**com.glide.fiscal\_calendar.fiscal\_unit**\) to view TCO dashboards for a specific duration of the fiscal period in the Dashboard page of the Enterprise Architecture Workspace.
 
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

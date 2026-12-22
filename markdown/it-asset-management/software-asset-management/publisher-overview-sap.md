@@ -1,6 +1,6 @@
 ---
 title: Publisher overview for SAP in the Software Asset Workspace
-description: View license usage information related to SAP in the publisher overview for SAP in the Software Asset Workspace.
+description: Use the publisher overview to review SAP license compliance, including true-up cost, savings, unlicensed entities, engine usage, and potential indirect access.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/publisher-overview-sap.html
 release: australia
@@ -9,12 +9,13 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [SAP, SAP publisher overview, publisher overview, license usage, software publishers, true-up cost, potential savings, actual savings, unlicensed entities, unlicensed users, unlicensed engines, removal candidates, potential indirect access, engine usage, named user compliance, deployment type, reconciliation, Software Asset Workspace]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Publisher overview for SAP in the Software Asset Workspace
 
-View license usage information related to SAP in the publisher overview for SAP in the Software Asset Workspace.
+Use the publisher overview to review SAP license compliance, including true-up cost, savings, unlicensed entities, engine usage, and potential indirect access.
 
 From the Software Asset Workspace, access the SAP publisher overview by navigating to **License usage** &gt; **Publishers** and then selecting **SAP** from the list of available software publishers.
 
@@ -101,7 +102,7 @@ Potential indirect access \(transaction activity\)
 Total number of SAP users with indirect access to the SAP system based on user transaction activity.Users are given a score based on the amount of data received or sent by each connection.
 
 </td></tr></tbody>
-</table>For more details on the license usage information that is provided in the publisher overview, see [License usage publisher fields in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/workbench-publisherfields-workspace.md).
+</table>For more details about the license usage information in the publisher overview, see [License usage publisher fields in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/workbench-publisherfields-workspace.md).
 
 **Parent Topic:**[Software Asset Management publisher pack for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sap-publisher-pack.md)
 
@@ -110,7 +111,7 @@ Total number of SAP users with indirect access to the SAP system based on user t
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -135,6 +136,4 @@ Total number of SAP users with indirect access to the SAP system based on user t
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 

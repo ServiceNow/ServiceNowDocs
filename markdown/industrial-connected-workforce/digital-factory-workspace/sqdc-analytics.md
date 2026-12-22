@@ -11,6 +11,7 @@ last_updated: "2026-05-17"
 reading_time_minutes: 2
 keywords: [SQDC Analytics, Overview dashboard, Delivery dashboard, SQDC, safety quality delivery cost]
 breadcrumb: [Industrial Analytics and Reporting, Explore, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # SQDC Analytics

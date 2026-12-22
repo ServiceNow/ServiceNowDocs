@@ -43,7 +43,7 @@ Role required: admin
     |**OAuth Client ID**|Client ID.|
     |**OAuth Client Secret**|Client secret.|
 
-5.  Click **Create and Get Oauth Token**.
+5.  Select **Create and Get Oauth Token**.
 
     On success, the following API permissions are added to the Azure application.
 

@@ -1,5 +1,5 @@
 ---
-title: Create a Service user to make calls from Microsoft Teams
+title: Create a service user to make calls from Microsoft Teams
 description: Create a service user that can start online meetings on behalf of users so you can use the Notify connector for Microsoft Teams conference calls.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/employee-experience-foundation/provide-app-access-policy-nc-mt.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Integrate, Integration for Agent Experience, Setup for integrating pre-published apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
 ---
 
-# Create a Service user to make calls from Microsoft Teams
+# Create a service user to make calls from Microsoft Teams
 
 Create a service user that can start online meetings on behalf of users so you can use the Notify connector for Microsoft Teams conference calls.
 
@@ -26,13 +26,13 @@ Role required: Microsoft Azure admin
 
 1.  Log in to [Microsoft Azure portal](https://portal.azure.com/).
 
-2.  Create a Service user.
+2.  Create a service user.
 
     1.  Navigate to **Azure services** &gt; **User**.
 
     2.  Select **New user**.
 
-    3.  On the form, fill the fields.
+    3.  On the form, fill in the fields.
 
         |Field|Description|
         |:----|:----------|
@@ -43,7 +43,7 @@ Role required: Microsoft Azure admin
 
     5.  Select the created user to view the details.
 
-        **Note:** Ensure that the Service User has the required license/subscription and a valid usage location set to make conference calls from Microsoft Teams.
+        **Note:** Ensure that the service user has the required license/subscription and a valid usage location set to make conference calls from Microsoft Teams.
 
 3.  Run the PowerShell command from Terminal on macOS or from the Command prompt on Windows OS.
 
@@ -59,11 +59,11 @@ Role required: Microsoft Azure admin
 
         \[Omitted image "powershell-connect-teams-command.png"\] Alt text: PowerShell connect Teams command
 
-        Upon successful connection, a confirmation message is displayed in the browser.
+        After a successful connection, a confirmation message is displayed in the browser.
 
         \[Omitted image "authentication-message-browser.png"\] Alt text: Authentication message in browser
 
-        PowerShell will also display the tenant details.
+        PowerShell also displays the tenant details.
 
         \[Omitted image "powershell-confirmation.png"\] Alt text: Powershell confirmation
 
@@ -90,7 +90,7 @@ Role required: Microsoft Azure admin
 
     \[Omitted image "app-access-policy.png"\] Alt text: App access policy in Powershell
 
-    Upon successfully granting the permissions, the details are displayed in PowerShell.
+    After successfully granting the permissions, the details are displayed in PowerShell.
 
     \[Omitted image "powershell-app-access-success.png"\] Alt text: App access policy success message in Powershell
 
@@ -139,5 +139,5 @@ Role required: Microsoft Azure admin
     4.  Select **Update**.
 
 
-**Parent Topic:**[Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
+**Parent Topic:**[Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
 

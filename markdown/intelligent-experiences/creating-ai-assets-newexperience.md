@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-04-09"
 reading_time_minutes: 1
 breadcrumb: [Managing your AI asset inventory, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Creating AI assets manually

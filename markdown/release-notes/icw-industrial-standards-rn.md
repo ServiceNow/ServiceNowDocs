@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [work set standard, sub-activity, schedule-based exception, schedule plan]
-breadcrumb: [Industrial Connected Workforce release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Industrial Connected Workforce release notes, Product release notes]
 ---
 
 # Industrial Standards release notes

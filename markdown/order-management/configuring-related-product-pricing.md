@@ -10,6 +10,9 @@ reading_time_minutes: 3
 keywords: [derived pricing, price list line, product offering source, product offering target, Derived Pricing Matrix]
 audience: administrator
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: Configuration
 ---
 
 # Configuring derived pricing

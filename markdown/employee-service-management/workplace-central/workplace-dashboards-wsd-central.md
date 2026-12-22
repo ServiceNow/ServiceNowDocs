@@ -52,6 +52,8 @@ Use the Workplace Manager dashboard to monitor the space allocation and workplac
 
 [View Space Optimization metrics]()
 
+[Analyze space utilization by workplace entity]()
+
 [View Occupancy Dashboard]()
 
 [View Lease Administration metrics]()

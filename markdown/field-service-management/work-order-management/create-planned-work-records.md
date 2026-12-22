@@ -18,7 +18,7 @@ Create a list of planned work records based on the number of configured work sch
 
 ## Before you begin
 
-You must assign a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md).
+Assign a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md).
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin and model\_manager
 
@@ -36,15 +36,15 @@ You can also create planned work records through the Planned Work Management Wor
 
 2.  Create planned work records.
 
-<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d78063e129">
+<table id="choicetable_nqq_y3j_35b"><thead><tr><th align="left" id="d80494e129">
 
 To
 
-</th><th align="left" id="d78063e132">
+</th><th align="left" id="d80494e132">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d78063e138">
+</th></tr></thead><tbody><tr><td id="d80494e138">
 
 **Create planned work records for all the schedules defined for matching records**
 
@@ -54,7 +54,7 @@ Do this
 2.  In the related links section, select **Associate plan with filtered records**.
 
 
-</td></tr><tr><td id="d78063e159">
+</td></tr><tr><td id="d80494e159">
 
 **Create planned work records for an individual schedule defined for matching records**
 
@@ -71,4 +71,8 @@ Do this
 ## Result
 
 The configured work schedule is applied to the matching records of that plan and generates a list of planned work records.
+
+## What to do next
+
+[Generate work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/generate-work-orders.md)
 

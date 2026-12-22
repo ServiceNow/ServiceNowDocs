@@ -1,6 +1,6 @@
 ---
 title: Risk and Compliance terminology
-description: Key terms used across Risk and Compliance views in Control Tower, including compliance score and regulatory risk classification.
+description: Key terms used across Risk and Compliance views in Super Intelligence Control Tower, including compliance score and regulatory risk classification.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/gov-airc-terminology.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [reference, terminology]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Risk and Compliance terminology
 
-Key terms used across Risk and Compliance views in Control Tower, including compliance score and regulatory risk classification.
+Key terms used across Risk and Compliance views in Super Intelligence Control Tower, including compliance score and regulatory risk classification.
 
 ## Regulatory risk classification
 

@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Add tasks to a CWM Board

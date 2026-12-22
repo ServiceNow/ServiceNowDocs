@@ -1,6 +1,6 @@
 ---
 title: Choose the right method for discovering and mapping services
-description: Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into application services. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence. Learn about the mapping methods to use the ones that best suit the needs of your organization.
+description: Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into service instances. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence. Learn about the mapping methods to use the ones that best suit the needs of your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/choose-mapping-method.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Exploring Service Mapping, Service Mapping, ITOM Visibility, IT Ope
 
 # Choose the right method for discovering and mapping services
 
-Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into application services. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence. Learn about the mapping methods to use the ones that best suit the needs of your organization.
+Service Mapping deploys different methods for collecting information about configuration items \(CIs\) and organizing them into service instances. The available mapping methods are: pattern-based, tag-based, traffic-based, and discovery based on Predictive Intelligence. Learn about the mapping methods to use the ones that best suit the needs of your organization.
 
 <table id="mapping-method-comparison"><thead><tr><th>
 
@@ -42,7 +42,7 @@ Predictive Intelligence evaluates connections between application fingerprints, 
 
 </td><td>
 
-Service Mapping automatically adds CI connections and CIs they lead to based on connection rules. You can modify the default connection rules or create your own to enhance this discovery method.Discovery based on Predictive Intelligence is effective for mapping multiple application services.
+Service Mapping automatically adds CI connections and CIs they lead to based on connection rules. You can modify the default connection rules or create your own to enhance this discovery method.Discovery based on Predictive Intelligence is effective for mapping multiple service instances.
 
 </td><td>
 
@@ -76,9 +76,11 @@ If your organization uses tags for asset management, you can use these tags to m
 
 </td><td>
 
-You can effectively use tags to map multiple application services.
+You can effectively use tags to map multiple service instances.
 
  Starting with Service Mapping Plus version 1.16.3, take advantage of the Tag-based Service Mapping workspace to efficiently map you application services. For more information, see [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping-dashboard.md) and [Tag-based discovery for the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-discovery-service-mapping-workspace.md).
+
+ To choose between the classic and workspace flows, see [Classic and workspace tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping-classic-vs-workspace.md).
 
 </td><td>
 
@@ -100,7 +102,7 @@ Using traffic-based discovery is like casting a finer net, allowing Service Mapp
 
 </td><td>
 
-While using traffic-based discovery creates a more inclusive map, it may also result in mapping many redundant CIs that do not influence the application service operation. It may clutter an application service with irrelevant CIs. Use traffic-based discovery at the initial stages of discovering an application service and disable it once you completed discovery and fine-tuned the application service.
+While using traffic-based discovery creates a more inclusive map, it may also result in mapping many redundant CIs that do not influence the service instance operation. It may clutter a service instance with irrelevant CIs. Use traffic-based discovery at the initial stages of discovering a service instance and disable it once you completed discovery and fine-tuned the service instance.
 
 </td></tr></tbody>
 </table>

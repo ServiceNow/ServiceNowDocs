@@ -1,13 +1,13 @@
 ---
 title: Manage SLO creator agent settings
-description: Activate or deactivate the service level objective \(SLO\) creator agent and configure the notification settings.
+description: Turn on or off the service level objective \(SLO\) creator agent and configure its notification settings.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-level-objective-management/now-assist-itom-manage-generated-slos.html
 release: australia
 product: Service Level Objective Management
 classification: service-level-objective-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring SLO Management, Service Level Objective Management, ITOM AIOps, IT Operations Management]
@@ -15,11 +15,11 @@ breadcrumb: [Configuring SLO Management, Service Level Objective Management, ITO
 
 # Manage SLO creator agent settings
 
-Activate or deactivate the service level objective \(SLO\) creator agent and configure the notification settings.
+Turn on or off the service level objective \(SLO\) creator agent and configure its notification settings.
 
 ## Before you begin
 
-You must have ServiceNow Otto for ITOM and Service Reliability Management \(SRM\) installed on your instance. For more information, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md) and [Install Service Reliability Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-install-sr-store-app.md).
+ServiceNow Otto for ITOM and Service Reliability Management \(SRM\) must be installed on your instance. For more information, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md) and [Install Service Reliability Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-install-sr-store-app.md).
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/implement-aias-security-new.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -27,41 +27,49 @@ For an overview of how and when the SLO creator agent generates SLOs, see [Gener
 
 Role required: srm\_admin
 
+## About this task
+
+The steps in this task turn the agent on or off in Service Operations Workspace Admin Center. When you turn on the agent, you must also activate it in AI Agent Studio. For more information, see [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 ## Procedure
 
-1.  Navigate to **All** &gt; **Service Operations Workspace** &gt; **Configurations**.
+1.  Navigate to **All** &gt; **Service Operations Workspace Admin Center** &gt; **Configurations**.
 
 2.  Select **Service Reliability Management** &gt; **Activate** &gt; **AI-generated SLOs**.
 
 3.  Configure the SLO creator agent settings.
 
-<table id="choicetable_bxh_g3y_23c"><thead><tr><th align="left" id="d566423e160">
+<table id="choicetable_bxh_g3y_23c"><thead><tr><th align="left" id="d584103e184">
 
 Setting
 
-</th><th align="left" id="d566423e163">
+</th><th align="left" id="d584103e187">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d566423e169">
+</th></tr></thead><tbody><tr><td id="d584103e193">
 
-**Allow the agent to automatically generate SLOs from service alerts and outages.**
+**Allow the agent to automatically generate SLOs from service alerts and outages**
 
 </td><td>
 
 Turns on or off the SLO creator agent.When the agent is active, it generates SLOs based on alerts, incidents, and outages for eligible services and configuration items \(CIs\).
 
-</td></tr><tr><td id="d566423e180">
+**Note:** To turn on the agent, you must also activate it in AI Agent Studio.
 
-**Include a policy to email the assigned team if the error budget is less than or equal to 25%.**
+</td></tr><tr><td id="d584103e209">
+
+**Include a policy to email the assigned team if the error budget is less than or equal to 25%**
 
 </td><td>
 
 Sends an email notification to the team assigned to the service or CI when the SLO error budget reaches 25% or lower.
 
-</td></tr><tr><td id="d566423e189">
+</td></tr><tr><td id="d584103e218">
 
-**Email team managers when an SLO is generated, or the team if no manager is assigned.**
+**Email team managers when an SLO is generated, or the team if no manager is assigned**
 
 </td><td>
 

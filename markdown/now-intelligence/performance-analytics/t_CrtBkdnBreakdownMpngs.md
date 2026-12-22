@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [field references, script queries, indicator source fields]
 breadcrumb: [Automated breakdowns, Indicator breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 
@@ -40,7 +41,7 @@ You can create multiple mappings for the same breakdown, enabling you to use tha
 
 4.  Do one of these actions.
 
-<table id="choicetable_vmj_4t3_twb"><tbody><tr><td id="d139585e120">
+<table id="choicetable_vmj_4t3_twb"><tbody><tr><td id="d142355e126">
 
 **Use a field to map values to elements.**
 
@@ -48,7 +49,7 @@ You can create multiple mappings for the same breakdown, enabling you to use tha
 
 Select the **Field** in the indicator source that maps to records in the breakdown. See the use of the **Category** field in [Example: Field mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/performance-analytics/example-field-mapping.md).
 
-</td></tr><tr><td id="d139585e148">
+</td></tr><tr><td id="d142355e154">
 
 **Use a script to map values to elements.**
 

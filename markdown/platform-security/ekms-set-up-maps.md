@@ -27,7 +27,7 @@ Confirm that you have:
 
 1.  Navigate to **All** &gt; **System Security** &gt; **Field Encryption** &gt; **Field Encryption Experience** &gt; **Configurations** &gt; **Access Policies**.
 
-    **Note:** For additional information, refer to [Configure module access policies for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-module-access-policy.md).
+    **Note:** For additional information, refer to Configure module access policies for Field Encryption.
 
 2.  Select **Create New**.
 

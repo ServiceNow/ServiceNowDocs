@@ -8,6 +8,7 @@ topic_type: reference
 last_updated: "2026-10-05"
 reading_time_minutes: 3
 breadcrumb: [Components installed with plugins, Reference, Retail]
+category: translation-type:source
 ---
 
 # Components installed with Store Plans - Fulfilment in Portal

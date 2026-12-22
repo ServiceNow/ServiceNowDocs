@@ -131,7 +131,7 @@ Use the group allocation feature to manage the user allocation to a software ent
 -   **[Software license maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/software-license-maintenance.md)**  
 Get visibility into your software maintenance entitlements to effectively manage these licenses throughout their life cycle.
 -   **[Software Asset Management health check](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-health-check.md)**  
-The Health Check ServiceNow Store application gives a correct and reliable overview of your Software Asset Management configurations and recommends you to correct any errors that may exist.
+The Health Check ServiceNow Store application provides an overview of your Software Asset Management configurations and identifies errors that require correction.
 -   **[Reconciliation of licenses across global entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/reconcile-licenses-global-entities.md)**  
 Share entitlements across different entities within your organization by creating consumption rules for entitlements.
 -   **[Software reconciliation for compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/c_SAMReconciliation.md)**  

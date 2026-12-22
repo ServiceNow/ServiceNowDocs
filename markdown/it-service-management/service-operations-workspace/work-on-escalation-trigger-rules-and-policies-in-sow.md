@@ -7,7 +7,7 @@ release: australia
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
-last_updated: "2026-09-21"
+last_updated: "2026-12-11"
 reading_time_minutes: 4
 breadcrumb: [Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
 ---
@@ -118,7 +118,7 @@ Trigger action
 Action that is triggered when the **Match conditions** and **Conditions** are met. Possible values:-   Subflow
 -   Workflow
 -   Script \(server-side JavaScript\)
-
+Starting with Australia Patch 10, by default, the instance starts the action after it saves the source record in the database. For more information, see [On-Call Scheduling system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/on-call-scheduling/on-call-properties.md).
 
 </td></tr><tr><td>
 

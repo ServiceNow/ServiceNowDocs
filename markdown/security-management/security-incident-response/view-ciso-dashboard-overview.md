@@ -44,7 +44,7 @@ You can visualize the weekly trends using the widgets in the CISO dashboard. The
 
 1.  Navigate to **All** &gt; **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click the **SIR Dashboards** icon on the left side of the workspace home page.
+2.  Select the **SIR Dashboards** icon on the left side of the workspace home page.
 
 3.  Select **CISO Dashboard** from the drop-down list.
 

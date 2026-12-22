@@ -28,11 +28,11 @@ Role required: sn\_fsm\_tp.territory\_resource\_manager, sn\_fsm\_tp.territory\_
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Territories**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
 
 2.  From the territories list, open the territory for which you want to assign agents.
 
-3.  In the related list for the agent memberships, select **New**.
+3.  In the **Agent Memberships** related list, select **New**.
 
 4.  On the form, fill in the fields.
 

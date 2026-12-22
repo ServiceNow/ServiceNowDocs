@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-05-18"
 reading_time_minutes: 4
-breadcrumb: [Install Enterprise Architecture Workspace, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Install Enterprise Architecture Workspace, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Application plugin installation sequence for Enterprise Architecture Workspace

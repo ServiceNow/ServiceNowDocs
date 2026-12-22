@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Supplier Lifecycle Operations, SLO, Source-to-Pay Workspace, segmentation rule, supplier, KPI collection tasks, Performance management]
-breadcrumb: [Create segmentation rule, Configure Supplier Relationship and Performance Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Create segmentation rule, Supplier Relationship and Performance Management configuration, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Add suppliers to a segmentation rule

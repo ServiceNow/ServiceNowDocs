@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-04-30"
 reading_time_minutes: 2
-breadcrumb: [Go back activity, Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Go back activity, Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Add a Go back activity to a playbook

@@ -7,7 +7,7 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
 breadcrumb: [Discovery reference, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -16,7 +16,7 @@ breadcrumb: [Discovery reference, Discovery, ITOM Visibility, IT Operations Mana
 
 **Command Validation Tasks** form displays the fields that you must fill when you create or modify a task for testing a pattern command.
 
-For more information about testing pattern commands, see [Validate commands used in pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/validate-discovery-commands.md) and [View command validation task results in pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/view-command-validation-task-results.md).
+For more information about testing pattern commands, see [Validate commands used in pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/validate-discovery-commands.md) and [View command validation task results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/view-command-validation-task-results.md).
 
 <table id="table_h5t_b2m_c5b"><thead><tr><th>
 
@@ -100,7 +100,9 @@ Commands
 
 </td><td>
 
-The commands for which you want to test credentials. Typically, it's a command that discovery process failed to execute. For example, **/api/v1/pods?limit=50** or **sudo dmidecode**.You can select only commands from the list of available commands.
+The commands for which you want to test credentials. For example, `/api/v1/pods?limit=50` or `sudo dmidecode`.
+
+You can select only commands from the list of available commands.
 
  This field is available only when **Validate All Patterns Commands** isn't selected.
 

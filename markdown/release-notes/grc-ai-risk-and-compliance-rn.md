@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-06-01"
 reading_time_minutes: 8
 keywords: [AI Risk and Compliance, AIRC release notes, AI governance, SB 53, Colorado AI Act, impact assessment auto-population, template versioning, multi-framework citations, AI Risk and Compliance, AIRC release notes, AI governance, SB 53, Colorado AI Act, impact assessment auto-population, template versioning, multi-framework citations, AI Risk and Compliance, AIRC release notes, AI governance, SB 53, Colorado AI Act, impact assessment auto-population, template versioning, multi-framework citations, AI Risk and Compliance, AIRC release notes, AI governance, SB 53, Colorado AI Act, impact assessment auto-population, template versioning, multi-framework citations, AI Risk and Compliance, AIRC release notes, AI governance, SB 53, Colorado AI Act, impact assessment auto-population, template versioning, multi-framework citations]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # AI Risk and Compliance release notes
@@ -53,7 +53,7 @@ The ServiceNow® AI Risk and Compliance application helps you to manage your AI 
 
     After upgrading to version 22.5.x, if you have the AI Asset Owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role, you can access and act on risk and compliance life cycle tasks, such as impact assessments and control attestations, from the Activity Center in AI Control Tower. The Activity Center surfaces AI asset tasks, issues, policy exceptions, and AI cases for the asset owner. On the asset record page, all life cycle tasks specific to the assigned assets can be accessed and performed.
 
--   **[AI Risk and Compliance lifecycle tasks in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/risk-compliance-lifecycle-tasks-aict.md)**
+-   **[AI Risk and Compliance lifecycle tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/risk-compliance-lifecycle-tasks-aict.md)**
 
     After upgrading to version 22.5.x, if you have the AI Steward \[sn\_ai\_governance.ai\_steward\] and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] roles, you can take and manage risk assessments directly from the playbook within the Control Tower workspace, without switching between workspaces.
 

@@ -22,7 +22,7 @@ Role required: External admin \(external\_app\_install\_admin\)
 
 ## About this task
 
-To connect your ServiceNow instance to your M365 tenant and to Authorize apps, the user must have both the external\_app\_install\_admin role as well as the application administrator role in M365. Application administrator is a Microsoft driven role, for more information on roles, refer [Azure AD built-in roles](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#available-roles).
+To connect your ServiceNow instance to your M365 tenant and to authorize apps, the user must have both the external\_app\_install\_admin role and the application administrator role in M365. Application administrator is a Microsoft driven role, for more information on roles, see [Azure AD built-in roles](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#available-roles).
 
 ## Procedure
 
@@ -30,7 +30,7 @@ To connect your ServiceNow instance to your M365 tenant and to Authorize apps, t
 
     \[Omitted image "notify-ms-teams-app-02.png"\] Alt text: Install apps on ServiceNow instance.
 
-2.  Click **Authorize** for Notify Connector.
+2.  Select **Authorize** for Notify Connector.
 
 3.  Provide the admin consent by selecting **Accept**.
 
@@ -38,10 +38,10 @@ To connect your ServiceNow instance to your M365 tenant and to Authorize apps, t
 
     \[Omitted image "notify\_connector\_admin\_consent.png"\] Alt text: Admin consent for the app.
 
-    Upon successful authorization, the app is shown as **Installed**.
+    On successful authorization, the app is shown as **Installed**.
 
     \[Omitted image "notify-app-installed-02.png"\] Alt text: Notify connector app is installed.
 
 
-**Parent Topic:**[Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
+**Parent Topic:**[Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
 

@@ -40,6 +40,8 @@ Open and view the location directory portal from the Event planner home page and
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

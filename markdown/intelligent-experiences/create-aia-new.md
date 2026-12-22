@@ -58,6 +58,8 @@ The third way to build an AI agent is through an automation opportunity. When yo
 
     You can edit any content that the LLM generates.
 
+    Select **Text-based**, **Voice-based**, or both to set the modality of the AI agent. If you select both, the AI agent works as both a text-based chat agent and a voice agent, and you can tag the instructions for each modality.
+
     The Orchestrator uses the description, role, and instructions when the AI agent is invoked, either alone or as part of an agentic workflow. This content gives the Orchestrator the context it requires to use the AI agent for its intended purpose.
 
     After making any changes to the AI agent in this guided setup, you can select **Save** to save your progress.

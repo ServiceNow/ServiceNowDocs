@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-10-01"
-reading_time_minutes: 8
+reading_time_minutes: 9
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Explore, AI Admin Center, Enable AI experiences]
 ---
@@ -46,7 +46,7 @@ The AI Admin Center experience includes:
 -   3 - ServiceNow Otto box
 -   4 - Home page
 
-\[Omitted image "ai-admin-center-lux-home-layout-notes.png"\] Alt text: AI Admin Center UI layout.
+\[Omitted image "ai-admin-center-lux-home-layout-notes-2.png"\] Alt text: AI Admin Center UI layout.
 
 **Parent Topic:**[Exploring AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/exploring-now-assist-center.md)
 
@@ -63,9 +63,9 @@ The side navigation panel provides access to AI Admin Center capabilities.
 
 Select an item in the navigation panel to open it on the page.
 
-\[Omitted image "ai-admin-center-lux-navigation.png"\] Alt text: Side navigation panel in AI Admin Center.
+\[Omitted image "ai-admin-center-lux-side-navigation-2.png"\] Alt text: Side navigation panel in AI Admin Center.
 
-The side navigation panel includes the following options:
+The side navigation panel includes the options in the following table.
 
 <table id="table_lux_side_nav"><thead><tr><th>
 
@@ -95,7 +95,7 @@ The Overview home page provides AI readiness, discovery, setup, and administrati
 
 </td></tr><tr><td>
 
-Readiness
+AI readiness
 
 </td><td>
 
@@ -133,7 +133,7 @@ The Asset library page shows you all the AI assets in your instance.
 
 </td></tr><tr><td>
 
-Assist management
+Assist usage
 
 </td><td>
 
@@ -141,7 +141,7 @@ Assist management
 
 </td><td>
 
-The Assist management page shows the amount of assists consumed by the AI skills and uses on your instance.
+The Assist usage page shows the assists consumed by the AI assets on your instance. It can also show account-level assist usage across all your instances.
 
 </td></tr><tr><td>
 
@@ -155,7 +155,7 @@ Analytics
 
 The Analytics page provides dashboards showing usage, performance, and adoption metrics for your AI solutions.
 
- Select a tab on the Analytics page to view the Overview, Performance Explorer, Business Value, or Custom Metric dashboard.
+ Select a tab on the Analytics page to view the **Overview**, **Performance**, **Business Value**, or **Custom Metric** dashboard.
 
 </td></tr><tr><td>
 
@@ -204,17 +204,17 @@ Select **View all** to see your top actions on the AI Solutions page.
 
 For more information, see [Activating actionable use cases from AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-actionable-use-cases.md).
 
-### Readiness
+### AI readiness
 
-The **Readiness** section shows the readiness levels of the applications and data quality in your instance based on the readiness assessments performed. Readiness assessments help you to determine whether your organization's instance is ready to implement generative AI and agentic AI features.
+The **AI readiness** section shows the readiness levels of the applications and data quality in your instance based on the readiness assessments performed. Readiness assessments help you to determine whether your organization's instance is ready to implement generative AI and agentic AI features.
 
-\[Omitted image "ai-admin-center-lux-home-readiness.png"\] Alt text: Readiness section of the AI Admin Center home page.
+\[Omitted image "ai-admin-center-lux-home-readiness-2.png"\] Alt text: Readiness section of the AI Admin Center home page.
 
-The instance health visualization summarizes the outcome of health checks across your AI applications. The checks look for AI applications that are recommended for installation or might otherwise require a version upgrade, dependency installation, or licensing.
+The adoptionhealth visualization summarizes the outcome of health checks across your AI applications. The checks look for AI applications that are recommended for installation or might otherwise require a version upgrade, dependency installation, or licensing.
 
 The data quality visualization shows the ratings of the data quality per domain based on a series of assessment checks. Each bar shows the percentage of checks that ranked with a passing score.
 
-Select **View all** to see the AI readiness page with lists for instance health and data quality checks.
+Select **View all** to see the AI readiness page with lists for adoptionhealth and data quality checks.
 
 For more information, see [Increasing AI readiness in AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-using-readiness-evaluation.md).
 
@@ -222,13 +222,17 @@ For more information, see [Increasing AI readiness in AI Admin Center](https://r
 
 The **Automation opportunities** section shows the most relevant opportunities to automate actions or workflows in your instance using AI. The opportunities appear as actionable cards, each showing the results of an assessment performed by AI Agent Advisor.
 
-\[Omitted image "ai-admin-center-lux-home-opportunities.png"\] Alt text: Automation opportunities section of the AI Admin Center home page.
+**Note:** Automation opportunity discovery must be set up first, and an analysis run must be completed. For more information, see [Set up a data source for analysis \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-set-up-data-source.md).
 
 AI Agent Advisor analyzes your instance data to identify the leading AI opportunities, estimates the potential time and cost savings for each opportunity, and finds the AI agents needed to support the automation.
 
+The **Top recurring issues** tab shows the recurring issues in your instance that can be helped by building a custom AI agent. The **Recommended AI agents** tab shows the pre-built agents that you can activate to address multiple issues.
+
+\[Omitted image "ai-admin-center-lux-home-opportunities-2.png"\] Alt text: Automation opportunities section of the AI Admin Center home page.
+
 Select **View all** to see a list of all the opportunities identified by AI Agent Advisor. For more information, see [Using AI Agent Advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/using-ai-agent-advisor.md).
 
-Select **Edit advisor settings** to configure the data source, filters, analysis schedule, and cost profile that AI Agent Advisor uses to identify the automation opportunities. For more information, see [Set up a data source for analysis \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-set-up-data-source.md).
+Select **Edit settings** to configure the data source, filters, analysis schedule, and cost profile that AI Agent Advisor uses to identify the automation opportunities. For more information, see [Set up a data source for analysis \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-set-up-data-source.md).
 
 ### AI tools
 

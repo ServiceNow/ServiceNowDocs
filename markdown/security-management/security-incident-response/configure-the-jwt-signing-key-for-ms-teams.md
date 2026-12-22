@@ -28,7 +28,7 @@ Role required: admin
 
 3.  Enter the password that is used to encrypt private key to generate the .PFX file and .CER file in **Signing Key Password**.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 
 **Parent Topic:**[Using Certificates for authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/using-certificates-for-authentication.md)

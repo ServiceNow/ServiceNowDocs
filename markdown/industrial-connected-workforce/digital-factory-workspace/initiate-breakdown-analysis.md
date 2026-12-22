@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Breakdown Management, Industrial Workflows, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Initiate a breakdown analysis
@@ -34,7 +35,7 @@ Role required: sn\_icw.deviation\_user or sn\_icw.deviation\_expert
 
 5.  Select **Save**.
 
-    The Playbook opens that helps you get to the root of the breakdown. To learn more about Playbook Experience, see [Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md).
+    The Playbook opens that helps you get to the root of the breakdown. To learn more about Playbook Experience, see [Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md).
 
 6.  From the Recommendations sidebar, attach a standard related to the breakdown analysis.
 

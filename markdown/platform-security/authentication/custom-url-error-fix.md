@@ -106,5 +106,13 @@ Missing CNAME record for &lt;custom\_domain&gt;.
 
 The CNAME record must be configured from your URL provider before the custom URL can be set for your instance.
 
+</td></tr><tr><td>
+
+Unable to delete a custom URL record after its CNAME record was removed from your DNS provider.
+
+</td><td>
+
+Delete the custom URL record from your instance first. Then remove the CNAME record at your DNS provider. Deleting the CNAME record first blocks the deletion of the custom URL record.
+
 </td></tr></tbody>
 </table>

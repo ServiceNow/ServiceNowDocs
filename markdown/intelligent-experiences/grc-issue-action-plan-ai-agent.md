@@ -118,7 +118,7 @@ Used in agentic workflows
 Optimize GRC issue resolution
 
 </td></tr></tbody>
-</table>For more information on Governance, Risk, and Compliance, see [Governance, Risk, and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/r_WhatIsGRC.md)
+</table>For more information on Governance, Risk, and Compliance, see 
 
 **Parent Topic:**[Governance, Risk, and Compliance AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/grc-ai-agents-overview.md)
 

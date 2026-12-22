@@ -16,7 +16,7 @@ breadcrumb: [Notify reference, Notify, Manage service capabilities, Extend Servi
 
 Make specific instance URLs accessible from the Internet without authentication so the Twilio server can reach the Notify-Twilio drivers.
 
-The Notify-Twilio drivers \(both new and old\) require that specific URLs on the instance be accessible from the Internet by the Twilio server without authentication. If the instance is within a private network, you need to either port forward or set up a reverse proxy.
+The Notify-Twilio drivers \(both new and old\) require that specific URLs on the instance be accessible from the internet by the Twilio server without authentication. If the instance is within a private network, you need to either port forward or set up a reverse proxy.
 
 For the Notify-Twilio driver, the URLs are:
 
@@ -33,7 +33,7 @@ For the Notify-Twilio Direct driver, the URLs are:
 -   /api/sn\_twilio\_direct/twilio\_callbacks/process/twiml/\{callback\_name\}
 -   /api/sn\_twilio\_direct/twilio\_callbacks/process/xml/\{callback\_name\}
 
-**Note:** The **glide.notify.endpoint** property needs to be set to an Internet visible name because the instance name inside a private network can be different from the Internet domain.
+**Note:** The **glide.notify.endpoint** property needs to be set to an internet visible name because the instance name inside a private network can be different from the internet domain.
 
 **Parent Topic:**[Notify reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/notify-reference-section.md)
 

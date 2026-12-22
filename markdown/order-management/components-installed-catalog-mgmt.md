@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-04-13"
 reading_time_minutes: 2
 breadcrumb: [Product Catalog Management reference, Lead-to-cash foundation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Product Catalog Management

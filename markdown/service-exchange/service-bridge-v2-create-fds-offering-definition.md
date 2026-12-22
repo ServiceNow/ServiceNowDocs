@@ -92,21 +92,30 @@ Clear the**Auto publish FDS subscriptions** check box.
 
     4.  In the **Outbound fields**, select the table fields you want to share by selecting the lock icon and moving them from the **Available** to the **Selected** column.
 
-    5.  If it isn’t already selected, select the **AccountSecure** check box to ensure data security.
+    5.  In the Strategy field, select how records sync on each scheduled run.
+
+        |Option|Description|
+        |------|-----------|
+        |All|Syncs all records that match the condition on every run.|
+        |Delta|Syncs only records created or updated since the last successful sync.|
+
+        **Note:** By default, it is set to **Delta**. It reduces payload size and sync time for large tables.
+
+    6.  If it isn't already selected, select the **AccountSecure** check box to ensure data security.
 
         When enabled, only records where the company field matches the connection company are synchronized. Clear this option to synchronize all records regardless of company.
 
         **AccountSecure** option is selected by default.
 
-    6.  If it isn’t already selected, select **Send attachments** check box to Send attachments.
+    7.  If it isn’t already selected, select **Send attachments** check box.
 
-        When enabled, file attachments linked to records are included in the synchronization.
+        When enabled, file attachments linked to records are included in the synchronization. After the first sync, only attachments added since the previous sync are sent. Send attachments option is selected by default.
 
         **Send attachments** option is selected by default.
 
-    7.  If you selected a non-CMDB table, unlock the **Coalesce fields**, select the table fields you want to share, and move them from the **Available** to the**Selected** column.
+    8.  If you selected a non-CMDB table, unlock the **Coalesce fields**, select the table fields you want to share, and move them from the **Available** to the**Selected** column.
 
-    8.  If it isn’t already selected, select the **Maintain SysID** check box to preserve referential integrity.
+    9.  If it isn’t already selected, select the **Maintain SysID** check box to preserve referential integrity.
 
         When enabled, new records created in the destination instance maintain their original sys\_id. However, if an existing record is updated, the sys\_id may not be preserved.
 
@@ -114,7 +123,7 @@ Clear the**Auto publish FDS subscriptions** check box.
 
         **Note:** Beginning with Service Exchange version 2.3.18, **Maintain SysID** is supported for both CMDB and non-CMDB tables.
 
-    9.  Select **Save**.
+    10. Select **Save**.
 
 8.  Create a dependent relationship for the offering item.
 

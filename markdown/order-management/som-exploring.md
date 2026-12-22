@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 8
 breadcrumb: [Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Sales Customer Relationship Management
@@ -53,13 +55,13 @@ With the Sales CRM applications, your organization can improve sales and order p
 
 |Benefits|Application or key feature|Persona|
 |--------|--------------------------|-------|
-|Create and manage cases for customer orders and invoices.|[Order Operations Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/csm-case-mgmt-order-ops.md)|Order case, invoice case, and customer service agent|
+|Create and manage cases for customer orders and invoices.||Order case, invoice case, and customer service agent|
 |Empower sales teams by providing a consolidated view of all critical sales data and activities.|[Lead-to-Cash Process Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/explore-lead-cash-process-management.md)|Sales manager|
 |Manage return, replacement, or refund cases for installed products.|[Return Merchandise Authorization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/return-merchandise-authorization.md)|Agent|
 
 |Benefits|Application or key feature|Persona|
 |--------|--------------------------|-------|
-|Support change management and commercial workflows \(move, add, change, and disconnect\) for sold products.|[Customer Life Cycle Management Workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/customer-life-cycle-management-workflows.md)|Agent|
+|Support change management and commercial workflows \(move, add, change, and disconnect\) for sold products.||Agent|
 
 |Benefits|Application or key feature|Persona|
 |--------|--------------------------|-------|

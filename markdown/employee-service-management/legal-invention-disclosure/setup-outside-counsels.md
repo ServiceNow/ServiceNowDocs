@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, Legal Invention Disclosure, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Set up Outside Counsels for Legal Invention Disclosure
@@ -30,15 +32,15 @@ Setting up an outside counsel can be done either as a fulfiller task or when con
 
 1.  Access the form to create an Outside Counsel record.
 
-<table id="choicetable_urg_zmd_jzb"><thead><tr><th align="left" id="d140898e78">
+<table id="choicetable_urg_zmd_jzb"><thead><tr><th align="left" id="d147211e82">
 
 Location
 
-</th><th align="left" id="d140898e81">
+</th><th align="left" id="d147211e85">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d140898e87">
+</th></tr></thead><tbody><tr><td id="d147211e91">
 
 **From the Legal Matter module**
 
@@ -46,7 +48,7 @@ Actions
 
 Navigate to **All** &gt; **Legal Matter** &gt; **Outside Counsel Setup** &gt; **Setup Outside Counsels**.
 
-</td></tr><tr><td id="d140898e114">
+</td></tr><tr><td id="d147211e118">
 
 **From Legal Counsel Center**
 

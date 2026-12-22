@@ -113,7 +113,7 @@ Used in agentic workflows
 Automation Explorer
 
 </td></tr></tbody>
-</table>Learn more about Workflow Data Fabric at [Build an automation with AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/build-automation-now-assist.md).
+</table>Learn more about Workflow Data Fabric at .
 
 **Parent Topic:**[Workflow Data Fabric AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/wdf-ai-agents-overview.md)
 

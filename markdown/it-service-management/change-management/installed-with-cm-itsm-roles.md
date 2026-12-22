@@ -1,5 +1,5 @@
 ---
-title: Components installed with ITSM Roles - Change Management
+title: Components installed with ITSM Roles — Change Management
 description: Several user roles are installed with the activation of the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/change-management/installed-with-cm-itsm-roles.html
@@ -7,12 +7,12 @@ release: australia
 product: Change Management
 classification: change-management
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Request ITSM Roles for Change Management, Change Management plugins, Configure, Change Management, IT Service Management]
 ---
 
-# Components installed with ITSM Roles - Change Management
+# Components installed with ITSM Roles — Change Management
 
 Several user roles are installed with the activation of the ITSM Roles — Change Management plugin \(com.snc.itsm.roles.change\_management\). Security ACLs to support the security model for Change Management and related functionality are also installed.
 

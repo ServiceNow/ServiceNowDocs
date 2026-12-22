@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Healthcare and Life Sciences release notes
@@ -53,5 +53,5 @@ The ServiceNow® EMR Provider Directory Sync application keeps Healthcare Operat
 -   **[HL7 FHIR Spoke release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/fhir-spoke-release-notes-rn.md)**  
 The ServiceNow® HL7 FHIR Spoke application lets Workflow Studio authors read HL7 FHIR R4 provider-directory resources from any FHIR R4-conformant server without writing custom REST, scripting, or pagination code. HL7 FHIR Spoke is a new application.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

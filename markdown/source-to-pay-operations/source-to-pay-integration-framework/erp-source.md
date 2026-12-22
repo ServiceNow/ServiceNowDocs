@@ -39,7 +39,7 @@ The following tables contain the ERP Source column.
 | |Department \[cmn\_department\]|
 | |Location \[cmn\_location\]|
 |Source-to-Pay Common Architecture|Negotiation \[sn\_shop\_negotiation\]|
-| |Negotiation Event \[sn\_shop\_negotiation\_event\]|
+| |Sourcing Event \[sn\_shop\_negotiation\_event\]|
 | |Office Location \[sn\_shop\_office\_location\]|
 | |Purchase Requisition \[sn\_shop\_purchase\_requisition\]|
 | |Sourcing Request \[sn\_shop\_sourcing\_activity\]|

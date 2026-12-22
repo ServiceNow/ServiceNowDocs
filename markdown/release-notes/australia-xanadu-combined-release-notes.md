@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Xanadu to Australia
+title: Upgrade from Xanadu
 description: To help you upgrade from Xanadu to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/australia-xanadu-combined-release-notes.html
@@ -7,10 +7,10 @@ release: australia
 topic_type: reference
 last_updated: "2020-06-26"
 reading_time_minutes: 10
-breadcrumb: [Release notes for upgrading from Xanadu, Learn about the Australia release, Australia release notes]
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Xanadu to Australia
+# Upgrade from Xanadu
 
 To help you upgrade from Xanadu to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -196,11 +196,11 @@ AI Analytics
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -265,14 +265,6 @@ API
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -385,6 +377,14 @@ Build Agent
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-buildagent-release-notes.html)
+
+</td></tr><tr><td>
+
+Build Agent and Autonomous Engineer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-buildagentandautonomousengineer-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -652,6 +652,14 @@ Contract Management Pro for Legal Service Delivery
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -681,14 +689,6 @@ Core ServiceNow AI Platform
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-coreservicenowaiplatform-release-notes.html)
-
-</td></tr><tr><td>
-
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-cpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -820,6 +820,14 @@ Decision Builder in Workflow Studio
 
 </td></tr><tr><td>
 
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-decisiontables-release-notes.html)
+
+</td></tr><tr><td>
+
 Decision tables in Workflow Studio
 
 </td><td>
@@ -865,6 +873,14 @@ Digital Portfolio Management \(DPM\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-digitalportfoliomanagementdpm-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -969,6 +985,14 @@ Employee Slate
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-employeeslate-release-notes.html)
+
+</td></tr><tr><td>
+
+Employee Slate for ITSM
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-employeeslateforitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1308,6 +1332,22 @@ Individual Life Claims
 
 </td></tr><tr><td>
 
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-industrialcenterlines-release-notes.html)
+
+</td></tr><tr><td>
+
 Industrial Connected Workforce Core
 
 </td><td>
@@ -1433,14 +1473,6 @@ ITOM Visibility
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-itomvisibility-release-notes.html)
-
-</td></tr><tr><td>
-
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-itsmemployeeslateformoveworks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1604,6 +1636,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Lifecycle Events
 
 </td><td>
@@ -1641,6 +1681,22 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1772,22 +1828,6 @@ Now Assist AI agents
 
 </td></tr><tr><td>
 
-Now Assist for Creator
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforcreator-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Customer Service Management \(CSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforcustomerservicemanagementcsm-release-notes.html)
-
-</td></tr><tr><td>
-
 Now Assist for Employee Center Pro
 
 </td><td>
@@ -1796,51 +1836,11 @@ Now Assist for Employee Center Pro
 
 </td></tr><tr><td>
 
-Now Assist for Enterprise Architecture \(EA\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforenterprisearchitectureea-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Field Service Management \(FSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforfieldservicemanagementfsm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Financial Services Operations \(FSO\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforfinancialservicesoperationsfso-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Hardware Asset Management \(HAM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforhardwareassetmanagementham-release-notes.html)
-
-</td></tr><tr><td>
-
 Now Assist for IT Operations Management \(ITOM\)
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforitoperationsmanagementitom-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for IT Service Management \(ITSM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforitservicemanagementitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1865,22 +1865,6 @@ Now Assist for Source-to-Pay Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforsourcetopayoperations-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Strategic Portfolio Management \(SPM\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistforstrategicportfoliomanagementspm-release-notes.html)
-
-</td></tr><tr><td>
-
-Now Assist for Telecommunications, Media and Technology \(TMT\)
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowassistfortelecommunicationsmediaandtechnologytmt-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1937,6 +1921,14 @@ Now Mobile
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-nowmobile-release-notes.html)
+
+</td></tr><tr><td>
+
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-oncallonboarding-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2060,6 +2052,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -2161,6 +2161,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2564,11 +2572,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2609,6 +2633,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -3108,6 +3140,14 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
@@ -3121,6 +3161,14 @@ Synthetic monitoring
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-syntheticmonitoring-release-notes.html)
+
+</td></tr><tr><td>
+
+System Localization
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-systemlocalization-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -3427,4 +3475,5 @@ Zero Copy Connectors
 [Link](https://www.servicenow.com/docs/r/australia/delta-xanadu-australia/australia-xanadu-zerocopyconnectors-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/combined-rn-landing-page.md)
+

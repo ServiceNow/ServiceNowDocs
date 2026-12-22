@@ -43,6 +43,8 @@ Following are the types of report categories that can be set up and viewed:
 
 These reports are configured and available for the user to select, view, and generate the report from the Major Security Incident Management workspace.
 
+**Note:** The PDF report types require the WebKit HTML to PDF plugin \(com.snc.whtp\) to be activated. For more information, see [Get started with MSIM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/get-started-with-msim.md).
+
 ## Mobile-friendly Executive Status Reports - Email
 
 The Executive Status Reports - Email are mobile-friendly status reports that are generated in email format. The report section includes a summary of the report, MSI duration column, incident scope/impact, active team metrics, progress metrics, and Timeline components such as the recent timeline events for that specific major security incident record.

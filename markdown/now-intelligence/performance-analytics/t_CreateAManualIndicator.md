@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [score entry, non-database scores, data entry]
 breadcrumb: [Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

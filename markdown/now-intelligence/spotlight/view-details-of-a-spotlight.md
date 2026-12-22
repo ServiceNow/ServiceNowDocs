@@ -9,6 +9,7 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [criteria contributions, weight contributions, ranking rationale]
 breadcrumb: [Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

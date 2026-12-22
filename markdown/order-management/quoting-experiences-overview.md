@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-05-05"
 reading_time_minutes: 2
 breadcrumb: [Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience

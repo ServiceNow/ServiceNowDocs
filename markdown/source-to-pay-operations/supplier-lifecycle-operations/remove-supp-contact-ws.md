@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage supplier contacts, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
@@ -32,7 +32,7 @@ Role required: sn\_slm.owner, sn\_slm.manager, sn\_slm.admin
 
 3.  Select the legal name of the supplier.
 
-4.  Navigate to the **Stakeholders** tab and the select **Supplier contacts**.
+4.  Navigate to the **Stakeholders** tab and then select **Supplier contacts**.
 
 5.  Select the supplier.
 
@@ -40,16 +40,16 @@ Role required: sn\_slm.owner, sn\_slm.manager, sn\_slm.admin
 
     **Note:** A contact can be removed only when at least two contacts exist in the supplier contact list.
 
-7.  From the **Reassign tasks to** drop-down, select a contact to whom you want to reassign the tasks.\[Omitted image "remove-supplier-contact.png"\] Alt text: Remove supplier contacts dialog box for reassigning tasks.
+7.  From the **Reassign tasks to** drop-down list, select a contact to whom you want to reassign the tasks.\[Omitted image "remove-supplier-contact.png"\] Alt text: Remove supplier contacts dialog box for reassigning tasks.
 
-8.  From the **Reassignment reason** drop-down, select the reason for reassignment.
+8.  From the **Reassignment reason** drop-down list, select the reason for reassignment.
 
 9.  Select **Remove**.
 
 
 ## Result
 
-The contact is removed and all the tasks that were assigned to that contact are reassigned to the alternate contact.
+The contact is no longer linked to this supplier, and the open tasks of the contact are reassigned to the contact that you selected. If M2M mapping between supplier contact and suppliers is enabled, the contact stays active for the other suppliers. You can add the contact again later by inviting the contact. The contact is then reactivated and linked to the new supplier.
 
 **Parent Topic:**[Manage supplier contacts from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-contacts-smw.md)
 

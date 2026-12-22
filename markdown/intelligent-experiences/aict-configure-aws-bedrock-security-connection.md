@@ -9,6 +9,7 @@ last_updated: "2026-07-29"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring security connections, Configuring integrations, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add an AWS Bedrock or AWS Bedrock Agent Core connection
@@ -49,7 +50,7 @@ Adding this connection has two parts: first you create a Connection &amp; Creden
 
     The Connection &amp; Credential Alias record now has this credential attached.
 
-5.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+5.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 6.  On the **Available connectors** sub-tab, select **AWS Bedrock Agent Core** or **AWS Bedrock**, matching the auth algorithm you selected earlier.
 

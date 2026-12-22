@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [adhoc case creation, in-store issue, create work item for store, task creation, case management]
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
 # Quick case and task creation for in-store issues
@@ -32,7 +33,7 @@ Quick case creation is best for issues that need rapid response and assignment w
 -   Customer experience escalations
 -   Any ad-hoc work that requires team coordination
 
-For large, multi-store initiatives with scheduled compliance activities, use [Manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md) instead.
+For large, multi-store initiatives with scheduled compliance activities, use [Create and manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md) instead.
 
 ## Cases and tasks
 

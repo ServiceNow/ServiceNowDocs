@@ -38,7 +38,15 @@ Enrich assets with descriptions, business context, and organizational metadata t
     -   Description: Description of the asset. Use the rich text editor tools to format the content and add images, links, tables, etc.
 6.  Update the governance details.
 
-    -   Lifecycle status: Current state of the data asset. Possible values are: Approved, Deprecated, Draft, In review, Rejected.
+    -   Lifecycle status: Current state of the data asset.
+
+        |Value|Meaning|
+        |-----|-------|
+        |**In development**|In progress; not yet ready for use.|
+        |**Certified**|Endorsed and ready for use.|
+        |**Not certified**|Not endorsed; use with caution.|
+        |**Deprecated**|No longer maintained; avoid use.|
+
     -   Status message: Description of why the data asset is in its current status. Use the rich text editor tools to format the content and add images, links, tables, etc.
     -   Owner: Person responsible for business decisions about the data. Adding or removing an owner sends the owner an email notification.
     -   Steward: Person responsible for data quality and governance. Adding or removing a steward sends the steward an email notification.

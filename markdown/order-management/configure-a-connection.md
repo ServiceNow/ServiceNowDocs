@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-04-15"
 reading_time_minutes: 2
 breadcrumb: [Integrations, ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a connection for ServiceNow Quote Experience calls
@@ -48,15 +50,15 @@ The following authentication types are available: bearer token, OAuth client cre
 
 9.  In the **Authentication type** field, select the credential method that the external system requires, then complete the fields for that authentication type.
 
-<table id="choicetable_ets_krs_djc"><thead><tr><th align="left" id="d58051e224">
+<table id="choicetable_ets_krs_djc"><thead><tr><th align="left" id="d59737e228">
 
 Authentication type
 
-</th><th align="left" id="d58051e227">
+</th><th align="left" id="d59737e231">
 
 Fields to complete
 
-</th></tr></thead><tbody><tr><td id="d58051e233">
+</th></tr></thead><tbody><tr><td id="d59737e237">
 
 **Bearer token**
 
@@ -64,7 +66,7 @@ Fields to complete
 
 In the **Authentication token** field, enter the token used to authenticate outbound requests.
 
-</td></tr><tr><td id="d58051e245">
+</td></tr><tr><td id="d59737e249">
 
 **OAuth client credentials**
 
@@ -76,7 +78,7 @@ In the **Authentication token** field, enter the token used to authenticate outb
 -   **Scope** \(optional\): the permissions granted to the token on the external system, if required.
 
 
-</td></tr><tr><td id="d58051e277">
+</td></tr><tr><td id="d59737e281">
 
 **JWT client credentials**
 

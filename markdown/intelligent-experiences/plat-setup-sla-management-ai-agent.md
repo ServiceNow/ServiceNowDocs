@@ -1,6 +1,6 @@
 ---
 title: SLA management AI Agent
-description: This ServiceNow Otto for Setup agent enables administrators to create and edit SLA definitions through a conversational interface. The agent guides you through SLA configuration, including setting target type \(Resolution/Response\), duration, table, schedule, start/pause/stop conditions, and flow associations.
+description: This Setup Agent agent enables administrators to create and edit SLA definitions through a conversational interface. The agent guides you through SLA configuration, including setting target type \(Resolution/Response\), duration, table, schedule, start/pause/stop conditions, and flow associations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/plat-setup-sla-management-ai-agent.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # SLA management AI Agent
 
-This ServiceNow Otto for Setup agent enables administrators to create and edit SLA definitions through a conversational interface. The agent guides you through SLA configuration, including setting target type \(Resolution/Response\), duration, table, schedule, start/pause/stop conditions, and flow associations.
+This Setup Agent agent enables administrators to create and edit SLA definitions through a conversational interface. The agent guides you through SLA configuration, including setting target type \(Resolution/Response\), duration, table, schedule, start/pause/stop conditions, and flow associations.
 
 ## Workflow
 
@@ -120,7 +120,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

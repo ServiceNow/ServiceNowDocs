@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/security-management/s
 release: australia
 topic_type: task
 last_updated: "2026-09-30"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 ---
 
@@ -31,6 +31,8 @@ Risk modification is separate from requesting an exception. You don't need to co
 If you're a Vulnerability Admin, the risk rating updates immediately. If you're a Remediation Owner, your request requires approval before the risk rating updates.
 
 **Note:** You can't change a finding's risk rating if its underlying vulnerability restricts risk changes. Resolve the restriction before proceeding. See [Disable or enable risk reduction for a CVE or TPE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-disable-risk-reduction.md).
+
+**Note:** If a risk change request was combined with a deferral request before you upgraded to USEM, the risk change isn't carried over as a combined request. After the upgrade, you can't apply a risk change to a deferred finding. If a pending risk change request is still open when you upgrade, and the deferral request is approved first, the change approval record for the risk change is marked No longer needed.
 
 ## Procedure
 

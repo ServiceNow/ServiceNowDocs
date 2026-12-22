@@ -48,6 +48,8 @@ Settings in the application configuration determine how the appointment booking 
 The application configuration works with the Field Service Management configuration for task assignment.
 -   **[Learn about triggers for work schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/schedule-trigger-types.md)**  
 Trigger types determine the initiation of the execution of the work plan.
+-   **[Preserve calculated interval and Preserve calculated meter behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/pci-pcm-behavior.md)**  
+The **Preserve calculated interval** \(PCI\) and **Preserve calculated meter** \(PCM\) settings on a planned work schedule determine how upcoming schedule occurrences are calculated: PCI from work order completion dates, and PCM from meter readings.
 -   **[Field Service Management script includes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/fsm-script-includes.md)**  
 Script includes used in Field Service Management help configure agent scheduling, dispatch operations, part management, integrations, and more.
 -   **[Field Service Management questionnaires](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-management-questionnaires.md)**  

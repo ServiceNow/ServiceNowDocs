@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Working with the business portfolio module, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with the business portfolio module, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # View a roadmap of a business capability

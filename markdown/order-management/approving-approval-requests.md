@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with approval requests as an approver
@@ -47,7 +49,7 @@ You can approve or reject requests from different channels, depending on how the
 
 You may also receive email reminders if your approval rule admin has set up email reminders for your approval configuration.
 
-**Note:** For more information on setting up your preferred notification channels, see [Notification Preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/preferences-landing.md).
+**Note:** For more information on setting up your preferred notification channels, see .
 
 ## Rejection workflow
 
@@ -78,7 +80,7 @@ If you've been added as an ad hoc approver, you can accept or reject the approva
 
 If you need to be away from work for a specific time period and can't take action on your approval requests, you can delegate your approval responsibilities to another coworker if the granular delegation feature in Employee Service Managementhas been configured by your admin.
 
-For more information on delegation, see [Configure granular delegation rules for an approver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configure-approval-delegation.md) and [Granular Delegation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/granular-delegation.md).
+For more information on delegation, see [Configure granular delegation rules for an approver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configure-approval-delegation.md) and .
 
 **Parent Topic:**[Using Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/using-advanced-approval-management.md)
 

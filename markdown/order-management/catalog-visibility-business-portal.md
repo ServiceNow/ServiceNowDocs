@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-17"
 reading_time_minutes: 1
 breadcrumb: [Business Portal, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring product catalog visibility on the Business Portal

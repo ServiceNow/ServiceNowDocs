@@ -1,13 +1,13 @@
 ---
 title: Core Business Suite release notes
-description: The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.
+description: The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.Core Business Suite AI skills, capabilities, agents, and workflows are no longer active by default. The AI assets must activated before users can use them.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.The ServiceNow Core Business Suite \(CBS\) application lays the foundation to unify disjointed processes across business units. It’s a collection of modules that fulfills different business needs for different personas within a single product suite. CBS is a new application in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/cbs-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-23"
-reading_time_minutes: 5
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 6
+breadcrumb: [Product release notes]
 ---
 
 # Core Business Suite release notes
@@ -47,7 +47,18 @@ See [Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
     -   ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+
+## December 2026
+
+Core Business Suite AI skills, capabilities, agents, and workflows are no longer active by default. The AI assets must activated before users can use them.
+
+### What's changed
+
+-   **[Core Business Suite AI skills and agents are no longer active by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/now-assist-cbs.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## August 2026
 
@@ -102,7 +113,7 @@ The ServiceNow® Core Business Suite \(CBS\) application lays the foundation to 
 
 ### What's new
 
--   **[Configure Core Business Suite using Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/configure-cbs-using-now-assist.md)**
+-   ****
 
     Use a guided flow to set up the CBS.
 

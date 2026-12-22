@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-24"
 reading_time_minutes: 5
+keywords: [heatmap visualization, heatmap, shading, example]
 breadcrumb: [Heatmap visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

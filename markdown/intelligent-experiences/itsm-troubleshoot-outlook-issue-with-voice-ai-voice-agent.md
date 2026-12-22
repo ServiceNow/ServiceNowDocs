@@ -16,6 +16,8 @@ This AI voice agent troubleshoots Microsoft Outlook issues. It also sends a trou
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Greet the user and ask them if they need any help with Microsoft Outlook.
 2.  Fetch the KB articles related to user query and answer in a concise manner
 3.  Use the KB articles to answer the follow up questions.

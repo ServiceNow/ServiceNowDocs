@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a new opportunity team member
@@ -63,7 +65,7 @@ Opportunity Role
 Role of the team member. Following member roles \(Related party types\) and responsibility are shipped by default: -   Account Executive
 -   Solution Sales Executive
 -   Price Band Approver
-However, more roles can be configured. Depending on the responsibility, access to the opportunity is provided to the opportunity team members. For more information, see [Create related party configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/adding-related-party-config-to-case.md).
+However, more roles can be configured. Depending on the responsibility, access to the opportunity is provided to the opportunity team members. For more information, see .
 
 </td></tr><tr><td>
 

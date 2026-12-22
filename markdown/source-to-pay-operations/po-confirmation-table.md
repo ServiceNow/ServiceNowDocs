@@ -32,6 +32,7 @@ The Purchase Order Confirmation \[sn\_poem\_po\_confirmation\] table contains th
 |Updated by|String|User who last modified this record.|
 |ERP Source|Reference|Reference to the ERP system from which this confirmation originated.|
 |Updated|Date/Time|Date and time when this record was last modified.|
+|Responded to PO version|String|Version of the purchase order that was active when this confirmation line was received.|
 |Status|Choice|Indicates the current stage of the confirmation record. Possible values are Draft, Draft Retracted, or Submitted.|
 |ERP created|Date/Time|Data and time when this purchase order confirmation was created in the ERP system.|
 

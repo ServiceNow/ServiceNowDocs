@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/impact/real-time-prevention-monitoring.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 keywords: [real-time prevention, AI code fix, Otto, Scan Engine, technical debt prevention]
 breadcrumb: [Prevent and resolve technical debt with AI, Platform Health, Using Impact, Impact]

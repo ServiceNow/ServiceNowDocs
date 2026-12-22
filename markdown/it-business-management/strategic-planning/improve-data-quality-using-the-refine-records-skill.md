@@ -18,8 +18,6 @@ Use the refine records skill to shorten or elaborate text in demand records, hel
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
 If custom roles require access to this skill, update the ACLs \(access control lists\) for those roles.
 
 Role required: it\_demand\_manager, it\_demand\_user

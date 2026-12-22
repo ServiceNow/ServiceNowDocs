@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/archive-reference-migration.html
 release: australia
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 breadcrumb: [Manage data growth in Core UI, Data Management, Tables and data, Configure core features, Administer the ServiceNow AI Platform]
 ---
@@ -15,6 +15,8 @@ breadcrumb: [Manage data growth in Core UI, Data Management, Tables and data, Co
 Manually preserve sys\_ids in reference fields instead of storing the display name as a string.
 
 ## Determining tables to migrate
+
+**Warning:** If you use Live Archive, don't run the script in this topic. Turn on **Retain references** only for the archive rules whose tables you want to migrate to columnar storage. After a table migrates, you can't change the setting. For more information, see [Live Archive migration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/live-archive-migration.md).
 
 To begin the data migration process, run the following background script. This script creates migration records for both direct table extensions and related archived records in the Archive Rule Reference Migration \[sys\_archive\_ref\_migration\] table, ensuring that only valid tables are processed.
 
@@ -65,7 +67,7 @@ var tables = GlideDBObjectManager.get().getAllExtensions(current.table);
 
 ## Copying archive references
 
-For each table that goes through the migration process, the Archive Reference Copy \(RefCopyJob\) job identifies the sys\_id of the reference fields and updates the display value to be the correct sys\_id. The job configures 10k records at a time unless there are more than 10k records with the same timestamp. The migration progress relies on the archived timestamp.
+For each table that's migrating, the Archive Reference Copy \(RefCopyJob\) job identifies the sys\_id of the reference fields and updates the display value to be the correct sys\_id. The job configures 10k records at a time unless there are more than 10k records with the same timestamp. The migration progress relies on the archived timestamp.
 
 ## Changing field types from string to reference
 

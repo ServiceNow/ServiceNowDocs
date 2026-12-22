@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Set up External connections for configuration rules, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an external connection
@@ -34,15 +36,15 @@ External connections are used in configuration rules only. They can only be call
 
 3.  In the **Authentication type** field, select the credential method that the external system requires, then complete the fields for that authentication type.
 
-<table><thead><tr><th align="left" id="d112988e156">
+<table><thead><tr><th align="left" id="d115746e160">
 
 Authentication type
 
-</th><th align="left" id="d112988e159">
+</th><th align="left" id="d115746e163">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d112988e165">
+</th></tr></thead><tbody><tr><td id="d115746e169">
 
 **No authentication**
 
@@ -50,7 +52,7 @@ Action
 
 No additional fields are required. The external connection calls the API without credentials.
 
-</td></tr><tr><td id="d112988e174">
+</td></tr><tr><td id="d115746e178">
 
 **Bearer token**
 
@@ -58,7 +60,7 @@ No additional fields are required. The external connection calls the API without
 
 In the **Authentication token** field, enter the bearer token provided by the external service.
 
-</td></tr><tr><td id="d112988e186">
+</td></tr><tr><td id="d115746e190">
 
 **OAuth - Client credentials flow**
 

@@ -8,7 +8,7 @@ product: Authentication
 classification: authentication
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Authentication policy contexts, Adaptive authentication, Authentication, Access Management]
 ---
 
@@ -86,7 +86,7 @@ Allow Policy denies access to all users by default. Deny Policy allows access to
 
 **Note:**
 
-You can only use the IP Filter, Trusted Mobile App Filter, and Location Filter criteria in the Pre Authentication Policy Context.
+You can only use the [IP Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/ip-filter.md), [Trusted Mobile App Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/mobile-adaptive-authentication.md), and [Location Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/location-filter.md) criteria in the Pre Authentication Policy Context.
 
 ## Policy inputs and conditions
 
@@ -96,10 +96,11 @@ This example shows a pre authentication policy context record configured to deny
 
 **Note:**
 
--   Only IP-Based filters, Location based filters, or Trusted Mobile App filter can be used in the pre authentication policy context.
--   Whenever there's a pre authentication set with non absolute conditions or filter criteria, you're displayed with an error message stating that the policy or context can’t be configured. It's recommended to validate all the inputs for the pre authentication context before executing it to the instance.
+-   Only the [IP Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/ip-filter.md), [Trusted Mobile App Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/mobile-adaptive-authentication.md), or [Location Filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/location-filter.md) criteria can be used in the pre authentication policy context.
+-   On the Condition form, the platform displays the message `You can only use the IP Filter, Trusted Mobile App Filter and Location Filter criteria in the Pre Authentication Policy Context.` when you add other criteria to a pre authentication policy condition.
+-   If you activate an authentication policy that is attached to the pre authentication context, the platform runs a self-lockout check. The check evaluates the policy against your current IP address and country. If the policy could block your current session, the platform aborts the activation and displays the error message `This Authentication policy is attached to the Pre Authentication Context, Current session may get blocked by Activating this policy. Aborting the operation.` The check doesn't run when Adaptive Authentication is disabled, when the request is a loopback request, or when the selected policy is inactive or has no conditions. In those cases, you can be locked out.
 
-    For example: If the administrator is outside the trusted network and configures pre authentication context with IP ranges, if the IP ranges are mismatched with the current session of the admin, the admin is blocked.
+    \[Omitted image "pre-auth-policy-activation-blocked"\] Alt text: Error message shown when activating an authentication policy that is attached to the pre authentication context.
 
 
 \[Omitted image "pre-auth-context.png"\] Alt text: Pre-authentication policy context record

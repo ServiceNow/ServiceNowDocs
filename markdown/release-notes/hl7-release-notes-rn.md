@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2026-05-11"
 reading_time_minutes: 2
 keywords: [HL7, HL7 v2, integration, ADT, parser, message log]
-breadcrumb: [Healthcare and Life Sciences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Healthcare and Life Sciences release notes, Product release notes]
 ---
 
 # HL7 v2.x Integration release notes

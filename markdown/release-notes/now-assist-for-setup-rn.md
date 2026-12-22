@@ -1,48 +1,48 @@
 ---
-title: ServiceNow Otto for Setup release notes
-description: The ServiceNow ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.The ServiceNow ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.The ServiceNow ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.The ServiceNow ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+title: Setup Agent release notes
+description: The ServiceNow Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.The ServiceNow Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.The ServiceNow Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.The ServiceNow Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/now-assist-for-setup-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
-# ServiceNow Otto for Setup release notes
+# Setup Agent release notes
 
-The ServiceNow® ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 
-## About ServiceNow Otto for Setup
+## About Setup Agent
 
 -   Automates setup and configuration by installing required products and applying default settings.
 -   Simplifies administration with a clear, modular Admin Home UI that centralizes access and accelerates task completion.
 -   Introduces Product Hubs to centralize discovery, installation, and configuration of entitled ServiceNow Otto products through guided, modular setup flows.
 -   Delivers an intuitive, customizable experience with streamlined access to critical tools based on user entitlements.
 
-See [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md) for more information.
+See [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md) for more information.
 
 ## Activation and other requirements
 
-**Important:** ServiceNow Otto for Setup is available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
+**Important:** Setup Agent is available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
 
 -   **Activation information**
 
-    Install ServiceNow Otto for Setup by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+    Install Setup Agent by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-platform-admin-rn-landing.md)
 
 ## June 2026
 
-The ServiceNow® ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 
 ### What's new
 
 -   **[Tiered SKU support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
 
-    ServiceNow Otto for Setup added support for Advanced and Prime SKUs across Simplified ITSM and CBS, including entitlement-driven experiences and flows.
+    Setup Agent added support for Advanced and Prime SKUs across Simplified ITSM and CBS, including entitlement-driven experiences and flows.
 
 -   **[Product Hub experience enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-apps.md)**
 
@@ -67,7 +67,7 @@ The ServiceNow® ServiceNow Otto for Setup application centralizes instance mana
 
 ## August 2026
 
-The ServiceNow® ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 
 ### What's new
 
@@ -88,7 +88,7 @@ The ServiceNow® ServiceNow Otto for Setup application centralizes instance mana
 
 ## Australia
 
-The ServiceNow® ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 
 ### What's new
 

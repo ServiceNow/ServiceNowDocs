@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-10-28"
-reading_time_minutes: 4
-breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+last_updated: "2026-11-23"
+reading_time_minutes: 2
+breadcrumb: [ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure conditions for merging purchase requisitions
@@ -18,7 +19,7 @@ Configure the conditions under which the purchase requisitions \(PR\) should be 
 
 ## Before you begin
 
-Role required: sn\_shop.shopping\_hub\_admin or sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## About this task
 
@@ -124,38 +125,5 @@ Allows you to define conditions to manually merge PRs, based on any of the field
 </table>5.  Select **Update**.
 
 
-**Parent Topic:**[Configuring Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/configuring-spo.md)
-
-**Related topics**  
-
-
-[Sourcing and Procurement Operations product tile]()
-
-[Sourcing and Procurement Operations Product Hub]()
-
-[Install Sourcing and Procurement Operations]()
-
-[Sourcing and Procurement Operations Configuration Console]()
-
-[Configure Sourcing and Procurement Operations]()
-
-[Setting up primary data for ShoppingHub]()
-
-[Configure punchout for third-party site purchases]()
-
-[Configuring work prioritization]()
-
-[Add a button in Shopping Hub]()
-
-[Add a footer link in Shopping Hub]()
-
-[Customize your top suppliers on Shopping Hub]()
-
-[Service portal configuration for ShoppingHub]()
-
-[Install ShoppingHub Mobile]()
-
-[Advanced Work Assignment for Source-to-Pay Operations]()
-
-[Install Universal Request for Sourcing and Procurement Operations]()
+**Parent Topic:**[ShoppingHub configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-configurations.md)
 

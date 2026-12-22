@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-08-20"
 reading_time_minutes: 1
 keywords: [duplicate dashboard, copy dashboard, CWM]
-breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Duplicate a dashboard in Collaborative Work Management

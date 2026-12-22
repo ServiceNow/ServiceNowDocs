@@ -70,7 +70,7 @@ Badge
 
 Badge to use with the HR service. Badges display on the portal to indicate to the employee which department is fulfilling that activity. See  for more information.
 
-</td></tr><tr><td>
+</td></tr><tr><td rowspan="8">
 
 Fulfillment type
 
@@ -151,6 +151,14 @@ Flow
 A flow fulfills the HR service. Select a flow in the **Flow** field to automate fulfillment of this HR service. **Note:** This assignment alone will not trigger the flow. The flow requires a trigger condition that references the HR service. For example, set the condition to `HR Service.flow = <current flow> AND State = Ready`.
 
 A flow is an automated process that executes a sequence of reusable actions in order. For more information, see .
+
+</td></tr><tr><td>
+
+Journey
+
+</td><td>
+
+A journey fulfills the HR service. In the **Lifecycle Event Type** field, select the lifecycle event associated with the journey.
 
 </td></tr><tr><td>
 

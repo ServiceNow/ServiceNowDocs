@@ -66,7 +66,7 @@ Form banner
 
 </td><td>
 
-This is read-only section, which contains the key fields such as Category, Priority, Risk score, State, and the incident assignment details.**Note:** The regular platform tags can be applied here as well.
+This is a read-only section, which contains the key fields such as Category, Priority, Risk score, State, and the incident assignment details.**Note:** The regular platform tags can be applied here as well.
 
 </td></tr><tr><td>
 
@@ -126,7 +126,7 @@ Playbook
 
 </td><td>
 
-Playbook is triggered through Process Automation Designer \(PAD\). If a process is created, and if the a trigger condition is set to trigger the playbook for a security incident. Then a playbook appears.
+Playbook is triggered through Process Automation Designer \(PAD\). If a process is created, and if the trigger condition is set to trigger the playbook for a security incident. Then a playbook appears.
 
 </td></tr><tr><td>
 
@@ -192,7 +192,7 @@ Provides easy access to the quick actions and is available across all the tabs f
 2.  Playbook
 3.  Analyst Assist
 4.  Runbook
-5.  Templates
+5.  Templates: Find, create, and apply templates to the security incident. The My Templates tab lists templates that you create. You see a template that someone else created only if it is global, shared with your group, or assigned to a role that you have.
 6.  Attachments
 
 </td></tr><tr><td>
@@ -211,7 +211,7 @@ The various security incident form UI actions are displayed on the top right of 
 -   Compose Email
 -   Add Playbook
 -   Open Associated Workflow\(s\)
--   Crete incident
+-   Create incident
 -   Create Problem
 -   Create Change Request
 -   Create Outage
@@ -247,7 +247,7 @@ The following section includes information about the Threat Intelligence Securit
 -   **[Reports in Security Incident Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/report-templates-sir.md)**  
 All the reports associated with a security incident are available within the Reports section for analysis and sharing.
 -   **[Collaborate using conference call or chat in Security Incident Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/collab-sir-call-chat.md)**  
-You can collaborate with analysts and affected users to resolve or discuss about an incident in Security Incident Response application.
+You can collaborate with analysts and affected users to resolve or discuss an incident in Security Incident Response application.
 -   **[Viewing incident details with a relationship graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/sir-relationship-graph.md)**  
 Relationship graphs in the Security Incident Response workspace visually display the connections between a security incident and its related items to help you analyze the full context of a security incident.
 -   **[MITRE attack and defend technique graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/mitre-attack-defend-graph-sir.md)**  

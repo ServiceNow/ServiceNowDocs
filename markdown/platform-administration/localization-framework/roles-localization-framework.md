@@ -1,6 +1,6 @@
 ---
 title: Localization Framework Roles
-description: Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Localization Workspace.Manage the following aspects of the Localization Framework application. This role is also used in Localization Workspace.Request translations for all the configured artifacts into one or more languages. This role is used in Localization Framework and Localization Workspace.Provide translations for the requested artifact items and approve and publish the translations. This role is used in Localization Framework and Localization Workspace.Localization editors can translate content without the need for a localization task. This role is used in Localization Framework and Localization Workspace.Owns the localization projects and adds the localization requested items to the projects. Only a Localization manager has the authority to start the project. This role is used by Localization Framework and Localization Workspace.
+description: Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Language Governance Center.Manage the following aspects of the Localization Framework application. This role is also used in Language Governance Center.Request translations for all the configured artifacts into one or more languages. This role is used in Localization Framework and Language Governance Center.Provide translations for the requested artifact items and approve and publish the translations. This role is used in Localization Framework and Language Governance Center.Localization editors can translate content without the need for a localization task. This role is used in Localization Framework and Language Governance Center.Owns the localization projects and adds the localization requested items to the projects. Only a Localization manager has the authority to start the project. This role is used by Localization Framework and Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/localization-framework/roles-localization-framework.html
 release: australia
@@ -8,21 +8,21 @@ product: Localization Framework
 classification: localization-framework
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Explore Localization Framework, Localization Framework, Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
 # Localization Framework Roles
 
-Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Localization Workspace.
+Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Language Governance Center.
 
-For more information about Localization Workspace, see [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md). To learn more about managing subscriptions, see [Managing per-user subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/managing-user-subscriptions-v2.md) and contact your account representative.
+For more information about Language Governance Center, see [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md). To learn more about managing subscriptions, see [Managing per-user subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/managing-user-subscriptions-v2.md) and contact your account representative.
 
 **Parent Topic:**[Explore Localization Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-framework/exploring-localization-framework.md)
 
 ## Localization administrator \[localization\_admin\]
 
-Manage the following aspects of the Localization Framework application. This role is also used in Localization Workspace.
+Manage the following aspects of the Localization Framework application. This role is also used in Language Governance Center.
 
 -   Configures the supported artifacts and custom artifacts for Localization Framework.
 -   Configures localization settings for the activated languages.
@@ -54,11 +54,11 @@ None.
 
 **Note:** Avoid granting an admin role when more specialized roles are available.
 
-When working in Localization Workspace, the role sn\_cd.content\_admin is required to see Content Publishing artifacts.
+When working in Language Governance Center, the role sn\_cd.content\_admin is required to see Content Publishing artifacts.
 
 ## Localization requester \[localization\_requestor\]
 
-Request translations for all the configured artifacts into one or more languages. This role is used in Localization Framework and Localization Workspace.
+Request translations for all the configured artifacts into one or more languages. This role is used in Localization Framework and Language Governance Center.
 
 ### Contains Roles
 
@@ -76,11 +76,11 @@ None.
 
 **Note:** Localization requester can fulfill translations by inheriting the localization\_fulfiller role.
 
-When working in Localization Workspace, the role sn\_cd.content\_admin is required to see Content Publishing artifacts.
+When working in Language Governance Center, the role sn\_cd.content\_admin is required to see Content Publishing artifacts.
 
 ## Localization fulfiller \[localization\_fulfiller\]
 
-Provide translations for the requested artifact items and approve and publish the translations. This role is used in Localization Framework and Localization Workspace.
+Provide translations for the requested artifact items and approve and publish the translations. This role is used in Localization Framework and Language Governance Center.
 
 ### Contains Roles
 
@@ -108,7 +108,7 @@ Fulfillers can translate a localization task in the following ways:
 
 ## Localization editor \[localization\_editor\]
 
-Localization editors can translate content without the need for a localization task. This role is used in Localization Framework and Localization Workspace.
+Localization editors can translate content without the need for a localization task. This role is used in Localization Framework and Language Governance Center.
 
 ### Contains Roles
 
@@ -128,7 +128,7 @@ A localization editor can translate the content using machine translation, and a
 
 ## Localization manager \[localization\_manager\]
 
-Owns the localization projects and adds the localization requested items to the projects. Only a Localization manager has the authority to start the project. This role is used by Localization Framework and Localization Workspace.
+Owns the localization projects and adds the localization requested items to the projects. Only a Localization manager has the authority to start the project. This role is used by Localization Framework and Language Governance Center.
 
 ### Contains Roles
 

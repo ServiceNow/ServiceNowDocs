@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-05-13"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [savings opportunity, data model, opportunity fields, field reference]
 breadcrumb: [Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Savings opportunity fields

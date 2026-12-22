@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-08-14"
 reading_time_minutes: 4
 breadcrumb: [Responsibility-based access to Sales CRM entities, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a responsibility access configuration in Sales CRM
@@ -90,7 +92,7 @@ For example, you can configure the Account Executive responsibility so that user
     -   Territory Membership Responsibility \[sn\_tp\_crm\_extn\_territory\_membership\_responsibility\]
 9.  On the Using relationship association tab, define the association between the accessible and relationship tables.
 
-    For more information, see [Creating a responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/creating-responsibility-access-configuration.md).
+    For more information, see .
 
 10. Select **Submit**.
 

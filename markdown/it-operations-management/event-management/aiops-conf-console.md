@@ -1,5 +1,5 @@
 ---
-title: Configure Event Management using ServiceNow Otto for Setup
+title: Configure Event Management using ITOM Configuration Console
 description: The ITOM Configuration console gives administrators a single place to complete all Event Management setup steps — from installing plugins to configuring alert automations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/event-management/aiops-conf-console.html
@@ -13,7 +13,7 @@ keywords: [AI specialist, AIOps, NOC, Setup Hub, Otto]
 breadcrumb: [Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
-# Configure Event Management using ServiceNow Otto for Setup
+# Configure Event Management using ITOM Configuration Console
 
 The ITOM Configuration console gives administrators a single place to complete all Event Management setup steps — from installing plugins to configuring alert automations.
 
@@ -28,6 +28,7 @@ The Event Management module guides you through these stages:
 3.  Review and enrich alerts. Review incoming alerts and enrich them with additional context so your operations team can act on them.
 4.  Automate incident creation. Create incidents automatically from alerts.
 5.  Reduce alert noise. Group related alerts, ignore alerts that need no action, or delay alerts to give them time to clear.
-6.  Train your operations team. Use structured training on key tools such as Service Operations Workspace, Express List, and Service Dashboard.
-7.  Report on outcomes. Use built-in dashboards to measure progress, and then promote your configuration to production.
+6.  Enable and onboard the AI specialist. A system admin enables the AI agents and skills that the AIOps AI specialist uses. Then you add the specialist to your team.
+7.  Train your operations team. Use structured training on key tools such as Service Operations Workspace, Express List, and Service Dashboard.
+8.  Report on outcomes. Use built-in dashboards to measure progress, and then promote your configuration to production.
 

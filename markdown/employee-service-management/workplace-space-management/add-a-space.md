@@ -356,9 +356,7 @@ Specify if a space type is usable or not by using the Space type configuration f
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

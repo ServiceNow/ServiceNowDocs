@@ -79,8 +79,6 @@ After the AI agent resumes:
 -   If additional corrections are needed, you can pause execution again by selecting **Take control**.
 -   When execution completes, review the final results to verify that all steps were performed correctly.
 
-**Parent Topic:**[Execute adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use_ai_desktop_actions_adaptive.md)
-
 **Related topics**  
 
 

@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-11-20"
+reading_time_minutes: 2
 breadcrumb: [Data source table information, Procurement File Transfer Framework, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Payloads samples and errors
@@ -18,18 +19,68 @@ Use the following sample payloads to enable procurement data import and export.
 
 ## Payloads
 
+**Important:** Invoice payloads for the Spend Invoice API are not supported. To create invoices from external systems, use the [AP Invoice API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/ap-invoice-api.md).
+
 See the following sample payload for importing and exporting procurement records.
 
-|Name|Sample payload|
-|----|--------------|
-|Invoice Import|See [Spendint API - POST /sn\_spend\_intg/spendint/invoice](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
-|Catalog Import|See [Spendint API - POST /sn\_spend\_intg/spendint/catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
-|Availability Import|See [Spendint API - POST /sn\_spend\_intg/spendint/availability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
-|Shipment Import|See [Spendint API - POST /sn\_spend\_intg/spendint/shipment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
-|Order Acknowledgment|See [Spendint API - POST /sn\_spend\_intg/spendint/orderack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
-|Price Import|See [Spendint API - POST /sn\_spend\_intg/spendint/price](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)|
+<table id="table_ech_r3p_xnb"><thead><tr><th>
 
-## Errors
+Name
+
+</th><th>
+
+Sample payload
+
+</th></tr></thead><tbody><tr><td>
+
+Invoice Import
+
+</td><td>
+
+The Spend Invoice API \(`POST /**sn\_spend\_intg**/spendint/invoice`\) is not supported. To create invoices from external systems, use the [AP Invoice API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/ap-invoice-api.md).
+
+</td></tr><tr><td>
+
+Catalog Import
+
+</td><td>
+
+See [Spendint API - POST /sn\_spend\_intg/spendint/catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)
+
+</td></tr><tr><td>
+
+Availability Import
+
+</td><td>
+
+See [Spendint API - POST /sn\_spend\_intg/spendint/availability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)
+
+</td></tr><tr><td>
+
+Shipment Import
+
+</td><td>
+
+See [Spendint API - POST /sn\_spend\_intg/spendint/shipment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)
+
+</td></tr><tr><td>
+
+Order Acknowledgment
+
+</td><td>
+
+See [Spendint API - POST /sn\_spend\_intg/spendint/orderack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)
+
+</td></tr><tr><td>
+
+Price Import
+
+</td><td>
+
+See [Spendint API - POST /sn\_spend\_intg/spendint/price](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md)
+
+</td></tr></tbody>
+</table>## Errors
 
 This section describes the following procurement errors:
 

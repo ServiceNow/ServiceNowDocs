@@ -1,5 +1,5 @@
 ---
-title: Define criticality for application services
+title: Define service instance criticality
 description: For each service instance, select a criticality level that reflects how important it is to your organization operations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/define-criticality-for-business-services.html
@@ -9,16 +9,16 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Application service completion, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance completion, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Define criticality for application services
+# Define service instance criticality
 
 For each service instance, select a criticality level that reflects how important it is to your organization operations.
 
 ## Before you begin
 
-Determine how important the application service is to your organization.
+Determine how important the service instance is to your organization.
 
 Role required: service\_mapping\_admin
 
@@ -40,7 +40,7 @@ You can also use a criticality value to define recovery strategies.
 
     2.  Click **View Your Services** on the **Completed** tile.
 
-    3.  Select the relevant application service.
+    3.  Select the relevant service instance.
 
     4.  Click **Additional Info**.
 
@@ -58,11 +58,11 @@ You can also use a criticality value to define recovery strategies.
 
         The list of services displays services in Operational status.
 
-    4.  Select the relevant application service.
+    4.  Select the relevant service instance.
 
     5.  Click the **Open Preview** icon.
 
-        \[Omitted image "workspace-all-services-open-preview.png"\] Alt text: Open Preview icon next to the selected application service.
+        \[Omitted image "workspace-all-services-open-preview.png"\] Alt text: Open Preview icon next to the selected service instance.
 
         The Details pane opens on the right.
 
@@ -71,14 +71,14 @@ You can also use a criticality value to define recovery strategies.
     7.  Click **Update**.
 
 
-**Parent Topic:**[Application service completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/advanced-business-service-definitions.md)
+**Parent Topic:**[Service instance completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/advanced-business-service-definitions.md)
 
 **Related topics**  
 
 
-[Group application services]()
+[Group service instances]()
 
-[Control user access to application services]()
+[Control access to service instances]()
 
 [Schedule a top-down discovery by Service Mapping]()
 

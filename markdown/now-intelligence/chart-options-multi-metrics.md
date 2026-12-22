@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-11-06"
 reading_time_minutes: 3
+keywords: [multiple metrics, time series, chart options]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

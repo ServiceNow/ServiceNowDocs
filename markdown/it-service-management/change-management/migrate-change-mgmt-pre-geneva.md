@@ -30,7 +30,9 @@ Before the Geneva release, Change Management installed the Conflict Detection, B
 
 1.  Activate the Change Management core, State Model, Standard change catalog, and Mass updates CI plugins.
 
-    -   If you are upgrading from a release prior to Geneva, you can choose to activate Change Management core, State Model, Standard change catalog, and Mass updates CI plugins. The State Model, and Standard change catalog plugins are dependent on the Change Management core plugin. Hence, activating either the [State model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/t_ActivateStateModel.md) or the [Standard change catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/t_ActivateStandardChangeCatalog.md) plugins results in the activation of the Change Management core plugin.
+    -   If you are upgrading from a release prior to Geneva, activate the State Model, Standard change catalog, and Mass updates CI plugins. Don't activate the Change Management core plugin on its own. Activating the [State model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/t_ActivateStateModel.md) or the [Standard change catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/t_ActivateStandardChangeCatalog.md) plugin activates the Change Management core plugin automatically.
+
+        for example:
 
         Also consider the following consequences of activating Change Management core and the subsequent changes you might need to make to best suit your organization's requirements:
 

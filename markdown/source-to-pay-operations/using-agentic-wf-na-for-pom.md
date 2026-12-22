@@ -32,6 +32,8 @@ There might be AI agents installed on your instance that are not used in agentic
 
 -   **[Automated purchase order exception creation from emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/convert-emails-to-exceptions.md)**  
 Emails sent by a registered supplier contact are automatically converted to purchase order exceptions or universal requests by using the Email Intent to Action Agentic workflow.
+-   **[Automated purchase order confirmation creation from emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/automated-po-confirmation-creation-emails.md)**  
+Emails sent by a registered supplier contact are automatically converted to purchase order confirmations by using the Email Intent to Action Agentic workflow.
 -   **[Identify and execute mitigation strategies for PO exceptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/mitigation-strategies-for-po-exceptions.md)**  
 Use the Define PO exception mitigation strategy workflow to resolve purchase order exceptions and avoid the risk of critical part shortages. This agentic workflow helps buyers identify and execute the best mitigation strategies by analyzing delivery gaps and proposing order changes with alternative suppliers.
 

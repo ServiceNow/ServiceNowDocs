@@ -80,15 +80,15 @@ Use a publisher summary to review the compliance status of all products from one
 
 5.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d303699e274">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d308279e274">
 
 Action
 
-</th><th align="left" id="d303699e277">
+</th><th align="left" id="d308279e277">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d303699e283">
+</th></tr></thead><tbody><tr><td id="d308279e283">
 
 **Copy to clipboard icon**
 
@@ -96,7 +96,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d303699e292">
+</td></tr><tr><td id="d308279e292">
 
 **Refresh icon**
 
@@ -104,7 +104,7 @@ Copies the summary to a clipboard.
 
 Regenerates the publisher summary.
 
-</td></tr><tr><td id="d303699e301">
+</td></tr><tr><td id="d308279e301">
 
 **Feedback**
 

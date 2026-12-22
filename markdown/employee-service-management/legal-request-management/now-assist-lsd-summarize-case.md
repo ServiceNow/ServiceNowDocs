@@ -7,10 +7,12 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, ServiceNow Otto, generative AI]
 breadcrumb: [Use, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)
@@ -47,15 +49,15 @@ The summarization skills are available in Legal Counsel Center and in Core UI.
 
 3.  When you finish summarizing a record, you can add it to the work notes, expand or collapse it, provide feedback, copy it, or view information about it.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d533819e161">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d542462e165">
 
 Option
 
-</th><th align="left" id="d533819e164">
+</th><th align="left" id="d542462e168">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d533819e170">
+</th></tr></thead><tbody><tr><td id="d542462e174">
 
 **Save the summary information by adding it to the work notes**
 
@@ -66,7 +68,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d533819e197">
+</td></tr><tr><td id="d542462e201">
 
 **Expand or collapse the summary**
 
@@ -74,7 +76,7 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: Expand card icon.\) or the collapse card icon \(\[Omitted image "icon-collapse.png"\] Alt text: Collapse card icon.\) to see more details or fewer summary details.
 
-</td></tr><tr><td id="d533819e218">
+</td></tr><tr><td id="d542462e222">
 
 **Provide feedback for the summary**
 
@@ -82,7 +84,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: Expa
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d533819e241">
+</td></tr><tr><td id="d542462e245">
 
 **Copy the summary**
 
@@ -90,7 +92,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 Select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: Copy to clipboard icon.\) to use the summary information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d533819e257">
+</td></tr><tr><td id="d542462e261">
 
 **Refresh the summary**
 
@@ -98,7 +100,7 @@ Select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text: 
 
 Select the Refresh icon \(\[Omitted image "refresh-list-icon.png"\] Alt text: Refresh icon.\) to summarize the request again.
 
-</td></tr><tr><td id="d533819e272">
+</td></tr><tr><td id="d542462e276">
 
 **View the information about the summary**
 
@@ -106,7 +108,7 @@ Select the Refresh icon \(\[Omitted image "refresh-list-icon.png"\] Alt text: Re
 
 If you want to check some details about the summary, select the more info icon \(\[Omitted image "icon-more-info.png"\] Alt text: More info icon.\).
 
-</td></tr><tr><td id="d533819e287">
+</td></tr><tr><td id="d542462e291">
 
 **Elaborate**
 

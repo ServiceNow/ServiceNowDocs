@@ -38,7 +38,6 @@ This store application has the following dependencies:
 Activate the applications in the following order:
 
 -   Hardware Asset Management \(com.sn\_hamp\)
--   ServiceNow Otto for Platform \(com.sn\_genai\_platform\)
 -   AI Agents for IT Asset Management \(com.sn\_itam\_aia\)
 -   ServiceNow Otto for Hardware Asset Management \(HAM\) \(sn\_now\_assist\_ham\)
 

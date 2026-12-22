@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2025-09-19"
 reading_time_minutes: 6
-breadcrumb: [AI agents best practices, Explore, AI Agent Studio \(legacy\), Enable AI experiences]
+breadcrumb: [AI agents guidelines, Explore, AI Agent Studio, Enable AI experiences]
 ---
 
 # General guidelines for writing prompts for agentic AI

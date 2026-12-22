@@ -8,7 +8,7 @@ product: Industrial Workspace
 classification: industrial-workspace
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Set up the Hardware Vulnerability Assessment of Operational Technology devices using guided setup, Configure, Industrial Workspace, Operational Technology]
 ---
 
@@ -17,6 +17,15 @@ breadcrumb: [Set up the Hardware Vulnerability Assessment of Operational Technol
 Execute scheduled jobs to perform hardware vulnerability assessment.
 
 ## Before you begin
+
+**Important:** HVA assesses only the OT devices that have Firmware Installation \[cmdb\_firmware\_install\] records in the CMDB. The following Service Graph Connectors create these records when they import OT devices:
+
+-   Service Graph Connector for Microsoft Excel
+-   Service Graph Connector Integration for Claroty CTD
+
+If you add OT devices through a different integration, an import set, or manual entry, and that method doesn't create Firmware Installation records, HVA doesn't assess those devices.
+
+No assessment records are created for them, and they don't appear on any HVA tab.
 
 Role required: sn\_otvr.vul\_event\_manager and admin
 
@@ -28,9 +37,9 @@ You must perform the following scheduled jobs to detect firmware vulnerabilities
 
 1.  Navigate to **All** &gt; **Industrial Workspace Admin** &gt; **Guided Setup** &gt; **Operational Technology Vulnerability Response** &gt; **Hardware Vulnerability Assessment** &gt; **Scheduled Vulnerability Assessment Jobs** &gt; **Configure** &gt; **Scheduled Jobs**.
 
-    **Important:**
+    **Important:** If you're setting up HVA for the first time:
 
-    -   You must run **Hardware Assessment - Full** before you schedule the **Hardware Assessment - Delta** job. You can run the **Hardware Assessment - Full** on demand.
+    -   You must run **Hardware Assessment - Full** before you schedule to run the **Hardware Assessment - Delta** job. You can run the **Hardware Assessment - Full** on demand and isn't required to be scheduled.
     -   You can schedule **Hardware Assessment - Delta** job to run daily, weekly, or according to your required frequency.
 2.  Select **Hardware Assessment - Full** &gt; **Execute Now**.
 

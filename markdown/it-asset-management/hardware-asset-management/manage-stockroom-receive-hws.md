@@ -30,7 +30,7 @@ For more details, see [Receiving hardware and consumable assets at stockrooms](h
 -   **[Receive a hardware asset at a stockroom in the Hardware Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/receive-assets-stockroom-hws.md)**  
 Receive a single hardware asset that has arrived at your stockroom, whether it's part of a workflow or not, in the Hardware Asset Workspace.
 -   **[Receive assets from inbound shipments at your stockroom in the Hardware Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/receive-shipment-assets-ham.md)**  
-Receive hardware and consumable assets from one or more shipments that are in transit to your stockroom in the Hardware Asset Workspace. You can receive assets from shipments originating from any workflow.
+Receive hardware and consumable assets from one or more shipments that are in transit to your stockroom in the Hardware Asset Workspace.
 -   **[Import and receive assets in bulk at your stockroom in the Hardware Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/import-assets-for-receive-ham.md)**  
 Receive multiple hardware and consumable assets at your stockroom by importing the asset records using an Excel template in the Hardware Asset Workspace.
 

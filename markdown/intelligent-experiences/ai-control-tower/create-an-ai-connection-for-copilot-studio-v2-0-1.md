@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for Copilot Studio \(v2.0.1\)
-description: Create an AI connection for Copilot Studio in Control Tower using the  AI Service Graph Connector for Microsoft \(version 2.0.1\).
+description: Create an AI connection for Copilot Studio in Super Intelligence Control Tower using the  AI Service Graph Connector for Microsoft \(version 2.0.1\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-an-ai-connection-for-copilot-studio-v2-0-1.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-07-03"
 reading_time_minutes: 2
-breadcrumb: [Microsoft, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Microsoft, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for Copilot Studio \(v2.0.1\)
 
-Create an AI connection for Copilot Studio in Control Tower using the  AI Service Graph Connector for Microsoft \(version 2.0.1\).
+Create an AI connection for Copilot Studio in Super Intelligence Control Tower using the  AI Service Graph Connector for Microsoft \(version 2.0.1\).
 
 ## Copilot Studio prerequisites
 
@@ -49,7 +49,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **AI connector for Microsoft** from the available connectors and then select **Create connection**.
 

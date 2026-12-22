@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-24"
 reading_time_minutes: 6
 keywords: [erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect, erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect, workday, raas, erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect, erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect, erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Zero Copy Connector for ERP release notes
@@ -82,7 +82,7 @@ The ServiceNow® Zero Copy Connector for ERP application enables you to connect 
 
 Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
 
-## Australia 10.0.9 \(August 2026\)
+## Australia 10.2.0 \(August 2026\)
 
 The ServiceNow® Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Australia release.
 

@@ -9,6 +9,7 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [associate RIDAC, link RIDAC records, associate risk with issue, RIDAC dependencies]
 breadcrumb: [Manage RIDAC, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 

@@ -11,6 +11,7 @@ last_updated: "2026-07-13"
 reading_time_minutes: 2
 keywords: [Virtual Agent, Guest, Authenticated, Chat history, Elevate, User]
 breadcrumb: [Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Login to transfer guest chat history to an authenticated Virtual Agent session

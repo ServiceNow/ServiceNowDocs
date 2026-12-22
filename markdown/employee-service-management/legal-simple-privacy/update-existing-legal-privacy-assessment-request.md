@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-05-19"
 reading_time_minutes: 1
 breadcrumb: [Requests, Legal Simple Privacy, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update a privacy assessment request
@@ -46,15 +48,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 10. Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d234245e154">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d240692e158">
 
 Option
 
-</th><th align="left" id="d234245e157">
+</th><th align="left" id="d240692e161">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d234245e163">
+</th></tr></thead><tbody><tr><td id="d240692e167">
 
 **If the Attachments tab is visible**
 
@@ -65,7 +67,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d234245e202">
+</td></tr><tr><td id="d240692e206">
 
 **If the Documents tab is visible**
 

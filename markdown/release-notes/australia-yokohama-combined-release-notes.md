@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Yokohama to Australia
+title: Upgrade from Yokohama
 description: To help you upgrade from Yokohama to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/australia-yokohama-combined-release-notes.html
@@ -7,10 +7,10 @@ release: australia
 topic_type: reference
 last_updated: "2020-06-26"
 reading_time_minutes: 9
-breadcrumb: [Release notes for upgrading from Yokohama, Learn about the Australia release, Australia release notes]
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Yokohama to Australia
+# Upgrade from Yokohama
 
 To help you upgrade from Yokohama to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -196,11 +196,11 @@ AI Analytics
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -257,14 +257,6 @@ API
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -369,6 +361,14 @@ Build Agent
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-buildagent-release-notes.html)
+
+</td></tr><tr><td>
+
+Build Agent and Autonomous Engineer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-buildagentandautonomousengineer-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -628,6 +628,14 @@ Contract Management Pro for Legal Service Delivery
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -649,14 +657,6 @@ Core Business Suite
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-corebusinesssuite-release-notes.html)
-
-</td></tr><tr><td>
-
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-cpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -788,6 +788,14 @@ Decision Builder in Workflow Studio
 
 </td></tr><tr><td>
 
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-decisiontables-release-notes.html)
+
+</td></tr><tr><td>
+
 Developer Sandboxes
 
 </td><td>
@@ -825,6 +833,14 @@ Digital Portfolio Management \(DPM\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-digitalportfoliomanagementdpm-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -913,6 +929,14 @@ Employee Slate
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-employeeslate-release-notes.html)
+
+</td></tr><tr><td>
+
+Employee Slate for ITSM
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-employeeslateforitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1220,6 +1244,22 @@ Incident Management
 
 </td></tr><tr><td>
 
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-industrialcenterlines-release-notes.html)
+
+</td></tr><tr><td>
+
 Industrial Connected Workforce Core
 
 </td><td>
@@ -1337,14 +1377,6 @@ ITOM Visibility
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-itomvisibility-release-notes.html)
-
-</td></tr><tr><td>
-
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-itsmemployeeslateformoveworks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1500,6 +1532,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Lifecycle Events
 
 </td><td>
@@ -1529,6 +1569,22 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1740,6 +1796,14 @@ Now Mobile
 
 </td></tr><tr><td>
 
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-oncallonboarding-release-notes.html)
+
+</td></tr><tr><td>
+
 On-Call Scheduling
 
 </td><td>
@@ -1852,6 +1916,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -1945,6 +2017,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2316,11 +2396,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2361,6 +2457,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2836,6 +2940,14 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
@@ -2849,6 +2961,14 @@ Synthetic monitoring
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-syntheticmonitoring-release-notes.html)
+
+</td></tr><tr><td>
+
+System Localization
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-systemlocalization-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -3107,4 +3227,5 @@ Zero Copy Connectors
 [Link](https://www.servicenow.com/docs/r/australia/delta-yokohama-australia/australia-yokohama-zerocopyconnectors-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/combined-rn-landing-page.md)
+

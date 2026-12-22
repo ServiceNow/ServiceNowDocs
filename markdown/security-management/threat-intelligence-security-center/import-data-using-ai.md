@@ -19,7 +19,7 @@ Upload an unstructured document and let AI extract the threat observables and ob
 
 ## Before you begin
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 AI extraction is available only when the following prerequisites are met:
 
@@ -127,7 +127,7 @@ Select the taxonomy for the imported data. For more information, see [Creating T
 
     \[Omitted image "tisc-import-assistant-review.png"\] Alt text: TISC AI Import Assistant Review Screen
 
-    The extracted entities are displayed on the review screen.
+    The extracted entities are displayed on the review screen. If no threat entities are found in the document, the message `No threat entities were found in the provided content.` is displayed.
 
 8.  Review the extracted entities before submission.
 
@@ -152,9 +152,9 @@ Select the taxonomy for the imported data. For more information, see [Creating T
     -   Depending on the approval rules configured for your instance, the import record can be routed to an approver before processing.
 12. Select **View Status** to view the status of the record, or select **Done**.
 
-    The record displays the processed status once the submission is successful.
+    The record displays the processed status when the submission is successful.
 
-13. Select **Go Back** to return to the previous page, or select **Cancel** to abort the import.
+13. Select **Go back** to return to the previous page, or select **Cancel** to abort the import.
 
 
 -   **[AI extraction supported entities and fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/threat-intelligence-security-center/tisc-ai-extraction-fields.md)**  

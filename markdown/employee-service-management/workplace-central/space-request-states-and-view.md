@@ -135,5 +135,9 @@ A space request has the following states:
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

@@ -1,6 +1,6 @@
 ---
 title: Upload glossaries to Language Asset Management
-description: Upload glossaries to the Language Asset Management area of Localization Workspace. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
+description: Upload glossaries to the Language Asset Management area of Language Governance Center. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/localization-workspace/lw-lam-upload-glossaries.html
 release: australia
@@ -9,12 +9,12 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-05-28"
 reading_time_minutes: 5
-breadcrumb: [Language Asset Management, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
+breadcrumb: [Language Asset Management, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
 # Upload glossaries to Language Asset Management
 
-Upload glossaries to the Language Asset Management area of Localization Workspace. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
+Upload glossaries to the Language Asset Management area of Language Governance Center. Create a glossary by entering source terms and translations in the provided spreadsheet template, then uploading the completed spreadsheet to Language Asset Management.
 
 ## Before you begin
 
@@ -24,7 +24,7 @@ Upload glossaries to the Language Asset Management area of Localization Workspac
 
 ## About this task
 
-From version 3.0.0, the Language Asset Management area of Localization Workspace enables you to upload glossaries for editing and storage.
+From version 3.0.0, the Language Asset Management area of Language Governance Center enables you to upload glossaries for editing and storage.
 
 -   Glossaries consist of source terms and their translations. Each source term can have translations into one or more languages.
 -   After you initially create a glossary by uploading a spreadsheet, you can make updates or add new terms in the product UI. See [Edit a glossary in Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-lam-edit-glossary.md).
@@ -37,7 +37,7 @@ The following procedure involves downloading an Excel Workbook \(.xlsx\) spreads
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Localization Workspace** &gt; **Language Asset Management**.
+1.  Navigate to **All** &gt; **Language Governance Center** &gt; **Language Asset Management**.
 
 2.  Select **Import Glossary**.
 
@@ -51,15 +51,15 @@ The following procedure involves downloading an Excel Workbook \(.xlsx\) spreads
 
 4.  Using one row for a source term and its translations, and using drop-down selections where applicable, fill in the spreadsheet according to the following guidance.
 
-<table id="choicetable_i4m_5rp_g3c"><thead><tr><th align="left" id="d325450e175">
+<table id="choicetable_i4m_5rp_g3c"><thead><tr><th align="left" id="d332060e175">
 
 Column
 
-</th><th align="left" id="d325450e178">
+</th><th align="left" id="d332060e178">
 
 Value
 
-</th></tr></thead><tbody><tr><td id="d325450e184">
+</th></tr></thead><tbody><tr><td id="d332060e184">
 
 **glossary\_name**
 
@@ -67,7 +67,7 @@ Value
 
 This is displayed as **Glossary Name** in the UI. Each row should have a value in the glossary\_name column.
 
-</td></tr><tr><td id="d325450e196">
+</td></tr><tr><td id="d332060e196">
 
 **glossary\_description**
 
@@ -75,7 +75,7 @@ This is displayed as **Glossary Name** in the UI. Each row should have a value i
 
 \(Optional\). Enter a description of the glossary. This value is displayed as **Glossary Description** in the UI.
 
-</td></tr><tr><td id="d325450e208">
+</td></tr><tr><td id="d332060e208">
 
 **product\_service**
 
@@ -83,17 +83,17 @@ This is displayed as **Glossary Name** in the UI. Each row should have a value i
 
 This is displayed as **Product/Service** in the UI, and is a way to filter or subdivide a glossary. Use this if a source term has different translations depending on the Product/Service. **Note:** The same source term can be listed multiple times in one glossary when associated to different product\_service values.
 
-</td></tr><tr><td id="d325450e222">
+</td></tr><tr><td id="d332060e222">
 
 **term**
 
 </td><td>
 
-Enter the source term \(the original word or phrase\). Terms can contain spaces, special characters, and punctuation marks. Source terms can be written in languages other than English. However, translation requests in Localization Workspace must be from English to non-English languages.
+Enter the source term \(the original word or phrase\). Terms can contain spaces, special characters, and punctuation marks. Source terms can be written in languages other than English. However, translation requests in Language Governance Center must be from English to non-English languages.
 
 You can enter the same source term multiple times, but each variation must be assigned to either a different Part of Speech or a different Product/Service category.
 
-</td></tr><tr><td id="d325450e239">
+</td></tr><tr><td id="d332060e239">
 
 **definition**
 
@@ -101,7 +101,7 @@ You can enter the same source term multiple times, but each variation must be as
 
 The definition for the source term.
 
-</td></tr><tr><td id="d325450e248">
+</td></tr><tr><td id="d332060e248">
 
 **part\_of\_speech**
 
@@ -109,7 +109,7 @@ The definition for the source term.
 
 This is a drop-down selection in the template. Choose from noun, verb, and so forth.**Note:** The same source term can be listed multiple times in one glossary when associated to different part\_of\_speech values.
 
-</td></tr><tr><td id="d325450e259">
+</td></tr><tr><td id="d332060e259">
 
 **do\_not\_translate**
 
@@ -117,7 +117,7 @@ This is a drop-down selection in the template. Choose from noun, verb, and so fo
 
 This is a boolean drop-down selection in the template. Choose TRUE when terms shouldn't be translated.
 
-</td></tr><tr><td id="d325450e268">
+</td></tr><tr><td id="d332060e268">
 
 **source\_language**
 
@@ -125,7 +125,7 @@ This is a boolean drop-down selection in the template. Choose TRUE when terms sh
 
 This is a drop-down selection in the template. Choose the language ID of the source term.
 
-</td></tr><tr><td id="d325450e277">
+</td></tr><tr><td id="d332060e277">
 
 **\(language ID codes\)**
 

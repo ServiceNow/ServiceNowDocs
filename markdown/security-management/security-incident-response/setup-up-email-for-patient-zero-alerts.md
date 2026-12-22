@@ -7,9 +7,12 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-27"
 reading_time_minutes: 1
+keywords: [Patient 0, Patient 0 alerts, email alerts, malicious files, unknown files, alert subscription, inbound email configuration, email receiving, SMTP, ServiceNow SMTP, Zscaler Internet Access, Publish Alerts, network security, threat detection]
+audience: administrator
 breadcrumb: [Security Incident Response integration with Zscaler, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+category: Security
 ---
 
 # Set up email alerts for Patient 0 events
@@ -22,7 +25,7 @@ Role required: sn\_si.admin, Zscaler Internet Access admin
 
 ## About this task
 
-Patient O is an alert class that includes an unknown file that has been permitted to download but is found to be malicious. The patient 0 event is classified as critical. You can set up the ServiceNow AI Platform to receive email alerts at regular intervals for Patient 0 events.
+Patient 0 is an alert class that includes an unknown file that has been permitted to download but is found to be malicious. The patient 0 event is classified as critical. You can set up the ServiceNow AI Platform to receive email alerts at regular intervals for Patient 0 events.
 
 ## Procedure
 
@@ -32,7 +35,7 @@ Patient O is an alert class that includes an unknown file that has been permitte
 
 3.  Select **Save**.
 
-4.  Navigate to **System Mailboxes** &gt; **Administration** &gt; **Email Accounts**.
+4.  Navigate to **All** &gt; **System Mailboxes** &gt; **Administration** &gt; **Email Accounts**.
 
 5.  Select the **ServiceNow SMTP** email account.
 

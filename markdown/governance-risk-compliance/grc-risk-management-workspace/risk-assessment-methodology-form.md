@@ -8,7 +8,7 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Configure a risk assessment methodology, Perform Advanced Risk Assessment, Use, Risk Management, Governance, Risk, and Compliance]
 ---
 
@@ -40,7 +40,7 @@ Domain area
 
 </td><td>
 
-Domain area of the RAM. This field is automatically set to **IRM**.
+Domain area of the RAM. This field is set to **IRM** by default. If you filter the RAM list by another domain area and then select **New**, the new RAM uses the domain area from the filter.
 
 </td></tr><tr><td>
 
@@ -61,7 +61,7 @@ Assess
 </td><td>
 
 Assessment context that you can select:-   **Risk**: Performs the assessment for an entity and the risk statement that is related to it.
--   **Object**: Performs an assessment on any ServiceNow record. For example, users can perform an Exception Risk Assessment or a Change Risk Assessment directly on those respective tables.
+-   **Object**: Performs an assessment on any ServiceNow record. For example, users can perform an Exception Risk Assessment or a Change Risk Assessment directly on those respective tables. Select Object to classify the risk of the assessed record \(such as a processing activity\) rather than a risk entry directly.
 
 </td></tr><tr><td>
 
@@ -377,5 +377,11 @@ Days to overdue
 Based on the due date of the risk assessment, this field is the number of days after which an assessment is considered overdue.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Configure a risk assessment methodology](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-risk-management-workspace/configure-ram.md)
+</table>## Retire or delete a risk assessment methodology
+
+To retire a published RAM, open it in the classic form and select **Retire** in the header. **Retire** is available only when the RAM is published and you have write access to it. The confirmation lists the factors, risk assessment schedulers, risk assessment scope, and risk assessment projects related to the RAM, along with any open assessments. Retiring a RAM can't be reversed, and the RAM's state changes to **Retired**. **Retire** isn't available in the Risk Workspace view.
+
+To delete a RAM, select **Delete** in the form header or in the Risk Workspace view.
+
+**Parent Topic:**[Configure a risk assessment methodology](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-risk-management-workspace/configure-ram.md)
 

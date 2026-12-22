@@ -20,6 +20,8 @@ Activate the Process Inefficiency Highlights skill to be able to use ServiceNow 
 
 Role required: admin
 
+**Important:** This generative AI skill is turned OFF by default.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.

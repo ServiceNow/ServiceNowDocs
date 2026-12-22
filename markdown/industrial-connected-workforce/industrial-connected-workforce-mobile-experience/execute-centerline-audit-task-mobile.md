@@ -11,6 +11,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 2
 keywords: [centerline audit, execute centerline task, setting group, parameter measurement]
 breadcrumb: [Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Execute a centerline audit task

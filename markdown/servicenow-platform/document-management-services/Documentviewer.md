@@ -7,7 +7,7 @@ release: australia
 product: Document Management Services
 classification: document-management-services
 topic_type: concept
-last_updated: "2025-07-31"
+last_updated: "2026-11-22"
 reading_time_minutes: 1
 breadcrumb: [Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
@@ -16,19 +16,19 @@ breadcrumb: [Document Services, Manage content capabilities, Extend ServiceNow A
 
 Document Viewer enables you to view documents directly in the ServiceNow AI Platform rather than having to download them.
 
-Document Viewer is available in the Classic UI, Service Portals and Workspace.
+Document Viewer is available in the Classic UI, Service Portals, and Workspace.
 
-Document Viewer supports viewing various file types in the platform including a UTF-8 character encoded PDF files up to 50 MB. To use Document Viewer, enable it at instance level.
+Document Viewer supports viewing various file types in the platform including a UTF-8 character encoded PDF files.50 MB is the default file size and is configurable through the **maximumFileSize** property and **com.snc.documentviewer.size\_limit\_mb**.. To use Document Viewer, enable it at instance level.
 
 **Note:** Document Viewer also supports FedRAMP instances.
 
-**Supported file types**
+Supported file types
 
 -   MS Word \(.doc\) and \(.docx\)
--   MS PowerPoint \(.ppt\) and \(pptx\)
+-   MS PowerPoint \(.ppt\) and \(.pptx\)
 -   MS Excel \(.xls\) and \(.xlsx\)
 -   PDF
--   txt
+-   TXT
 -   PNG
 -   JPEG
 
@@ -52,7 +52,7 @@ The **com.snc.documentviewer.default** system property determines which document
 
 To revert to the classic document viewer:
 
-1.  Navigating to **System Properties** and search for **com.snc.documentviewer.default**.
+1.  Navigate to System Properties and search for **com.snc.documentviewer.default**.
 2.  Set the value to `classic`.
 
 **Related topics**  

@@ -7,8 +7,8 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 4
+last_updated: "2026-12-22"
+reading_time_minutes: 5
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery Admin Workspace, Exploring Discovery, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -45,7 +45,7 @@ The following data counts display in the Quick overview section:
 
 -   **Active schedules**
 
-    Displays the number of active IP-based and Cloud Discovery schedules run to date.
+    Displays the total number of IP-based and Cloud Discovery schedules that are configured and enabled to run.
 
 -   **Schedules with anomalies**
 
@@ -68,11 +68,12 @@ Fine-tune Discovery and MID Server settings with automated suggestions derived f
 
 ## Quick Discovery
 
-Discover devices in your network outside of a scheduled discovery. Enter a single IP address, multiple comma-separated IP addresses, or an IP network as shown in this example:
+Discover devices in your network outside of a scheduled discovery. Starting with v1.24.0, you can separate multiple IP addresses with commas, spaces, or new lines, or paste a list of IP addresses copied from an export. Enter IP addresses in the formats shown in the following examples:
 
 -   IP network address - 10.0.1.0/24
 -   IP address range - 10.0.2.1-10.0.2.15
--   IP address list - 10.0.3.176,10.0.3.222,2001::100,2600:1bdc::fffe
+-   Comma-separated IP address list - 10.0.3.176,10.0.3.222,2001::100,2600:1bdc::fffe
+-   Space-separated IP address list - 10.0.3.176 10.0.3.222 2001::100
 
 Select a MID Server, a MID cluster, or enable Discovery to select the MID Server automatically.
 
@@ -91,5 +92,5 @@ Receive guidance on managing the Discovery process and resolving Discovery error
 **Important:**
 
 -   To view the resources in this section, confirm that you have installed ITOM Content Service version 1.2.8.
--   If you encounter an **Error 153: Video player configuration error** message when attempting to play a video on the **Videos** tab, update the system property **com.glide.security.referrerpolicy** to **origin-when-cross-origin**. For more information, see .
+-   If you encounter an **Error 153: Video player configuration error** message when attempting to play a video on the **Videos** tab, update the system property **com.glide.security.referrerpolicy** to **origin-when-cross-origin**. For more information, see [Enforce secure referrer policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/sc-enforce-secure-referrer-policy.md).
 

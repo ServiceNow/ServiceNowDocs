@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-11-01"
 reading_time_minutes: 1
 keywords: [deactivate, AI specialist, AIOps, NOC]
-breadcrumb: [AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
 # Deactivate the AIOps AI Specialist
@@ -34,5 +34,5 @@ Deactivate the AIOps specialist to pause all its operations. Your configuration 
     The AI Specialist is deactivated.
 
 
-**Parent Topic:**[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
+**Parent Topic:**[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
 

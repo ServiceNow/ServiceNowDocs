@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-26"
-reading_time_minutes: 2
+last_updated: "2026-09-10"
+reading_time_minutes: 3
 keywords: [Task completion, Status visibility, SPO MCP Server, MCP client]
-breadcrumb: [Use SPO MCP Server, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [SPO MCP Server, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Complete procurement tasks using SPO MCP Server
@@ -61,6 +62,8 @@ Manage procurement tasks directly in your MCP client without switching between m
     -   For receipt tasks, enter the received quantities for one or more line items. You can select a full receipt or specify partial quantities. For example, if you ordered 20 items and received 3 today, you can specify the partial receipt of 3 units.
     -   For approval tasks, review the request details and approve or request cancellation or additional information.
     -   For other tasks, follow the prompts for your specific task type.
+    After you enter your action, such as a quantity or an approval decision, the task status updates in your MCP client.
+
 5.  For tasks requiring Employee Center, select the generated link to navigate to Employee Center to complete the action.
 
     Your MCP client supports the completion of receipt, approval, and sourcing tasks. For tasks such as e-signature, document uploads \(DocuSign\), or off-catalog requests, your MCP client provides a direct link to Employee Center. Select the link to navigate to Employee Center and complete the required action there, then return to your MCP client to continue managing additional tasks.

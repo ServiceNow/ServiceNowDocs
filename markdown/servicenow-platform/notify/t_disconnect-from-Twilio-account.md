@@ -24,9 +24,9 @@ Role required: notify\_admin
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Administration** &gt; **Twilio Direct Configuration**.
 
-2.  On the Twilio Account Properties page, click **Disconnect**.
+2.  On the Twilio Account Properties page, select **Disconnect**.
 
-3.  In the Disconnecting Twilio account pop-up window, click **OK**.
+3.  In the Disconnecting Twilio account pop-up window, select **OK**.
 
     The account is disconnected from the instance. The system clears the **Account SID** and **Auth Token** fields and deactivates the list of associated phone numbers.
 

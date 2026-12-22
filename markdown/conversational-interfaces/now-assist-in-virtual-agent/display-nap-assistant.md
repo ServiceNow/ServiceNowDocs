@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-28"
 reading_time_minutes: 2
 breadcrumb: [Select a display experience, Create a chat assistant, View assistants, Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Display your assistant on Platform or ServiceNow Studio

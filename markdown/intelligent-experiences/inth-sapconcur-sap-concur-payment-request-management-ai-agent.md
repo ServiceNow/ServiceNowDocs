@@ -112,7 +112,5 @@ Get Purchase Order and Payment Request Details
 **Related topics**  
 
 
-[SAP Concur Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/sap-concur-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.sap-concur-spoke]
 

@@ -7,7 +7,7 @@ release: australia
 product: Event Management
 classification: event-management
 topic_type: concept
-last_updated: "2026-06-24"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [ITOM AIOps, IT Operations Management]
 ---
@@ -53,6 +53,7 @@ For a list of Event Management plugin dependencies, see [Plugins or applications
 
 ## Troubleshoot and get help
 
+-   [Event Management configuration preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/r_EMBestPractice.md)
 -   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
 -   [Ask or answer questions in the Event Management community](https://community.servicenow.com/community/operations-management)
 -   [Contact ServiceNow Support](http://www.servicenow.com/support/contact-support.html)

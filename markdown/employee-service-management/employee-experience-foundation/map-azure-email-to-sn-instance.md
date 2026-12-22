@@ -22,11 +22,11 @@ Role required: admin
 
 ## About this task
 
-If your email field on the sys\_user table in your ServiceNow® instance does not match email on the Microsoft Azure tenant for the user, then mapping is required. The default mapping is to the email field and stored in the system property field sn\_now\_azure.user\_email\_field. Use this procedure to change the email field value as needed.
+If your email field on the sys\_user table in your ServiceNow® instance does not match email on the Microsoft Azure tenant for the user, then mapping is required. The default mapping is to the email field and stored in the system property field **sn\_now\_azure.user\_email\_field**. Use this procedure to change the email field value as needed.
 
 ## Procedure
 
-1.  Copy the user\_email\_field value.
+1.  Copy the **user\_email\_field** value.
 
     1.  Open your ServiceNow instance.
 
@@ -34,7 +34,7 @@ If your email field on the sys\_user table in your ServiceNow® instance does no
 
     3.  Select a user.
 
-    4.  Right-click on the form header and select **Configure** &gt; **Form Layout**.
+    4.  Select and hold \(or right-click\) the form header and select **Configure** &gt; **Form Layout**.
 
     5.  In the Create new field section, fill in the fields.
 
@@ -52,7 +52,7 @@ Name
 
 </td><td>
 
-Enter the name of the field as you want it to appear on forms and lists.
+Name of the field as it appears on forms and lists.
 
  Example: User Principal Name.
 
@@ -62,7 +62,7 @@ Type
 
 </td><td>
 
-Select a field type as **String**.
+Field type set to **String**.
 
 </td></tr><tr><td>
 
@@ -70,18 +70,18 @@ Field length
 
 </td><td>
 
-Select a field length. This field is visible only for certain field types.
+Length of the field. This field is visible only for certain field types.
 
 </td></tr></tbody>
 </table>    6.  Select **Add**.
 
         \[Omitted image "create-new-field.png"\] Alt text: Create new field
 
-    7.  In the Selected slush bucket column, move the field in the desired location on the form.
+    7.  In the Selected list, move the field to the desired location on the form.
 
     8.  Select **Save**.
 
-        The field now appears on the form in the designated location.
+        The field appears on the form in the designated location.
 
         \[Omitted image "upn-field.png"\] Alt text: New field added to form
 
@@ -89,7 +89,7 @@ Select a field length. This field is visible only for certain field types.
 
         You need to configure the newly created field value as the default field for initiating chats with the employee in Microsoft Teams.
 
-    9.  Right-click on the field and select **Show &lt;value of the field name&gt;**.
+    9.  Select and hold \(or right-click\) the field and select **Show &lt;value of the field name&gt;**.
 
         \[Omitted image "show-field-name.png"\] Alt text: Show field name
 
@@ -97,7 +97,7 @@ Select a field length. This field is visible only for certain field types.
 
         \[Omitted image "field-name2.png"\] Alt text: Field name
 
-    10. Right-click on the **Field** and copy the value.
+    10. Select and hold \(or right-click\) the **Field** and copy the value.
 
 2.  Change the email field value.
 
@@ -112,5 +112,5 @@ Select a field length. This field is visible only for certain field types.
         **Note:** Ensure that the email address for all the users for the newly created field is updated with the email associated with Microsoft Teams app.
 
 
-**Parent Topic:**[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
+**Parent Topic:**[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
 

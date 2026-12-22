@@ -9,6 +9,7 @@ classification: knowledge-graph
 topic_type: concept
 last_updated: "2026-07-08"
 reading_time_minutes: 1
+keywords: [Knowledge graph, MCP server]
 breadcrumb: [Exploring Knowledge Graph, Knowledge Graph, Enable AI experiences]
 ---
 

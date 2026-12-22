@@ -8,13 +8,15 @@ product: Service Exchange
 classification: service-exchange
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 7
+reading_time_minutes: 8
 breadcrumb: [Reference, Service Exchange]
 ---
 
 # List of scan checks
 
 Multiple scan checks are available in Service Exchange to help you identify issues and system inconsistencies, enabling you to maintain system health and reduce downtime.
+
+Each scan check has a priority. Issues that a check raises get the same priority. Critical \(priority 1\) issues send an email notification.
 
 |Check|Description|Suite|Check Type|Execution Type|
 |-----|-----------|-----|----------|--------------|
@@ -30,8 +32,8 @@ Multiple scan checks are available in Service Exchange to help you identify issu
 |\[PRO\] Magic Links is not fully enabled|Magic Links is not fully enabled|Service Exchange Magic Links Configurations|PRO|Scheduled|
 |\[PRO\] Process Sync Definition configuration is valid|Service Exchange connections' RPS Process Sync Definition is missing|Service Exchange Connection Health, Post-Clone, Pre-Onboarding|PRO|On-Demand, Scheduled|
 |\[PRO\] Provider \(sn\_sb\_pro\_provider\) is missing|Provider \(sn\_sb\_pro\_provider\) is missing|Service Exchange Pre-Onboarding|PRO|On-Demand|
-| | | | | |
-| | | | | |
+|\[PRO\] Provider Task parent domain mismatch|Provider Task domain doesn’t match parent task domain|Service Exchange Post-Clone, Provider Task Configurations|PRO|On-Demand, Scheduled|
+|\[PRO\] Provider task missing Connection reference|Provider Task doesn’t reference a consumer connection|Service Exchange Post-Clone, Post-Upgrade, Provider Task Configurations|PRO|On-Demand, Scheduled|
 |\[PRO\] Provider Task parent domain mismatch|Provider Task domain doesn’t match parent task domain|Service Exchange Post-Clone, Provider Task Configurations|PRO|On-Demand, Scheduled|
 |\[PRO\] Provider task missing Connection reference|Provider Task doesn’t reference a consumer connection|Service Exchange Post-Clone, Post-Upgrade, Provider Task Configurations|PRO|On-Demand, Scheduled|
 |\[PRO\] Provider task missing Parent reference|Provider Task doesn’t reference a parent task|Service Exchange Post-Upgrade, Provider Task Configurations, Post-Clone|PRO|On-Demand, Scheduled|
@@ -63,8 +65,8 @@ Multiple scan checks are available in Service Exchange to help you identify issu
 |\[CON\] Remote Record Producer is invalid|Remote Record Producer is missing identity or entitlement|Service Exchange Remote Record Producer Configurations|CON|Scheduled|
 |\[CON\] Remote Task Definition is invalid|Remote Task Definition has one or more issues|Service Exchange Remote Task Definition Configurations|CON|Scheduled|
 |\[CON\] Remote task domain matching parent task domain|Remote task domain does not match its parent task domain|Service Exchange Remote Task Configurations, Post-Clone|CON|On-Demand, Scheduled|
-| | | | | |
-| | | | | |
+|\[CON\] Remote task missing Connection reference|Remote task does not reference a Connection|Service Exchange Post-Clone, Post-Upgrade, Remote Task Configurations|CON|On-Demand, Scheduled|
+|\[CON\] Remote task missing Parent reference|Remote task does not have reference to a parent task|Service Exchange Post-Upgrade, Post-Clone, Remote Task Configurations|CON|On-Demand, Scheduled|
 |\[CON\] Remote task missing Connection reference|Remote task does not reference a Connection|Service Exchange Post-Clone, Post-Upgrade, Remote Task Configurations|CON|On-Demand, Scheduled|
 |\[CON\] Remote task missing Parent reference|Remote task does not have reference to a parent task|Service Exchange Post-Upgrade, Post-Clone, Remote Task Configurations|CON|On-Demand, Scheduled|
 |\[CON\] Settings synced with Provider and Consumer version available|Service Exchange Settings is not valid|Service Exchange Post-Onboarding, Connection Health|CON|On-Demand, Scheduled|
@@ -81,10 +83,12 @@ Multiple scan checks are available in Service Exchange to help you identify issu
 |\[PRO\]\[CON\] Provider and Consumer app versions are same on the instance|Service Exchange Provider and Consumer app installed versions are not matching|Service Exchange Pre-Onboarding, Base Configurations, Post-Upgrade, Post-Clone|Both|On-Demand, Scheduled|
 |\[PRO\]\[CON\] Remote System Inbound and Outbound state is valid|Connection's RPS Remote System not in active state|Service Exchange Post-Clone, Connection Health|Both|On-Demand, Scheduled|
 |\[PRO\]\[CON\] Skipped files listed in Upgrade History|Skipped files are present in Upgrade History|Service Exchange Post-Upgrade|Both|On-Demand|
-|\[PRO\]\[CON\] Transport inbound queue processing is slow|Some inbound records are taking abnormally long to process|Service Exchange Base Configurations|Both|Scheduled|
+|\[PRO\]\[CON\] Transport inbound queue processing is slow|Some inbound records take longer than 20 seconds to process. Raises High priority issues|Service Exchange Base Configurations|Both|Scheduled|
 |\[PRO\]\[CON\] Transport System user domain and user\_id is not modified|The sn\_transport\_system user's domain or user\_id was modified|Service Exchange Connection Health|Both|Scheduled|
 |\[PRO\]\[CON\] User Not Authenticated error with RPS|OAuth Client tokens have expired \("User Not Authenticated"\)|Service Exchange Base Configurations|Both|Scheduled|
 |\[PRO\]\[CON\] glide.servlet.uri is empty|System property "glide.servlet.uri" is empty|Service Exchange Pre-Onboarding|Both|On-Demand|
+
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-reference.md)
 
 **Related topics**  
 

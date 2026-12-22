@@ -270,7 +270,7 @@ For example, the Sightings Search Configuration form contains the email address 
 
 \[Omitted image "cj-sir-si-saved-config.png"\] Alt text: Saved configuration
 
-In your Splunk instance, define the saved search with the same name, Default Saved Search - Emails, and the same search parameters for the email address and email subject. If the name and search parameters are not the same, sightings search does not generate accurate result.
+In your Splunk instance, define the saved search with the same name, Default Saved Search - Emails, and the same search parameters for the email address and email subject. If the name and search parameters are not the same, sightings search does not generate accurate results.
 
 ### Procedure
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-17"
 reading_time_minutes: 3
 breadcrumb: [Reference, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Default availability of out-of-the-box record producers

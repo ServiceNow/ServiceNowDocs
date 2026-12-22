@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Authenticate guest users to initiate and import chat from Microsoft Teams
@@ -20,9 +21,9 @@ Assign permissions to guest users to initiate and import chat conversations with
 
 Ensure you have completed the Request-based chat app configuration for a self-configured app. For more information, see:
 
-1.  
-2.  
-3.  
+1.  [Register and configure the Request-based chat application on the Microsoft Azure portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/register-app-req-based-chats.md)
+2.  [Configure Application Registry on the ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/app-registry-chat-single-tenant.md)
+3.  [Add permissions to the Microsoft Azure application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/authenticate-users-req-based-chat.md)
 
 Role required: Microsoft Azure admin
 

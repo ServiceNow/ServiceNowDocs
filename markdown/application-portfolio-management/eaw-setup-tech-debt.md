@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-08-24"
 reading_time_minutes: 1
 keywords: [technical debt, settings]
-breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Technical debt settings
@@ -34,7 +34,7 @@ An organization early in its technology governance practice might not be concern
 -   **[Configure technical debt settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-configure-tech-debt.md)**  
 Configure whether the server is part of a technical debt record's identity and select which reasons the scheduled job uses to create technical debt.
 
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

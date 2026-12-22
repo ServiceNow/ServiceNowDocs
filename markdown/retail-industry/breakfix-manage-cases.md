@@ -1,5 +1,5 @@
 ---
-title: Manage Break-Fix cases
+title: Create and manage Break-Fix cases
 description: Manage Break-Fix cases by submitting equipment failures, resolving them in the workspace, and responding to proposed resolutions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/breakfix-manage-cases.html
@@ -8,11 +8,14 @@ topic_type: concept
 last_updated: "2026-07-08"
 reading_time_minutes: 1
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
-# Manage Break-Fix cases
+# Create and manage Break-Fix cases
 
 Manage Break-Fix cases by submitting equipment failures, resolving them in the workspace, and responding to proposed resolutions.
+
+To create a Break-Fix case, see [Submit Break-Fix Cases through Portal or Mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-submit-case.md). You can submit the case from the Retail portal or the mobile app.
 
 For more information on managing Break-Fix cases, see
 

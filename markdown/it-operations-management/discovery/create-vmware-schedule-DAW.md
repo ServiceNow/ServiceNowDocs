@@ -53,15 +53,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d584529e318">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d602543e318">
 
 Option
 
-</th><th align="left" id="d584529e321">
+</th><th align="left" id="d602543e321">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d584529e327">
+</th></tr></thead><tbody><tr><td id="d602543e327">
 
 **Existing cloud account**
 
@@ -69,7 +69,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name**, **UUID**, and **URL** fields auto-populate.
 
-</td></tr><tr><td id="d584529e345">
+</td></tr><tr><td id="d602543e345">
 
 **New cloud account**
 

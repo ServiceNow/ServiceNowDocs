@@ -1,6 +1,6 @@
 ---
 title: Activate the Service Mapping Candidate skill
-description: The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is active by default. If needed, administrators can activate or deactivate the skill.
+description: The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is inactive by default. Administrators can activate or deactivate the skill.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/activate-sm-candidate-skill.html
 release: australia
@@ -15,7 +15,7 @@ breadcrumb: [Configuring Service Mapping, Service Mapping, ITOM Visibility, IT O
 
 # Activate the Service Mapping Candidate skill
 
-The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is active by default. If needed, administrators can activate or deactivate the skill.
+The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is inactive by default. Administrators can activate or deactivate the skill.
 
 ## About this task
 
@@ -37,21 +37,6 @@ You must configure the following settings:
 -   Service Mapping Plus \(minimum version 1.16.3\)
 -   Now Assist for IT Service Management \(ITSM\) or ServiceNow Otto for ITSM
 -   Now Assist for Platform \(minimum version 9.1.0\) or ServiceNow Otto®
-
-**Important:** This Now Assist skill is now turned on by default. The skill will be automatically available to appropriate role users for the application. This change simply activates the skill and does not touch the roles that are needed to use the skill. The new default behavior works as follows:
-
--   **New customers**
-
-    When you install a Now Assist product, designated skills will turn on automatically.
-
--   **Existing customers who are upgrading**
-
-    Any previously unconfigured skill will turn on automatically \(the skill was never turned on, then off again\).
-
-    There is no change to Now Assist skills that are currently enabled and customized.
-
-    Previously configured skills that were turned on, then off, will remain inactive.
-
 
 Role required: admin
 

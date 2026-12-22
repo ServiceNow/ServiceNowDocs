@@ -35,5 +35,5 @@ View template metrics to analyze the usage and efficiency of the templates creat
 
 [Configure template categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/configure-template-categories.md)
 
-[Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/change-data-model.md)
+[Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)
 

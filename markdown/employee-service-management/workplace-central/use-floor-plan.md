@@ -26,6 +26,8 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 **Note:** The sn\_wsd\_core.scenario\_reader role has access to view the map, space allocations, and user assignments.
 
+To print the map, you must have the `sn_map_core.map_printer` role.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Workplace Central** &gt; **Workplace Central**.
@@ -71,15 +73,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 6.  Perform any of the following actions based on your requirement.
 
-<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d505176e252">
+<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d513537e258">
 
 Action
 
-</th><th align="left" id="d505176e255">
+</th><th align="left" id="d513537e261">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d505176e261">
+</th></tr></thead><tbody><tr><td id="d513537e267">
 
 **Zoom in or out on the map**
 
@@ -87,7 +89,7 @@ Steps
 
 Use the zoom options \[Omitted image "zoom-options.png"\] Alt text: on the map.
 
-</td></tr><tr><td id="d505176e275">
+</td></tr><tr><td id="d513537e281">
 
 **Change the map to a different floor and building**
 
@@ -95,7 +97,7 @@ Use the zoom options \[Omitted image "zoom-options.png"\] Alt text: on the map.
 
 Select a building and floor from the **Building** and **Floor** list options.
 
-</td></tr><tr><td id="d505176e290">
+</td></tr><tr><td id="d513537e296">
 
 **Search for a user or space**
 
@@ -114,7 +116,7 @@ For more information, see either of the following topics:
     -   [Edit space allocations on the floor plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/edit-space-allocations-floor-plan.md)
 
 
-</td></tr><tr><td id="d505176e333">
+</td></tr><tr><td id="d513537e339">
 
 **Select spaces**
 
@@ -133,7 +135,7 @@ For example, `Department is Finance`. For more information about conditions, see
 
  The details panel displays information about the selected spaces and their assigned users.
 
-</td></tr><tr><td id="d505176e379">
+</td></tr><tr><td id="d513537e385">
 
 **Select a neighborhood**
 
@@ -150,7 +152,7 @@ All spaces on the floor that are allocated to the neighborhood are selected.
 
  Alternatively, for a single neighborhood, you can select the neighborhood from the legend.
 
-</td></tr><tr><td id="d505176e416">
+</td></tr><tr><td id="d513537e422">
 
 **Select Users**
 
@@ -167,7 +169,7 @@ For example, `Workplace profile is Active`. For more information about condition
 3.  Select the users from the list.
  The details panel displays information about the selected users and their assigned spaces.
 
-</td></tr><tr><td id="d505176e454">
+</td></tr><tr><td id="d513537e460">
 
 **Print the map**
 
@@ -180,7 +182,7 @@ For more information about map printing and its options, see [Print a map](https
 
  To print a map, you need the `sn_map_core.map_printer` role.
 
-</td></tr><tr><td id="d505176e487">
+</td></tr><tr><td id="d513537e493">
 
 **Edit space details**
 
@@ -191,7 +193,7 @@ For more information about map printing and its options, see [Print a map](https
 3.  On the Spaces list, edit the details based on your requirement.
 
 
-</td></tr><tr><td id="d505176e511">
+</td></tr><tr><td id="d513537e517">
 
 **Review move information for a space**
 
@@ -207,7 +209,7 @@ For more information about map printing and its options, see [Print a map](https
 4.  On the user card, select the link icon to view the details of the move case.
 
 
-</td></tr><tr><td id="d505176e555">
+</td></tr><tr><td id="d513537e561">
 
 **Display user assignments on the map**
 
@@ -224,7 +226,7 @@ This option is switched on by default.
 4.  Select **Apply**.
 
 
-</td></tr><tr><td id="d505176e606">
+</td></tr><tr><td id="d513537e612">
 
 **View the map as defined in the Map Studio**
 

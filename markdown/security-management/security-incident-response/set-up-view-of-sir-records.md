@@ -25,7 +25,7 @@ The workspace users can search the related list by name as well. For more inform
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Configure SI design time investigation]()
 

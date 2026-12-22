@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-25"
 reading_time_minutes: 2
-keywords: [Export a visualization, Export a report, Export a visualization to PDF, Export a visualization to PNG, Export a visualization to JPEG, Export a list visualization to Excel]
+keywords: [visualization export, report export, PDF visualization export, PNG visualization export, JPEG visualization export, Excel list visualization export]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

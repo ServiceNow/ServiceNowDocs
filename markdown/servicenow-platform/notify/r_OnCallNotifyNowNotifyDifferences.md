@@ -1,6 +1,6 @@
 ---
 title: Key differences between on-call scheduling with NotifyNow and with Notify
-description: There are key differences between on-call scheduling with NotifyNow and on-call scheduling with Notify.
+description: Compare on-call scheduling with NotifyNow and with Notify, including how assignment responses are tracked.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_OnCallNotifyNowNotifyDifferences.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Using Notify with On-Call Scheduling, Using Notify, Notify, Manage 
 
 # Key differences between on-call scheduling with NotifyNow and with Notify
 
-There are key differences between on-call scheduling with NotifyNow and on-call scheduling with Notify.
+Compare on-call scheduling with NotifyNow and with Notify, including how assignment responses are tracked.
 
 ## Tracking responses to questions
 

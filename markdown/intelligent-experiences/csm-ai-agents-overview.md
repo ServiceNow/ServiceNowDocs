@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-08-04"
-reading_time_minutes: 6
+reading_time_minutes: 9
 breadcrumb: [Customer Service Management, AI agents library, AI assets, Enable AI experiences]
 ---
 
@@ -28,6 +28,18 @@ This agent is designed to analyze complaint cases after their creation, automati
 The context validator AI agent is designed to validate the record, analyze the sentiment, and get the list of intents from the input record. This agent should be invoked when the record content needs to be validated.
 -   **[Create case AI voice agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-create-case-ai-voice-agent.md)**  
 This voice agent enables users to log cases using voice input. It guides the user through a structured conversation to capture and validate all mandatory case details, creates the case record, and provides confirmation upon successful submission.
+-   **[CRM Case AI Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-case-ai-agent.md)**  
+The agent investigates and resolves customer service cases by coordinating specialist, research, critique, and remediation agents. It posts the outcome to the case as an activity note, or reassigns the case to a human when it cannot resolve the issue.
+-   **[CRM Critique Agent AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-critique-agent-ai-agent.md)**  
+The agent verifies whether a proposed solution correctly resolves a customer service case. It checks the solution against the customer's issue and the knowledge base, and returns a label and confidence score.
+-   **[CRM Explore Agent AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-explore-agent-ai-agent.md)**  
+The agent searches knowledge bases for the fix to a customer's issue. It scores candidate articles on how well they fit the symptom and root cause, and produces a cited step-by-step resolution.
+-   **[CRM Remediation Agent AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-remediation-agent-ai-agent.md)**  
+The agent attempts to match verified solution steps against concrete actions it can execute. If the solution steps exactly match executable remediation actions, the agent proceeds to execute them. If no match exists, the agent silently exits without making changes or tool calls.
+-   **[CRM Specialist Resolver AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-specialist-resolver-ai-agent.md)**  
+The agent routes a customer service case to domain specialist agents that can diagnose and resolve it. It handles action requests such as record changes, and reports whether the case was resolved, partly resolved, or not resolved.
+-   **[CRM Transactional Agent AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-crm-transactional-agent-ai-agent.md)**  
+The agent applies direct field updates that customers request, such as changing a phone number or address. It updates the case, the customer's contact record, or the account, and only for fields that the worker configuration allows.
 -   **[Customer insight AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-customer-insight-ai-agent.md)**  
 This agent is responsible for answering any questions related to the record. The information it can retrieve includes customer information \(name, contact info, details, location, history, cases, and orders\) and case information \(next steps, actions, agent, notes, documents, tasks, and resolutions\).
 -   **[Document verification AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/csm-document-verification-ai-agent.md)**  

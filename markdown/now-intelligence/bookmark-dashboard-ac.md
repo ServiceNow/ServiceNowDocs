@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/book
 release: australia
 topic_type: task
 last_updated: "2026-09-11"
-reading_time_minutes: 2
-keywords: [How to bookmark a dashboard, How to favorite a dashboard]
+reading_time_minutes: 1
+keywords: [dashboard bookmark, favorite dashboard]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

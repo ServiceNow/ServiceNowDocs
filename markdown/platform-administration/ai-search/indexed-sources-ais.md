@@ -57,7 +57,7 @@ Search performance for AI Search is affected by several customer-controlled fact
 
 -   **Indexing frequency**
 
-    The more often your indexed content is synchronized and updated, the more often search will compete with indexing for compute resources, increasing search response time. This is especially pertinent for indexed sources with frequently modified fields.
+    The more often your indexed content is synchronized and updated, the more often search will compete with indexing for compute resources, increasing search response time. This is especially pertinent for indexed sources with frequently modified fields. To reduce index events from frequently modified fields that aren't searched, define **no\_text\_index** field settings for them. For details on this field setting, see [List of AI Search indexed source field settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/field-settings-list-ais.md).
 
 
 ## Indexed source retention policies and filter conditions

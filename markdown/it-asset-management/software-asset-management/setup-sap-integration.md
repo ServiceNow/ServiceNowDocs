@@ -1,5 +1,5 @@
 ---
-title: Set up SAP integration to establish a connection with SAP
+title: SAP integration setup
 description: Configure and set up SAP integration to establish a connection between your Software Asset Management application and SAP.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/setup-sap-integration.html
@@ -9,10 +9,11 @@ classification: software-asset-management
 topic_type: concept
 last_updated: "2026-05-20"
 reading_time_minutes: 1
+keywords: [SAP integration, SAP integration setup, SAP connection, SAP users, roles, and authorizations, ABAP program, WSDL service, OData services, OAuth client, SAP scheduled jobs, SAP license ruleset]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
-# Set up SAP integration to establish a connection with SAP
+# SAP integration setup
 
 Configure and set up SAP integration to establish a connection between your Software Asset Management application and SAP.
 

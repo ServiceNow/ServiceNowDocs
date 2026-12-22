@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-10-05"
 reading_time_minutes: 3
 breadcrumb: [Track and monitor store plans, Retail]
+category: translation-type:source
 ---
 
 # Hierarchical list view

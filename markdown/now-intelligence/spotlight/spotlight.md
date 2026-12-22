@@ -9,6 +9,7 @@ classification: spotlight
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [weighted criteria, priority ordering, overlooked items]
 breadcrumb: [Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: ServiceNow for Microsoft Teams integration API permissions for Notify connector and Meeting Extensions
-description: Following are API permissions requested by the ServiceNow integration with Microsoft Teams for Notify connector and Meeting Extensions.
+description: Review the API permissions that the Notify connector and Meeting Extensions request from Microsoft Teams.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/employee-experience-foundation/nc-meeting-ext-api-permissions.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Reference, ServiceNow for Microsoft Teams and Microsoft 365, Employ
 
 # ServiceNow for Microsoft Teams integration API permissions for Notify connector and Meeting Extensions
 
-Following are API permissions requested by the ServiceNow® integration with Microsoft Teams for Notify connector and Meeting Extensions.
+Review the API permissions that the Notify connector and Meeting Extensions request from Microsoft Teams.
 
 <table id="table_s5r_jck_5wb"><thead><tr><th>
 
@@ -22,7 +22,7 @@ App
 
 </th><th>
 
-API Permission
+API permission
 
 </th><th>
 
@@ -62,7 +62,7 @@ Calls.JoinGroupCall.All \(Application\)
 
 </td><td>
 
-Permission allows the bot to join the meeting as a participant. In order to read call details, the bot must first be a meeting participant.
+Permission allows the bot to join the meeting as a participant. To read call details, the bot must first be a meeting participant.
 
 </td></tr><tr><td>
 
@@ -70,7 +70,7 @@ Calls.JoinGroupCallAsGuest.All \(Application\)
 
 </td><td>
 
-Allows the app to anonymously join group calls and scheduled meetings in your organization, without a signed-in user. The app will be joined as a guest to meetings in your tenant.
+Allows the app to anonymously join group calls and scheduled meetings in your organization, without a signed-in user. The app joins as a guest to meetings in your tenant.
 
 </td></tr><tr><td rowspan="2">
 
@@ -82,7 +82,7 @@ TeamsAppInstallation.ReadWriteForChat.All \(Application\)
 
 </td><td>
 
-Permission required to add our app to an online meeting, as part of Meeting Extensibility.
+Permission required to add the app to an online meeting, as part of Meeting Extensibility.
 
 </td></tr><tr><td>
 

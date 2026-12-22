@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Renewal request, Renew contract, Renewal workflow, Previous contract, Renewal history]
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract renewals
@@ -53,7 +55,7 @@ For more information about how amendment and renewal requests interact, see [Ame
 
 ## Renewal action items
 
--   [Submit a renewal request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-sa-renewal.md)
+-   [Submit a standalone renewal request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-sa-renewal.md)
 -   [View renewal details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-renewal-history.md)
 -   [Manage signature in own-paper requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-sa-own-send-sign.md)
 -   [Work on a renewal request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-renewal-fulfiller.md)

@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-24"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Filter conditions
@@ -55,6 +55,4 @@ When multiple sort fields are defined, records are sorted using the fields in th
 |-----|--------|
 |Ascending|Displays records from lowest to highest value, such as A to Z.|
 |Descending|Displays records from highest to lowest value, such as Z to A.|
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-reference.md)
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 5
 breadcrumb: [Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring AI capabilities in Sales CRM
@@ -18,7 +20,7 @@ Use the AI Admin Hub console to activate the various AI applications and skills 
 
 ServiceNow structures its products and packages in three tiers: Foundation, Advanced, and Prime. Each tier incorporates AI and builds progressively on the previous one with additional AI capabilities, agents, and governance tools. For more information about product tiers, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-Before installing the ServiceNow Otto plugins, review the [ServiceNow® AI implementation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/sn-ai-implementation-landing.md) for best practices and additional resources.
+Before installing the ServiceNow Otto plugins, review the  for best practices and additional resources.
 
 You must install at least one ServiceNow Otto application before you can configure any skills. Install the following plugins using the Application Manager to enable AI skills and capabilities for Sales CRM:
 
@@ -45,7 +47,7 @@ Perform the tasks listed in the following tables to enable the respective AI ski
 |AI feature|Configuration task|
 |----------|------------------|
 |[Summarize a quote using quote summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/summarize-quote.md)|[Customize a quote summarization skill in ServiceNow Otto for Configure, Price, Quote \(CPQ\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/customize-quote-summarization-skill.md)|
-|[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)|[Configuring Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)|
+|[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)|[Configuring ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)|
 
 |AI feature|Configuration task|
 |----------|------------------|

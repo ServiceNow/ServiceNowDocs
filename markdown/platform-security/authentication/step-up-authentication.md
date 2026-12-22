@@ -7,7 +7,7 @@ release: australia
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 5
 keywords: [step-up authentication, AI voice agent, AI Voice Assistant Designer, caller verification]
 breadcrumb: [Configure authentication factors for AI voice agents, Authentication factors, Authentication, Access Management]
@@ -99,9 +99,9 @@ If an AI voice agent requires step-up authentication and no step-up factor is se
 
 ## Supported factors
 
--   Okta Verify push notification
--   SMS verification code
--   Authenticator app time-based One Time Password \(TOTP\)
+-   Push notification - Okta Verify
+-   SMS One-time passcode \(OTP\)
+-   Time-based one-time password \(TOTP\)
 
 **Note:** Knowledge-based authentication \(KBA\), Soft PIN, and Email one-time password \(OTP\) aren't supported for step-up authentication.
 
@@ -118,8 +118,8 @@ The following examples show how the three can be combined.
 
 |Example|First factor|Second factor|Step-up factor|What the caller experiences|
 |-------|------------|-------------|--------------|---------------------------|
-|A different factor at each step|Soft PIN|SMS verification code|Okta Verify push notification|The caller completes the step-up challenge with an Okta Verify push notification after reaching an AI voice agent that requires it.|
-|The same factor reused for step-up authentication|Soft PIN|SMS verification code|SMS verification code|The caller receives a new verification code rather than reusing the code sent earlier in the call.|
+|A different factor at each step|Soft PIN|SMS One-time passcode \(OTP\)|Push notification - Okta Verify|The caller completes the step-up challenge with a Push notification - Okta Verify after reaching an AI voice agent that requires it.|
+|The same factor reused for step-up authentication|Soft PIN|SMS One-time passcode \(OTP\)|SMS One-time passcode \(OTP\)|The caller receives a new verification code rather than reusing the code sent earlier in the call.|
 
 ## Limitations
 
@@ -137,6 +137,8 @@ Step-up authentication is available for AI voice agents when the following condi
 -   The factor you want to use for step-up authentication is configured at the platform level. For more information, see [Authentication factors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/explore-authentication-factors.md).
 -   The AI voice agent is set to require step-up authentication in the **Access rules** section of AI Agent Studio.
 -   A step-up factor is selected for the voice assistant on the **Caller verification** screen in AI Voice Assistant Designer. To make this selection, you need the `auth_factors_admin` role.
+
+**Note:** If the `glide.conv_ai_voice.step_up.enabled` system property is set to `false`, callers are blocked from AI voice agents that require step-up authentication.
 
 **Related topics**  
 

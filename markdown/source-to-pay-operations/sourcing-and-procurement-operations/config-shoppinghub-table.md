@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
-breadcrumb: [ShoppingHub configuration, Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Checkout configuration, ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure sourcing checkout details
@@ -18,7 +19,7 @@ Manage the Shopping Hub configuration to standardize the request fulfillment at 
 
 ## Before you begin
 
-Role required: sn\_spend\_psd.psd\_admin, sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## Procedure
 
@@ -102,7 +103,7 @@ Select the record producer.The following record producers are used for sourcing 
 5.  Select **Submit**.
 
 
-**Parent Topic:**[ShoppingHub configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-configurations.md)
+**Parent Topic:**[Checkout configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-checkout-configuration.md)
 
 **Related topics**  
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/using-now-assist-panel-now-assist-center.html
 release: australia
 topic_type: concept
-last_updated: "2026-10-01"
+last_updated: "2026-12-09"
 reading_time_minutes: 4
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [AI Admin Center, Enable AI experiences]
@@ -88,11 +88,13 @@ The AI Analytics Q and A AI agent can address topics such as:
 -   Deflection log states and common deflection scenarios
 -   Changes to AI analytics dashboards between releases, such as updated or removed indicators and new dashboards
 
-For more information, see [AI Analytics Q and A agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-ask-analytics-agent.md).
+The AI Analytics Q and A skill is inactive by default. Activate the skill to get answers from the AI Analytics Q and A AI agent in the panel.
+
+For more information, see [AI Analytics Q and A Workflow \(Next Experience UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-ask-analytics-agent.md).
 
 ## Intent management
 
-Based on your request, an AI agent may be engaged to help create and update Natural Language Understanding \(NLU\) intents. Intent management can help you:
+Based on your request, an AI agent may be engaged to help create and update natural language intents. Intent management can help you to:
 
 -   Create an intent.
 -   Update an existing intent identified by a specific intent name or sys\_id.

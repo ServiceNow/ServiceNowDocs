@@ -20,7 +20,7 @@ The Craft.co Integration for Supplier Lifecycle Operations plugin \(com.snc.sn\_
 
 Craft is a third-party supplier intelligence platform that offers most up-to-date, validated, and comprehensive information about any supplier you are working with.
 
-Ensure that you have configured the **sn\_supplier\_craft.craft.api.key** system property, which enables you to import supplier information automatically from Craft. For more information, see [Configure properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
+Ensure that you have configured the **sn\_supplier\_craft.craft.api.key** system property, which enables you to import supplier information automatically from Craft. For more information, see [Properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
 
 The integration with Craft provides the following advantages:
 

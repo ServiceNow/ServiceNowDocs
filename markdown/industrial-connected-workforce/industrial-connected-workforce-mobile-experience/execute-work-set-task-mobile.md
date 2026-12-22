@@ -11,6 +11,7 @@ last_updated: "2026-09-29"
 reading_time_minutes: 2
 keywords: [work set task, sub-activity, child task, LOTO, line status]
 breadcrumb: [Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Execute a work set task

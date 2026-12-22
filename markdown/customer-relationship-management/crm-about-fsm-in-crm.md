@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-04-28"
 reading_time_minutes: 1
 breadcrumb: [About CRM, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Field Service Management

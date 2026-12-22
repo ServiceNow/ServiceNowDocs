@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
+keywords: [Microsoft Exchange Online, response actions, email security]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -57,15 +58,15 @@ Role required: sn\_si.admin or all members of an assigned approval group.
 
     2.  In the email notification, choose one option to continue.
 
-<table id="choicetable_fwm_nrk_4gb"><thead><tr><th align="left" id="d107359e166">
+<table id="choicetable_fwm_nrk_4gb"><thead><tr><th align="left" id="d110614e172">
 
 Option
 
-</th><th align="left" id="d107359e169">
+</th><th align="left" id="d110614e175">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107359e175">
+</th></tr></thead><tbody><tr><td id="d110614e181">
 
 **Select the Click here to approve Approve link**
 
@@ -75,7 +76,7 @@ Approve the delete request. All the email items with a status of `false` in the 
 
 A work note is posted to the security incident record with the number of successfully deleted emails. If tagging is enabled, the `Email Delete - Completed` tag replaces the `Email Delete - Initiated` tag.
 
-</td></tr><tr><td id="d107359e202">
+</td></tr><tr><td id="d110614e208">
 
 **Select the Click here to reject link**
 
@@ -83,7 +84,7 @@ A work note is posted to the security incident record with the number of success
 
 Reject the delete request. A work note is posted with the name of the person who rejected the request. After a request is rejected, as the user with the sn\_si.analyst role, you're required to submit a new delete request if you determine that the emails should be deleted.
 
-</td></tr><tr><td id="d107359e214">
+</td></tr><tr><td id="d110614e220">
 
 **Select the link to the security incident record \(SIR0010002\)**
 

@@ -1,14 +1,14 @@
 ---
 title: ServiceNow Arc release notes
-description: The ServiceNow Arc application is a desktop AI agent that plans and runs multistep tasks across your enterprise applications within the governance and security policies your administrators define. See the following sections for release notes by version.ServiceNow Arc is now available, with a choice of AI models, connectors, MCP servers, skill and sub-agents all governed by policies, tiered approvals and Auto Mode, and usage insights and analytics.ServiceNow Arc now runs on Windows, builds ServiceNow apps with Fluent, and brings policy authoring into Control Tower. This release also adds notifications for approvals and reminders and MCP servers managed by administrators, and improves auto mode, schedules, Microsoft 365 connector permissions, approvals, and error messages.
+description: The ServiceNow Arc application is a desktop AI agent that plans and runs multistep tasks across your enterprise applications within the governance and security policies your administrators define. See the following sections for release notes by version.ServiceNow Arc is now available, with a choice of AI models, connectors, MCP servers, skill and sub-agents all governed by policies, tiered approvals and Auto Mode, and usage insights and analytics.ServiceNow Arc now runs on Windows, builds ServiceNow apps with Fluent, and brings policy authoring into Control Tower. This release also adds notifications for approvals and reminders and MCP servers managed by administrators, and improves auto mode, schedules, Microsoft 365 connector permissions, approvals, and error messages.ServiceNow Arc now deploys through MDM, connects to more than one ServiceNow instance, and works in multiple languages. This release also adds a Zoom connector, skills that administrators publish, skill editing, and Web Automation for web tasks, and improves app development and notifications on Windows, schedules, the model picker, supported models, and Microsoft 365 connector scopes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/servicenow-cowork-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-09-27"
-reading_time_minutes: 9
-keywords: [ServiceNow Cowork release notes, Cowork release notes, ServiceNow Arc release notes, Arc release notes]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 13
+keywords: [ServiceNow Cowork release notes, Cowork release notes, ServiceNow Arc release notes, Arc release notes, ServiceNow Arc release notes, Arc release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # ServiceNow Arc release notes
@@ -18,10 +18,12 @@ The ServiceNow Arc application is a desktop AI agent that plans and runs multist
 ## About ServiceNow Arc
 
 -   Delegate multistep work to an AI agent on your desktop that works alongside the applications you already use.
--   Control agent autonomy with tiered approval gates, priority based policies, and administrator governance of MCP servers.
--   Choose from Anthropic Claude, OpenAI GPT, and Google Gemini models through Generative AI Controller.
--   Extend the agent with skills, and track adoption and policy activity in Usage Insights.
+-   Control agent autonomy with tiered approval gates, auto mode for lower risk actions, priority based policies that administrators author in Control Tower, and administrator governance of MCP servers.
+-   Choose from Anthropic Claude and Google Gemini models through Generative AI Controller.
+-   Extend the agent with skills that you create and edit or that your administrators publish, and track adoption and policy activity in Usage Insights.
 -   Schedule recurring tasks and reminders from chat or the Schedules view, starting from ready made blueprints.
+-   Connect more than one ServiceNow instance and choose the instance each chat works on.
+-   Complete web tasks that have no connector or API in a browser inside Arc.
 
 See [ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/servicenow-cowork-landing.md) for more information.
 
@@ -88,13 +90,13 @@ ServiceNow Arc is now available, with a choice of AI models, connectors, MCP ser
 
     Build funnels, cohorts, and retention reports, and drill down from aggregate charts to individual users and tasks. Data is scoped to your instance only, and user IDs are hashed.
 
--   **[Observability in AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-trace-evaluation.md)**
+-   **[Observability in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-trace-evaluation.md)**
 
-    Register ServiceNow Arc as a managed AI system in AI Control Tower to monitor its use across your organization. Sessions and traces flow into AI Control Tower, where each trace receives quality, safety, and risk assessment scores. You can drill down from a session to its individual steps, including tool calls and policy decisions.
+    Register ServiceNow Arc as a managed AI system in Control Tower to monitor its use across your organization. Sessions and traces flow into Control Tower, where each trace receives quality, safety, and risk assessment scores. You can drill down from a session to its individual steps, including tool calls and policy decisions.
 
--   **[Kill switch and heartbeat monitoring in AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-architecture-arc.md)**
+-   **[Kill switch and heartbeat monitoring in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-architecture-arc.md)**
 
-    Monitor and control ServiceNow Arc across your organization from AI Control Tower. The fleet view shows who installs ServiceNow Arc and who is active. Heartbeat monitoring checks each installation at regular intervals and flags any that stop responding, so you can find offline installations before they affect users. If an agent takes unsafe actions, use the kill switch to stop them from escalating. The kill switch revokes credentials and terminates running actions.
+    Monitor and control ServiceNow Arc across your organization from Control Tower. The fleet view shows who installs ServiceNow Arc and who is active. Heartbeat monitoring checks each installation at regular intervals and flags any that stop responding, so you can find offline installations before they affect users. If an agent takes unsafe actions, use the kill switch to stop them from escalating. The kill switch revokes credentials and terminates running actions.
 
 -   **[Predictable retry behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/set-agent-limits-safeguards.md)**
 
@@ -184,5 +186,73 @@ ServiceNow Arc now runs on Windows, builds ServiceNow apps with Fluent, and brin
     Users create scheduled tasks from **Schedules** in the ServiceNow Arc sidebar or through chat. They can start from a blueprint or a custom reminder, and select **Reminder only** to get a notification instead of running a task.
 
     The list shows every schedule, whether created in chat or in **Schedules**. Users can search the list, run, duplicate, edit, pause, or delete any schedule, and see when it last ran and when it runs next.
+
+
+## Version 2.0.0
+
+ServiceNow Arc now deploys through MDM, connects to more than one ServiceNow instance, and works in multiple languages. This release also adds a Zoom connector, skills that administrators publish, skill editing, and Web Automation for web tasks, and improves app development and notifications on Windows, schedules, the model picker, supported models, and Microsoft 365 connector scopes.
+
+### What's new
+
+-   **[Deployment through MDM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/deploy-arc-mdm.md)**
+
+    IT teams deploy Arc to managed Mac and Windows devices through their existing MDM tools, such as Jamf for macOS and Microsoft Intune for Windows.
+
+-   **[Multiple ServiceNow instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/multiple-servicenow-instances-arc.md)**
+
+    Users connect one or more Secondary ServiceNow instances alongside their Primary instance, each with its own sign in.
+
+    The Primary instance continues to govern policy, approvals, usage, and audit, and approval audit entries record the instance each action ran on. To make Secondary instances available, administrators turn on the **multi\_instance** capability, which is off by default.
+
+-   **[Multiple languages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/languages-arc.md)**
+
+    Arc shows its interface in the user's ServiceNow language, with English as the fallback, with right to left layouts for Arabic and Hebrew. Arc replies in the language of the user's latest message, and documents, emails, summaries, and scheduled task output follow the language of the conversation.
+
+-   **[Zoom connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/zoom-arc.md)**
+
+    Users connect Zoom from **Settings** &gt; **MCP servers** to work with meeting content in Arc: search meetings, find recordings, recall decisions, turn next steps into tasks, and prepare for calls. Zoom tools are available in briefings, follow ups, plans, scheduled tasks, and task capture.
+
+-   **[Skills published by administrators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/organization-skills-arc.md)**
+
+    Administrators publish skills to specific groups of Arc users through policy. A published skill is either installed for users by default or available for users to install from **Discover**.
+
+-   **[Web Automation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/in-app-browser-arc.md)**
+
+    Arc completes web tasks, such as exporting a report from a site that requires sign in or updating a record on a vendor portal, in a browser inside Arc.
+
+
+### What's changed
+
+-   **[Skill editing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/skills-arc.md)**
+
+    Users edit the `SKILL.md` file of a custom skill in **Settings** &gt; **Skills**, and the agent picks up the change without a restart.
+
+-   **[Conversational onboarding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/set-up-cowork.md)**
+
+    New users now set up Arc through a short conversation: connect their ServiceNow instance, say their role and preferred communication style, choose a workspace, and pick a first task, which starts as soon as the sandbox is ready. Connecting Microsoft 365 during onboarding opens a browser sign in instead of a device code.
+
+-   **[Arc policies in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/manage-arc-policies-aict.md)**
+
+    Arc policy pages in Control Tower now include **Skills** and **MCPs-Connectors** tabs, so administrators add connectors to a policy and attach skills, marked as enforced or not, from the policy itself.
+
+-   **[App development and notifications on Windows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/app-development-arc.md)**
+
+    Users build and deploy ServiceNow apps with the Now SDK from Arc on Windows. For Windows, desktop notifications now cover approvals and input requests, and approval notifications.
+
+-   **[Schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/create-scheduled-tasks.md)**
+
+    Users pick the model each scheduled task uses, or keep the default from **Settings**. With more than one ServiceNow instance connected, they also pick the instance. **Generate with AI** turns a short description into full task instructions.
+
+-   **[Supported models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/select-model-folders.md)**
+
+    Arc supports Opus 4.8, Opus 5, Opus 5.5, Sonnet 5, and Gemini 3.5 Flash, Gemini 3.7 Flash, and Gemini 3.8 Flash through GAIC. When a response takes longer than expected, Arc shows a progress message.
+
+-   **[Your own Microsoft 365 app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/connect-single-tenant-m365-arc.md)**
+
+    Administrators can turn off the default Microsoft 365 connector and add a connector record tied to their own Microsoft 365 app.
+
+-   **[Microsoft 365 connector scopes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/connect-cowork-microsoft.md)**
+
+    Customers using the multi tenant Microsoft 365 app reduce or increase its scopes in their admin app and manage them through policy connector scopes.
 
 

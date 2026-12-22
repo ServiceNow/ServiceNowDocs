@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-07-16"
 reading_time_minutes: 5
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Activity definitions
@@ -164,5 +164,5 @@ Create an example action to configure and run as an activity from Playbooks.
 -   **[UI Layouts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/experience-types.md)**  
 A UI Layout describes what properties and components to use when an activity renders as a card in a Playbook Experience.
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
 

@@ -8,7 +8,7 @@ product: Health Log Analytics
 classification: health-log-analytics
 topic_type: task
 last_updated: "2026-05-04"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [JSON Web Token provider, JWT provider, JSON Web Token token, JWT token, authenticate, Health Log Analytics, HLA, ITOM Gateway, MID-less log streaming]
 breadcrumb: [MID-less log streaming via ITOM Gateway, MID-less integrations, Set up integrations from Integrations Launchpad, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
 ---
@@ -31,7 +31,7 @@ This procedure creates a JWT token for ITOM Cloud Services, which enables HLA to
 
 ## Procedure
 
-1.  In a terminal or PowerShell session, generate a private key, certificate, and keystore.
+1.  If a certificate is available, generate a private key, certificate, and keystore in a terminal or PowerShell session.
 
     Use the following commands:
 
@@ -39,14 +39,13 @@ This procedure creates a JWT token for ITOM Cloud Services, which enables HLA to
     # Generate the private key 
     openssl genrsa -out private.key 2048 
     
-    # Create the certificate (metadata prompts are optional) 
-    openssl req -new -x509 -key private.key -out public_key.cer -days 9125 -sha256 
-    
     # Create the keystore 
     openssl pkcs12 -export -in public_key.cer -inkey private.key -out my_keystore.p12 -name my_keystore 
     ```
 
     These commands produce two output files used in later steps: `my_keystore.p12` and `public_key.cer`.
+
+    **Note:** If no certificate is available, HLA automatically generates the certificate and the signing key material using the Key Management Framework \(KMF\). No additional action is required from you.
 
 2.  On the ServiceNow instance, create a certificate record that stores the keystore.
 
@@ -116,6 +115,8 @@ This procedure creates a JWT token for ITOM Cloud Services, which enables HLA to
 ## Result
 
 The JWT provider and token are configured, enabling Health Log Analytics to authenticate incoming log data from external sources via ITOM Gateway.
+
+Before the token expires, HLA sends an email notification to subscribed admins. For steps to rotate the token, see the [HLA Data Input Token Refresh \[KB3144887\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144887) article in the Now Support Knowledge Base.
 
 ## What to do next
 

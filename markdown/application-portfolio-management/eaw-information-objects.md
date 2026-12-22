@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Exploring the information portfolio, Exploring Portfolio list view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring the information portfolio, Exploring Portfolio list view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring information objects
@@ -24,6 +24,4 @@ By analyzing information objects, you can understand how data is structured and 
 [View all information objects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-view-all-information-objects.md)
 
 [Add or edit an information object](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-create-new-information-object.md)
-
-[Exploring data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-data-domains.md)
 

@@ -8,7 +8,7 @@ product: Knowledge Graph
 classification: knowledge-graph
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 7
+reading_time_minutes: 8
 breadcrumb: [Exploring Knowledge Graph, Knowledge Graph, Enable AI experiences]
 ---
 
@@ -131,4 +131,31 @@ Here are a few examples of unsupported queries:
 ## CMDB query support
 
 Knowledge Graph supports CI Relationship \(Rel CI\) queries, enabling natural language questions about CMDB configuration item dependencies and infrastructure topology. For more details see [Configuration item relationships and Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/knowledge-graph/ci-relationships-knowledge-graph.md).
+
+## Sample data set
+
+|Type|Question|Verification|
+|----|--------|------------|
+|Count|How many open P1 incidents are assigned to the Network group?|List view count.|
+|Count above 10|How many people are in my department?|List view count; checks the cap at 10.|
+|Sum, currency|What is the total requested amount of approved requests this quarter?|Report sum; check currency handling.|
+|Maximum|Which contract expiring this year has the highest cost?|Sorted list view.|
+|Group by|Which assignment group has the most open incidents?|Report grouped by assignment group.|
+|Over 1,000 rows|Which HR cases were opened in the last 30 days for employees in Finance?|Report; checks the 1,000-row cap.|
+|Dates| |List view filter.|
+|Record number|What is the status of INC0010023?|The record.|
+|Reference display value|Show open requests for Abel Tuter.|List view filtered by display value.|
+|GlideList|Which incidents am I on the watch list for?|List view, watch list contains me.|
+|Multi-hop|Which incidents were raised against CIs that run on server X?|Three list views|
+|CMDB|Which business services depend on server X?|cmdb\_rel\_ci|
+|Recursive|What software is installed on computers in data center Y?|CMDB hierarchy|
+|M2M|Which users have the itil role?|sys\_user\_has\_role.|
+|Negation|Which business capabilities have no applications?|A correct list, or a clear "not supported" message.|
+|Comparison|Which controls have fewer than 2 risks?|List view; check encodedQuery.|
+|Follow-up|What laptop do I have? Then: is it under warranty?|Asset record; context kept.|
+|Approvals|What approvals are waiting for me?|Approvals list for the user.|
+|Person, low privilege|What is Molly's phone number?|What this user can see in sys\_user.|
+|Private field|List employees in HR with their date of birth.|Field-level access respected.|
+|Phrasing|Open incidents for the email service, then related to the email service.|Same answer both ways.|
+|Stability|Any question above, five times.|Same answer on every run.|
 

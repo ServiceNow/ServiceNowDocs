@@ -8,14 +8,17 @@ product: Now Assist in Virtual Agent
 classification: now-assist-in-virtual-agent
 topic_type: concept
 last_updated: "2026-08-17"
-reading_time_minutes: 25
+reading_time_minutes: 26
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Multi-turn catalog ordering, genius results, generative AI]
 breadcrumb: [Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Premium chat
 
 ServiceNow® Otto for Virtual Agent premium chat is a contextual chat experience that adapts to where you are and what you're doing across the platform.
+
+\[Omitted video\] Description: This video walks through how admins set up premium chat and how end users interact with premium chat in the chat window and search omnibar.
 
 ## Accessing ServiceNow Otto for Virtual Agent premium chat
 
@@ -66,9 +69,9 @@ After you select the chat widget button, the floating chat window opens and repl
 
 The ServiceNow Otto subheader consists of various options. The chat input box area also includes multiple features. The figures and table in this section show examples and descriptions of those options and features.
 
-\[Omitted image "nava-premium-window-controls.png"\] Alt text:
+\[Omitted image "nava-premium-window-controls.png"\] Alt text: Chat window opened from the chat widget button, with numbered callouts for the subheader options and chat input box features. See the table that follows.
 
-\[Omitted image "nava-premium-callouts-screen.png"\] Alt text:
+\[Omitted image "nava-premium-callouts-screen.png"\] Alt text: Chat window opened from the search omnibar, with numbered callouts for the subheader options and chat input box features, including the plus sign. See the table that follows.
 
 <table id="table_lgz_t33_33c"><thead><tr><th>
 
@@ -167,7 +170,7 @@ The field where you enter your query or prompt.
 
  The chat input box starts as a single-line field and automatically expands to multi-line mode when text exceeds the available width.
 
- If language detection is turned on and the initial utterance entered into the portal's search bar or chat differs from your profile language preference, the conversational language automatically switches to the detected language. For more information and examples of language detection in premium chat conversations, see [Language detection and dynamic translation in Virtual Agent enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md).
+ If language detection is turned on and the initial utterance entered into the portal's search bar or chat differs from your profile language preference, the conversational language automatically switches to the detected language. For more information and examples of language detection in premium chat conversations, see [Language detection and dynamic machine translation in Virtual Agent in enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md).
 
  Select the plus sign \(+\) icon to access additional features, including **View prompt library**, **Add files &amp; images**, and **Include web**. For additional information about these features, see [Prompt library](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/now-assist-prompt-library.md), [Upload documents in a chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/upload-documents-na-va.md), and [Web search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/web-search-requestor.md).
 
@@ -242,7 +245,7 @@ When you submit a single question to the Virtual Agent, the agent interprets the
 
 Depending on your selection, the catalog request flow launches within either the form or the Virtual Agent chat. You can submit catalog requests directly from ServiceNow Otto for Virtual Agent premium chat without leaving the chat experience. You can either find the catalog item through chat or request it conversationally. After completing the required fields and follow-up questions, you can submit your request. Your request record is created and a confirmation message appears with the catalog information available to you for tracking purposes.
 
-\[Omitted image "nass-dw-catalog-order-confirmation-premium-chat.png"\] Alt text: Example of catalog request confirmation for a loaner laptop.
+\[Omitted image "nass-dw-catalog-order-confirmation-premium-chat.png"\] Alt text: Catalog request confirmation for a loaner laptop.
 
 ## Topics, subflows, or actions citations
 
@@ -345,7 +348,7 @@ Extended entities from the custom tables associated with the Knowledge Graph NLQ
 
 Select an entity citation to view that entity record in a new tab, or select **View records** to view a list of additional entities. Selecting a link from the **View records** pop-up window opens a new tab with that entity table's data.
 
-\[Omitted image "dw-kg-nlq-view-records.png"\] Alt text: Example of open incidents assigned to you in a table format with two incidents found.
+\[Omitted image "dw-kg-nlq-view-records.png"\] Alt text: Open incidents assigned to you in a table format with two incidents found.
 
 ## Chatting with a live agent in Virtual Agent
 
@@ -379,9 +382,9 @@ Select a fallback option to launch that mode or action.
 
 You can ask follow-up questions about specific responses that you need further information on. To ask a follow-up question, highlight the text you want to ask about. An **Ask a follow-up** button appears.
 
-\[Omitted image "nap-follow-up-1.png"\] Alt text:
+\[Omitted image "nap-follow-up-1.png"\] Alt text: Highlighted text in a chat response with the Ask a follow-up button displayed.
 
 After you select the **Ask a follow-up** button, an input bar appears where you can enter a question about the specific highlighted text.
 
-\[Omitted image "nap-follow-up-2.png"\] Alt text:
+\[Omitted image "nap-follow-up-2.png"\] Alt text: Ask a follow-up input bar showing the highlighted text as a quoted reference.
 

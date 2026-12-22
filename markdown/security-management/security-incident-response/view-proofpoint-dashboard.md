@@ -22,7 +22,7 @@ Users mostly targeted for security attacks are considered VAP users. Employees w
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

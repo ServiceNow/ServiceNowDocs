@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2025-10-10"
 reading_time_minutes: 8
 breadcrumb: [Order Management reference, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer order states

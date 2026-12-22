@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Root Cause Analysis, Industrial Workflows, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Create a root cause analysis
@@ -32,7 +33,7 @@ Role required: sn\_icw.rca\_user or sn\_icw.rca\_expert
 
 3.  Select **Save**.
 
-    The Playbook opens that helps you get to the root of the problem. To learn more about Playbook Experience, see [Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md).
+    The Playbook opens that helps you get to the root of the problem. To learn more about Playbook Experience, see [Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md).
 
 4.  On the Information Gathering form, fill in the fields.
 

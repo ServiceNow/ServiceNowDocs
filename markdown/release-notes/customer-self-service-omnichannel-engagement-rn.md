@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 15
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Self-service and omnichannel engagement for CSM release notes
@@ -36,7 +36,7 @@ See , [Self-service for Customer Service Management](https://raw.githubuserconte
 
 -   **Browser requirements**
 
-    Starting with the Australia release, self-service and omnichannel application don't support Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/browser-support.md).
+    Starting with the Australia release, self-service and omnichannel application don't support Internet Explorer. For more information, see .
 
 
 ## Accessibility and localization

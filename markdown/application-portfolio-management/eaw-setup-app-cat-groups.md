@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Configure application category groups
@@ -15,11 +15,6 @@ breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise
 An application category group is a collection of application categories. Category groups help with the filtering and reporting of the application categories.
 
 You can create an application category groups or edit an existing one to align it with your business requirements.
-
--   **[Add or edit an application category group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-create-app-cat-grp.md)**  
-Add or edit an application category group and align it with your business requirements. Category groups help with the filtering and reporting of the application categories
-
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
 
 **Related topics**  
 

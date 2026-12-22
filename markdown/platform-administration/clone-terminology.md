@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/platform-administrati
 release: australia
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Reference, Instance Clone, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
@@ -72,11 +72,11 @@ Data that is not cloned to your target instance.
 
 </td></tr><tr><td>
 
-Client ID / OAuth
+OAuth
 
 </td><td>
 
-An authentication method used to preserve OAuth credentials on the target instance during a clone. The identity type for OAuth is human. The **oauth\_admin** role is required to manage OAuth credentials preserved during a clone.
+The authentication method used to authorize clone requests to a target instance. OAuth replaces basic authentication and does not require a local admin account. To set up OAuth authentication for cloning, see [Set up OAuth authentication for a clone target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/setup-clone-oauth.md).
 
 </td></tr><tr><td>
 
@@ -100,7 +100,7 @@ Multi-Instance View
 
 </td><td>
 
-A feature in the Clone Admin Console that enables administrators to monitor and manage clone operations across multiple linked instances from a single primary instance, without logging in to each instance separately.
+A Clone Admin Console feature for monitoring and managing clone operations across multiple linked instances from a single primary instance. Administrators don't need to log in to each instance separately.
 
 </td></tr><tr><td>
 

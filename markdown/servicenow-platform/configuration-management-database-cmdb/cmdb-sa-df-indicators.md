@@ -7,8 +7,8 @@ release: australia
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-11-10"
+reading_time_minutes: 3
 keywords: [Data Foundations advisor dashboard indicators, DF CIs missing name location managed by group, principal class data quality indicators, DF Duplicate CIs, CIs not updated indicators]
 breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -16,6 +16,15 @@ breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration M
 # Indicators used in the CMDB success advisor for Data Foundations dashboard
 
 Indicators enable viewing of high-level metrics that highlight data quality, completeness, and integration coverage issues across principal classes and configuration items \(CIs\).
+
+## CIs included in the indicator counts
+
+Every indicator except DF CI staleness review counts a CI only when both of the following conditions are true:
+
+-   The **Operational status** field of the CI is set to Operational.
+-   The class of the CI is a principal class in the dashboard scope.
+
+The conditions in the entry for an indicator apply in addition to these two conditions.
 
 ## CMDB success advisor for Data Foundations dashboard indicators
 
@@ -25,7 +34,7 @@ Indicators enable viewing of high-level metrics that highlight data quality, com
 
 -   **DF CIs by discovery source**
 
-    Total number of CI records from principal classes, measured daily and grouped by the discovery source populating each CI.
+    Total number of CI records from principal classes, measured daily and grouped by the discovery source populating each CI.Each CI is counted once, under the single value in its **Discovery source** field. A CI with data from several sources isn't counted for each source.
 
 -   **DF CIs missing name**
 
@@ -37,11 +46,11 @@ Indicators enable viewing of high-level metrics that highlight data quality, com
 
 -   **DF CIs missing managed by group**
 
-    Total number of CI records from principal classes missing a managed by group, measured daily, where the CI does not have a managed by group assigned.
+    Total number of CI records from principal classes missing a managed by group, measured daily, where the CI does not have a managed by group assigned.The indicator checks only the **Managed by group** field. It doesn't use any other ownership field.
 
 -   **DF Duplicate CIs**
 
-    Total number of CI records within principal classes identified as duplicates based on key matching attributes, measured daily.
+    Total number of CI records within principal classes that have an open follow-on duplicate task, measured daily.The indicator doesn't detect duplicates itself. It counts a CI when the Duplicate Audit Result \[duplicate\_audit\_result\] table has a record for the CI with a follow-on task. The follow-on task in the Reconcile Duplicate Task \[reconcile\_duplicate\_task\] table must be in the Open, Work in Progress, or Pending state.On instances with many CIs, the list opened from the Duplicate CIs card shows CIs from one class only. The list shows the first class, in alphabetical order, that has duplicate CIs. Use the **Class** filter in the list to view CIs from another class. The card count includes duplicate CIs from all principal classes in the dashboard scope.
 
 -   **DF CIs not updated in last 7 days**
 
@@ -62,5 +71,11 @@ Indicators enable viewing of high-level metrics that highlight data quality, com
 -   **DF CIs not updated in last 90 days**
 
     Total number of CI records from principal classes not updated in the last 90 days, measured daily, where the update timestamp is older than 90 days.
+
+-   **DF CI staleness review**
+
+    Total number of CI records, per principal class, that the staleness query API of the CMDB flags for staleness review, measured daily. Each principal class is counted separately, without its child classes. The count is collected instead of the DF CIs not updated indicators when the CMDB Staleness Agent is active on the instance.
+
+    The CMDB Staleness Agent doesn't use this indicator. In each run, the agent selects the CIs of a CI class whose update timestamp is older than the number of days of staleness configured for that class. The agent skips CIs that meet the retirement definition of the class and CIs that have a value in the **Duplicate Of** field. The Stale CIs card and the agent calculate their counts separately.
 
 

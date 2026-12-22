@@ -92,13 +92,13 @@ This criteria searches for emails that contain the Subject line text specified i
 
 This criteria searches for emails that contain the sender's full email address \(for example, jane.doe@abc.com\) specified in the **Search text** field. For emails that meet this search criteria, the total number of phishing emails and the details of each email, including the email date received, email read status, recipient, and message ID, are returned.
 
-**Note:** You cannot use the **From** and **Recipient** fields in the same query.
+**Note:** You can't use the **From** and **Recipient** fields in the same query.
 
 -   **Recipient**
 
 This criteria searches for emails that contain the recipient's full email address \(for example, john.doe@abc.com\) specified in the **Search text** field. It also searches for emails in the To, Cc, and Bcc fields. For emails that meet this search criteria, the total number of phishing emails and the details of each email, including the email date received, email read status, recipient, and message ID, are returned.
 
-**Note:** You cannot use the **From** and **Recipient** fields in the same query.
+**Note:** You can't use the **From** and **Recipient** fields in the same query.
 
 -   **Body**
 
@@ -154,7 +154,7 @@ Search Text
 
 </td><td>
 
-The text to search for. Single quotation marks, double quotation marks, and colons are not supported.
+The text to search for. Single quotation marks, double quotation marks, and colons aren't supported.
 
 </td></tr></tbody>
 </table>10. Select **Submit**.
@@ -167,6 +167,6 @@ The text to search for. Single quotation marks, double quotation marks, and colo
 
 13. After you have created a search criteria record, two buttons appear in the Email Search form: **Delete from Email Server\(s\)** and **Search on Email Server\(s\)**.
 
-14. To search for emails in the selected server that meet the search criteria you defined, click **Search on Email Server\(s\)**.
+14. To search for emails in the selected server that meet the search criteria you defined, select **Search on Email Server\(s\)**.
 
 

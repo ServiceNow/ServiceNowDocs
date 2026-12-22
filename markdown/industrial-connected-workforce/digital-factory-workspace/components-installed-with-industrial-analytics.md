@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Industrial Analytics and Reporting, components installed, plugin dependencies]
 breadcrumb: [Industrial Analytics and Reporting, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Components installed with Industrial Analytics and Reporting

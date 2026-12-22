@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
-keywords: [Create bubble report, Create bubble visualization]
+keywords: [bubble report creation, bubble visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

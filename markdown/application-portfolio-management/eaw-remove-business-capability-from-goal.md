@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-08-03"
 reading_time_minutes: 1
 keywords: [remove business capability, goal management, enterprise architecture workspace]
-breadcrumb: [Manage goals, Using business architecture, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage goals, Using business architecture, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Remove a business capability from a goal

@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 7
 keywords: [Virtual Agent, Designer, Boolean, User input, control, node, Yes, No, prompt]
 breadcrumb: [Assistant Designer user input controls, Assistant Designer interface reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Boolean user input control

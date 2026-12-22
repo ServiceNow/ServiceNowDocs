@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-04-01"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [work prioritization example, priority defaulting, decision table rules, purchase requisition priority, sourcing request priority, procurement case priority, line item priority, business owner job code, line total amount, modification type, Planning priority fallback, SPO configuration example]
 breadcrumb: [Work prioritization, Procurement Case Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Work prioritization example

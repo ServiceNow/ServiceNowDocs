@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-10-28"
-reading_time_minutes: 11
+reading_time_minutes: 12
 breadcrumb: [Platform agentic workflows, Agentic workflows, AI assets, Enable AI experiences]
 ---
 
@@ -50,11 +50,11 @@ The agents and tools that are associated with the agentic workflow are provided 
 
 After the workflow has been activated in AI Agent Studio, use similar queries to the following to run the agentic workflow with ServiceNow Otto assistants. You can also test this workflow in AI Agent Studio with the same utterance if you have the sn.aia\_admin role.
 
-Each utterance must include the name of the table and the time frame to analyze. If the utterance doesn't include these things, the agentic workflow prompts you for more information.
+The structure of the utterance is "Analyze \[record type\] within \[time frame\]." Each utterance must include the name of the table and the time frame to analyze. If the utterance doesn't include these things, the agentic workflow prompts you for more information.
 
 The time frame specified by the user can't exceed the maximum value set by the Analysis time frame configuration.
 
-When invoking the agentic workflow, if you want to use additional filters, such as assignment group, use the name of the field in the utterance. For example, "Analyze incident trends assigned to the Hardware group" is more likely to analyze the correct records than "Analyze Hardware incident trends."
+When invoking the agentic workflow, if you want to use additional filters, such as assignment group or category, use the name of the field in the utterance. For example, "Analyze incident trends assigned to the Hardware group" is more likely to analyze the correct records than "Analyze Hardware incident trends."
 
 -   Analyze incident trends related to payment issues within the last two months
 -   Analyze case trends within the last month
@@ -67,15 +67,15 @@ To access this workflow, you must have ServiceNow Otto for Platform installed on
 
 For this agentic workflow to behave as expected, you should have at least 500 records on your task table.
 
-You must also configure Group Action Framework \(GAF\) for the tables you want to analyze. See [Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/group-action-framework.md) for more information on what GAF is and how to set it up. The Incident, Case and HR Case tables use the default GAF grouping records.
+You must also have the Group Action Framework \(GAF\) plugins installed and configured for the tables you want to analyze. See [Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/group-action-framework.md) for more information on what GAF is and how to set it up. The Incident, Case and HR Case tables use the default GAF grouping records.
 
-If you want the agentic workflow to have its own system of categorization different from the main application, you can duplicate an existing action strategy skill. Use the duplicate in the var set described in the **Additional configuration** section. This enables you to train the groupings differently for different agentic resources.
+If you want this agentic workflow to categorize records differently from the main application, you can use a custom action strategy skill. See the Additional configuration section below.
 
 **Note:** If you create a duplicate of an action strategy skill, ensure that **Optimized prediction** is enabled to use AI Search as your fallback. You can leave it unchecked if you don't use AI Search on your instance.
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.platform\_ai\_analyze\_trnds.
+Role required: sn\_uxc\_gen\_ai.platform\_ai\_analyze\_trnds
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/implement-aias-security-new.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -83,7 +83,12 @@ In the data access settings, you must also add the necessary roles to enable rea
 
 ## Additional configuration
 
-You can change different settings related to the agentic workflow by changing values for the Now Assist Skill Config Var Set. To access the variable set and make changes, do the following while in the Platform AI Agents and Skills scope:
+The Now Assist Skill Config \[sn\_nowassist\_skill\_config\] record for **Analyze Task Trends** contains two Now Assist Skill Config Var Sets \[sn\_nowassist\_skill\_config\_var\_set\]:
+
+-   **Task Trends Input Config**: Settings for the agentic workflow in general. These settings apply across all tables.
+-   **Prompt parameter configuration**: Settings for a specific input table. The default Var Set is for the Task table and applies to all task tables.
+
+To change the settings in an existing Var Set, do the following while in the Platform AI Agents and Skills scope:
 
 -   Go to the Now Assist Skill Config \[sn\_nowassist\_skill\_config\] table.
 -   Open the record named **Analyze Task Trends**.
@@ -91,7 +96,17 @@ You can change different settings related to the agentic workflow by changing va
 -   Edit the variable values.
 -   Save or update the record.
 
-Time is a required filter specification in the user utterance. If you want users to be able to filter tasks by fields other than time, you can configure a **Task Table Config** var set. The application comes with a default configuration for the Task table. If you want to create one for a specific table, you can create a Now Assist Skill Config Var Set \[sn\_nowassist\_skill\_config\_var\_set\]. The **Skill Config** is `Analyze Task Trends`, and the **Config Type** is `Prompt Parameter Configuration`.
+Changes to the default **Prompt parameter configuration** Var Set apply to all task tables. To customize the agentic workflow for specific tables, such as Incident, Case, or HR Case, create an additional Var Set for each table:
+
+1.  On the **Analyze Task Trends** record, select **New** in the Now Assist Skill Config Var Set related list.
+2.  Set **Config Type** to `Prompt Parameter Configuration`.
+3.  Set the input table and define the input fields, filter fields, and GAF skills for that table.
+
+The Var Set for a specific table overrides the settings for the general task table.
+
+You can use custom GAF action strategy skills in any **Prompt parameter configuration** Var Set. For example, to train groupings for this agentic workflow separately from the main application, duplicate an existing action strategy skill and specify it in the Var Set. See [Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/group-action-framework.md).
+
+**Note:** If you use AI Search on your instance, make sure **Optimized prediction** is selected in the duplicated action strategy skill so that AI Search is the fallback. If you don't use AI Search, you can leave it cleared.
 
 <table><thead><tr><th>
 
@@ -111,7 +126,7 @@ Post Analysis Actions
 
 </td><td>
 
-List of possible follow-up actions a user can take before the agentic workflow completes.
+List of possible follow-up actions a user can take after the analysis is generated.
 
 </td><td>
 
@@ -126,7 +141,7 @@ Analysis Time Frame
 
 </td><td>
 
-Range of time, in months, for the trends analyzer to look at records to identify trends. You can specify smaller ranges when running the agentic workflow, but this value defines the maximum limit.
+Range of time, in months, for the trends analyzer to look at records to identify trends. You can specify smaller ranges when running the agentic workflow, but this value defines the maximum lookback limit. Time beyond this limit is excluded from analysis, even if it is specified in the user utterance.
 
 </td><td>
 
@@ -155,14 +170,14 @@ GAF Record Limit
 
 </td><td>
 
-Number of records analyzed per GAF record grouping. See the previous **Prerequisites and setup** section.
+Number of records analyzed per GAF record grouping.
 
 </td><td>
 
 8
 
 </td></tr></tbody>
-</table><table><thead><tr><th>
+</table><table id="prompt-parameter-configuration"><thead><tr><th>
 
 Config field
 
@@ -180,7 +195,7 @@ Input Table
 
 </td><td>
 
-Table that these potential filter conditions belong to
+Table that this Var Set applies to
 
 </td><td>
 
@@ -204,7 +219,7 @@ Filter Fields
 
 </td><td>
 
-Fields that users can include when invoking the agentic workflow
+Additional fields that users can include when invoking the agentic workflow
 
  If you want to add new fields, use the dot-walked display-label format like the default values.
 
@@ -220,7 +235,9 @@ Group Skill ID
 
 </td><td>
 
-The Group Action Framework grouping skill dedicated to arranging records into categories
+The Group Action Framework grouping skill dedicated to arranging records into categories. You can specify a custom skill.
+
+ See [Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/group-action-framework.md) for information about setting up GAF.
 
 </td><td>
 
@@ -232,9 +249,7 @@ Action Skill ID
 
 </td><td>
 
-The Group Action Framework action skill dedicated to selecting and mapping representative records for each group and summarizing them
-
- See [Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/group-action-framework.md) for information about setting up GAF.
+The Group Action Framework action skill dedicated to selecting and mapping representative records for each group and summarizing them. You can specify a custom skill.
 
 </td><td>
 
@@ -272,11 +287,11 @@ The first step of the guided setup includes a complete list of included AI agent
 
 ## In-product agentic AI and UI actions
 
-Agentic workflows can be accessed in the Core UI and in workspaces in the AI Activity panel. From there, you can track their progress, provide or review input, and see the results of the work performed. For more information, see [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/in-product-agentic-ai.md) for more details about the AI Activity panel.
+By default, after the agentic workflow is activated, it is accessible in the ServiceNow Otto panel.
 
 To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow
 
-If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-inproduct-aia.md).
+If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-inproduct-aia.md).
 
 ## Testing the Analyze task trends agentic workflow
 
@@ -286,7 +301,9 @@ If you want to evaluate the agentic workflow over many different execution logs,
 
 ## Troubleshooting
 
-When running this agentic workflow, it's possible to see an error that states "I couldn't analyze as I didn't have the required resources." This error occurs when GAF isn't configured for the table you want to analyze. See [Configure Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-gaf.md) for steps to configure GAF for the table. If you're still having issues after GAF is configured, reach out to Now Support.
+When running this agentic workflow, it's possible to see an error that states "I couldn't analyze as I didn't have the required resources." This error can occur when GAF isn't configured for the table you want to analyze. See [Configure Group Action Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-gaf.md) for steps to configure GAF for the table. If you're still having issues after GAF is configured, reach out to Now Support.
+
+You can also see a similar error if the filters specified in the utterance result in 0 records. Verify that there are records that match the filters you specified.
 
 ## AI agents used in the Analyze task trends agentic workflow
 

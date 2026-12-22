@@ -9,6 +9,7 @@ last_updated: "2026-07-08"
 reading_time_minutes: 2
 keywords: [fulfill audit mobile, retail mobile, location auditor, take questionnaire, assign to me]
 breadcrumb: [Manage Store Audit, Retail]
+category: translation-type:source
 ---
 
 # Complete a store audit from Retail Mobile

@@ -18,7 +18,7 @@ Resource generators provide resources such as a knowledge article, a set of case
 
 Another way to think of a resource generator is as a function with inputs and outputs. For example, you can create a resource generator that predicts a knowledge article and then use that knowledge article as a recommended action for a case.
 
-You can select a resource generator from the list or create a resource generator. For a complete list of resource generators that are included with the Recommended Actions application, see [Components installed with Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/ra-csm-installed-components.md).
+You can select a resource generator from the list or [create a resource generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/ra-csm-resource-generators-create.md). For a complete list of resource generators that are included with the Recommended Actions application, see [Components installed with Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/ra-csm-installed-components.md).
 
 ## Resource generator types
 
@@ -196,7 +196,7 @@ The subflow applies to the following ML-based resource generators:
 -   Similarity with Trend
 -   Task Intelligence Similarity with Trend
 
-The **sn\_nb\_action\_adv.similarity\_prediction.timeout** system property controls the timeout value of the subflow. The default value is set to 1000ms.
+The **sn\_nb\_action\_adv.similarity\_prediction.timeout** system property controls the timeout value of the subflow. The default value is set to 3s.
 
 **Related topics**  
 

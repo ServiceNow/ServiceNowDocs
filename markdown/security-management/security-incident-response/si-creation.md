@@ -34,7 +34,7 @@ Description
 
 </td><td>
 
-On the Security Incident list, select **New** to create a new security incident.
+On the Security Incident list, select **New** to create a security incident.
 
 </td></tr><tr><td>
 
@@ -50,7 +50,10 @@ You can create security incidents by selecting from categories of security threa
 
 </td><td>
 
-On the Incident form in incident management, select **Create Security Incident** to create a new security incident.**Note:** You can avoid duplicate security incidents creation by enabling the `sn_si.disable_duplicate_security_incident` system property.
+On the Incident form in incident management, select **Create Security Incident** to create a security incident.**Note:**
+
+-   You can avoid duplicate security incidents creation by enabling the `sn_si.disable_duplicate_security_incident` system property.
+-   When you create a security incident from an incident, you must enter a reason. The reason is added to the security incident work notes.
 
 </td></tr><tr><td>
 
@@ -58,7 +61,7 @@ On the Incident form in incident management, select **Create Security Incident**
 
 </td><td>
 
-On the Security Request form, select **Convert to Security Incident** to create a new security incident.
+On the Security Request form, select **Convert to Security Incident** to create a security incident.
 
 </td></tr><tr><td>
 
@@ -74,7 +77,7 @@ On the Event Management Alerts form, select **Create Security incident** to crea
 
 </td><td>
 
-On the Event Management Alert form, select **Create Security Incident** to create a new security incident.
+On the Event Management Alert form, select **Create Security Incident** to create a security incident.
 
 </td></tr><tr><td>
 
@@ -82,7 +85,7 @@ Manually converted from a vulnerability record \(if the Vulnerability Response p
 
 </td><td>
 
-On the Vulnerability Items form, select **Create Security Incident** to create a new security incident.
+On the Vulnerability Items form, select **Create Security Incident** to create a security incident.
 
 </td></tr></tbody>
 </table>## Automatic creation of security incidents

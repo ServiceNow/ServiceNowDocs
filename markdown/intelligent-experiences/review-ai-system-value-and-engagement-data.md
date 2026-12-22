@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/review-ai-system-value-and-engagement-data.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Use, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Review AI system value and engagement data
@@ -16,10 +17,9 @@ Review productivity gains, cost savings, and engagement results for AI systems. 
 
 ## Before you begin
 
--   You must have the AI steward role or the product owner role. Users without one of these roles can't open Control Tower.
--   If you have the product owner role, at least one AI system must list you in the **Managed by** field.
+-   If you have the sn\_ai\_asset\_mgmt.ai\_asset\_owner role, at least one AI system must list you in the **Managed by** field.
 
-Role required: sn\_ai\_governance.ai\_steward or the product owner \(sn\_ai\_governance\_ai\_asset\_owner\)
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -34,7 +34,7 @@ For both roles, only AI systems in the Deployed state contribute to calculations
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Insights** &gt; **Value**.
 

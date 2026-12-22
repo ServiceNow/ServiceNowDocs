@@ -114,7 +114,7 @@ Brief description of this group.
 
 
 -   **[Create security tag rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/create-security-tag-rules.md)**  
-Security tag rules provide filtering for security tag access.
+Security tag rules automatically apply a security tag to records that match the rule conditions.
 -   **[Import security tag rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/import-security-tag-rules.md)**  
 You can import security tag rules from other tables in your deployment.
 

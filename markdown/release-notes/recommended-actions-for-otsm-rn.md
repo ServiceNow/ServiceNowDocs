@@ -1,49 +1,45 @@
 ---
-title: Recommended Actions for Operational Technology Service Management \(OTSM\) release notes
-description: The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.
+title: Recommended Actions for OTSM release notes
+description: The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application allows you to set up and apply real-time actionable recommendations. See the following sections for release notes by version.AI skills, agents, and workflows are off by default.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.The ServiceNow Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/recommended-actions-for-otsm-rn.html
 release: australia
 topic_type: topic
-last_updated: "2026-03-12"
-reading_time_minutes: 4
-breadcrumb: [Operational Technology release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-12-02"
+reading_time_minutes: 3
+breadcrumb: [Operational Technology release notes, Product release notes]
 ---
 
-# Recommended Actions for Operational Technology Service Management \(OTSM\) release notes
+# Recommended Actions for OTSM release notes
 
-The ServiceNow® Recommended Actions for Operational Technology Service Management \(OTSM\) application enables you to set up and apply real-time, actionable recommendations. These recommendations help you speed up the triage process and resolve issues quickly across various records in the Industrial Workspace, including Operational Technology \(OT\) incidents. Recommended Actions for OTSM was enhanced and updated in the Australia release.
+The ServiceNow® Recommended Actions for Operational Technology Service Management \(OTSM\) application allows you to set up and apply real-time actionable recommendations. See the following sections for release notes by version.
 
-## About Recommended Actions for Operational Technology Service Management \(OTSM\)
+## About Recommended Actions for OTSM
 
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
+-   When creating or updating OT incidents in the Industrial Workspace, access relevant recommendations available in the **Recommendations** panel.
+-   With AI Enhanced Recommended Actions for OTSM, contextualize how an external document is relevant to an OT incident.
 
-[Australia Patch 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-6.md)
-
--   The Now LLM Service is being prepared for future deprecation.
-
-[Australia Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-4.md)
-
--   The Now LLM Service is no longer the default model provider for new or inactive AI assets.
-
-Australia Early Availability
-
--   Use the AI Enhanced Recommended Actions for OTSM feature to access external sources related to an OT incident and review why the document is relevant to the incident.
-
-See [Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/recommended-actions-for-otsm.md) and [AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/ai-enhanced-ra-otsm-landing.md) for more information.
-
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
+See [Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/recommended-actions-for-otsm.md) for more information.
 
 ## Activation and other requirements
 
-**Important:** Recommended Actions for OTSM and AI Enhanced Recommended Actions for OTSM are available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
-
 -   **Activation information**
 
-    Install Recommended Actions for OTSM and AI Enhanced Recommended Actions for OTSM by requesting them from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+    Recommended Actions for OTSM and AI Enhanced Recommended Actions for OTSM are available with Operational Technology Incident Management.
 
 
 **Parent Topic:**[Operational Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/operational-technology-rn-landing.md)
+
+## December 2026
+
+AI skills, agents, and workflows are off by default.
+
+### What's changed
+
+-   **Agents and skills no longer active by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## September 2026
 

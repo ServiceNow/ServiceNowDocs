@@ -9,6 +9,7 @@ last_updated: "2026-07-14"
 reading_time_minutes: 2
 keywords: [playbook pages, playbook templates, playbook components, layouts]
 breadcrumb: [Playbooks on Configurable Workspace, Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Pages, templates, and components

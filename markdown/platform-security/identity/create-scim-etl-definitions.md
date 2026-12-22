@@ -18,9 +18,9 @@ Use the SCIM ETL definitions to map the custom attributes with the sys\_user or 
 
 ## Before you begin
 
-Role required: scim\_config\_admin
+Role required: scim\_admin
 
-**Warning:** Grant this role carefully. The scim\_config\_admin role is equivalent to giving the user the admin role, where the scim\_config\_admin role can insert new records into the tables that can bypass business logic or ACL protection.
+**Warning:** Grant this role carefully. The scim\_admin role is equivalent to giving the user the admin role, where the scim\_admin role can insert new records into the tables that can bypass business logic or ACL protection.
 
 **Note:**
 

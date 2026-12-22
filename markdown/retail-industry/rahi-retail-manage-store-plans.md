@@ -1,5 +1,5 @@
 ---
-title: Manage store plans
+title: Create and manage store plans
 description: Manage store plans to plan and schedule generation of cases and tasks to simplify manual efforts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/rahi-retail-manage-store-plans.html
@@ -8,14 +8,19 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
-# Manage store plans
+# Create and manage store plans
 
 Manage store plans to plan and schedule generation of cases and tasks to simplify manual efforts.
 
--   **[Manage store plans to generate cases and tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plan-authoring.md)**  
-Manage store plans to plan and schedule generation of cases and tasks to simplify manual efforts.
+To create a store plan, see [Create a store plan from the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/create-plan-workspace.md). After you create the plan, add the case and task details, add the affected stores, schedule the plan, and review the plan details.
+
+To work with a store plan that already exists, see [Monitor a published store plan across multiple stores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-monitor-published-store-plan.md), [Clone a store plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-clone-store-plan.md), or [Delete or deactivate a store plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-deactivate-a-store-plan.md).
+
+-   **[Create a store plan from the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/create-plan-workspace.md)**  
+The HQ manager creates a new plan for case and task generation.
 -   **[Monitor a published store plan across multiple stores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-monitor-published-store-plan.md)**  
 Audit or review previously published schedules as needed using the CSM/FSM Configurable Workspace.
 -   **[Clone a store plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-clone-store-plan.md)**  

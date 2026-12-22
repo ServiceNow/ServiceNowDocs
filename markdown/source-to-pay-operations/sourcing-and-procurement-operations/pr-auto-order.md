@@ -11,6 +11,7 @@ last_updated: "2026-04-21"
 reading_time_minutes: 2
 keywords: [auto-order, purchase requisition, purchase order, automatic PO creation, requisition auto-order]
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase requisition auto-order

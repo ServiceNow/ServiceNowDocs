@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -27,6 +27,8 @@ Role required: sn\_apw\_advanced.eap\_admin
 By default, the epic methodology for an EAP configuration is set to **SAFe** and all epics created for this configuration are SAFe epics. Based on how your Agile teams prefer to work, you can change the epic methodology to Scrum or retain it as SAFe.
 
 **Note:** The epic methodology for an EAP configuration can be updated only if there are no work items associated with it. SAFe and Scrum use different work item hierarchies, so changing the methodology after adding epics, capabilities, or stories would break their existing parent-child rollup.
+
+The epic methodology of a configuration applies to epics that belong to a team in that configuration. Epics that you create in the Epic table \(`rm_epic`\) and sync to Strategic Planning aren't linked to a configuration, so they default to Scrum. After you create an epic, you can't change its methodology.
 
 Consider the following before you choose an epic methodology for your configuration:
 

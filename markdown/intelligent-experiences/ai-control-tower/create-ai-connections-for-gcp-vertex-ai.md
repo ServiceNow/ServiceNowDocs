@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for GCP Vertex AI \(v1.2.4\)
-description: Create an AI connection for GCP Vertex AI in Control Tower using the  AI Service Graph Connector for GCP Vertex AI \(version 1.2.4\)
+description: Create an AI connection for GCP Vertex AI in Super Intelligence Control Tower using the  AI Service Graph Connector for GCP Vertex AI \(version 1.2.4\)
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-connections-for-gcp-vertex-ai.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Now Assist, generative AI]
-breadcrumb: [GCP Vertex AI, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [GCP Vertex AI, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for GCP Vertex AI \(v1.2.4\)
 
-Create an AI connection for GCP Vertex AI in Control Tower using the  AI Service Graph Connector for GCP Vertex AI \(version 1.2.4\)
+Create an AI connection for GCP Vertex AI in Super Intelligence Control Tower using the  AI Service Graph Connector for GCP Vertex AI \(version 1.2.4\)
 
 ## Before you begin
 
@@ -23,7 +23,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **AI Connector for Google** from the available connectors and then select **Create connection**.
 

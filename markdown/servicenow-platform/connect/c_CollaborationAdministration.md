@@ -64,15 +64,15 @@ To create record conversations, users must have access to the **Follow** button 
 
 2.  Perform the appropriate action for the list version.
 
-<table id="choicetable_g3c_qhc_mv"><thead><tr><th align="left" id="d562819e267">
+<table id="choicetable_g3c_qhc_mv"><thead><tr><th align="left" id="d570854e267">
 
 Version
 
-</th><th align="left" id="d562819e270">
+</th><th align="left" id="d570854e270">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d562819e276">
+</th></tr></thead><tbody><tr><td id="d570854e276">
 
 **List v3**
 
@@ -82,7 +82,7 @@ Action
 2.  In the Configure window, click **Dictionary**.
 
 
-</td></tr><tr><td id="d562819e300">
+</td></tr><tr><td id="d570854e300">
 
 **List v2**
 

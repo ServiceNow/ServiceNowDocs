@@ -122,7 +122,5 @@ Not applicable.
 **Related topics**  
 
 
-[Jenkins Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/jenkins-v1-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.jenkins-v1-spoke]
 

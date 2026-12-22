@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Supplier Lifecycle Operations, SLO, Source-to-Pay Workspace, automated KPI templates, Quantitative, Performance domain, Collection frequency, Data collection type]
-breadcrumb: [KPI templates, Configure Supplier Relationship and Performance Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [KPI templates, Supplier Relationship and Performance Management configuration, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Create automated KPI templates

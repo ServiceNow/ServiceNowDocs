@@ -113,8 +113,6 @@ Reclaim unused SaaS and SSO subscriptions in the Software Asset Workspace.
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

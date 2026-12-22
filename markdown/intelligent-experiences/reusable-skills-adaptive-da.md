@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-09-28"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [reusable skills, adaptive desktop actions, recording, matching skill, saved steps]
-breadcrumb: [Adaptive desktop actions for desktop and web, Configure, AI Desktop Actions, Enable AI experiences]
+breadcrumb: [Adaptive desktop actions for desktop and web, Explore, AI Desktop Actions, Enable AI experiences]
 ---
 
 # Reusable skills in adaptive desktop actions
@@ -65,8 +65,6 @@ Consider the following when you use reusable skills:
 
 -   The AI agent might not find a matching skill even when one exists for the same intent. When this happens, the AI agent plans and runs the steps as usual and records the run.
 -   Saved steps rely on the accessibility information that a desktop application provides, such as field labels or a unique ID for each field. If a desktop application doesn't provide this information, saved steps might enter data in the wrong field. For example, a phone number might be entered in an email address field. This consideration doesn't apply to web applications in Google Chrome.
-
-**Parent Topic:**[Configuring AI Desktop Actions for adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ad-adaptive-path-desktop-da.md)
 
 **Related topics**  
 

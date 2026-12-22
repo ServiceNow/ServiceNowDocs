@@ -122,7 +122,5 @@ Not applicable.
 **Related topics**  
 
 
-[GovNotify Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/gov-notify.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.gov-notify]
 

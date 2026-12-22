@@ -1,6 +1,6 @@
 ---
-title: System properties for Super Intelligence Control Tower
-description: Several system properties that affect core Control Tower are available.
+title: System properties
+description: Several system properties that affect Super Intelligence Control Tower are available.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-reference-system-properties.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-06-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# System properties for Super Intelligence Control Tower
+# System properties
 
-Several system properties that affect core Control Tower are available.
+Several system properties that affect Super Intelligence Control Tower are available.
 
 These properties exist in the System Properties \[sys\_properties\] table. The admin role is necessary to set system properties.
 
@@ -43,7 +44,7 @@ glide.oauth.tool.scan.guardian.enabled
 
 </td><td>
 
-Controls whether MCP server tool scanning is performed by AI Guardian. For more information, see .-   Type: Boolean
+Controls whether MCP server tool scanning is performed by AI Guardian. For more information, see [AI Guardian](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-guardian.md).-   Type: Boolean
 -   Default value: false
 -   Location: The System Properties \[sys\_properties\] table
 

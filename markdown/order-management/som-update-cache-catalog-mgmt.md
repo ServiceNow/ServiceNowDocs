@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Caching in Product Catalog Management, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Update a cache in Product Catalog Management
@@ -22,15 +24,15 @@ Role required: sn\_prd\_pm.product-catalog\_admin, sn\_prd\_pm.product-catalog\_
 
 1.  Navigate to the record that you updated.
 
-<table id="choicetable_tty_nql_p1c"><thead><tr><th align="left" id="d121540e59">
+<table id="choicetable_tty_nql_p1c"><thead><tr><th align="left" id="d124410e63">
 
 Feature change
 
-</th><th align="left" id="d121540e62">
+</th><th align="left" id="d124410e66">
 
 Navigate to
 
-</th></tr></thead><tbody><tr><td id="d121540e68">
+</th></tr></thead><tbody><tr><td id="d124410e72">
 
 **Unit of Measure \(UOM\) for a product offering**
 
@@ -40,7 +42,7 @@ Navigate to
 2.  Select the product offering record that you just updated.
 
 
-</td></tr><tr><td id="d121540e98">
+</td></tr><tr><td id="d124410e102">
 
 **Product offering catalog changes-   Catalog to category
 -   Category to sub-category

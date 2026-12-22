@@ -1,6 +1,6 @@
 ---
-title: Configuring Risk and Compliance in Control Tower
-description: Risk and Compliance information appears in Control Tower only when the required governance applications, frameworks, and data are available in your environment.
+title: Configuring Risk and Compliance
+description: Risk and Compliance information appears in Super Intelligence Control Tower only when the required governance applications, frameworks, and data are available in your environment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/gov-airc-configuring.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [configure]
 breadcrumb: [Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Configuring Risk and Compliance in Control Tower
+# Configuring Risk and Compliance
 
-Risk and Compliance information appears in Control Tower only when the required governance applications, frameworks, and data are available in your environment.
+Risk and Compliance information appears in Super Intelligence Control Tower only when the required governance applications, frameworks, and data are available in your environment.
 
 ## Configuration overview
 
@@ -38,5 +39,5 @@ If the necessary governance information isn't yet available, incomplete states m
 
 Risk and Compliance information depends on AI Risk and Compliance being installed and, for life-cycle-driven governance, integrated with Control Tower. Some capabilities also depend on additional plugins, such as the AI Risk and Asset Management for Now Assist plugin and, in new IRM deployments, the IRM Standard plugin for AI intake request forms. For the full list of dependencies, see [Governing AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-governing-ai-assets.md).
 
-For more information about configuring AI Risk and Compliance, see [Configuring AI Risk and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/configuring-ai-risk-and-compliance.md).
+For more information about configuring AI Risk and Compliance, see .
 

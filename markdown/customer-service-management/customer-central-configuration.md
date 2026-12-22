@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/customer-central-configuration.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 4
 breadcrumb: [Customer Central, CSM Configurable Workspace features, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -32,7 +32,7 @@ To configure this property on the Front-line case page:
 3.  Open the Front-line case page.
 4.  Select the **Customer History** component.
 5.  Navigate to the Properties panel.
-6.  Capture the last refresh timestamp by enabling the **Refresh Requested** property.
+6.  Capture the last refresh timestamp by enabling the **Refresh requested** property.
 7.  Customize the refresh behavior by adding or modifying event handlers under the Events tab.
 
 To configure this property on the CSM default record page:
@@ -40,7 +40,7 @@ To configure this property on the CSM default record page:
 1.  Select **Customer Central**.
 2.  Open the Customer history section.
 3.  Navigate to the Properties panel.
-4.  Capture the last refresh timestamp by enabling the **Refresh Requested** property.
+4.  Capture the last refresh timestamp by enabling the **Refresh requested** property.
 5.  Customize the refresh behavior by adding or modifying event handlers under the Events tab.
 
 ## Header title
@@ -95,13 +95,13 @@ To apply a preset:
 
 Default values are set for all fields to help prevent errors by ensuring that fields are never left null or empty.
 
-## New empty state for context fields
+## Empty state for context fields
 
-\[Omitted image "cust-central-empty-state-field-feature.png"\] Alt text: New empty state for context fields
+\[Omitted image "cust-central-empty-state-field-feature.png"\] Alt text: Empty state for context fields
 
 On the agent side, when viewing a case, customer history or activity data loads automatically if available. If there’s no activity, the system shows `No activities found`. If no account, contact, or consumer is selected, it displays `No customer identified yet`. This behavior is part of the empty state feature, guiding users to select or add context \(account, contact, or consumer\) to proceed.
 
-Admins can now configure cases to handle scenarios where customer contact or name fields are empty. Instead of leaving the fields empty, the system prompts users to add the relevant account or contact information.
+Admins can configure cases to handle scenarios where customer contact or name fields are empty by using the **Show empty context screen** property of the Customer History component in UI Builder. Instead of leaving the fields empty, the system prompts users to add the relevant account or contact information.
 
 ## Show with activity creation date
 
@@ -112,7 +112,7 @@ The **Show with activity creation date** property, available in UI Builder, enab
 
 ## Activity time period
 
-The **Activity time period** field in the Customer History component enables admins to define how customer activities are grouped for agents in the CSM Workspace. By default, activities appear by day, but you can change this to group them by quarter or by year.
+The **Activity time period** field in the Customer History component enables admins to define how customer activities are grouped for agents in CSM Configurable Workspace. By default, activities appear by day, but you can change this to group them by quarter or by year.
 
 To configure the filter in the Front-line case page:
 
@@ -123,7 +123,7 @@ To configure the filter in the Front-line case page:
 5.  Navigate to the Properties panel.
 6.  From the Activity time period drop-down, select one of the following options:
     -   **Day**: Enables an additional field where you can enter a date in `DD:MM:YYYY` format.
-    -   **Monthly**: Groups activities by month.
+    -   **Month**: Groups activities by month.
     -   **Quarter**: Groups activities by calendar quarter.
     -   **Year**: Groups activities by calendar year.
 
@@ -134,7 +134,7 @@ To configure this property on the CSM default record page:
 3.  Navigate to the Properties panel.
 4.  From the Activity time period drop-down, select one of the following options:
     -   **Day**: Enables an additional field where you can enter a date in `DD:MM:YYYY` format.
-    -   **Monthly**: Groups activities by month.
+    -   **Month**: Groups activities by month.
     -   **Quarter**: Groups activities by calendar quarter.
     -   **Year**: Groups activities by calendar year.
 

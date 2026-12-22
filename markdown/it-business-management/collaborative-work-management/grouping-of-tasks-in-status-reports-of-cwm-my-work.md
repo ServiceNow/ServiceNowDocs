@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Reference, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Reference, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Grouping of tasks in status reports of CWM My Work

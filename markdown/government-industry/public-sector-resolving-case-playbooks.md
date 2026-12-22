@@ -82,15 +82,15 @@ Role required: admin, sn\_gsm.constituent\_agent, sn\_gsm.business\_agent, sn\_g
 
 2.  Do one of the following actions depending on whether or not you have duplicate cases.
 
-<table id="choicetable_lk3_nsm_gwb"><thead><tr><th align="left" id="d28011e369">
+<table id="choicetable_lk3_nsm_gwb"><thead><tr><th align="left" id="d28820e369">
 
 Options
 
-</th><th align="left" id="d28011e372">
+</th><th align="left" id="d28820e372">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28011e378">
+</th></tr></thead><tbody><tr><td id="d28820e378">
 
 **If there are no duplicate cases**
 
@@ -98,7 +98,7 @@ Steps
 
 Select **Request inspection**, then check the box to confirm that there are no similar service requests.
 
-</td></tr><tr><td id="d28011e390">
+</td></tr><tr><td id="d28820e390">
 
 **If there are duplicate cases**
 
@@ -120,15 +120,15 @@ In the Decision stage, the Resolution code is `Void/Cancelled, Duplicate Issue` 
 
 4.  Do one of the following actions depending on whether a field service agent must be dispatched to the service request location.
 
-<table id="choicetable_srl_gtm_gwb"><thead><tr><th align="left" id="d28011e485">
+<table id="choicetable_srl_gtm_gwb"><thead><tr><th align="left" id="d28820e485">
 
 Option
 
-</th><th align="left" id="d28011e488">
+</th><th align="left" id="d28820e488">
 
  
 
-</th></tr></thead><tbody><tr><td id="d28011e493">
+</th></tr></thead><tbody><tr><td id="d28820e493">
 
 **If a field service agent must be dispatched**
 
@@ -142,7 +142,7 @@ Option
 3.  Once the work order has been fulfilled, select **Move to process** to move to the next activity.
 
 
-</td></tr><tr><td id="d28011e522">
+</td></tr><tr><td id="d28820e522">
 
 **If no field service agent must be dispatched**
 
@@ -172,15 +172,15 @@ Role required: admin, sn\_gsm.constituent\_agent, sn\_gsm.business\_agent, sn\_g
 
 2.  Do one of the following actions depending on whether a resource approval is required to proceed.
 
-<table id="choicetable_tpm_25m_gwb"><thead><tr><th align="left" id="d28011e630">
+<table id="choicetable_tpm_25m_gwb"><thead><tr><th align="left" id="d28820e630">
 
 Options
 
-</th><th align="left" id="d28011e633">
+</th><th align="left" id="d28820e633">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28011e639">
+</th></tr></thead><tbody><tr><td id="d28820e639">
 
 **If a resource approval is required**
 
@@ -190,7 +190,7 @@ Steps
 2.  After all approvals have been received, select **Start work** to move to the **Perform work** activity.
 
 
-</td></tr><tr><td id="d28011e669">
+</td></tr><tr><td id="d28820e669">
 
 **If a resource approval is not required**
 
@@ -203,15 +203,15 @@ If no approvals are needed, select **Start work** to bypass the **Approve resour
 
 4.  Do one of the following actions depending on whether a field service agent must be dispatched to the service request location.
 
-<table id="choicetable_tgk_p5m_gwb"><thead><tr><th align="left" id="d28011e702">
+<table id="choicetable_tgk_p5m_gwb"><thead><tr><th align="left" id="d28820e702">
 
 Options
 
-</th><th align="left" id="d28011e705">
+</th><th align="left" id="d28820e705">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d28011e711">
+</th></tr></thead><tbody><tr><td id="d28820e711">
 
 **If a field service agent must be dispatched to the request location**
 
@@ -221,7 +221,7 @@ Steps
 2.  Fill in the required information and select **Submit**.
 
 
-</td></tr><tr><td id="d28011e735">
+</td></tr><tr><td id="d28820e735">
 
 **If no field service agent must be dispatched**
 

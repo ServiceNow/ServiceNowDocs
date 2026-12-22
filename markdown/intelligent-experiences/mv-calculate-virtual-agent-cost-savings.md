@@ -9,6 +9,7 @@ last_updated: "2026-09-23"
 reading_time_minutes: 1
 keywords: [calculate, cost savings, value, Conversational Evaluator, Control Tower]
 breadcrumb: [Evaluate conversations, Use, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Calculate Virtual Agent cost savings
@@ -25,7 +26,7 @@ The **Impact** view shows the total hours saved by Virtual Agent conversations. 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Insights** &gt; **ServiceNow AI** &gt; **** &gt; **Evaluation**.
 
 2.  Select the **Evaluation** tab.
 

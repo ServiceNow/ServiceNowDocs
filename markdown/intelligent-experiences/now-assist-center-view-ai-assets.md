@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/now-assist-center-view-ai-assets.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-07"
 reading_time_minutes: 5
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
@@ -67,7 +67,7 @@ Displays the total number of each asset type and a full list of all assets in yo
 
 </td></tr><tr><td>
 
-Agents
+AI agents
 
 </td><td>
 
@@ -215,9 +215,5 @@ Displays a list of all knowledge graphs.
 
 [Create an asset in AI Admin Center \(Lux UI\)]()
 
-[Create an intent in AI Admin Center \(Lux UI\)]()
-
-[Edit an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+[Managing intents in AI Admin Center \(Lux UI\)]()
 

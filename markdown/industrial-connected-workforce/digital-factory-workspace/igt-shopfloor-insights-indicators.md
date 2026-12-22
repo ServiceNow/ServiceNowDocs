@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [shopfloor insights, indicators, visualizations]
 breadcrumb: [Industrial Guided Tasks, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Shopfloor insights indicators and visualizations

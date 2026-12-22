@@ -9,6 +9,7 @@ last_updated: "2026-05-05"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Tutorial for Build Agent in ServiceNow Studio

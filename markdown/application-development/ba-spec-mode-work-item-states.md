@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ba-spec-mode-work-item-states.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-06"
-reading_time_minutes: 2
+last_updated: "2026-12-01"
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, Autonomous Engineer, work item states, plan states, plan dashboard, plan execution, background agent, ATF tests, update set, draft, queued, in progress, needs validation, blocked, cancelled]
 audience: programmer
 breadcrumb: [Reference, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer plan and work item states
@@ -38,7 +39,7 @@ The Autonomous Engineer dashboard displays the current state of the plan.
 
 -   **Cancelled**
 
-    The plan is cancelled and does not execute.
+    The plan is cancelled and does not execute.Cancelling a plan also cancels the active work items in the plan. Work items that are complete or in the Needs validation state aren't affected.
 
 
 ## Work item states
@@ -47,7 +48,7 @@ Each work item moves through states during plan execution. The plan dashboard di
 
 -   **Draft**
 
-    The work item is generated during planning and is not yet queued for execution.
+    The work item is generated during planning and is not yet queued for execution.A work item that you edit returns to this state.
 
 -   **Ready**
 
@@ -59,7 +60,7 @@ Each work item moves through states during plan execution. The plan dashboard di
 
 -   **Waiting**
 
-    The work item has unmet dependencies and can't begin execution until those dependencies are complete.
+    The work item has unmet dependencies and can't begin execution until those dependencies are complete.To enable dependent work items to advance to the pending review state without waiting for a parent work item to reach the completed state, see [Enable auto-advance for work item execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/enable-auto-advance.md).
 
 -   **In progress**
 
@@ -73,6 +74,8 @@ Each work item moves through states during plan execution. The plan dashboard di
 
     You have reviewed and approved the work item. Its artifacts are included in the plan update set.
 
+    **Note:** All ATF tests for a work item must be passing to be completed.
+
 -   **Blocked \(user input\)**
 
     The background agent requires information from you before it can continue. A notification appears in the chat panel.
@@ -81,13 +84,17 @@ Each work item moves through states during plan execution. The plan dashboard di
 
     The background agent encountered an error it can't self-heal. Open the work item or ask Build Agent in the chat panel for details, then ask Build Agent to retry.
 
+-   **Retrying**
+
+    The background agent encountered an error and Autonomous Engineer is retrying the work item automatically. Autonomous Engineer makes three retry attempts before the work item moves to the Stopped state.
+
 -   **Stopped**
 
-    The background agent encountered an error and stopped execution. Autonomous Engineer retries the work item automatically before displaying it for manual intervention. If the work item can't be resolved after the automatic retry limit is reached, it appears in the plan dashboard and the chat panel for your review.
+    The background agent encountered an error and stopped execution. Autonomous Engineer retries the work item automatically before displaying it for manual intervention. If the work item can't be resolved after the automatic retry limit is reached, it appears in the plan dashboard and the chat panel for your review.If a work item wasn't resolved after the automatic retry limit was reached, it appears in the plan dashboard and the chat panel for your review. The chat panel also displays a card that summarizes the error and suggests a next action.
 
 -   **Cancelled**
 
-    The work item is cancelled and does not execute. Cancelled work items aren't included in the plan update set.
+    The work item is cancelled and does not execute. Cancelled work items aren't included in the plan update set.Cancelling a work item also cancels the dependent work items.
 
 
 **Parent Topic:**[Autonomous Engineer reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/autonomous-engineer-reference-landing.md)

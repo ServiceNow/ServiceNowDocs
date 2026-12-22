@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-domain-separation.html
 release: australia
 topic_type: reference
-last_updated: "2026-09-08"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 keywords: [domain separation, sys\_domain, sys\_override, Autonomous Engineer, Fluent]
 audience: programmer
 breadcrumb: [Reference, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Domain separation support in Autonomous Engineer
@@ -29,6 +30,10 @@ Review the following when developing applications for instances that use domain 
 -   Domain separation applies to APIs and record types that support it. Not all APIs or records support domain assignment.
 -   When you set a domain on a record, it applies to that record within the defined domain scope. Records set to the Global domain are accessible across all domains.
 -   Use `sys_override` to override domain-controlled values on records where overrides are permitted.
+
+## Additional domain separation details
+
+For additional domain separation details in Build Agent, which provides the foundation for Autonomous Engineer, see [Domain separation and Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-domain-separation.md).
 
 For more general information about domain separation, see [Exploring domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/c_DomainSeparation.md).
 

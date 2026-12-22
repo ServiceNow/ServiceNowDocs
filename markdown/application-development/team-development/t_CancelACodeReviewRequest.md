@@ -7,14 +7,14 @@ release: australia
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # Cancel a code review request
 
-Developers can cancel any push they submitted that is in the Awaiting Code Review stage.
+Developers can cancel any push they submitted that is in the **Awaiting Code Review** stage.
 
 ## Before you begin
 
@@ -30,12 +30,12 @@ Canceling a request sets the push to the **Code Review Request Cancelled** stage
 
 2.  Navigate to **Team Development** &gt; **Pushes and Pulls**.
 
-3.  Filter for the push you want to cancel.
+3.  Filter for the push to cancel.
 
-    **Note:** You cannot cancel a push that has been approved or rejected.
+    **Note:** You can't cancel a push that has been approved or rejected.
 
 4.  Select the Push or Pull record.
 
-5.  Click **Cancel Code Review**.
+5.  Select **Cancel Code Review**.
 
 

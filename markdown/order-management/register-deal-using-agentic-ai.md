@@ -9,6 +9,8 @@ last_updated: "2026-08-21"
 reading_time_minutes: 4
 keywords: [deal registration, AI agent, PRM, partner, Otto]
 breadcrumb: [Partner Relationship Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Register a deal using agentic AI
@@ -61,7 +63,7 @@ To access the Deal Registration workflow:
 
 The AI agent executes the testing in AI Agent Studio for the workflow.
 
-In the ServiceNow Otto panel, the agent receives a notification when the interaction is generated. The agent can then follow the on-screen instructions and complete the task. For more information, see [Request the generative AI capabilities in Customer Service Management by using the ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/request-gen-ai-capabilities-csm-now-assist-panel.md).
+In the ServiceNow Otto panel, the agent receives a notification when the interaction is generated. The agent can then follow the on-screen instructions and complete the task. For more information, see .
 
 ## Deal Registration AI agent
 

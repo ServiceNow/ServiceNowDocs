@@ -7,6 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-07-29"
 reading_time_minutes: 1
+keywords: [Platform Analytics, Now Assist, AI Data Explorer, Query Generation, Dashboard Summary]
 breadcrumb: [Platform Analytics]
 ---
 

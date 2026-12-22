@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [Predictive Intelligence phishing, triage phishing emails, prioritize reported phishing, phishing verdict machine learning]
 breadcrumb: [Manage Predictive Intelligence for User Reported Phishing, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Add an MCP server from MCP Catalog
-description: Add an MCP server from the MCP Catalog via AI Gateway.
+description: Add an MCP server from the MCP Catalog via AI Gateway in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-add-an-mcp-server-from-mcp-catalog.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-09-09"
 reading_time_minutes: 1
 keywords: [MCP server, MCP catalog, AI Gateway, MCP integration, MCP intake]
 breadcrumb: [MCP server setup, Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add an MCP server from MCP Catalog
 
-Add an MCP server from the MCP Catalog via AI Gateway.
+Add an MCP server from the MCP Catalog via AI Gateway in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -77,7 +78,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Result
 
-The MCP server is added to AI Control Tower as an unmanaged asset with a lifecycle status of **In review**.
+The MCP server is added to Control Tower as an unmanaged asset with a lifecycle status of **In review**.
 
 ## What to do next
 

@@ -69,5 +69,5 @@ If you do not intend to use the base system SIEM auto-extraction rules, then ena
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 

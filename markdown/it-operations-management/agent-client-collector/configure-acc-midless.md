@@ -57,7 +57,9 @@ String
 
 </td><td>
 
-Location of the `acc.yml` being configured. Can also be used to modify and validate parameters if the file is in a different location that the default.Can also be used to modify a different file location to check if the parameters specified are valid.Optional. If no value is entered, the default location of the `acc.yml` file is used.
+Location of the `acc.yml` being configured. Can also be used to modify and validate parameters if the file is in a different location from the default. Can also be used to modify a different file location to check if the parameters specified are valid.
+
+Optional. If no value is entered, the default location of the `acc.yml` file is used.
 
 </td></tr><tr><td>
 
@@ -112,4 +114,6 @@ Explains what the specified command does.
 
 
 **Parent Topic:**[Configuring MID-less Agent Client Collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/acc-configuring-without-mid.md)
+
+**Parent Topic:**[Advanced configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/dex-advanced-configuration.md)
 

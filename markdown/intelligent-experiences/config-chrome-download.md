@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-08-21"
 reading_time_minutes: 1
 keywords: [configure, file download, web agent, Chrome]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Enable AI experiences]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Enable AI experiences]
 ---
 
 # Configure Chrome to download files automatically

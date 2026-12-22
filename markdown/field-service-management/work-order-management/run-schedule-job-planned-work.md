@@ -20,6 +20,8 @@ Planned work schedules are implemented regularly using the **Planned Maintenance
 
 Role required: admin
 
+[Create planned work records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/create-planned-work-records.md)
+
 ## About this task
 
 The **Planned Maintenance Nightly Run** scheduled job runs at the specified time to evaluate all the schedule occurrences associated with a schedule of the work plan. For each schedule, work orders are generated for all records that meet the conditions specified in the schedule \(including all records for the current day\).
@@ -37,7 +39,7 @@ For example, consider the job is scheduled to run at 12.00 AM on 12 March, 2026.
 
 |Schedule occurrence|Earliest start date|Is work order generated?|
 |-------------------|-------------------|------------------------|
-|Schedule Occurrence 1|8 March, 20206|Yes|
+|Schedule Occurrence 1|8 March, 202062026|Yes|
 |Schedule Occurrence 2|15 March, 2026|No|
 |Schedule Occurrence 3|At 10 PM on 11 March, 2026|Yes|
 
@@ -71,10 +73,14 @@ For example, consider the job is scheduled to run at 12.00 AM on 12 March, 2026.
 
     The scheduled job evaluates all previously defined schedules and executes the ones that are scheduled to run.
 
-    If one or more records in the table associated with the work plan are deleted after the matching records were associated with the work plan, the next nightly run removes all the records associated with those removed assets.
+    If one or more records in the table associated with the work plan are deleted, the next nightly run removes all records associated with those assets.
 
 
 ## Result
 
 Work orders for the existing schedule occurrences are generated and the next schedule occurrences are created.
+
+## What to do next
+
+[Generate work orders for schedule occurrences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/create_wo_schedule_occurrence.md)
 

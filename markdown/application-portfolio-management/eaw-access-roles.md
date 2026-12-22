@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2026-06-09"
 reading_time_minutes: 16
 keywords: [access roles, permissions, role capabilities, enterprise architect, application portfolio, business architecture, technology portfolio, data certification, modeling, AI systems]
-breadcrumb: [Install Enterprise Architecture Workspace, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Install Enterprise Architecture Workspace, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Enterprise Architecture Workspace access roles
@@ -4011,7 +4011,7 @@ Requires sn\_apm.apm\_admin and knowledge\_admin
 
 </td></tr><tr><td>
 
-Publish and republish TRM catalogs to the knowledge base
+Publish and republish TRM catalogs to the knowledge portal
 
 </td><td align="center">
 

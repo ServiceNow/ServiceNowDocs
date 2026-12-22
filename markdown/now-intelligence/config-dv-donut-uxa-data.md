@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/conf
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 6
+keywords: [Usage Insights pie and donut data options, Usage Insights data source, data configuration]
 breadcrumb: [Pie and donut visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

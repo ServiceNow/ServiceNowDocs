@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-07"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
-breadcrumb: [ShoppingHub configuration, Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Enable a shopper to purchase on behalf of another user
@@ -18,7 +19,7 @@ Configure the Shopping Hub to enable a shopper to purchase on behalf of another 
 
 ## Before you begin
 
-Role required: sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## Procedure
 

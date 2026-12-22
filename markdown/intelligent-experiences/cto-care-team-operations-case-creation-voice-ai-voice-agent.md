@@ -16,6 +16,8 @@ This agent helps healthcare staff report and submit Care Team Operations \(CTO\)
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent helps users complete tasks related to care team operations case creation voice.
 
 1.  Get the requesting unit of the user.

@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Nodeless, NLU, Natural Language Understanding, entity, input, variables, topic, slot-filled, Virtual Agent, Variables]
 breadcrumb: [Creating a Virtual Agent topic, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add nodeless NLU entities as input variables to a topic

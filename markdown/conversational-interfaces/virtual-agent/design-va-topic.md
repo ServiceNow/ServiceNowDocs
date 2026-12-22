@@ -11,6 +11,7 @@ last_updated: "2026-09-21"
 reading_time_minutes: 13
 keywords: [Virtual Agent, designer, design, topic, control, node, Otto, NLU, LLM, conversation]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Designing a Virtual Agent topic

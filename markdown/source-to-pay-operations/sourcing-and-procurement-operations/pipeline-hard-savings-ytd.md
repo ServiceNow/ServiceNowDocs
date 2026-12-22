@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2025-03-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [hard savings, year-to-date, pipeline projects, procurement, savings proration, closed complete, annual savings]
 breadcrumb: [Pipeline management tab, Sourcing Pipeline Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Hard Savings YTD metric calculation

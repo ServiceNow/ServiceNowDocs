@@ -22,7 +22,7 @@ Role required: sn\_si.write
 
 ## About this task
 
-The workflow is triggered when the **Category** in a security incident is set to **Spear Phishing**. This action causes a response task to be created for the first activity in the workflow.
+The workflow is triggered when the **Category** in a security incident is set to **Phishing**. This action causes a response task to be created for the first activity in the workflow.
 
 \[Omitted image "spear-phishing-wf-template.png"\] Alt text: Spear phishing workflow template
 

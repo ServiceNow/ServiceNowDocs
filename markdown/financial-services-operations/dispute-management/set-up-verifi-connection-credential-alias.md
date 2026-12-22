@@ -12,6 +12,7 @@ reading_time_minutes: 1
 keywords: [Verifi, Card Data Security, Connection and Credential Alias, Integration Hub, OAuth, JWT provider, tokenizer, card dispute resolution, VerifiCardDataSecurity]
 audience: administrator
 breadcrumb: [Set up OAuth for Card Data Security, Configure, Card Data Security, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+category: Integration configuration
 ---
 
 # Set up the Verifi Connection &amp; Credential Alias

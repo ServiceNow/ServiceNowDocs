@@ -7,10 +7,10 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-09-10"
+reading_time_minutes: 2
 keywords: [CWM, collaborative work management, docs, comments, manage, edit, delete, reply]
-breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Manage comments in Docs
@@ -45,9 +45,13 @@ You can manage existing comments in Docs by editing your own comments, replying 
 
 4.  Click the commented text to open the comment thread.
 
+    Alternatively, select the comment icon at the right of the block that contains the comment. The icon shows the number of comments in the block.
+
     The comment popover displays all comments for the selected text.
 
 5.  To reply to a comment, select **Reply**.
+
+    You can reply only to top-level comments. Replies don't have a **Reply** option.
 
     \[Omitted image "cwm-docs-reply-option.png"\] Alt text: Reply option in a comment thread.
 

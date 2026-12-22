@@ -11,6 +11,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [centerline audit task, edit centerline task, active material]
 breadcrumb: [Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # View and edit a centerline audit task

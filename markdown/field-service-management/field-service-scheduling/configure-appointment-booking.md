@@ -42,7 +42,7 @@ The steps to configure Appointment Booking are:
 
     Configure an appointment booking record producer and enable the appointment booking variable set to display the correct fields in that record producer.
 
-7.  [Create a business rule to automatically generate appointment records from catalog item variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-business-rules-to-automatically-create-appointment-record.md)
+7.  [Create a business rule for appointment records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-business-rules-to-automatically-create-appointment-record.md)
 
     Create a before insert business rule on the service table to automatically add a variable for service catalog in the appointment booking table. This ensures that the variable record is visible on the appointment calendar for users when booking an appointment.
 

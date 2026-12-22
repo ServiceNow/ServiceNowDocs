@@ -8,7 +8,7 @@ product: Agent Client Collector
 classification: agent-client-collector
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Agent Client Collector reference, Agent Client Collector, IT Operations Management]
 ---
 
@@ -42,6 +42,8 @@ When installing an agent on a Windows host using a LocalService, LocalSystem, or
 Call the AgentNowHandler.hasAgent API to determine if the CI is associated with a live agent. The API gets a sys\_id of the CI and returns a true/false result.
 -   **[Configuration file options](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/acc-yml-options.md)**  
 Options available in the `acc.yml` configuration file.
+-   **[Allow list interaction matrix](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/allow-list-interaction-matrix.md)**  
+The allow list interaction matrix describes the system behavior based on the configured allow list options.
 -   **[Synchronization properties for validating Agent Client Collector plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/plugin-validation-reference.md)**  
 Use the following properties when synchronizing public certificates from the MID Server to the Agent Client Collector.
 -   **[Agent Client Collector statuses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/agent-statuses.md)**  
@@ -64,6 +66,8 @@ After you complete agent onboarding, the system generates an installation plan. 
 System properties that control Agent Client Collector upgrade behavior, including the target version, rate limits, retry logic, and timeouts.
 -   **[Agent Client Collector upgrade error codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/acc-agent-upgrade-errors.md)**  
 Error codes generated during Agent Client Collector upgrades, with descriptions and resolution steps.
+-   **[Allow list troubleshooting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/allow-list-troubleshooting.md)**  
+Use the troubleshooting scenarios and error codes to diagnose and resolve allow list issues that cause Agent Client Collector checks to fail.
 -   **[Supported platforms for Agent Client Collector auto-upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/acc-agent-upgrade-platforms.md)**  
 Operating systems and package types supported for Agent Client Collector auto-upgrade, and the minimum agent version required.
 -   **[MSI installation parameters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/msi-installation-parameters.md)**  

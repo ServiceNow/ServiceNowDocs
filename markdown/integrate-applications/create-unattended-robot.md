@@ -38,15 +38,15 @@ You can map multiple unattended robots as high density robots to one virtual mac
 
 2.  Create an unattended robot from either the list icon or from the plus icon.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d676176e134">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d683439e134">
 
 Option
 
-</th><th align="left" id="d676176e137">
+</th><th align="left" id="d683439e137">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d676176e143">
+</th></tr></thead><tbody><tr><td id="d683439e143">
 
 **Create an unattended robot from the list icon**
 
@@ -57,7 +57,7 @@ Action
 3.  Select **New**.
 
 
-</td></tr><tr><td id="d676176e182">
+</td></tr><tr><td id="d683439e182">
 
 **Create an unattended robot from the plus icon**
 

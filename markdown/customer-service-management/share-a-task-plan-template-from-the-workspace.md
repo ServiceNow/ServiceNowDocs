@@ -1,28 +1,28 @@
 ---
 title: Share a task plan template from the workspace
-description: Share a task plan template with specific users, groups, service  organizations, or organization criteria directly from the Task Plan Templates workspace.
+description: Share a task plan template with specific users, groups, business organizations, or organization criteria directly from the Task Plan Templates workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/share-a-task-plan-template-from-the-workspace.html
 release: australia
 topic_type: task
-last_updated: "2026-05-11"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Sharing task plan templates, Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
 # Share a task plan template from the workspace
 
-Share a task plan template with specific users, groups, service  organizations, or organization criteria directly from the Task Plan Templates workspace.
+Share a task plan template with specific users, groups, business organizations, or organization criteria directly from the Task Plan Templates workspace.
 
 ## Before you begin
 
-Role required: sn\_task\_plan.admin
+Role required: sn\_task\_plan.admin, or sn\_task\_plan.creator for template owners
 
 ## About this task
 
-Share a task plan template from the Task Plan Templates workspace to control who can view and use the template. You can share templates in Draft or Published state. The template is private by default and is accessible only to the creator until shared.
+Share a task plan template from the Task Plan Templates workspace to control who can view and use the template. You can share templates in Draft or Published state. By default, a template is non-global, so only the person who created it and task plan admins can access it until it's shared.
 
-The Share button is available to template owners and users with the admin role. Other users can access templates shared with them and can share them only if they are the template owners.
+The **Share** button is available to users with the sn\_task\_plan.admin role and to template owners who have the sn\_task\_plan.creator role.
 
 ## Procedure
 
@@ -36,14 +36,20 @@ The Share button is available to template owners and users with the admin role. 
 
 4.  Select the entity type to define access:
 
-    -   To share with specific users, select users in the **User** field.
-    -   To share with specific group, select users in the **Group** field.
-    -   To share with a service  organization  or a combination of service  organization  and users, select a service  organization  and add users as  required. Optionally, select a  **Member type** to restrict access to a role within the  organization.
-    -   To share with users matching organization criteria, configure the Service  organization  criteria and Member type fields.
-    -   To share with all users in the organization, select **Global**.
+    To share with specific users, groups, or organizations, first select **Share with people you choose**.
 
-        **Note:** Selecting Global option hides the other fields.
+    -   To share with specific users, select users in the **User** field.
+    -   To share with specific groups, select groups in the **Group** field.
+    -   To share with a business organization or a combination of business organization and users, select a business organization and add users as required. Optionally, select a **Member type** to restrict access to a role within the organization.
+    -   To share with users matching organization criteria, configure the **Organization criteria** and **Member type** fields.
+    -   To share with all users in the organization, select **Apply global access**.
+
+        **Note:** Selecting Apply global access hides the other fields.
+
+    **Note:** The available fields change based on what you select. Selecting a group hides the other fields. If you select a user or a business organization, the **Group** and **Organization criteria** fields are hidden. The **Business Organization** and **Organization criteria** fields appear only when the com.snc.service\_organization plugin is active.
 
 5.  Select **Confirm**.
+
+    The success message `You have successfully shared the plan!` appears, and the **Currently shared with** area shows who has access.
 
 

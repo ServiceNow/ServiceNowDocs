@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-06-24"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Own paper contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add signatories in self-served contract request
@@ -34,15 +36,15 @@ Role required: sn\_cm\_core.contract\_fulfiller or sn\_cm\_core.contract\_user
 
 5.  Configure the signatories.
 
-<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d462431e117">
+<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d470581e121">
 
 Option
 
-</th><th align="left" id="d462431e120">
+</th><th align="left" id="d470581e124">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d462431e126">
+</th></tr></thead><tbody><tr><td id="d470581e130">
 
 **Internal**
 
@@ -67,7 +69,7 @@ To enable this property, see [Enable signatory roles](https://raw.githubusercont
 4.  Select **Add**.
 
 
-</td></tr><tr><td id="d462431e216">
+</td></tr><tr><td id="d470581e220">
 
 **External**
 

@@ -52,11 +52,10 @@ Enables monitoring log files owned by a regular user.
 
 Usage:-   -i --icase: Run a case insensitive match.
 -   -c, --crit N: Critical level \(if pattern has a group\).
--   --encode-utf16u: Encode line with utf16 before matching.
+-   -eu, --encode-utf16: Encode line with utf16 before matching
 -   -e, --encoding ENCODING-PAGE: Specific encoding page to read log file with.
 -   -E, --exclude PAT: Pattern to exclude from matching.
--   -F, --filepattern FILE: Check a pattern of files, instead of one file. For REGEX, first test it on `https://rubular.com/` to get the expected outcomes and then pass it inside quotes as a parameter. For example, to get all **.log** extension files, pass `"(.)*\.log$"` as REGEX.
-
+-   -F, --filepattern FILE — Check a pattern of files instead of one file. The value must be a path containing "/": the directory portion is a literal path and only the basename is matched as a filename regex. Example: -F "/var/log/myapp/.\*\\.log$" to match all .log files under /var/log/myapp. A value without "/" \(e.g. "\(.\)\*\\.log$"\) is invalid and returns UNKNOWN.
 -   -f, --log-file FILE: Path to log file.
 -   -l, --log-pattern PAT: Log format of each log entry:
 -   -o, --warn-only Warn instead of critical on match.
@@ -90,11 +89,10 @@ Enables monitoring log files owned by a root user.
 
 Usage:-   -i --icase: Run a case insensitive match
 -   -c, --crit N: Critical level \(if pattern has a group\)
--   --encode-utf16u: Encode line with utf16 before matching
+-   -eu, --encode-utf16: Encode line with utf16 before matching
 -   -e, --encoding ENCODING-PAGE: Specific encoding page to read log file with.
 -   -E, --exclude PAT Pattern to exclude from matching
--   -F, --filepattern FILE: Check a pattern of files, instead of one file. For REGEX, first test it on `https://rubular.com/` to get the expected outcomes and then pass it inside quotes as a parameter. For example, to get all **.log** extension files, pass `"(.)*\.log$"` as REGEX.
-
+-   -F, --filepattern FILE — Check a pattern of files instead of one file. The value must be a path containing "/": the directory portion is a literal path and only the basename is matched as a filename regex. Example: -F "/var/log/myapp/.\*\\.log$" to match all .log files under /var/log/myapp. A value without "/" \(e.g. "\(.\)\*\\.log$"\) is invalid and returns UNKNOWN.
 -   -f, --log-file FILE: Path to log file.
 -   -l, --log-pattern PAT: Log format of each log entry:
 -   -o, --warn-only Warn instead of critical on match

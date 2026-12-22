@@ -89,7 +89,7 @@ Role required: lens\_user
                     |glide.rest.max\_content\_length|Integer|15|
                     |glide.rest.scripted.max\_inbound\_content\_length\_mb|Integer|15|
 
-                    For more information, see [Configure system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/r_ControllingMaxRequestSize.md).
+                    For more information, see Configure system property.
 
                     **Note:** You must have the admin role to set the system properties.
 
@@ -113,7 +113,7 @@ Role required: lens\_user
                 |glide.rest.max\_content\_length|Integer|15|
                 |glide.rest.scripted.max\_inbound\_content\_length\_mb|Integer|15|
 
-                For more information, see [Configure system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/r_ControllingMaxRequestSize.md)
+                For more information, see Configure system property
 
                 **Note:** You must have the admin role to set the system properties.
 
@@ -147,7 +147,7 @@ Role required: lens\_user
 **Related topics**  
 
 
-[Supporting information for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/sn-lens-supporting-info.md)
+[sn-lens-supporting-info]
 
 [ServiceNow AI Lens limitations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/sn-lens-limitations.md)
 

@@ -1,18 +1,18 @@
 ---
 title: Using bulk edit in the Security Exposure Management Workspace
-description: Bulk edit in the Security Exposure Management Workspace enables you to update the state, request exceptions and false positives, assign multiple findings to an assignment group simultaneously, and modify risk ratings.
+description: Bulk edit in the Security Exposure Management Workspace enables you to update the state, request exceptions and false positives, assign multiple findings to an assignment group simultaneously, modify risk ratings, and change priority ratings.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/sem-using-bulk-edit.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-09-10"
+reading_time_minutes: 3
 breadcrumb: [Bulk edit in the Security Exposure Management Workspace, Use, Unified Security Exposure Management, Security Operations]
 ---
 
 # Using bulk edit in the Security Exposure Management Workspace
 
-Bulk edit in the Security Exposure Management Workspace enables you to update the state, request exceptions and false positives, assign multiple findings to an assignment group simultaneously, and modify risk ratings.
+Bulk edit in the Security Exposure Management Workspace enables you to update the state, request exceptions and false positives, assign multiple findings to an assignment group simultaneously, modify risk ratings, and change priority ratings.
 
 The bulk edit feature is available for:
 
@@ -28,6 +28,7 @@ When you run a bulk edit job, not every selected record is updated. A record is 
 |CI is **Retired**|All record types|Applies only when Auto close is enabled. Retired CIs aren't modified.|
 |Substate = **Invalid**|VIT, Test results|Records with an invalid substate aren't processed.|
 |Substate = **CI Decommissioned**|VIT, Test results|Applies only when Auto close is enabled.|
+|State is not **Open**, **Under Investigation**, or **Awaiting Implementation**, and a **Priority rating** is selected|Findings table with a prioritization calculator|You can change the priority rating only for findings in these states.|
 
 -   **[Update the state of records in bulk in the Security Exposure Management Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-bulk-edit-update-state.md)**  
 Update the state of multiple findings concurrently according to their remediation progress using the bulk edit feature in the Security Exposure Management Workspace.

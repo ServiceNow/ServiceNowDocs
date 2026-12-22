@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2026-08-24"
 reading_time_minutes: 2
 keywords: [governing TRM product, TPM technology lifecycle, TRM product lifecycle, obsolescence status]
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Governing TRM product fields
@@ -39,8 +39,6 @@ The scheduled job **Populate TRM technical debts in the EA Workspace** populates
 |Lifecycle matches and is production approved \(no technical debt is created\)|Populated|Populated|
 
 **Note:** On later job runs, if the discovered technology's underlying TRM product or lifecycle changes, these fields update to reflect the new match. If a previously matched TRM product is removed, both fields clear. If only the lifecycle match is lost while the TRM product match remains, only **Governing TRM Product Lifecycle** clears.
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

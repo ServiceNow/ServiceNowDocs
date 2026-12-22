@@ -30,7 +30,7 @@ Scheduling and dispatching work order tasks can include one or more of the follo
 
     Dynamic scheduling increases the efficiency of Field Service Management by automatically assigning tasks to the agents.
 
--   [Assigning work order tasks to agents from Dispatcher Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/assigning-tasks-in-dispatcher-workspace.md)
+-   [Assigning work order tasks from Dispatcher Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/assigning-tasks-in-dispatcher-workspace.md)
 
     Dispatcher Workspace is a powerful interface that allows you to assign tasks to agents, see schedules, agent locations, and more.
 

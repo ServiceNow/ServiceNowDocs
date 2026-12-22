@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Azure Cosmos DB spoke v2.0.0 is the latest version. For version history of the spoke, see [Microsoft Azure Cosmos DB Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-azure-cosmos-db.html).
+Microsoft Azure Cosmos DB spoke v2.0.1 is the latest version. For version history of the spoke, see [Microsoft Azure Cosmos DB Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-azure-cosmos-db.html).
 
 ## Supported versions
 
@@ -42,9 +42,10 @@ If you’re having trouble installing the app, confirm that these dependent plug
 
 -   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
--   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
 -   Complex Object \(com.glide.cobject\)
 -   Microsoft Azure Resource Management spoke \(com.sn.ms.azure.resource.mgmt.spoke\) v 2.0.0 is installed and a connection alias is created on your instance.
+-   ServiceNow Flow Designer \(com.glide.hub.dynamic\_inputs\)
+-   IHUB Spoke Util Pack \(com.snc.ihub\_spoke\_util\_pack\)
 -   The connection alias of Microsoft Azure Cosmos DB SAS is configured on your instance.
 
 **Note:** Some of these plugins are licensable features and require appropriate licenses, if used outside the spoke implementation.

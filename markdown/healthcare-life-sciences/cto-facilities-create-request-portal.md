@@ -84,7 +84,7 @@ Priority
 
 </td><td>
 
-The priority of the issue. Options are:-   1 - Critical
+How important the request is. Options are:-   1 - Critical
 -   2 - High
 -   3 - Moderate
 -   4. Low

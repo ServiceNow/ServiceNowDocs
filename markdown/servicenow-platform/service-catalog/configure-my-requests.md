@@ -96,7 +96,7 @@ Portal Settings
 
 </td></tr><tr><td colspan="2">
 
-This section is displayed when the **Applies to** field is set to **Service Portal** or **All**.
+This section is displayed when the **Applies to** field is set to **Service Portal** or **Desktop/Service Portal**.
 
 </td></tr><tr><td>
 
@@ -104,7 +104,7 @@ Portal page
 
 </td><td>
 
-Portal page that opens when you click the request.
+Portal page that opens when you select the request.
 
 </td></tr><tr><td>
 
@@ -123,12 +123,12 @@ Secondary fields to display
 Secondary information displayed for the request.**Note:**
 
 -   Add a maximum of three secondary fields.
--   Do not add an image field.
+-   Don't add an image field.
 -   If the Request \[sc\_request\] table is selected, secondary field is not configured. If the request contains only one item, the Requested Item name is displayed. Else, it contains the requested item count.
 
 
 </td></tr></tbody>
-</table>3.  Click **Submit**.
+</table>3.  Select **Submit**.
 
 
 **Parent Topic:**[Configuring Service Catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/configuring-service-catalog.md)

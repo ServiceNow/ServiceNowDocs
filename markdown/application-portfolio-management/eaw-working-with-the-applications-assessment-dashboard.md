@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Exploring dashboards in Enterprise Architecture Workspace, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring dashboards in Enterprise Architecture Workspace, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Explore the Application Assessments dashboard

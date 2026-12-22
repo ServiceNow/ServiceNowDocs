@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure callback behavior for a channel

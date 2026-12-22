@@ -1,5 +1,5 @@
 ---
-title: Application patterns for Agent Client Collector
+title: Application patterns for the Agent Client Collector
 description: Application patterns gather details on the applications that run on the Agent Client Collector \(ACC\) host. Application patterns are supported only for servers, and are triggered after the Agent Client Collector host Discovery is complete.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/agent-client-collector/application-patterns-acc.html
@@ -13,7 +13,7 @@ keywords: [Agent Client Collector, Agent Client Collector for Visibility, ACC fo
 breadcrumb: [ACC Discovery, ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
 ---
 
-# Application patterns for Agent Client Collector
+# Application patterns for the Agent Client Collector
 
 Application patterns gather details on the applications that run on the Agent Client Collector \(ACC\) host. Application patterns are supported only for servers, and are triggered after the Agent Client Collector host Discovery is complete.
 
@@ -86,7 +86,7 @@ sn\_agent.appl\_classification\_behavior
 
 Set value to **full** to enable working with applications patterns and to access pattern commands in the allow-list.Default: simple
 
-**Note:** To enable application pattern execution with the allow-list, use the allow-list template for application patterns. For details, see [Generate a Pattern allowlist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/generate-patterns-allow-list.md).
+**Note:** To enable application pattern execution with the allow-list, use the allow-list template for application patterns. For details, see [Generate a Pattern allow list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/generate-patterns-allow-list.md).
 
 </td></tr><tr><td>
 

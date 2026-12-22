@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-07-07"
 reading_time_minutes: 3
 breadcrumb: [Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Portal and Embeddables

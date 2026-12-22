@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Super Intelligence Control Tower reference \(legacy\)

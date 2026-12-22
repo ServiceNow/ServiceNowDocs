@@ -80,8 +80,6 @@ User roles and tables are installed with SaaS License Management. Demo data is a
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

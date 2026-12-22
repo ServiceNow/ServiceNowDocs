@@ -39,7 +39,9 @@ The **Connection Alias** can reference an HTTP connection configured with any of
 **Related topics**  
 
 
-[jira-zcc]
+[Jira \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/jira-zcc.md)
+
+[oracle-hcm-zcc]
 
 [Acumatica \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/acumatica-zcc.md)
 

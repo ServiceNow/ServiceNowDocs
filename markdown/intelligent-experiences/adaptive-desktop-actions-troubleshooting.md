@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: reference
 last_updated: "2026-08-27"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Example 4: Adaptive desktop action for desktop and web, Execute desktop actions, AI Desktop Actions, Enable AI experiences]
 ---
 
@@ -141,5 +141,4 @@ The system may use alternate approaches to interact with specific files that dif
 -   After the task is complete, close any alternate applications the AI agent may have opened.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Execute adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use_ai_desktop_actions_adaptive.md)
-
+</table>

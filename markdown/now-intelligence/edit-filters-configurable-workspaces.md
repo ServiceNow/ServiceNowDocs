@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [filter modification, filter editing, dashboard edit mode, filter library]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
 ---
 

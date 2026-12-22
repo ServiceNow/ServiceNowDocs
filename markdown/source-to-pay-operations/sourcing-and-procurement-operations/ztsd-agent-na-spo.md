@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-07-28"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Zero Touch Service Desk, ZTSD, AI L1 SPO Service Desk Specialist]
-breadcrumb: [Use ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Use AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # AI L1 SPO Service Desk Specialist
@@ -37,7 +38,7 @@ The AI L1 SPO Service Desk Specialist processes a general inquiry procurement ca
 5.  The agent provides a resolution with helpful reference links in the **Resolution Notes** section. This gives the requester quick access to supporting documentation.
 6.  The agent routes the case based on confidence scoring:
     -   Score greater or equal to 4: The case state changes to **Awaiting Acceptance**. The resolution is sent to the requester for acceptance and the case switches to read-only mode.
-    -   Score less than 3: The case state changes to **Draft**. The agent assigns the case to the Procurement Service Management assignment group for fulfiller review.
+    -   Score lower than 3: The case state changes to **Draft**. The agent assigns the case to the Procurement Service Management assignment group for fulfiller review.
 7.  The requester receives the resolution by email and can access it in **My Tasks** in Employee Center or in the **To-Do** tab of the inquiry case.
 
 

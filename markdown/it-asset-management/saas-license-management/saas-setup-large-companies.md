@@ -32,8 +32,6 @@ Update the **com.snc.pa.dc.max\_row\_count\_indicator\_source** system property 
 
 [Request SaaS License Management]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

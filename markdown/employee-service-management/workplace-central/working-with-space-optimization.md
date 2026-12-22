@@ -25,7 +25,7 @@ You can view the details like the floor details and space KPIs. You can edit a s
 -   **[Review a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/review-a-scenario.md)**  
 Review a scenario created by your colleague on a building in a read-only mode.
 -   **[Publish a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/publish-a-scenario.md)**  
-After creating a scenario and implementing the space allocation and assignment, assignment type change for a department, cost center, or neighborhood publish the scenario. Share the scenario with your colleagues or stake holders.
+Publish a scenario to make it available to other users in read-only mode and to enable sending it for approval.
 -   **[Send a scenario for approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/send-a-scenario-for-approval.md)**  
 After publishing the scenario, send your scenario for approval to workplace managers of your organization.
 -   **[Change owner of a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/change-owner-of-a-scenario.md)**  
@@ -51,6 +51,8 @@ As a space planner, perform space assignments, user assignments and other action
 [Creating custom lists on Workplace Central]()
 
 [Working with Space Planning]()
+
+[Working with Workplace Entity]()
 
 [Working with Schedule Planning]()
 

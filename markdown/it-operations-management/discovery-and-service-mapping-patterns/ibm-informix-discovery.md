@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -63,15 +63,21 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 |Informix Catalog \[cmdb\_ci\_db\_informix\_catalog\]|The database included in the Informix Instance.|
 |database|
 
-## CI Relationships
+## CI relationships and references
 
-|CI|Relationship/Reference|CI|
-|---|----------------------|---|
+The pattern creates the following relationships and references to support IBM Informix Dynamic Server discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+
+|CI|Relationship|CI|
+|---|------------|---|
 |Informix Instance \[cmdb\_ci\_db\_informix\_instance\]|Contains::Contained by|Informix Catalog \[cmdb\_ci\_db\_informix\_catalog\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Informix Catalog \[cmdb\_ci\_db\_informix\_catalog\]|Database instance \[database\_instance\]|Informix Instance \[cmdb\_ci\_db\_informix\_instance\]|
 
 ## Top-down
 
-During top-down discovery, Service Mapping discovers connections between the Informix Instance and the Informix Catalogs that the instance contains. These connections display as an inclusion on the application service map.
+During top-down discovery, Service Mapping discovers connections between the Informix Instance and the Informix Catalogs that the instance contains. The connections display as an inclusion on the service map.
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

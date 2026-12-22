@@ -17,7 +17,7 @@ Run a schedule right away, outside its regular time, for example to test a new s
 
 ## Before you begin
 
-You have at least one schedule. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-scheduled-tasks.md).
+At least one schedule must exist. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-scheduled-tasks.md).
 
 Role required: sn\_app\_arc.user
 
@@ -32,6 +32,8 @@ Running a schedule now doesn't change its regular time. The schedule still runs 
     Each schedule appears as a card that shows its name, instruction, how often it runs, and its next and last run.
 
 2.  On the schedule's card, select the run icon.
+
+    The **Schedules** window stays open, and a `Schedule started` notification appears with a link to the run's chat. If the run can't start, `Couldn't start the schedule` appears instead.
 
 
 **Parent Topic:**[Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-scheduled-tasks.md)

@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [configure, branding, self-configured bot, Slack, name, icon]
 breadcrumb: [Configure Virtual Agent settings for Slack, Conversational Integration with Slack, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure branding for your self-configured bot

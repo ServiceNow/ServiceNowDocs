@@ -40,7 +40,7 @@ FDS supports the service life cycle by enabling providers to share foundational 
 
 ## FDS data flow scenarios
 
-FDS provides two ways to collaborate by sharing date in either direction:
+FDS provides two ways to collaborate by sharing data in either direction:
 
 -   **Consumer-bound FDS \(Provider shares data\)**
 

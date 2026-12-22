@@ -7,7 +7,8 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Manage store inquiries, Retail]
+breadcrumb: [Create and manage store inquiries, Retail]
+category: translation-type:source
 ---
 
 # Use ServiceNow Otto for Retail Service Management
@@ -43,5 +44,5 @@ Looking for an AI agent?
 
 For security implementation guidance on AI agents and agentic workflows, see [Enable store inquiry AI agent trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-enable-store-inquiry-ai-agent.md).
 
-**Parent Topic:**[Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md)
+**Parent Topic:**[Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md)
 

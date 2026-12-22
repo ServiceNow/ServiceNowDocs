@@ -49,7 +49,7 @@ Create invoice lines for the invoice. For more information, see [Create an invoi
 -   **[Create an invoice line manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/create-invoice-line.md)**  
 Create invoice lines manually for an invoice when the invoice automation process doesn't capture this information from an incoming invoice.
 -   **[Invoice cost allocation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/invoice-line-cost-allocation.md)**  
-Cost allocation distributes invoice costs across multiple cost centers or ledger accounts to ensure accurate reporting in Accounts Payable Operations.
+Cost allocation is a process of identifying and allocating the costs across different cost centers or ledger accounts. Accounts Payable specialists allocate invoice line cost across multiple cost centers or ledger accounts for accurate cost analysis and invoice processing.
 -   **[Tax calculations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/tax-calculations-in-apo.md)**  
 Tax calculations in Accounts Payable Operations validate supplier-provided taxes against system-calculated amounts to determine the final tax for invoices.
 

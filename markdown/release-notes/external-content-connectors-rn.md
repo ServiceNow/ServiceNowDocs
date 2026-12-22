@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-09-03"
 reading_time_minutes: 6
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # External Content Connectors release notes
@@ -136,7 +136,7 @@ The ServiceNow® External Content Connectors application enables AI Search appli
 
 ### What's changed
 
--   **[ServiceNow® instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
+-   **[ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
 
     You can now create and run multiple ServiceNow instance connectors on a single ServiceNow AI Platform instance.
 

@@ -8,7 +8,7 @@ product: Workplace Central
 classification: workplace-central
 topic_type: concept
 last_updated: "2026-03-25"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Working with Workplace Analytics, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
 ---
 
@@ -61,6 +61,8 @@ For more information, see [Workplace Lease Administration](https://raw.githubuse
 
 
 [View Space Optimization metrics]()
+
+[Analyze space utilization by workplace entity]()
 
 [View Occupancy Dashboard]()
 

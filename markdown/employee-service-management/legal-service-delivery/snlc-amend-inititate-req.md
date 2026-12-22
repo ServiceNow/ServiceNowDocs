@@ -11,6 +11,8 @@ last_updated: "2026-05-19"
 reading_time_minutes: 4
 keywords: [Own paper amendment request, third-party amendment request, Amendment request]
 breadcrumb: [Contract amendments, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit amendment request
@@ -46,15 +48,15 @@ A sample workflow while submitting on an amendment request would be:
 
 1.  Navigate to the contract request form.
 
-<table id="choicetable_amend-entry-points"><thead><tr><th align="left" id="d130742e135">
+<table id="choicetable_amend-entry-points"><thead><tr><th align="left" id="d136796e139">
 
 Entry point
 
-</th><th align="left" id="d130742e138">
+</th><th align="left" id="d136796e142">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d130742e144">
+</th></tr></thead><tbody><tr><td id="d136796e148">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -65,7 +67,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal request**.
 
 
-</td></tr><tr><td id="d130742e191">
+</td></tr><tr><td id="d136796e195">
 
 **Legal Counsel Center landing page \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -76,7 +78,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal**.
 
 
-</td></tr><tr><td id="d130742e230">
+</td></tr><tr><td id="d136796e234">
 
 **Legal Counsel Center listing page \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -96,15 +98,15 @@ Navigation
 
 3.  Enter the contract details.
 
-<table id="choicetable_fv5_1mg_rkc"><thead><tr><th align="left" id="d130742e314">
+<table id="choicetable_fv5_1mg_rkc"><thead><tr><th align="left" id="d136796e318">
 
 Option
 
-</th><th align="left" id="d130742e317">
+</th><th align="left" id="d136796e321">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d130742e323">
+</th></tr></thead><tbody><tr><td id="d136796e327">
 
 **Select an existing contract**
 
@@ -122,7 +124,7 @@ Steps
     -   If the required contract is not listed, choose **Enter contract details manually** and provide the contract and amendment details.
 
 
-</td></tr><tr><td id="d130742e374">
+</td></tr><tr><td id="d136796e378">
 
 **Enter contract details manually**
 
@@ -144,15 +146,15 @@ Steps
 
     -   For own paper amendments: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper amendments: Adding documents is required. You must classify the attached document.
-<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d130742e454">
+<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d136796e458">
 
 Method
 
-</th><th align="left" id="d130742e457">
+</th><th align="left" id="d136796e461">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d130742e463">
+</th></tr></thead><tbody><tr><td id="d136796e467">
 
 **Choose a file**
 
@@ -162,7 +164,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d130742e487">
+</td></tr><tr><td id="d136796e491">
 
 **Drag and drop**
 

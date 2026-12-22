@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 5
+keywords: [breakdown elements, multiple targets, baseline target, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Source-to-Pay integration with Coupa, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -34,11 +34,11 @@ Each ERP instance requires a unique ERP source configuration. For example, 10 ER
 
     This configuration is available as a part of the base system.
 
-3.  To edit the ERP source, select **here**.
+3.  To edit the ERP source, open the ERP source record.
 
 4.  Select the required ERP source for Coupa using the search option.
 
-5.  To create a new ERP source, perform the following steps:
+5.  To create an ERP source, perform the following steps:
 
     1.  Select **here**.
 

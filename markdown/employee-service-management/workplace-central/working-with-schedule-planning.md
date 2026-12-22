@@ -32,6 +32,8 @@ Cancel a schedule plan to deactivate the location assignment records for your em
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Workplace Analytics]()

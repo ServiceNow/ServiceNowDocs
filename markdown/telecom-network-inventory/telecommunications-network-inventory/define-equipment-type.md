@@ -32,15 +32,15 @@ You can create the equipment instances that have the inventory category set as E
 
     You can create the following equipment types by selecting the options from the List menu.
 
-<table id="choicetable_mds_dxq_qxb"><thead><tr><th align="left" id="d74635e108">
+<table id="choicetable_mds_dxq_qxb"><thead><tr><th align="left" id="d76160e108">
 
 Option
 
-</th><th align="left" id="d74635e111">
+</th><th align="left" id="d76160e111">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d74635e117">
+</th></tr></thead><tbody><tr><td id="d76160e117">
 
 **IP Routers, IP Switches, IP Firewalls, IP Load Balancers, Servers, or Virtual Machines**
 
@@ -48,7 +48,7 @@ Description
 
 Creates a record that you’ve selected. To learn more about the fields in the form, see [Router, Switch, Firewall, Virtual Machine, Load Balancer, and Server forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/router-form.md).
 
-</td></tr><tr><td id="d74635e139">
+</td></tr><tr><td id="d76160e139">
 
 **Kubernetes Clusters**
 
@@ -56,7 +56,7 @@ Creates a record that you’ve selected. To learn more about the fields in the f
 
 Creates a Kubernetes cluster instance. To learn more about the fields in the form, see [Kubernetes discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/kubernetes-discovery.md).
 
-</td></tr><tr><td id="d74635e155">
+</td></tr><tr><td id="d76160e155">
 
 **Kubernetes Pods**
 

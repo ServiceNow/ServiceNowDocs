@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-26"
 reading_time_minutes: 1
-breadcrumb: [Platform module configuration, Configure, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Platform module configuration, Configure, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
 # Groups assignment
@@ -35,5 +35,5 @@ When you provide an incorrect group name, the agent indicates that the group is 
 
 Select **Add a group** if you want to add a group to configure. You can also export the list of groups into an excel sheet or an available file type by selecting **Export**.
 
-**Parent Topic:**[Platform module configuration in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-config-platform-il.md)
+**Parent Topic:**[Platform module configuration in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-config-platform-il.md)
 

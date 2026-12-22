@@ -7,8 +7,8 @@ release: australia
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: reference
-last_updated: "2026-08-06"
-reading_time_minutes: 2
+last_updated: "2026-12-01"
+reading_time_minutes: 1
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, role]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
 ---
@@ -67,18 +67,6 @@ None
 
 </td></tr><tr><td>
 
-sn\_erp\_integration.erp\_data\_pill
-
-</td><td>
-
-Grants the user read access to all the tables required to make Financial Services Remote Tables requests.This role can be combined with any single Financial Services Remote Tables role. For example, combining sn\_erp\_integration.erp\_data\_pill and sn\_erp\_integration.sap\_company\_code\_user enables the list of SAP Company Codes.
-
-</td><td>
-
-None
-
-</td></tr><tr><td>
-
 sn\_erp\_integration.erp\_mid\_server
 
 </td><td>
@@ -105,7 +93,7 @@ Grants the user read access to all remote tables.
 
 </td><td>
 
-Contains sn\_erp\_integration.erp\_data\_pill and all the data model-specific roles listed in the Additional ERP data model roles section.
+Contains all the data model-specific roles listed in the Additional ERP data model roles section.
 
 </td></tr><tr><td>
 
@@ -117,7 +105,7 @@ Grants the user access to trigger the ETL process.
 
 </td><td>
 
-Contains sn\_erp\_integration.erp\_data\_pill and import\_admin.
+Contains import\_admin.
 
 </td></tr></tbody>
 </table>## Additional ERP data model roles

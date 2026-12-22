@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/breakfix-submit-case.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
-breadcrumb: [Manage Break-Fix cases, Retail]
+breadcrumb: [Create and manage Break-Fix cases, Retail]
+category: translation-type:source
 ---
 
 # Submit Break-Fix Cases through Portal or Mobile
@@ -69,7 +70,7 @@ Case created in "New" state and routed to HQ support queue. Success screen displ
 
 HQ Support Agents will triage your case. You will receive notification when they propose resolution. See [Respond to Resolutions \(Portal and Mobile\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-respond-resolution.md) for next steps.
 
-**Parent Topic:**[Manage Break-Fix cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-manage-cases.md)
+**Parent Topic:**[Create and manage Break-Fix cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-manage-cases.md)
 
 **Related topics**  
 

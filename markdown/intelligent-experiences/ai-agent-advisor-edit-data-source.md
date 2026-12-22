@@ -53,17 +53,13 @@ In the event an error occurs when performing these steps, see the troubleshootin
 
     The AI Agent Advisor setup page opens showing a separate card for each data source configuration.
 
-4.  Select **More options** \(\[Omitted image "icon-now-assist-center-options.png"\] Alt text: More options icon.\) on the data source analysis you want to edit.
-
-5.  Select **Edit**.
+4.  Select **Edit**.
 
     The AI Agent Advisor setup page opens showing the configuration details.
 
-6.  Review the completed fields and edit as needed.
+5.  Review the completed fields and edit as needed.
 
-7.  Select **Save**.
-
-8.  Select **Execute now** to run the analysis.
+6.  Select **Save**or **Save and run analysis**.
 
 
 ## Result

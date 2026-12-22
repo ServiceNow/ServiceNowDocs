@@ -1,6 +1,6 @@
 ---
 title: Project form
-description: Learn about the fields on the Project form. Use this form to create or edit a project from the Execute page in Control Tower.
+description: Learn about the fields on the Project form. Use this form to create or edit a project from the Execute page in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-plan-project-form.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-04-28"
 reading_time_minutes: 5
 keywords: [project form, project fields, AI Plan, Execute]
 breadcrumb: [Reference, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Project form
 
-Learn about the fields on the Project form. Use this form to create or edit a project from the Execute page in Control Tower.
+Learn about the fields on the Project form. Use this form to create or edit a project from the Execute page in Super Intelligence Control Tower.
 
 The Project form contains the following fields.
 
@@ -118,5 +119,5 @@ The Project form contains the following fields.
 **Related topics**  
 
 
-[Monitoring AI plan execution in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-execute.md)
+[Monitoring AI plan execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-execute.md)
 

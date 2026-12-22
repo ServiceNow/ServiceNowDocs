@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-04-29"
 reading_time_minutes: 1
+keywords: [Dashboard Summary, summarize dashboard, inline dashboards, Dashboard Summary, dashboard summary, summary generation]
 breadcrumb: [Dashboard Summary, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 

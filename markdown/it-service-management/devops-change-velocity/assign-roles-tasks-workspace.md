@@ -30,15 +30,15 @@ Role required: admin or sn\_devops.admin
     -   From the left navigation panel, navigate to **Administration** &gt; **Onboarding** and select the onboarding task.
 3.  Onboard users and groups by assigning them roles and tasks.
 
-<table id="choicetable_u1j_pcz_qwb"><thead><tr><th align="left" id="d359450e98">
+<table id="choicetable_u1j_pcz_qwb"><thead><tr><th align="left" id="d412426e98">
 
 Onboarding task
 
-</th><th align="left" id="d359450e101">
+</th><th align="left" id="d412426e101">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d359450e107">
+</th></tr></thead><tbody><tr><td id="d412426e107">
 
 **Assign user roles**
 
@@ -54,7 +54,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 5.  Select **Done**.
 
 
-</td></tr><tr><td id="d359450e155">
+</td></tr><tr><td id="d412426e155">
 
 **Assign group roles**
 
@@ -71,7 +71,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 6.  Select **Done**.
 
 
-</td></tr><tr><td id="d359450e210">
+</td></tr><tr><td id="d412426e210">
 
 **Assign user tasks**
 
@@ -85,7 +85,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 6.  Select **Done**.
 
 
-</td></tr><tr><td id="d359450e256">
+</td></tr><tr><td id="d412426e256">
 
 **Assign group tasks**
 

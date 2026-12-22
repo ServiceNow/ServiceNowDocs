@@ -828,7 +828,9 @@ segment.wrap\_up\_configuration.enable\_codes
 
 </td><td>
 
-Flag that indicates whether the agent must select a wrap-up code.Valid values:
+Flag that indicates whether the agent must select a wrap-up code.This parameter is set to `true` when **allowed\_codes** and **default\_code** are specified in the create wrap-up segment request \(POST /now/wrapup/segment/create\).
+
+Valid values:
 
 -   true: Agent must select a wrap-up code.
 -   false: Agent isn't required to select a wrap-up code.
@@ -1142,7 +1144,7 @@ Table: User \[sys\_user\]
 
 segment.agent
 
-</td><td id="d4070e468">
+</td><td id="d4074e479">
 
 Sys\_id of the agent assigned to the interaction.Data type: String
 
@@ -1525,7 +1527,9 @@ segment.wrap\_up\_configuration.enable\_codes
 
 </td><td>
 
-Flag that indicates whether the agent must select a wrap-up code.Valid values:
+Flag that indicates whether the agent must select a wrap-up code.This parameter is set to `true` when **allowed\_codes** and **default\_code** are specified in the create wrap-up segment request \(POST /now/wrapup/segment/create\).
+
+Valid values:
 
 -   true: Agent must select a wrap-up code.
 -   false: Agent isn't required to select a wrap-up code.
@@ -2177,7 +2181,7 @@ configuration.allowed\_codes
 
 </td><td>
 
-Array of objects each representing a wrap-up code the agent is allowed to use. Required if **external** and **configuration.enable\_codes** are both `true`.Data type: Array
+Array of objects each representing a wrap-up code the agent is allowed to use.Data type: Array
 
 ```
 "allowed_codes": [ 
@@ -2233,7 +2237,7 @@ configuration.default\_code
 
 </td><td>
 
-Label of the wrap-up code to use as the default. Required if **external** and **configuration.enable\_codes** are both `true`.Data type: String
+Label of the wrap-up code to use as the default.Data type: String
 
 Table: Interaction Wrap Up Code \[interaction\_wrap\_up\_code\]
 
@@ -2250,21 +2254,6 @@ Maximum allowed wrap-up duration. Must be used with **show\_timer**.Data type: S
 Unit: Seconds
 
 Default: Empty string \(No time limit\).
-
-</td></tr><tr><td>
-
-configuration.enable\_codes
-
-</td><td>
-
-Flag that indicates whether the agent must select a wrap-up code.Valid values:
-
--   true: Agent must select a wrap-up code.
--   false: Agent isn't required to select a wrap-up code.
-
-Data type: Boolean
-
-Default: false
 
 </td></tr><tr><td>
 
@@ -2828,7 +2817,9 @@ segment.wrap\_up\_configuration.enable\_codes
 
 </td><td>
 
-Flag that indicates whether the agent must select a wrap-up code.Valid values:
+Flag that indicates whether the agent must select a wrap-up code.This parameter is set to `true` when **allowed\_codes** and **default\_code** are specified in the create wrap-up segment request \(POST /now/wrapup/segment/create\).
+
+Valid values:
 
 -   true: Agent must select a wrap-up code.
 -   false: Agent isn't required to select a wrap-up code.
@@ -3621,7 +3612,9 @@ segment.wrap\_up\_configuration.enable\_codes
 
 </td><td>
 
-Flag that indicates whether the agent must select a wrap-up code.Valid values:
+Flag that indicates whether the agent must select a wrap-up code.This parameter is set to `true` when **allowed\_codes** and **default\_code** are specified in the create wrap-up segment request \(POST /now/wrapup/segment/create\).
+
+Valid values:
 
 -   true: Agent must select a wrap-up code.
 -   false: Agent isn't required to select a wrap-up code.

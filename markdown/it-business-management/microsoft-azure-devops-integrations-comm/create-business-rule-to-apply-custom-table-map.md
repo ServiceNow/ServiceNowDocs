@@ -7,7 +7,7 @@ release: australia
 product: Microsoft Azure DevOps Integrations Comm
 classification: microsoft-azure-devops-integrations-comm
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Customizing your map configuration for Microsoft Azure DevOps integration, Setting up the integration between Microsoft Azure DevOps and Agile Development 2.0, Microsoft Azure DevOps Integration for Agile Development, Strategic Portfolio Management]
 ---
@@ -17,6 +17,10 @@ breadcrumb: [Customizing your map configuration for Microsoft Azure DevOps integ
 Create a business rule to enable export from your new custom map configuration of an Agile Development 2.0 table to your Azure DevOps projects.
 
 ## Before you begin
+
+Create a Team Integration Settings record that associates an Azure DevOps team with the assignment group of the records that you want to export. See [Associate Azure DevOps projects with assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/microsoft-azure-devops-integrations-comm/set-up-import-export-azure-agile.md).
+
+If the assignment group has no Team Integration Settings record, the integration doesn't export new records and shows no error.
 
 Role required: admin
 
@@ -32,7 +36,7 @@ After you create a custom table map for an Azure DevOps process type, create a b
 
 3.  From the context menu \(\[Omitted image "context-menu-icon.png"\] Alt text: context menu icon\), perform an Insert and Stay operation on this business rule.
 
-    If you have not enabled the **Insert and Stay** action in your ServiceNow instance, see [Allow insert options on records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/advanced-form-administration.md).
+    If you have not enabled the **Insert and Stay** action in your ServiceNow instance, see Allow insert options on records.
 
 4.  On the business rule form, edit the following fields.
 

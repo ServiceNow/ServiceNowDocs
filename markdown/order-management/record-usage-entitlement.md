@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Customer Contracts and Entitlements, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Record the usage on the entitlement
@@ -18,7 +20,7 @@ Record the consumption or usages made out of the total characteristic quantities
 
 Role required: sn\_customerservice\_manager, sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, or sn\_bus\_loc.svc\_location\_support\_agent
 
-**Note:** Location support agent can access Customer contracts and Entitlements lists only in the seismic UI. For details on which entitlements, a user with sn\_bus\_loc.svc\_location\_support\_agent role can edit entitlement usage, see [Location Support Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/configure-data-model-roles.md#entry-lsa-role).
+**Note:** Location support agent can access Customer contracts and Entitlements lists only in the seismic UI. For details on which entitlements, a user with sn\_bus\_loc.svc\_location\_support\_agent role can edit entitlement usage, see Location Support Agent.
 
 ## About this task
 
@@ -28,15 +30,15 @@ When an entitlement moves to the Active state, usage records are created. You ca
 
 1.  Navigate to the ServiceNow AI Platform interface or the CSM Configurable Workspace.
 
-<table id="choicetable_m1c_yvj_d1c"><thead><tr><th align="left" id="d180063e72">
+<table id="choicetable_m1c_yvj_d1c"><thead><tr><th align="left" id="d183887e76">
 
 Interface
 
-</th><th align="left" id="d180063e75">
+</th><th align="left" id="d183887e79">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d180063e81">
+</th></tr></thead><tbody><tr><td id="d183887e85">
 
 **Platform interface**
 
@@ -44,7 +46,7 @@ Action
 
 Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements** &gt; **Customer Contracts**.
 
-</td></tr><tr><td id="d180063e105">
+</td></tr><tr><td id="d183887e109">
 
 **CSM Configurable Workspace**
 
@@ -57,15 +59,15 @@ Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements*
 </td></tr></tbody>
 </table>2.  Record the usage on an entitlement.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d180063e158">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d183887e162">
 
 From
 
-</th><th align="left" id="d180063e161">
+</th><th align="left" id="d183887e165">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d180063e167">
+</th></tr></thead><tbody><tr><td id="d183887e171">
 
 **Customer Contracts**
 
@@ -77,7 +79,7 @@ Do this
 4.  From the Entitlement Usages related list, open the usage record.
 
 
-</td></tr><tr><td id="d180063e191">
+</td></tr><tr><td id="d183887e195">
 
 **Entitlements**
 

@@ -7,7 +7,7 @@ release: australia
 product: Employee Experience Foundation
 classification: employee-experience-foundation
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Mobile, EmployeeWorks Web App channels, EmployeeWorks, Employee Service Management]
 ---
@@ -35,5 +35,5 @@ Role required: Now Mobile® user
 
 EmployeeWorks is available in Now Mobile® on your phone.
 
-**Parent Topic:**[ServiceNow EmployeeWorks Web App Mobile Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/employeeworks-mobile-experience.md)
+**Parent Topic:**[ServiceNowEmployeeWorks Web App Mobile Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/employeeworks-mobile-experience.md)
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operati
 release: australia
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Use agentic workflows in ServiceNow Otto for POM, ServiceNow Otto for POM, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
@@ -18,13 +18,17 @@ The Email Intent to Action Agentic workflow analyzes incoming supplier emails, i
 
 If the email contains multiple intents, the workflow identifies the intent and creates pertinent cases from a single email. For instance, an email contains multiple scenarios such as confirmation for a line, delivery change information for another purchase order line, and questions unrelated to a PO. In this case, a purchase order confirmation, a purchase order exception, and a universal request is created.
 
+Starting from December 2026 release, attachments in the supplier email are copied to the purchase order exception or universal request that the workflow creates. The attachments appear in the attachments panel of the record and in the Activity stream along with the email. If an attachment can't be copied, the record is still created.
+
+\[Omitted image "pom-poe-email-attachments.png"\] Alt text: Purchase order exception record showing two attachments from the supplier email in the Attachments panel and in the Activity stream.
+
 For more information on the Email Intent to Action Agentic workflow, see [Email Intent to Action Agentic Workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/email-agentic-workflow.md).
 
 ## Prerequisites for automated creation of purchase order exceptions
 
 To use this functionality, verify that the following steps are completed:
 
--   Configure the \[sn\_supplier.slm\_email\] system property. Edit the **Value** field to contain supplier email address. For more information, see [Configure properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
+-   Configure the \[sn\_supplier.slm\_email\] system property. Edit the **Value** field to contain supplier email address. For more information, see [Properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md).
 
     **Note:** If you plan to use or are using the SLO Supplier inbox for scenarios such as supplier case creation, you must use the same inbox for creating purchase order exceptions.
 
@@ -53,6 +57,8 @@ The supplier receives an email notification when a purchase order exception or a
 
 **Related topics**  
 
+
+[Automated purchase order confirmation creation from emails]()
 
 [Identify and execute mitigation strategies for PO exceptions]()
 

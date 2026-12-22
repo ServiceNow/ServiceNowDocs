@@ -8,7 +8,7 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 2
 breadcrumb: [Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -97,25 +97,7 @@ Software Asset Management Professional for VMware \(com.sn\_samp\_vmware\)
 Provides additional capabilities to reconcile VMware software, such as vCenter and vSphere.
 
 </td></tr></tbody>
-</table>## Publisher pack dashboards
-
-View compliance analysis results for the following publishers on the Software Publisher Analytics dashboards.
-
--   [Adobe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-saas-subscription-dash.md)
--   [Citrix](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-citrix.md)
--   [IBM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-ibm.md)
--   [Microsoft](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-microsoft.md)
--   [Oracle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-oracle.md)
--   [SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-sap.md)
--   [VMware](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-vmware.md)
-
-**Note:** You must have one of the publisher pack add-ons \(other than Adobe\) activated to see the Software Publisher Overviews dashboard navigation module. In addition, the corresponding publisher pack must be activated to see the compliance analysis results tab for that publisher.
-
-View compliance analysis results for Microsoft Office 365 and Adobe Cloud on the [Office 365 and Adobe dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-saas-subscription-dash.md).
-
-**Note:** The Software Asset Management Professional for Adobe publisher pack add-on must be activated to see the Office 365 and Adobe Cloud dashboard.
-
--   **[Software Asset Management publisher pack for Adobe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/adobe-publisher-pack.md)**  
+</table>-   **[Software Asset Management publisher pack for Adobe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/adobe-publisher-pack.md)**  
 Use the Software Asset Management publisher pack for Adobe to track compliance using Adobe - specific licensing metrics and integrate with Adobe Cloud.
 -   **[Software Asset Management publisher pack for Citrix](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/citrix-publisher-pack.md)**  
 Use the Citrix publisher pack for the optimization and reconciliation of your Citrix products. You can track licensing positions for your Citrix users and devices so that you can determine your license compliance.

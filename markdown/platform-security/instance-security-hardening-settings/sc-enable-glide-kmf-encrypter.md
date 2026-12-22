@@ -92,7 +92,7 @@ References
 
 </td><td>
 
-[Password2 encryption with the Key Management Framework \(KMF\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/password-2way-encrypted-fields.md)
+
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Stored cryptography](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/instance-security-hardening-settings/sc-stored-cryptography.md)

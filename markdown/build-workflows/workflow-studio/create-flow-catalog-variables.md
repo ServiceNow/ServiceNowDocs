@@ -483,7 +483,7 @@ Macro
 
 </td><td>
 
-UI macro to insert into the catalog item.This field appears for macro, macro with label, and UI page variables.
+[UI macro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/scripts/c_UIMacros.md) to insert into the catalog item.This field appears for macro, macro with label, and UI page variables.
 
 </td></tr><tr><td>
 
@@ -515,7 +515,7 @@ Recurring price if checked
 
 </td><td>
 
-Price that increments for the item, when the user requests more than one order of the item.This field appears for check box variables. For more information about prices and recurring prices, see [Using variables for price setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/c_ServiceCatalogVariablePricing.md).
+Amount added to the item's recurring price when the user selects the check box. The amount is added at the item's recurring price frequency, for example monthly. This field appears for check box variables.For more information about prices and recurring prices, see [Using variables for price setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/c_ServiceCatalogVariablePricing.md).
 
 </td></tr><tr><td>
 

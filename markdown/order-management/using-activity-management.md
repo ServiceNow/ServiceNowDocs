@@ -9,6 +9,8 @@ last_updated: "2026-06-24"
 reading_time_minutes: 3
 keywords: [use]
 breadcrumb: [Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Activity Management

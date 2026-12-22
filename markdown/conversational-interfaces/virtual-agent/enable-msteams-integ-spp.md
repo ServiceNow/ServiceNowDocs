@@ -1,6 +1,6 @@
 ---
 title: Enable Microsoft Teams integration in ServiceNow Protected Platform \(SPP\)
-description: When installing Conversational Integration with Microsoft Teams, the ServiceNow AI Platform makes the instance configuration simpler by dynamically determining the bot type for commercial and SPP \(ServiceNow Protected Platform\) environments from the Tokyo release.
+description: When installing Conversational Integration with Microsoft Teams, the ServiceNow AI Platform makes the instance configuration simpler by dynamically determining the bot type for commercial and SPP \(ServiceNow Protected Platform\) environments.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/conversational-interfaces/virtual-agent/enable-msteams-integ-spp.html
 release: australia
@@ -10,11 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enable Microsoft Teams integration in ServiceNow Protected Platform \(SPP\)
 
-When installing Conversational Integration with Microsoft Teams, the ServiceNow AI Platform® makes the instance configuration simpler by dynamically determining the bot type for commercial and SPP \(ServiceNow Protected Platform\) environments from the Tokyo release.
+When installing Conversational Integration with Microsoft Teams, the ServiceNow AI Platform® makes the instance configuration simpler by dynamically determining the bot type for commercial and SPP \(ServiceNow Protected Platform\) environments.
 
 The process of installing and configuring Microsoft Teams integration with Virtual Agent in an SPP environment is similar to that of the installation and configuration of the pre-published bot in a commercial environment. But it is the environment in which you are installing makes the difference and the bot is available based on the installation environment.
 

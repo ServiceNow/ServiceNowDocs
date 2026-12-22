@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-24"
 reading_time_minutes: 3
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tracking approval status and history

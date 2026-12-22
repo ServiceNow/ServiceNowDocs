@@ -8,7 +8,7 @@ product: Change Management
 classification: change-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Create a Change model, Configure, Change Management, IT Service Management]
 ---
 
@@ -17,6 +17,8 @@ breadcrumb: [Create a Change model, Configure, Change Management, IT Service Man
 Create predefined transition conditions to reuse the conditions for your Change models.
 
 ## Before you begin
+
+A condition type is a reusable condition that you can reference from the transition conditions of any change model. For example, create one condition type that checks if all change tasks are closed, and reference it from the Implement to Review transition in several models.
 
 Role required: change\_manager
 
@@ -56,6 +58,16 @@ Detailed description of the condition type.
 
 </td></tr><tr><td>
 
+Condition Type
+
+</td><td>
+
+Method used to define the condition.-   **condition**: Use the condition builder when the transition depends only on filed values of the record. For example, when the **Approval** field is Approved.
+-   **script**: Use a script when the condition needs logic that the condition builder can't express. For example, checking the related records.
+
+
+</td></tr><tr><td>
+
 Table name
 
 </td><td>
@@ -81,7 +93,17 @@ Script that runs against the record in the **Table name** field and returns `tru
 **Note:** To edit this field, you need the **change\_model\_script\_admin** role. Without it, the script editor is read-only. For more information, see .
 
 </td></tr></tbody>
-</table>4.  Select **Submit**.
+</table>    The following script returns turn only when all change tasks for the change request are closed:
+
+    ```
+    var gr = new GlideRecord('change_task');
+    gr.addQuery('change_request', current.getUniqueValue());
+    gr.addActiveQuery();
+    gr.query();
+    !gr.hasNext();
+    ```
+
+4.  Select **Submit**.
 
 5.  Open the **Change Model**, select the relevant **Model State** and either add or edit a Model State Transition that references the condition type.
 

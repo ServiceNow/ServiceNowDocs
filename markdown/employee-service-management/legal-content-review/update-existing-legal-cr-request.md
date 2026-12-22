@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-05-19"
 reading_time_minutes: 1
 breadcrumb: [Requests, Legal Content Review, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Update a Legal Content Review request
@@ -48,15 +50,15 @@ Role required: sn\_lg\_ops.legal\_user
 
 9.  Manage documents supporting your request.
 
-<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d132015e157">
+<table id="choicetable_dtv_1j4_gtb"><thead><tr><th align="left" id="d138072e161">
 
 Option
 
-</th><th align="left" id="d132015e160">
+</th><th align="left" id="d138072e164">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d132015e166">
+</th></tr></thead><tbody><tr><td id="d138072e170">
 
 **If the Attachments tab is visible**
 
@@ -67,7 +69,7 @@ Steps
 -   To remove an attached file, select the delete icon \(\[Omitted image "delete-icon.png"\] Alt text: Delete icon.\).
 
 
-</td></tr><tr><td id="d132015e205">
+</td></tr><tr><td id="d138072e209">
 
 **If the Documents tab is visible**
 

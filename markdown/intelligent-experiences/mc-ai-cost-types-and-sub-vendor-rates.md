@@ -1,6 +1,6 @@
 ---
 title: Cost types and sub-vendor rates
-description: Record what your organization pays each AI vendor so that Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
+description: Record what your organization pays each AI vendor so that Super Intelligence Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mc-ai-cost-types-and-sub-vendor-rates.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-09-23"
 reading_time_minutes: 3
 keywords: [AI cost, sub-vendor, subscription, cost type, Control Tower]
 breadcrumb: [Cost, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Cost types and sub-vendor rates
 
-Record what your organization pays each AI vendor so that Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
+Record what your organization pays each AI vendor so that Super Intelligence Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
 
 Control Tower estimates the financial value of your AI assets by comparing total savings with total Enterprise AI cost. Total savings come from productivity gains and the hourly rates that you configure. Total Enterprise AI cost is the sum of integrated vendor costs and other vendor costs. Net returns are total savings minus total Enterprise AI cost.
 

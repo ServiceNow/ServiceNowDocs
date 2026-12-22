@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/configure-a-now-assist-skill.html
 release: australia
 topic_type: task
-last_updated: "2026-09-15"
+last_updated: "2026-12-08"
 reading_time_minutes: 3
 keywords: [Activate, Now Assist, skill, panel, ServiceNow AI Platform, admin, features]
 breadcrumb: [Using AI Admin Hub, AI Admin Hub, Enable AI experiences]
@@ -35,7 +35,7 @@ Activate the skills that are most relevant to your use cases and business needs.
 
 3.  On the feature card that is associated with the skill you'd like to activate, select **View details**.
 
-4.  In the All available skills section, select **Activate Skill**.
+4.  In the All available skills section, select **Activate Skill** \(or, depending on the workflow, **Turn on**\).
 
 5.  In the first step of the skill configuration, determine which inputs or triggers you want to associate with the skill.
 

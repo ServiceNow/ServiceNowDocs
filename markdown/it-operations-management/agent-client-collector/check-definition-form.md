@@ -175,7 +175,7 @@ Check group
 
 </td><td>
 
-A record in the **sn\_agent\_check\_group** table consisting of the group name and CMDB CI class type. Assign a check group to enable filtering only checks in the group for selection when defining a policy.
+A record in the **sn\_agent\_check\_group** table consisting of the group name and CMDB CI class type. Assign a check group to enable filtering only checks in the group for selection when defining a policy.A check definition not linked to a policy uses the check group's OS group. If it is linked to a policy, the policy's OS group takes precedence.
 
 </td></tr><tr><td>
 

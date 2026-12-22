@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-05-05"
 reading_time_minutes: 2
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Use an AI skill as an activity
@@ -63,5 +63,5 @@ You can add multiple **Use an AI skill** activities to the same playbook, each p
 
 After authoring is complete, test and activate the playbook.
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
 

@@ -27,7 +27,7 @@ Use the AI Admin Hub console to configure ServiceNow Otto for APO. This console 
 
 ## Procedure
 
-1.  Install the ServiceNow Otto for Accounts Payable Operations \(APO\) plugin \(com.snc.sn\_ap\_gen\_ai\).
+1.  Install the ServiceNow Otto for Accounts Payable Operations \(APO\) plugin \(snc.sn\_ap\_gen\_ai\).
 
     -   For information about the plugin dependencies and plugin activation order, see [Supporting information for ServiceNow Otto for Supplier Lifecycle Operations \(SLO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/now-assist-slo-supporting-info.md).
     -   For information about the installation process, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).

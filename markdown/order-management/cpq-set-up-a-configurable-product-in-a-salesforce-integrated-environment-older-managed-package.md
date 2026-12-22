@@ -9,6 +9,8 @@ last_updated: "2026-05-07"
 reading_time_minutes: 1
 keywords: [configurable product, Salesforce integration, blueprint, CPQ]
 breadcrumb: [Setting up configurable products, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a configurable product in legacy Salesforce environment

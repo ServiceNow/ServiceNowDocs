@@ -181,7 +181,7 @@ Queue
 The **Queue** action places an active Notify call in a queue.The action input is **Notify Call**.
 
 </td></tr></tbody>
-</table>You can build, and modify your own custom on-call scheduling flows in Workflow Studio with subflows for new instances. The following base system workflows have been migrated to subflows:
+</table>You can build and modify your own custom on-call scheduling flows in Workflow Studio with subflows for new instances. The following base system workflows have been migrated to subflows:
 
 -   \(Re\)join Conference Call
 -   Join Conference Call with muting

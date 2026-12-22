@@ -9,6 +9,7 @@ last_updated: "2026-05-11"
 reading_time_minutes: 1
 keywords: [Control Tower, notifications, email, approval request]
 breadcrumb: [Reference, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Email notifications in Super Intelligence Control Tower
@@ -40,5 +41,5 @@ The following notification is sent when an AI asset transitions to a terminal li
 
 ## Related information
 
-For email notifications sent by AI Risk and Compliance workflows and inherited Risk Management processes, see [Email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/airc_email_notifications.md).
+For email notifications sent by AI Risk and Compliance workflows and inherited Risk Management processes, see .
 

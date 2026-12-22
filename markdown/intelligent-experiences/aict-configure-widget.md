@@ -6,9 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-09-21"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring pages, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure a page card
@@ -17,7 +18,7 @@ Change how a card on a Super Intelligence Control Tower page presents its data s
 
 ## Before you begin
 
-Role required: aix\_config\_admin
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -27,7 +28,7 @@ You can configure cards on all pages and tabs except Activity Center, the Invent
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to the page that you want to configure.
 
@@ -39,33 +40,33 @@ You can configure cards on all pages and tabs except Activity Center, the Invent
 
 5.  Change the settings for one or more cards.
 
-    Leave a text field empty to keep the value that the card ships with.
+    Leave a text field empty to keep the value that the card ships with. The names of the settings vary by card.
 
-<table><thead><tr><th align="left" id="d45493e135">
+<table><thead><tr><th align="left" id="d49028e139">
 
 Common configuration options
 
-</th><th align="left" id="d45493e138">
+</th><th align="left" id="d49028e142">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d45493e144">
+</th></tr></thead><tbody><tr><td id="d49028e148">
 
-**Title override**
+**Card title**
 
 </td><td>
 
 Enter the text that you want to display in the title of the card.
 
-</td></tr><tr><td id="d45493e153">
+</td></tr><tr><td id="d49028e157">
 
-**Subtitle override**
+**Card subtitle**
 
 </td><td>
 
 Enter the text that you want to display in the subtitle of the card.
 
-</td></tr><tr><td id="d45493e162">
+</td></tr><tr><td id="d49028e166">
 
 **Empty-state message**
 
@@ -73,23 +74,23 @@ Enter the text that you want to display in the subtitle of the card.
 
 Enter the message that you want users to read when the card has no data to display.
 
-</td></tr><tr><td id="d45493e174">
+</td></tr><tr><td id="d49028e178">
 
 **Chart type**
 
 </td><td>
 
-Select the chart type that presents the data most clearly for your organization. For example, change a donut chart to a pie chart or a semi-donut chart or show a trend chart as an area chart.
+Select the chart type that presents the data most clearly for your organization. For example, change a donut chart to a pie chart or a semi-donut chart, change a dial to a gauge, or show a trend chart as an area chart.
 
-</td></tr><tr><td id="d45493e187">
+</td></tr><tr><td id="d49028e191">
 
-**Labels**
+**Data labels**
 
 </td><td>
 
 Adjust the label text to match the terms your organization uses.
 
-</td></tr><tr><td id="d45493e196">
+</td></tr><tr><td id="d49028e200">
 
 **Show category legend**
 
@@ -97,7 +98,23 @@ Adjust the label text to match the terms your organization uses.
 
 Show or hide the legend, depending on whether the labels repeat information that the chart already conveys.
 
-</td></tr><tr><td id="d45493e205">
+</td></tr><tr><td id="d49028e209">
+
+**Poor score threshold and Good score boundary**
+
+</td><td>
+
+Set the score ranges that rate a result as poor, fair, or good. Scores below the poor score threshold rate poor, and scores at or above the good score boundary rate good. For example, with the poor score threshold set to 70 and the good score boundary set to 90, a score of 78 percent rates fair. These settings are available only for cards that show a rating.
+
+</td></tr><tr><td id="d49028e218">
+
+**Chart center content and Chart center size**
+
+</td><td>
+
+Choose what the center of the chart shows, and set its size. For example, show the score and its label at a larger size. These settings are available only for cards that show a rating.
+
+</td></tr><tr><td id="d49028e227">
 
 **Number of rows and sort order**
 
@@ -107,7 +124,7 @@ Show or hide the legend, depending on whether the labels repeat information that
 2.  Select the sort order so that the list opens on the records you want to review first, such as the lowest scores rather than the highest.
 
 
-</td></tr><tr><td id="d45493e223">
+</td></tr><tr><td id="d49028e245">
 
 **Additional filter**
 
@@ -117,7 +134,7 @@ Show or hide the legend, depending on whether the labels repeat information that
 2.  Add more conditions as needed.
  The condition builder is available only for cards that read directly from tables on your instance. The condition also applies to the page that the card navigates to.
 
-</td></tr><tr><td id="d45493e244">
+</td></tr><tr><td id="d49028e267">
 
 **Show view-all arrow**
 
@@ -125,7 +142,7 @@ Show or hide the legend, depending on whether the labels repeat information that
 
 Show or hide the arrow icon to view all items.
 
-</td></tr><tr><td id="d45493e253">
+</td></tr><tr><td id="d49028e276">
 
 **View-all URL**
 
@@ -135,7 +152,15 @@ Enter the URL that you want the arrow icon to open, so that users move to the li
 
  This setting is available only for cards that already include an icon for navigating to another page.
 
-</td></tr><tr><td id="d45493e269">
+</td></tr><tr><td id="d49028e291">
+
+**Asset**
+
+</td><td>
+
+Select the AI asset whose data the card shows. This setting is required when you place a card that reports on a single asset outside its asset page. Without an asset, the card stays empty.
+
+</td></tr><tr><td id="d49028e300">
 
 **Optional card elements**
 
@@ -146,13 +171,29 @@ Turn off the elements that your organization doesn't track, to reduce the amount
 </td></tr></tbody>
 </table>    \[Omitted image "aict-edit-widget-example.png"\] Alt text: Configuration options shown when editing the Inventory card on the Home page.
 
-6.  Return a card to the settings it ships with by selecting **Reset**.
+6.  Return a card to the settings it ships with.
 
-    You can reset a card whether or not you have already saved your changes to it. Resetting a saved configuration removes it for every user.
+    You can restore a card whether or not you have already saved your changes to it. Restoring a saved configuration removes it for every user and leaves the page layout unchanged.
 
-7.  Close the edit card panel.
+    1.  Open the card menu.
 
-8.  Save the configuration changes that you made for all cards in the current session by selecting **Save**.
+    2.  Select **Restore defaults**.
+
+7.  Restrict which users can see the card.
+
+    To create or change a card's access roles, elevate to the security\_admin role. Users with only the admin role can view the access roles but can't change them. The card is hidden on every page for users who don't meet the access control that you add.
+
+    1.  Open the card menu.
+
+    2.  Select **Access roles**.
+
+    3.  Create or edit the read access control for the card.
+
+8.  Close the edit card panel.
+
+9.  Save the configuration changes that you made for all cards in the current session by selecting **Save**.
+
+    **Save** saves every unsaved change on the page, including layout changes. If you select **Exit** before you save, your unsaved changes are discarded.
 
 
 ## Result
@@ -160,11 +201,4 @@ Turn off the elements that your organization doesn't track, to reduce the amount
 Control Tower users see the configured cards the next time the page loads.
 
 **Parent Topic:**[Configuring pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-configuring-page-widgets.md)
-
-**Related topics**  
-
-
-[Configuring pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-configuring-page-widgets.md)
-
-[Creating or extending pages with pro-code tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-create-extend-pages-pro-code-tools.md)
 

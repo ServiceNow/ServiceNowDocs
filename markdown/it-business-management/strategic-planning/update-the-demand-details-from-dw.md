@@ -21,6 +21,8 @@ Update the details of a demand record in Next Experience for Demand Management t
 
 Role required: it\_demand\_user, it\_demand\_manager
 
+**Note:** Users with the it\_demand\_manager role can update the **Name**, **Description**, **Impact**, **Portfolio**, and **Priority** fields of a demand in any state. Users with the it\_demand\_user role can update these fields only when the demand is in the Draft or Incomplete state. The requester and collaborators of a demand can also update these fields, except **Portfolio**, when the demand is in the Draft or Incomplete state.
+
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace**.

@@ -7,6 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [data visualization properties, system properties, visualization limits]
 breadcrumb: [Reference, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

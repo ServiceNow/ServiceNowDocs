@@ -16,7 +16,7 @@ breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Add
 
 Customize email and SMS notifications for appointments. These notifications help users stay informed and engaged throughout the appointment scheduling process—providing clear confirmations, reminders, cancellations, and rescheduling notices.
 
-An email and SMS notification for an appointment includes task information, such as the task number and description, as well as the appointment time. It can also include a link that enables the user to reschedule or cancel the appointment.
+An email and SMS notification for an appointment includes task information, such as the task number and description, and the appointment time. It can also include a link that enables the user to reschedule or cancel the appointment.
 
 System administrators can configure both email and SMS notifications using the following appointment booking email templates.
 
@@ -35,4 +35,13 @@ Appointment booking email and SMS notifications are active for all services usin
 |Appointment Confirmation|Sent to the customer once the task for an appointment has been assigned to and accepted by a technician. If acceptance by the technician is not required, the notification is sent to the customer when the task is assigned.|
 |Appointment Cancel|Sent to the customer when an appointment is canceled. Can include task information and also a reason for the cancellation.|
 |Appointment Reschedule|Sent to the customer when an appointment is rescheduled.|
+
+**Related topics**  
+
+
+[Managing appointments as a customer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/appointment-booking/manage-appts-as-a-customer.md)
+
+[Configure Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/configure-appointment-booking.md)
+
+[Configure Advanced Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/configure-advanced-appointment-booking.md)
 

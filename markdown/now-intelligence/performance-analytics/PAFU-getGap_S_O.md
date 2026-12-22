@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [target gap, score difference, MAXIMIZE direction]
 breadcrumb: [PAFormulaUtils API, Get analytics methods in formulas, Formula indicators, Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

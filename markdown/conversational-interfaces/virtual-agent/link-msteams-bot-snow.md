@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Integrate, self-configure bot, Microsoft Teams, MSTeams, Virtual Agent, Conversational Integration, G-CCH, DoD]
 breadcrumb: [Integrate VA with MS Teams for GCC-H, Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate your self-configured bot with Microsoft Teams for GCC-H or DoD
@@ -53,15 +54,13 @@ Role required: virtual\_agent\_admin or admin and Microsoft Azure admin.
 
         If you would like to integrate your ServiceNow instance with another Microsoft Teams bot, select the Plus icon against the Self-configured bot or select the **Add integration** drop-down on the Manage Microsoft Teams channel page and select **Integrate with your self-configured bot**.
 
-        \[Omitted image "add-self-config-integ-2.png"\] Alt text: Manage Microsoft Teams channel in Conversational Interfaces general settings. The Add integration button and Self-configured bot option under Add integration are highlighted.
-
         For more information, see [Manage the ServiceNow Virtual Agent integration with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-va-teams.md).
 
         User receives a message that the installation is successful.
 
 3.  In your ServiceNow instance, navigate to **System OAuth** &gt; **Application Registry** and open the record that contains the **sample-msteams-oauth-consumer**.
 
-4.  Right-select on the grey bar header titled **OAuth OIDC Entity** on the top of the page to select **Configure** &gt; **Form Layout**.\[Omitted image "gcc-h-form-layout.png"\] Alt text: OAuth OIDC Entity record page with Form Layout selected from Configure option.
+4.  Select and hold \(or right-click\) on the grey bar header titled **OAuth OIDC Entity** on the top of the page to select **Configure** &gt; **Form Layout**.\[Omitted image "gcc-h-form-layout.png"\] Alt text: OAuth OIDC Entity record page with Form Layout selected from Configure option.
 
 5.  Search for **Token URL** from the **Available** field, add it to the **Selected** field, and move it under **Redirect URL**.
 

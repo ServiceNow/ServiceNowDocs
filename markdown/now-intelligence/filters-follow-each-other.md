@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [filter dependencies, filter following, many-to-many, direct connection]
 breadcrumb: [Select or cascading filters, Filters, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -26,7 +26,7 @@ Role required: sn\_dex\_desktop.user or sn\_dex\_desktop.admin
 
 ## Procedure
 
-1.  From your system tray, select and hold or select and hold \(or right-click\) the Desktop Assistant icon \[Omitted image "icon-desktop-exp.png"\] Alt text:, and then select **Open**.
+1.  From your system tray, select and hold or select and hold \(or right-click\) the Desktop Assistant icon \[Omitted image "icon-desktop-exp.png"\], and then select **Open**.
 
 2.  Update the instance URL.
 

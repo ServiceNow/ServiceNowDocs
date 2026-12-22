@@ -176,7 +176,7 @@ A Price Sheet Download job downloads and stores price sheet data. The Rightsizin
 -   [Rightsizing resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/rs-cloudin.md)
 -   [Unused resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/um-cloudin.md)
 -   [Business hours](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/bh-cloudin.md)
--   [Unassigned resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/ur-cloudin.md)
+-   
 
 </td></tr></tbody>
 </table>

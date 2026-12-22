@@ -16,6 +16,8 @@ breadcrumb: [Use agentic workflows, Use, Security Incident Response Workspace, S
 
 Chat with an AI agent in the ServiceNow Otto panel to use the Generate SIR Shift Handover Report agentic workflow to help you add a security incident's detail to a shift handover report.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
 ## Generate SIR Shift Handover Report overview
 
 Use the Generate SIR Shift Handover Report agentic workflow to add a security incident details to the shift handover report. The agent populates the different sections of the shift handover with appropriate content by identifying the relevant details from the security incident.

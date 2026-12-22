@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern, Azure Application Insight Data Collection Rule]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -72,15 +72,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Resource type \[resource\_type\]|Type of resource. The value is set to **microsoft.insights/datacollectionrules**.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Application Insight Data Collection Rule - Extended Inventory\(LP\) pattern creates these relationships to support Azure Application Insight Data Collection Rule discovery.
+The Azure - Application Insight Data Collection Rule - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Application Insight Data Collection Rule discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Application Insight Data Collection Rule \[cmdb\_azure\_application\_insight\_data\_collection\_rule\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Application Insight Data Collection Rule \[cmdb\_azure\_application\_insight\_data\_collection\_rule\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 
 ## Azure tag discovery
 

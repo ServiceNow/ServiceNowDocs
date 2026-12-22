@@ -20,7 +20,7 @@ ServiceNow EmployeeWorks Web App \(formerly known as Employee Slate\) is your AI
 
 <table id="table_topic-areas" class="nav-card presentation"><tbody><tr><td>
 
-[Getting started\[Omitted image "bus-service-aware.svg"\] Alt text:Install plugins, set up flows, configure branding, and more.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/eslate-config-admin-console.md)
+[Getting started\[Omitted image "bus-service-aware.svg"\] Alt text:Install plugins, set up flows, configure branding, and more.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/eslate-config-admin-console.md)
 
 </td><td>
 

@@ -5,10 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-installed-with.html
 release: australia
 topic_type: reference
-last_updated: "2026-10-09"
-reading_time_minutes: 8
+last_updated: "2026-12-02"
+reading_time_minutes: 10
 keywords: [Control Tower, installed components, plugins, roles, tables]
 breadcrumb: [Reference, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Components installed with Super Intelligence Control Tower
@@ -17,24 +18,25 @@ Several types of components are installed with activation of Control Tower, incl
 
 ## Plugins installed
 
-The plugins in the [Core plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-installed-with.md) table are installed with AI Native Experience for AI Control Tower. The plugins in the [Additional plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-installed-with.md) table are installed with AI Control Tower \(`sn_aict`\), which is part of AI Control Tower for Enterprise AI Foundation. If `sn_aict` is already on your instance when you install AI Native Experience for AI Control Tower, you already have these plugins.
+The plugins in the [Core plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-installed-with.md) table are installed with AI Native Experience for Super Intelligence Control Tower. The plugins in the [Additional plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-installed-with.md) table are installed with Super Intelligence Control Tower \(`sn_aict`\), which is part of Super Intelligence Control Tower for Enterprise AI Foundation. If `sn_aict` is already on your instance when you install AI Native Experience for Super Intelligence Control Tower, you already have these plugins.
 
 |Plugin|Plugin ID|Description|
 |------|---------|-----------|
-|Control Tower Core|`sn_ai_governance`|Centralizes AI governance across the enterprise by combining AI assets and controls in a single hub.|
+|Super Intelligence Control Tower Core|`sn_ai_governance`|Centralizes AI governance across the enterprise by combining AI assets and controls in a single hub.|
 |AI Asset Management|`sn_ai_asset_mgmt`|Tracks and manages the lifecycle of AI assets such as systems, models, datasets, and prompts.|
-|AICT UI Application|`sn_app_aict_ui`|Provides the Control Tower user interface.|
+|Super Intelligence Control Tower UI Application|`sn_app_aict_ui`|Provides the Control Tower user interface.|
 |AI Experience - Core|`com.glide.ai_experience`|Provides the services that Control Tower uses to render pages and cards, apply themes, and save card configuration changes.|
-|AI Control Tower - Evaluations|`sn_ai_observe`|Enables the evaluation framework, scoring engine, and monitoring components for your AI systems.|
+|Super Intelligence Control Tower - Evaluations|`sn_ai_observe`|Enables the evaluation framework, scoring engine, and monitoring components for your AI systems.|
 |AI Policy Framework|`sn_ai_policy_fwk`|Authors and enforces policies for AI agents and systems, including automatic containment.|
 |AI Security and Privacy|`sn_ai_security`|Provides security and privacy monitoring for AI assets.|
 |AWH for Control Tower|`sn_awh_config`|Configures the Agent Workspace Hub for Control Tower.|
 |Value dashboard for Control Tower|`sn_ai_value`|Provides the Value dashboard for measuring AI investment return and adoption.|
+|Value Engine|`sn_value_engine`|Calculates the value and cost data that the Value dashboard displays, and provides the Value roles.|
 |AI Risk and Compliance Management|`sn_grc_ai_gov`|Manages AI risks across their lifecycle, including risk classification, mapping to regulatory authority documents, and policy compliance.|
 |AI Case Management|`sn_ai_case_mgmt`|Tracks, triages, and resolves inquiries and incidents related to AI assets.|
 |AI Risk and Compliance Integration with Control Tower|`sn_grc_ai_irm_intg`|Surfaces risk posture, compliance status, and case workflows directly in Control Tower so you can manage AI use cases against regulatory frameworks.|
 |Control Tower for ServiceNow Otto|`sn_aict_nowassist`|Syncs ServiceNow Otto AI skills into the Control Tower inventory.|
-|ServiceNow Otto for Control Tower|`sn_aict_genai`|Adds built-in AI insights and recommendations to Control Tower.|
+|ServiceNow Otto for Control Tower|`sn_aict_genai`|Adds generative AI features to Control Tower that help AI governance teams work more efficiently and coordinate their work.|
 |Expanded Model and Asset Classes|`sn_ent`|Provides the model and asset classes that Control Tower uses. Required for API access to AI asset records.|
 |ServiceNow AI Lens|`sn_ai_lens`|Provides AI reporting and lens capabilities.|
 
@@ -54,7 +56,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-AI Control Tower
+Super Intelligence Control Tower
 
 </td><td>
 
@@ -125,7 +127,7 @@ Collects trace data from external AI platforms for monitoring and evaluation.
 
 ## Roles installed
 
-Roles installed with Control Tower are described in the following tables. When you assign a role, you also assign the roles that it contains.
+Roles installed with Control Tower are described in the following tables. When you assign a role, you also assign the roles that it contains. For the roles that each persona role contains and the groups that grant them, see [Super Intelligence Control Tower roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
 
 <table id="table_roles_installed"><thead><tr><th>
 
@@ -135,63 +137,25 @@ Role title \[name\]
 
 Description
 
-</th><th>
-
-Contains roles
-
 </th></tr></thead><tbody><tr><td>
 
-AI Steward
+AI steward
 
  \[sn\_ai\_governance.ai\_steward\]
 
 </td><td>
 
-Leads the execution of Control Tower initiatives and coordinates governance activities between innovation, legal, security, risk, and compliance teams. Configures governance and approval workflows, approves or rejects AI asset approval requests, configures Multi-instance Management, activates hyperscaler connections, sets up MCP client connections, and deactivates or reinstates AI agents to contain security risks.
-
-</td><td>
-
--   aig\_admin
--   sn\_ai\_asset\_mgmt.ai\_asset\_owner
--   sn\_ai\_case\_mgmt.ai\_case\_manager
--   sn\_ai\_governance.integration.rest
--   sn\_ai\_governance.workspace\_user
--   sn\_ai\_opty\_engine.ai\_insight\_user
--   sn\_ai\_policy\_fwk.admin
--   sn\_ai\_security.operator
--   sn\_ai\_security.viewer
--   sn\_aia.viewer
--   sn\_awh\_config.awh\_admin
--   sn\_awh\_config.data\_read
--   sn\_doc.admin
--   sn\_generative\_ai.data\_steward
--   sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_business\_user
--   sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_reader
--   sn\_mif.mif\_admin
--   sn\_mif.mif\_read
--   sn\_na\_conv\_eval.eval\_admin
--   sn\_nowassist\_admin.user
--   sn\_query\_gen.user
--   sn\_shadow\_ai.admin
--   sn\_si.ai\_security
--   sn\_vsc.task\_manager
--   telemetry\_query\_service\_user
+Persona role for the AI steward. For the roles that it contains and the group that grants it, see [AI steward \[sn\_ai\_governance.ai\_steward\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
 
 </td></tr><tr><td>
 
-Workspace Administrator
+Control Tower admin
 
  \[sn\_ai\_governance.workspace\_admin\]
 
 </td><td>
 
-Has all AI Steward permissions. Configures the cards on Control Tower pages, including titles, chart types, list sizes, and record conditions. Card configurations that this role saves apply to all users on the instance.
-
-</td><td>
-
--   sn\_ai\_governance.ai\_steward
--   sn\_ai\_governance.workspace\_user
--   aix\_config\_admin
+Persona role for the Control Tower admin. For the roles that it contains and the group that grants it, see [Control Tower admin \[sn\_ai\_governance.workspace\_admin\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
 
 </td></tr><tr><td>
 
@@ -201,29 +165,67 @@ Control Tower Workspace User
 
 </td><td>
 
-Accesses the Home page and the AI Portfolio tab. Owns and manages AI assets.
-
-</td><td>
-
-
+Base role that every persona role contains. For details, see [Workspace User \[sn\_ai\_governance.workspace\_user\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
 
 </td></tr><tr><td>
 
-AI Asset Owner
+AI executive
+
+ \[sn\_ai\_governance.aict\_executive\]
+
+</td><td>
+
+Persona role for the AI executive. For the roles that it contains and the group that grants it, see [AI executive \[sn\_ai\_governance.aict\_executive\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
+
+</td></tr><tr><td>
+
+Inventory Viewer
+
+ \[sn\_ai\_governance.aict\_inventory\_viewer\]
+
+</td><td>
+
+Views all AI assets in the inventory and adds comments.
+
+</td></tr><tr><td>
+
+Inventory Manager
+
+ \[sn\_ai\_governance.aict\_inventory\_manager\]
+
+</td><td>
+
+Creates and edits AI assets, requests changes, moves assets to managed and requests reviews, turns on evaluation, creates automation rules, and updates builder controls. Includes the sn\_ai\_governance.aict\_inventory\_viewer role.
+
+</td></tr><tr><td>
+
+Activity Center Viewer
+
+ \[sn\_ai\_governance.activity\_center\_viewer\]
+
+</td><td>
+
+Views the Activity Center, moves between its tabs, and filters its work and recommendations.
+
+</td></tr><tr><td>
+
+AI product owner
 
  \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\]
 
 </td><td>
 
-Manages AI systems, AI models, datasets, and prompts through the asset lifecycle from intake to retirement. Confirms that AI assets are represented accurately and kept up to date, and marks Deploy-phase lifecycle tasks complete.
+Persona role for the AI product owner. For the roles that it contains and the group that grants it, see [AI product owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
+
+</td></tr><tr><td>
+
+AI risk and compliance manager
+
+ \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]
 
 </td><td>
 
--   aix\_read
--   sn\_ai\_governance.workspace\_user
--   sn\_ai\_opty\_engine.ai\_insight\_user
--   sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_business\_user
--   sn\_vsc.task\_manager
+Persona role for the AI risk and compliance manager. For details, see [AI risk and compliance manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-roles.md).
 
 </td></tr><tr><td>
 
@@ -235,10 +237,6 @@ AI Observability Admin
 
 Accesses and manages evaluation data, including sessions, traces, and spans.
 
-</td><td>
-
-None
-
 </td></tr><tr><td>
 
 AI Policy Framework Admin
@@ -247,11 +245,17 @@ AI Policy Framework Admin
 
 </td><td>
 
-Has full access to AI Policy Framework records, including execution audit records.
+Has full access to AI Policy Framework records, including execution audit records. Includes the sn\_ai\_policy\_fwk.viewer role.
+
+</td></tr><tr><td>
+
+AI Policy Framework Configuration Admin
+
+ \[sn\_ai\_policy\_fwk.configuration\_admin\]
 
 </td><td>
 
-sn\_ai\_policy\_fwk.viewer
+Creates, edits, and deletes enforcement point connectors, connector actions, and connector instances. Includes the sn\_ai\_policy\_fwk.viewer role.
 
 </td></tr><tr><td>
 
@@ -263,24 +267,6 @@ AI Policy Framework Viewer
 
 Views and reports on AI Policy Framework connectors, actions, and instances, and views execution audit history.
 
-</td><td>
-
-None
-
-</td></tr><tr><td>
-
-AI Security Operator
-
- \[sn\_ai\_security.operator\]
-
-</td><td>
-
-Deactivates and reinstates AI agents using kill switch protocol. Also views the agent containment list. Every AI Steward has this role.
-
-</td><td>
-
-sn\_ai\_security.viewer
-
 </td></tr><tr><td>
 
 AI Security Viewer
@@ -289,14 +275,7 @@ AI Security Viewer
 
 </td><td>
 
-Views AI Security and Privacy information, including the Access Map.
-
-</td><td>
-
--   data\_privacy\_channel\_auditor
--   data\_privacy\_telemetry\_accessor
--   sn\_aia.viewer
--   sn\_na\_analytics.viewer
+Views AI Security and Privacy information, including the Access Map. Includes the data\_privacy\_channel\_auditor, data\_privacy\_telemetry\_accessor, sn\_aia.viewer, and sn\_na\_analytics.viewer roles.
 
 </td></tr><tr><td>
 
@@ -306,12 +285,7 @@ AWH Admin
 
 </td><td>
 
-Configures AWH for Control Tower.
-
-</td><td>
-
--   sn\_awh\_config.awh\_read
--   sn\_awh\_config.data\_read
+Configures AWH for Control Tower. Includes the sn\_awh\_config.awh\_read and sn\_awh\_config.data\_read roles.
 
 </td></tr><tr><td>
 
@@ -321,11 +295,87 @@ AWH Reader
 
 </td><td>
 
-Views the AWH configuration.
+Views the AWH configuration. Includes the sn\_awh\_config.data\_read role.
+
+</td></tr><tr><td>
+
+Value Setup Read
+
+ \[sn\_value\_engine.value\_setup\_read\]
 
 </td><td>
 
-sn\_awh\_config.data\_read
+Views Value templates, AI system mappings, and scheduled value jobs.
+
+</td></tr><tr><td>
+
+Value Setup Write
+
+ \[sn\_value\_engine.value\_setup\_write\]
+
+</td><td>
+
+Creates and edits Value templates, AI system mappings, and scheduled value jobs. Includes the sn\_value\_engine.value\_setup\_read role.
+
+</td></tr><tr><td>
+
+Value Cost Read
+
+ \[sn\_value\_engine.value\_cost\_read\]
+
+</td><td>
+
+Views cost configuration, including vendor rates, other vendors, and the savings rate.
+
+</td></tr><tr><td>
+
+Value Cost Write
+
+ \[sn\_value\_engine.value\_cost\_write\]
+
+</td><td>
+
+Edits cost configuration, including vendor rates, other vendors, and the savings rate. Includes the sn\_value\_engine.value\_cost\_read role.
+
+</td></tr><tr><td>
+
+Value Default Rule Read
+
+ \[sn\_value\_engine.value\_default\_rule\_read\]
+
+</td><td>
+
+Views default template rules.
+
+</td></tr><tr><td>
+
+Value Default Rule Write
+
+ \[sn\_value\_engine.value\_default\_rule\_write\]
+
+</td><td>
+
+Creates and edits default template rules. Includes the sn\_value\_engine.value\_default\_rule\_read role.
+
+</td></tr><tr><td>
+
+Value Controls Write
+
+ \[sn\_value\_engine.value\_controls\_write\]
+
+</td><td>
+
+Edits Value controls, which are system properties.
+
+</td></tr><tr><td>
+
+Value Dashboard Read
+
+ \[sn\_value\_engine.value\_dashboard\_read\]
+
+</td><td>
+
+Views the Value dashboards and their drilldowns.
 
 </td></tr><tr><td>
 
@@ -335,16 +385,10 @@ AI Discovery Admin
 
 </td><td>
 
-Administers AI Discovery and its connections. Installed with the AI Discovery plugin.
-
-</td><td>
-
--   connection\_admin
--   sn\_ai\_governance.ai\_steward
--   sn\_cmdb\_int\_util.sgc\_admin
+Administers AI Discovery and its connections. Includes the connection\_admin, sn\_ai\_governance.ai\_steward, and sn\_cmdb\_int\_util.sgc\_admin roles. Installed with the AI Discovery plugin.
 
 </td></tr></tbody>
-</table>For the roles installed with AI Risk and Compliance and AI Case Management, see [Roles and responsibilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/roles-installed-with-ai-risk-and-compliance.md).
+</table>For the roles installed with AI Risk and Compliance and AI Case Management, see .
 
 <table id="table_roles_integration"><thead><tr><th>
 
@@ -485,7 +529,7 @@ AI Asset Lifecycle
 
 </td><td>
 
-Lifecycle phase definitions. AI Stewards can extend the default Assess, Build &amp; Test, and Deploy phases by adding records to this table and updating the corresponding playbook.
+Lifecycle phase definitions. AI stewards can extend the default Assess, Build &amp; Test, and Deploy phases by adding records to this table and updating the corresponding playbook.
 
 </td></tr><tr><td>
 
@@ -525,7 +569,7 @@ AI System
 
 </td><td>
 
-Operational AI system record used by AI Risk and Compliance. Drives risk assessments, compliance workflows, and regulatory tracking. Created when the AI Steward starts the lifecycle review for an AI system.
+Operational AI system record used by AI Risk and Compliance. Drives risk assessments, compliance workflows, and regulatory tracking. Created when the AI steward starts the lifecycle review for an AI system.
 
 </td></tr><tr><td>
 

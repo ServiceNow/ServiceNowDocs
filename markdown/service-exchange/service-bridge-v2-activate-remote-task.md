@@ -36,7 +36,7 @@ Role required: admin
 
 5.  On the **Inbound fields** related tab, review the variables data.
 
-    The provider defines these inbound fields. When you create a remote task, your provider receives the remote task data through these inbound fields. You can modify the **Field label**, **Sync when**, and **Target field** fields.
+    The provider defines these inbound fields. When you create a remote task, your provider receives the remote task data through these inbound fields. You can modify the **Field label**, **Sync when**, and **Target field** fields. To view a description of each Sync when option, point to the Sync when field label.
 
 6.  On the **Outbound fields** related tab, perform the following actions.
 

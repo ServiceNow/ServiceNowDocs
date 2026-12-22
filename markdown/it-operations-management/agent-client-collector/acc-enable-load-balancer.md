@@ -7,7 +7,7 @@ release: australia
 product: Agent Client Collector
 classification: agent-client-collector
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ACC installation, ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
 ---
@@ -20,7 +20,7 @@ Enable a load balancer to ensure that you have functional MID Servers. A load ba
 
 1.  Install the Agent Client Collector Framework.
 2.  Configure the Agent Client Collector web server.
-3.  Ensure that you have access to the internal application's load balancer configuration.
+3.  Ensure that you have access to your application's load balancer configuration.
 4.  Verify that the file `<mid_server_install_path>/static/hello.txt` was created during MID Server setup.
 
     `hello.txt` is an empty file that is created manually, to retrieve an HTTP response 200.
@@ -30,7 +30,7 @@ Role required: agent\_client\_collector\_admin
 
 ## About this task
 
-Load balancers are not configured by default. Follow this procedure to configure a load balancer in your environment.
+Load balancers aren't configured by default. Follow this procedure to configure a load balancer in your environment.
 
 ## Procedure
 
@@ -40,7 +40,7 @@ Load balancers are not configured by default. Follow this procedure to configure
 
     1.  Increase the idle timeout to 300 seconds.
 
-    2.  Configure the load balancer target group with **https** and port 443.
+    2.  Configure the load balancer target group with **https** and to listen on port 443.
 
         Configure all MID Servers behind the load balancer as targets.
 
@@ -48,17 +48,9 @@ Load balancers are not configured by default. Follow this procedure to configure
 
         The health check ensures that there are no communication interruptions between the load balancer and the MID Server.
 
-3.  Add the `<mid_server_install_path>/static/hello.txt` file to the static folder for each MID Server.
+3.  Ensure that you can access your organization’s internal network load balancer that supports the application.
 
-    You can place the file in another location that doesn't require credentials, to simplify the setup.
-
-4.  Update the acc.yml configuration file with the appropriate FQDN \(**backend-url** value\) and port number, and turn off automatic MID Server selection.
-
-    ```
-    backend-url:
-     - wss://<fqdn>:<port>/ws/events
-    enable-auto-mid-selection: false
-    ```
+4.  Verify that the file `<mid_server_install_path>/static/hello.txt` was created when installing and setting up the MID Server.
 
 5.  Restart the Agent Client Collector.
 

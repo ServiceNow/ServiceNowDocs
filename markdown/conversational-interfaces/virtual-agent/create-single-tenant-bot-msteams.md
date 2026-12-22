@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create and integrate a self-configured bot for a single tenant page
@@ -38,9 +39,13 @@ Creating and integrating a single tenant bot is similar to creating a GCC-H or D
 
     1.  Follow steps 1 through 6 as normal.
 
-    2.  In step 7, select **Single tenant**, and add your tenant ID, but keep the `.com` domain, for example: `https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token`.
+    2.  In step 7, select **Single tenant**.
 
-    3.  Follow steps 8 through 10 as normal.
+    3.  Add your tenant ID, but keep the `.com` domain, for example: `https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token`.
+
+    4.  Follow steps 8 through 10 as normal.
+
+    5.  Don't update the token URL if you selected **Single tenant**.
 
 
 ## Result

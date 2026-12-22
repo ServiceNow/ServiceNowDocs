@@ -7,6 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-06-15"
 reading_time_minutes: 4
+keywords: [time series display settings, chart display settings]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

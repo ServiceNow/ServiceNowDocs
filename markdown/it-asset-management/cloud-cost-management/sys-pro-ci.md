@@ -8,7 +8,7 @@ product: Cloud Cost Management
 classification: cloud-cost-management
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 8
+reading_time_minutes: 10
 breadcrumb: [Reference, Cloud Cost Management, IT Asset Management, Asset Management]
 ---
 
@@ -52,6 +52,24 @@ sn\_cld\_intg\_aws.min\_unprocessed\_records\_for\_ci\_placement
 
 Minimum number of records to read in one batch from the AWS Cost And Usage Bill Data table for CI Placement.-   Type: integer
 -   Default value: 100000
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_core.billing\_download\_timeout\_interval
+
+</td><td>
+
+Maximum time in minutes for which a scheduled billing download can run before it times out. If the property is deleted, the code falls back to 60 minutes.-   Type: integer
+-   Default value: 360
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_core.number\_of\_months\_to\_lookback
+
+</td><td>
+
+Number of past months that can be selected for an on-demand billing data download. Values less than 1 are considered 1 and more than 24 are considered 24.-   Type: integer
+-   Default value: 6
 
 </td></tr></tbody>
 </table><table id="table_fkc_hlm_ywb"><thead><tr><th>
@@ -148,6 +166,33 @@ Number of chunks per workload. This value times the value of sn\_clin\_core.bh\_
 -   Default value: 10
 
 </td></tr></tbody>
+</table><table id="table_pc2_jnt_klc"><thead><tr><th>
+
+System property
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+mid.cloud\_billing\_aws.min\_disk\_space\_in\_gb
+
+</td><td>
+
+Minimum free disk space in gigabytes \(GB\) the MID Server needs before it starts an AWS billing file download.-   Type: integer
+-   Default value: 5
+
+</td></tr><tr><td>
+
+mid.cloud\_billing\_azure.min\_disk\_space\_in\_gb
+
+</td><td>
+
+Minimum free disk space in gigabytes \(GB\) the MID Server needs before it starts an Azure billing file download.-   Type: integer
+-   Default value: 10
+
+</td></tr></tbody>
 </table><table id="table_tc3_hsm_ywb"><thead><tr><th>
 
 System property
@@ -162,12 +207,29 @@ mid.azure\_action.batch\_size
 
 </td><td>
 
-Use `batch_size` to set the batch size to fewer than 20 for action calls like Stop, Start, Modify \(resize\), Terminate, and Describe.
+Use `batch_size` to set the batch size to fewer than 20 for action calls like Stop, Start, Modify \(resize\), Terminate, and Describe.Cloud Cost Management uses the Azure Batch API to make a bulk request for the actions. By default, Azure Batch supports a maximum of 20 for the synchronous call.
 
- Cloud Cost Management uses the Azure Batch API to make a bulk request for the actions. By default, Azure Batch supports a maximum of 20 for the synchronous call.
-
- -   Type: integer
+-   Type: integer
 -   Default value: 20
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_azure.billing.finalize\_date
+
+</td><td>
+
+Day of the month when Azure billing data from the previous month becomes final. On or after this day, the previous month's data is marked as Finalized and is fully re-imported. This doesn't happen if a successful billing run has already completed since this day.-   Type: integer
+-   Default value: 4
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_azure.consumption.billing\_reimport\_interval\_in\_days
+
+</td><td>
+
+For an Azure billing month that has already been downloaded, a full re-import runs if the last successful run was this many days ago or more. If the last successful run was more recent, only those data are downloaded that haven't been downloaded yet. -   Type: integer
+-   Unit: days
+-   Default value: 3
 
 </td></tr></tbody>
 </table><table id="table_drz_msm_ywb"><thead><tr><th>
@@ -263,6 +325,24 @@ sn\_cld\_intg\_aws.pricesheet\_timeout\_aws
 Controls AWS price sheet download flow time out duration.-   Value format: DD HH:MM:SS
 -   Default value: 2 days
 
+</td></tr><tr><td>
+
+sn\_cld\_intg\_aws.use\_accounts\_for\_mid\_selection
+
+</td><td>
+
+Routes AWS requests for the listed master accounts \(billing download, test connection, recommendations, and so on\) to a dedicated MID Server. The MID Server must have the capability `AWSAccountNumber = <account ID>`. When you set this property, requests for other AWS accounts use `AWSAccountNumber = *`, so dedicated MID Servers don't pick them up. -   Type: string
+-   Default value: NA
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_aws.cumulus.bill.download.using.mid
+
+</td><td>
+
+When this property is set to `true`, AWS billing files for the Cloud Cost Management Infra Stack are downloaded through the MID Server, even for service accounts that use credentials. This is the accessor-account path.-   Value format: DD HH:MM:SS
+-   Default value: 2 days
+
 </td></tr></tbody>
 </table><table id="table_bmd_bgv_gdc"><thead><tr><th>
 
@@ -301,7 +381,7 @@ Enables the option that only the tag names that are mapped to tag categories in 
 
 </td></tr><tr><td>
 
-ready.job.files.timeout
+sn\_cld\_intg\_core.ready.job.files.timeout
 
 </td><td>
 
@@ -312,66 +392,75 @@ Maximum time in minutes to generate billing files for AWS assume role setup or b
 
 </td></tr><tr><td>
 
-ready.job.nofiles.timeout
+sn\_cld\_intg\_core.ready.job.nofiles.timeout
 
 </td><td>
 
 Maximum time in minutes to wait for the backend to pick up the job when there’s no other job being processed for the same provider. **Important:** To configure this system property, contact your support team. Don't configure it on your own.
 
 -   Type: String
--   Default value: 10
+-   Default value: 20
 
 </td></tr><tr><td>
 
-reserved.job.timeout
+sn\_cld\_intg\_core.ready.job.files.timeout
+
+</td><td>
+
+Time in minutes for which a ready billing job can wait when files are staged by Cumulus. Applies to AWS assume role and Azure.-   Type: integer
+-   Default value: 180
+
+</td></tr><tr><td>
+
+sn\_cld\_intg\_core.reserved.job.timeout
 
 </td><td>
 
 Maximum time in minutes to wait for the job to change from Reserved to In progress state. **Important:** To configure this system property, contact your support team. Don't configure it on your own.
 
 -   Type: String
--   Default value: 5
+-   Default value: 20
 
 </td></tr><tr><td>
 
-inprogress.job.timeout
+sn\_cld\_intg\_core.inprogress.job.timeout
 
 </td><td>
 
 Maximum time in minutes to wait for the job to change from In progress to Sink complete state.**Important:** To configure this system property, contact your support team. Don't configure it on your own.
 
 -   Type: String
--   Default value: 10
+-   Default value: 60
 
 </td></tr><tr><td>
 
-sinkcomplete.job.timeout
+sn\_cld\_intg\_core.sinkcomplete.job.timeout
 
 </td><td>
 
 Maximum time in minutes to wait for the job to change from Sink begin to Sink complete state.**Important:** To configure this system property, contact your support team. Don't configure it on your own.
 
 -   Type: String
--   Default value: 20
+-   Default value: 60
 
 </td></tr><tr><td>
 
-billing.data.post.processing.timeout
+sn\_cld\_intg\_core.billing.data.post.processing.timeout
 
 </td><td>
 
-Maximum waiting time in minutes for billing from Post processing to Complete phase. The final stage of billing job includes inserting spend data into Glide. During the Post processing phase, the newly inserted data is activated and the existing data is inactivated. Increasing the time out value gives more time for the activation flow to complete.
+Maximum waiting time in minutes for billing from Post processing to Complete phase. The final stage of billing job includes inserting spend data into Glide. During the post processing phase, the newly inserted data is activated and the existing data is inactivated. Increasing the time out value gives more time for the activation flow to complete.
 
 -   Type: String
--   Default value: 30
+-   Default value: 60
 
 </td></tr><tr><td>
 
-retry.cred.failed.billing.job.timeout
+sn\_cld\_intg\_core.retry.cred.failed.billing.job.timeout
 
 </td><td>
 
-Maximum time in minutes to wait before canceling a job that's in the Requested state due to credential failure. When you add a credential, it’s sent to the backend only in the next billing run, resulting in a temporary failure. However, retries are made to establish a connection. This property specifies how long to wait before canceling the reattempted job.
+Maximum time in minutes to wait before canceling a job that's in the Requested state due to credential failure. When you add a credential, it’s sent to the back-end only in the next billing run, resulting in a temporary failure. However, retries are made to establish a connection. This property specifies how long to wait before canceling the reattempted job.
 
 -   Type: String
 -   Default value: 30

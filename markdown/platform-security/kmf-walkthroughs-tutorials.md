@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/kmf
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 9
+reading_time_minutes: 8
 breadcrumb: [Using Field Encryption, Field Encryption, Encryption]
 ---
 
@@ -61,7 +61,7 @@ The following walkthrough demonstrates the **Short Description** field as an exa
 
 1.  Create a cryptographic module for column\_level\_encryption.
 
-    See [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/create-PE-cryptographic-module.md) [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-cryptographic-module.md) for more information.
+    See [Create cryptographic module for Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/create-PE-cryptographic-module.md)  for more information.
 
 2.  Select **View module details** for the module you created.
 
@@ -85,7 +85,7 @@ The following walkthrough demonstrates the **Short Description** field as an exa
 
 6.  Select **Save**.
 
-    Establish a Module Access Policy \(MAP\) to assign access to the cryptographic module. See [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy \(MAP\) to assign access to the cryptographic module. See  for additional information.
 
 7.  Select **Access Policies** to set up the MAP.
 
@@ -250,7 +250,7 @@ The **Single Module** option is used to apply the policies for one module. **Mul
 </td></tr></tbody>
 </table>7.  Select **Save**.
 
-    Establish a Module Access Policy \(MAP\) to assign access to the cryptographic module. Refer to [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy \(MAP\) to assign access to the cryptographic module. Refer to  for additional information.
 
 8.  Navigate to **All** &gt; **System Security** &gt; **Field Encryption** &gt; **Field Encryption Experience** &gt; **Configurations** &gt; **Access Policies**.
 

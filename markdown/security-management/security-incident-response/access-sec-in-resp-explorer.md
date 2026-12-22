@@ -21,7 +21,7 @@ You can access the Security Incident Response Explorer dashboard to view securit
 Roles required:
 
 -   sn\_si.admin \(to write\)
--   sn\_si\_basic \(to read\)
+-   sn\_si.basic \(to read\)
 
 ## Procedure
 

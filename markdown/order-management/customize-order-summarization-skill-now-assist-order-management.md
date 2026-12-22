@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize an order summarization skill in ServiceNow Otto for Order Management
@@ -112,7 +114,7 @@ Description of the base input field value.
 
     Review and test the default prompt provided. The prompt is fixed and can’t be customized directly within this step or from the AI Admin Hub screen.
 
-    To customize or create prompts, select **Edit prompt in AI Skill Kit**. You are redirected to the AI Skill Kit, where you can manage prompt configurations for the skill. For more information, see [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skill-kit-landing.md).
+    To customize or create prompts, select **Edit prompt in AI Skill Kit**. You are redirected to the AI Skill Kit, where you can manage prompt configurations for the skill. For more information, see .
 
     1.  For each input template \(Product Order Capture or Service Order Capture\), select a record in the Test output section and test the prompt response output format by selecting **Run Test**.
 

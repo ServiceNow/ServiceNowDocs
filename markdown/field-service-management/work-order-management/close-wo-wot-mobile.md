@@ -1,6 +1,6 @@
 ---
 title: Closing tasks on Mobile Agent
-description: A work order is automatically closed when all work order tasks associated with it have been closed.Close a work order task as complete or as incomplete with optionally a follow-on task to complete.Respond to a task that was sent back to you for review. Update the work order task with the requested details and submit the task back to reviewer.Receive a digital signature and confirmation from a customer that a work order has been completed.Enable customers to digitally sign and confirm a work order on the Mobile Agent application after it has been closed.Cancel a work order if it is no longer needed or suspend a work order if you want to work on it later.Record a break from a work order task on Mobile Agent if you are unable to continue the work for any reason. You can resume the work order task when you start working on it again. The system automatically tracks and calculates the actual time taken to complete the task even though you worked at different intervals.Record the duration for executing a task using the Mobile Agent application.Record incidental expenses associated with your business travel through the Mobile Agent application to execute work order tasks.Edit or delete your logged incidentals from WOT forms or from My Incidentals applets.Generate a summary directly from the work order task record.Generate work order task closure summaries in the ServiceNow Agent app to create detailed notes and close tasks faster.Use the Parts Manager AI agent to validate parts usage when closing work order tasks on the ServiceNow Agent mobile application using ServiceNow Otto for Field Service Management \(FSM\).
+description: A work order is automatically closed when all work order tasks associated with it have been closed.Close a work order task as complete or as incomplete with optionally a follow-on task to complete.Respond to a task that was sent back to you for review. Update the work order task with the requested details and submit the task back to reviewer.Receive a digital signature and confirmation from a customer that a work order has been completed.Enable customers to digitally sign and confirm a work order on the Mobile Agent application after it has been closed.Cancel a work order if it is no longer needed or suspend a work order if you want to work on it later.Record a break from a work order task on Mobile Agent if you are unable to continue the work for any reason. You can resume the work order task when you start working on it again. The system automatically tracks and calculates the actual time taken to complete the task even though you worked at different intervals.Record the duration for executing a task using the Mobile Agent application.Record incidental expenses associated with your business travel through the Mobile Agent application to execute work order tasks.Edit or delete your logged incidentals from WOT forms or from My Incidentals applets.Generate work order task closure summaries in the ServiceNow Agent app to create detailed notes and close tasks faster.Use the Parts Audit AI agent to validate parts usage when closing work order tasks on the ServiceNow Agent mobile application using ServiceNow Otto for Field Service Management \(FSM\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/work-order-management/close-wo-wot-mobile.html
 release: australia
@@ -8,8 +8,8 @@ product: Work Order Management
 classification: work-order-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 14
-keywords: [Parts Manager, AI agent, validate parts, mobile]
+reading_time_minutes: 15
+keywords: [Parts Audit, AI agent, validate parts, mobile]
 breadcrumb: [ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
 ---
 
@@ -39,15 +39,15 @@ Role required: wm\_agent
 
 5.  Either close the task after work is complete or close it with a follow-on task pending.
 
-<table id="choicetable_rb4_1gc_qfb"><thead><tr><th align="left" id="d74007e163">
+<table id="choicetable_rb4_1gc_qfb"><thead><tr><th align="left" id="d76451e163">
 
 To
 
-</th><th align="left" id="d74007e166">
+</th><th align="left" id="d76451e166">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d74007e172">
+</th></tr></thead><tbody><tr><td id="d76451e172">
 
 **Close a work order task after work has been completed**
 
@@ -60,7 +60,7 @@ Do this
 5.  Automatically create and route a new work order task when the current task is closed as complete by turning on the **Has follow-on task** option.
  **Note:** Your **Work agent status** is automatically updated as On Shift to indicate that you are available to work on another task.
 
-</td></tr><tr><td id="d74007e223">
+</td></tr><tr><td id="d76451e223">
 
 **Close a work order task as incomplete**
 
@@ -210,15 +210,15 @@ Role required: admin
 
 5.  Do one of the following to enable the **Sign and Confirm** button.
 
-<table id="choicetable_jfb_1sy_cgb"><thead><tr><th align="left" id="d74007e907">
+<table id="choicetable_jfb_1sy_cgb"><thead><tr><th align="left" id="d76451e907">
 
 To
 
-</th><th align="left" id="d74007e910">
+</th><th align="left" id="d76451e910">
 
 Complete these steps
 
-</th></tr></thead><tbody><tr><td id="d74007e916">
+</th></tr></thead><tbody><tr><td id="d76451e916">
 
 **Enable the Sign and confirm option to display when you swipe a work order from a list**
 
@@ -229,7 +229,7 @@ Complete these steps
 3.  Select the **Button Instances belonging to Master Item** tab.
 
 
-</td></tr><tr><td id="d74007e946">
+</td></tr><tr><td id="d76451e946">
 
 **Enable the Sign and confirm option to display when you open a work order form**
 
@@ -421,29 +421,6 @@ Role required: wm\_agent
 5.  Save the record.
 
 
-## Generate a work order task summary
-
-Generate a summary directly from the work order task record.
-
-### Before you begin
-
-Role required: wm\_qualifier, wm\_dispatcher, wm\_agent
-
-### Procedure
-
-1.  Navigate to a work order task.
-
-2.  Select **Summarize**.
-
-
-### Result
-
-A summary is generated for the work order task.
-
-### What to do next
-
-You can mark the summary as helpful or unhelpful, copy the summary, or refresh to generate the summary again.
-
 ## Generate work order task closure summaries in ServiceNow Agent
 
 Generate work order task closure summaries in the ServiceNow Agent app to create detailed notes and close tasks faster.
@@ -477,19 +454,28 @@ Role required: agent
 
 A closure summary is generated for the work order task. You can edit the summary after it's generated. Because the information in these fields is automatically generated, it’s a good idea to review the text and make sure that it's accurate.
 
-## Validate parts on ServiceNow Agent using the Parts Manager AI agent
+## Validate parts on ServiceNow Agent using the Parts Audit AI agent
 
-Use the Parts Manager AI agent to validate parts usage when closing work order tasks on the ServiceNow Agent mobile application using ServiceNow Otto for Field Service Management \(FSM\).
+Use the Parts Audit AI agent to validate parts usage when closing work order tasks on the ServiceNow Agent mobile application using ServiceNow Otto for Field Service Management \(FSM\).
 
 ### Before you begin
 
-Add comments or work notes describing the parts used during the task to the work order task activity stream before validating parts. The Parts Manager AI agent references these notes to identify and validate parts.
+Make sure that an admin has turned on the following:
+
+-   Usable asset matching and Removable asset matching skills in AI Admin Hub
+-   Parts Audit AI agent and the Validate parts agentic workflow in AI Agent Studio
+
+The workflow must be available in the ServiceNow Otto® Virtual Agent for FSM assistant. For more information, see [Configure ServiceNow Otto for Field Service Management \(FSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-now-assist-fsm.md).
+
+The ServiceNow Otto® Virtual Agent for FSM assistant must be active. It is inactive after a first install. For more information, see [Create an Assistant for Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/mobile-experience-for-field-service-management-glide-family/activate-virtual-agent-for-field-service-management.md).
+
+Add comments or work notes describing the parts used during the task to the work order task activity stream before validating parts. The Parts Audit AI agent references these notes to identify and validate parts.
 
 Role required: wm\_agent
 
 ### About this task
 
-The Parts Manager AI agent analyzes your work notes to identify which parts were used during a service task. After validation, the agent automatically updates inventory and parts statuses.
+The Parts Audit AI agent analyzes your work notes to identify which parts were used during a service task. After validation, the agent automatically updates inventory and parts statuses.
 
 **Note:** This feature uses AI to generate results. AI-generated content may not be accurate or complete. Review the validated parts summary before confirming the results.
 
@@ -505,7 +491,7 @@ The Parts Manager AI agent analyzes your work notes to identify which parts were
 
 5.  Ask AI to validate parts for the work order task.
 
-    The Parts Manager AI agent analyzes your work notes and the work order task details, then presents a summary of validated parts. The summary includes parts used, parts removed, and parts not used.
+    The Parts Audit AI agent analyzes your work notes and the work order task details, then presents a summary of validated parts. The summary includes parts used, parts removed, and parts not used.
 
 6.  Review the validated parts summary and select **Yes** or **No** when prompted to mark the validation as done.
 

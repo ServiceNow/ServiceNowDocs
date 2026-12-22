@@ -19,7 +19,7 @@ Reopen an alert that the AIOps AI Specialist auto-closed as noise so it bypasses
 
 ## Before you begin
 
-[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
+[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
 
 Role required: evt\_mgmt\_operator, evt\_mgmt\_admin
 

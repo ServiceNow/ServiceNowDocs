@@ -108,15 +108,15 @@ If you’re using Software Asset Workspace, the option to create the Docusign in
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d55242e550">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d57283e550">
 
 Interface
 
-</th><th align="left" id="d55242e553">
+</th><th align="left" id="d57283e553">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d55242e559">
+</th></tr></thead><tbody><tr><td id="d57283e559">
 
 **Core UI**
 
@@ -127,7 +127,7 @@ Action
 3.  Select **DocuSign Integration Profile**.
 
 
-</td></tr><tr><td id="d55242e601">
+</td></tr><tr><td id="d57283e601">
 
 **Software Asset Workspace**
 

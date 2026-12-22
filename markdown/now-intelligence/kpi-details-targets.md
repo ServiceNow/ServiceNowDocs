@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2023-08-03"
 reading_time_minutes: 6
+keywords: [targets, thresholds, KPI details]
 breadcrumb: [KPI Details, Platform Analytics experience, Platform Analytics]
 ---
 

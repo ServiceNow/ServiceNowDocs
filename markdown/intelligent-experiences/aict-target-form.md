@@ -8,6 +8,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 7
 breadcrumb: [Reference, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Target form
@@ -82,7 +83,7 @@ Progress = (Actual value - Base value) / (Target value - Base value) x 100
 Progress = (Base value - Actual value) / (Base value - Target value) x 100
 ```
 
- For more information on how the progress value is calculated when the weight scale is defined, see [Progress value calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/progress-value-calculation-egm.md).
+ For more information on how the progress value is calculated when the weight scale is defined, see .
 
 </td></tr><tr><td>
 

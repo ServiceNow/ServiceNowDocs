@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure the Now Mobile Agent application, Set up the Industrial Connected Workforce Mobile Agent, Configure, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Configure UI actions in the Now Mobile Agent application

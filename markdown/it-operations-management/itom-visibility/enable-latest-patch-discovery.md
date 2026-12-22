@@ -19,7 +19,7 @@ Collect only the current operating system patch level by configuring the **sn\_i
 
 ## Before you begin
 
-Verify that you have at least version 6.35.0 of Visibility Content.
+Verify that you have at least version 6.35.1 of Visibility Content.
 
 Role required: discovery\_admin
 

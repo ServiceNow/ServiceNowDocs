@@ -11,6 +11,7 @@ last_updated: "2026-07-13"
 reading_time_minutes: 3
 keywords: [virtual agent, catalogs, autopilot, requested, item, RITM, web, client, live agent]
 breadcrumb: [Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using catalogs and autopilot in Virtual Agent

@@ -45,3 +45,10 @@ Enhance scheduling support for appointment slot recommendations, customized them
 
 Users will experience appointment scheduling based on your configuration setting.
 
+**Related topics**  
+
+
+[Managing appointments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/appointment-booking/managing-appointments.md)
+
+[Configure Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/configure-appointment-booking.md)
+

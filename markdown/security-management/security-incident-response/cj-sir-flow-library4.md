@@ -48,7 +48,7 @@ To understand how to resolve security threats in a step-by-step manner, see [Leg
 
 **Getting Started**
 
-1.  Login as a user with sn\_si.user and flow\_designer roles.
+1.  Log in as a user with sn\_si.user and flow\_designer roles.
 2.  Navigate to **Flow Designer** &gt; **Designer** and select the Failed Login playbook.
 3.  Make a copy of the Child Security Incident Automation playbook and make the necessary modifications. \(This is an optional step. Follow this step only if you plan to customize or make specific changes to the flow\).
 4.  Make the necessary modifications according to your requirement. \(This is an optional step. Follow this step only if you plan to customize or make specific changes to the flow\).

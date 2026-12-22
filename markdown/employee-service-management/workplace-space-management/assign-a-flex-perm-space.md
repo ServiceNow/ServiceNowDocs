@@ -91,9 +91,7 @@ The space is configured as flexible or permanent based on the assignment type th
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

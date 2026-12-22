@@ -8,7 +8,7 @@ product: Now Assist for Telecom, Media and Technology
 classification: now-assist-for-telecom-media-and-technology
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Use generative AI skills, ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\), Telecommunications, Media, and Technology \(TMT\)]
 ---
 
@@ -20,7 +20,7 @@ Analyzes the renewal likelihood and expansion potential of an engagement or cont
 
 Role required: sn\_acct\_lc.customer\_success\_agent
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see .
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## About this task
 

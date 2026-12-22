@@ -7,9 +7,9 @@ release: australia
 product: Team Development
 classification: team-development
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # Local changes
@@ -18,7 +18,7 @@ The Local Changes table tracks which customized records have current versions th
 
 Use local changes to collect changes in preparation for a push.
 
-You queue local changes that are ready to push. Each development instance maintains a single queue, regardless of who develops or queues the changes. You ignore local changes that you do not want to push. For example, you may want to ignore changes to the color scheme that visually distinguish a development instance from the production instance. You can remove a change from the queue or stop ignoring a change.
+You queue local changes that are ready to push. Each development instance maintains a single queue, regardless of who develops or queues the changes. You ignore local changes that you do not intend to push. For example, you can choose to ignore changes to the color scheme that visually distinguish a development instance from the production instance. You can remove a change from the queue or stop ignoring a change.
 
 Changing the parent instance or reconciling recreates the list of local changes that have not been queued or ignored. If you had previously queued or ignored a local change, that designation is maintained.
 

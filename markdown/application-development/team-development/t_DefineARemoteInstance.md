@@ -1,20 +1,20 @@
 ---
 title: Define a remote instance
-description: For each instance, define other instances in the hierarchy as remote instances.
+description: Remote instances enable Team Development operations such as comparing changes and selecting a parent instance. For each instance in the hierarchy, define the instances that this instance needs to push and pull with.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/team-development/t\_DefineARemoteInstance.html
 release: australia
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Configure, Team Development, Planning your application, Building applications]
+breadcrumb: [Configure, Team Development, Application planning, Building applications]
 ---
 
 # Define a remote instance
 
-For each instance, define other instances in the hierarchy as remote instances.
+Remote instances enable Team Development operations such as comparing changes and selecting a parent instance. For each instance in the hierarchy, define the instances that this instance needs to push and pull with.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: none
 
 ## About this task
 
-For example, to set up remote instances for Sub-Dev 1:
+This is an example to set up remote instances for an instance named Sub-Dev 1.
 
 ## Procedure
 
@@ -30,24 +30,24 @@ For example, to set up remote instances for Sub-Dev 1:
 
 2.  On Sub-Dev 1, navigate to **Team Development** &gt; **Remote Instances**.
 
-3.  Click **New**.
+3.  Select **New**.
 
-4.  Define the remote instance, such as Dev-Parent, by completing the form \(see table\).
+4.  Define the remote instance, such as Dev-Parent, by completing the form.
 
-    \[Omitted image "RemoteInstance.png"\] Alt text: Remote Instance
+5.  Select **Submit**.
 
-5.  Click **Submit**.
-
-6.  Repeat [step 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/team-development/t_DefineARemoteInstance.md) through [step 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/team-development/t_DefineARemoteInstance.md) for each instance in the hierarchy that this instance needs to push and pull with \(for example, Sub-Dev 2 and Sub-Dev 3\).
+6.  Repeat this process for each instance in the hierarchy that this instance needs to push and pull with \(for example, Sub-Dev 2 and Sub-Dev 3\).
 
     |Field|Description|
     |-----|-----------|
-    |Name|Enter a unique name describing the instance.|
-    |Type|Specify whether the remote instance is a development, test, or UAT instance.|
-    |Active|Specify whether the local instance communicates with the remote instance as a member of Team Development. Team Development operations such as comparing changes between instances or selecting a parent instance are only available for active remote instances.|
-    |URL|Specify the URL of the remote instance using the appropriate transfer protocol. Each remote instance record should have a unique URL. Creating duplicate records with the same URL can cause errors.|
-    |Username|Enter the user on the remote instance who authorizes Team Development operations on the instance. This user account must have an appropriate role on the remote instance.|
-    |Password|Enter the password of the authorizing user.|
-    |Short description|\[Optional\] Enter any other relevant information about the remote instance.|
+    |Name|Unique name describing the instance.|
+    |Type|Development, test, or UAT instance.|
+    |Active|Whether the local instance communicates with the remote instance as a member of Team Development. Operations such as comparing changes between instances or selecting a parent instance are only available for active remote instances.|
+    |URL|URL of the remote instance using the appropriate transfer protocol. Each remote instance record must have a unique URL. Creating duplicate records with the same URL can cause errors.|
+    |Username|User on the remote instance who authorizes Team Development operations on the instance. This user account must have an appropriate role on the remote instance.|
+    |Password|Password of the authorizing user.|
+    |Short description|Other relevant information about the remote instance.|
+
+7.  Select **Submit**.
 
 

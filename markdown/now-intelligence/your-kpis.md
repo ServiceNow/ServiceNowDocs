@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [indicator library, indicators, KPIs, Platform Analytics library]
 breadcrumb: [Platform Analytics experience, Platform Analytics]
 ---
 

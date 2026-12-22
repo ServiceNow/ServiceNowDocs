@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 10
 keywords: [Create, Virtual Agent, topic, Assistant, designer, Asset, library, conversations, LLM, NLU, Large language model, Natural Language Understanding]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Creating a Virtual Agent topic

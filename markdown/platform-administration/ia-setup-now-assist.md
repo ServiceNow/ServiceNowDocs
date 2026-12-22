@@ -1,22 +1,22 @@
 ---
-title: Set up ServiceNow Otto with ServiceNow Otto for Setup
-description: Implement the following steps to set up ServiceNow Otto with ServiceNow Otto for Setup on your instance.
+title: Set up ServiceNow Otto with Setup Agent
+description: Implement the following steps to set up ServiceNow Otto with Setup Agent on your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/ia-setup-now-assist.html
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Administer, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Administer, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
-# Set up ServiceNow Otto with ServiceNow Otto for Setup
+# Set up ServiceNow Otto with Setup Agent
 
-Implement the following steps to set up ServiceNow Otto with ServiceNow Otto for Setup on your instance.
+Implement the following steps to set up ServiceNow Otto with Setup Agent on your instance.
 
 ## Before you begin
 
-Before performing this task you must install ServiceNow Otto for Setup application from [ServiceNow store](https://store.servicenow.com/store/app/9d063fc34704cf10f43984f8736d43b5) or from the prompt on the Admin Home page.
+Before performing this task you must install Setup Agent application from [ServiceNow store](https://store.servicenow.com/store/app/9d063fc34704cf10f43984f8736d43b5) or from the prompt on the Admin Home page.
 
 This application is available to all users with Foundation SKUs for ITSM, CBS, ITOM, and ESM, and Pro+ SKUs for ITSM and HRSD.
 
@@ -59,5 +59,5 @@ Role required: admin
     See [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/platform-now-assist-landing.md) for more information on configuration of ServiceNow Otto Admin module.
 
 
-**Parent Topic:**[Administer ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-administer.md)
+**Parent Topic:**[Administer Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-administer.md)
 

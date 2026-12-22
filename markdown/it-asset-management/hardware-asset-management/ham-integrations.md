@@ -32,4 +32,6 @@ The Hardware Asset Management \(HAM\) application integrates with external syste
 Use the Hardware Asset Management \(HAM\) and Contract Management Pro integration to perform contract and obligation extraction from signed contract documents.
 -   **[Hardware Asset Management integration with Zero Touch Mobility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/ham-for-ztm.md)**  
 ServiceNow® Hardware Asset Management is integrated with Samsung SDS Zero Touch Mobility to manage the complete life-cycle of mobile devices.
+-   **[Apple Business integration for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/ham-with-apple-business.md)**  
+The integration between Hardware Asset Management and Apple Business synchronizes warranty and model data for enrolled Apple assets. Each asset gets a warranty record with coverage and expiration dates, and missing model numbers are populated automatically.
 

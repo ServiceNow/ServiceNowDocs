@@ -16,6 +16,8 @@ breadcrumb: [Use agentic workflows, Use, Security Incident Response Workspace, S
 
 The Analyze security operations metrics agentic workflow helps security operations center managers analyze the performance of their security teams.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
 ## The Analyze security operations metrics agentic workflow overview
 
 Security operations center \(SOC\) managers can analyze metrics for overall case volume, mean time to assign \(MTTA\), and mean time to resolve \(MTTR\) on security incident response \(SIR\) records to give them insight into their security analysts' performance. They can also ask for recommendations for how to improve the metrics.

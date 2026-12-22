@@ -16,6 +16,8 @@ This AI agent suggests resolution notes for an incident.
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 When approved by the user, the agent updates the incident with resolution notes and the resolution code.
 
 1.  Generate resolution notes for the incident.

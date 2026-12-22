@@ -33,9 +33,9 @@ Create and configure the document template that enables you to collect e-signatu
 -   **[Advanced Work Assignment for Supplier Lifecycle Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supplier-awa.md)**  
 Use the Advanced Work Assignment for Supplier Lifecycle Operations feature to automatically assign work items to agents based on availability and capacity.
 -   **[Enable M2M mapping between supplier contact and suppliers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/enable-m2m-supplier-contacts.md)**  
-Enable many-to-many \(M2M\) mapping between supplier contacts and suppliers. This enables one supplier contact to be the contact for multiple suppliers, provided the suppliers share a parent-subsidiary relationship.
--   **[Configure Supplier Relationship and Performance Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configuring-supplier-performance-mgmt.md)**  
-Define key performance indicators \(KPIs\) and segmentation criteria to measure supplier performance effectively.
+Enable many-to-many \(M2M\) mapping so that one supplier contact can be the contact for multiple suppliers that share a parent-subsidiary relationship.
+-   **[Supplier Relationship and Performance Management configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configuring-supplier-performance-mgmt.md)**  
+Supplier Relationship and Performance Management \(SRPM\) lets you define KPIs and segmentation criteria to measure supplier performance.
 -   **[Install Universal Request for SLO](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/install-universal-request.md)**  
 Install the Universal Request for Source-to-Pay Operations \[sn\_fsc\_ur\_common\] plugin to use the Universal Request feature in SLO.
 -   **[Configure smart assessments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configure-smart-assessments.md)**  

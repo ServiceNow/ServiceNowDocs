@@ -58,11 +58,11 @@ Using the Space optimization module you can create scenarios for a single buildi
 **Related topics**  
 
 
+[Workplace Space Management]()
+
 [Space Optimization]()
 
 [Schedule Planning]()
-
-[Allocation - types, setting, and impact]()
 
 [Lists module]()
 
@@ -79,4 +79,6 @@ Using the Space optimization module you can create scenarios for a single buildi
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

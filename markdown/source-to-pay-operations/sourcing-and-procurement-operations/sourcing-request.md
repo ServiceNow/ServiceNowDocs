@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing request
@@ -292,21 +293,21 @@ Let's consider a simple scenario where qualification is needed. If a price is en
 
 Manually creating a new PRL re-triggers the qualification flow. If pricing has been added to this PRL, the PRL remains in the Pricing Obtained state while qualification work is being done. The SR also remains in the Qualification Needed state, as needed.
 
-When sourcing events \(NEs\) and negotiations \(NEGs\) are considered in the sourcing flow, consider the following scenarios:
+When sourcing events \(SEs\) and negotiations \(NEGs\) are considered in the sourcing flow, consider the following scenarios:
 
--   Qualification is needed, where NE is in the Planned state, and NEG, SR, and PRL are all in the Qualification Needed state:
+-   Qualification is needed, where SE is in the Planned state, and NEG, SR, and PRL are all in the Qualification Needed state:
 
     If a price is entered on a PRL, the PRL indicates that the price has been added or updated, and moves to the Pricing Obtained state, where it remains in that state. All the other PRLs without price and the SR continue to remain in the Qualification Needed state. Once qualified, the SR and other PRLs that are in the Qualification Needed state move to the Qualified state, while the PRL that had price remain in the Pricing Obtained state.
 
--   NEG is in progress, where NE is in WIP, and NEG, SR, and PRL are all in the Negotiation in Progress state:
+-   NEG is in progress, where SE is in WIP, and NEG, SR, and PRL are all in the Negotiation in Progress state:
 
-    If a price is entered on a PRL when NEG is in progress, the PRL indicates that the price has been added or updated, and moves to the Pricing Obtained state, where it remains in that state. All the other PRLs without price and the NEG and SR remain in the Negotiation in Progress state, while the NE remains in WIP.
+    If a price is entered on a PRL when NEG is in progress, the PRL indicates that the price has been added or updated, and moves to the Pricing Obtained state, where it remains in that state. All the other PRLs without price and the NEG and SR remain in the Negotiation in Progress state, while the SE remains in WIP.
 
--   New SRs or suppliers are added after **Start negotiating** is selected on the NE, where NE is in WIP, and NEG, SR, and PRL are all in the Negotiation in Progress state:
+-   New SRs or suppliers are added after **Start negotiating** is selected on the SE, where SE is in WIP, and NEG, SR, and PRL are all in the Negotiation in Progress state:
 
     This triggers qualification cases to be evaluated on the affected PRLs and move the NEG to Qualification Needed. If qualification isn’t needed, both the NEGs and the newly created PRLs remain in the Negotiation in Progress state.
 
-    If qualification is needed, NEs remain in WIP even when new SRs or existing suppliers are added. Once qualification cases are complete, Individual NEGs automatically move from Qualified to Negotiation in Progress, without the need to re-select **Start negotiating** on the NE. The newly evaluated PRLs also move to Negotiation in Progress.
+    If qualification is needed, SEs remain in WIP even when new SRs or existing suppliers are added. Once qualification cases are complete, Individual NEGs automatically move from Qualified to Negotiation in Progress, without the need to re-select **Start negotiating** on the SE. The newly evaluated PRLs also move to Negotiation in Progress.
 
     However, at any point, if a price is entered on any of the newly created PRLs, the PRL indicates that the price has been added or updated, and moves to the Pricing Obtained state, where it remains in that state.
 
@@ -329,7 +330,7 @@ The default states that are available for a sourcing request are listed.
 -   Closed Canceled
 -   Closed Rejected
 
-For more information on NEGs and NEs, see [Negotiations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/negotiations.md) and [Sourcing events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/negotiation-events.md) respectively.
+For more information on NEGs and SEs, see [Negotiations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/negotiations.md) and [Sourcing events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/negotiation-events.md) respectively.
 
 For information on how a supplier tiering assessment task influences SR states, see [Sourcing and Procurement Operations integration with Third-party Risk Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/better-together-with-vrm.md).
 

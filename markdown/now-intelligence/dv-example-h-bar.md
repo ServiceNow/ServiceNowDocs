@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-24"
 reading_time_minutes: 8
+keywords: [horizontal bar visualization, stacked bar, group by, example]
 breadcrumb: [Bar visualization examples, Horizontal and vertical bar visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -1,43 +1,37 @@
 ---
-title: Prepare your Pre-import OT Worksheet Entry Review tool for Service Graph Connector import
-description: Prepare your spreadsheet by positioning your existing data in the correct columns is crucial to the success of your upload.
+title: Preparing OT worksheet entries for Service Graph Connector import
+description: Position your existing data in the correct columns of the spreadsheet to verify a successful upload.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/operational-technology-manager/preparing-your-pre-import-ot-worksheet-entry-review-tool-for-sgc-import.html
 release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
-topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 14
+topic_type: concept
+last_updated: "2026-12-09"
+reading_time_minutes: 16
+keywords: [OT Worksheet, pre-import OT worksheet]
 breadcrumb: [Create an import task, Using the Service Graph Connector for Microsoft Excel through import tasks, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
 ---
 
-# Prepare your Pre-import OT Worksheet Entry Review tool for Service Graph Connector import
+# Preparing OT worksheet entries for Service Graph Connector import
 
-Prepare your spreadsheet by positioning your existing data in the correct columns is crucial to the success of your upload.
+Position your existing data in the correct columns of the spreadsheet to verify a successful upload.
 
-## Before you begin
+You can fill in the columns in the Microsoft Excel spreadsheet. Refer to the following tables for guidance while filling in the spreadsheet. The spreadsheet contains many columns. The examples and field descriptions are split into multiple sections.
 
-Role required: ot\_excel\_import\_user
+**Note:** Column names can't be changed. Extra columns can be added to the staging table. For more information about adding a custom column to the staging table, see [Add a custom column to the staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-custom-column-staging-table.md).
 
-## About this task
+-   Filling in columns A through Q
+-   Filling in columns R through AE
+-   Filling in columns AF through AQ
+-   Filling in columns AR through BB
+-   Filling in columns BC through BL
+-   Filling in columns BM through BZ
+-   Filling in columns CA through CB
+-   System-populated columns
 
-## Procedure
+## Columns A through Q
 
-1.  Fill the following columns in the Microsoft Excel spreadsheet.
-
-    **Note:** Column names cannot be changed. Extra columns can be added to the staging table. For more information about adding a new custom field mapping in the staging table, see [Add a custom field mapping in the staging table for Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-new-column-mappings-excel-service-graph.md).
-
-    Refer to the following tables for guidance while filling in the spreadsheet. The spreadsheet contains many columns. The examples and field descriptions are split into multiple sections.
-
-    -   Filling in columns A through K
-    -   Filling in columns L through Y
-    -   Filling in columns Z through AI
-    -   Filling in columns AJ through AT
-    -   Filling in columns AU through BD
-    -   Filling in columns BE through BR
-    -   Filling in columns BS to BW
-    -   Filling in columns 1 to 8
 <table id="table_pf2_p4g_vpc"><thead><tr><th>
 
 Column
@@ -72,7 +66,6 @@ Measure of how critical, or important, the OT device is, based on its role. Exam
 -   Medium or somewhat critical
 -   Low or Less critical
 -   None or not critical
-
 
 </td></tr><tr><td>
 
@@ -128,6 +121,106 @@ E
 
 </td><td>
 
+Backup configuration status
+
+</td><td>
+
+choice list
+
+</td><td>
+
+Indicates whether the CI has been configured in the backup service or appliance with relevant policies. Choices: Backup Enabled, Backup Disabled, Unknown, Not Applicable, Planned, Not Planned
+
+Examples: Backup Enabled
+
+</td></tr><tr><td>
+
+F
+
+</td><td>
+
+Backup execution mode
+
+</td><td>
+
+choice list
+
+</td><td>
+
+Indicates whether the backup is configured to run automatically on a periodic basis, or if it is manually executed on an as-needed basis.Choices: Manual, Automatic, Manual or Automatic, Unknown
+
+Examples: Manual, Automatic
+
+</td></tr><tr><td>
+
+G
+
+</td><td>
+
+Backup managed by
+
+</td><td>
+
+string
+
+</td><td>
+
+Email ID of the user responsible for managing the backup.Examples: firstname.lastname@example.com
+
+</td></tr><tr><td>
+
+H
+
+</td><td>
+
+Backup managed by group
+
+</td><td>
+
+string
+
+</td><td>
+
+Name of the primary support group responsible for managing the backup.Examples: App Engine Admins
+
+</td></tr><tr><td>
+
+I
+
+</td><td>
+
+Backup recovery point objective
+
+</td><td>
+
+glide\_duration
+
+</td><td>
+
+Represents the amount of time that can elapse between backups and the amount of data lost.Examples: 90 12:00:00
+
+</td></tr><tr><td>
+
+J
+
+</td><td>
+
+Backup source id
+
+</td><td>
+
+string
+
+</td><td>
+
+Backup service source identifier for a device, which identifies the device in external or internal backup services. Backup source id can include host\_id, vcenter\_id, instance\_id, db\_id.Examples: AdvWrks2008R2Backup
+
+</td></tr><tr><td>
+
+K
+
+</td><td>
+
 Control module parent id
 
 </td><td>
@@ -138,9 +231,11 @@ string
 
 Unique ID that is used for the identification of the control modules to the parent control system backplane. For example: 482bb239-05e8-4bad-ba59-925eb87ff06e
 
+ The parent ID of the control module must match the parent device’s Correlation ID,
+
 </td></tr><tr><td>
 
-F
+L
 
 </td><td>
 
@@ -152,13 +247,12 @@ string
 
 </td><td>
 
-Unique ID that is used for identification of the OT device. Enter the correlation\_id a string. Examples: 482bb239-05e8-4bad-ba59-925eb87ff06e or 5123456. This column entry is required. -   Each imported OT device must have a correlation\_id that is unique.
+Unique ID that is used for identification of the OT device. Enter the correlation\_id as a string. Examples: 482bb239-05e8-4bad-ba59-925eb87ff06e or 5123456. This column entry is required. -   Each imported OT device must have a correlation\_id that is unique.
 -   The OT device data that you import normally originates in an external source system, which usually assigns a unique identifier to each record.
-
 
 </td></tr><tr><td>
 
-G
+M
 
 </td><td>
 
@@ -174,7 +268,7 @@ string
 
 </td></tr><tr><td>
 
-H
+N
 
 </td><td>
 
@@ -190,7 +284,7 @@ string
 
 </td></tr><tr><td>
 
-I
+O
 
 </td><td>
 
@@ -206,7 +300,7 @@ string
 
 </td></tr><tr><td>
 
-J
+P
 
 </td><td>
 
@@ -222,7 +316,7 @@ string
 
 </td></tr><tr><td>
 
-K
+Q
 
 </td><td>
 
@@ -237,7 +331,9 @@ string
 \(Optional\) Custom data for the OT device is stored in the Attributes field on the CI. You can use this column to associate free-form data to the OT device for categorization or other purposes.
 
 </td></tr></tbody>
-</table><table id="table_ol4_lwj_stb"><thead><tr><th>
+</table>## Columns R through AE
+
+<table id="table_ol4_lwj_stb"><thead><tr><th>
 
 Column
 
@@ -255,7 +351,7 @@ Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-L
+R
 
 </td><td>
 
@@ -271,7 +367,7 @@ Used to populate the display name of OT devices.
 
 </td></tr><tr><td>
 
-M
+S
 
 </td><td>
 
@@ -283,11 +379,13 @@ string
 
 </td><td>
 
-Path of the equipment model entity that the OT device is mapped to.
+Path of the equipment model entity that the OT device must be mapped to.The path must match the path of an existing equipment model entity. The segments of the path are separated by hyphens \(`-`\), and the first segment must be the short code of the site in column **BN**. The site searches for the entity name of an existing root equipment-model entity. Equipment model entity path must match an existing path, with its first segment matching that site’s short code. For example, if the short code of the site is `SZ`, the path starts with `SZ-`. If the path doesn't match, this field is imported empty. If the site in column **BN** isn't valid, validation reports only that the site name is invalid and doesn't check the path. The OT device can still be imported, but this field is imported empty.
+
+If you're running the import, you must be able to view the equipment model entity. Otherwise, this field is imported empty without an error message, and the OT device isn't mapped to the entity. For more information, see [Assign pre-import OT worksheet entry review roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/assign-pre-import-ot-worksheet-entry-review-tool-for-sgc-import-roles.md).
 
 </td></tr><tr><td>
 
-N
+T
 
 </td><td>
 
@@ -299,11 +397,11 @@ string
 
 </td><td>
 
-Firmware version of the OT device, if any. For example: 12.0
+Firmware version reported by the OT device. For example: v1.2.3. If this value contains recognized operating system information, it can also determine the target CMDB class when **Allow OS classification** is enabled. A firmware version number alone doesn't necessarily identify a class. If both Operating system and Firmware version resolve to a class, Operating system takes precedence. The firmware\_version value is stored in the Firmware Installation \[cmdb\_firmware\_install\] table.
 
 </td></tr><tr><td>
 
-O
+U
 
 </td><td>
 
@@ -319,7 +417,7 @@ ISO-formatted timestamp of the first time that the OT device was first discovere
 
 </td></tr><tr><td>
 
-P
+V
 
 </td><td>
 
@@ -335,7 +433,7 @@ Hardware version of the OT device, if any. For example: 13.2
 
 </td></tr><tr><td>
 
-Q
+W
 
 </td><td>
 
@@ -351,7 +449,7 @@ For control systems with modules, indicates that this system has modules. Exampl
 
 </td></tr><tr><td>
 
-R
+X
 
 </td><td>
 
@@ -371,7 +469,7 @@ The device acts as both input and output.
 
 </td></tr><tr><td>
 
-S
+Y
 
 </td><td>
 
@@ -387,7 +485,7 @@ First IP address, if any, that is associated with the OT device. If there are mu
 
 </td></tr><tr><td>
 
-T
+Z
 
 </td><td>
 
@@ -403,7 +501,7 @@ Second IP address, if any, that is associated with the OT device. Examples: 192.
 
 </td></tr><tr><td>
 
-U
+AA
 
 </td><td>
 
@@ -419,7 +517,7 @@ Third IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-V
+AB
 
 </td><td>
 
@@ -435,7 +533,7 @@ Fourth IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-W
+AC
 
 </td><td>
 
@@ -451,7 +549,7 @@ Fifth IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-X
+AD
 
 </td><td>
 
@@ -467,7 +565,7 @@ Sixth IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-Y
+AE
 
 </td><td>
 
@@ -482,7 +580,9 @@ string
 Seventh IP address, if any, that is associated with the OT device.
 
 </td></tr></tbody>
-</table><table id="table_ayw_lyj_stb"><thead><tr><th>
+</table>## Columns AF through AQ
+
+<table id="table_ayw_lyj_stb"><thead><tr><th>
 
 Column
 
@@ -500,7 +600,7 @@ Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-Z
+AF
 
 </td><td>
 
@@ -516,7 +616,7 @@ Eighth IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AA
+AG
 
 </td><td>
 
@@ -532,7 +632,39 @@ Ninth IP address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AB
+AH
+
+</td><td>
+
+Last backup attempt
+
+</td><td>
+
+glide\_date\_time
+
+</td><td>
+
+Date and time of the last backup attempt made for a device.Examples: 2024-06-18 09:53:37
+
+</td></tr><tr><td>
+
+AI
+
+</td><td>
+
+Last successful backup
+
+</td><td>
+
+glide\_date\_time
+
+</td><td>
+
+Date and time of the last successful backup made for a device.Examples: 2024-06-18 09:53:37
+
+</td></tr><tr><td>
+
+AJ
 
 </td><td>
 
@@ -550,10 +682,9 @@ First MAC address, if any, that is associated with the OT device. If there are m
 -   Name
 -   Serial number
 
-
 </td></tr><tr><td>
 
-AC
+AK
 
 </td><td>
 
@@ -569,7 +700,7 @@ Second MAC address, if any, that is associated with the OT device. For example: 
 
 </td></tr><tr><td>
 
-AD
+AL
 
 </td><td>
 
@@ -585,7 +716,7 @@ Third MAC address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AE
+AM
 
 </td><td>
 
@@ -601,7 +732,7 @@ Fourth MAC address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AF
+AN
 
 </td><td>
 
@@ -617,7 +748,7 @@ Fifth MAC address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AG
+AO
 
 </td><td>
 
@@ -633,7 +764,7 @@ Sixth MAC address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AH
+AP
 
 </td><td>
 
@@ -649,7 +780,7 @@ Seventh MAC address, if any, that is associated with the OT device.
 
 </td></tr><tr><td>
 
-AI
+AQ
 
 </td><td>
 
@@ -664,19 +795,23 @@ string
 Eighth MAC address, if any, that is associated with the OT device.
 
 </td></tr></tbody>
-</table>    |Column|Required column name|Type|Description and example|
-    |------|--------------------|----|-----------------------|
-    |AJ|MAC Address 9|string|Ninth MAC address, if any, that is associated with the OT device.|
-    |AK|Manufacturer|string|Name of the manufacturer of the OT device. Examples: Rockwell Automation, Dell|
-    |AL|Memory card serial 1|string|Assigned serial number of the first memory card, if any, that is installed in the OT device. If there are multiple memory cards, use the next memory card serial column \(Memory card serial 2\). Examples: MMC DA362131, MemSN123|
-    |AM|Memory card serial 2|string|Assigned serial number of the second memory card, if any, that is installed in the OT device. For example: MemSN123|
-    |AN|Memory card serial 3|string|Assigned serial number of the third memory card, if any, that is installed in the OT device.|
-    |AO|Memory size 1|string|Size of the first memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
-    |AP|Memory size 2|string|Size of the second memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
-    |AQ|Memory size 3|string|Size of the third memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
-    |AR|Memory type 1|string|Type of memory card that is installed in the OT device. If there are multiple memory cards, use multiple columns. For example: RAM|
-    |AS|Memory type 2|string|Type of memory card that is installed in the OT device. Examples: RAM|
-    |AT|Memory type 3|string|Type of memory card that is installed in the OT device.|
+</table>## Columns AR through BB
+
+|Column|Required column name|Type|Description and example|
+|------|--------------------|----|-----------------------|
+|AR|MAC Address 9|string|Ninth MAC address, if any, that is associated with the OT device.|
+|AS|Manufacturer|string|Name of the manufacturer of the OT device. Examples: Rockwell Automation, Dell|
+|AT|Memory card serial 1|string|Assigned serial number of the first memory card, if any, that is installed in the OT device. If there are multiple memory cards, use the next memory card serial column \(Memory card serial 2\). Examples: MMC DA362131, MemSN123|
+|AU|Memory card serial 2|string|Assigned serial number of the second memory card, if any, that is installed in the OT device. For example: MemSN123|
+|AV|Memory card serial 3|string|Assigned serial number of the third memory card, if any, that is installed in the OT device.|
+|AW|Memory size 1|string|Size of the first memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
+|AX|Memory size 2|string|Size of the second memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
+|AY|Memory size 3|string|Size of the third memory card, if any, that is installed in the OT device. Examples: 256 GB or 1 GB|
+|AZ|Memory type 1|string|Type of memory card that is installed in the OT device. If there are multiple memory cards, use multiple columns. For example: RAM|
+|BA|Memory type 2|string|Type of memory card that is installed in the OT device. Examples: RAM|
+|BB|Memory type 3|string|Type of memory card that is installed in the OT device.|
+
+## Columns BC through BL
 
 <table id="table_g1j_m5k_stb"><thead><tr><th>
 
@@ -696,7 +831,7 @@ Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-AU
+BC
 
 </td><td>
 
@@ -712,7 +847,7 @@ Manufacturer's model number for the OT device. Examples: ThinkServer TD230, XPS 
 
 </td></tr><tr><td>
 
-AV
+BD
 
 </td><td>
 
@@ -728,7 +863,7 @@ Description of the function of the control module, if this device is one. Exampl
 
 </td></tr><tr><td>
 
-AW
+BE
 
 </td><td>
 
@@ -746,10 +881,9 @@ Host name of the OT device, usually as part of the FQDN. Examples: PLC1, Door As
 -   Name
 -   Serial number
 
-
 </td></tr><tr><td>
 
-AX
+BF
 
 </td><td>
 
@@ -761,16 +895,15 @@ string
 
 </td><td>
 
-Operating system, if any, that is installed on the OT device. Examples: Linux Fedora, Windows 10, Windows 2000, Mac OS 8. **Note:** For an OT device, you should create entries in the following spreadsheet columns, even though they are not required:
+Operating system installed on the OT device. Examples: Windows Server 2022, Ubuntu Linux. If **Allow OS classification** is enabled, recognized operating system information can determine the target CMDB class. **Note:** For an OT device, you should create entries in the following spreadsheet columns, that help in better classification:
 
--   Type
--   If available, Operating System
+-   Type: Assigning a value helps in correctly classifying a device to a proper cmdb ci class.
+-   If available, name of the Operating System.
 -   If available, Firmware version
-
 
 </td></tr><tr><td>
 
-AY
+BG
 
 </td><td>
 
@@ -782,16 +915,11 @@ string
 
 </td><td>
 
-Reported version of the operating system, if any, that is installed on the OT device. Examples: 10.0, 13.5.2 **Note:** For an OT device, you should create entries in the following spreadsheet columns, even though they are not required:
-
--   type
--   If available, os\_version
--   If available, firmware version
-
+Reported version of the operating system installed on the OT device. Examples: 10.0, 13.5.2. This field is separate from Operating system and isn't used as an input to the default device-classification lookup.
 
 </td></tr><tr><td>
 
-AZ
+BH
 
 </td><td>
 
@@ -807,7 +935,7 @@ Tasks created to remediate invalid records on the staging table.
 
 </td></tr><tr><td>
 
-BA
+BI
 
 </td><td>
 
@@ -819,11 +947,11 @@ string
 
 </td><td>
 
-Assigned Purdue level for the OT device. Assigning a Purdue level ensures that the Discovery for the Operational Technology function properly locates each item at the correct ICS level and produces accurate Discovery results. Examples: 1, 2, 3
+Assigned Purdue level for the OT device. Assigning a Purdue level verifies that the Discovery for the Operational Technology function properly locates each item at the correct ICS level and produces accurate Discovery results. Examples: 1, 2, 3
 
 </td></tr><tr><td>
 
-BB
+BJ
 
 </td><td>
 
@@ -839,7 +967,7 @@ Rack where the control module is mounted. Examples: 1, 2, 3
 
 </td></tr><tr><td>
 
-BC
+BK
 
 </td><td>
 
@@ -857,10 +985,9 @@ Assigned serial number, if any, for the OT device. Examples: SN545, SN998**Note:
 -   Name
 -   Serial number
 
-
 </td></tr><tr><td>
 
-BD
+BL
 
 </td><td>
 
@@ -875,7 +1002,9 @@ string
 Normally set to the value of "system," but it could be a different type of serial number. For example: uuid
 
 </td></tr></tbody>
-</table><table id="table_mgh_5wk_stb"><thead><tr><th>
+</table>## Columns BM through BZ
+
+<table id="table_mgh_5wk_stb"><thead><tr><th>
 
 Column
 
@@ -893,7 +1022,7 @@ Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-BE
+BM
 
 </td><td>
 
@@ -909,7 +1038,7 @@ Short description of the OT device. Examples: HMI for the Door Painting Cell, Co
 
 </td></tr><tr><td>
 
-BF
+BN
 
 </td><td>
 
@@ -925,7 +1054,7 @@ The equipment models start at the site level and contain a detailed hierarchical
 
 </td></tr><tr><td>
 
-BG
+BO
 
 </td><td>
 
@@ -941,7 +1070,7 @@ For a control module, indicates the slots that this device occupies in the chass
 
 </td></tr><tr><td>
 
-BH
+BP
 
 </td><td>
 
@@ -953,15 +1082,13 @@ datetime
 
 </td><td>
 
-Date that the application software was installed on the OT device. If there are multiple dates, use multiple columns.
-
- Use only UTC format for the date.
+Date that the application software was installed on the OT device. If there are multiple dates, use multiple columns.Use only UTC format for the date.
 
 For example: YYYY-MM-DD HH:MM:SS
 
 </td></tr><tr><td>
 
-BI
+BQ
 
 </td><td>
 
@@ -977,7 +1104,7 @@ Date that the application software was installed on the OT device. If there are 
 
 </td></tr><tr><td>
 
-BJ
+BR
 
 </td><td>
 
@@ -993,7 +1120,7 @@ Date that the application software was installed on the OT device. If there are 
 
 </td></tr><tr><td>
 
-BK
+BS
 
 </td><td>
 
@@ -1009,7 +1136,7 @@ Name of the application software, if any, that is installed on the OT device. If
 
 </td></tr><tr><td>
 
-BL
+BT
 
 </td><td>
 
@@ -1025,7 +1152,7 @@ Name of the application software, if any, that is installed on the OT device.
 
 </td></tr><tr><td>
 
-BM
+BU
 
 </td><td>
 
@@ -1041,7 +1168,7 @@ Name of the application software, if any, that is installed on the OT device.
 
 </td></tr><tr><td>
 
-BN
+BV
 
 </td><td>
 
@@ -1057,7 +1184,7 @@ Reported version of the application software, if any, that is installed on the O
 
 </td></tr><tr><td>
 
-BO
+BW
 
 </td><td>
 
@@ -1073,7 +1200,7 @@ Reported version of the application software, if any, that is installed on the O
 
 </td></tr><tr><td>
 
-BP
+BX
 
 </td><td>
 
@@ -1089,7 +1216,7 @@ Reported version of the application software, if any, that is installed on the O
 
 </td></tr><tr><td>
 
-BQ
+BY
 
 </td><td>
 
@@ -1139,13 +1266,12 @@ OT device is retired.
 
 OT device has been stolen.
 
- **Note:**
 
-The values in this field are mapped to **Life Cycle Stage** and **Life Cycle Stage Status** fields on the CI form.
+ **Note:** The values in this field are mapped to **Life Cycle Stage** and **Life Cycle Stage Status** fields on the CI form.
 
 </td></tr><tr><td>
 
-BR
+BZ
 
 </td><td>
 
@@ -1160,7 +1286,9 @@ string
 Name of the primary support group for this OT device. Examples: Door Support, Corporate IT Support.
 
 </td></tr></tbody>
-</table><table id="table_uyz_tlz_mzb"><thead><tr><th>
+</table>## Columns CA through CB
+
+<table id="table_uyz_tlz_mzb"><thead><tr><th>
 
 Column
 
@@ -1178,29 +1306,7 @@ Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-BS
-
-</td><td>
-
-Transformed name
-
-</td><td>
-
-string
-
-</td><td>
-
-Users must not fill this column.
-
- By default, the transformed name value is populated using transformed column system properties.
-
- A user cannot edit the Transformed name.
-
- For system properties, see [Review the system properties used by the Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/access-system-properties-used-by-service-graph-connector.md).
-
-</td></tr><tr><td>
-
-BT
+CA
 
 </td><td>
 
@@ -1214,79 +1320,13 @@ string
 
 Type of OT device/configuration item \(CI\). Examples: PLC, DCS**Note:**
 
--   For a listing and explanation of valid CI types, see [Operation Technology \(OT\) extension classes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/cmdb-ci-class-models-operation-technology.md).
--   For an OT device, you should create entries in the following spreadsheet columns, even though they are not required:
-    -   type
-    -   os\_version
-
+-   The value must match the **Source Class** of an active class mapping in the Excel SGC Class Mapping \[excel\_sgc\_class\_mapping\] table. The match isn't case-sensitive. To see the available Source Class values or add your own, see [Review class mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/review-class-mappings-sgc-excel.md).
+-   Validation reports `Missing/Invalid type` if the value is empty, has no matching class mapping, or matches a class mapping whose target class is the base OT class \[cmdb\_ci\_ot\]. If **Allow OS classification** is enabled, a valid Operating system or Firmware version information overrides the mappings’ Target CMDB class. If both resolve to a class, Operating system takes precedence. If neither resolves, the mapped class is retained.
+-   An OS or firmware classification is applied when the Type value is empty or has no matching active mapping.
 
 </td></tr><tr><td>
 
-BU
-
-</td><td>
-
-Validation comments
-
-</td><td>
-
-string
-
-</td><td>
-
-Users must not fill this column.
-
- By default, Validation comments are populated after the validations are run on the staging table records that are imported from excel.
-
- Validation comments are not updated when records are imported.
-
- User cannot edit the Validation comments.
-
-</td></tr><tr><td>
-
-BV
-
-</td><td>
-
-Validation state
-
-</td><td>
-
-string
-
-</td><td>
-
-Users must not fill this column.
-
- By default, the validation state is populated when the data is imported in the staging table.
-
- Status of the OT device:
-
--   **Pending validation**
-
-Default state when records are imported into the staging table.
-
--   **Invalid**
-
-Cannot uniquely create a CI record in the CMDB.
-
--   **Partially valid**
-
-One of the Transformed Name, MAC Address 1, and Serial number has no value. All the other fields \(correlation id, control module parent id\) have values.
-
--   **Valid**
-
-All identifiers are present and are ready for import​.
-
--   **Imported**
-
-Completed the import of the data from the staging table to the Import set table.
-
- User cannot edit the Validation state.
-
-</td></tr><tr><td>
-
-BW
+CB
 
 </td><td>
 
@@ -1301,13 +1341,13 @@ string
 Name of the vendor of the OT device.
 
 </td></tr></tbody>
-</table><table id="table_p4d_th4_sbc"><thead><tr><th>
+</table>## System-populated columns
 
-Column
+The following columns aren't in the worksheet template. The system populates them in the staging table.
 
-</th><th>
+<table id="table_system_populated"><thead><tr><th>
 
-Required column name
+Column name
 
 </th><th>
 
@@ -1315,59 +1355,11 @@ Type
 
 </th><th>
 
-Choice columns if applicable
-
-</th><th>
-
 Description and example
 
 </th></tr></thead><tbody><tr><td>
 
-1
-
-</td><td>
-
-Backup configuration status
-
-</td><td>
-
-choice list
-
-</td><td>
-
-Backup Enabled, Backup Disabled, Unknown, Not Applicable, Planned, Not Planned
-
-</td><td>
-
-Indicates whether the CI has been configured in the backup service or appliance with relevant policies. Examples: Backup Enabled
-
-</td></tr><tr><td>
-
-2
-
-</td><td>
-
-Backup execution mode
-
-</td><td>
-
-choice list
-
-</td><td>
-
-Manual, Automatic, Manual or Automatic, Unknown
-
-</td><td>
-
-Indicates whether the backup is configured to run automatically on a periodic basis, or if it is manually executed on an as-needed basis.Examples: Manual, Automatic
-
-</td></tr><tr><td>
-
-3
-
-</td><td>
-
-Backup source id
+Transformed name
 
 </td><td>
 
@@ -1375,79 +1367,17 @@ string
 
 </td><td>
 
- 
+Don't fill in this column.
 
-</td><td>
+ By default, the transformed name value is populated using transformed column system properties.
 
-Backup service source identifier for a device, which identifies the device in external or internal backup services. Backup source id can include host\_id, vcenter\_id, instance\_id, db\_id.Examples: AdvWrks2008R2Backup
+ A user can't edit the Transformed name.
 
-</td></tr><tr><td>
-
-4
-
-</td><td>
-
-Last backup attempt
-
-</td><td>
-
-glide\_date\_time
-
-</td><td>
-
- 
-
-</td><td>
-
-Date and time of the last backup attempt made for a device.Examples: 2024-06-18 09:53:37
+ For system properties, see [Review the system properties used by the Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/access-system-properties-used-by-service-graph-connector.md).
 
 </td></tr><tr><td>
 
-5
-
-</td><td>
-
-Last successful backup
-
-</td><td>
-
-glide\_date\_time
-
-</td><td>
-
- 
-
-</td><td>
-
-Date and time of the last successful backup made for a device.Examples: 2024-06-18 09:53:37
-
-</td></tr><tr><td>
-
-6
-
-</td><td>
-
-Backup recovery point objective
-
-</td><td>
-
-glide\_duration
-
-</td><td>
-
- 
-
-</td><td>
-
-Represents the amount of time that can elapse between backups and the amount of data lost.Examples: 90 12:00:00
-
-</td></tr><tr><td>
-
-7
-
-</td><td>
-
-Backup managed by
+Validation comments
 
 </td><td>
 
@@ -1455,19 +1385,17 @@ string
 
 </td><td>
 
- 
+Don't fill in this column.
 
-</td><td>
+ By default, Validation comments are populated after the validations are run on the staging table records that are imported from excel.
 
-Email ID of the user responsible for managing the backup.Examples: firstname.lastname@example.com
+ Validation comments aren't updated when records are imported.
+
+ User can't edit the Validation comments.
 
 </td></tr><tr><td>
 
-8
-
-</td><td>
-
-Backup managed by group
+Validation state
 
 </td><td>
 
@@ -1475,15 +1403,39 @@ string
 
 </td><td>
 
- 
+Don't fill in this column.
 
-</td><td>
+ By default, the validation state is populated when the data is imported in the staging table.
 
-Name of the primary support group responsible for managing the backup.Examples: App Engine Admins
+ Status of the OT device:
+
+ -   **Pending validation**
+
+Default state when records are imported into the staging table.
+
+-   **Invalid**
+
+Can't uniquely create a CI record in the CMDB.
+
+-   **Partially valid**
+
+One of the Transformed Name, MAC Address 1, and Serial number has no value. All the other fields \(correlation id, control module parent id\) have values.
+
+Also, Unresolved Type classification, invalid Site, and missing rack or slot information for applicable control modules can also result in Partially valid state.
+
+-   **Valid**
+
+All identifiers are present and are ready for import​.
+
+-   **Imported**
+
+Indicates that the staging record was exported to the import-set table.
+
+
+ User can't edit the Validation state.
+
+ **Note:** See Validation Comments column for more information related to the reason for the Validation state.
 
 </td></tr></tbody>
-</table>2.  After populating the Microsoft Excel spreadsheet, save it in a known location for easy access to upload.
-
-
-**Parent Topic:**[Create an import task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/create-import-task-excel-sgc.md)
+</table>**Parent Topic:**[Create an import task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/create-import-task-excel-sgc.md)
 

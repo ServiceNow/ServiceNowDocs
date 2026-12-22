@@ -16,3 +16,7 @@ breadcrumb: [Service Exchange for Consumers, Service Exchange]
 
 As a consumer, learn how to use Service Exchange to activate various entitlements to fulfill your requirements.
 
+Service Exchange lets you work with your providers from your own instance. Use remote tasks to link your tasks with tasks on a provider's instance so that updates stay in sync across both. Use the Scratchpad to share additional data with your provider while working on a task.
+
+To keep your connection reliable, run scan suites to identify issues on your instance, and reestablish the connection after you clone your instance.
+

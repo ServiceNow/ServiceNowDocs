@@ -1,6 +1,6 @@
 ---
-title: Using Advanced Approval Management AI
-description: Advanced Approval Management AI enables approval requesters and approvers to manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
+title: Using ServiceNow Otto for Advanced Approval Management
+description: ServiceNow Otto for Advanced Approval Management enables approval requesters and approvers to manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/use-advanced-approval-mgmt-ai.html
 release: australia
@@ -9,15 +9,17 @@ last_updated: "2026-07-06"
 reading_time_minutes: 2
 keywords: [use]
 breadcrumb: [Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Using Advanced Approval Management AI
+# Using ServiceNow Otto for Advanced Approval Management
 
-Advanced Approval Management AI enables approval requesters and approvers to manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
+ServiceNow Otto for Advanced Approval Management enables approval requesters and approvers to manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
 
-## Using Advanced Approval Management AI tools in the quote approval workflow
+## Using ServiceNow Otto for Advanced Approval Management tools in the quote approval workflow
 
-Approval users use the chat feature in the MCP client to perform, manage, and track the approval steps that use the MCP tools provided with Advanced Approval Management AI.
+Approval users use the chat feature in the MCP client to perform, manage, and track the approval steps that use the MCP tools provided with ServiceNow Otto for Advanced Approval Management.
 
 -   **Using MCP tools as a requester \(sales rep\)**
 
@@ -59,5 +61,5 @@ Submit an entity such as a quote for approval or resubmit an entity that current
 **Related topics**  
 
 
-[Configuring Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)
+[Configuring ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)
 

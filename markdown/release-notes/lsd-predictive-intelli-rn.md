@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Predictive intelligence for Legal Service Delivery release notes
@@ -28,7 +28,7 @@ The ServiceNow® Predictive Intelligence for Legal Service Delivery uses machine
 
 -   **Browser requirements**
 
-    To see the list of supported browsers for ServiceNow Otto for Legal Service Delivery \(LSD\), see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/browser-support.md).
+    To see the list of supported browsers for ServiceNow Otto for Legal Service Delivery \(LSD\), see .
 
 
 **Parent Topic:**[Legal Service Delivery release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/lsd-rn-landing-page.md)

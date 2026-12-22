@@ -18,8 +18,8 @@ This section describes the configurations needed to work with the Security Incid
 
 -   **[Setup for the UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-sir-workspace-by-using-ui-builder.md)**  
 You can set up and extend the SIR Workspace pages and components by using the UI Builder.
--   **[Configuring ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-now-assist-for-security-operations.md)**  
-The ServiceNow Otto for Security Incident Response \(SIR\) application is supported in the Security Incident Response Workspace and in the legacy Core UI \(UI16\). Use the guided setup in the AI Admin Hub console to configure ServiceNow Otto for Security Incident Response \(SIR\).
+-   **[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-now-assist-for-security-operations.md)**  
+Use AI Admin Hub to activate AI skills and AI Agent Studio to activate agentic workflows and AI agents for ServiceNow Otto for Security Incident Response \(SIR\).
 -   **[Set up view of SIR Records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/set-up-view-of-sir-records.md)**  
 This section describes how the related lists are grouped and presented on the SIR Related Records tab for easy navigation.
 -   **[Configure SI design time investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-investigation-canvas-records.md)**  

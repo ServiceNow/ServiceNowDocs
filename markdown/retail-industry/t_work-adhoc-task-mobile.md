@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [in-store task]
 breadcrumb: [Quick case and task creation for in-store issues, Retail]
+category: translation-type:source
 ---
 
 # Work on a quick in-store task on Retail Mobile

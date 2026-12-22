@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Azure Notification Hub spoke v2.0.0 is the latest version. For version history of the spoke, see [Microsoft Azure Notification Hub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-microsoft-azure-notification-hub.html).
+Microsoft Azure Notification Hub spoke v2.0.1 is the latest version. For version history of the spoke, see [Microsoft Azure Notification Hub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-microsoft-azure-notification-hub.html).
 
 ## Supported versions
 

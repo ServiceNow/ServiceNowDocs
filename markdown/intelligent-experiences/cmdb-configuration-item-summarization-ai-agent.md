@@ -16,7 +16,7 @@ Summarizes a configuration item \(CI\) identified by its sys\_id, using the CI s
 
 ## Workflow
 
-This agent summarizes the data of a single configuration item. For more information about the summarization capability, see [View CI information with the ServiceNow Otto CI summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-agent-ci-summarizer.md).
+This agent summarizes the data of a single configuration item. For more information about the summarization capability, see [Configuration item summarization AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/otto-cmdb-agt-ci-summarization.md).
 
 Prerequisite: The CI summarization skill is enabled.
 

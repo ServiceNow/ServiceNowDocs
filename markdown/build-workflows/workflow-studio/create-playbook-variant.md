@@ -7,9 +7,9 @@ release: australia
 product: Workflow Studio
 classification: workflow-studio
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Playbook variants, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Playbook variants, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Create a playbook variant
@@ -32,23 +32,23 @@ Role required: admin or playbook.admin
 
 4.  Select **Add a variant**.
 
-5.  On the **Build on your own** tab, fill in the following fields.
+5.  Fill in the following fields.
 
-<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d163240e104">
+<table id="choicetable_oqd_gxb_hdc"><tbody><tr><td id="d164121e101">
 
 **Variant name**
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Enter a name for the playbook variant.
 
-</td></tr><tr><td id="d163240e116">
+</td></tr><tr><td id="d164121e113">
 
 **Conditions**
 
 </td><td>
 
-In the condition builder, select or enter a field, operator, and value.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/c_ConditionBuilder.md).
+In the condition builder, select or enter a field, operator, and value. This condition defines when the variant runs.**Note:** To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/c_ConditionBuilder.md).
 
 Add more conditions for this variant to run, as needed.
 
@@ -103,13 +103,15 @@ Description
 
 </td><td>
 
-Enter a unique, user-facing name for your playbook variant. This name appears to agents and fulfillers when this variant runs.
+Name for the playbook variant.
 
 </td></tr><tr><td>
 
 **Conditions**
 
 </td><td>
+
+Conditions that defines when the playbook variant runs.
 
 In the condition builder, select or enter a field, operator, and value. To learn more about condition builders, see [Condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/c_ConditionBuilder.md).
 

@@ -25,7 +25,7 @@ The following properties are installed with the HR Service Delivery for Microsof
 -   **[ServiceNow for Microsoft Teams integration API permissions for Request-based chat and SSO](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/request-based-chat-api-permissions.md)**  
 Following are API permissions requested by the ServiceNow® integration with Microsoft Teams for Request-based chat and SSO.
 -   **[ServiceNow for Microsoft Teams integration API permissions for Notify connector and Meeting Extensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/nc-meeting-ext-api-permissions.md)**  
-Following are API permissions requested by the ServiceNow® integration with Microsoft Teams for Notify connector and Meeting Extensions.
+Review the API permissions that the Notify connector and Meeting Extensions request from Microsoft Teams.
 
 **Parent Topic:**[ServiceNow for Microsoft Teams and Microsoft 365](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/c_ServiceNowForMSTeams.md)
 

@@ -8,9 +8,9 @@ product: Now Assist for Configuration Management Database \(CMDB\)
 classification: now-assist-for-configuration-management-database-cmdb
 topic_type: concept
 last_updated: "2026-09-30"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [CMDB ingestion optimizer, ingestion source recommendations, software data gaps, CI attribute gaps]
-breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # Software data gap remediation using the ingestion optimizer agentic workflow
@@ -54,7 +54,13 @@ Selecting **Ask Otto** opens a ServiceNow Otto panel conversation with the CMDB 
 
 The conversation first displays a brief summary of the affected software products or CI classes while the agent analyzes ingestion sources. It then opens the full set of ranked recommendations in an expanded panel.
 
-The **Ask Otto** action requires the now\_assist\_panel\_user role. Both cards also require the sam\_admin role or the sn\_cmdb\_admin role. Unlike some other CMDB success advisor agents, the CMDB ingestion optimizer agent doesn't require a feature flag or a separate activation step.
+The **Ask Otto** action requires the now\_assist\_panel\_user role. Both cards also require the sam\_admin role or the sn\_cmdb\_admin role.
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
+You must activate the agent in AI Agent Studio before the **Ask Otto** action can open an agent conversation. For instructions, see [Activate an AI agent or agentic workflow in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-agent-workflow.md).
+
+After you upgrade, the skills, agents, and workflows that you haven't modified are inactive. Assets that you modified keep their current state.
 
 If you hold only the CMDB success advisor scope-user role, the **Ask Otto** action on the card links to the affected installs instead of opening an agent conversation.
 

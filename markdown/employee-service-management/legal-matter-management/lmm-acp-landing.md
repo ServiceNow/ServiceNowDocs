@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [ACP, Attorney client privilege, Privileged and confidential]
 breadcrumb: [Explore, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Attorney Client Privilege

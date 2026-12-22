@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: reference
-last_updated: "2026-10-22"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Zscaler, security incident response, SecOps integration]
 breadcrumb: [Security Incident Response integration with Zscaler, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Configure the conference bridge numbers to join calls via phone
+title: Conference bridge numbers for joining calls by phone
 description: Configure conference bridge numbers so participants can join a conference call by phone and collaborate to resolve incidents.Reserve a conference bridge number so participants can join conference calls to resolve incidents by dialing in.Configure the conference bridge number to be used for collaborating with the participants to resolve the major incidents.Make the conference bridge number available for the participants to join a conference call via the bridge number.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/employee-experience-foundation/configure-conference-bridge-number.html
@@ -12,13 +12,13 @@ reading_time_minutes: 2
 breadcrumb: [Configure Notify connector, Microsoft Teams integration for Agent Experience, Configure, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
 ---
 
-# Configure the conference bridge numbers to join calls via phone
+# Conference bridge numbers for joining calls by phone
 
 Configure conference bridge numbers so participants can join a conference call by phone and collaborate to resolve incidents.
 
-**Note:** These are additional configuration, which are optional and can be used as required.
+**Note:** These are additional configurations, which are optional and can be used as required.
 
-**Parent Topic:**[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
+**Parent Topic:**[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
 
 ## Reserve a conference bridge number
 
@@ -36,9 +36,9 @@ Role required: Microsoft Teams admin
 
     \[Omitted image "path-phone-numbers.png"\] Alt text: Path for phone numbers
 
-3.  Click **Add**.
+3.  Select **Add**.
 
-4.  On the form, fill the fields.
+4.  On the form, fill in the fields.
 
     1.  Add a name for your order: Provide a name for the audio service.
 
@@ -46,7 +46,7 @@ Role required: Microsoft Teams admin
 
     3.  Number type: Option to select the number type.
 
-        \[Omitted image "add-phone-number-2.png"\] Alt text: Add the phne number screen
+        \[Omitted image "add-phone-number-2.png"\] Alt text: Add the phone number screen
 
     4.  Quantity: Option to choose the number of the conference number.
 
@@ -54,15 +54,15 @@ Role required: Microsoft Teams admin
 
         \[Omitted image "add-phone-number-3.png"\] Alt text: Options to fill the order form
 
-    6.  Click **Next**.
+    6.  Select **Next**.
 
         The reserved number is displayed.
 
-    7.  Click **Place order**.
+    7.  Select **Place order**.
 
-        Upon placing the order, the conference numbers appear in the phone numbers for the tenant.
+        After placing the order, the conference numbers appear in the phone numbers for the tenant.
 
-    8.  Click **Finish**.
+    8.  Select **Finish**.
 
         \[Omitted image "add-phone-number-4.png"\] Alt text: Order for conference number placed successfully
 
@@ -85,7 +85,7 @@ Role required: Microsoft Teams admin
 
 2.  Navigate to **Meetings** &gt; **Conference bridges**.
 
-3.  Click **Add**, and then select the conference bridge type.
+3.  Select **Add**, and then select the conference bridge type.
 
     \[Omitted image "add-conference-bridge.png"\] Alt text: Add conference bridge type
 
@@ -99,12 +99,12 @@ Role required: Microsoft Teams admin
 
     \[Omitted image "add-number.png"\] Alt text: Add conference bridge number
 
-6.  Click **Apply**.
+6.  Select **Apply**.
 
     The selected number is added to the list of conference bridge numbers.
 
 
-## Setup the conference bridge for the users
+## Set up the conference bridge for the users
 
 Make the conference bridge number available for the participants to join a conference call via the bridge number.
 
@@ -118,11 +118,11 @@ Role required: admin
 
 2.  Navigate to **Users** &gt; **Manage users**.
 
-3.  Click **Service User**.
+3.  Select **Service User**.
 
     \[Omitted image "manage-users.png"\] Alt text: Manage users
 
-4.  Edit the Audio Conference details by clicking the **Edit** button.
+4.  Edit the Audio Conference details by selecting the **Edit** button.
 
     \[Omitted image "edit-audio-conference.png"\] Alt text: Edit audio conference
 
@@ -130,6 +130,6 @@ Role required: admin
 
     \[Omitted image "audio-conference-settings.png"\] Alt text: Audio conference settings
 
-6.  Click **Apply**.
+6.  Select **Apply**.
 
 

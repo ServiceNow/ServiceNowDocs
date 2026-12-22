@@ -30,7 +30,7 @@ Role required: sn\_si.analyst
 
     The Quick Filter page displays all the currently selected filters with the counts of the number of records matching each filter.
 
-4.  Select one or more filters apply on the selected view.
+4.  Select one or more filters to apply on the selected view.
 
     **Note:**
 

@@ -7,7 +7,7 @@ release: australia
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-08-03"
+last_updated: "2026-12-14"
 reading_time_minutes: 5
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -28,7 +28,19 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 Ansible spoke v2.4.0 is the latest version. For version history of the spoke, see [Ansible spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ansible.html).
 
-**Note:** Ansible spoke supports MID Server from v2.4.0 onwards. If you are using a previous version of the spoke and want to use MID Server, upgrade to the latest version of Ansible spoke, delete the existing connection and credential record, and create a new connection and credential record using authentication template. For more information, see [Set up the Ansible spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/setup-ansible.md).
+**Note:** Ansible spoke supports MID Server from v2.4.0 onwards. If you are using a previous version of the spoke, upgrade to the latest version of Ansible spoke, delete the existing connection and credential record, and create a new connection and credential record using authentication template. For more information, see [Set up the Ansible spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/setup-ansible.md).
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 
 ## Supported version
 
@@ -58,8 +70,6 @@ The Ansible spoke provides actions to automate Ansible Tower tasks when events o
 |Look up Instance Groups From Inventory by ID|Lists instance groups from inventory.|
 |Look up Inventory Details by ID|Retrieves details of the required inventory from Ansible Tower.|
 |Look up Inventory Details Stream|Retrieves inventory details from Ansible Tower.|
-|Inventory Script Management|Look up Inventory Script Details Stream|Retrieves the list of inventory scripts from Ansible Tower.|
-|Look up Inventory Scripts Details by ID|Retrieves details of the required inventory script from Ansible Tower.|
 |Inventory Source Management|Look up Inventory Source Details by ID|Retrieves details of the required inventory source from Ansible Tower.|
 |Look up Inventory Source Details Stream|Retrieves inventory source details stream from Ansible Tower.|
 |Job Management|Cancel Job|Cancels the required job in the Ansible Tower environment.|

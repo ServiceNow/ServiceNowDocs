@@ -18,6 +18,8 @@ Enable or disable the Business hours feature and set a non-business-hour spend t
 
 ## Before you begin
 
+**Important:** Starting with Cloud Cost Management v11.0.0, the `sn_change_write` role is no longer inherited by the insights\_admin and insights\_owner roles. Both roles now inherit the `sn_change_read` role instead. As a result, users with these roles can view change requests that are created when a recommendation is scheduled, but they can't create change requests directly. To schedule recommendations, configure a change creator user before using the Recommendations module. For more information, see [Create or migrate a change creator role for Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/configure-change-creator-ccm.md).
+
 A cloud account \(parent account\) that has at least one service account and associated datacenters is required.
 
 Role required: insights\_admin \[sn\_clin\_core.insights\_admin\] or insights\_owner \[sn\_clin\_core.insights\_owner\] for owned service accounts.
@@ -46,9 +48,9 @@ Enable business hours
 
 Option for enabling the Business hours feature. All active policies are applied when data becomes available.
 
- Deselect the check box to disable the Business hours feature. No policies are applied regardless of the **Active** setting for a policy.
+ Clear the check box to disable the Business hours feature. No policies are applied regardless of the **Active** setting for a policy.
 
-**Note:** When you disable the Business hours feature, all schedules that were applied by policies are deactivated and resources return to their original schedules.
+**Note:** When you turn off the Business hours feature, all schedules that were applied by policies are deactivated and resources return to their original schedules.
 
 </td></tr><tr><td>
 
@@ -56,15 +58,15 @@ Precedence
 
 </td><td>
 
-The role that should have precedence when policies are applied. Select one of the following:
+. Each batch is based on the role oThe role that should have precedence when policies are applied. Select one of the following:
 
- -   Admin Policies
+-   Admin Policies
 -   Owner Policies
- Precedence determines the order in which batches of policies are applied. Each batch is based on the role of the user who created the policy — insights\_admin or insights\_owner. After a match, no other policy is applied to the resource.
+Precedence determines the order in which batches of policies are applied. Each batch is based on the role of the user who created the policy — insights\_admin or insights\_owner. After a match, no other policy is applied to the resource.
 
- Default: **Admin Policies** \(The set of policies that were created by users with the insights\_admin role.\)
+Default: **Admin Policies** \(The set of policies that were created by users with the insights\_admin role.\)
 
- \[Omitted image "precedence-diagram.png"\] Alt text: Precedence process
+\[Omitted image "precedence-diagram.png"\] Alt text: Precedence process
 
 </td></tr><tr><td>
 

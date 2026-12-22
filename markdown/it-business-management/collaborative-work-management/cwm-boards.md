@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-08-20"
 reading_time_minutes: 2
-breadcrumb: [Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Managing work using Boards in CWM
@@ -25,7 +25,7 @@ Save time by duplicating an existing Board to copy all the task and collaborator
 -   **[Add tasks to a CWM Board](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/add-tasks-to-board-in-cwm.md)**  
 Add tasks to a CWM Board and assign them to team members to plan and track work in a Collaborative Work Management workspace.
 -   **[Generate child tasks for CWM tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/generate-subtasks-for-cwm-tasks.md)**  
-Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's short description and description, reducing manual work breakdown effort.
+Use AI to create child tasks for a large and complex CWM task in the List view. Child tasks are generated from the task's details, reducing manual work breakdown effort.
 -   **[Create and manage custom work item types in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/create-custom-work-item-types-in-cwm.md)**  
 Create custom item types for Boards in Collaborative Work Management, so that you can organize and manage multiple types of tasks from a single location, regardless of the workflow.
 -   **[Add custom columns for tasks in a CWM Board](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/add-custom-columns-for-tasks-in-board.md)**  

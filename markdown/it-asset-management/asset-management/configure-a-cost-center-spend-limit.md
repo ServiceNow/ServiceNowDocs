@@ -88,5 +88,5 @@ Select **Email** to have an email sent to the configured owner when the threshol
 
 The entity now has an associated spend limit.
 
-To configure a spend limit for the same entity, but for a different AI account, repeat the procedure and select a different account when configuring the spend limit. You can see the spend for the separate accounts when you drill-down into the entity's spend. See [View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
+To configure a spend limit for the same entity, but for a different AI account, repeat the procedure and select a different account when configuring the spend limit. You can see the spend for the separate accounts when you drill-down into the entity's spend. See [View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md) for more information.
 

@@ -24,6 +24,8 @@ You can install the ITSM Success Dashboard indicators application \(sn\_sd\_itsm
     -   Performance Analytics Premium
     -   Self-service analytics
 
+If you can't find sn\_sd\_itsm in the ServiceNow Store, confirm that your instance is entitled to the application. For entitlement requests, contact your ServiceNow account representative.
+
 Role required: admin
 
 ## Procedure
@@ -33,6 +35,8 @@ Role required: admin
 2.  Find the ITSM Success Dashboard indicators application \(sn\_sd\_itsm\) using the filter criteria and search bar.
 
     You can search for the application by its name or ID. If you cannot find the application, you might have to request it from the ServiceNow Store.
+
+    **Note:** The ITSM Success Dashboard indicators \(sn\_sd\_itsm\) depends on the Success Dashboard application \(sn\_sd\). If sn\_sd is not already installed, the installation of sn\_sd\_itsm installs it for you. You don't need to download sn\_sd separately.
 
     In the list next to the **Install** button, the versions that are available to you are displayed.
 

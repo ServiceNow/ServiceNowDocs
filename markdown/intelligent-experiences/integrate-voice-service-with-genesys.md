@@ -1,6 +1,6 @@
 ---
-title: Integrate ServiceNow voice assistant with Genesys Cloud service \(Audio Connector\)
-description: Enable users to get support from AI voice agents by integrating a ServiceNow AI voice assistant with Genesys Cloud service using the Audio Connector integration.
+title: Integrate ServiceNow voice assistant with Genesys Cloud service \(WebSocket\)
+description: Enable users to get support from AI voice agents by integrating a ServiceNow AI voice assistant with Genesys Cloud service over WebSocket by using the Audio Connector integration.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/integrate-voice-service-with-genesys.html
 release: australia
@@ -10,9 +10,9 @@ reading_time_minutes: 4
 breadcrumb: [Integrating voice assistant with CCaaS provider, Deploy AI voice agents, AI Agent Studio \(legacy\), Enable AI experiences]
 ---
 
-# Integrate ServiceNow voice assistant with Genesys Cloud service \(Audio Connector\)
+# Integrate ServiceNow voice assistant with Genesys Cloud service \(WebSocket\)
 
-Enable users to get support from AI voice agents by integrating a ServiceNow AI voice assistant with Genesys Cloud service using the Audio Connector integration.
+Enable users to get support from AI voice agents by integrating a ServiceNow AI voice assistant with Genesys Cloud service over WebSocket by using the Audio Connector integration.
 
 ## Before you begin
 
@@ -151,6 +151,13 @@ API key to authenticate your Genesys Cloud service to the ServiceNow voice assis
 
     2.  Select a DID number and assign the number to the call route created earlier.
 
+13. Configure context passing to send the caller's language, call reason, and other details from Genesys Cloud to the voice assistant.
+
+    See [Configure context passing for Genesys Cloud \(WebSocket\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-genesys-audio-connector.md).
+
+
+-   **[Configure context passing for Genesys Cloud \(WebSocket\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-genesys-audio-connector.md)**  
+Send the caller's language, call reason, and custom variables from Genesys Cloud to a ServiceNow voice assistant over WebSocket.
 
 **Parent Topic:**[Integrating voice assistant with CCaaS provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md)
 

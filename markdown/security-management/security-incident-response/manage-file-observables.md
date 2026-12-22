@@ -1,24 +1,24 @@
 ---
 title: Manage file observables
-description: Manage file observables provides stringent security measures to store the suspicious files and enables the files type observables for sandbox integration.
+description: Manage file observables provides stringent security measures to store the suspicious files and enables the file type observables for sandbox integration.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/manage-file-observables.html
 release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-02"
 reading_time_minutes: 2
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Manage file observables
 
-Manage file observables provides stringent security measures to store the suspicious files and enables the files type observables for sandbox integration.
+Manage file observables provides stringent security measures to store the suspicious files and enables the file type observables for sandbox integration.
 
 ## Before you begin
 
-Role required: sn\_ti\_malicious\_attachment\_access \(upload\)
+Role required: sn\_ti.malicious\_attachment\_access \(upload\)
 
 Upload the file type observables:
 
@@ -42,7 +42,7 @@ You can create and view file type observables for a security incident. The suspi
 3.  To upload the secure attachments manually:
 
     -   Select **Upload Secure Attachment**.
-    -   On the Upload Secure Attachments, select **Choose file** to upload one or more files. Each file is considered as a single observable record.
+    -   On the Upload Secure Attachments dialog, select **Add file** to upload one or more files. Each file is considered as a single observable record.
     -   Select **Create File Observables** to create the file type observables such as one is the file type and other one is the file hash which is a unique identifier.
     Select the file type observable to process for further integrations such as sandbox, threat lookup. In addition, you can also download the attachments from the file type observable.
 

@@ -25,7 +25,7 @@ The Agent Client Collector API provides endpoints to manage actions on available
 -   **[Agent Mapping API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/rest-apis/agent-mapping-api.md)**  
 The Agent Mapping API provides an endpoint to map external agent IDs from Contact Center as a Service \(CCaaS\) systems to internal agent IDs in the ServiceNow AI Platform.
 -   **[Aggregate API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/rest-apis/c_AggregateAPI.md)**  
-The Aggregate API provides endpoints that allow you to compute aggregate statistics about existing table and column data.
+The Aggregate API provides endpoints for computing aggregate statistics about existing table and column data.
 -   **[AI Assets API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/rest-apis/ai-assets-api.md)**  
 AI Assets API provides endpoints to retrieve, update, and create several types of AI assets, such as systems, data sets, prompts, and models.
 -   **[AI Assets Inventory API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/rest-apis/ai-assets-inventory-api.md)**  

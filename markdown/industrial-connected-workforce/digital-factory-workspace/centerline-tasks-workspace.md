@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 breadcrumb: [Industrial Centerlines, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Centerline tasks in the Digital Factory Workspace

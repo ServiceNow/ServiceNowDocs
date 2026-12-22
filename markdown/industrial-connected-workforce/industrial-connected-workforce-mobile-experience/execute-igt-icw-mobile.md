@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-07-08"
 reading_time_minutes: 2
 breadcrumb: [Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Execute an Industrial Guided Task with the Industrial Connected Workforce Mobile Experience

@@ -10,7 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Associate, Domain, ID, chat, portal]
-breadcrumb: [Domain separation and Virtual Agent, Virtual Agent technical reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+breadcrumb: [Domain separation, Virtual Agent technical reference, Virtual Agent reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Associate a domain ID with a chat portal
@@ -33,7 +34,7 @@ Elements of the Service Portal platform such as settings, portals, pages and wid
 
     1.  Navigate to **All** &gt; **Domain Admin** &gt; **Domains**.
 
-    2.  Right-select the name of a domain, and then select **Copy sys\_id**.
+    2.  Select and hold \(or right-click\) the name of a domain, and then select **Copy sys\_id**.
 
         \[Omitted image "copy-domain-sys-id.png"\] Alt text: Copy the sys ID for the domain.
 

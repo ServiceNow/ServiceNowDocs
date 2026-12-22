@@ -1,6 +1,6 @@
 ---
 title: Create a relationship graph for an incident
-description: Create a node relationship graph in Security Incident Response so you can better analyze a security incident by correlating it with malicious observables, configuration items \(CIs\), similar security incidents \(SIRs\), response tasks, and other related information.
+description: Create a node relationship graph in Security Incident Response to analyze a security incident by correlating it with malicious observables, configuration items \(CIs\), similar security incidents \(SIRs\), response tasks, and other related information.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/create-relationship-graph-sir.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Viewing incident details with a relationship graph, Working with Se
 
 # Create a relationship graph for an incident
 
-Create a node relationship graph in Security Incident Response so you can better analyze a security incident by correlating it with malicious observables, configuration items \(CIs\), similar security incidents \(SIRs\), response tasks, and other related information.
+Create a node relationship graph in Security Incident Response to analyze a security incident by correlating it with malicious observables, configuration items \(CIs\), similar security incidents \(SIRs\), response tasks, and other related information.
 
 ## Before you begin
 

@@ -1,6 +1,6 @@
 ---
 title: Capacity and Reservations Management
-description: Field Service Capacity and Reservations Management enables managers to assign the appropriate amount of work to agents and contractor teams, ensuring they are not overloaded beyond their defined capacity. It helps plan work assignments based on priority and demand, ensuring business services remain available without overburdening resources.
+description: Field Service Capacity and Reservations Management enables you to plan the appropriate amount of work for agents and contractor teams without exceeding their defined capacity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/capacity-management.html
 release: australia
@@ -12,18 +12,18 @@ breadcrumb: [Explore, Field Service Management]
 
 # Capacity and Reservations Management
 
-Field Service Capacity and Reservations Management enables managers to assign the appropriate amount of work to agents and contractor teams, ensuring they are not overloaded beyond their defined capacity. It helps plan work assignments based on priority and demand, ensuring business services remain available without overburdening resources.
+Field Service Capacity and Reservations Management enables you to plan the appropriate amount of work for agents and contractor teams without exceeding their defined capacity.
 
-The capacity management process helps you plan work assignments based on priority and demand and ensure that business services are not unavailable due to being over capacity. Reservation rules within capacity management enable you to reserve a certain percentage of time for various tasks. Analyzing past failures and planning for the growth of demand for services help you manage capacity efficiently.
+The capacity management process helps you plan work assignments based on priority and demand and help you verify that business services remain available when demand exceeds capacity. Reservation rules within capacity management enable you to reserve a certain percentage of time for various tasks. Analyzing past failures and planning for the growth of demand for services help you manage capacity efficiently.
 
-You can use the Capacity Console, an advanced tool designed for monitoring, managing, and optimizing resource capacities across territories and demand channels. For more information, see [Capacity Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-console.md).
+You can use the Capacity Console, a tool for monitoring, managing, and optimizing resource capacities across territories and demand channels. For more information, see [Capacity Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-console.md).
 
 ## Key benefits
 
 Field Service Capacity and Reservations Management provides the following benefits:
 
 -   Improve dispatcher efficiency by automating scheduling based on capacity rules.
--   Better management of workloads by assigning the appropriate amount of work to the Field Service agents and contractor companies.
+-   Manage workloads by planning the appropriate amount of work to Field Service agents and contractor companies.
 -   Stay compliant with contractor company requirements by adhering to their stated capacity.
 
 **Related topics**  
@@ -38,4 +38,6 @@ Field Service Capacity and Reservations Management provides the following benefi
 [Capacity Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-console.md)
 
 [Field Service Capacity and Reservations Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-management-components.md)
+
+[Example workflow for task assignment using capacity reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/example-for-capacity-and-reservations-management.md)
 

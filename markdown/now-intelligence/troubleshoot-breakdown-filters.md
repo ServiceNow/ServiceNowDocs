@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [breakdown filters, troubleshooting, filter source error, migrated breakdown]
 breadcrumb: [Edit filters on dashboards, Filters, Platform Analytics experience, Platform Analytics]
 ---
 

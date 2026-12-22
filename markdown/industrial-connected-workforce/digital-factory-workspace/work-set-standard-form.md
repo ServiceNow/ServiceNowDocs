@@ -11,6 +11,7 @@ last_updated: "2026-05-25"
 reading_time_minutes: 2
 keywords: [work set standard form]
 breadcrumb: [Industrial Standards, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Work set standard form

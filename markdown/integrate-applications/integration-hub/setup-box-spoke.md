@@ -1,6 +1,6 @@
 ---
 title: Set up the Box spoke
-description: Integrate your ServiceNow instance and the Box APIs to automate the Box spoke actions. For example, you can set up a flow that removes a file in your Box account. When you set up the Box spoke, this flow is automated.Create a custom OAuth application from your Box account to enable OAuth 2.0 authentication with the Box spoke.Add and configure a Box connection to authenticate ServiceNow requests in a Box spoke.Regenerate the Box OAuth token when it expires. The Box spoke OAuth token expires every thirty days.Set up an OAuth provider with the JWT Bearer grant type to integrate your ServiceNow instance with Box.
+description: Integrate your ServiceNow instance and the Box APIs to automate the Box spoke actions. For example, you can set up a flow that removes a file in your Box account. When you set up the Box spoke, this flow is automated.Create a custom OAuth application from your Box account to enable OAuth 2.0 authentication with the Box spoke.Add and configure a Box connection to authenticate ServiceNow requests in a Box spoke.Add and configure a Box connection to authenticate ServiceNow requests in a Box spoke.Regenerate the Box OAuth token when it expires. The Box spoke OAuth token expires every thirty days.Set up an OAuth provider with the JWT Bearer grant type to integrate your ServiceNow instance with Box.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/integration-hub/setup-box-spoke.html
 release: australia
@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 6
 breadcrumb: [Box Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -162,7 +162,7 @@ Interact with Box AI actions
 </table>10. Select **Save Changes**.
 
 
-## Configure a connection record for the Box spoke
+## Configure a connection record for Box collaboration and file management
 
 Add and configure a Box connection to authenticate ServiceNow requests in a Box spoke.
 
@@ -221,7 +221,7 @@ Credential Name
 
 </td><td>
 
-`Box Upload Credentials`.
+`Box OAuth Credentials`.
 
 </td></tr><tr><td>
 
@@ -266,6 +266,105 @@ The URL in this format: `https://<ServiceNow-instance-name>.service-now.com/oaut
 The spoke connection is configured and ready to be used.
 
 **Note:** OAuth tokens expire after 30 days. An administrator can regenerate the spoke OAuth token every 30 days.
+
+## Configure a connection for Box upload service
+
+Add and configure a Box connection to authenticate ServiceNow requests in a Box spoke.
+
+### Before you begin
+
+Role required: admin
+
+### Procedure
+
+1.  In your ServiceNow instance, navigate to **All** &gt; **Process Automation** &gt; **Workflow Studio**.
+
+2.  Click the **Integrations** tab.
+
+3.  Under **Connections**, toggle and enable the **Outbound** connections.
+
+4.  Locate the alias for **Box** and click **View Details**.
+
+    -   To configure the default connection and credential alias record that is shipped along with the Box spoke, click **View Details**.
+
+        \[Omitted image "box-upload.png"\] Alt text:
+
+    -   To manage more than one Box spoke connection records, you should create a new child alias record by clicking **Add Connection**. For more information about using multiple connections, see [Supporting multiple connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/support-multiple-connections.md).
+    If you are configuring the spoke for the first time, click **Configure**. Otherwise, click **Edit**.
+
+    \[Omitted image "box-upload-conf.png"\] Alt text:
+
+5.  On the form, fill these values.
+
+<table id="table_hjv_tsb_h2c"><thead><tr><th>
+
+Field
+
+</th><th>
+
+Value
+
+</th></tr></thead><tbody><tr><td>
+
+Connection Name
+
+</td><td>
+
+`Box_Upload`.
+
+</td></tr><tr><td>
+
+Connection URL
+
+</td><td>
+
+Enter `https://upload.box.com`.
+
+</td></tr><tr><td>
+
+Credential Name
+
+</td><td>
+
+`Box Upload Credentials`.
+
+</td></tr><tr><td>
+
+OAuth Name
+
+</td><td>
+
+`Box Upload`.
+
+</td></tr><tr><td>
+
+OAuth Client ID
+
+</td><td>
+
+The application client ID. For more information, see [Create an OAuth application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/setup-box-spoke.md).
+
+</td></tr><tr><td>
+
+OAuth Client Secret
+
+</td><td>
+
+The application client secret. For more information, see [Create an OAuth application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/setup-box-spoke.md).
+
+</td></tr><tr><td>
+
+OAuth Redirect URL
+
+</td><td>
+
+The URL in this format: `https://<ServiceNow-instance-name>.service-now.com/oauth_redirect.do`. Replace `<ServiceNow-instance-name>` with your ServiceNow instance name.
+
+</td></tr></tbody>
+</table>    \[Omitted image "box-upload-conf-temp.png"\] Alt text:
+
+6.  Click **Configure Connection**.
+
 
 ## Regenerate Box OAuth token
 

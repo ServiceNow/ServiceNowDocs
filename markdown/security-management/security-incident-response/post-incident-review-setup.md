@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [post incident review setup, PIR assessment rules, generate PIR assessments, PIR trigger conditions]
 breadcrumb: [Manage post incident activities, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -34,7 +35,7 @@ Role required: sn\_si.admin
     **Note:** On the Assessment Configurations form, and within the Assessments Configurations section, the **Generate assessments** check box is selected by default.
 
     -   When you select the check box, an optional assessment is created for every security incident.
-    -   When you deselect the check box, the assessments are not generated. The assessment rules are not displayed and you cannot configure conditions for the security incidents.
+    -   When you deselect the check box, the assessments aren't generated. The assessment rules aren't displayed and you can't configure conditions for the security incidents.
 3.  On the Assessment Configurations form, in the Conditions section, specify the required information.
 
     1.  In the **Name** field, specify the rule name.
@@ -46,5 +47,5 @@ Role required: sn\_si.admin
         **Note:**
 
         -   If you create a rule without defining a condition in the **Condition** field, then the condition is evaluated as true and the rule is applicable for all security incidents.
-        -   You can define a specific rule to make the assessments either mandatory or optional, and the assessments are not generated for the remaining security incidents, which don't match the defined rules.
+        -   You can define a specific rule to make the assessments either mandatory or optional, and the assessments aren't generated for the remaining security incidents, which don't match the defined rules.
 

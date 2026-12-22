@@ -46,8 +46,6 @@ When an app is disconnected, all SSO subscriptions for the app are deleted and a
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

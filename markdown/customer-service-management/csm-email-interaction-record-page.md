@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-mana
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Record pages, Record pages and page templates, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
@@ -16,7 +16,7 @@ The Email interaction record page enables agents to manage email conversations w
 
 ## Email interaction record page variant
 
-The Email interaction record page variant is included with the CSM Configurable Workspace application \(com.snc.uib.csm\_agent\_workspace\). This page variant includes the following settings.
+The Email interaction record page variant is included with the Email Interaction for CSM application \(sn\_eaai\_csm\). This page variant includes the following settings.
 
 \[Omitted image "email-interaction-record-page.png"\] Alt text: email-interaction-record-page
 
@@ -51,7 +51,7 @@ Conditions
 </td><td>
 
 Conditions determine when a page variant is displayed. The Email interaction record page variant has the following conditions:-   **table = interaction**: Limits the use of the Email interaction page variant to records from the Interaction \[interaction\] table.
--   **csm.isEmailInteractionVisible = true**: &lt;details&gt;.
+-   **csm.isEmailInteractionVisible = true**: Checks the UX screen condition for the variable setting. If this variable is set to true, this page variant should be displayed.
 
  If all of these conditions are met, the system displays the Email Interaction record page variant.
 
@@ -235,8 +235,8 @@ The [workspace dock](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs
 The Email Interaction record page supports actions from the following Customer Service Management and CSM Configurable Workspace plugins:
 
 -   Customer Service \(com.sn\_customerservice\)
--   CSM/FSM Configurable WS Foundation \(com.snc.uib.cwf\_workspace\)
--   CSM Configurable Workspace \(com.snc.uib.csm\_agent\_workspace\)
+-   CRM Workspace Foundation \(com.snc.uib.cwf\_workspace\)
+-   CRM Workspace \(com.snc.uib.csm\_agent\_workspace\)
 -   CSM Workspace \(com.snc.agent\_workspace.csm\)
 -   Major Issue Management \(com.sn\_majorissue\_mgt\)
 -   Customer Service with Service Management \(com.sn\_cs\_sm\)
@@ -291,7 +291,7 @@ The workspace switches to the relevant tab. The inserted link displays the knowl
 
 For more information, see [Use AI search in Recommended Actions to resolve cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba-use-ai-search.md).
 
-**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba.md) application \(sn\_cs\_nb\_action\) which is included with the CSM Configurable Workspace application.
+**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba.md) for Service application \(sn\_cs\_nb\_action\) which is included with the CSM Configurable Workspace application.
 
 </td></tr><tr><td>
 

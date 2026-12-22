@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 breadcrumb: [Reviewing customer or partner accounts, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review an account using the 360 View
@@ -171,7 +173,7 @@ State
 
 </td><td>
 
-State of the customer service case. To learn more, see [Case states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/r_CustomerServiceCaseStates.md).
+State of the customer service case. To learn more, see Case states.
 
 </td></tr></tbody>
 </table>7.  In the Product Inventory section, review the product inventory items for the selected account.

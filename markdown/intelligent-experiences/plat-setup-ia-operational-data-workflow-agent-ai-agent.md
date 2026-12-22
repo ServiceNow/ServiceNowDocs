@@ -1,6 +1,6 @@
 ---
 title: IA operational data workflow AI agent
-description: This ServiceNow Otto for Setup AI agent automates the configuration of data imports by handling the creation of data sources, import sets, and transform maps.
+description: This Setup Agent AI agent automates the configuration of data imports by handling the creation of data sources, import sets, and transform maps.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/plat-setup-ia-operational-data-workflow-agent-ai-agent.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # IA operational data workflow AI agent
 
-This ServiceNow Otto for Setup AI agent automates the configuration of data imports by handling the creation of data sources, import sets, and transform maps.
+This Setup Agent AI agent automates the configuration of data imports by handling the creation of data sources, import sets, and transform maps.
 
 ## Workflow
 
@@ -137,7 +137,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

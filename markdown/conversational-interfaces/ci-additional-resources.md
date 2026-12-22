@@ -8,6 +8,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Additional resources for Conversational Interfaces
@@ -60,7 +61,7 @@ Release notes
 
 </td><td>
 
-
+[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/virtual-agent-rn.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/virtual-agent-rn.md)
 
 </td></tr><tr><td>
 

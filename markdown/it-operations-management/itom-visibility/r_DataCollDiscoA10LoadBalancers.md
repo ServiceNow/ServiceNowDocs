@@ -454,144 +454,38 @@ References the A10 Load Balancer \[cmdb\_ci\_lb\_a10\] table.
 </td></tr></tbody>
 </table>\[Omitted image "A10-components.png"\] Alt text: A10 load balancer Dependency Views map
 
-## CI relationships
-
-These relationships are created to support A10 load balancer discovery:
-
-<table id="table_ysf_fpq_f987b"><thead><tr><th>
-
-CI
-
-</th><th>
-
-Relationship
-
-</th><th>
-
-CI
-
-</th></tr></thead><tbody><tr><td>
-
-Router Interface \[dscy\_router\_interface\]
-
-</td><td>
-
-Uses::Used by
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Interface \[cmdb\_ci\_lb\_interface\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Services \[cmdb\_ci\_lb\_service\]
-
-</td><td>
-
-Used by::Uses
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Services \[cmdb\_ci\_lb\_service\]
-
-</td><td>
-
-Runs on::Runs
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-DNS Name\[cmdb\_ci\_dns\_name\]
-
-</td><td>
-
-Used by::Uses
-
-</td><td>
-
-IP Address \[cmdb\_ci\_ip\_address\]
-
-</td></tr><tr><td>
-
-Network Adapter \[cmdb\_ci\_network\_adapter\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td></tr><tr><td>
-
-Load Balancer Pool \[cmdb\_ci\_lb\_pool\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-IP Address \[cmdb\_ci\_ip\_address\]
-
-</td></tr><tr><td>
-
-A10 Load Balancer \[cmdb\_ci\_lb\_a10\]
-
-</td><td>
-
-Owns::Owned by
-
-</td><td>
-
-Source NAT IP Pool \[cmdb\_ci\_snat\_ip\_pool\]
-
-</td></tr></tbody>
-</table>## Data collected by Service Mapping during top-down discovery
+## CI relationships and references
+
+These relationships and references are created to support A10 load balancer discovery: References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+
+|CI|Relationship|CI|
+|---|------------|---|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Owns::Owned by|Network Adapter \[cmdb\_ci\_network\_adapter\]|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Uses::Used by|Router Interface \[dscy\_router\_interface\]|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Owns::Owned by|Load Balancer Interface \[cmdb\_ci\_lb\_interface\]|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Owns::Owned by|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Owns::Owned by|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Used by::Uses|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Runs on::Runs|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|DNS Name \[cmdb\_ci\_dns\_name\]|Uses::Used by|IP Address \[cmdb\_ci\_ip\_address\]|
+|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|Owns::Owned by|Source NAT IP Pool \[cmdb\_ci\_snat\_ip\_pool\]|
+
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
+|Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Router Interface \[dscy\_router\_interface\]|Configuration Item \[cmdb\_ci\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Load Balancer Interface \[cmdb\_ci\_lb\_interface\]|Load balancer \[load\_balancer\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Load balancer \[load\_balancer\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Pool \[pool\]|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Load balancer \[load\_balancer\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Pool \[pool\]|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Load balancer \[load\_balancer\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|IP Address \[cmdb\_ci\_ip\_address\]|Nic \[nic\]|Network Adapter \[cmdb\_ci\_network\_adapter\]|
+|Source NAT IP Pool \[cmdb\_ci\_snat\_ip\_pool\]|Configuration Item \[cmdb\_ci\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+|Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|A10 Load Balancer \[cmdb\_ci\_lb\_a10\]|
+
+## Data collected by Service Mapping during top-down discovery
 
 Service Mapping discovers the connections between the A10 load balancers and applications in the deployment.
 

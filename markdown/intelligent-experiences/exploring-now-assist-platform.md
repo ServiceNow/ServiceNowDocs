@@ -28,8 +28,8 @@ ServiceNow Otto products include some or all of the following foundational platf
 -   Administrators install plugins, manage skills, and analyze usage and performance with the [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configuring-now-assist.md).
 -   Users can take advantage of ServiceNow Otto skills by using the [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-panel-overview.md) on the instance.
 -   Use [ServiceNow Otto in AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/now-assist-ais.md) to generate answers for AI Search.
--   Use [ServiceNow Otto for Mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/mobile/now-assist-mobile-landing.md) to run generative AI skills in a mobile environment.
--   Use [ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/now-assist-in-va-landing.md) to create conversational catalog experiences and author topics that use LLM topic discovery.
+-   Use  to run generative AI skills in a mobile environment.
+-   Use  to create conversational catalog experiences and author topics that use LLM topic discovery.
 -   Developers can use the [Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/generative-ai-controller/generative-ai-controller.md) to integrate generative AI features in custom flows and conversations by using your own third-party large language model \(LLM\) licenses.
 
 ## ServiceNow Otto benefits
@@ -41,7 +41,7 @@ ServiceNow Otto products include some or all of the following foundational platf
 |Choose which skills to turn on, and which users can access them.|[ServiceNow Otto Admin console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-a-now-assist-skill.md)|Administrators|
 |Monitor the usage and performance of generative AI features and capabilities offered under ServiceNow Otto.|[ServiceNow Otto Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-analytics.md)|Administrators|
 |Access generative AI skills in context through a user-friendly interface.|[ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-panel-overview.md)|Everyone|
-|Use ServiceNow Otto skills on mobile devices.|[ServiceNow Otto for Mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/mobile/now-assist-mobile-landing.md)|Everyone|
+|Use ServiceNow Otto skills on mobile devices.||Everyone|
 |Customize your workflows and use your own third-party LLM license.|[Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/generative-ai-controller/generative-ai-controller.md)|Administrators or developers|
 |Use ServiceNow Otto in other platform features.|[ServiceNow Otto skills in the Platform workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-skills/now-assist-on-now-platform.md)|Administrators or developers|
 |Monitor ServiceNow Otto consumption on your instance.|[Monitoring ServiceNow Otto usage in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/monitoring-now-assist-usage.md)|Administrators|

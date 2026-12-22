@@ -1,5 +1,5 @@
 ---
-title: Activation and installation of Control Tower
+title: Activation and installation of Super Intelligence Control Tower
 description: The following section provides an order of installing the applications and their dependent plugins.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/activation-and-installation-of-ai-control-tower.html
@@ -10,10 +10,10 @@ topic_type: concept
 last_updated: "2026-06-09"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Configure, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Configure, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Activation and installation of Control Tower
+# Activation and installation of Super Intelligence Control Tower
 
 The following section provides an order of installing the applications and their dependent plugins.
 
@@ -21,7 +21,7 @@ The following section provides an order of installing the applications and their
 
 When you install **Control Tower \(sn\_aict\)**, the following dependent plugins are installed in order:
 
-1.  Control Tower Core — Combines AI assets and controls in a central hub for governance and management.
+1.  Super Intelligence Control Tower Core — Combines AI assets and controls in a central hub for governance and management.
 2.  AI Asset Management — Collects information, tracks changes, and manages the lifecycle of AI artifacts such as AI systems, models, datasets, and prompts.
 3.  AI Risk and Compliance Management — Supports end-to-end lifecycle management of AI risks, including risk classification of AI assets, mapping to regulatory authority documents, continuous monitoring, and policy compliance.
 4.  AI Case Management — Enables tracking, triaging, and resolution of incidents or inquiries related to AI systems. Compliance officers, AI stewards, and stakeholders can use it to manage AI-related exceptions, investigations, and operational events.
@@ -38,7 +38,7 @@ Dependent plugin
 
 </th></tr></thead><tbody><tr><td>
 
-Control Tower Core
+Super Intelligence Control Tower Core
 
 </td><td>
 
@@ -50,7 +50,7 @@ AI Risk and Compliance management
 
 </td><td>
 
--   Control Tower Core \(sn\_ai\_governance:7.6.4\)
+-   Super Intelligence Control Tower Core \(sn\_ai\_governance:7.6.4\)
 -   GRC Feature roles \(sn\_grc\_ftr\_role:22.0.1\)
 -   GRC: Common workspace elements \(sn\_grc\_workspace:22.0.4\)
 -   GRC: Policy and Compliance management \(sn\_compliance:22.0.2\)
@@ -78,7 +78,7 @@ Control Tower
 </td><td>
 
 -   AI Asset Management \(sn\_ai\_asset\_mgmt: 5.0.1\)
--   Control Tower Core \(sn\_ai\_governance:6.2.6\)
+-   Super Intelligence Control Tower Core \(sn\_ai\_governance:6.2.6\)
 -   AI Risk and Compliance integration with Control Tower \(sn\_grc\_ai\_irm\_intg:22.2.0\)
 -   Engagement dashboard for Control Tower \(sn\_ai\_engagement:2.1.6\)
 -   Value dashboard for Control Tower \(sn\_ai\_value:6.0.0\)

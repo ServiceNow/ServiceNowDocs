@@ -54,15 +54,15 @@ Role required: sn\_nb\_action.next\_best\_action\_author, admin
 
 7.  Configure the AI search result type.
 
-<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d42060e224">
+<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d44339e224">
 
 Option
 
-</th><th align="left" id="d42060e227">
+</th><th align="left" id="d44339e227">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d42060e233">
+</th></tr></thead><tbody><tr><td id="d44339e233">
 
 **Map genius result: No**
 
@@ -73,7 +73,7 @@ Steps
 
 This field shows all the source tables mapped to the search profile of your search application configuration.
 
-</td></tr><tr><td id="d42060e262">
+</td></tr><tr><td id="d44339e262">
 
 **Map genius result: Yes**
 
@@ -93,15 +93,15 @@ This field shows return fields of the genius result configuration that is linked
 
     Action types and actions need inputs. These parameters enable agents to complete an action. You can choose static values for action inputs or you can use the pill picker to supply dynamic values.
 
-<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d42060e316">
+<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d44339e316">
 
 Option
 
-</th><th align="left" id="d42060e319">
+</th><th align="left" id="d44339e319">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d42060e325">
+</th></tr></thead><tbody><tr><td id="d44339e325">
 
 **Use a static value**
 
@@ -109,7 +109,7 @@ Steps
 
 Enter a value in the input field or use the lookup icon to select a value from the list.
 
-</td></tr><tr><td id="d42060e334">
+</td></tr><tr><td id="d44339e334">
 
 **Use a pill picker**
 

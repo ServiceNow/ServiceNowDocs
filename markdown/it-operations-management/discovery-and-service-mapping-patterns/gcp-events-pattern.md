@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-29"
 reading_time_minutes: 1
 keywords: [GCP Events, Google Cloud Platform Events, GCP event discovery, GCP patterns]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -24,6 +24,8 @@ Verify the GCP discovery prerequisites section in [Google Cloud Platform \(GCP\)
 ## Events discovered by Discovery during horizontal discovery
 
 When GCP components change state, events are created. Discovery uses event patterns to detect these changes and update the CMDB.
+
+Event patterns monitor changes to GCP resources and update the CIs that the parent discovery pattern populates. All three event patterns update networking data that the Google Cloud Platform \(GCP\) - Networking pattern collects: Cloud Network, Cloud Subnet, Network ACL, and Network ACL Rule. For more information, see [GCP Networking pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/gcp-networking-pattern.md).
 
 |Pattern|CI|
 |-------|---|

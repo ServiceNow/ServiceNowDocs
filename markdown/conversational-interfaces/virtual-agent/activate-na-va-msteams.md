@@ -11,6 +11,7 @@ last_updated: "2026-04-30"
 reading_time_minutes: 1
 keywords: [Otto, Microsoft, Teams, Virtual, Agent, Integration, MS, MSTeams]
 breadcrumb: [Install, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Activate ServiceNow Otto for Virtual Agent for Microsoft Teams
@@ -61,6 +62,9 @@ Create a self-configured bot for Microsoft Copilot. For more information, see [S
 ## What to do next
 
 Upload the manifest to Microsoft Teams to make your bot experience available in the Microsoft global apps store, which will also activate the Custom Engine Agent \(CEA\) in Microsoft Copilot. For more information, see [Upload the manifest package file to publish your bot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/upload-package-file-msteams.md).
+
+-   **[Enable premium chat experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/va-api-enable-premium-chat.md)**  
+Enable premium chat experience in messaging apps to support generative AI skills across multiple provider channels.
 
 **Parent Topic:**[Install Conversational Integration with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/teams-install.md)
 

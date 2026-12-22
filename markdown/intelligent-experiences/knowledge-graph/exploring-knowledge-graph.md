@@ -18,14 +18,14 @@ Knowledge Graph provides a connected representation of data that maps entities a
 
 ## Knowledge Graph overview
 
-ServiceNow Knowledge Graph application enhances the ServiceNow AI Platform® by creating a semantic layer that connects data, relationships, and context across the enterprise. It structures information as a graph of entities and connections, bringing context and meaning to the available raw data. By leveraging AI, it powers personalized and intelligent experiences across the ServiceNow® platform including ServiceNow Otto for Virtual Agent, AI Agents, and AI Search to deliver more relevant insights and automation.
+ServiceNow AI Platform® Knowledge Graph application enhances the ServiceNow AI Platform® by creating a semantic layer that connects data, relationships, and context across the enterprise. It structures information as a graph of entities and connections, bringing context and meaning to the available raw data. By leveraging AI, it powers personalized and intelligent experiences across the ServiceNow® platform including ServiceNow Otto for Virtual Agent, AI Agents, and AI Search to deliver more relevant insights and automation.
 
 By linking data and embedding semantic meaning, ServiceNow Knowledge Graph transforms raw data into actionable knowledge, fueling faster resolutions, richer insights, and more personalized AI-powered experiences.
 
-ServiceNow Knowledge Graph application:
+ServiceNow Knowledge Graph application is useful for:
 
 1.  Natural language queries: Enables user to query structured ServiceNow data conversationally—for example, “Who is my manager?”, “What’s the status of my incident?”, or “What assets are assigned to me.” For more examples, see [Natural language queries use cases and examples](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/knowledge-graph/natural-language-queries-example-usecases.md).
-2.  User context: Provide Now Assist in Virtual Agent and AI Agents with contextual information such as role, department, or location to deliver personalized and relevant responses.
+2.  User context: Provide Virtual Agent and AI Agents with contextual information such as role, department, or location to deliver personalized and relevant responses.
 3.  Slot-filling: Simplify user interactions by automatically populating known information in forms or chat requests, reducing effort and friction.
 4.  Smarter AI Agents: Empower agents to retrieve insights, facts, and relationships directly from the knowledge graph to automate actions and improve accuracy.
 5.  Integration with Workflow Data Fabric: Use an integrated data layer that gives real-time, secure, and unified access to data from any source without duplicating it, enabling faster, data-rich workflows across the platform.
@@ -36,7 +36,7 @@ ServiceNow Knowledge Graph is a graphical representation of real-world entities 
 
 To create, edit and manage Knowledge Graph schema for your specific use cases, ServiceNow Knowledge Graph has introduced, Knowledge Graph designer.
 
-Users can use these schema to customize and extend Knowledge Graph integrations with Now Assist Virtual Agent and AI agents, and Now Assist panel. ServiceNow also provides some Prebuilt integrations, that connects Knowledge Graph with Now Assist Virtual Agent and AI agents, and other ServiceNow applications, enabling seamless AI-powered workflows and personalized experiences.
+Users can use these schema to customize and extend Knowledge Graph integrations with Virtual Agent and AI agents, and ServiceNow Otto panel. ServiceNow also provides some Prebuilt integrations, that connects Knowledge Graph with Virtual Agent and AI agents, and other ServiceNow applications, enabling seamless AI-powered workflows and personalized experiences.
 
 ## Knowledge Graph Designer
 
@@ -82,7 +82,7 @@ In this release, the available prebuilt integrations are:
 |Customizable Knowledge Graph schema|Provides an option to copy the ServiceNow Knowledge Graph schemas for customization.|kg\_admin|
 |Test a Knowledge Graph schema|Provides an option to test a Knowledge Graph schema by running a query.|kg\_admin|
 |Use Workflow Data Fabric to retrieve information without saving or copying them from the source entity. This ensures efficiency and security.|Leverage Workflow Data Fabric tables in Knowledge Graph to retrieve data.|Requester|
-|Create a Knowledge Graph schema with Workflow Data Fabric tables.|To create and manage Workflow Data Fabric tables, see [Managing data fabric tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/managing-data-fabric-tables-zcc.md)|kg\_admin|
+|Create a Knowledge Graph schema with Workflow Data Fabric tables.|To create and manage Workflow Data Fabric tables, see |kg\_admin|
 
 ## What to explore next
 

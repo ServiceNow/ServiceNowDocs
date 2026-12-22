@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Start or complete a sprint in CWM
@@ -19,6 +19,8 @@ Start a sprint so that your team can start work on the planned items. After your
 ## Before you begin
 
 Role required: sn\_cwm.cwm\_user
+
+Owner or Editor access to the Space that contains the Board.
 
 ## Procedure
 

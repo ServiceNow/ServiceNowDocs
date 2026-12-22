@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Connect work, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Connect work, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Connect work from other ServiceNow apps to CWM Boards
@@ -81,7 +81,7 @@ Role required: sn\_cwm.cwm\_user
 
 ## What to do next
 
-To enable additional fields from any connected work table, change the form layout configuration for the Default view of the table. You can then surface these fields as columns in CWM. For more information, see [Show or hide fields on a form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/configure-form-layout.md).
+To enable additional fields from any connected work table, change the form layout configuration for the Default view of the table. You can then surface these fields as columns in CWM. For more information, see .
 
 **Parent Topic:**[Connected work in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/unified-boards-for-connected-work-in-cwm.md)
 

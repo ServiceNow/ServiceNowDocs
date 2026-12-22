@@ -20,9 +20,9 @@ Use the Notify Zoom connector to manage and start Zoom meetings from any task re
 
 Role required: notify\_setup\_admin, Zoom admin
 
-1.  Ensure that you have Zoom spoke installed on your instance.
-2.  Make sure you have the required credentials and connections to Zoom on your instance.
-3.  Configure the Notify Zoom connector with the same Zoom account with which you created the OAuth app for Zoom spoke.
+1.  The Zoom spoke must be installed on your instance.
+2.  The required credentials and connections to Zoom must be set up on your instance.
+3.  The Notify Zoom connector must be configured with the same Zoom account with which you created the OAuth app for Zoom spoke.
 
 ## Procedure
 
@@ -30,21 +30,21 @@ Role required: notify\_setup\_admin, Zoom admin
 
 2.  Use the toggle button to enable the event subscription feature.
 
-3.  In the form that appears, fill in the URL using the following URL format: https://yourinstancename.com/api/sn\_notify\_zoom/notify\_zoom/ZoomEvent
+3.  In the form that appears, fill in the URL using the following URL format: `https://yourinstancename.com/api/sn_notify_zoom/notify_zoom/ZoomEvent`
 
     The URL is used to post information about events in Zoom to your instance.
 
 4.  Use the **Add Events** button to list all the events which Zoom is informing Notify about.
 
-5.  In the categories that appear, select **Meeting** and select all the meeting-related events from the list and click **Done.**
+5.  In the categories that appear, select **Meeting** and select all the meeting-related events from the list and select **Done.**
 
-6.  Under **Recording**, select **All Recordings have completed** and **Recording Transcript files have completed** from the list and click **Done**.
+6.  Under **Recording**, select **All Recordings have completed** and **Recording Transcript files have completed** from the list and select **Done**.
 
-7.  Click **Save**on the Add feature screen.
+7.  Select **Save** on the Add feature screen.
 
     A **Verification Token** appears on the Add Feature screen.
 
-8.  Record the token by clicking **Copy**.
+8.  Record the token by selecting **Copy**.
 
 
 ## What to do next

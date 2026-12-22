@@ -32,7 +32,7 @@ Role required: admin, Azure admin
 
     For example, Microsoft Teams Graph.
 
-4.  Select **Supported account type: Accounts in this organizational directory only \(Service Now only - Single tenant\)**.
+4.  Select **Supported account type: Accounts in this organizational directory only \(ServiceNow only - Single tenant\)**.
 
 5.  Select **Web** type from drop down list under the Redirect URL.
 

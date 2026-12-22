@@ -62,6 +62,9 @@ Tab type based on which a widget is displayed. Possible options are:-   Activity
 -   Variable Editor \(Read-Only\)
 -   Variable Summarizer
 
+Displays the variables that were submitted with the request, along with their values. The Variable Summarizer doesn't apply catalog UI policies or catalog client scripts. Variable that UI policy or client script hides on the item form still appears in the summary if it has a value and Visible on Summaries is selected.
+
+**Note:** The Variable Editor \(Read-Only\) and Variable Summarizer tabs appear only when the record has at least one variable. If a requested item has no variables, the Standard Ticket Tab widget skips both tabs, even if they're configured.
 
 </td></tr><tr><td>
 

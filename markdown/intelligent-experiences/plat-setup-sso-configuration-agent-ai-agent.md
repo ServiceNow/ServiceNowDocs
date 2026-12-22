@@ -1,6 +1,6 @@
 ---
 title: SSO configuration AI agent
-description: This ServiceNow Otto for Setup AI agent guides administrators through secure Single Sign-On \(SSO\) setup for ServiceNow using SAML or OpenID Connect \(OIDC\). The agent collects and validates identity provider details, creates authentication configurations, and guides users through review, testing, and activation.
+description: This Setup Agent AI agent guides administrators through secure Single Sign-On \(SSO\) setup for ServiceNow using SAML or OpenID Connect \(OIDC\). The agent collects and validates identity provider details, creates authentication configurations, and guides users through review, testing, and activation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/plat-setup-sso-configuration-agent-ai-agent.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # SSO configuration AI agent
 
-This ServiceNow Otto for Setup AI agent guides administrators through secure Single Sign-On \(SSO\) setup for ServiceNow using SAML or OpenID Connect \(OIDC\). The agent collects and validates identity provider details, creates authentication configurations, and guides users through review, testing, and activation.
+This Setup Agent AI agent guides administrators through secure Single Sign-On \(SSO\) setup for ServiceNow using SAML or OpenID Connect \(OIDC\). The agent collects and validates identity provider details, creates authentication configurations, and guides users through review, testing, and activation.
 
 ## Workflow
 
@@ -146,7 +146,7 @@ Used in agentic workflows
 Default VA Workflow
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

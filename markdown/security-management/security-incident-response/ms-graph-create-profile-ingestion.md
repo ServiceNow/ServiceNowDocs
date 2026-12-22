@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Graph Security API, integration profile, event ingestion]
 breadcrumb: [Map alert fields, Create a profile, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -37,5 +38,5 @@ Role required: sn\_si.admin
 
 ## What to do next
 
-After you have fetched the sample data, the next step is map the alert fields to the security incident.
+After you have fetched the sample data, the next step is to map the alert fields to the security incident.
 

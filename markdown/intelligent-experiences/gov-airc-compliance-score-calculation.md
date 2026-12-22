@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [compliance score, AI system compliance, entity compliance score, AI Risk and Compliance]
 breadcrumb: [Reviewing regulatory classification and compliance status, Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Compliance score calculation
@@ -31,7 +32,7 @@ A hiring assistant AI system is linked to three active entities in its governanc
 
 ## Where the entity scores come from
 
-The Policy and Compliance engine calculates the compliance score of each entity, based on the state of its controls, such as whether the controls pass compliance tests and attestations. Depending on configuration, this calculation can also take the scores of related entities into account. For the formula, calculation rules, and configuration options, see [Compliance score calculation of an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/compliance-score-calculation-pc-ws.md).
+The Policy and Compliance engine calculates the compliance score of each entity, based on the state of its controls, such as whether the controls pass compliance tests and attestations. Depending on configuration, this calculation can also take the scores of related entities into account. For the formula, calculation rules, and configuration options, see .
 
 The compliance score of an AI system changes when the score of any contributing entity changes.
 

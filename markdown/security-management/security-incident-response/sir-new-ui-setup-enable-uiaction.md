@@ -44,7 +44,7 @@ To enable dialog-based UI actions in the Security Analyst Workspace, make the fo
     2.  onSubmit \(\) event handler needs to dispatch the ‘SIR\_WORKBENCH\_POPUP\_SUBMIT’ event from the Security Analyst Workspace
 3.  The execution of the processing script is skipped from the Security Analyst Workspace context as the ‘onSubmit’ action has been modified to return false when the `react` input tag value is true. The logic of the processing script needs to be handled either via a client callable script \(invoked via GlideAjax API\) or REST resource endpoint.
 
-Refer the following sample UI pages for more details:
+Refer to the following sample UI pages for more details:
 
 -   Related List UI action example: Publish to watchlist \(UI page name: publish\_to\_watchlist\)
 -   Form UI action example: Create Problem \(UI page name: create\_prb\_change\_inc\)

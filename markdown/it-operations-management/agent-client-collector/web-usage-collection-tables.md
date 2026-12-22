@@ -7,7 +7,7 @@ release: australia
 product: Agent Client Collector
 classification: agent-client-collector
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-16"
 reading_time_minutes: 2
 breadcrumb: [ACC-VC reference, Agent Client Collector reference, Agent Client Collector, IT Operations Management]
 ---
@@ -21,6 +21,8 @@ Description of the tables and their fields used when gathering web usage data fr
 |User Web Usage \(sn\_acc\_vis\_content\_user\_web\_usage\)|Stores per-user, per-device, per-domain web usage records, including page visit counts and data measured by each day.|
 |Application Domain \(sn\_acc\_vis\_content\_application\_domain\)|Stores domain-level information. Updated with aggregated totals \(total page views, total users, daily trends\) by the daily aggregation job. Domains not previously configured are automatically created here when collected via full monitoring.|
 |Application \(sn\_acc\_vis\_content\_application\)|Stores service application records that group one or more domains. Each application is linked to a CMDB service and a source.|
+|URL daily metric \(sn\_acc\_vis\_content\_url\_daily\_metric\)|Stores per-day usage metrics for targeted URLs, which the VISC Get targeted URL metric check collects from each managed device.|
+|URL aggregated metric \(sn\_acc\_vis\_content\_url\_aggregated\_metric\)|Stores aggregated usage metrics for targeted URLs.|
 
 |Name|Description|
 |----|-----------|

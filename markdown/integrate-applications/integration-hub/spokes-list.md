@@ -33,7 +33,7 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |Spoke name|Spoke version|Compatibility|
 |----------|-------------|-------------|
 |[Adobe Experience Platform Spoke]()|2.1.1|Brazil, Australia, Zurich, Yokohama|
-|[Adobe Sign Spoke]()|2.11.0|Brazil, Australia, Zurich, Yokohama|
+|[Adobe Sign Spoke]()|2.11.2|Brazil, Australia, Zurich, Yokohama|
 |[Agent Client Collector Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
 |[Aha! Spoke]()|1.9.1|Brazil, Australia, Zurich, Yokohama|
 |[AI Search Spoke]()|2.0.3|Brazil, Australia, Zurich, Yokohama|
@@ -41,8 +41,8 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |[Amazon CloudWatch Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Amazon Connect Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
 |[Amazon DynamoDB Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
-|[Amazon EBS Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
-|[Amazon EC2 Spoke]()|1.4.1|Brazil, Australia, Zurich, Yokohama|
+|[Amazon EBS Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
+|[Amazon EC2 Spoke]()|1.4.2|Brazil, Australia, Zurich, Yokohama|
 |[Amazon Elastic Container Service Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Amazon RDS Spoke]()|1.0.5|Brazil, Australia, Zurich, Yokohama|
 |[Amazon Route 53 Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
@@ -51,6 +51,7 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |[Amazon SQS Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Amazon VPC Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Ansible Spoke]()|2.4.0|Brazil, Australia, Zurich, Yokohama|
+|[Apple Business Spoke]()|1.0.0|Brazil, Australia, Zurich|
 |[Asana Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Atlassian Administration Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/atlassian-administration-spoke.md)|1.0.0|Brazil, Yokohama, Australia, Zurich, Yokohama|
 |[Automation Anywhere Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
@@ -59,13 +60,13 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |[AWS Elastic Beanstalk Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[AWS Elastic Load Balancing Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
 |[AWS IAM Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
-|[AWS Lambda Spoke]()|1.1.3|Brazil, Australia, Zurich, Yokohama|
+|[AWS Lambda Spoke]()|1.1.4|Brazil, Australia, Zurich, Yokohama|
 |[AWS OpsWorks Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[AWS Translate Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[BigFix Inventory Spoke]()|1.6.0|Brazil, Australia, Zurich, Yokohama|
 |[Blue Prism Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[BMC Remedy Spoke]()|1.5.0|Brazil, Australia, Zurich, Yokohama|
-|[Box Spoke]()|3.7.0|Brazil, Australia, Zurich, Yokohama|
+|[Box Spoke]()|3.7.3|Brazil, Australia, Zurich, Yokohama|
 |[Calendly Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
 |[Cisco Webex Meetings Spoke]()|2.3.3|Brazil, Australia, Zurich, Yokohama|
 |[Cisco Webex Teams Spoke]()|2.3.6|Brazil, Australia, Zurich, Yokohama|
@@ -79,51 +80,51 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |[CrowdStrike Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
 |[Databricks Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Docker Spoke]()|2.4.3|Brazil, Australia, Zurich, Yokohama|
-|[Docusign eSignature Spoke]()|4.5.2|Brazil, Australia, Zurich, Yokohama|
-|[Dropbox Business Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
+|[Docusign eSignature Spoke]()|4.5.3|Brazil, Australia, Zurich, Yokohama|
+|[Dropbox Business Spoke]()|1.1.1|Brazil, Australia, Zurich, Yokohama|
 |[Dun and Bradstreet DirectPlus Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
 |[Ethoca spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/ethoca-spoke.md)|1.0.0|Brazil, Australia, Zurich, Yokohama|
 |[Equifax Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
-|[F5 BIG-IP Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
+|[F5 BIG-IP Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
 |[First Advantage Spoke]()|1.9.0|Brazil, Australia, Zurich, Yokohama|
 |[FRISS Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
-|[GitHub Spoke]()|3.6.4|Brazil, Australia, Zurich, Yokohama|
-|[GitLab Spoke]()|2.5.3|Brazil, Australia, Zurich, Yokohama|
+|[GitHub Spoke]()|3.6.6|Brazil, Australia, Zurich, Yokohama|
+|[GitLab Spoke]()|2.5.4|Brazil, Australia, Zurich, Yokohama|
 |[Gmail Spoke]()|1.3.3|Brazil, Australia, Zurich, Yokohama|
-|[Google Calendar Spoke]()|2.7.0|Brazil, Australia, Zurich, Yokohama|
-|[Google Chat spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud Datastore Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
+|[Google Calendar Spoke]()|2.7.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Chat spoke]()|1.2.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud Datastore Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
 |[Google Cloud DNS Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud Functions Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud Load Balancer Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud Functions Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud Load Balancer Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Google Cloud Pub Sub Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud SQL Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud Storage Spoke]()|1.1.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud SQL Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud Storage Spoke]()|1.1.2|Brazil, Australia, Zurich, Yokohama|
 |[Google Cloud Translator Service Spoke]()|3.2.8|Brazil, Australia, Zurich, Yokohama|
 |[Google Cloud Virtual Network Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
-|[Google Cloud VPC Access Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Cloud VPC Access Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Google Compute Engine Spoke]()|1.0.5|Brazil, Australia, Zurich, Yokohama|
 |[Google Directory Spoke]()|1.6.0|Brazil, Australia, Zurich, Yokohama|
-|[Google Docs Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
-|[Google Drive Spoke]()|2.3.0|Brazil, Australia, Zurich, Yokohama|
+|[Google Docs Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
+|[Google Drive Spoke]()|2.3.1|Brazil, Australia, Zurich, Yokohama|
 |[Google Identity and Access Spoke]()|1.1.1|Brazil, Australia, Zurich, Yokohama|
 |[Google Meet Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/google-meet-spoke.md)|1.0.0|Brazil, Australia, Zurich, Yokohama|
 |[Google Persistent Disk Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Google Sheets Spoke]()|1.0.7|Brazil, Australia, Zurich, Yokohama|
-|[Google Tasks Spoke]()|1.4.0|Brazil, Australia, Zurich, Yokohama|
+|[Google Tasks Spoke]()|1.4.1|Brazil, Australia, Zurich, Yokohama|
 |[GoTo Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
-|[GovNotify Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
+|[GovNotify Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
 |[Gremlin Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Guidewire Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
 |[iManage Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
 |[Infoblox Spoke]()|2.1.0|Brazil, Australia, Zurich, Yokohama|
 |[Jack Henry jXchange Spoke]()|3.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Jamf Spoke]()| |Brazil, Australia, Zurich, Yokohama|
-|[Jenkins Spoke]()|2.3.1|Brazil, Australia, Zurich, Yokohama|
+|[Jenkins Spoke]()|2.3.2|Brazil, Australia, Zurich, Yokohama|
 |[Jenkins v2 Spoke]()|1.4.1|Brazil, Australia, Zurich, Yokohama|
-|[Jira Service Management Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
-|[Jira Spoke]()|6.1.3|Brazil, Australia, Zurich, Yokohama|
-|[Kubernetes Spoke]()|1.4.0|Brazil, Australia, Zurich, Yokohama|
+|[Jira Service Management Spoke]()|2.0.2|Brazil, Australia, Zurich, Yokohama|
+|[Jira Spoke]()|6.1.4|Brazil, Australia, Zurich, Yokohama|
+|[Kubernetes Spoke]()|1.4.1|Brazil, Australia, Zurich, Yokohama|
 |[Legal Tracker Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Lenovo Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
 |[Looker Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
@@ -133,109 +134,109 @@ To get started, see the Boomi API Management listing on the [ServiceNow® Store]
 |[Mastercard Spoke]()|3.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft 365 Excel Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Dynamics 365 Spoke]()|1.0.8|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Active Directory v2 Spoke]()|2.5.3|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Active Directory v2 Spoke]()|2.5.4|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Active Directory Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/microsoft-ad-spoke.md)|3.1.5| |
 |[Microsoft Azure Application Insights Spoke]()|1.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure Artifacts Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Automation Spoke]()|2.0.2|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Automation Spoke]()|2.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure Blob Storage Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Cosmos DB Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure DevOps Boards Spoke]()|3.1.3|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Cosmos DB Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure DevOps Boards Spoke]()|3.1.4|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure DevOps Pipelines Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Managed Storage Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Notification Hub Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Managed Storage Spoke]()|2.0.4|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Notification Hub Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure RBAC Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure Resource Management Spoke]()|2.1.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure SQL Database Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Traffic Manager Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure SQL Database Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Traffic Manager Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Azure Virtual Machine Spoke]()|2.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Azure Virtual Network Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Azure Virtual Network Spoke]()|2.0.2|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Dynamics 365 for Finance and Operations Spoke]()|2.5.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Dynamics CRM Spoke]()|1.10.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Dynamics CRM Spoke]()|1.10.2|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Endpoint Configuration Manager Spoke]()|1.10.2|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Entra Entitlement Management Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Entra ID Spoke \(formerly Microsoft Azure Active Directory spoke\)]()|4.8.2|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Exchange Online Spoke]()|4.1.3|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Exchange Server Spoke]()|2.6.0|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Exchange Online Spoke]()|4.2.0|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Exchange Server Spoke]()|2.6.1|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Intune Spoke]()|2.0.1|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft OneDrive Spoke]()|2.9.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft OneDrive Spoke]()|2.9.2|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft SCCM Spoke]()|1.1.2| |
-|[Microsoft Security Response Center Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft SharePoint Online Spoke]()|2.11.5|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Security Response Center Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft SharePoint Online Spoke]()|2.11.6|Brazil, Australia, Zurich, Yokohama|
 |[Microsoft Teams Spoke]()|1.1.3| |
 |[Microsoft Teams Communications Spoke]()|1.6.2|Brazil, Australia, Zurich, Yokohama|
-|[Microsoft Teams Graph Spoke]()|4.5.2|Brazil, Australia, Zurich, Yokohama|
-|[Miro Spoke]()|3.4.0|Brazil, Australia, Zurich, Yokohama|
+|[Microsoft Teams Graph Spoke]()|4.5.4|Brazil, Australia, Zurich, Yokohama|
+|[Miro Spoke]()|3.4.2|Brazil, Australia, Zurich, Yokohama|
 |[monday.com Spoke]()|1.2.3|Brazil, Australia, Zurich, Yokohama|
 |[Metrikus spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/metrikus-spoke.md)|Beta v1.0|Australia|
-|[Navex EthicsPoint Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
-|[Okta Spoke]()|4.8.3|Brazil, Australia, Zurich, Yokohama|
+|[Navex EthicsPoint Spoke]()|1.0.5|Brazil, Australia, Zurich, Yokohama|
+|[Okta Spoke]()|4.9.0|Brazil, Australia, Zurich, Yokohama|
 |[OneLogin Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
-|[Oracle Autonomous DB Spoke]()|1.0.6|Brazil, Australia, Zurich, Yokohama|
+|[Oracle Autonomous DB Spoke]()|1.0.7|Brazil, Australia, Zurich, Yokohama|
 |[Oracle Block Storage Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
-|[Oracle Boot Volume Spoke]()|1.0.6|Brazil, Australia, Zurich, Yokohama|
+|[Oracle Boot Volume Spoke]()|1.0.7|Brazil, Australia, Zurich, Yokohama|
 |[Oracle Cloud IAM Spoke]()|1.1.4|Brazil, Australia, Zurich, Yokohama|
-|[Oracle Compute Engine Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
-|[Oracle EBS Spoke]()|1.15.0|Brazil, Australia, Zurich, Yokohama|
-|[Oracle Financial Cloud Spoke]()|1.7.1|Brazil, Australia, Zurich, Yokohama|
-|[Oracle HCM Cloud Spoke]()|4.5.0|Brazil, Australia, Zurich, Yokohama|
-|[Oracle NetSuite Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
+|[Oracle Compute Engine Spoke]()|1.0.5|Brazil, Australia, Zurich, Yokohama|
+|[Oracle EBS Spoke]()|1.15.2|Brazil, Australia, Zurich, Yokohama|
+|[Oracle Financial Cloud Spoke]()|1.7.4|Brazil, Australia, Zurich, Yokohama|
+|[Oracle HCM Cloud Spoke]()|4.5.3|Brazil, Australia, Zurich, Yokohama|
+|[Oracle NetSuite Spoke]()|1.1.3|Brazil, Australia, Zurich, Yokohama|
 |[Oracle Object Storage Management Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Oracle Peoplesoft Financial Spoke]()|1.2.1|Brazil, Australia, Zurich, Yokohama|
 |[Oracle Virtual Cloud Network Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
-|[PagerDuty Spoke]()|1.6.1|Brazil, Australia, Zurich, Yokohama|
+|[PagerDuty Spoke]()|1.6.2|Brazil, Australia, Zurich, Yokohama|
 |[Plivo Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
 |[Pluralsight Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
-|[Qualtrics Spoke]()|1.4.2|Brazil, Australia, Zurich, Yokohama|
+|[Qualtrics Spoke]()|1.4.3|Brazil, Australia, Zurich, Yokohama|
 |[Rally Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Redox Electronic Health Record Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Roadmunk Spoke]()|1.7.1|Brazil, Australia, Zurich, Yokohama|
 |[Saba Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
-|[Salesforce Marketing Cloud Spoke]()|1.6.2|Brazil, Australia, Zurich, Yokohama|
-|[Salesforce Spoke]()|2.6.1|Brazil, Australia, Zurich, Yokohama|
-|[SAP Ariba Spoke]()|1.15.1|Brazil, Australia, Zurich, Yokohama|
-|[SAP Commerce Cloud Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
-|[SAP Concur Spoke]()|2.3.3|Brazil, Australia, Zurich, Yokohama|
-|[SAP ECC IDoc Spoke]()|1.5.1|Brazil, Australia, Zurich, Yokohama|
-|[SAP ECC RFC Spoke]()|2.12.0|Brazil, Australia, Zurich, Yokohama|
-|[SAP Fieldglass Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
-|[SAP S4 HANA IDoc Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
-|[SAP S4 HANA OData spoke]()|1.13.0|Brazil, Australia, Zurich, Yokohama|
-|[SAP S4 HANA Public Cloud Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
-|[SAP S4 HANA RFC Spoke]()|2.7.0|Brazil, Australia, Zurich, Yokohama|
+|[Salesforce Marketing Cloud Spoke]()|1.6.4|Brazil, Australia, Zurich, Yokohama|
+|[Salesforce Spoke]()|2.6.3|Brazil, Australia, Zurich, Yokohama|
+|[SAP Ariba Spoke]()|1.15.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP Commerce Cloud Spoke]()|1.1.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP Concur Spoke]()|2.3.7|Brazil, Australia, Zurich, Yokohama|
+|[SAP ECC IDoc Spoke]()|1.5.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP ECC RFC Spoke]()|2.13.0|Brazil, Australia, Zurich, Yokohama|
+|[SAP Fieldglass Spoke]()|1.3.4|Brazil, Australia, Zurich, Yokohama|
+|[SAP S4 HANA IDoc Spoke]()|1.2.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP S4 HANA OData spoke]()|1.13.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP S4 HANA Public Cloud Spoke]()|1.3.2|Brazil, Australia, Zurich, Yokohama|
+|[SAP S4 HANA RFC Spoke]()|2.7.1|Brazil, Australia, Zurich, Yokohama|
 |[SCCM Usage Metering Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
-|[Secureworks CTP Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
+|[Secureworks CTP Spoke]()|1.0.4|Brazil, Australia, Zurich, Yokohama|
 |[ServiceNow Remote Instance Spoke]()|2.3.2|Brazil, Australia, Zurich, Yokohama|
 |[ServiceNow University Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/now-learning-spoke.md)| |Brazil, Australia, Zurich, Yokohama|
 |[Shodan Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
-|[Slack Spoke]()|1.9.3|Brazil, Australia, Zurich, Yokohama|
+|[Slack Spoke]()|1.9.5|Brazil, Australia, Zurich, Yokohama|
 |[SmartRecruiters Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
-|[Smartsheet Spoke]()|2.8.0|Brazil, Australia, Zurich, Yokohama|
+|[Smartsheet Spoke]()|2.8.2|Brazil, Australia, Zurich, Yokohama|
 |[Snowflake Spoke]()|1.0.3|Brazil, Australia, Zurich, Yokohama|
 |[Socure Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
 |[SuccessFactors Learning Spoke]()|1.0.0|Brazil, Australia, Zurich, Yokohama|
-|[SuccessFactors spoke]()|4.12.0|Brazil, Australia, Zurich, Yokohama|
+|[SuccessFactors spoke]()|4.13.1|Brazil, Australia, Zurich, Yokohama|
 |[SumTotal Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[SurveyMonkey Spoke]()|2.0.6|Brazil, Australia, Zurich, Yokohama|
 |[Tableau spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/tableau-spoke.md)| |Brazil, Australia, Zurich, Yokohama|
-|[Trello Spoke]()|1.5.1|Brazil, Australia, Zurich, Yokohama|
+|[Trello Spoke]()|1.5.2|Brazil, Australia, Zurich, Yokohama|
 |[Twilio Spoke]()|1.2.0|Brazil, Australia, Zurich, Yokohama|
 |[UCF Spoke]()|1.1.0|Brazil, Australia, Zurich, Yokohama|
 |[Udemy Spoke]()|1.0.2|Brazil, Australia, Zurich, Yokohama|
 |[UiPath Spoke]()|2.6.0|Brazil, Australia, Zurich, Yokohama|
 |[UKG Spoke]()|3.6.1|Brazil, Australia, Zurich, Yokohama|
-|[Utility Actions Spoke]()|1.4.1|Brazil, Australia, Zurich, Yokohama|
+|[Utility Actions Spoke]()|1.4.2|Brazil, Australia, Zurich, Yokohama|
 |[Verifi Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/integration-hub/verifi-spoke.md)|1.0.0|Brazil, Australia, Zurich, Yokohama|
 |[Visa Spoke]()|2.5.2|Brazil, Australia, Zurich, Yokohama|
 |[Vonage Spoke]()|2.1.0|Brazil, Australia, Zurich, Yokohama|
-|[Workday Financials Spoke]()|2.2.0|Brazil, Australia, Zurich, Yokohama|
-|[Workday HR Spoke]()|3.1.1|Brazil, Australia, Zurich, Yokohama|
-|[Workday Learning Spoke]()|1.1.4|Brazil, Australia, Zurich, Yokohama|
+|[Workday Financials Spoke]()|2.2.3|Brazil, Australia, Zurich, Yokohama|
+|[Workday HR Spoke]()|3.3.0|Brazil, Australia, Zurich, Yokohama|
+|[Workday Learning Spoke]()|1.1.6|Brazil, Australia, Zurich, Yokohama|
 |[Workfront Spoke]()|1.4.3|Brazil, Australia, Zurich, Yokohama|
 |[Workplace from Facebook Spoke]()|4.2.0|Brazil, Australia, Zurich, Yokohama|
-|[Wrike Spoke]()|1.3.0|Brazil, Australia, Zurich, Yokohama|
+|[Wrike Spoke]()|1.3.1|Brazil, Australia, Zurich, Yokohama|
 |[X Spoke \(formerly Twitter Spoke\)]()|2.4.0|Brazil, Australia, Zurich, Yokohama|
 |[YouTube Spoke]()|1.0.5|Brazil, Australia, Zurich, Yokohama|
 |[Zendesk Spoke]()|1.9.2|Brazil, Australia, Zurich, Yokohama|
-|[Zoom Spoke]()|5.0.0|Brazil, Australia, Zurich, Yokohama|
+|[Zoom Spoke]()|5.0.3|Brazil, Australia, Zurich, Yokohama|
 

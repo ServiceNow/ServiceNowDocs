@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-admin-center-lux-create-asset.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
-reading_time_minutes: 7
+last_updated: "2026-12-07"
+reading_time_minutes: 5
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
 ---
@@ -41,9 +41,9 @@ From the asset library, asset types are created by opening their respective appl
 
     For more information, see [AI Agent Studio overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-agent-studio.md).
 
--   Create Virtual Agent assets with Assistant Designer, including topics, virtual assistants, subflows, and actions.
+-   Create Virtual Agent assets with Assistant Designer.
 
-    For more information, see [Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/assistant-designer.md).
+    For more information, see .
 
 -   Create custom skills with AI Skill Kit.
 
@@ -52,10 +52,6 @@ From the asset library, asset types are created by opening their respective appl
 -   Create datasets with AI Data Kit or in AI Admin Center.
 
     For more information, see [AI Data Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-data-kit/now-assist-data-kit-landing.md).
-
--   Create catalog items with Catalog Builder.
-
-    For more information, see [Catalog Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/catalog-builder.md).
 
 -   Create knowledge graphs with Knowledge Graph Designer.
 
@@ -70,11 +66,11 @@ From the asset library, asset types are created by opening their respective appl
 
     The Asset library page opens showing tabs for the various asset types.
 
-3.  Select the **Create asset** button.
+3.  Select the **Create** button.
 
-    The Create asset box opens showing the following options for the asset type.
+    The **Create** button indicates the asset type of the tab you're viewing. For example, the **AI agents** tab displays a **Create AI agent** button.
 
-    \[Omitted image "ai-admin-center-lux-create-asset.png"\] Alt text: Create asset box showing options for the new asset type.
+    Depending on the selected asset type, the respective application will open in a separate browser tab.
 
 <table id="table_lux_create_asset"><thead><tr><th>
 
@@ -90,7 +86,7 @@ AI agent
 
 </td><td>
 
-Opens the New AI Agent form in AI Agent Studio.
+Opens the CreateNew Agent form in AI Agent Studio.
 
  An AI agent is an autonomous digital worker that uses LLMs, tools, and workflows to complete tasks on behalf of users. They can reason, plan, and act independently or collaboratively.
 
@@ -102,7 +98,7 @@ Agentic workflow
 
 </td><td>
 
-Opens the New agentic workflow form in AI Agent Studio.
+Opens the new agentic workflow form in AI Agent Studio.
 
  An agentic workflow is a structured sequence of tasks executed by one or more AI agents with minimal human intervention to fulfill a business objective.
 
@@ -114,7 +110,7 @@ Custom skill
 
 </td><td>
 
-Opens the AI Skill Kit home page.
+Opens the New skill form inAI Skill Kit.
 
  A skill is a self-contained unit of generative AI functionality that runs a prompt against a large language model \(LLM\) and returns a response.
 
@@ -134,31 +130,7 @@ Opens the New intent form in AI Admin Center.
 
 </td></tr><tr><td>
 
-Subflow
-
-</td><td>
-
-Opens the New Subflow form in Assistant Designer.
-
- A subflow is an automated process that is part of a larger automated process. It consists of reusable actions and flow logic, data inputs, and outputs.
-
- For more information on creating an asset with the Assistant Designer asset library, see [Getting started with the Asset library in Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/conversation-designer-virtual-agent.md).
-
-</td></tr><tr><td>
-
-Action
-
-</td><td>
-
-Opens the New Action form in Assistant Designer.
-
- An action is a single step or task performed by an AI agent, a workflow, or a subflow.
-
- For more information on creating an asset with the Assistant Designer asset library, see [Getting started with the Asset library in Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/conversation-designer-virtual-agent.md).
-
-</td></tr><tr><td>
-
-Virtual assistant
+Assistant
 
 </td><td>
 
@@ -170,39 +142,15 @@ Opens the Create an assistant page in Assistant Designer.
 
 </td></tr><tr><td>
 
-Topic
-
-</td><td>
-
-Opens the Create a topic form in Assistant Designer.
-
- A conversational topic is used to structure back-and-forth conversations between the virtual agent and the end user.
-
- For more information on creating an asset with the Assistant Designer asset library, see [Getting started with the Asset library in Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/conversation-designer-virtual-agent.md).
-
-</td></tr><tr><td>
-
-Catalog item
-
-</td><td>
-
-Opens the Catalog Builder.
-
- A catalog item is used to publish a service to users in the Service Catalog.
-
- For more information on creating a catalog item in Catalog Builder, see [Catalog Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/catalog-builder.md).
-
-</td></tr><tr><td>
-
 Data asset
 
 </td><td>
 
-A custom dataset and data collection in AI Data Kit is used for evaluations in AI Skill Kit.
+Opens the Data Assets page in AI Data Kit.
 
- Select **AI Data Kit** to go to the AI Data Kit home page. For more information on creating a dataset in AI Data Kit, see [Using AI Data Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-data-kit/using-now-assist-data-kit.md).
+ A custom dataset and data collection in AI Data Kit is used for evaluations in AI Skill Kit.
 
- Select **Data asset** to create the asset in AI Admin Center. For more information on creating a dataset with AI Admin Center, see [Create a data asset in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-create-data-asset.md).
+ For more information on creating a dataset with AI Data Kit, see [Using AI Data Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-data-kit/using-now-assist-data-kit.md)Using AI Data Kit.
 
 </td></tr><tr><td>
 
@@ -217,11 +165,7 @@ Opens Knowledge Graph Designer home page.
  For more information on creating a knowledge graph in Knowledge Graph Designer, see [Using Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/knowledge-graph/using-knowledge-graph-designer.md).
 
 </td></tr></tbody>
-</table>4.  Select the type of asset you want to create.
-
-    Depending on your selection, the application opens in a separate browser tab.
-
-5.  Complete the form for the new asset and submit it.
+</table>4.  Complete the form for the new asset and submit it.
 
 
 ## Result
@@ -239,9 +183,5 @@ An asset is created and can be seen in the related asset library list.
 
 [Create an asset in the AI asset inventory \(Next Experience UI\)]()
 
-[Create an intent in AI Admin Center \(Lux UI\)]()
-
-[Edit an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+[Managing intents in AI Admin Center \(Lux UI\)]()
 

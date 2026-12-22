@@ -84,7 +84,7 @@ You can create a record in the ServiceNow instance in two ways:
 **Related topics**  
 
 
-[Supporting information for ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/sn-lens-supporting-info.md)
+[sn-lens-supporting-info]
 
 [ServiceNow AI Lens limitations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/sn-lens-limitations.md)
 
@@ -177,15 +177,15 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
 
     Only the fields that are supported by ServiceNow AI Lens get auto-populated with the extracted data. If you don’t have any supported fields in your form, then ServiceNow AI Lens won’t update the record. For more information about the supported fields, see [Field types supported](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/field-types-supported.md).
 
-<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d256818e896">
+<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d277381e887">
 
 Option
 
-</th><th align="left" id="d256818e899">
+</th><th align="left" id="d277381e890">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d256818e905">
+</th></tr></thead><tbody><tr><td id="d277381e896">
 
 **If the auto-filled text looks good**
 
@@ -193,7 +193,7 @@ Action
 
 Save the record by selecting **Save**.
 
-</td></tr><tr><td id="d256818e917">
+</td></tr><tr><td id="d277381e908">
 
 **If the auto-filled text requires changes**
 
@@ -258,7 +258,7 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
                     |glide.rest.max\_content\_length|Integer|15|
                     |glide.rest.scripted.max\_inbound\_content\_length\_mb|Integer|15|
 
-                    For more information, see [Configure system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/r_ControllingMaxRequestSize.md).
+                    For more information, see Configure system property.
 
                     **Note:** You must have the admin role to set the system properties.
 
@@ -277,7 +277,7 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
                 |glide.rest.max\_content\_length|Integer|15|
                 |glide.rest.scripted.max\_inbound\_content\_length\_mb|Integer|15|
 
-                For more information, see [Configure system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/r_ControllingMaxRequestSize.md)
+                For more information, see Configure system property
 
                 **Note:** You must have the admin role to set the system properties.
 
@@ -323,15 +323,15 @@ When you select **Create with Lens** or **Update with Lens** for a form, the Ser
 
     Only the fields that are supported by ServiceNow AI Lens get auto-populated with the extracted data. If you don’t have any supported fields in your form, then ServiceNow AI Lens won’t update the record. For more information about the supported fields, see [Field types supported](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-lens/field-types-supported.md).
 
-<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d256818e1553">
+<table id="choicetable_jjf_zx2_s2c"><thead><tr><th align="left" id="d277381e1544">
 
 Option
 
-</th><th align="left" id="d256818e1556">
+</th><th align="left" id="d277381e1547">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d256818e1562">
+</th></tr></thead><tbody><tr><td id="d277381e1553">
 
 **If the auto-filled text looks good**
 
@@ -339,7 +339,7 @@ Action
 
 Save the record by selecting **Save**.
 
-</td></tr><tr><td id="d256818e1574">
+</td></tr><tr><td id="d277381e1565">
 
 **If the auto-filled text requires changes**
 

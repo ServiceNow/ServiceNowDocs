@@ -9,6 +9,7 @@ last_updated: "2026-06-28"
 reading_time_minutes: 1
 keywords: [extend retail case, custom case type, retail case extension]
 breadcrumb: [Retail case types, Explore, Retail]
+category: translation-type:source
 ---
 
 # Extending the Retail base case

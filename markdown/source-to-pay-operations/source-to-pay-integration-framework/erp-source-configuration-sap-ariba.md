@@ -1,26 +1,26 @@
 ---
 title: ERP source configuration for SAP Ariba
-description: Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration enables you to post purchase order, receipt, invoice, and download primary data automatically from the ERP system.
+description: Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration lets you post purchase order, receipt, invoice, and download primary data automatically from the ERP system.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/source-to-pay-integration-framework/erp-source-configuration-sap-ariba.html
 release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Source-to-Pay integration with SAP Ariba, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
 # ERP source configuration for SAP Ariba
 
-Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration enables you to post purchase order, receipt, invoice, and download primary data automatically from the ERP system.
+Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration lets you post purchase order, receipt, invoice, and download primary data automatically from the ERP system.
 
-ERP source configuration enables the implementation of specific logic to populate values pertinent to third-party ERP systems. It includes all service mappings defined between Source-to-Pay \(S2P\) and the third-party ERP system. If multiple ERP sources exist, they’re stored as distinct ERP source entries with their corresponding service mappings.
+ERP source configuration supports the implementation of specific logic to populate values pertinent to third-party ERP systems. It includes all service mappings defined between Source-to-Pay \(S2P\) and the third-party ERP system. If multiple ERP sources exist, they’re stored as distinct ERP source entries with their corresponding service mappings.
 
 To meet specific requirements, you can customize the service-mapping logic by modifying the relevant service element map entry within the service map record. For organizations using multiple ERP systems, an ERP Source field has been incorporated into the tables to accurately identify the respective integrated ERP system.
 
-The ERP source configuration for SAP Ariba enables customers to establish multiple SAP Ariba instances. Each instance is identified by a distinct source, and the connection alias for each instance must be unique.
+The ERP source configuration for SAP Ariba lets customers establish multiple SAP Ariba instances. Each instance is identified by a distinct source, and the connection alias for each instance must be unique.
 
 ## Prerequisites
 

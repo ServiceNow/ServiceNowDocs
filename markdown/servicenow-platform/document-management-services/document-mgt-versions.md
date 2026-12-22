@@ -47,7 +47,7 @@ Document version comparison enables you to view differences between two versions
 **Related topics**  
 
 
-[Create a document record]()
+[Create document records]()
 
 [Download a document]()
 

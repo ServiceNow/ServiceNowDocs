@@ -36,7 +36,7 @@ Role required: sn\_sec\_splunkes.api\_account\_access
 
 6.  From the drop down, select the **Workflow action label** configured while setting up the add-on.
 
-    For more information on Workflow action label, see [Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/splunk-es-addon.md)
+    For more information on Workflow action label, see [Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/splunk-es-addon.md)
 
     Events will go in **Splunk ES Event Import** table followed by **Splunk ES Event to Tasks** table.
 

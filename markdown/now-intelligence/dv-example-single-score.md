@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-25"
 reading_time_minutes: 6
+keywords: [single score, score visualization, example, color coding]
 breadcrumb: [Single score visualization, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

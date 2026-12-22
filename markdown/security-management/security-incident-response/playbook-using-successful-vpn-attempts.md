@@ -53,7 +53,7 @@ Role required:
 
         Look out for authentication logs like Active Directory logs, Audit logs, Okta logs, Office 365 logs, and so on.
 
-    4.  In Action 13, find the machine certification details used to authenticate with the IT Support team's assistance.
+    4.  In Action 13, find the machine certificate details used to authenticate with the IT Support team's assistance.
 
     5.  In Action 14, lift containment and bring systems back to operational standards.
 

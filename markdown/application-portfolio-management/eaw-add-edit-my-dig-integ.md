@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
-breadcrumb: [Working with your entities, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Working with your entities, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Add or edit your digital integrations
@@ -38,11 +38,7 @@ The digital integration form helps you define why a connection is required betwe
 
     -   To add a digital integration, select **New** or **New \(Easy form\)**.
     -   To update an existing digital integration, select the digital integration, select **Edit**.
-6.  On the **Digital Integration** form, fill in the fields.
-
-    For a description of the field values, see [Digital integration form \(easy form\) in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-digital-integ-form.md) or [Digital integration form in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-update-digital-integration-form.md).
-
-7.  Select **Add** or **Update**.
+6.  Select **Add** or **Update**.
 
 
 **Parent Topic:**[Working with your entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-your-entities.md)

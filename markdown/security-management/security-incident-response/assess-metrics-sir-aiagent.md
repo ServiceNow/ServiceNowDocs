@@ -18,15 +18,17 @@ Chat with an AI agent from the ServiceNow Otto panel to help you gain insight in
 
 ## Before you begin
 
+Activate the Analyze security operations metrics agentic workflow and its AI agents for the **Analyze Security Operations Metrics** option to appear in the ServiceNow Otto panel.
+
 Role required: sn\_si.manager
 
 ## About this task
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 ## Procedure
 
-1.  Select the ServiceNow Otto icon \(\[Omitted image "icon-ai-sparkle.png"\] Alt text: ServiceNow Otto icon.\) from anywhere in your instance.
+1.  Select the ServiceNow Otto icon from anywhere in your instance.
 
     The ServiceNow Otto panel is displayed.
 

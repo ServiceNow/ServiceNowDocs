@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -23,6 +23,12 @@ Role required: sn\_apw\_advanced.eap\_admin
 ## About this task
 
 Sprint and Planning Interval are the two planning calendars available by default. To create a different planning calendar, create one from the EAP Settings menu.
+
+**Warning:**
+
+Deleting a planning calendar also deletes its calendar entries and the iterations linked to those entries.
+
+The deletion clears the **Planning calendar** selection in every configuration that uses the calendar. Until you select a calendar again, the **Enterprise agile iterations** list doesn't appear on Agile Release Train and Agile Team records. For more information, see [Create or update a configuration in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/create-eap-configuration.md).
 
 ## Procedure
 
@@ -81,6 +87,10 @@ Parent
 </td><td>
 
 Parent calendar for this calendar.For example, Planning Interval is the parent for Sprint.
+
+For a Sprint calendar that Agile Teams under an Agile Release Train \(ART\) use, set **Parent** to the Planning Interval calendar of that ART.
+
+If **Parent** is empty, the system can't link new Sprints to a Planning Interval, and Sprint creation fails with the error "parent iteration does not exist."
 
 </td></tr><tr><td>
 

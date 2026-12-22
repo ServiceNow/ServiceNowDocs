@@ -1,113 +1,92 @@
 ---
-title: Configure ServiceNow Otto for Legal Service Delivery \(LSD\)
-description: Configure generative AI skills in ServiceNow Otto for Legal Service Delivery \(LSD\) for legal users working in Legal Counsel Center, Core UI, and Employee Center.
+title: AI capabilities for ServiceNow Otto for Legal Service Delivery \(LSD\)
+description: Generative AI skills and agentic workflows in ServiceNow Otto for Legal Service Delivery \(LSD\) for legal users working in Legal Counsel Center, Core UI, and Employee Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/legal-request-management/now-assist-lsd-configuring.html
 release: australia
 product: Legal Request Management
 classification: legal-request-management
-topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 4
+topic_type: concept
+last_updated: "2026-12-09"
+reading_time_minutes: 2
 keywords: [Now Assist, ServiceNow Otto, generative AI]
 breadcrumb: [Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
-# Configure ServiceNow Otto for Legal Service Delivery \(LSD\)
+# AI capabilities for ServiceNow Otto for Legal Service Delivery \(LSD\)
 
-Configure generative AI skills in ServiceNow Otto for Legal Service Delivery \(LSD\) for legal users working in Legal Counsel Center, Core UI, and Employee Center.
+Generative AI skills and agentic workflows in ServiceNow Otto for Legal Service Delivery \(LSD\) for legal users working in Legal Counsel Center, Core UI, and Employee Center.
 
-## Before you begin
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
-Confirm you have installed Legal Counsel Center \(sn\_lg\_cf\_workspace\) - Version 1.5.1 or a later version.
-
-Role required: admin
-
-## About this task
-
-**Important:** These AI skills are now enabled by default. The skills will be automatically available to appropriate role users for the application. This change simply activates the skills and does not touch the roles that are needed to use them. The new default behavior works as follows:
-
--   **New customers**
-
-    When you install an AI product, designated skills are enabled automatically.
-
--   **Existing customers who are upgrading \(starting with Zurich Patch 4\)**
-
-    Any previously unconfigured skill is enabled automatically \(the skill was never enabled, then disabled\).
-
-    There is no change to AI skills that are currently enabled and customized.
-
-    Previously configured skills that were enabled, then disabled, remain inactive.
-
-
-The legal request summarization and legal matter summarization skills are available in the base system with the required configurations. To customize the skill, you must create a copy of the skill that is in the base system before you modify the configuration. Activating a customized skill with the same base input table as the original skill automatically deactivates the original skill. For more information, see [Customize a summarization skill in ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/now-assist-lsd-customize-skill.md).
-
-You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/exploring-large-language-models.md).
-
-The following table lists the features and skills that you can access from the AI Admin Hub console.
+To use the AI capabilities in ServiceNow Otto for Legal Service Delivery \(LSD\), install the required plugin, the skills, agents, and agentic workflows listed in the following table are active. For installation instructions, see [Install Legal Service Delivery - Prime](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/install-lsd-ai-prime.md). To activate skills, see [Activate ServiceNow Otto for Legal Service Delivery \(LSD\) skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/activate-lsd-ai-skills.md). To configure the Triage legal requests agentic workflow, see [Configure Triage legal requests agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/conf-transfer-legal-request-agent.md).
 
 <table id="table_ipf_bbd_wyb"><thead><tr><th>
 
-LSD features
+Capability
 
 </th><th>
 
-Skills
+AI assets
+
+</th><th>
+
+Description
 
 </th></tr></thead><tbody><tr><td>
 
-Legal Request and Matter
+Summarization skill
 
 </td><td>
 
 -   Legal request summarization
 -   Legal matter summarization
 
+</td><td>
+
+Summarizes legal requests and matters to help fulfillers understand the context of a request.
+
+</td></tr><tr><td>
+
+Triage legal requests agentic workflow
+
+</td><td>
+
+Agents
+
+ -   Transfer legal request
+-   Record field value prediction
+
+ Skills
+
+ -   Triage Legal Request Prediction
+-   Get category of the legal request
+
+</td><td>
+
+Analyzes general legal requests, predicts the appropriate legal category, and initiates a transfer when a legal fulfiller or group manager confirms the request.
+
+</td></tr><tr><td>
+
+L1 LSD Service Desk Specialist
+
+</td><td>
+
+—
+
+</td><td>
+
+Resolves General Legal Requests using knowledge articles and historical legal request data, with reduced human intervention.
+
 </td></tr></tbody>
-</table>## Procedure
+</table>You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/exploring-large-language-models.md).
 
-1.  Install the Legal Service Delivery - Prime plugin \(sn\_lg\_ai\_prime\).
-
-    -   For information about the plugin dependencies and plugin activation order, see [Application information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/now-assist-lsd-exploring.md).
-    -   For information about the installation process, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
-2.  Navigate to **All** &gt; **Admin Center** &gt; **AI Admin Hub**.
-
-3.  Select **AI Skills** tab.
-
-4.  Navigate to **Employee** &gt; **LSD**.
-
-5.  On the tile for your skill, select **Activate skill** if it is deactivated.
-
-6.  Define who can access the skilland the data.
-
-    1.  Select **Edit** from the options icon \(\[Omitted image "cmpro-na-three-dot-icon.png"\] Alt text: Options icon.\) of the active skill.
-
-    2.  Navigate to **Define access** to determine who can access the skill.
-
-        By selecting specific roles, you're controlling who can use it. The roles you choose will also be available in the next step **Select display**.
-
-        Default and Custom Roles:
-
-        -   If custom roles were added before the upgrade, they’ll be updated automatically by a script.
-        -   If new roles are created after the upgrade, you’ll need to manually add them in both the **Define Access** and **Select Display**.
-
-            **Note:** In the **Select Display** step, you can only choose roles that were added in the **Define Access** step. If you add a role in **Define Access**, you still need to manually select it in **Select Display** to make it active.
-
-    3.  In the **Role restrictions to skill** section, grant data access to additional roles.
-
-        For more information, see role masking.
-
-    4.  Select **Save and continue** to go to the next step.
-
-    5.  Complete remaining configurations and select **Done**.
-
-
-## Result
-
-You can deactivate the skill by selecting **Deactivate** from the options icon \(\[Omitted image "cmpro-na-three-dot-icon.png"\] Alt text: Options icon.\) of the active skill.
-
--   **[Customize a summarization skill in ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/now-assist-lsd-customize-skill.md)**  
-If you have the admin role, you can customize a ServiceNow Otto for Legal Service Delivery \(LSD\) skill so that you can use the generative AI skills in Legal Counsel Center and in Core UI.
+-   **[Install Legal Service Delivery - Prime](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/install-lsd-ai-prime.md)**  
+Install the Legal Service Delivery - Prime plugin \(sn\_lg\_ai\_prime\) to enable AI capabilities in ServiceNow Otto for Legal Service Delivery \(LSD\).
+-   **[Activate ServiceNow Otto for Legal Service Delivery \(LSD\) skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/activate-lsd-ai-skills.md)**  
+Activate generative AI skills in ServiceNow Otto for Legal Service Delivery \(LSD\) to make them available to legal users.
 -   **[Configuring Q&amp;A Genius Results in ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/now-assist-lsd-cofig-gen-results.md)**  
 By using Q&amp;A Genius Results in the ServiceNow Otto for Legal Service Delivery \(LSD\) application, you can quickly find the most optimal information in Employee Center, Legal Counsel Center, and global search.
 -   **[Configure Triage legal requests agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-request-management/conf-transfer-legal-request-agent.md)**  

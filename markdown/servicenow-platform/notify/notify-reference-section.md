@@ -17,7 +17,7 @@ breadcrumb: [Notify, Manage service capabilities, Extend ServiceNow AI Platform 
 View the additional information about Notify application in this section.
 
 -   **[Differences between Notify-Twilio and Notify-Twilio Direct](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/difference-notify-twilio-direct.md)**  
-Describes the differences between the Notify-Twilio and Notify-Twilio Direct drivers, including architecture, workflows, Twilio support, and task-initiated conference calls.
+Compare the Notify-Twilio and Notify-Twilio Direct drivers, including architecture, workflows, Twilio support, and task-initiated conference calls.
 -   **[Migrate to Notify-Twilio Direct driver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_MigrateToTwilioDirectDriver.md)**  
 Migrating to Notify-Twilio Direct driver provides next-generation integration with Twilio and Notify.
 -   **[Public URLs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/public-urls.md)**  

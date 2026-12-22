@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-04-29"
 reading_time_minutes: 1
+keywords: [dashboard certification, certified dashboards, company-approved dashboards]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

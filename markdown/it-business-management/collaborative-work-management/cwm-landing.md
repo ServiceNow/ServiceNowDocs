@@ -1,5 +1,5 @@
 ---
-title: Collaborative Work Management
+title: Collaborative Work Management \(CWM\)
 description: ServiceNow Collaborative Work Management \(CWM\) provides a central hub to plan, visualize, manage, and collaborate on work with your teams. Save time and improve the efficiency of your team by avoiding switching between multiple tools to manage the progress of work and goals.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-business-management/collaborative-work-management/cwm-landing.html
@@ -7,12 +7,12 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Strategic Portfolio Management]
 ---
 
-# Collaborative Work Management
+# Collaborative Work Management \(CWM\)
 
 ServiceNow® Collaborative Work Management \(CWM\) provides a central hub to plan, visualize, manage, and collaborate on work with your teams. Save time and improve the efficiency of your team by avoiding switching between multiple tools to manage the progress of work and goals.
 

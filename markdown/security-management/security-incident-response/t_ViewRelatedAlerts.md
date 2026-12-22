@@ -35,6 +35,6 @@ Role required: si.sn\_agent
     |Related list|Description|
     |------------|-----------|
     |Security Incident CI Alerts|You can view details for alerts received within the previous 24 hours. You have the option of clicking **Acknowledge** to indicate that you are aware of the alert and it is being handled. Use **Close** to indicate that the alert is not important.|
-    |Security Incident CI Events|You can view details for event received within the previous 24 hours.|
+    |Security Incident CI Events|You can view details for events received within the previous 24 hours.|
 
 

@@ -7,10 +7,12 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Set LLM for Now Assist skills, Set LLM for ServiceNow Otto skills, Set LLM at skill level]
 breadcrumb: [Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Select large language models for use cases in ServiceNow Otto for Contract Management Pro
@@ -67,17 +69,13 @@ The LLM provider is set for the use case and is used for contract analysis or me
 **Related topics**  
 
 
-[Configure data permissions for AI skills]()
+[Install the Contract Management Pro - Prime plugin]()
 
-[Configuring contract metadata extraction]()
+[Configure data permissions for AI skills]()
 
 [Configuring contract analysis]()
 
-[Configuring contract obligation extraction]()
-
 [Configuring agentic workflows in ServiceNow Otto for Contract Management Pro]()
-
-[Post-upgrade steps for ServiceNow Otto for Contract Management Pro]()
 
 [Configure AI capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/confg-na-in-cmpro.md)
 

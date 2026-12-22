@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 11
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Project Workspace release notes

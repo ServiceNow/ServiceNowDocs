@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 28
 keywords: [Using, Now Assist, Virtual Agent, AI Search, Multi-turn catalog ordering, genius results, generative AI]
 breadcrumb: [Using ServiceNow Otto for Virtual Agent, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Enhanced chat
@@ -53,7 +54,7 @@ After you select the chat widget button on the portal, the floating chat window 
 
 \[Omitted image "nass-dw-welcome-zp4.png"\] Alt text: ServiceNow Otto greeting the user with a View all options link.
 
-If language detection is turned on and the initial utterance entered into the portal's search bar or chat differs from your profile language preference, the conversational language automatically switches to the detected language. For more information and examples of language detection in enhanced chat conversations, see [Language detection and dynamic translation in Virtual Agent enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md).
+If language detection is turned on and the initial utterance entered into the portal's search bar or chat differs from your profile language preference, the conversational language automatically switches to the detected language. For more information and examples of language detection in enhanced chat conversations, see [Language detection and dynamic machine translation in Virtual Agent in enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md).
 
 ## Navigating the chat window resizing options and controls toolbar
 

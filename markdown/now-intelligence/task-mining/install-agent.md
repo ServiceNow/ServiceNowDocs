@@ -32,7 +32,7 @@ The process to install a Task Mining agent is as follows:
 
 3.  Installation is performed by an IT or security user who is a part of the Task Mining Agent Install group with admin rights on the target workstation.
 
-    For more information, see the article in the Now Support Knowledge Base for your operating system:
+    For more information, see the topic for your operating system:
 
     -   [Install the Task Mining agent for macOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/task-mining/install-the-task-mining-agent-for-macos.md)
     -   [Install the Task Mining agent for Windows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/task-mining/install-the-task-mining-agent-for-windows.md)

@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-07-17"
 reading_time_minutes: 2
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Restart the Populate TLM Discovered Technologies and Lifecycles job

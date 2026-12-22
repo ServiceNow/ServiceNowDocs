@@ -18,6 +18,8 @@ The Remediation view in the Security Exposure Management workspace provides reme
 
 Navigate to **Workspaces** &gt; **Security Exposure Management** &gt; **Remediation**. What you can see and do in the view depends on your role and the applications you have installed.
 
+For information about roles that can access this module, see [Security Exposure Management Workspace personas and granular roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-persona-overview.md).
+
 ## Remediation view features
 
 Users can view fixes, remediation tasks, and findings for all exposure types from a single location using filters. The data available on this page can help remediation owners prioritize their work, and vulnerability analysts can monitor overall remediation progress for specific types of exposure findings or fixes.

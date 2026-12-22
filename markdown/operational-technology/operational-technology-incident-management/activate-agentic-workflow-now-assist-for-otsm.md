@@ -33,7 +33,7 @@ Role required: sn\_aia.admin
 
 2.  Under the **Agentic workflows** tab, select the **Generate OT KB articles** agentic workflow.
 
-    **Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+    **Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 3.  In the **Define key requirements** screen, review and update the information as needed then select **Save and Continue**.
 

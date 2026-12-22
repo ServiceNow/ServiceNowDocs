@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-11-01"
 reading_time_minutes: 2
 keywords: [alert scope, AI specialist, configure, filter]
-breadcrumb: [Onboard the AIOps specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Onboard the AIOps specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
 # Configure alert scope

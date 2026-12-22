@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-02"
 reading_time_minutes: 1
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -51,6 +51,8 @@ Role required: sn\_apw\_advanced.eap\_user
     3.  Select **Save filter** so that you need not recreate the same conditions to apply them to a different set of data.
 
     4.  Select **Apply**.
+
+        **Note:** Filter conditions apply only to the team you're viewing. When you select a different team, the filter resets, and you must apply the conditions again.
 
 5.  For an ART, you can personalize the grouping of the work items by Planning Interval or Team.
 

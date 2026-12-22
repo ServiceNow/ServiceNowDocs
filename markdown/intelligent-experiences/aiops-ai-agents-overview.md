@@ -6,13 +6,17 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-08-04"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [AIOps and AIOps Leap, AI agents library, AI assets, Enable AI experiences]
 ---
 
 # AIOps and Leap AI agents
 
 The following AI agents are available for AIOps and AIOps Leap.
+
+The AI agents for AIOps shipped as deactivated. An administrator must activate an agent before users can use it.
+
+To activate the Alert automation AI agent, see [Activate the Alert automation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/activate-alert-automation-ai-agent.md).
 
 -   **[Alert automation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aiops-alert-automation-ai-agent.md)**  
 This agent interprets free-text user requests related to alert automation and guides users to the appropriate automation experience. It detects whether the user intends to enrich alerts, group alerts, respond to alerts, or any combination of these actions.

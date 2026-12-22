@@ -7,7 +7,7 @@ release: australia
 product: Search Administration
 classification: search-administration
 topic_type: task
-last_updated: "2026-11-07"
+last_updated: "2026-11-20"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Crawl, External Content Connectors, Search administration, Configure core features, Administer the ServiceNow AI Platform]
@@ -40,9 +40,8 @@ For external content connectors that support user permissions crawls, you can al
 **Note:** The following external content connectors don't retrieve user or group access permissions. You can't run user permissions crawls for these connectors.
 
 -   Adobe Experience Manager as a Cloud Service external content connector
--   Amazon S3 external content connector
 -   Cornerstone external content connector
--   ServiceNow® product documentation external content connector
+-   ServiceNow product documentation external content connector
 -   Slack external content connector
 -   Trello external content connector
 -   Webcrawler external content connector
@@ -55,7 +54,7 @@ The Atlassian Confluence Cloud external content connector only retrieves permiss
 
 2.  In the Connectors list, select the record for the connector that you want to create a user permissions crawl for.
 
-3.  In the connector editor's **Create crawls** tab, select **Crawl user permissions**.
+3.  In the connector editor's **Manage crawls** tab, select **Crawl user permissions**.
 
     The Crawl user permissions dialog box appears, with the **User permissions crawl** tile selected.
 

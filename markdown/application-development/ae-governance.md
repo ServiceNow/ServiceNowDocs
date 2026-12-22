@@ -10,6 +10,7 @@ reading_time_minutes: 5
 keywords: [Autonomous Engineer, governance, AI governance, Build Agent]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer governance
@@ -64,6 +65,8 @@ For more information on governance, agentic development and other ServiceNow dev
 ## Cross-scope privileges
 
 Build Agent and Autonomous Engineer can create Cross-Scope Privilege records to control which tables, scripts, and resources one scoped application can access from another. If a scoped app needs to read a table or call a script include from a different scope, they generate the appropriate privilege records. Cross-Scope Privileges are also useful for diagnosing and resolving `operation not allowed` errors between scoped apps.
+
+When you ask Build Agent or Autonomous Engineer to update a system property that is in the global scope but belongs to a different package, the agent can update the property.
 
 ## Background script containment
 

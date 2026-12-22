@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 9
 breadcrumb: [Third-party contract review requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a third-party contract review request
@@ -48,15 +50,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, navigate to **Legal Requests** or **Contract Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d731784e165">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d742963e169">
 
 Option
 
-</th><th align="left" id="d731784e168">
+</th><th align="left" id="d742963e172">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d731784e174">
+</th></tr></thead><tbody><tr><td id="d742963e178">
 
 **As an assignee**
 
@@ -66,7 +68,7 @@ Steps
 2.  Select a contract request to work on.
 
 
-</td></tr><tr><td id="d731784e195">
+</td></tr><tr><td id="d742963e199">
 
 **As a collaborator**
 
@@ -157,15 +159,15 @@ Steps
         -   To indicate that the email should be sent later, select **Save as draft**.
 12. In the **Signatories** tab, add signatories to whom the contract will be sent for signature by selecting **Add**.
 
-<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d731784e582">
+<table id="choicetable_hm4_3vk_byb"><thead><tr><th align="left" id="d742963e586">
 
 Option
 
-</th><th align="left" id="d731784e585">
+</th><th align="left" id="d742963e589">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d731784e591">
+</th></tr></thead><tbody><tr><td id="d742963e595">
 
 **Internal**
 
@@ -184,7 +186,7 @@ The **Signatory Role** field is visible only when the **sn\_cm\_core.enable\_doc
 
 To enable this property, see [Enable signatory roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-enable-signatory-roles.md). For more information about signatory roles, see [Signatory roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-signatory-roles.md).
 
-</td></tr><tr><td id="d731784e673">
+</td></tr><tr><td id="d742963e677">
 
 **External**
 

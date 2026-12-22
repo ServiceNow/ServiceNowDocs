@@ -39,6 +39,8 @@ The Provider Task and Remote Task tables have domain separation available. When 
 
 When providers have their consumer data separated by domains, the provider tasks, remote tasks, and the corresponding parent tasks are associated with the respective customer domains.
 
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-reference.md)
+
 **Related topics**  
 
 

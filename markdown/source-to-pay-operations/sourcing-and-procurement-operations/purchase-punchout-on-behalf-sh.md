@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-08-05"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [punchout, purchase on behalf, L1 punchout, L2 punchout, super shopper]
 breadcrumb: [Shopping Hub, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase punchout items on behalf of another user in Shopping Hub
@@ -31,7 +32,7 @@ For step-by-step instructions on purchasing L1 and L2 punchout items on behalf o
 
 ## How to configure
 
-Role required: sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 Plugin required: Shopping Hub \(sn\_spend\_uib\)
 

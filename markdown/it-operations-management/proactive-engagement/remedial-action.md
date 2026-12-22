@@ -22,7 +22,7 @@ Remedial action allows you to trigger an action on the end user device. With the
 -   If there are any existing Virtual Agent topics, these can be populated as a resolution to the end user.
 -   When the metric rule criteria is met, a catalog item is displayed for the user to fill and submits.
 
-For creating your own remedial action, see .
+For creating your own remedial action, see [Configure the Remedial Actions Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/config-remedial-action-fw.md).
 
 **Parent Topic:**[Proactive Engagement reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/proactive-engagement/proactive-engagement-reference.md)
 

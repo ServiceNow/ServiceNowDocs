@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/config-csm-ws-create-page-variant.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
 breadcrumb: [Record pages and page templates, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -112,6 +112,8 @@ When you create a page from a template, you start with a base structure, includi
 
 For example, when you create a page from the Front-line case page template, the page includes only basic settings. It does not include the same settings as the Front-line case page variant that is provided out of box.
 
+**Note:** When selecting a template, make sure that the page structure and components support the desired functionality.
+
 </td></tr><tr><td>
 
 [Create a page variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/create-variant.md)
@@ -124,6 +126,8 @@ By creating a page variant, you can target an experience for a specific audience
 
 -   The audience determines who uses the page variant. For example, you can limit the audience to a specific user role.
 -   The conditions determine when a page is shown. For example, you can add a condition for records from a specific table, such as the Case table.
+
+**Note:** When selecting a page variant, make sure that the page structure and components support the desired functionality.
 
 </td></tr></tbody>
 </table>For more information about customizing record pages, see [Manage UI Builder pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/work-pages.md).

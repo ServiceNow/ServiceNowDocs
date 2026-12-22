@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-05-22"
 reading_time_minutes: 21
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Third-party Risk Management release notes

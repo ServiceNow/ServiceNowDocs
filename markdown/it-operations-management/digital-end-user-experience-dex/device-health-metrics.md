@@ -1,5 +1,5 @@
 ---
-title: Review device health metrics during incident investigation with DEX
+title: Device health metrics for incident investigation
 description: View the overall health and related metrics for Digital End-User Experience \(DEX\) monitored devices as part of incident investigation with DEX.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/digital-end-user-experience-dex/device-health-metrics.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Incident diagnostics and suggested resolutions, DEX for service desk agents, Digital End-User Experience, IT Operations Management]
 ---
 
-# Review device health metrics during incident investigation with DEX
+# Device health metrics for incident investigation
 
 View the overall health and related metrics for Digital End-User Experience \(DEX\) monitored devices as part of incident investigation with DEX.
 
@@ -51,7 +51,7 @@ The Device metrics section shows information about device, network, and security
 
 ## Application metrics
 
-The Application metrics section shows information related to application status and metric details. From the drop-down list, select the application you want to monitor for performance.
+The Application metrics section shows information related to application status and metric details. From the drop-down list, select the application to monitor for performance.
 
 This section displays the following information:
 

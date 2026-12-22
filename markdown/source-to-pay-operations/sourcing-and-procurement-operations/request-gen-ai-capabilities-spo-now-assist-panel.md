@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-07-28"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [generative AI, gen AI, genai, artificial intelligence]
-breadcrumb: [Use ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Use AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Request the generative AI capabilites in ServiceNow Otto for Sourcing and Procurement Operations \(SPO\) by using ServiceNow Otto panel
@@ -46,15 +47,15 @@ For more information about the ServiceNow Otto panel, see [ServiceNow Otto panel
     -   Sourcing event summarization for fulfillers
 4.  After you request the generative AI capabilities, you can summarize procurement-related records.
 
-<table id="choicetable_zpy_5dx_dfc"><thead><tr><th align="left" id="d64071e200">
+<table id="choicetable_zpy_5dx_dfc"><thead><tr><th align="left" id="d66227e202">
 
 Option
 
-</th><th align="left" id="d64071e203">
+</th><th align="left" id="d66227e205">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d64071e209">
+</th></tr></thead><tbody><tr><td id="d66227e211">
 
 **Summarize a record**
 

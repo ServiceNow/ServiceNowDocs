@@ -32,8 +32,6 @@ You can integrate your ServiceNow instance with Okta to view software usage for 
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Playbook for SaaS integrations]()

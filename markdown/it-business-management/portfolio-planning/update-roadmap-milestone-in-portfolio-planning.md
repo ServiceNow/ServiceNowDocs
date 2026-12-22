@@ -27,15 +27,15 @@ Role required: sn\_align\_core.apw\_user
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d70621e99">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d73408e99">
 
 Roadmap type
 
-</th><th align="left" id="d70621e102">
+</th><th align="left" id="d73408e102">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d70621e108">
+</th></tr></thead><tbody><tr><td id="d73408e108">
 
 **Portfolio plan roadmap**
 
@@ -45,7 +45,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d70621e129">
+</td></tr><tr><td id="d73408e129">
 
 **Free-form roadmap**
 

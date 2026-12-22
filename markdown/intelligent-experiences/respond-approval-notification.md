@@ -1,19 +1,19 @@
 ---
 title: Approve or reject an action from a notification in Arc
-description: Respond to an action that's waiting for your approval from an in app banner or a desktop notification, without going back to the chat it came from.
+description: Respond to an action that's waiting for your approval from an in-app banner or a desktop notification, without going back to the chat it came from.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/respond-approval-notification.html
 release: australia
 topic_type: task
 last_updated: "2026-10-26"
 reading_time_minutes: 1
-keywords: [approval notification, in app banner, desktop notification, Approve, Reject]
+keywords: [approval notification, in-app banner, desktop notification, Approve, Reject]
 breadcrumb: [Notifications in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Approve or reject an action from a notification in Arc
 
-Respond to an action that's waiting for your approval from an in app banner or a desktop notification, without going back to the chat it came from.
+Respond to an action that's waiting for your approval from an in-app banner or a desktop notification, without going back to the chat it came from.
 
 ## Before you begin
 
@@ -23,7 +23,7 @@ Role required: sn\_app\_arc.user
 
 ## About this task
 
-If you're in another chat when an action needs your approval, a banner appears at the top of the Arc window. If you're in another app, a desktop notification appears instead. Both show the action, the chat it belongs to, and how long you have before the request expires.
+If you're in another chat when an action requires your approval, a banner appears at the top of the Arc window. If you're in another app, a desktop notification appears instead. Both show the action, the chat it belongs to, and how long you have before the request expires.
 
 ## Procedure
 
@@ -31,9 +31,12 @@ If you're in another chat when an action needs your approval, a banner appears a
 
 2.  Approve or reject the action.
 
-    -   From the in app banner, select **Approve**.
-    -   From the in app banner, select **Reject**. Optionally, in **Tell Arc why \(optional\)**, enter a reason, and then select **Confirm reject**.
-    -   From the desktop notification, select **Options**, and then select **Approve** or **Reject**.
+    -   From the in-app banner, select **Approve**.
+    -   From the in-app banner, select **Reject**. Optionally, in the **Tell Arc why \(optional\)** field, enter a reason, and then select **Confirm reject**.
+    -   On macOS, from the desktop notification, select **Options**, and then select **Approve** or **Reject**.
+    -   On Windows, from the desktop notification, select **Allow** or **Deny**.
+    You can respond from the desktop notification without opening Arc.
+
     To close the banner without responding, select the close icon. The action keeps waiting in its chat until it expires.
 
 

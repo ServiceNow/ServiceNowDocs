@@ -16,6 +16,8 @@ This AI agent assigns the appropriate service and offering to an incident. It ca
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent helps users complete tasks related to classify service and ci.
 
 1.  Find candidates.

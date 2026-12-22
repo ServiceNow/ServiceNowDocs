@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 9
 keywords: [Configuring, Conversational Interfaces, Chat Settings, Virtual Agent, Agent Chat, Now Assist]
 breadcrumb: [Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Conversational Interfaces
@@ -56,7 +57,7 @@ Monitor your Now Assist in Virtual Agent\[Omitted image "monitor-na-in-va.png"\]
 
 </td><td>
 
-To view Virtual Agent analytics for existing LLM virtual agents, select **View performance**. For more information, see .
+To view Virtual Agent analytics for existing LLM virtual agents, select **View performance**. For more information, see [Analyzing assistants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/ai-engagement-analytics.md).
 
  To manage existing LLM virtual agents, select **Manage assistants** to display the Assistants screen. For more information, see [Manage LLM virtual agents on the Assistants screen](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/manage-llm-va.md).
 
@@ -76,7 +77,7 @@ To view Virtual Agent analytics for existing LLM virtual agents, select **View p
 |\[Omitted image "ci-home-sidebar.png"\] Alt text: Select the Boost agent productivity with Sidebar tile to install Sidebar and help agents resolve user issues more quickly.|[Set up Sidebar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/sidebar/set-up-sidebar.md)|Provide live agents with a way to collaborate with others while they work on a Workspace record.|
 |\[Omitted image "ci-home-profanity-filter.png"\] Alt text: Select the Get Profanity Filter tile to install a plugin that helps prevent users and agents from using prohibited words and phrases.|[Install and configure the Profanity Filter plugin for Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/agent-chat/ci-profanity-filter.md)|Help prevent live agents from sending messages with inappropriate or profane language to requesters.|
 |\[Omitted image "ci-home-get-ivr.png"\] Alt text: Select the Set up Virtual Agent for IVR tile to install the Interactive Voice Response plugin for Virtual Agent.|[Install Conversational IVR with Amazon Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/install-va-ivr.md)|Enable user conversations with a bot using the phone channel.|
-|\[Omitted image "ci-home-dynamic-trans.png"\] Alt text: Select the Set up Dynamic Translation for VA tile to enable language detection and dynamic translation for Virtual Agent conversations.|[Language detection and dynamic translation in Virtual Agent enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md)|Enable a combination of language detection and machine translation for Virtual Agent to improve the chat experience for diverse users.|
+|\[Omitted image "ci-home-dynamic-trans.png"\] Alt text: Select the Set up Dynamic Translation for VA tile to enable language detection and dynamic translation for Virtual Agent conversations.|[Language detection and dynamic machine translation in Virtual Agent in enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md)|Enable a combination of language detection and machine translation for Virtual Agent to improve the chat experience for diverse users.|
 |\[Omitted image "ci-home-set-up-iar.png"\] Alt text: Select the Set up Issue Auto Resolution tile to enable your bot to proactively reach out to users to help them resolve support requests.|[Set up Issue Auto Resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/auto-resolution-va.md)|Provide users with immediate self-service by using machine learning to intelligently deliver Virtual Agent topics, Knowledge articles, and catalog items.|
 |\[Omitted image "ci-home-omnichannel-cllbck.png"\] Alt text: Select the Get Omnichannel Callback tile to give your customers a callback option.|[Install Omnichannel Callback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/omnichannel-callback/install-omnichannel-callback.md)|Enable other ServiceNow® apps to display or announce callback options to users.|
 

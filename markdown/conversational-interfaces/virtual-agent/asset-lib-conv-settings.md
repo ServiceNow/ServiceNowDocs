@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-07-14"
 reading_time_minutes: 1
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Conversational settings for assets in the Asset library

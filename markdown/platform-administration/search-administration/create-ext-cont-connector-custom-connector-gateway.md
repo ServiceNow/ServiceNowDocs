@@ -56,12 +56,48 @@ If you're creating two or more Custom Connector Gateway connectors in a single i
 
 5.  On the Connection settings page, fill in the connection settings.
 
-    |Connection setting|Description|
-    |------------------|-----------|
-    |Connector name|Unique name for this Custom Connector Gateway external content connector.|
-    |I agree to the following disclaimer|Option acknowledging that you're responsible for the implementation, operation, and security of your custom connector.|
+<table id="table_uvz_jrv_sdc"><thead><tr><th>
 
-6.  Select **Validate connection**.
+Connection setting
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Connector name
+
+</td><td>
+
+Unique name for this Custom Connector Gateway external content connector.
+
+</td></tr><tr><td>
+
+Custom icon
+
+</td><td>
+
+Icon used to represent this Custom Connector Gateway external content connector in the connector editor and in search results.Select **Upload logo file** to choose and upload an image file as the connector icon.
+
+</td></tr><tr><td>
+
+Build a custom connector
+
+</td><td>
+
+Documentation links and Custom Connector Gateway API URL for Custom Connector Gateway external content connectors.To copy the Custom Connector Gateway API URL for use in your Custom Connector Gateway external content connector code, select the clipboard icon.
+
+</td></tr><tr><td>
+
+I agree to the following disclaimer
+
+</td><td>
+
+Option acknowledging that you're responsible for the implementation, operation, and security of your custom connector.
+
+</td></tr></tbody>
+</table>6.  Select **Validate connection**.
 
 7.  On the Schema page, perform these steps to extend the default schema used for all Custom Connector Gateway connectors.
 

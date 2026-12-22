@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Supplier Lifecycle Operations, Supplier Relationship, Performance Management, KPI template, segmentation rule, Source-to-Pay Workspace]
-breadcrumb: [Create segmentation rule, Configure Supplier Relationship and Performance Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Create segmentation rule, Supplier Relationship and Performance Management configuration, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Add KPI templates to a segmentation rule

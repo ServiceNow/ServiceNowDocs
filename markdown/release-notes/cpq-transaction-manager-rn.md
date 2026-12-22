@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-07-07"
 reading_time_minutes: 13
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # ServiceNow CPQ release notes
@@ -104,7 +104,7 @@ ServiceNow CPQ is a configuration engine that acts as the "C" in Configure, Pric
 
     Use the CPQ Configurator to configure price and quantity ramps for subscription products with recurring pricing. View and manage ramp segments through a summary table and detailed modal, apply quantity updates as a delta across segments, and relaunch the configurator for ramped products to support MACD scenarios.
 
--   **Source line configuration field mappings**
+-   ****
 
     Reduce manual data entry during configuration by defining mappings in the CPQ admin UI that automatically populate config fields when a session initializes. Map incoming request data such as line or characteristics to product picker subfields and other config fields, and import or export mappings as part of a blueprint export or standalone CSV.
 

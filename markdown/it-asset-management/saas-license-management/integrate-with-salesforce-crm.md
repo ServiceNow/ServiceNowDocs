@@ -392,15 +392,15 @@ If you’re using Software Asset Workspace, use SaaS Playbook for integrating yo
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d198797e1255">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d201821e1255">
 
 Interface
 
-</th><th align="left" id="d198797e1258">
+</th><th align="left" id="d201821e1258">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d198797e1264">
+</th></tr></thead><tbody><tr><td id="d201821e1264">
 
 **Core UI**
 
@@ -411,7 +411,7 @@ Action
 3.  Select **Salesforce CRM Integration Profile**.
 
 
-</td></tr><tr><td id="d198797e1307">
+</td></tr><tr><td id="d201821e1307">
 
 **Software Asset Workspace**
 
@@ -641,15 +641,15 @@ If you’re using Software Asset Workspace, the option to create the Salesforce 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d198797e2211">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d201821e2211">
 
 Interface
 
-</th><th align="left" id="d198797e2214">
+</th><th align="left" id="d201821e2214">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d198797e2220">
+</th></tr></thead><tbody><tr><td id="d201821e2220">
 
 **Core UI**
 
@@ -660,7 +660,7 @@ Action
 3.  Select **Salesforce CRM Integration Profile**.
 
 
-</td></tr><tr><td id="d198797e2263">
+</td></tr><tr><td id="d201821e2263">
 
 **Software Asset Workspace**
 

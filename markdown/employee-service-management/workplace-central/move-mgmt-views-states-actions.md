@@ -112,5 +112,9 @@ As a move manager, create, track, and work on move projects to fulfill multiple 
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

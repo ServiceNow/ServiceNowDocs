@@ -7,7 +7,7 @@ release: australia
 product: Portfolio Planning
 classification: portfolio-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
@@ -37,15 +37,15 @@ However, any existing milestones of the project are visible on the roadmap if yo
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d189343e126">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d193429e126">
 
 Roadmap type
 
-</th><th align="left" id="d189343e129">
+</th><th align="left" id="d193429e129">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d189343e135">
+</th></tr></thead><tbody><tr><td id="d193429e135">
 
 **Portfolio plan roadmap**
 
@@ -55,7 +55,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d189343e156">
+</td></tr><tr><td id="d193429e156">
 
 **Free-form roadmap**
 
@@ -79,6 +79,8 @@ From the Free-form Roadmaps tab, select a roadmap.
 5.  On the form, fill in the fields.
 
     For field information, see [Planning item milestone form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/portfolio-planning/planning-item-milestone-form-portfolio-planning.md).
+
+    **Note:** The due date must fall within the approved start and end dates of the planning item. Otherwise, the milestone moves to an error state.
 
 6.  Select **Save**.
 

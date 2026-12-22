@@ -158,7 +158,7 @@ Unique identifier for the server, sourced from the Azure VM ID.
 |Valid \[valid\]|Indicates the serial number is valid. Default value is true.|
 |Configuration Item \[cmdb\_ci\]|References the Windows Server \[cmdb\_ci\_win\_server\] or Linux Server \[cmdb\_ci\_linux\_server\] table.|
 
-## CI relationships
+## CI relationships and references
 
 The Azure – Create Server CI pattern extension creates the following relationships and references to support Server CI discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -167,8 +167,8 @@ The Azure – Create Server CI pattern extension creates the following relations
 |Windows Server \[cmdb\_ci\_win\_server\]|Virtualized by::Virtualizes|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 |Linux Server \[cmdb\_ci\_linux\_server\]|Virtualized by::Virtualizes|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|Windows Server \[cmdb\_ci\_win\_server\]|
 |Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|Linux Server \[cmdb\_ci\_linux\_server\]|
 

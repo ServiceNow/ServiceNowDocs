@@ -34,7 +34,7 @@ Role required: sn\_si.admin
     -   Security Incident - Real time
     -   Security Incident - Business Impact
     -   [Vulnerability Significance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/t_AddVulnSignTreemaps.md)
-    **Note:** The Business Impact treemap appears on the Security Incident Response homepage by default. The Service Impact and Real time treemaps require that the Security Incident Analytics plugin are activated.
+    **Note:** The Business Impact treemap appears on the Security Incident Response homepage by default. The Service Impact and Real time treemaps require that the Security Incident Analytics plugin is activated.
 
 5.  In the third selection box, select the level of granularity of information you want retrieved for the selected treemap.
 

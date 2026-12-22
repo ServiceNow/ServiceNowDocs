@@ -74,7 +74,7 @@ Refresh List
 
 </td><td>
 
-Refresh the lists and view the complete lists that was updated.
+Refresh the lists and view the complete lists that were updated.
 
 </td></tr><tr><td>
 

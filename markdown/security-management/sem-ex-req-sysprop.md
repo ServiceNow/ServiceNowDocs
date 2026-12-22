@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/sem-ex-req-sysprop.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Configure Exception Management for Security Exposure Management, Implement, Unified Security Exposure Management, Security Operations]
+breadcrumb: [Configure Exception Management for Unified Security Exposure Management, Implement, Unified Security Exposure Management, Security Operations]
 ---
 
 # Specify the duration of an exception requested for a remediation task
@@ -39,5 +39,5 @@ The `sn_vulc.exception_max_request_days` property is used to specify the maximum
     The record is updated and saved.
 
 
-**Parent Topic:**[Configure Exception Management for Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md)
+**Parent Topic:**[Configure Exception Management for Unified Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md)
 

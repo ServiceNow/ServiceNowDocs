@@ -49,7 +49,7 @@ The following roles control access to customer dispute, regulatory, and dispute 
 
 |Role|Description|
 |----|-----------|
-|sn\_telco\_adr\_mgmt.manager|Create, read, and update customer dispute records.|
+|sn\_telco\_adr\_mgmt.manager|Create, read, and update customer dispute records. This role also controls the visibility of the **Create Customer Dispute** action on customer service cases and service problem cases.|
 |sn\_telco\_adr\_mgmt.viewer|Read access to customer dispute data tables.|
 |sn\_telco\_adr\_mgmt.admin|Create, read, update, and delete access to dispute analysis category, reason, analysis, and regulatory data tables. Users without this role have read-only access or create/read/update access limited to the dispute analysis table only.|
 

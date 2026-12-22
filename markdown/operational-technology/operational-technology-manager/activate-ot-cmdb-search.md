@@ -8,7 +8,7 @@ product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: task
 last_updated: "2026-07-29"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Configuring the OT Manager Foundation, Configure, Operational Technology Manager, Operational Technology]
 ---
 
@@ -46,13 +46,13 @@ The following table lists the features and skills that you can access from the A
 
 6.  On the Analytics Query Generator tile, select **Turn on**.
 
-    **Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+    **Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 7.  In the Turn on skill confirmation window, select **Turn on** to enable the skill.
 
 8.  Complete the following steps to display the Search CMDB agentic workflow and your conversation with the agent in the ServiceNow Otto panel.
 
-    **Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+    **Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
     1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Agentic Solutions**.
 

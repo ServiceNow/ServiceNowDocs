@@ -1,6 +1,6 @@
 ---
 title: AI connections
-description: AI connection is a core feature of the Control Tower. It provides a unified view of all AI assets across hyperscalers, AI apps, and agentic AI frameworks via Service Graph Connectors.
+description: AI connection is a core feature of the Super Intelligence Control Tower. It provides a unified view of all AI assets across hyperscalers, AI apps, and agentic AI frameworks via Service Graph Connectors.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/enterprise-ai-discovery.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Gen AI, Generative AI]
-breadcrumb: [Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI connections
 
-AI connection is a core feature of the Control Tower. It provides a unified view of all AI assets across hyperscalers, AI apps, and agentic AI frameworks via Service Graph Connectors.
+AI connection is a core feature of the Super Intelligence Control Tower. It provides a unified view of all AI assets across hyperscalers, AI apps, and agentic AI frameworks via Service Graph Connectors.
 
 ## Key Benefits
 

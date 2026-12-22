@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-07-01"
 reading_time_minutes: 2
 breadcrumb: [Industrial Data Models, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Industrial Materials

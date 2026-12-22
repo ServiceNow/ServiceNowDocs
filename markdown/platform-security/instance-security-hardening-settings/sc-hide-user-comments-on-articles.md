@@ -18,7 +18,7 @@ Use the **glide.knowman.show\_user\_feedback** property to control whether feedb
 
 When the **glide.knowman.show\_user\_feedback** system property isn't set to `never`, feedback comments will be visible on knowledge articles to users with the roles defined in the **glide.knowman.show\_user\_feedback.roles** property. Due to the potentially sensitive information in a feedback comment, an instance admin may not want the feedback to be visible.
 
-Set the property **glide.knowman.show\_user\_feedback.roles** to `never`.
+Set the property **glide.knowman.show\_user\_feedback** to `never`.
 
 ## More information
 

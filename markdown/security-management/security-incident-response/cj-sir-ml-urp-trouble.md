@@ -18,7 +18,7 @@ This section covers a few common problem scenarios.
 
 -   Problem: I cannot modify the Predictive Intelligence configuration.
 
-    Solution: Check if you have permissions to do so. You must login as a user with the ml\_admin role to modify thresholds. Some scenarios may require even higher privileges, like, for example, you need to modify the training data limit. For such scenarios, you must contact Customer Support for assistance.
+    Solution: Check if you have permissions to do so. You must log in as a user with the ml\_admin role to modify thresholds. Some scenarios may require even higher privileges, like, for example, you need to modify the training data limit. For such scenarios, you must contact Customer Support for assistance.
 
 -   Problem: The model training failed.
 

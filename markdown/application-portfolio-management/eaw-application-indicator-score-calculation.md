@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-05-20"
 reading_time_minutes: 6
-breadcrumb: [Rationalization of business applications, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Application indicator score calculation in Enterprise Architecture Workspace
@@ -153,8 +153,6 @@ The capability heat map translates numeric scores into color-coded gap ratings. 
 |–1 or empty|Gray|Not assessed|
 
 **Note:** The **No gap threshold** and **Mid gap threshold** values are configurable per widget in the Capability map widget instance \[apm\_capability\_map\_instance\] table.
-
-**Parent Topic:**[Rationalization of business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-rationalize-business-applications.md)
 
 **Related topics**  
 

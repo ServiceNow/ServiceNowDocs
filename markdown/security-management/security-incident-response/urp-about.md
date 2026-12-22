@@ -1,6 +1,6 @@
 ---
 title: Create security incidents from User Reported Phishing emails
-description: Use this feature to create security incidents from user reported phishing emails.The User Reported Phishing feature available is an enhanced version of the existing user reported phishing functionality. See Create rules to validate user-reported phishing attacks.As a user with the sn\_si.admin role, you can define email matching rules to filter user reported phishing emails based on specific criteria. For example, you can define a rule where all emails sent either directly or through the Report Phish button to security@acme.com are categorized as user reported phishing emails.Define the header information that must be captured from user reported phishing emails.User reported phishing emails are converted to security incidents based on the email matching rules that have been defined.The Transform Phishing Email to Security Incident flow converts or transforms phishing email records to security incidents.Phishing email records stored in the sn\_si\_phishing\_email table are converted to security incidents records.You can view security incidents associated with the phishing email records in the Security Analyst Workspace.This section covers some of the frequently asked questions about the enhanced User Reported Phishing feature.
+description: Use this feature to create security incidents from user reported phishing emails.The User Reported Phishing feature available is an enhanced version of the existing user reported phishing functionality. See Create rules to validate user-reported phishing attacks.As a user with the sn\_si.admin role, you can define email matching rules to filter user reported phishing emails based on specific criteria. For example, you can define a rule where all emails sent either directly or through the Report Phish button to security@acme.com are categorized as user reported phishing emails.Define the header information that must be captured from user reported phishing emails.User reported phishing emails are converted to security incidents based on the email matching rules that have been defined.The Transform Phishing Email to Security Incident flow converts or transforms phishing email records to security incidents.Phishing email records stored in the sn\_si\_phishing\_email table are converted to security incident records.You can view security incidents associated with the phishing email records in the Security Analyst Workspace.This section covers some of the frequently asked questions about the enhanced User Reported Phishing feature.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/urp-about.html
 release: australia
@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 24
+keywords: [user reported phishing rules, email ingestion rules, phishing email ingestion, define phishing mailbox rules, transform phishing email to security incident, phishing email flow, phishing email to incident, URP flow]
 breadcrumb: [Security incident automatic creation, Security incident creation, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -167,7 +168,7 @@ Use these options to configure the following user reported phishing settings.
     -   Enter a string that identifies the beginning of the email header.
     -   Enter a string that identifies the end of the email header.
 
-        **Note:** Apply these settings only to headers captured as part of the email body of the phishing email. For instance, if the **PhishAlarm** plugin \(previously known as Wombat\) has configured with the Microsoft Outlook client, when the user selects the **Report Phish** button, the email headers are captured as per the configuration defined here. The header information is not captured if the phishing email is forwarded as an attachment.
+        **Note:** Apply these settings only to headers captured as part of the email body of the phishing email. For instance, if the **PhishAlarm** plugin \(previously known as Wombat\) has been configured with the Microsoft Outlook client, when the user selects the **Report Phish** button, the email headers are captured as per the configuration defined here. The header information is not captured if the phishing email is forwarded as an attachment.
 
 3.  Specify filters to eliminate headers that are not required for investigating the security incident.
 
@@ -191,12 +192,12 @@ When a new phishing email is reported, the following actions take place:
 -   An email record is created in the `sys_email` table.
 -   The **Create Phishing Email** inbound action runs on the email record and uses the Email Matching Rules \(see [Set up ingestion rules for User Reported Phishing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/urp-about.md)\) to determine if it is a phishing email.
 
-    **Note:** The email is first verified with all the email matching rules where the **Rule Type** is set to **Deny**. If the email matches to the condition for any of the deny rule, an audit record is created in the `sn_si_phishing_email_deny_audit` table. A security incident isn’t created for such email.
+    **Note:** The email is first verified with all the email matching rules where the **Rule Type** is set to **Deny**. If the email matches the condition of any of the deny rules, an audit record is created in the `sn_si_phishing_email_deny_audit` table. A security incident isn’t created for such email.
 
 -   When the email is identified as a phishing email, and it matches to an email matching rule where the **Rule Type** is set to **Allow**, a phishing email record is created in the `sn_si_phishing_email` table.
 -   Finally, the [Transform user-reported phishing emails to security incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/urp-about.md) flow is applied to convert the phishing email record to a security incident.
 
-To view the email details, navigate to **Security Incident** &gt; **Phishing Emails** &gt; **Show All Phishing Emails**. A list of phishing email records are displayed. Select the date link in the Created column to view the email record.
+To view the email details, navigate to **Security Incident** &gt; **Phishing Emails** &gt; **Show All Phishing Emails**. A list of phishing email records is displayed. Select the date link in the Created column to view the email record.
 
 \[Omitted image "urp-torule-email-record.png"\] Alt text: Phishing email with To Rule
 
@@ -291,7 +292,7 @@ Security Incident
 
 </td><td>
 
-This field is blank when the user-reported-phishing email is first reported. When the [Transform user-reported phishing emails to security incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/urp-about.md) flow has been executed, this email is converted to a security incident record and the number of this record is displayed here.**Note:** Security incident is only created for the emails, which matches to an email matching rule where the **Rule Type** is set to **Allow**.
+This field is blank when the user-reported-phishing email is first reported. When the [Transform user-reported phishing emails to security incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/urp-about.md) flow has been executed, this email is converted to a security incident record and the number of this record is displayed here.**Note:** Security incident is only created for the emails that match an email matching rule where the **Rule Type** is set to **Allow**.
 
 </td></tr><tr><td>
 
@@ -429,35 +430,35 @@ When the flow has been executed, the phishing email record is converted to a sec
 
 ## Security incident records created from phishing email records
 
-Phishing email records stored in the `sn_si_phishing_email` table are converted to security incidents records.
+Phishing email records stored in the `sn_si_phishing_email` table are converted to security incident records.
 
-To view the security incident associated with the phishing email record, click **Security incident** &gt; **Phishing Email** &gt; **Show All Phishing emails**.
+To view the security incident associated with the phishing email record, select **Security incident** &gt; **Phishing Email** &gt; **Show All Phishing emails**.
 
 \[Omitted image "urp-phish-email-table.png"\] Alt text: Phishing email table
 
-Click the link in the Security Incident column associated with the phishing email record. The security incident details are displayed.
+Select the link in the Security Incident column associated with the phishing email record. The security incident details are displayed.
 
 \[Omitted image "urp-phish-email-sec-rec.png"\] Alt text: Security incident associated with the phishing email record
 
 ### Related lists
 
-Scroll down to the Related Links section of the security incident and click **Show All related list**. View details like child security incidents, affected users, associated phishing emails.
+Scroll down to the Related Links section of the security incident and select **Show All related list**. View details like child security incidents, affected users, associated phishing emails.
 
 **Child security incidents**
 
-Click the **Child Security Incidents** tab. You can see a list of child security incidents associated with the parent security incident based on the aggregation logic that has been applied. For every child record added, an automated system activity is added \(in the Worknote section\) to the parent record. This notifies the security analyst about the aggregated child record.
+Select the **Child Security Incidents** tab. You can see a list of child security incidents associated with the parent security incident based on the aggregation logic that has been applied. For every child record added, an automated system activity is added \(in the Worknote section\) to the parent record. This notifies the security analyst about the aggregated child record.
 
 **Note:** You can see the child security incidents here only if the **Create child incidents for aggregated emails submissions** flag is set to **Yes** in the User Reported Phishing Properties page. See [Define User Reported Phishing properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/urp-about.md) for the details.
 
 **Associated phishing emails**
 
-Click the **Associated Phish Emails** tab. You see a list of phishing email records \(duplicate records\) associated with the parent phishing email record.
+Select the **Associated Phish Emails** tab. You see a list of phishing email records \(duplicate records\) associated with the parent phishing email record.
 
-\[Omitted image "urp-sec-rec-ass-phish-emails.png"\] Alt text: Associcated phishing email records
+\[Omitted image "urp-sec-rec-ass-phish-emails.png"\] Alt text: Associated phishing email records
 
 **Associated phishing email headers**
 
-Click the **Associated Phish Emails** tab. You see the phishing email header details that have been captured as part of the security incident. You can view the rolled-up headers of all child records and phishing email records aggregated to the parent security incident.
+Select the **Associated Phish Emails** tab. You see the phishing email header details that have been captured as part of the security incident. You can view the rolled-up headers of all child records and phishing email records aggregated to the parent security incident.
 
 \[Omitted image "urp-sec-rec-assphish-email-head.png"\] Alt text: Associated phishing email headers
 
@@ -479,7 +480,7 @@ You can view security incidents associated with the phishing email records in th
 
 The Security Incident Response UI \[sn\_app\_secops\_ui\] is no longer deployed, enhanced, or supported. For details, see the [Deprecation Process \[KB0867184\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support knowledge base. Use the [Security Incident Response Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/sir-workspace-landing-page.md) instead.
 
-Navigate to **Security Incident** &gt; **New UI**. The workspace opens in a separate browser tab. Select on the security incident associated with the phishing email record to view the security incident.
+Navigate to **Security Incident** &gt; **New UI**. The workspace opens in a separate browser tab. Select the security incident associated with the phishing email record to view the security incident.
 
 Select the binoculars icon. The original phishing email is displayed.
 
@@ -509,7 +510,7 @@ This section covers some of the frequently asked questions about the enhanced Us
 
 2.  While ingesting phishing emails and converting them into security incidents, what precautionary measures are used to handle malicious links and attachments in the phishing emails?
 
-    The ServiceNow anti-virus scanner scans such malicious attachments and links. However, to ensure that security analysts can investigate the incidents accurately, the Security Incident Response application captures all the artefacts that are part of a phishing email. But the User Reported Phishing functionality mutes the malicious links in the phishing email so that security analysts don't accidentally click these links. Regarding malicious attachments, security analysts must be cautious about downloading them.
+    The ServiceNow anti-virus scanner scans such malicious attachments and links. However, to ensure that security analysts can investigate the incidents accurately, the Security Incident Response application captures all the artifacts that are part of a phishing email. But the User Reported Phishing functionality mutes the malicious links in the phishing email so that security analysts don't accidentally select these links. Regarding malicious attachments, security analysts must be cautious about downloading them.
 
 3.  Do we capture all malicious files that are part of the phishing emails for security incident enrichment?
 

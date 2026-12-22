@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Procurement Case Management, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create a procurement case
@@ -30,11 +31,11 @@ Role required: sn\_shop.procurement\_specialist
 
 3.  Select **New**.
 
-4.  On the **Create a new case** dialog box, select the case type from the **What would you like to create?** list.
+4.  On the **Create new case** dialog box, select the case type from the **What would you like to create?** list.
 
     A procurement specialist can also create a case or task by navigating to **Related cases and tasks** in the contextual panel of a procurement object details page, and selecting the + icon.
 
-5.  Select **Create Case**.
+5.  Select **Submit**.
 
 6.  On the form, fill in the fields.
 
@@ -187,7 +188,7 @@ Negotiation associated with the case.
 
 </td></tr><tr><td>
 
-Related NE
+Related SE
 
 </td><td>
 

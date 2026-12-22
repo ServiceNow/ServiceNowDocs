@@ -8,7 +8,7 @@ topic_type: reference
 last_updated: "2026-06-16"
 reading_time_minutes: 2
 keywords: [HL7 FHIR Spoke, FHIR, FHIR R4, Integration Hub, release notes]
-breadcrumb: [Healthcare and Life Sciences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Healthcare and Life Sciences release notes, Product release notes]
 ---
 
 # HL7 FHIR Spoke release notes

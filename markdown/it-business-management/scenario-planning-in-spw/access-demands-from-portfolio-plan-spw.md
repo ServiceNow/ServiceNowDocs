@@ -32,15 +32,15 @@ An execution record is created in the Demands module for each planning item dema
 
 3.  Open an execution demand from the Prioritization, Kanban, or Roadmap view.
 
-<table id="choicetable_access_demands_ppw"><thead><tr><th align="left" id="d255183e118">
+<table id="choicetable_access_demands_ppw"><thead><tr><th align="left" id="d260753e118">
 
 View
 
-</th><th align="left" id="d255183e121">
+</th><th align="left" id="d260753e121">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d255183e127">
+</th></tr></thead><tbody><tr><td id="d260753e127">
 
 **Prioritization**
 
@@ -51,7 +51,7 @@ Action
 
 \[Omitted image "ppw-open-demand.png"\] Alt text: Row context menu with the Open demand option.
 
-</td></tr><tr><td id="d255183e155">
+</td></tr><tr><td id="d260753e155">
 
 **Kanban**
 
@@ -62,7 +62,7 @@ Action
 
 \[Omitted image "demand-kanban-ppw.png"\] Alt text: Actions menu with the Open demand option.
 
-</td></tr><tr><td id="d255183e183">
+</td></tr><tr><td id="d260753e183">
 
 **Roadmap view**
 

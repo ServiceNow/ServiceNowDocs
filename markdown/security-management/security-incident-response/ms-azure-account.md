@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Microsoft Exchange Online, configuration, security incident response]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -54,7 +55,7 @@ In the following images, `ServiceNow Inc.` is displayed for the account name in 
 
     8.  Modify **resourceAppId**, **resourceAccess id**, and **resourceAccess type** values with the following code snippet:
 
-        \[Omitted image "code-snippet.png"\] Alt text: Code snippit.
+        \[Omitted image "code-snippet.png"\] Alt text: Code snippet.
 
     9.  Select **Save**.
 

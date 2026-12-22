@@ -1,20 +1,20 @@
 ---
-title: Create a document record
-description: Create document records and include default versions for the documents.
+title: Create document records
+description: Add document records and assign default versions in the Documents application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/document-management-services/create-new-doc.html
 release: australia
 product: Document Management Services
 classification: document-management-services
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-18"
 reading_time_minutes: 1
 breadcrumb: [Document repository, Use, Document Management, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Create a document record
+# Create document records
 
-Create document records and include default versions for the documents.
+Add document records and assign default versions in the Documents application.
 
 ## Before you begin
 
@@ -26,7 +26,7 @@ Role required: none
 
 2.  Select **New**.
 
-3.  On the form, fill in the fields.
+3.  On the Document form, fill in the fields.
 
 <table id="table_hs5_bb2_rrb"><thead><tr><th>
 
@@ -58,7 +58,7 @@ Reviewers
 
 </td><td>
 
-Name of the reviewers if any.
+Name of the reviewers.
 
 </td></tr><tr><td>
 
@@ -66,7 +66,7 @@ Template
 
 </td><td>
 
-Option to determine whether the document is a template.
+Whether the document is a template.
 
 </td></tr><tr><td>
 
@@ -82,7 +82,7 @@ Type
 
 </td><td>
 
-The type of document based on the content: guideline, policy, procedure, or contract.
+Type of document based on the content: **guideline**, **policy**, **procedure**, or **contract**.
 
 </td></tr><tr><td>
 
@@ -90,7 +90,7 @@ Classification
 
 </td><td>
 
-Classification of the document: public, restricted, or confidential.
+Classification of the document: **public**, **restricted**, or **confidential**.
 
 </td></tr><tr><td>
 
@@ -106,7 +106,7 @@ State
 
 </td><td>
 
-The state the document is in: Draft, Submit, Review, or Complete.
+State of the document: **Draft**, **Submit**, **Review**, or **Complete**.
 
 </td></tr><tr><td>
 
@@ -114,7 +114,7 @@ Description
 
 </td><td>
 
-A brief description about the document.
+Brief description of the document.
 
 </td></tr><tr><td>
 
@@ -122,9 +122,19 @@ Default Version
 
 </td><td>
 
-The document version that is used for document download.
+Document version used for download.
 
- By default, the latest version is the default version.
+ By default, the latest version is used.
+
+</td></tr><tr><td>
+
+Expiry Date
+
+</td><td>
+
+Set the date to at least one day after the document is created.
+
+ Warnings are sent 30, 7, and 1 days before expiry.
 
 </td></tr></tbody>
 </table>4.  Select the access setting.

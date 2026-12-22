@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/opportunity-management.html
 release: australia
 topic_type: concept
-last_updated: "2026-08-07"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Sales automation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Opportunity Management
@@ -48,7 +50,7 @@ Add basic information for the opportunity.
 
 </td></tr><tr><td>
 
-[Catalog tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/opp-mgmt-use-needs-analysis.md)
+[Catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/opp-mgmt-use-needs-analysis.md)
 
 </td><td>
 
@@ -84,7 +86,7 @@ Create quotes directly from opportunities.
 
 </td><td>
 
-Create opportunity associated contacts.
+Create contacts associated with the opportunity.
 
 </td></tr><tr><td>
 
@@ -150,8 +152,8 @@ Related Channel Partners
 
 Add authorized service organizations or partner entities \(for example, referral or influencer partners\) linked to a customer opportunity. Related channel partners can be:
 
--   Authorized organization: Full permissions to access, view, edit, or modify opportunity details
--   Listed organization: Only for tracking purposes. No permissions to view, access, edit, or delete opportunity details
+-   Authorized organization: full permissions to access, view, edit, or modify opportunity details.
+-   Listed organization: tracking only, with no permissions to access, view, edit, or delete opportunity details.
 
 </td></tr></tbody>
 </table>## Integrating pricing in Opportunity Management
@@ -162,9 +164,9 @@ Based on the prices of product offerings \(POs\) that are added to the opportuni
 
 Pricing in Opportunity Management provides the following benefits:
 
--   Revenue forecasting: The pricing engine helps agents evaluate an opportunity's total worth by computing the combined prices of each offering included, which in turn helps teams to strategize resource or budget allocation for deals.
+-   Revenue forecasting: The pricing engine helps agents evaluate an opportunity's total worth by computing the combined prices of each offering included. This helps teams to strategize resource or budget allocation for deals.
 -   Deal prioritization: By analyzing the potential revenue of each opportunity, your sales team can focus on the deals based on their financial impact. For example, teams can focus on deals with higher potential revenue and higher margins.
--   Negotiation enhancement: The pricing engine gives your sales team real-time pricing insights, which enhances the negotiation process by enabling your sales team to tailor offers that meet customer needs while maintaining profitability.
+-   Negotiation enhancement: Real-time pricing insights enhances the negotiation process by enabling your sales team to tailor offers that meet customer needs while maintaining profitability.
 
 To learn more about pricing, see [Pricing Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/pricing-management.md).
 
@@ -172,17 +174,17 @@ To learn more about pricing, see [Pricing Management](https://raw.githubusercont
 
 -   **Opportunity summary**
 
-    Generate an AI summary for an opportunity record that enables you to get synthesized information from emails, touchpoints, deal stage, line items, and more without opening every related activity, contact, or deal record. For more information, see [Summarize an opportunity using ServiceNow Otto for Sales Automation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/now-assist-som-summarize-opportunity.md).
+    Generate an AI summary for an opportunity record that pulls together emails, touchpoints, deal stage, line items, so you don't have to open each related record. For more information, see [Summarize an opportunity using ServiceNow Otto for Sales Automation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/now-assist-som-summarize-opportunity.md).
 
 -   **Opportunity scores and insights**
 
     Review AI-generated win probability scores and contextual insights for an opportunity to assess deal health and its probability to close. Use this to prioritize pipeline opportunities and identify risks. For more information, see [View opportunity scores and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/view-opty-scores-insights.md).
 
-    Because opportunity scoring \(Probability to Close\) uses Predictive Intelligence and machine learning, you must train the ML model on the existing data. For more information, see [Set up ML-based opportunity scoring and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/set-up-opty-score-insights.md).
+    Because opportunity scoring \(Probability to Close\) uses Predictive Intelligence and machine learning \(ML\), you must train the ML model on the existing data. For more information, see [Set up ML-based opportunity scoring and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/set-up-opty-score-insights.md).
 
 -   **CRM conversational query**
 
-    Ask questions and issue commands to work on an opportunity in plain language using an MCP client such as Claude Desktop. For more information, see [CRM conversational query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/crm-conversational-query.md) and [Manage opportunity records using an AI interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/manage-opportunity-records.md).
+    Ask questions and issue commands to work on an opportunity in plain language using an Model Context Protocol \(MCP\) client such as Claude Desktop. For more information, see [CRM conversational query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/crm-conversational-query.md) and [Manage opportunity records using an AI interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/manage-opportunity-records.md).
 
 
 ## What to explore next

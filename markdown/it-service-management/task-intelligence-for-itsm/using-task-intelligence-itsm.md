@@ -12,6 +12,7 @@ reading_time_minutes: 3
 keywords: [Task Intelligence, ITSM, prediction models, machine learning, incident categorization, similar incidents, major incident recommendation, similar change requests, similar problems, field predictions, actionable recommendations, model training, model deployment, model assessment, prediction accuracy, analytics dashboard]
 audience: administrator
 breadcrumb: [Task Intelligence for ITSM, IT Service Management]
+category: IT Service Management
 ---
 
 # Managing Task Intelligence for ITSM models

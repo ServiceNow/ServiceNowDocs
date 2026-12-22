@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-28"
 reading_time_minutes: 2
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add ad-hoc approvers to an approval request

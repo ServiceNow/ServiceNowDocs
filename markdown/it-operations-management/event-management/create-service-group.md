@@ -48,5 +48,5 @@ Service groups are a way to organize and group services based on the application
 
 [Assign a role to a service group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/t_EMAssignRoleSvcGroup.md)
 
-[Group application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/organizing_services-into-groups.md)
+[Group service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/organizing_services-into-groups.md)
 

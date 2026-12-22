@@ -1,26 +1,27 @@
 ---
 title: Install Operational Technology Manager
-description: If you have the admin role, you can install the Operational Technology Manager application. The application includes demo data and installs that are related ServiceNow Store applications and plugins, if they are not already installed.
+description: Install the Operational Technology Manager application. It also installs related ServiceNow Store applications and plugins that aren't already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/operational-technology-manager/install-operational-technology-manager.html
 release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
+keywords: [install OTM]
 breadcrumb: [Configure, Operational Technology Manager, Operational Technology]
 ---
 
 # Install Operational Technology Manager
 
-If you have the admin role, you can install the Operational Technology Manager application. The application includes demo data and installs that are related ServiceNow® Store applications and plugins, if they are not already installed.
+Install the Operational Technology Manager application. It also installs related ServiceNow® Store applications and plugins that aren't already installed.
 
 ## Before you begin
 
--   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
+The application and all of its associated ServiceNow Store applications must have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
 
-**Note:** To learn more about the subscriptions required for the Operational Technology Manager, see [Subscriptions for Operational Technology Management \(OTM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/otm-license-module.md)
+**Note:** Your entitlements must include access to the Operational Technology Manager. For more information, see [Subscriptions for Operational Technology Management \(OTM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/otm-license-module.md).
 
 Role required: admin
 
@@ -34,7 +35,9 @@ The following items are installed with Operational Technology Manager:
 -   Tables
 -   Script includes
 
-For more information on viewing components that are installed with Operational Technology Manager, see [Components installed with Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/components-installed-with-operational-technology-manager.md).
+For more information about viewing components that are installed with Operational Technology Manager, see [Components installed with Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/components-installed-with-operational-technology-manager.md).
+
+**Warning:** Avoid uninstalling updates or applications where possible. Uninstalling an application removes only that application, not its dependencies. If you must uninstall, contact Now Support for guidance first.
 
 ## Procedure
 
@@ -48,13 +51,9 @@ For more information on viewing components that are installed with Operational T
 
 3.  In the Application installation dialog box, review the application dependencies.
 
-    Dependent plugins and applications appear if they will be installed, are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Operational Technology Manager.
+    Dependent plugins and applications appear if they're installed with the application, are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Operational Technology Manager.
 
-4.  If demo data is available and you want to install it, select the **Load demo data** check box.
-
-    Demo data are the sample records that describe application features for common use cases. Load the demo data when you first install the application on a development or test instance.
-
-5.  Select **Install**.
+4.  Select **Install**.
 
 
 **Parent Topic:**[Configuring the Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/configuring-operational-technology-manager.md)

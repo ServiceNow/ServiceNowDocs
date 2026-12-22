@@ -10,6 +10,7 @@ reading_time_minutes: 5
 keywords: [Autonomous Engineer, Build Agent, planning phase, execution phase, work items, agent packs, background agents, implementation plan, ATF tests, ServiceNow Studio]
 audience: programmer
 breadcrumb: [Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Exploring Autonomous Engineer
@@ -72,12 +73,18 @@ For more information about configuring and using Autonomous Engineer, see:
 -   [Using Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-using-autonomous-engineer.md)
 -   [Autonomous Engineer reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/autonomous-engineer-reference-landing.md)
 
+-   **[Autonomous Engineer and Build Agent modes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-mode-comparison.md)**  
+Compare how you work, plan, build, test, and receive output in Autonomous Engineer and Build Agent.
 -   **[Autonomous Engineer and Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-build-agent-relationship.md)**  
 Autonomous Engineer and Build Agent are separate products that work together. Autonomous Engineer uses Build Agent as its execution layer.
 -   **[Agent packs for Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)**  
 Agent packs bundle the domain knowledge, tools, and skills that Autonomous Engineer uses to plan and implement custom applications.
--   **[Autonomous Engineer chat panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-chat-panel.md)**  
-The Autonomous Engineer chat panel within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
+-   **[Rules and skills apply best practices consistently in Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-rules-skills.md)**  
+Use rules and skills to make Autonomous Engineer follow your standards and repeat your processes the same way every time. Rules set the standard. Skills set the process.
+-   **[Accessibility skill in Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-accessibility-skill.md)**  
+Autonomous Engineer supports an accessibility skill that directs it to apply accessibility practices when it creates or changes user interface code. The accessibility skill is enabled by default.
+-   **[Autonomous Engineer conversations panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-chat-panel.md)**  
+The Autonomous Engineer conversations channel, also called the chat panel, within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
 -   **[Using the dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-plan-dashboard.md)**  
 The Autonomous Engineer dashboard displays the status of every work item in your plan and provides navigation to individual work items, milestones, and pre-flight verification items.
 -   **[Resilience in Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-resiliency.md)**  
@@ -89,7 +96,7 @@ Autonomous Engineer tools support application development tasks such as semantic
 -   **[MCP connections and Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-mcp-connections.md)**  
 MCP connections enable Autonomous Engineer to access external tools and resources through standardized communication, extending the planning and implementation workflow with data and context from third-party systems.
 -   **[Playbooks in Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-playbooks.md)**  
-Use Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+Use Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 -   **[Autonomous Engineer governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-governance.md)**  
 Governance controls for Autonomous Engineer are managed through Build Agent.
 -   **[Autonomous Engineer limitations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-limitations.md)**  

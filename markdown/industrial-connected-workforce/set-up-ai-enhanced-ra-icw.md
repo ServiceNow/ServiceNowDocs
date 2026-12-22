@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, AI Enhanced Recommended Actions for ICW, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Set up AI Enhanced Recommended Actions for Industrial Connected Workforce

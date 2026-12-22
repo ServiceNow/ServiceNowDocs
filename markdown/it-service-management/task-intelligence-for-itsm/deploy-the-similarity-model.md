@@ -12,6 +12,7 @@ reading_time_minutes: 1
 keywords: [similarity model, deploy model, similar incidents, Task Intelligence for ITSM, incident prediction, model deployment, similar records, prediction behavior, model performance, recommendation]
 audience: administrator
 breadcrumb: [Set up, Create a similar records prediction model, Manage, Task Intelligence for ITSM, IT Service Management]
+category: Task Intelligence
 ---
 
 # Deploy the similarity model

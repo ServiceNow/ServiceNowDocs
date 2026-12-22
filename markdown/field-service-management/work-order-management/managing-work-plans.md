@@ -18,7 +18,7 @@ Planned Work Management enables you to create, maintain, and schedule flexible w
 
 You can create a work plan for a product model, or other criteria, such as location, asset, CI, or so on, and specifies the work to be performed. The planned work schedule specifies the timing, by specifying how often and when to perform the work.
 
-For example, You can configure a work plan to perform automobile service for a newly purchased car. The work schedule can specify to perform service every six months for two years from the date of purchase or after completing 10,00 miles, whichever comes first.
+For example, you can configure a work plan to perform automobile service for a newly purchased car. The work schedule can specify to perform service every six months for two years from the date of purchase or after completing 10,0010,000 miles, whichever comes first.
 
 ## Configuration overview
 
@@ -65,4 +65,15 @@ The steps for setting up work plans are:
 
     Avoid generating duplicate work orders for overlapping schedule occurrences by changing the start or end date, either advancing or delaying the maintenance work as needed.
 
+
+**Related topics**  
+
+
+[Install Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/Activate-planned-work-management.md)
+
+[Using extension point for planned work management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/extention-point-template-management.md)
+
+[Planned Work Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/planned-work-components.md)
+
+[Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/planned-work-management.md)
 

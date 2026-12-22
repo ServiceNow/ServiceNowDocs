@@ -1,6 +1,6 @@
 ---
 title: Workplace Space Mapping
-description: ServiceNow Workplace Space Mapping provides indoor maps for interactive locations and wayfinding with Indoor Mapping and Mappedin. Indoor Mapping is part of the Workplace Service Delivery suite while Mappedin a third-party map provider.
+description: ServiceNow Workplace Space Mapping provides indoor maps for interactive locations and wayfinding with Indoor Mapping. Indoor Mapping is part of the Workplace Service Delivery suite.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/wsm-mappedin-admin.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Workplace Service Delivery, Employee Service Management]
 
 # Workplace Space Mapping
 
-ServiceNow® Workplace Space Mapping provides indoor maps for interactive locations and wayfinding with Indoor Mapping and Mappedin. Indoor Mapping is part of the Workplace Service Delivery suite while Mappedin a third-party map provider.
+ServiceNow® Workplace Space Mapping provides indoor maps for interactive locations and wayfinding with Indoor Mapping. Indoor Mapping is part of the Workplace Service Delivery suite.
 
 ## Get started
 
@@ -22,7 +22,7 @@ ServiceNow® Workplace Space Mapping provides indoor maps for interactive locati
 
 </td><td>
 
-[Configure\[Omitted image "bus-sdlc.svg"\] Alt text: Configure and install Workplace Space Mapping with Indoor Mapping or Mappedin as your map provider.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/wsm-config_space_mapping.md)
+[Configure\[Omitted image "bus-sdlc.svg"\] Alt text: Configure and install Workplace Space Mapping with Indoor Mapping as your map provider.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/wsm-config_space_mapping.md)
 
 </td></tr><tr><td>
 

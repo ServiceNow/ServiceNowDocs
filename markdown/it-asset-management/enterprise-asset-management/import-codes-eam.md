@@ -28,11 +28,13 @@ Role required: sn\_eam.enterprise\_admin or inventory\_admin
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Enterprise Asset Workspace** &gt; **Admin center** &gt; **Failure and resolution**.
+1.  Navigate to **Workspaces** &gt; **Enterprise Asset Workspace**.
 
-2.  In the Failure and resolution list, select **Import**.
+2.  From the Enterprise Asset Workspace, open the Admin center view.
 
-3.  Create an asset service import.
+3.  From the navigation panel of the Admin center view, navigate to **Failure and resolution** &gt; **Import**.
+
+4.  Create an asset service import.
 
     1.  Select **New**.
 
@@ -62,7 +64,7 @@ Role required: sn\_eam.enterprise\_admin or inventory\_admin
 
         1.  In the **Name** field, provide a name for the asset service import.
         2.  Select **Attach file** and then select the code import template that you created in step b.
-4.  Select **Import**.
+5.  Select **Import**.
 
 
 ## Result
@@ -73,6 +75,6 @@ Role required: sn\_eam.enterprise\_admin or inventory\_admin
     -   Code ignored
     -   Code skipped
     -   Code errors
--   If the import is successful, the Status of the asset import changes from **Draft** to **Completed**.
+-   If the import completed with or without any errors, the status of the asset import changes from Draft to Completed.
 -   If there are no issues with the template, all the codes that you imported are shown in the Codes list.
 

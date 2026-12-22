@@ -1,6 +1,6 @@
 ---
 title: Connect Claude Desktop to the Service Mapping MCP Server
-description: Add the Service Mapping MCP Server as a custom connector in Claude Desktop so you can query application service data from your ServiceNow instance in natural language.
+description: Add the Service Mapping MCP Server as a custom connector in Claude Desktop so you can query service instance data from your ServiceNow instance in natural language.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/connect-claude-desktop-sm-mcp.html
 release: australia
@@ -15,7 +15,7 @@ breadcrumb: [Service Mapping MCP tools, AI in Service Mapping, Service Mapping, 
 
 # Connect Claude Desktop to the Service Mapping MCP Server
 
-Add the Service Mapping MCP Server as a custom connector in Claude Desktop so you can query application service data from your ServiceNow® instance in natural language.
+Add the Service Mapping MCP Server as a custom connector in Claude Desktop so you can query service instance data from your ServiceNow® instance in natural language.
 
 ## Before you begin
 
@@ -83,12 +83,20 @@ For detailed information, see [Service Mapping MCP tools](https://raw.githubuser
 
         For more information about the prompts, see [Service Mapping MCP tools reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/sm-mcp-tools.md).
 
-        Claude returns a list of application service names from your ServiceNow® instance.
+        Claude returns a list of service instance names from your ServiceNow® instance.
+
+9.  Confirm that the Service Mapping MCP tools appear.
+
+    1.  In the same chat, enter: `List the tools available from the ServiceNow Service Mapping connector.`
+
+        Claude lists the available tools. A user with the sn\_sm\_gen\_ai.sm\_mcp\_admin role sees all six: get\_all\_application\_service\_names, get\_all\_application\_services\_for\_a\_server, get\_application\_service\_topology, get\_server\_impact\_graph, get\_unmapped\_topology, and create\_top\_down\_application\_service.
+
+    If no tools appear, verify the **Auth scope** on the inbound integration. For the steps, see [Activate the CMDB MCP Server for Service Mapping tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/activate-sm-mcp-server.md).
 
 
 ## Result
 
-Claude Desktop is connected to the Service Mapping MCP Server. In any new chat, you can ask questions about your application services in natural language and Claude will query your ServiceNow® instance using the available tools.
+Claude Desktop is connected to the Service Mapping MCP Server. In any new chat, you can ask questions about your service instances in natural language and Claude will query your ServiceNow® instance using the available tools.
 
 ## What to do next
 

@@ -24,7 +24,7 @@ The steps for configuring Field Service with Service Locations are:
 
 1.  [Activate Field Service with Service Locations Support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/activate-service-location-plugin.md)
 
-    You can activate the Field Service with Service Locations Support \(com.snc.fsm\_service\_locations\) plugin if you have the admin role. The application includes demo data and installs related plugins if they are not already installed.
+    You can activate the Field Service with Service Locations Support \(com.snc.fsm\_service\_locations\) plugin if you have the admin role. The application includes demo data and installs related plugins if they aren't already installed.
 
 2.  [Mapping a service location to a parent location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/determining-parent-location.md)
 
@@ -38,7 +38,7 @@ The steps for configuring Field Service with Service Locations are:
 
     Customize ad-hoc fields for setting location appropriate location for work orders pr work order tasks when you add location using map interface.
 
-5.  [Add Service Locations functionality to a work order catalog item in the Customer Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configure-service-location-record-producer.md)
+5.  [Add Service Locations to work order catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configure-service-location-record-producer.md)
 
     Add Service Locations functionality to a work order or work order task catalog item to enable the ability to add a location on demand.
 
@@ -50,4 +50,11 @@ The steps for configuring Field Service with Service Locations are:
 
     Set the initial default location for a service location on a map.
 
+
+**Related topics**  
+
+
+[Field Service with Service Locations Support components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/service-locations-components.md)
+
+[Assign ad-hoc Service Locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/field-service-with-service-locations.md)
 

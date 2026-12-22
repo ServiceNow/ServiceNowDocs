@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Assign roles
@@ -42,13 +42,13 @@ Location manager contributor\[sn\_customerservice.svc\_location\_manager\_contri
 
 </td><td>
 
-A location manager contributor is employed at the business organization and manages a business location in the location hierarchy along with all its child business organizations.
+A location manager contributor is employed at the business organization and manages a business organization in the location hierarchy along with all its child business organizations.
 
  A location manager contributor performs the following tasks:
 
  -   Manage service organization.
 -   Manages staff at the business organizations.
--   Track products and services at the business locations.
+-   Track products and services at the business organizations.
 -   Report cases for any account, household, or consumer created at the parent or any child business organizations.
 
 </td><td>
@@ -62,7 +62,7 @@ A location manager contributor is employed at the business organization and mana
 
 Location relationship manager\[sn\_bus\_loc.location\_relationship\_manager\]
 
- **Note:** This role only applies to the external business locations.
+ **Note:** This role only applies to the external organizations.
 
 </td><td>
 
@@ -70,8 +70,8 @@ A location relationship manager is employed by the parent business and acts as a
 
  A location relationship manager performs the following tasks:
 
- -   Manage and monitor all activities related to products and services at an external business location.
--   Monitor the performance of external business locations.
+ -   Manage and monitor all activities related to products and services at an external organization.
+-   Monitor the performance of external organizations.
 -   Respond to queries on case status from external organization stakeholders.
 
 </td><td>
@@ -197,7 +197,7 @@ Location support agent\[sn\_bus\_loc.svc\_location\_support\_agent\]
 A location support agent is a organization member \(formerly service organization member\) who acts as a fulfiller and can perform the following tasks:-   View all CSM entities.
 -   Create and resolve cases.
 -   Access the CSM Configurable Workspace.
--   Use business location 360 to view details of internal and external organizations \(formerly internal and external business locations\) that they support, sold products, location members, install base items, and available services.
+-   Use business organization 360 \(formerly business location 360\) to view details of internal and external organizations \(formerly internal and external business locations\) that they support, sold products, location members, install base items, and available services.
 -   View customer contract records \(Business Organization as a customer\) and their associated entitlements, and edit entitlement usage when either of the following is true:
 
     -   The channel partner is one of their organizations, and a buyer organization is specified.
@@ -213,6 +213,8 @@ A location support agent is a organization member \(formerly service organizatio
 
 </td></tr></tbody>
 </table>**Note:** If contributor users, like relationship contributors, account contributors, or consumer contributors associated with business organizations, have a location contributor \(sn\_customerservice.service\_organization\_contributor\) role, they can access the business organizations.
+
+For the complete, current list of Service Model Foundation roles, see [Service Model Foundation roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-data-model-roles.md).
 
 ## Procedure
 

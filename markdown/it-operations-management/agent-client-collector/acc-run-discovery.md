@@ -18,7 +18,7 @@ You can perform host data collection on demand, if you need to perform data coll
 
 ## Before you begin
 
-Ensure that you have sufficient permissions to create CIs.
+Ensure that you have sufficient permissions to view agents, check definitions, ECC Queue \(`ecc_queue.list`\) records, and CMDB records.
 
 Role required: agent\_client\_collector\_admin
 
@@ -28,9 +28,9 @@ Role required: agent\_client\_collector\_admin
 
     The **Agent Client Collectors** page appears.
 
-2.  Select an agent with **Status = Alive**.
+2.  Select an agent with **Status = Up**.
 
-3.  On the agent form, click the **Collect Host Data** button.
+3.  On the agent form, select the **Collect host data** button.
 
 
 **Parent Topic:**[Enabling Agent Client Collector data collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/data-collection-enabling.md)

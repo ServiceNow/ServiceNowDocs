@@ -1,16 +1,16 @@
 ---
-title: Version control for AI agents and agentic workflows
+title: Version control for AI agents and agentic workflows \(legacy\)
 description: Version control enables you to track changes made to instructions sent to the LLM for AI agents and agentic workflows.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/version-control.html
 release: australia
 topic_type: concept
-last_updated: "2026-10-23"
+last_updated: "2026-12-08"
 reading_time_minutes: 3
-breadcrumb: [Explore, AI Agent Studio \(legacy\), Enable AI experiences]
+breadcrumb: [AI Agent Studio \(legacy\), Enable AI experiences]
 ---
 
-# Version control for AI agents and agentic workflows
+# Version control for AI agents and agentic workflows \(legacy\)
 
 Version control enables you to track changes made to instructions sent to the LLM for AI agents and agentic workflows.
 

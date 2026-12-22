@@ -11,6 +11,7 @@ last_updated: "2026-09-25"
 reading_time_minutes: 3
 keywords: [Industrial Guided Tasks, database view, question results, reporting]
 breadcrumb: [Industrial Guided Tasks, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Industrial Guided Task Result database view

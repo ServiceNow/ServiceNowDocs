@@ -18,7 +18,7 @@ Resolve Qualys Knowledge Base Integration failure by reducing the payload attach
 
 ## Before you begin
 
-Role required: sn\_vul.vulnerability\_admin
+Roles required: sn\_vul.configure\_qualys\_integration and sn\_sec\_int.admin
 
 ## Procedure
 

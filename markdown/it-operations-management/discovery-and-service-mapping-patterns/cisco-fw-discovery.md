@@ -7,8 +7,8 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-09-10"
+reading_time_minutes: 3
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
 
@@ -79,20 +79,23 @@ This Dependency Views map on the Cisco Firewall Device CI shows the Cisco Firewa
 
 \[Omitted image "cisco-fw-dependency-views.png"\] Alt text: CIs and connections on a Dependency Views map
 
-## CI relationships
+## CI relationships and references
 
-These relationships are created to support Cisco firewall discovery.
+These relationships and references are created to support Cisco firewall discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 |Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|Owns::Owned by|Network Adapter \[cmdb\_ci\_network\_adapter\]|
 |Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|Uses::Used by|Router Interface \[dscy\_router\_interface\]|
-|IP Address \[cmdb\_ci\_ip\_address\]|References|Network Adapter \[cmdb\_ci\_network\_adapter\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
-|Network Adapter \[cmdb\_ci\_network\_adapter\]|References|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
-|Router Interface \[dscy\_router\_interface\]|References|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
-|Serial Number \[cmdb\_serial\_number\]|References|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
+
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
+|IP Address \[cmdb\_ci\_ip\_address\]|Nic \[nic\]|Network Adapter \[cmdb\_ci\_network\_adapter\]|
+|Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
+|Router Interface \[dscy\_router\_interface\]|Configuration Item \[cmdb\_ci\]|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
+|Serial Number \[cmdb\_serial\_number\]|Configuration Item \[cmdb\_ci\]|Cisco Firewall Device \[cmdb\_ci\_firewall\_device\_cisco\]|
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

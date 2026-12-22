@@ -9,6 +9,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 4
 keywords: [explore, vibe coding, AI-assisted development, conversational interface, plain language, application development, AI agents, code generation, developer experience, governance, security]
 breadcrumb: [Agentic development, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted development
+category: Application development
 ---
 
 # Exploring agentic development

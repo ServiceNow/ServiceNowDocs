@@ -36,6 +36,8 @@ Create, copy, or delete space planning scenarios.
 
 [Creating custom lists on Workplace Central]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

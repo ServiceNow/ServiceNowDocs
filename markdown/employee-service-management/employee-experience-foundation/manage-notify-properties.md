@@ -26,7 +26,7 @@ Role required: Notify admin
 
     \[Omitted image "notify-ms-teams-properties02.png"\] Alt text: Notify connector for Microsoft Teams properties
 
-2.  On the form, fill the fields.
+2.  On the form, fill in the fields.
 
 <table id="table_cr5_y2b_sqb"><thead><tr><th>
 
@@ -84,11 +84,11 @@ Application ID of Meeting Extensibility app
 
 </td><td>
 
-Option to provide the app Id of Meeting Extensibility app. Provide the Meeting Extensibility app ID details to use Meeting Extensibility in your environment.
+Option to provide the app ID of Meeting Extensibility app. Provide the Meeting Extensibility app ID details to use Meeting Extensibility in your environment.
 
 </td></tr></tbody>
 </table>3.  Select **Save**.
 
 
-**Parent Topic:**[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
+**Parent Topic:**[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
 

@@ -7,7 +7,7 @@ release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: reference
-last_updated: "2026-07-28"
+last_updated: "2026-12-01"
 reading_time_minutes: 5
 keywords: [dependencies, OT dependencies]
 breadcrumb: [Reference, Operational Technology Manager, Operational Technology]
@@ -122,7 +122,9 @@ Hardware Vulnerability Assessment \(sn\_otvr\_pro\)
 
 </td><td>
 
-Enables you to assess the firmware vulnerabilities of the OT devices in inventory and create vulnerable items \(VIT\) against the impacted OT devices.For more information, see [Operational Technology Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/understanding-hwd-vuln-assessment.md).
+Enables you to assess the firmware vulnerabilities of the OT devices in inventory and create vulnerable items \(VIT\) against the impacted OT devices.Requires the Vulnerability Response Integration with NVD \(sn\_vul\_nvd\) application.Install this application before you use HVA.
+
+For more information, see [Operational Technology Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/understanding-hwd-vuln-assessment.md).
 
 </td></tr><tr><td>
 

@@ -30,15 +30,15 @@ Role required: admin, asset, or model\_manager
 
 1.  Create a hardware or consumable model.
 
-<table id="choicetable_k4b_k1j_pdc"><thead><tr><th align="left" id="d135645e76">
+<table id="choicetable_k4b_k1j_pdc"><thead><tr><th align="left" id="d137852e76">
 
 Interface
 
-</th><th align="left" id="d135645e79">
+</th><th align="left" id="d137852e79">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d135645e87">
+</th></tr></thead><tbody><tr><td id="d137852e87">
 
 **Hardware Asset Workspace**
 
@@ -53,7 +53,7 @@ Action
 5.  Select **Save**.
 
 
-</td></tr><tr><td id="d135645e160">
+</td></tr><tr><td id="d137852e160">
 
 **Core UI**
 
@@ -67,7 +67,7 @@ Action
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d135645e229">
+</td></tr><tr><td id="d137852e229">
 
 ****
 
@@ -80,15 +80,15 @@ Action
 
 2.  If the status is Partially Normalized, Manufacturer Normalized, or Match Not Found, normalize your model manually.
 
-<table id="choicetable_yqq_h2j_pdc"><thead><tr><th align="left" id="d135645e265">
+<table id="choicetable_yqq_h2j_pdc"><thead><tr><th align="left" id="d137852e265">
 
 Interface
 
-</th><th align="left" id="d135645e268">
+</th><th align="left" id="d137852e268">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d135645e276">
+</th></tr></thead><tbody><tr><td id="d137852e276">
 
 **Hardware Asset Workspace**
 
@@ -102,7 +102,7 @@ Action
 4.  Select **Normalize**.
 
 
-</td></tr><tr><td id="d135645e336">
+</td></tr><tr><td id="d137852e336">
 
 **Core UI**
 
@@ -110,7 +110,7 @@ Action
 
 Select the **Normalized** section and **Consumable Model Fields** section to normalize the model manually.
 
-</td></tr><tr><td id="d135645e353">
+</td></tr><tr><td id="d137852e353">
 
 ****
 

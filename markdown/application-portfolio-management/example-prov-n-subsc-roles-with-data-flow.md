@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-06-11"
 reading_time_minutes: 1
-breadcrumb: [Working with digital integrations, Working with digital integration management in Enterprise Architecture Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with digital integrations, Working with digital integration management in Enterprise Architecture Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Example: Provider and subscriber with data flow directions
@@ -31,6 +31,4 @@ This integration supports two data flow directions:
 
 
 In both cases, Active Directory remains the provider because it owns the digital interface. The **Data Flow Direction** field reflects which application initiates the connection, not which application owns the data.
-
-**Parent Topic:**[Working with digital integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-digital-integrations.md)
 

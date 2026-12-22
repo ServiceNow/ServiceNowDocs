@@ -115,7 +115,5 @@ Fetch User Details and Time Off Balance and Time Off Details
 **Related topics**  
 
 
-[SuccessFactors Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/successfactors-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.successfactors-spoke]
 

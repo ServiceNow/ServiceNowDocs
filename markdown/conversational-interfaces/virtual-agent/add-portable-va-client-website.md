@@ -11,6 +11,7 @@ last_updated: "2026-09-08"
 reading_time_minutes: 7
 keywords: [Add, portable, Virtual Agent, chat widget, third-party]
 breadcrumb: [Adding Virtual Agent to your web page, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add the portable Virtual Agent chat widget to a third-party website

@@ -119,7 +119,5 @@ Not applicable.
 **Related topics**  
 
 
-[Google Meet Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/google-meet-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.google-meet-spoke]
 

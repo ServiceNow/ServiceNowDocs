@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-23"
 reading_time_minutes: 2
+keywords: [data migration, full migration, Migration Center, dashboard migration]
 breadcrumb: [Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
 ---
 

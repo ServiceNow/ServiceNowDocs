@@ -1,6 +1,6 @@
 ---
-title: Create a Service instance \(application service\)
-description: Create an application service to adhere to Common Service Data Model standards and to standardize the organization, maintenance, and monitoring of services in your organization.
+title: Create a service instance
+description: Create a service instance to adhere to Common Service Data Model standards and to standardize the organization, maintenance, and monitoring of services in your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/configuration-management-database-cmdb/create-it-services.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 8
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Create a Service instance \(application service\)
+# Create a service instance
 
-Create an application service to adhere to Common Service Data Model standards and to standardize the organization, maintenance, and monitoring of services in your organization.
+Create a service instance to adhere to Common Service Data Model standards and to standardize the organization, maintenance, and monitoring of services in your organization.
 
 ## Before you begin
 
@@ -23,20 +23,20 @@ Role required: Depending on the population method used:
 -   Dynamic CI Group: app\_service\_admin
 -   Manual: app\_service\_admin
 -   Dynamic Service: app\_service\_admin
--   Top-Down Discovery: sm\_admin
--   Tags: sm\_admin
+-   Top-Down Discovery: service\_mapping\_admin
+-   Tags: service\_mapping\_admin
 
 ## About this task
 
-An application service is a set of interconnected applications and hosts, which are configured to offer a service for the organization. Application services can be internal, like an organization's email system, or customer-facing, like an organization's website.
+A service instance is a set of interconnected applications and hosts, which are configured to offer a service for the organization. Application services can be internal, like an organization's email system, or customer-facing, like an organization's website.
 
-An application service has an entry point, which lets users access the application service. If you are at the planning stage and don’t know what the entry points are for an application service, you can create the application service without entry points. Such an application service is referred to as an empty application service, to which you can add entry points at any later time.
+A service instance has an entry point, which lets users access the service instance. If you are at the planning stage and don’t know what the entry points are for a service instance, you can create the service instance without entry points. Such a service instance is referred to as an empty application service, to which you can add entry points at any later time.
 
-All application services created in the Application Service wizard, are set with the **application service** classification.
+All service instances created in the Application Service wizard, are set with the **application service** classification.
 
-Service Mapping, if activated, can automatically discover and map application services as described in [Application service mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/c_DefineMapBusinessServices.md). A discovered application service contains the CIs and the connections between them that Service Mapping discovered and mapped.
+Service Mapping, if activated, can automatically discover and map service instances as described in [Application service mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/c_DefineMapBusinessServices.md). A discovered service instance contains the CIs and the connections between them that Service Mapping discovered and mapped.
 
-You can also create an application service by using the [createOrUpdateService - POST](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/application-service-api.md) REST API.
+You can also create a service instance by using the [createOrUpdateService - POST](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/application-service-api.md) REST API.
 
 ## Procedure
 
@@ -62,7 +62,7 @@ Number
 
 </td><td>
 
-Pre-populated unique ID for the application service.
+Pre-populated unique ID for the service instance.
 
 </td></tr><tr><td>
 
@@ -70,7 +70,7 @@ Name
 
 </td><td>
 
-Unique application service name, which isn’t in use by any other type of application service. Use self-explanatory names such as `mailing service` or `printing service`.
+Unique service instance name, which isn’t in use by any other type of service instance. Use self-explanatory names such as `mailing service` or `printing service`.
 
 </td></tr><tr><td>
 
@@ -88,7 +88,7 @@ Version
 
 </td><td>
 
-The application service configuration version.
+The service instance configuration version.
 
 </td></tr><tr><td>
 
@@ -104,7 +104,7 @@ Operational Status
 
 </td><td>
 
-Operational status of the application service, such as **Ready** or **Retired**.
+Operational status of the service instance, such as **Ready** or **Retired**.
 
 </td></tr><tr><td>
 
@@ -136,22 +136,22 @@ Owned By
 
 </td><td>
 
-User who is familiar with the infrastructure and applications making up the service. This user is the application service Subject Matter Expert \(SME\) who provides information necessary for a successful creation of an application service.
+User who is familiar with the infrastructure and applications making up the service. This user is the service instance Subject Matter Expert \(SME\) who provides information necessary for a successful creation of a service instance.
 
- If the owner name is not listed, create a user with the sm\_app\_owner role, as the owner. Alternatively, you can choose a user with the sm\_admin role.
+ If the owner name is not listed, create a user with the sm\_app\_owner role, as the owner. Alternatively, you can choose a user with the service\_mapping\_admin role.
 
 </td></tr></tbody>
 </table>        **Note:** See [Teams related list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/r_RelatedListsOfCIComponents.md) for details about the automatic synchronization between the assignment group fields and the **Teams** related list.
 
-    2.  In the Set Relationships section, add relationships between the application service and other components in the CSDM domain.
+    2.  In the Set Relationships section, add relationships between the service instance and other components in the CSDM domain.
 
     3.  Select the **Business Application**, **Technical Service Offering**, **Business Service Offering**, or the **Parent Application Service** tab, and add items to the respective **Selected** list.
 
         -   The technical service offering list includes records in the Service Offering \[service\_offering\] table, in which the **Service classification** attribute is **Technical Service**.
         -   The business service offering list includes records in the Service Offering \[service\_offering\] table, in which the **Service classification** attribute is **Business Service**.
-        -   The parent application service list includes application service records from the Service Instance \[cmdb\_ci\_service\_auto\] table. Adding a parent application service relationship creates hierarchies and dependencies of application services in deployments such as:
+        -   The parent application service list includes service instance records from the Service Instance \[cmdb\_ci\_service\_auto\] table. Adding a parent service instance relationship creates hierarchies and dependencies of service instances in deployments such as:
             -   Platform host and platform application deployments
-            -   Micro service deployments in which one or more micro services identified as an application service, is part of a larger application service deployment
+            -   Micro service deployments in which one or more micro services identified as a service instance, is part of a larger service instance deployment
             -   Shared technical service dependencies
     4.  Select **Next**.
 
@@ -161,7 +161,7 @@ User who is familiar with the infrastructure and applications making up the serv
 
 4.  On the **Populate the Application Service** tab:
 
-    \[Omitted image "app-services-tab2.png"\] Alt text: Populate the application service tab for a new application service
+    \[Omitted image "app-services-tab2.png"\] Alt text: Populate the service instance tab for a new service instance
 
     1.  Click **Choose a Method** or select **Next** to skip selecting a service population method.
 
@@ -174,13 +174,13 @@ User who is familiar with the infrastructure and applications making up the serv
         -   **Dynamic Service**: [Populate an application service using the Dynamic Service method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/populate-app-service-dynamic-service.md)
         **Note:** The **Top Down Discovery** and the **Tags** options are available only if Service Mapping is installed.
 
-    3.  To add another method to populate the application service, click **Add Method** on the Service Population Methods page.
+    3.  To add another method to populate the service instance, click **Add Method** on the Service Population Methods page.
 
         Or, select **Next**.
 
         -   You can add any combination of the **Top Down Discovery** and the **Manual** methods. However, if you select the **Dynamic CI Group**, **Tags**, or the **Dynamic Service** method, the **Add Method** button is grayed out and you can’t add additional methods.
-        -   You can select a card for a Converted Business Service method to see details about the service conversion, such as the conversion type. For more information, see [Convert business services to application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/convert-bus-to-app-svc-intro.md).
-5.  On the **Preview the Service** tab, review and verify the summaries for creating and populating the application service.
+        -   You can select a card for a Converted Business Service method to see details about the service conversion, such as the conversion type. For more information, see [Convert business services to service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/convert-bus-to-app-svc-intro.md).
+5.  On the **Preview the Service** tab, review and verify the summaries for creating and populating the service instance.
 
     \[Omitted image "app-services-tab3.png"\] Alt text: Preview service tab
 
@@ -197,24 +197,24 @@ User who is familiar with the infrastructure and applications making up the serv
 
 ## Result
 
-The application service is created, and you can access the new application service by navigating to application services list views:
+The service instance is created, and you can access the new service instance by navigating to application services list views:
 
--   **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**: Contains application service CIs from any class extending the Service Instance \[cmdb\_ci\_service\_auto\] class, except alert groups. The list view includes the tag-based, discovered, manual, dynamic CI groups, converted, dynamic, and empty application service types.
--   **Configuration** &gt; **Application Services** &gt; **Application Services**: Contains application service CIs from any class extending the Service Instance \[cmdb\_ci\_service\_auto\] class, except alert groups. The list view includes the tag-based, discovered, manual, dynamic CI groups, converted, dynamic, and empty application service types.
--   **Service Mapping** &gt; **Services** &gt; **Service Instances**: Contains application service CIs from the Mapped Application Service \[cmdb\_ci\_service\_discovered\] class. The list view includes the top-down \(discovered\) and empty application service types.
+-   **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**: Contains service instance CIs from any class extending the Service Instance \[cmdb\_ci\_service\_auto\] class, except alert groups. The list view includes the tag-based, discovered, manual, dynamic CI groups, converted, dynamic, and empty service instance types.
+-   **Configuration** &gt; **Application Services** &gt; **Application Services**: Contains service instance CIs from any class extending the Service Instance \[cmdb\_ci\_service\_auto\] class, except alert groups. The list view includes the tag-based, discovered, manual, dynamic CI groups, converted, dynamic, and empty service instance types.
+-   **Service Mapping** &gt; **Services** &gt; **Service Instances**: Contains service instance CIs from the Mapped Application Service \[cmdb\_ci\_service\_discovered\] class. The list view includes the top-down \(discovered\) and empty service instance types.
 
 ## What to do next
 
 -   If the service population method is **Dynamic CI Group**:
 
-    -   Select **View CMDB Group CI's** to list all the CIs in the CMDB group that is associated with the application service.
-    -   Select **View Service CI's** to list all the CIs in the application service.
-    Both lists of CIs are identical, unless the CMDB group contains more than 10,000 CIs. In this case, **View CMDB Group CI's** shows all the CIs in the CMDB group, and **View Service CI's** shows only the 10,000 CIs that are members of the application service.
+    -   Select **View CMDB Group CI's** to list all the CIs in the CMDB group that is associated with the service instance.
+    -   Select **View Service CI's** to list all the CIs in the service instance.
+    Both lists of CIs are identical, unless the CMDB group contains more than 10,000 CIs. In this case, **View CMDB Group CI's** shows all the CIs in the CMDB group, and **View Service CI's** shows only the 10,000 CIs that are members of the service instance.
 
 -   If the service population method is **Tags**, **Top Down Discovery**, or **Manual**, and select **View Map** to [view the application service map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/app-service-map-base-system.md) where you can:
     -   [Link application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/link-services-to-services.md)
     -   [View CI attributes in an application service map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/t_ViewCIDetails.md)
     -   [View the change history of application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/t_ViewCIChanges.md)
     -   [Compare two versions of an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/t_CompareBS.md)
--   Select **Advanced**, and then on the Advanced Details page, select **Additional Info**, **Questionnaire**, **Reject Messages**, or **Worknotes**, to add details.
+-   On the application service page, in the Related data section, select **Additional Info**, **Questionnaire**, **Reject Messages**, or **Worknotes** to add details. For descriptions of these tabs, see [Application service page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/application-service-page.md).
 

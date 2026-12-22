@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-14"
 reading_time_minutes: 5
+keywords: [dashboard export, PDF export, PowerPoint export, Platform Analytics dashboards]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

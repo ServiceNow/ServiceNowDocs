@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 breadcrumb: [Contract amendments, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on amendment request
@@ -39,15 +41,15 @@ A sample workflow while working on an amendment request would be:
 
 2.  On the **Lists** tab, navigate to **Contract Requests** and open a contract.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d91783e102">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d97346e106">
 
 Option
 
-</th><th align="left" id="d91783e105">
+</th><th align="left" id="d97346e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d91783e111">
+</th></tr></thead><tbody><tr><td id="d97346e115">
 
 **As an assignee**
 
@@ -59,7 +61,7 @@ Steps
 
 The state and the Contract status of the contract request is Work in progress.
 
-</td></tr><tr><td id="d91783e140">
+</td></tr><tr><td id="d97346e144">
 
 **As a collaborator**
 

@@ -26,13 +26,13 @@ Role required: sn\_si.analyst.
 
 2.  Open any security incident.
 
-3.  Click **Link to Major Security Incident**.
+3.  Select **Link to Major Security Incident**.
 
     \[Omitted image "link-si-to-msi.png"\] Alt text: Link incident
 
 4.  Select the incident\(s\) to link to a major security incident.
 
-5.  Click **Link**.
+5.  Select **Link**.
 
 6.  The incident record is linked as a child incident of the major security incident.
 

@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-07-28"
+last_updated: "2026-11-26"
 reading_time_minutes: 1
 keywords: [Spend categorization agent, ServiceNow Otto panel, AI Agent Studio, agent activation]
-breadcrumb: [Activate the Spend categorization agent, Configure ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Activate the Spend categorization agent, Configure AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Enable Spend categorization agent in ServiceNow Otto panel
@@ -27,9 +28,11 @@ Before you begin, verify the following:
 
 Role required: sn\_aia.admin or admin.
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 ## About this task
 
-The Spend categorization agent is inactive when installed. After you enable the agent in AI Agent Studio, users can run it from the ServiceNow Otto panel on procurement records to validate a category, review AI suggestions, and apply an update. Because the agent uses AI, its suggestions can be inaccurate, so users review and confirm a category before the category is applied.
+After you enable the agent in AI Agent Studio, users can run it from the ServiceNow Otto panel on procurement records to validate a category, review AI suggestions, and apply an update. Because the agent uses AI, its suggestions can be inaccurate, so users review and confirm a category before the category is applied.If the agent is off, categories are not predicted automatically on new purchase lines, including lines imported from integrations. Lines imported while the agent is off are not categorized later when you turn the agent on.
 
 ## Procedure
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [AI Data Explorer, exploration, explore, collaboration]
 breadcrumb: [AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 

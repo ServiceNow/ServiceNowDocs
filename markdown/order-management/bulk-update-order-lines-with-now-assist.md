@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage order updates with ServiceNow Otto
@@ -96,15 +98,15 @@ Acknowledged
 
 8.  Choose the order update that you want to perform.
 
-<table id="choicetable_cyq_1s4_k3c"><thead><tr><th align="left" id="d142199e282">
+<table id="choicetable_cyq_1s4_k3c"><thead><tr><th align="left" id="d145552e286">
 
 Action
 
-</th><th align="left" id="d142199e285">
+</th><th align="left" id="d145552e289">
 
 What to do in ServiceNow Otto panel
 
-</th></tr></thead><tbody><tr><td id="d142199e294">
+</th></tr></thead><tbody><tr><td id="d145552e298">
 
 **Bulk update quantity**
 
@@ -114,7 +116,7 @@ What to do in ServiceNow Otto panel
 2.  Confirm the bulk update.
 
 
-</td></tr><tr><td id="d142199e312">
+</td></tr><tr><td id="d145552e316">
 
 **Bulk update shipping address**
 
@@ -124,7 +126,7 @@ What to do in ServiceNow Otto panel
 2.  Confirm the bulk update.
 
 
-</td></tr><tr><td id="d142199e330">
+</td></tr><tr><td id="d145552e334">
 
 **Apply bulk discount**
 
@@ -135,7 +137,7 @@ What to do in ServiceNow Otto panel
 3.  Confirm the bulk update.
 
 
-</td></tr><tr><td id="d142199e351">
+</td></tr><tr><td id="d145552e355">
 
 **Delete order line**
 
@@ -143,7 +145,7 @@ What to do in ServiceNow Otto panel
 
 Specify the top-level order line you want to remove when prompted, then confirm the deletion.
 
-</td></tr><tr><td id="d142199e361">
+</td></tr><tr><td id="d145552e365">
 
 **Create Order case**
 

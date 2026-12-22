@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 1
 breadcrumb: [Business Portal, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the Manage Invoice Operations application
@@ -21,7 +23,7 @@ Before you can use the AI agents for managing order operations agent in the Busi
 -   [Configure the invoice dispute resolution extension point](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configure-invoice-case-resolution-ep.md)
 -   [Make the invoice dispute assist workflow available in the ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/enable-invoice-dispute-assist-agentic-workflow.md)
 
-Enable AI voice agent support on your phone channels by installing the ServiceNow Otto Voice \[sn\_voice\_aia\] plugin. For more information, see [Deploy AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/deploy-ai-agents-for-voice.md).
+Enable AI voice agent support on your phone channels by installing the ServiceNow Otto Voice \[sn\_voice\_aia\] plugin. For more information, see .
 
-Configure Chat Summarization to enable the AI summarization and recommendation features in Active Chat. For more information, see [Configure chat summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/configure-chat-summarization-in-now-assist_0.md).
+Configure Chat Summarization to enable the AI summarization and recommendation features in Active Chat. For more information, see .
 

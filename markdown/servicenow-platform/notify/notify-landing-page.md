@@ -1,6 +1,6 @@
 ---
 title: Notify
-description: Notify provides support for SMS and voice channels on the ServiceNow platform for communicating internally with team members and externally with customers and contractors. The plug-in also provides APIs and workflow activities to achieve the above. Some customers directly make use of the APIs in their products, and others via products like Major Incident Management, On-Call and CTI Softphone.
+description: Notify provides SMS and voice channels on the ServiceNow platform to communicate with team members, customers, and contractors.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/notify-landing-page.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Manage service capabilities, Extend ServiceNow AI Platform capabili
 
 # Notify
 
-Notify provides support for SMS and voice channels on the ServiceNow platform for communicating internally with team members and externally with customers and contractors. The plug-in also provides APIs and workflow activities to achieve the above. Some customers directly make use of the APIs in their products, and others via products like Major Incident Management, On-Call and CTI Softphone.
+Notify provides SMS and voice channels on the ServiceNow platform to communicate with team members, customers, and contractors.
 
 <table id="simpletable_g33_wwg_vt" class="simpletableBody"><tbody><tr><td>
 

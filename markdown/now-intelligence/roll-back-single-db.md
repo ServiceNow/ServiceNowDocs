@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-10"
 reading_time_minutes: 1
+keywords: [dashboard rollback, Core UI dashboard, rollback]
 breadcrumb: [Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
 ---
 

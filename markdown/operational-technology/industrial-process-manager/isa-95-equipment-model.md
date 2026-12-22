@@ -1,24 +1,25 @@
 ---
 title: ISA-95 equipment model
-description: The ISA-95 equipment model is an industry standard for organizing industrial facilities and their production equipment. Use it to define hierarchical equipment structures with distinct levels and type options at each level.
+description: The ISA-95 equipment model is an industry standard for organizing industrial facilities and production equipment into hierarchical levels.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/industrial-process-manager/isa-95-equipment-model.html
 release: australia
 product: Industrial Process Manager
 classification: industrial-process-manager
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 3
+keywords: [ISA-95, ISA-95 template]
 breadcrumb: [Explore the Industrial Process Manager, Industrial Process Manager, Operational Technology]
 ---
 
 # ISA-95 equipment model
 
-The ISA-95 equipment model is an industry standard for organizing industrial facilities and their production equipment. Use it to define hierarchical equipment structures with distinct levels and type options at each level.
+The ISA-95 equipment model is an industry standard for organizing industrial facilities and production equipment into hierarchical levels.
 
 ## ISA-95 standard
 
-The ISA-95 equipment model represents an industry standard for describing industrial facilities and their production equipment. With this model, you can create a hierarchical structure that maps your equipment model entities and define different equipment types at each hierarchical level.
+The ISA-95 equipment model defines a four-level hierarchy for organizing industrial facilities and their production equipment. Apply it when you map equipment entities, manage multiple site operations, or control user access to site-specific data.
 
 By applying an ISA-95 template, you can complete these tasks:
 
@@ -28,68 +29,78 @@ By applying an ISA-95 template, you can complete these tasks:
 
 ## Equipment model hierarchy
 
-The ISA-95 equipment model consists of four hierarchical levels, starting at the site level. Each level represents a distinct organizational unit within your industrial facility:
+The ISA-95 equipment model consists of four hierarchical levels, starting at the site level. Each level represents a distinct organizational unit within your industrial facility.
 
 |Level|Name|Description|
 |-----|----|-----------|
 |1|Site|A physical facility or plant.|
-|2|Area|A sub-facility or department within a site.|
+|2|Area|A sub facility or department within a site.|
 |3|Work Center|A section within an area.|
 |4|Work Unit|A specific unit or section within a work center.|
 
-Equipment model entity records are stored in the Equipment Model Entity \[cmdb\_ci\_ot\_isa\_entity\] table.
+Equipment model entity records are stored in the equipment model entity \[cmdb\_ci\_ot\_isa\_entity\] table.
+
+ISA-95 equipment model entity and class extensions
+
+The ISA equipment model entity \[cmdb\_ci\_ot\_isa\_entity\] extends the OT CMDB service classes. The equipment model entity is a hierarchical table that has a parent field pointing back to its table. The root element in the tree is considered an ISA Site, and anything with a parent is a child equipment model entity.
+
+In the equipment model entity class chain as shown in the following image, the equipment model entity is the child.
+
+\[Omitted image "eme-hierarchy.png"\] Alt text: Class chain for equipment model entity
+
+Business rules that are built on parent classes of cmdb\_ci\_ot\_isa\_entity apply to equipment model entities and could reclassify them.
 
 ## Work Center types
 
-The Work Center level \(Level 3\) has four type options. Each type serves a specific function within your manufacturing facility:
+The Work Center level \(Level 3\) has the following type options, and each type serves a specific function within your manufacturing facility:
 
 -   **Process Cell**
 
-    An area within a manufacturing facility dedicated to a particular stage of production. It includes all necessary equipment such as programmable logical controllers \(PLCs\), sensors, and actuators to automate and monitor processes. Process cell data is collected for control, quality monitoring, and diagnostics.
+    An area within a manufacturing facility dedicated to a particular stage of production. It includes all necessary equipment such as PLCs \(programmable logic controllers\), sensors, and actuators to automate and monitor processes. Process cell data is collected for control, quality monitoring, and diagnostics.
 
-    **Example:** A robotic welding cell in an automotive factory.
+    Example: A robotic welding cell in an automotive factory.
 
--   **Production Unit**
+-   **Production unit**
 
     A group of process cells that perform related manufacturing operations. It coordinates process cell activities and manages material and data flow.
 
-    **Example:** A car manufacturing plant production unit might include cells for welding, painting, assembling, and packaging.
+    Example: A car manufacturing plant production unit might include cells for welding, painting, assembling, and packaging.
 
--   **Production Line**
+-   **Production line**
 
     A sequence of process cells or production units that manufacture a product from start to finish. It provides overall control and monitoring, and coordinates activities across all cells and units. It also manages the entire process from raw materials to finished goods.
 
-    **Example:** An automotive assembly line where parts are assembled into a complete vehicle.
+    Example: An automotive assembly line where parts are assembled into a complete vehicle.
 
--   **Storage Zone**
+-   **Storage zone**
 
     A designated area for storing raw materials, work-in-progress items, or finished goods. Inventory management systems maintain material flow and availability.
 
-    **Example:** A warehouse for raw materials before production or finished goods awaiting shipment.
+    Example: A warehouse for raw materials before production or finished goods awaiting shipment.
 
 
 ## Work Unit types
 
-The Work Unit level \(Level 4\) has three type options. Work units exist beneath work centers and represent the most granular level in the equipment model:
+The Work Unit level \(Level 4\) has the following type options, and work units exist beneath work centers and represent the most granular level in the equipment model:
 
 -   **Unit**
 
     A generic work unit designation for operational purposes.
 
--   **Work Cell**
+-   **Work cell**
 
     A designated area where grouped machines and resources work together to complete a specific task or process efficiently.
 
--   **Storage Unit**
+-   **Storage unit**
 
     A designated space or structure for keeping specific equipment, materials, or products.
 
-    **Example:** A car manufacturing plant uses storage units for car paint, electrical accessories, and raw steel.
+    Example: A car manufacturing plant uses storage units for car paint, electrical accessories, and raw steel.
 
 
 The following graphic shows the standard ISA-95 default template delivered when you install the Industrial Process Manager.
 
-\[Omitted image "ot-equip-model-entity-types.png"\] Alt text: Equipment model entity example for the site Atlanta
+\[Omitted image "ot-equip-model-entity-types-atlanta.png"\] Alt text: Equipment model template for Atlanta site
 
 **Parent Topic:**[Explore Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/exploring-manufacturing-process-mgr.md)
 

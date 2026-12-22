@@ -18,7 +18,7 @@ Install and configure the  Proofpoint Integration for Security Operations appl
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

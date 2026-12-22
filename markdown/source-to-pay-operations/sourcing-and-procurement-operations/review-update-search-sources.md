@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service portal configuration for ShoppingHub, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Verify and update search sources on your service portal
@@ -36,7 +37,7 @@ Verify that the appropriate search sources, including Suppliers and Purchasing, 
 
     **Note:** If they aren't listed, here's how you can add them manually.
 
-4.  Navigate to **Service Portal** &gt; **Search Sources**.
+4.  Navigate to **Service Portal** &gt; **Search** &gt; **Search Sources**.
 
 5.  From the Search Sources list, select Suppliers.
 

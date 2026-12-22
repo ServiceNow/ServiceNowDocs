@@ -16,6 +16,8 @@ This AI agent assigns the appropriate category and subcategory to an incident.
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Use the Fetch all data - Categorize ITSM incident AI agent tool to fetch incident details, available categories, and available subcategories.
 2.  Assign a category and subcategory.
 3.  Present the recommendation to the user.

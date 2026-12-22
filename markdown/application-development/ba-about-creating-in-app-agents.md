@@ -5,21 +5,26 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ba-about-creating-in-app-agents.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-13"
+last_updated: "2026-12-07"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Agentic workflows, agents, and skills
 
 Build Agent can generate agentic workflows, agents, and skills scoped to your custom app. Turn business requirements into configured AI artifacts without building from scratch.
 
+## Requirements for working with custom workflows, agents, and skills
+
 Verify that you have access to ServiceNow Studio or the ServiceNow IDE.
 
 **Note:** Your entitlements determine whether you have access to agentic workflows, agents, and skills in Build Agent.
 
 Skills must be published before they can be used as a tool by another skill.
+
+## Supported skills and agents in Build Agent
 
 Build Agent supports the following tool creation:
 
@@ -48,6 +53,8 @@ Build Agent supports the following tool creation:
 
     **Note:** You must be on Australia Patch 3 or higher to use the search retrieval tool.
 
+
+## Agentic generation process
 
 The agentic capability turns business requirements into fully configured agents, skills, and agentic workflows for custom applications. It first evaluates existing app context, such as tables, roles, business rules, and metadata. Then Build Agent applies a four-phase pattern to generate artifacts scoped to your application's data model, roles, and ACLs:
 

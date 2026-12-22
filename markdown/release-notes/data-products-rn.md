@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-08-25"
 reading_time_minutes: 3
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Data products release notes

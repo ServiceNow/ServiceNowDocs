@@ -8,7 +8,7 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
 ---
 
@@ -20,11 +20,18 @@ Create advanced appointment schedules to offer customers specific time slots—l
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
-The **Advanced Configuration** option must be enabled in the service configuration, and a service configuration rule must exist.
+The **Advanced Configuration** option must be enabled in the service configuration, and a service configuration rule must exist. For more information, see [Create or modify service configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appt-booking-create-service-config.md) and [Create service configuration rules for a service configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-booking-service-config-rules.md).
 
 ## About this task
 
 Each service can have multiple advanced configurations. Each configuration requires either a rule or a start date and an end date. If you specify dates, the configuration applies between those dates. Otherwise, it applies when the conditions in the rule are met.
+
+**Note:**
+
+Advanced configurations take precedence over the service configuration:
+
+-   The Bookable days in an advanced configuration override the bookable days in the service configuration. Days that you don't select aren't available for booking while that configuration applies.
+-   An advanced configuration that has a start date and an end date replaces all other configurations for its entire date range.
 
 ## Procedure
 
@@ -38,7 +45,7 @@ Each service can have multiple advanced configurations. Each configuration requi
 
 4.  Select **Enable advanced configurations** check box if not already selected.
 
-5.  In the Advanced Configurations related list, click **New**.
+5.  In the Advanced Configurations related list, select **New**.
 
 6.  On the form, fill in the fields.
 
@@ -177,10 +184,21 @@ Appointment booking preview
 Provides a preview of the appointment windows and times based on the selected start and end times, break time, and appointment window.
 
 </td></tr></tbody>
-</table>8.  Click Submit.
+</table>8.  Select **Submit**.
 
 
 ## Result
 
 The advanced appointment schedule is active. Customers can select specific time slots such as morning, afternoon, or evening appointments based on this configuration.
+
+## What to do next
+
+\(Optional\) [Enable or disable seismic appointment booking calendar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/enable-or-disable-seismic-appointment-booking-calendar.md)
+
+[Customize Appointment Booking email and SMS notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appointment-booking-notifications.md)
+
+**Related topics**  
+
+
+[Managing appointments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/appointment-booking/managing-appointments.md)
 

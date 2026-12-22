@@ -91,5 +91,9 @@ A table to store Capacity and Utilization drilled down to the area level.​
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

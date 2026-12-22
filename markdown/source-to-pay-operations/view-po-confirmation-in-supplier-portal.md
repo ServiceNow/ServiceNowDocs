@@ -28,7 +28,7 @@ Role required: sn\_slm.contact
 
 3.  From the My Active items list, select the purchase order confirmations count link.
 
-    You can view all purchase order confirmations that you have created and have access.
+    You can view all purchase order confirmations that you have created and have access. By default, the list shows the confirmations in draft status. Clear the status filter to see all confirmations.
 
 4.  From the list of purchase orders, select one.
 

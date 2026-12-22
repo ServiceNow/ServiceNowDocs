@@ -105,6 +105,8 @@ Enable team tasks to allow managers to add tasks to the Lifecycle Events activit
 Create and manage stages that are contained inside a plan. Stages contain tasks or to-do lists for managers, mentors, or employees to complete.
 -   **[Add stage configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-create-stage-configuration.md)**  
 Stages group tasks or to-do lists for managers, mentors, or employees as part of a plan configuration. You must set the stage order and associate the stage with a plan configuration.
+-   **[Configure change date for journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/ja-configure-cancel-start-date.md)**  
+Configure the Change start date in **HR Service** for a journey so users can see a **Change date** option in the journey and submit a date change request.
 -   **[Create a satisfaction score action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-create-satisfaction-score-action.md)**  
 A satisfaction score action triggers a widget to appear to the employee, containing either a URL or request to schedule a meeting, when the specific condition is met.
 -   **[Creating and managing audience-specific templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-creating-audience-specific-plans.md)**  

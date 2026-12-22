@@ -1,6 +1,6 @@
 ---
-title: Service Graph Connectors for Control Tower
-description: You can use Service Graph Connectors \(SGC\)  to import and integrate third-party data into  CMDB  and non-CMDB  tables to create AI connections.
+title: Service Graph Connectors
+description: You can use Service Graph Connectors \(SGC\)  to import and integrate third-party data into  CMDB  and non-CMDB  tables to create AI connections in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/service-graph-connectors-for-ai-control-tower.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Service Graph Connectors for Control Tower
+# Service Graph Connectors
 
-You can use Service Graph Connectors \(SGC\)  to import and integrate third-party data into  CMDB  and non-CMDB  tables to create AI connections.
+You can use Service Graph Connectors \(SGC\)  to import and integrate third-party data into  CMDB  and non-CMDB  tables to create AI connections in Super Intelligence Control Tower.
 
 ## How SGC works
 

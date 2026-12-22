@@ -11,6 +11,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [components installed, work set roles]
 breadcrumb: [Industrial Standards, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Components installed with work set standards

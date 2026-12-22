@@ -1,6 +1,6 @@
 ---
 title: Differences between Notify and Legacy Notify
-description: Describes the differences between the Notify and Legacy Notify applications, including architecture, workflows, Twilio support, and task-initiated conference calls.
+description: Compare Legacy Notify and Notify, including architecture, workflows, Twilio support, and task-initiated conference calls.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/differences-notify-legacy-notify.html
 release: australia
@@ -14,11 +14,11 @@ breadcrumb: [Activate Notify, Configuring Notify, Notify, Manage service capabil
 
 # Differences between Notify and Legacy Notify
 
-Describes the differences between the Notify and Legacy Notify applications, including architecture, workflows, Twilio support, and task-initiated conference calls.
+Compare Legacy Notify and Notify, including architecture, workflows, Twilio support, and task-initiated conference calls.
 
 |Legacy Notify \(com.snc.notifynow\)|Notify \(com.snc.notify\)|
 |-----------------------------------|-------------------------|
-|Is deprecated. Supported only telephony services.|Supports pure conferencing solutions such as Zoom in addition to the Telephony providers like Twilio.|
+|Is deprecated. Supported only telephony services.|Supports pure conferencing solutions such as Zoom and the telephony providers like Twilio.|
 |Manage a single number from a Twilio account per instance.|Provides support for multiple numbers per Twilio account, especially cross-geographical scenarios.|
 |Does not include support for customizable workflows for Voice and SMS incoming or outgoing scenarios.|Workflow-driven approach for handling incoming and outgoing Voice and SMS events, making the integration easy to customize.|
 |Hard-coded join conference SMS and IVR prompts for joining a conference call.|Includes a configurable workflow for handling SMS and Voice IVR prompts.|

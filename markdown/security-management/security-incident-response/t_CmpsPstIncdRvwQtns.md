@@ -40,7 +40,7 @@ To create a question:
 
     A list of questionnaire categories opens.
 
-3.  Select the category for which you want to create a new question.
+3.  Select the category for which you want to create question.
 
 4.  Select the **Assessment Metrics** tab.
 
@@ -72,7 +72,7 @@ Category
 
 </td><td>
 
-The category that the metric belongs to. The system automatically populates this category if you create a new metric from the Metric Category form. **Note:** You can’t change the category if the **Depends on** field is set or if another metric depends on this metric
+The category that the metric belongs to. The system automatically populates this category if you create a metric from the Metric Category form. **Note:** You can’t change the category if the **Depends on** field is set or if another metric depends on this metric
 
 </td></tr><tr><td>
 
@@ -195,7 +195,7 @@ Randomize answers
 
 </td><td>
 
-Check box that determines whether to present the answer options for this metric question in a random order each time a user opens an assessment questionnaire that contains the question. Answer preference can be influenced by the order in which answer options appear. This can result in biased results. Randomizing answer options can help prevent this bias.
+This option determines whether to present the answer options for this metric question in a random order each time a user opens an assessment questionnaire that contains the question. Answer preference can be influenced by the order in which answer options appear. This can result in biased results. Randomizing answer options can help prevent this bias.
 
  This field is visible only if you select **Likert scale** or **Choice** in the **Data type** field.
 

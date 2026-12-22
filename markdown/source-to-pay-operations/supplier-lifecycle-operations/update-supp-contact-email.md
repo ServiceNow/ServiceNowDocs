@@ -1,20 +1,20 @@
 ---
 title: Update the supplier contact email from the Supplier Collaboration Portal
-description: Update the email address of the contacts to ensure that they don't miss any email notifications.
+description: Update the email address of the contacts so that they don't miss any email notifications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/update-supp-contact-email.html
 release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing supplier contacts, Using Supplier Collaboration Portal, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Update the supplier contact email from the Supplier Collaboration Portal
 
-Update the email address of the contacts to ensure that they don't miss any email notifications.
+Update the email address of the contacts so that they don't miss any email notifications.
 
 ## Before you begin
 
@@ -24,7 +24,11 @@ Role required: sn\_slm.contact
 
 The **Update email** option is available only to the primary supplier contact and the supplier administrator.
 
-**Note:** Ensure that the email domain of the supplier already exists in the sn\_supplier\_email\_domain table.
+**Note:**
+
+-   If M2M mapping between supplier contact and suppliers isn't enabled, the email domain must be registered to your supplier in the Supplier Email Domain \[sn\_slm\_email\_domain\] table.
+-   If M2M mapping is enabled, the email domain isn't checked.
+-   In both cases, you can't use an email address that another active contact already uses.
 
 ## Procedure
 

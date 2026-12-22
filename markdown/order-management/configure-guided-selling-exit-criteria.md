@@ -9,6 +9,8 @@ last_updated: "2026-07-21"
 reading_time_minutes: 4
 keywords: [guided selling, playbook, stage exit criteria, opportunity stages, process compliance, mandatory activities]
 breadcrumb: [Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure guided selling activities in a playbook
@@ -37,9 +39,9 @@ The system records activity completion state in the Sales CRM Progression Checkp
 
     The default playbook is triggered when an opportunity is created or updated with a sales cycle type of **New Business**. Configure the trigger condition to match the sales cycle type you want to support.
 
-3.  Add and configure a stage in your playbook, for more information, see [Add and configure a stage in a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/add-configure-stage.md).
+3.  Add and configure a stage in your playbook, for more information, see .
 
-4.  Select the stage for which you want to configure activities, for more information see [Add and configure an activity in a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/add-configure-activity.md).
+4.  Select the stage for which you want to configure activities, for more information see .
 
     The playbook displays each opportunity stage as a lane. Each lane must contain a stage entry automation activity as the first activity in the stage lane and a stage exit automation activity as the last activity in the stage lane.
 

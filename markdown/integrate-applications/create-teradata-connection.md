@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/create-teradata-connection.html
 release: australia
 topic_type: task
-last_updated: "2026-11-17"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 breadcrumb: [Teradata, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
@@ -20,7 +20,9 @@ Role required: df\_connection\_admin
 
 ## About this task
 
-Work with your data source admin to create a connection to Teradata. For additional information about connecting to Teradata, refer to the [Teradata documentation](https://github.com/Teradata/trino/blob/teradata-connector/docs/src/main/sphinx/connector/teradata.md) and [Teradata JDBC Driver](https://teradata-docs.s3.amazonaws.com/doc/connectivity/jdbc/reference/current/jdbcug_chapter_2.html).
+This connector supports personal authentication. For more information, see [Personal authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/personal-auth-zcc.md).
+
+Work with your data source admin to create a connection to Teradata. For additional information about connecting to Teradata, refer to the [Teradata documentation](https://github.com/Teradata/trino/blob/teradata-connector/docs/src/main/sphinx/connector/teradata.md).
 
 ## Procedure
 
@@ -80,123 +82,47 @@ Connection URL
 
 JDBC URL to establish the connection. For example:`jdbc:teradata://<host>:<port>;database=<databaseName>`
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr></tbody>
+</table>4.  Configure the authentication method that you want to use with Teradata.
 
-Authentication methods
+<table id="choicetable_teradata_auth"><thead><tr><th align="left" id="d159156e229">
 
-</td></tr><tr><td>
+Option
 
-Authentication method
+</th><th align="left" id="d159156e232">
 
-</td><td>
+Description
 
-Authentication method to use with Teradata. The available options are:
+</th></tr></thead><tbody><tr><td id="d159156e238">
 
--   Basic Authentication \(the default\)
--   Bearer Token
--   OAuth
-
-
-</td></tr><tr><td class="sub-head" colspan="2">
-
-Basic Authentication
-
-</td></tr><tr><td>
-
-Database username
+**Basic Authentication**
 
 </td><td>
 
-User name associated with the database.
+Option to use basic authentication.
 
-</td></tr><tr><td>
+ 1.  Enter the database username associated with the source.
+2.  Enter the database password associated with the username.
 
-Database password
 
-</td><td>
+</td></tr><tr><td id="d159156e259">
 
-Password associated with the user name.
-
-</td></tr><tr><td class="sub-head" colspan="2">
-
-Bearer Token
-
-</td></tr><tr><td>
-
-Private Key
+**OAuth**
 
 </td><td>
 
-Private key used to sign the JWT bearer token for client authentication.
+Option to use OAuth authentication. Teradata supports both secret-based and JWT authentication methods, both of which fall under OAuth. Select the OAuth credential type that you want to use:
 
-</td></tr><tr><td>
+ -   **Teradata Service Principal**: Use a Teradata service principal for secret-based authentication. Enter the client ID and client secret.
+-   **Bearer Token**: Use JWT-based authentication. Attach or paste the private key and JWS certificate, and enter the client ID.
+-   **Access Token**: Use an OAuth entity profile. Select the OAuth entity profile, then select the OAuth integration type \(**System** or **Personal**\). For the Personal option, select **Get OAuth Token** to open the authentication flow in a new browser tab and sign in.
 
-JWS Certificate
+Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
-</td><td>
-
-X.509 certificate PEM file containing the public key corresponding to the private key. Required by identity providers that need an x5t header thumbprint for JWT signature verification.
-
-</td></tr><tr><td>
-
-Client Id
-
-</td><td>
-
-Client identifier registered with the identity provider.
-
-</td></tr><tr><td class="sub-head" colspan="2">
-
-OAuth
-
-</td></tr><tr><td colspan="2">
-
-**Note:** The OAuth authentication method supports two credential types, each corresponding to a login mechanism configured on the Teradata side. Confirm the configured mechanism before selecting an option.
-
-</td></tr><tr><td>
-
-OAuth credential type
-
-</td><td>
-
-OAuth credential type to use with Teradata. -   Teradata Service Principal: Used for a secret-based login mechanism.
--   Access Token: Used for a JWT-based login mechanism.
-
-
-</td></tr><tr><td colspan="2">
-
-Teradata Service Principal fields
-
-</td></tr><tr><td>
-
-Client Id
-
-</td><td>
-
-Client identifier registered with the identity provider.
-
-</td></tr><tr><td>
-
-Client Secret
-
-</td><td>
-
-Client secret associated with the service principal.
-
-</td></tr><tr><td colspan="2">
-
-Access Token field
-
-</td></tr><tr><td>
-
-OAuth entity profile
-
-</td><td>
-
-OAuth entity profile associated with the application registry \(oauth\_entity table\) created using the data source or IdP credentials. Token management is handled by the platform's OAuth framework.
+ For field descriptions, see [Teradata authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/teradata-authentication-method-fields-zcc.md).
 
 </td></tr></tbody>
-</table>4.  Select **Connect**.
+</table>5.  Select **Connect**.
 
 
 ## Result
@@ -208,4 +134,9 @@ A test connection is made to the external data source, verifying that the connec
 If the connection succeeds, configure data steward access on the **Access Control** tab. See [Manage access to an established connection using roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/manage-access-connection-zcc.md).
 
 If the connection fails, verify the connection details with your data source administrator and try again.
+
+**Related topics**  
+
+
+[Teradata authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/teradata-authentication-method-fields-zcc.md)
 

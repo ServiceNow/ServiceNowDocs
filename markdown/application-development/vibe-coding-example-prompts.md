@@ -9,6 +9,7 @@ last_updated: "2026-06-16"
 reading_time_minutes: 6
 keywords: [reference, prompts, vibe coding, AI-assisted development, Build Agent, app development, business rules, security, user interface, governance, ATF, testing]
 breadcrumb: [Reference, Agentic development, Agentic development on the ServiceNow AI Platform, Building applications]
+category: Application Development
 ---
 
 # Example prompts for agentic development

@@ -1,6 +1,6 @@
 ---
-title: My overview tab in Control Tower
-description: The My overview tab in the Home page displays all active assets to the asset owner and the AI stewards for assets that they manage or own.
+title: My overview tab
+description: The My overview tab in the Home page of Super Intelligence Control Tower displays all active assets to the asset owner and the AI stewards for assets that they manage or own.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/my-overview-tab.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Product Owner portal, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Product Owner portal, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# My overview tab in Control Tower
+# My overview tab
 
-The **My overview** tab in the Home page displays all active assets to the asset owner and the AI stewards for assets that they manage or own.
+The **My overview** tab in the Home page of Super Intelligence Control Tower displays all active assets to the asset owner and the AI stewards for assets that they manage or own.
 
 ## Explore My overview tab
 

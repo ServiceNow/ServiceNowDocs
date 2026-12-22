@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-06-15"
 reading_time_minutes: 9
 keywords: [Mastercard, chargeback, dispute rules, fraud, reason codes, transaction data]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Dispute Rules Content Pack for Mastercard release notes

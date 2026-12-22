@@ -41,3 +41,5 @@ Role required: sn\_dex.admin
 5.  Select **Add Resolution**.
 
 
+**Parent Topic:**[DEX metric rule creation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)
+

@@ -9,6 +9,7 @@ last_updated: "2026-11-02"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring AI model providers, Configuring ServiceNow AI settings, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure allowed AI model providers
@@ -25,7 +26,7 @@ Provider settings apply to every AI system on your instance. Preview the impact 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **ServiceNow AI**.
 
 2.  Select the **AI model providers** tab.
 

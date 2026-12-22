@@ -1,19 +1,19 @@
 ---
 title: Configure forms for Simplified Change Management
-description: Review and configure the change forms that IT fulfiller staff use to create and manage changes. Use the Form Builder to customize form layouts, fields, and sections to match your organization's change processes.
+description: Customize the change forms that IT fulfiller staff use to create and manage changes, using Form Builder to adjust layouts, fields, and sections.
 locale: en-us
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/configure-forms-change-management.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [Change Management, forms configuration, form customization, Change Request, Form Builder]
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
 ---
 
 # Configure forms for Simplified Change Management
 
-Review and configure the change forms that IT fulfiller staff use to create and manage changes. Use the Form Builder to customize form layouts, fields, and sections to match your organization's change processes.
+Customize the change forms that IT fulfiller staff use to create and manage changes, using Form Builder to adjust layouts, fields, and sections.
 
 ## Before you begin
 
@@ -33,7 +33,7 @@ Pre-configured forms are available by default and helps fulfiller staff plan, ap
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Forms**. \[Omitted image "simplified-change-forms.png"\] Alt text: Change forms configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Forms**. \[Omitted image "simplified-change-forms.png"\] Alt text: Change forms configuration page
 
     The Forms configuration page is displayed. You can see options to navigate to the current change form configuration and customize them.
 

@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-08-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [procurement case management, case configuration, SPO configuration, case routing, Otto skills, Advanced Work Assignment]
 breadcrumb: [Configure Sourcing and Procurement Operations, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configuring case management in Sourcing and Procurement Operations
@@ -52,16 +53,16 @@ The **Advanced Work Assignment** node groups the following configurations:
 
 |Configuration|Description|
 |-------------|-----------|
-|AWA - Service Channels|Configure the Advanced Work Assignment \(AWA\) service channel to capture, queue, and surface procurement work items to specialists correctly.|
-|AWA - Assignment Rules|Configure AWA assignment rules to distribute queued procurement work items to specialists based on skills, load, and case attributes.|
-|AWA - Assignment Eligibility|Configure assignment eligibility to ensure only the right specialists or groups receive work from each AWA assignment rule.|
-|AWA - Presence State|Configure presence states to indicate when specialists are available to receive work.|
-|AWA - Rejection Reasons|Configure the rejection reasons specialists select, with optional mandatory-comment rules, when returning a pushed procurement work item.|
-|AWA - Queues|Configure named queues and their priority order to buffer and route procurement work items to specialists in a controlled way.|
+|AWA Service Channels|Configure the Advanced Work Assignment \(AWA\) service channel to capture, queue, and surface procurement work items to specialists correctly.|
+|AWA Assignment Rules|Configure AWA assignment rules to distribute queued procurement work items to specialists based on skills, load, and case attributes.|
+|AWA Assignment Eligibility|Configure assignment eligibility to ensure only the right specialists or groups receive work from each AWA assignment rule.|
+|AWA Presence States|Configure presence states to indicate when specialists are available to receive work.|
+|AWA Rejection Reasons|Configure the rejection reasons specialists select, with optional mandatory-comment rules, when returning a pushed procurement work item.|
+|AWA Queues|Configure named queues and their priority order to buffer and route procurement work items to specialists in a controlled way.|
 
 ## Playbooks
 
-Configure playbooks that guide fulfillers through the steps to resolve each procurement case type. Each playbook maps to a case type and defines the activities fulfillers must complete. Clicking a playbook opens it in the Playbook Designer in a new tab.
+Configure playbooks that guide fulfillers through the steps to resolve each procurement case type. Each playbook maps to a case type and defines the activities fulfillers must complete. Selecting a playbook opens it in the Playbook Designer in a new tab.
 
 ## Notifications
 

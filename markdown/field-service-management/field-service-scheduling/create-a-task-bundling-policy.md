@@ -38,7 +38,7 @@ Task bundling policies are groups of rules that dictate how work order tasks are
     |Task type|Task type table to apply to the rules in this policy.|
     |Order|Order of when this policy is applied to a task relative to other policies.|
     |Active|Option to make the policy active or inactive.|
-    |Sort by|Dictates how subtasks are sorted before bundling.|
+    |Sort by|Dictates how subtasks are sorted before bundling. When this field is empty, subtasks are sorted by location first, then by creation time \(sys\_created\_on\). When all subtasks share the same location, creation time determines their order.|
     |Minimum records|The minimum number of records enabled per bundle. The minimum value is 2.|
     |Maximum records|The maximum number of records enabled per bundle.|
     |Duration field|The duration type that this policy should target.|

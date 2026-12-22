@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-03-25"
 reading_time_minutes: 1
-breadcrumb: [Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Create playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Add translations for Playbooks
@@ -70,5 +70,5 @@ When the playbook runs, the translated content appears for agents in their user 
 
 \[Omitted image "playbook-translation-runtime.png"\] Alt text: The message translated into Spanish.
 
-**Parent Topic:**[Creating and managing Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/creating-managing-playbooks.md)
+**Parent Topic:**[Creating playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/creating-playbooks.md)
 

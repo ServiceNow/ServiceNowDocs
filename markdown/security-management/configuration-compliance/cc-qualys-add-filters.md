@@ -24,7 +24,10 @@ To help you gather this data, you might add Qualys parameters to help you import
 
 Without adding additional API calls or coding, this feature permits you to customize your HTTP Request information with Qualys parameters in your ServiceNow AI Platform. You modify or add these values on your HTTP Method record under the REST method for the supported Qualys integrations of the Qualys Vulnerability Integration.
 
-Role required: sn\_vul.vulnerability\_admin
+Roles required:
+
+-   sn\_vul.vulnerability\_admin: to configure the Qualys integration.
+-   admin: to view and edit the HTTP request parameters.
 
 ## Procedure
 

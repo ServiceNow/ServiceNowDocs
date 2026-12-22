@@ -11,6 +11,7 @@ last_updated: "2026-07-23"
 reading_time_minutes: 1
 keywords: [NLU, Utterances, entities, Virtual Agent, Designer, topic, intent]
 breadcrumb: [Creating a Virtual Agent topic, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Modify NLU utterances and entities for a Virtual Agent topic

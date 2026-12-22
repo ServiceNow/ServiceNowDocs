@@ -1,6 +1,6 @@
 ---
-title: Create an AI case in the Control Tower
-description: Create an AI case in the Control Tower by providing a detailed description, such as system behavior, affected users, and any relevant data. Ensure all necessary information, such as supporting attachments, is included for prompt resolution.
+title: Create an AI case
+description: Create an AI case in the Super Intelligence Control Tower by providing a detailed description, such as system behavior, affected users, and any relevant data. Ensure all necessary information, such as supporting attachments, is included for prompt resolution.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-case-in-the-ai-control-tower.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Create an AI case in the Control Tower
+# Create an AI case
 
-Create an AI case in the Control Tower by providing a detailed description, such as system behavior, affected users, and any relevant data. Ensure all necessary information, such as supporting attachments, is included for prompt resolution.
+Create an AI case in the Super Intelligence Control Tower by providing a detailed description, such as system behavior, affected users, and any relevant data. Ensure all necessary information, such as supporting attachments, is included for prompt resolution.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_case\_mgmt.ai\_case\_analyst or sn\_ai\_case\_mgmt.ai\_ca
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  Go to the **AI cases** dashboard.
 

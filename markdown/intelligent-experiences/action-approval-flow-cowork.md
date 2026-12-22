@@ -29,7 +29,7 @@ Every action passes through these controls in the following order:
 
 4.  For **Auto**, Arc prompts the user if the action is under a hard gate. Otherwise, the model reviewer approves the action or escalates it to the user.
 
-5.  When prompted, the user approves the action to run it or denies the action to block it.
+5.  When prompted, the user approves the action to run it or denies the action to block it.After a denial, Arc makes no further attempts on the same resource for the rest of the task, by any tool.
 
 6.  When the action runs, sandbox, network, connector scope, and file type rules limit what the action can access.
 

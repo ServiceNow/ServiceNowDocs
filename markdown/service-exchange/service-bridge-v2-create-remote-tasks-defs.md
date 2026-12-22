@@ -8,7 +8,7 @@ product: Service Exchange
 classification: service-exchange
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 9
+reading_time_minutes: 11
 breadcrumb: [Configure for providers, Service Exchange for Providers, Service Exchange]
 ---
 
@@ -94,7 +94,7 @@ Send attachments
 
 </td><td>
 
-If this check box is selected, if an attachment is added on the parent record, it’s sent to the remote task.**Note:** When data, such as an attachment or task, is shared with another instance through Service Exchange, it becomes part of that instance’s data. Service Exchange does not delete data on remote instances; the receiving instance must handle the deletion if required.
+Option to enable sending an attachment added on the parent record to the remote task.**Note:** When data, such as an attachment or task, is shared with another instance through Service Exchange, it becomes part of that instance’s data. Service Exchange does not delete data on remote instances; the receiving instance must handle the deletion if required.
 
 </td></tr><tr><td>
 
@@ -117,16 +117,18 @@ More detailed information about this remote task definition.
 
 5.  Open this new Remote task definition record.
 
-6.  On the **Inbound fields** related tab, select **New**.
+6.  On the **Inbound fields** related list, select **New**.
 
     Starting from Service Exchange version 2.2.x, an inbound field record is created with the source and target fields set as comments. This record enables comment-to-comment mappings for your RTD.
 
 7.  On the form, fill in the fields.
 
-    The inbound fields enable you to receive data from the consumer's instance when a remote task is created or updated.
+    Inbound fields receive data from the consumer instance when a remote task is created or updated.
 
-    **Note:** If the inbound field values are updated, the updated information is shown in a work note on the parent record.
+    **Note:**
 
+    -   If the inbound field values are updated, the updated information is shown in a work note on the parent record.
+    -   Mapping a non-journal field \(source\) to a journal field \(target\) isn't supported and creates empty journal entries. Consumers who want to send a non-journal value as a journal entry need a journal to journal inbound mapping, such as Work notes to Work notes. Add the mappings your consumers need.
 <table id="table_lkx_vzd_25b"><thead><tr><th>
 
 Field
@@ -161,22 +163,22 @@ Maximum length of the source field name.
 
 </td></tr><tr><td>
 
-Sync when
+Sync when suggestion
 
 </td><td>
 
-Enables you to specify when a target field on the remote task's parent record is directly updated. You can select:-   **Insert:** Updates the target field on the remote task's parent record only when the remote task is initially inserted.
+Enables you to specify when a target field on the remote task's parent record is directly updated. To view a description of each option on the form, point to the Sync when field label. You can select:-   **Insert:** Updates the target field on the remote task's parent record only when the remote task is initially inserted. Later updates to the field don't update the target field.
 -   **Insert or Update**: Updates the target field on the remote task's parent record every time the remote task is updated.
 -   **Never**: The inbound field never updates a target field on the remote task's parent record directly. For example, you can use this field for state mapping where a flow is used to convert the incoming value before updating the target field.
-**Note:** Irrespective of the option you select here, whenever an inbound field is updated, the changes are reflected in a worknote on parent record.
+The default value is Never.**Note:** Irrespective of the option you select here, whenever an inbound field is updated, the changes are reflected in a worknote on parent record.
 
 </td></tr><tr><td>
 
-Source Mapping tab
+Source Mapping
 
 </td><td>
 
-This tab is not displayed if you have selected the **Virtual** check box to define a virtual field mapping.
+This tab appears only when **Virtual** check box is selected to define a virtual field mapping.
 
 </td></tr><tr><td>
 
@@ -196,11 +198,11 @@ Field from the source table that is sent to another ServiceNow instance.Source f
 
 </td></tr><tr><td>
 
-Target Mapping tab
+Target Mapping
 
 </td><td>
 
-Displayed only in the following conditions:-   Sync when: You select **Insert** or **Insert or update**.
+This tab displays only in the following conditions:-   Sync when: You select **Insert** or **Insert or update**.
 -   Virtual: You select this check box to enable virtual field mapping.
 
 
@@ -218,7 +220,7 @@ Target field
 
 </td><td>
 
-Field from the target table that is sent to another ServiceNow instance.**Note:** If you are defining a virtual field mapping, the field you select in the target table is not present in the source table.
+Field from the target table that is sent to another ServiceNow instance.**Note:** If you're defining a virtual field mapping, the field you select in the target table is not present in the source table.
 
 </td></tr><tr><td>
 
@@ -249,7 +251,7 @@ Select this check box to enable virtual inbound field mapping. A virtual field i
 
 10. On the form, fill in the fields.
 
-    The outbound fields enable you to send data to the consumer's instance when a remote task is created or updated.
+    Outbound fields send data to the consumer instance when a remote task is created or updated.
 
 <table id="table_jfg_wzd_25b"><thead><tr><th>
 
@@ -289,10 +291,56 @@ Sync when suggestion
 
 </td><td>
 
-Enables you \(the provider\) to suggest to the consumer when a target field on the remote task's parent record should be directly updated. The consumer can change this setting before activating the definition-   **Insert:** Updates the target field on the remote task's parent record only when the remote task is initially inserted.
+Enables you \(the provider\) to suggest to the consumer when a target field on the remote task's parent record should be directly updated. The consumer can change this setting before activating the definition-   **Insert**: Updates the target field on the remote task's parent record only when the remote task is initially inserted. Later updates to the field don't update the target field.
 -   **Insert or Update**: Updates the target field on the remote task's parent record every time the remote task is updated.
 -   **Never**: The inbound field never updates a target field on the remote task's parent record directly. For example, you can use this field for state mapping where a flow is used to convert the incoming value before updating the target field.
+The default value is Never.
 
+</td></tr><tr><td>
+
+Conflict owner
+
+</td><td>
+
+Side whose value is kept when the same field is updated on both the provider and consumer instances before the updates sync.-   Provider: Keeps the provider instance value.
+-   Consumer: Keeps the consumer instance value.
+The default value is Provider.
+
+</td></tr><tr><td>
+
+Application
+
+</td><td>
+
+This is a read-only field and is set by default based on the application scope.
+
+</td></tr><tr><td>
+
+Remote task definition
+
+</td><td>
+
+Name of the remote task definition that this outbound field belongs to.
+
+</td></tr><tr><td>
+
+Active
+
+</td><td>
+
+This field is enabled by default.
+
+</td></tr><tr><td>
+
+Virtual
+
+</td><td>
+
+Select this check box to enable virtual inbound field mapping. A virtual field is a field that is present in the target table but does not exist in the source table.
+
+ When a source table doesn’t contain a field that exists on a target table, the field is configured as a virtual field. The values specified for the virtual field are passed from the source instance to the target instance.
+
+ The target field can be updated either by using the Virtual Outbound option described in the [Create a transform in Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-create-transform.md) or by using the `updateVirtualField API`.
 
 </td></tr><tr><td>
 
@@ -304,11 +352,11 @@ Option to enable synchronization of all existing comments to the target task whe
 
 </td></tr><tr><td>
 
-Source Mapping tab
+Source Mapping
 
 </td><td>
 
-This tab is not displayed if you have selected the **Virtual** check box to define a virtual field mapping.
+This tab appears only when **Virtual** check box is selected to define a virtual field mapping.
 
 </td></tr><tr><td>
 
@@ -330,21 +378,21 @@ Field from the source table that is sent to another ServiceNow instance.Source f
 
 </td></tr><tr><td>
 
-Target Mapping tab
+Target Mapping
 
 </td><td>
 
-Displayed only in the following conditions:-   Sync when: You select **Insert** or **Insert or update**.
+This tab displays only in the following conditions:-   Sync when: You select **Insert** or **Insert or update**.
 -   Virtual: You select this check box to enable virtual field mapping.
 
 
 </td></tr><tr><td>
 
-Target table \(read-only\)
+Target table
 
 </td><td>
 
-The Consumer table that you selected while creating the remote task definition.
+The Consumer table that you selected while creating the remote task definition. This is a read-only field.
 
 </td></tr><tr><td>
 
@@ -352,7 +400,7 @@ Target field
 
 </td><td>
 
-Field from the target table that is sent to another ServiceNow instance.**Note:** If you are defining a virtual field mapping, the field you select in the target table is not present in the source table.
+Field from the target table that is sent to another ServiceNow instance.**Note:** If you're defining a virtual field mapping, the field you select in the target table is not present in the source table.
 
 </td></tr><tr><td>
 
@@ -375,9 +423,11 @@ Select this check box to enable virtual inbound field mapping. A virtual field i
  The target field can be updated either by using the Virtual Outbound option described in the [Create a transform in Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-create-transform.md) or by using the `updateVirtualField API`.
 
 </td></tr></tbody>
-</table>11. Click **Submit**.
+</table>    **Note:** Mapping a non-journal field \(source\) to a journal field \(target\) isn't supported and creates empty journal entries. To send a non-journal value as a journal entry, write the value to a journal field on your instance and map journal to journal.
 
-12. On the **Consumer criteria** related tab, click **New**.
+11. Select **Submit**.
+
+12. On the **Consumer criteria** related list, select **New**.
 
 13. On the form, fill in the fields.
 
@@ -412,4 +462,6 @@ You can create multiple configuration revisions of this published remote task de
 
 
 [Remote tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-remote-task-overview.md)
+
+[Journal field frameworks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-expolre-journal-field-framework.md)
 

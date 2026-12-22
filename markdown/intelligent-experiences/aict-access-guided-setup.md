@@ -9,6 +9,7 @@ last_updated: "2026-07-27"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Guided setup, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Access guided setup
@@ -27,25 +28,25 @@ The **Get started with Super Intelligence Control Tower** widget on the **Home**
 
 1.  Launch the guided setup experience from the **Home** page in Control Tower or the **Admin Home** page.
 
-<table><thead><tr><th align="left" id="d195103e89">
+<table><thead><tr><th align="left" id="d208249e91">
 
 Option
 
-</th><th align="left" id="d195103e92">
+</th><th align="left" id="d208249e94">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d195103e98">
+</th></tr></thead><tbody><tr><td id="d208249e100">
 
 **Home page in Control Tower**
 
 </td><td>
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 2.  In the **Get started with Super Intelligence Control Tower** widget, select **Set up now** to open guided setup, or select **Continue** to pick up where you left off.
 
 
-</td></tr><tr><td id="d195103e139">
+</td></tr><tr><td id="d208249e141">
 
 **Admin Home**
 

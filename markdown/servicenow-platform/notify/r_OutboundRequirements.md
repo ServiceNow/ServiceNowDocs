@@ -25,7 +25,7 @@ These requirements apply to any number that receives a Notify phone call or mess
 
 These requirements apply to all outbound communication initiated through Notify, such as by using Notify workflow activities or the Notify JavaScript API.
 
-Invalid numbers prevent Notify workflows from running and cause an error to be logged. Set the **glide.notify.debug** property to true to create detailed error logs.
+Invalid numbers stop Notify workflows from running and cause an error to be logged. Set the **glide.notify.debug** property to true to create detailed error logs.
 
 **Parent Topic:**[Using Notify with SMS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/c_NotifySMS.md)
 

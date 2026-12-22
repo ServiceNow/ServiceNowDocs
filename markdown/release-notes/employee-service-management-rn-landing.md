@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Employee Service Management release notes
@@ -25,5 +25,5 @@ The Unified Employee Experience has new and updated applications and features in
 -   **[ServiceNow Otto for Workplace Service Delivery \(WSD\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/wsd-na-rn.md)**  
 The ServiceNow® ServiceNow Otto for Workplace Service Delivery \(WSD\) application enables workplace agents to summarize case information, generate resolution notes, and summarize the chat information for an interaction. Your workplace agents can review the chat and case context to propose resolutions quickly to your customers. ServiceNow Otto for WSD was enhanced and updated in the Australia release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

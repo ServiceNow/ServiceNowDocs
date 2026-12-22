@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/sema
 release: australia
 topic_type: concept
 last_updated: "2026-03-25"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [semantic layer, tuning, AI Data Explorer, query generation]
 breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
@@ -49,13 +49,17 @@ Tune the semantic layer when:
 ## Validation and iteration process
 
 1.  Through communication with the user who is reporting an issue, find out what their query \([utterance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/now-assist-platform-analytics-glossary.md)\) is, what sort of response they expected, and how the actual response differed from their expectations.
-2.  Open **Query Generation** &gt; **Logs** and find the log that matches the user name, utterance, and date submitted. Capture the response and any error message. See [Query Generation logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/query-generation-logs.md).
-3.  If results are wrong for only some users, verify read ACL access to the intended table and fields before retuning. Also see [Enabling access to protected scope applications for AI Data Explorer and Query Generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-aide-secure-scope-apps.md).
-4.  Classify the failure as entity, dimension, segment, or ACL.
-5.  Apply one targeted tuning change.
-6.  Retest the same utterance.
-7.  Check **Query Generation** &gt; **Logs** and confirm the improved match path.
-8.  Repeat only if still incorrect.
+2.  Open the logs of the higher-level application that was used to call Query Generation. For example, if the query was originally in an AI Data Explorer exploration, check the AI Data Explorer logs on the PAAI Canvas logs \[paai\_canvas\_log\] table.
+3.  Open **Query Generation** &gt; **Logs** and find the log that matches the user name, utterance, and date submitted. Capture the response and any error message. See [Query Generation logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/query-generation-logs.md).
+4.  Look up the error messages in [Query Generation error messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/query-gen-error-messages.md).
+5.  Classify the failure as entity, dimension, segment, or ACL based on the error message and other clues. For example, if a query fails only for some users, there is a good chance it is an ACL issue.
+6.  If ACL access is suspected, compare the user's roles to the ACL rules for the target table or column. Also see [Enabling access to protected scope applications for AI Data Explorer and Query Generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-aide-secure-scope-apps.md).
+7.  If an entity issue is suspected, make sure the target table is in the semantic layer. See [Add a table to the semantic data layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/add-table-semantic-layer.md). If the problem isn't in the semantic layer, check whether your organization uses terminology that differs from the platform table. You might need to create a segment or an [NLQ Synonym](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/create-nlq-synonym.md).
+8.  If a dimension issue is suspected, check the Dimensions \[sn\_query\_gen\_dimension\] table to see whether the target column is in the semantic layer. If not, check whether the column is a supported field type. See [Unsupported field types in Query Generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/querygen-unsupported-field-types.md). Also check the ACL rules on the column. Lastly, check whether your organization uses terminology that differs from the column label. You might need to create a segment or an [NLQ Synonym](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/create-nlq-synonym.md).
+9.  Apply one targeted tuning change.
+10. Retest the same utterance.
+11. Check **Query Generation** &gt; **Logs** and confirm the improved match path.
+12. Repeat only if still incorrect.
 
 -   **[Query Generation Health page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/querygen-health-page.md)**  
 The health page shows the state of the Now LLM and AI Search, along with the states of Query Generation system properties, enabled products, and dependency plugins.

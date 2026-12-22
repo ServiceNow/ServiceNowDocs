@@ -1,6 +1,6 @@
 ---
 title: Planning your AI strategy
-description: Define AI strategic priorities, set measurable goals, and track planning items and costs to align your AI investments with organizational objectives.
+description: Define AI strategic priorities, set measurable goals, and track planning items and costs in Super Intelligence Control Tower to align your AI investments with organizational objectives.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-planning-ai-strategy.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-04-17"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Planning your AI strategy
 
-Define AI strategic priorities, set measurable goals, and track planning items and costs to align your AI investments with organizational objectives.
+Define AI strategic priorities, set measurable goals, and track planning items and costs in Super Intelligence Control Tower to align your AI investments with organizational objectives.
 
 ## Why strategic planning matters for AI
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Access the published TRM catalog knowledge base
@@ -20,7 +20,7 @@ Role required: sn\_apm.apm\_user
 
 ## About this task
 
-When a TRM catalog is published, it becomes available as knowledge base content. You must have access to the knowledge base where the catalog is published. It depends on the catalog access type. If it is an internal catalog, it requires a sign in. If it is a public catalog, it can be accessed without signing in. The public catalogs can be exposed to anonymous users and can be linked from internet-facing sites depending on portal setup.
+When a TRM catalog is published, it becomes available in a knowledge base on the knowledge portal. You must have access to the knowledge base where the catalog is published. It depends on the catalog access type. If it is an internal catalog, it requires a sign in. If it is a public catalog, it can be accessed without signing in. The public catalogs can be exposed to anonymous users and can be linked from internet-facing sites depending on portal setup.
 
 ## Procedure
 
@@ -32,14 +32,12 @@ When a TRM catalog is published, it becomes available as knowledge base content.
 
 4.  Select **All**.
 
-5.  Open the catalog for which you want to access the knowledge base article.
+5.  Open the catalog for which you want to access the knowledge article.
 
 6.  Select the catalog link on the **Details** tab of the Publishing Configuration page.
 
     \[Omitted image "access-cat-link.png"\] Alt text: Access the published TRM catalog knowledge base
 
-
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/working-with-publishing-center.md)
 
 **Related topics**  
 
@@ -48,7 +46,7 @@ When a TRM catalog is published, it becomes available as knowledge base content.
 
 [Create a configuration to publish TRM data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/config-trm-data-to-publish.md)
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
 
 [Republish a TRM catalog after updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/republish-trm-cat.md)
 

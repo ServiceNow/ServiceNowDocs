@@ -21,6 +21,7 @@ You can monitor your AI spend and usage to optimize licensing and reduce costs a
 
 Monitor your AI spend and usage by performing the following tasks:
 
--   [View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md)
+-   [View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md)
+-   [View your team's AI spend](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-team-ai-spend.md)
 -   [Review AI spend alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/review-resolve-alerts.md)
 

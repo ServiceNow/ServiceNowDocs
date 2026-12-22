@@ -45,7 +45,7 @@ Conditions
 </td><td>
 
 Conditions determine when a page variant is displayed. The CSM centered chat interaction record page variant has the following conditions:-   **table = interaction**: Limits the use of the CSM centered chat interaction page variant to records from the Interaction \[interaction\] table.
--   **csm.isChatCenteredInteractionVisible = true**: Stores the result of the system's evaluation of the UX Page property that determines user roles.
+-   **csm.isCenteredChatInteractionVisible = true**: Stores the result of the system's evaluation of the UX Page property that determines user roles.
 
 If these conditions are met, the system displays the CSM centered chat interaction record page variant.
 
@@ -67,7 +67,7 @@ For more information, see [Learn about audiences](https://raw.githubusercontent.
 To access the settings for the CSM centered chat interaction record page:
 
 1.  Navigate to **All** &gt; **Now Experience Framework** &gt; **UI Builder**.
-2.  Select the **CRM Workspace** experience.
-3.  In the Record section of the Pages and variants list, select **CSM centered chat interaction page**.
+2.  Select the **CSM/FSM Configurable Workspace** experience.
+3.  In the Record section of the Pages and variants list, select **CSM centered chat interaction record page**.
 4.  Select **Settings** at the top of the page.
 

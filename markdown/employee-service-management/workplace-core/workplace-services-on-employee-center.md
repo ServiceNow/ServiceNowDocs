@@ -50,8 +50,6 @@ The base taxonomy - Employee, is installed when you install the Employee Experie
 **Related topics**  
 
 
-[]()
-
 [Virtual Agent for Workplace Service Delivery]()
 
 [Setting up Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-emp-center.md)

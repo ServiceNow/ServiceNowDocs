@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 4
 breadcrumb: [Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Add a supplier

@@ -11,6 +11,7 @@ last_updated: "2026-06-09"
 reading_time_minutes: 1
 keywords: [Industrial Analytics and Reporting, SQDC Analytics, shopfloor insights]
 breadcrumb: [Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Using Industrial Analytics and Reporting

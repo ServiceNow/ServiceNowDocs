@@ -59,7 +59,7 @@ Role required:
 
 11. In Action 15, block the malicious Source IPs.
 
-12. In Action 16, get help from the IT Support Team to the release the account and bring it back to operational standards.
+12. In Action 16, get help from the IT Support Team to release the account and bring it back to operational standards.
 
 13. In Action 17, document the findings so far.
 

@@ -17,6 +17,8 @@ This AI agent manages the end-to-end process of formally logging IT support requ
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 This agent first attempts to resolve the problem with self-service solutions. If the problem persists, it drafts a structured IT support incident, confirms the details with the user for accuracy, and creates the official record for tracking.
 
 1.  Greet the user and gather information about the issue.

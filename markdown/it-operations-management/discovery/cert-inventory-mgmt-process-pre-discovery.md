@@ -8,7 +8,7 @@ product: Discovery
 classification: discovery
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Process flow, Explore, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
@@ -29,7 +29,7 @@ The following fields are pulled from the XML payload and verified in java code f
 
 ## Discovery via URL
 
-The Certificate URL \(sn\_disco\_certmgmt\_cert\_url\) table holds a list of URLs to target for certificate discovery. Each record also has an optional reference to the Unique Certificate \(cmdb\_ci\_certificate\) table, to see what certificate is related to the given URL definition. The necessary parameters from the Discovery Schedule are combined to create and initialize the Discovery status. The CertificateDiscoveryFromURLScan probe discovers the certificate chain for each of the URLs in the batch and outputs an XML payload that contains the certificate chain for each certificate. It also adds a new record into the Discovered Certificate \(sn\_disco\_certmgmt\_certificate\_history\) table.
+The Certificate URL \(sn\_disco\_certmgmt\_cert\_url\) table holds a list of URLs to target for certificate discovery. Each record also has an optional reference to the Unique Certificate \(cmdb\_ci\_certificate\) table, to see what certificate is related to the given URL definition. The necessary parameters from the Discovery Schedule are combined to create and initialize the Discovery status. The URL Certificate Scan \(URLCertificateScanProbe\) probe discovers the certificate chain for each URL in the batch. It outputs an XML payload containing the certificate chain for each certificate. It also adds a new record into the Discovered Certificate \(sn\_disco\_certmgmt\_certificate\_history\) table.
 
 ## Discovery via Import Certificates \(Version 1.1.7 Certificate Inventory and Management\)
 
@@ -38,7 +38,7 @@ The Import certificates are discovered through the Import SSL Certificate patter
 -   Host name/IP where the certificates are hosted
 -   Folder where certificates are located
 -   TLS\_keepOriginalCertificate: Setting this parameter to true may lead to increased payload size, potentially causing out-of-memory issues.
--   Mid\_temp\_folder: The temporary folder on the MID Server where files will be temporarily copied.
+-   **temp\_certificates\_folder**: The temporary folder on the MID Server where files are temporarily copied.
 
 **Note:** Auto-select MID Server option is NOT supported for Windows and Linux mid combinations. If the MID Server is used for storing the original certificates files, then Host name/IP should be set to blank or localhost and the particular MID Server should be selected for the Discovery schedule.
 
@@ -48,20 +48,22 @@ After the Certificate Inventory and Management credential is set up with either 
 
 ca\_api\_url and ca\_api\_version are optional parameters. If these parameters are left empty inside pattern parameters, default values will be used. The default values include:
 
--   DigiCert - Certificate Management \(ca\_api\_version = v2, ca\_api\_url = https://certcentral.digicert.com/services/\)
+-   DigiCert - Certificate Management \(ca\_api\_version = v2, ca\_api\_url = `https://certcentral.digicert.com/services/`\)
 -   Entrust - Certificate Management \(ca\_api\_version = v2, ca\_api\_url = https://api.entrust.net/enterprise/\)
 -   GoDaddy - Certificate Management \(ca\_api\_version = v1, ca\_api\_url = https://api.godaddy.com/\)
 -   Sectigo - Certificate Management \(ca\_api\_version = v1, ca\_api\_url = https://cert-manager.com/api/ssl/\)
 
 The arguments for GoDaddy, DigiCert, Entrust, and Sectigo patterns are as follows. Starting from Version 1.2.0, you have the capability to scan Sectigo and Entrust Certificate Authorities \(CAs\).
 
--   Start\_offset: The offset position for reading certificates from CA authorities, with a default value of 0.
--   Limit: The number of certificates to be read from the start\_offset, with a default value of 1500.
--   CredentialAlias: The name of the Credential Alias or Tag linked to the CA credentials, added in the serverless execution pattern configuration.
+-   **ca\_api\_url**: The base URL for the CA REST API. If left empty, the default value for the selected CA is used.
+-   **ca\_api\_version**: The API version for the selected CA. If left empty, the default value for the selected CA is used.
+-   **start\_offset**: The offset position for reading certificates from CA authorities, with a default value of 0.
+-   **limit**: The number of certificates to be read from the start\_offset, with a default value of 1500.
+-   **credentialsAlias**: The name of the credential alias or tag linked to the CA credentials, added in the serverless execution pattern configuration.
 
-    If the TLS\_keepOriginalCertificate parameter is set to true, the certificate file is attached to the Certificate CI. This may increase payload size, potentially causing out-of-memory issues.
+    If the **TLS\_keepOriginalCertificate** parameter is set to true, the certificate file is attached to the Certificate CI. This may increase payload size, potentially causing out-of-memory issues.
 
--   IncludeCertStatus: A parameter for specifying additional certificate states to discover, in addition to the defaults.
+-   **include\_cert\_status** \(Sectigo: **includeCertStatus**\): A parameter for specifying additional certificate states to discover, in addition to the defaults.
 
 <table id="table_oxz_j2d_j1c"><thead><tr><th>
 
@@ -87,7 +89,7 @@ DigiCert and GoDaddy
 
 </td><td>
 
--   Active
+-   Issued
 -   Expired
 -   Revoked
 -   Canceled
@@ -108,7 +110,13 @@ Entrust
 </table>    You can include multiple certificate statuses by separating each with commas.
 
 
-**Note:** The State field in the Unique Certificate \(cmdb\_ci\_certificate\) table denotes the life cycle state of the certificate, not the raw state returned by the CA though API. Certificates discovered with a CA status of issued, valid, expired, or canceled, are all denoted with the State value Issued. The State field doesn't include an expired value. To identify certificates that have expired, use the Valid to value rather than the State value.
+**Note:** The State field in the Unique Certificate \(cmdb\_ci\_certificate\) table denotes the life cycle state of the certificate, not the raw state returned by the CA through the API. The following rules apply when mapping CA status values to the State field:
+
+-   A CA status of **active** maps to **Issued**.
+-   CA status values of **revoked**, **installed**, and **retired** retain their value.
+-   Any other CA status value maps to **other**.
+
+The State field doesn't include an expired value. To identify certificates that have expired, use the Valid to value rather than the State value.
 
 After the pre-discovery phase is complete, move on to the [post-discovery phase](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cert-inventory-mgmt-process-post-discovery.md).
 

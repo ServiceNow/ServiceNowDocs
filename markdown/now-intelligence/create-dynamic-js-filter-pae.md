@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-05-01"
 reading_time_minutes: 5
+keywords: [JavaScript filter, dynamic filter, script include, filter criteria]
 breadcrumb: [Filter data visualizations with the condition builder, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

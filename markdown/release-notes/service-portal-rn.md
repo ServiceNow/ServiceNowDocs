@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-11-10"
 reading_time_minutes: 2
 keywords: [Service Portal release notes Australia]
-breadcrumb: [ServiceNow AI Platform user interface release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow AI Platform user interface release notes, Product release notes]
 ---
 
 # Service Portal release notes

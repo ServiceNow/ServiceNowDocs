@@ -20,6 +20,10 @@ View real‑time traffic and other map overlays in Dispatcher Workspace to asses
 
 Role required: wm\_dispatcher
 
+## About this task
+
+**Note:** To show map overlays, use Google Maps as your map provider.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Field Service** &gt; **Dispatching** &gt; **Dispatcher Workspace**.
@@ -30,15 +34,15 @@ Role required: wm\_dispatcher
 
 4.  Choose from the following options.
 
-<table id="choicetable_rtg_3ss_mhc"><thead><tr><th align="left" id="d36589e104">
+<table id="choicetable_rtg_3ss_mhc"><thead><tr><th align="left" id="d37504e110">
 
 Option
 
-</th><th align="left" id="d36589e107">
+</th><th align="left" id="d37504e113">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d36589e113">
+</th></tr></thead><tbody><tr><td id="d37504e119">
 
 **Traffic**
 
@@ -46,7 +50,7 @@ Result
 
 Displays real‑time traffic conditions on the map.
 
-</td></tr><tr><td id="d36589e122">
+</td></tr><tr><td id="d37504e128">
 
 **Agent markers**
 
@@ -54,7 +58,7 @@ Displays real‑time traffic conditions on the map.
 
 Displays agent locations on the map.
 
-</td></tr><tr><td id="d36589e131">
+</td></tr><tr><td id="d37504e137">
 
 **Task markers**
 
@@ -62,7 +66,7 @@ Displays agent locations on the map.
 
 Displays task locations on the map.
 
-</td></tr><tr><td id="d36589e140">
+</td></tr><tr><td id="d37504e146">
 
 **Event markers**
 

@@ -61,15 +61,15 @@ Install the Document Intelligence for Accounts Payable Operations Content Pack f
 
     6.  Select **Define Availability** and choose one of the following options.
 
-<table id="choicetable_rhm_hxq_1fc"><thead><tr><th align="left" id="d206070e358">
+<table id="choicetable_rhm_hxq_1fc"><thead><tr><th align="left" id="d210912e357">
 
 Option
 
-</th><th align="left" id="d206070e361">
+</th><th align="left" id="d210912e360">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d206070e367">
+</th></tr></thead><tbody><tr><td id="d210912e366">
 
 **Skill is always available**
 
@@ -77,7 +77,7 @@ Description
 
 The skill is always available to users.
 
-</td></tr><tr><td id="d206070e376">
+</td></tr><tr><td id="d210912e375">
 
 **Customize skill availability**
 
@@ -90,15 +90,15 @@ The skill is available only when the certain conditions are met \(default\).Use 
 
     2.  Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_fhc_qxq_1fc"><thead><tr><th align="left" id="d206070e412">
+<table id="choicetable_fhc_qxq_1fc"><thead><tr><th align="left" id="d210912e411">
 
 Option
 
-</th><th align="left" id="d206070e415">
+</th><th align="left" id="d210912e414">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d206070e421">
+</th></tr></thead><tbody><tr><td id="d210912e420">
 
 **In-product desktop**
 
@@ -106,7 +106,7 @@ Description
 
 AI skills are displayed on forms and workspaces.
 
-</td></tr><tr><td id="d206070e430">
+</td></tr><tr><td id="d210912e429">
 
 **panel**
 

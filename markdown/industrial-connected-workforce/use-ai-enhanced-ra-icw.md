@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Use, AI Enhanced Recommended Actions for ICW, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Contextualize an external document for a deviation in the Digital Factory Workspace

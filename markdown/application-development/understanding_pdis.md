@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/understanding\_pdis.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-11-30"
+reading_time_minutes: 3
 breadcrumb: [Personal developer instance guide, Learning about developing on the ServiceNow AI Platform, Building applications]
 ---
 
@@ -41,7 +41,9 @@ In addition, you should also be aware of the following:
 -   PDIs cannot work with Machine Learning, Instance Data Replication, or MetricBase.
 -   Many ServiceNow® Store applications cannot be installed on PDIs.
 
-## Mainentance
+**Note:** If you're experiencing issues or your PDI is unexpectedly not available, check the [Developer section of the ServiceNow Community](https://www.servicenow.com/community/developer/ct-p/Developer) for current information.
+
+## Maintenance
 
 ServiceNow® occasionally needs to perform maintenance on the underlying infrastructure associated with PDIs. Maintenance includes updating and patching software, firmware, and replacing hardware. During maintenance, your PDI may not be accessible. The length of time required for maintenance depends on the type of maintenance. If available, the My Instance page indicates the expected completion time for planned maintenance. Your work and data on your PDI is unaffected by planned maintenance.
 

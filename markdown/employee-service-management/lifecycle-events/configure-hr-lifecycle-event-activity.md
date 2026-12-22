@@ -7,7 +7,7 @@ release: australia
 product: Lifecycle Events
 classification: lifecycle-events
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 33
 breadcrumb: [Configure a lifecycle event, Building a lifecycle event, Use, Lifecycle Events, Employee Journey Management, HR Service Delivery, Employee Service Management]
 ---
@@ -20,7 +20,7 @@ Create or modify a lifecycle event activity. Lifecycle Events activities can be 
 
 Role required: sn\_hr\_le.activity\_writer and membership in the owning group that owns the activity.
 
-Each activity must be associated with an owning group. If the activity has a targeted audience, you can use audience records to define the conditions or criteria that the subject person of a lifecycle event case must meet for the activity to trigger on their behalf. Each activity is associated with a single activity set.
+Each activity must be associated with an owning group. If the activity has a targeted audience, use audience records to define the conditions the subject person of a lifecycle event case must meet. Those conditions determine whether the activity triggers on their behalf. Each activity is associated with a single activity set.
 
 ## Procedure
 

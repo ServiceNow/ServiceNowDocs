@@ -11,6 +11,7 @@ last_updated: "2026-05-17"
 reading_time_minutes: 2
 keywords: [SQDC Analytics, Delivery indicators, IGT completion, CIL, deviations, RCA aging]
 breadcrumb: [Industrial Analytics and Reporting, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # SQDC Analytics Delivery dashboard indicators

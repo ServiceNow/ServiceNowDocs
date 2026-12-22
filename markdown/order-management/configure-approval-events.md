@@ -9,6 +9,8 @@ last_updated: "2026-06-29"
 reading_time_minutes: 7
 keywords: [approvals, approval events, event access, stage transition, configuration]
 breadcrumb: [Set up the environment to manage approvals, Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure approval events

@@ -8,7 +8,7 @@ product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Configure, Hardware Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -94,10 +94,15 @@ The base system contains the Life cycle mapping \[life\_cycle\_mapping\] table t
 |Missing|Missing \| Lost|
 |In stock \| Pending certificate|End of Operation \| Pending Certificate|
 |In stock \| Pending donation|End of Operation \| Pending Donation|
+|Retired \| Recalled|End of Life \| Recalled|
+|In stock \| In repair|Inventory \| In Repair|
+|In use \| In repair|Operational \| In Repair|
+|In use \| Is shutdown|Operational \| Is Shutdown|
+|In use \| Pending repair|Operational \| Pending Repair|
 
 ## CSDM life-cycle fields on the forms
 
-The synchronization between the legacy fields and the CSDM life-cycle fields is bi-directional for both product model and asset. However, note the following points about the availability of the CSDM fields on the forms:
+The synchronization between the legacy fields and the CSDM life-cycle fields is bi-directional for both product model and asset. The synchronization runs only when the **csdm.lifecycle.migration.activated** system property is set to **true**. However, note the following points about the availability of the CSDM fields on the forms:
 
 -   On the Model form, both **Life cycle stage** and **Life cycle stage status** fields are shown.
 -   On the Asset form, the CSDM life-cycle fields aren't shown.
@@ -106,7 +111,7 @@ The synchronization between the legacy fields and the CSDM life-cycle fields is 
 
 If you have opted-in to CSDM in the releases before Xanadu, synchronization of the CSDM life-cycle fields between the asset and CI happens through the legacy fields. However, when you upgrade to Xanadu, you can also opt in to directly synchronize the CSDM life-cycle fields between the asset and CI.
 
-From the Xanadu release onward, when you opt in to CSDM, the life-cycle fields are directly synchronized between the asset and CI.
+When you opt in to CSDM, the **csdm.lifecycle.sync.between.ci.and.asset.activated** system property controls how the asset and CI life cycle fields synchronize. When the property is false \(default\), the fields synchronize through the legacy State and Substate fields. When the property is true, the Life cycle stage and Life cycle stage status fields synchronize without the legacy fields.
 
 For more details on synchronization of life-cycle fields, see [How life-cycle values for Asset, CI, and IBI are synchronized](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/cmdb-asset-CI-IBI-sync-options.md).
 

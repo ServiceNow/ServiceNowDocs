@@ -9,13 +9,14 @@ last_updated: "2026-04-28"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Control Tower playbooks
 
 Drive the lifecycle and approval workflows for AI assets using playbooks in Control Tower.
 
-Playbooks define the structured workflows that guide AI stewards and asset owners through asset onboarding, offboarding, and approval. The playbooks are active by default and can't be edited from within Control Tower. To modify a playbook's logic or steps, open it in Workflow Studio by selecting the playbook.
+Playbooks define the structured workflows that guide AI stewards and AI product owners through asset onboarding, offboarding, and approval. The playbooks are active by default and can't be edited from within Control Tower. To modify a playbook's logic or steps, open it in Workflow Studio by selecting the playbook.
 
 **Important:**
 

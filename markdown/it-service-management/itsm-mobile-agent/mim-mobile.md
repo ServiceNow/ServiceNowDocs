@@ -16,7 +16,9 @@ breadcrumb: [ITSM Mobile Agent, IT Service Management]
 
 As a major incident manager you can quickly review active major incidents or proposed major incidents and act upon them.
 
-As a major incident manager, you can also view and access the ongoing conference calls for current major incidents with the ability to start, join or end conference calls.
+As a major incident manager, you can also view and access the ongoing conference calls for current major incidents. You can start, join or end conference calls.
+
+**Note:** The major incident applet and features are available in ITSM Mobile Agent only if the Incident Management - Major Incident Management plugin \(com.snc.incident.mim\) plugin is activated on your instance. For more information, see [Activate Major Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/incident-management/activate-major-incident-management-plugin.md).
 
 The major incident application contains the applets and folders as in the below table.
 

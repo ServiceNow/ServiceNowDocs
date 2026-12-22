@@ -8,8 +8,8 @@ product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 3
-breadcrumb: [Manage supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
+reading_time_minutes: 2
+breadcrumb: [Managing supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Case playbook for specific supplier case types
@@ -18,7 +18,7 @@ Source-to-Pay Workspace includes a generic case playbook to complete supplier ca
 
 ## Case playbook for supplier cases
 
-The case playbook provides step-by-step guidance for completing specific types of supplier cases. The case playbook includes a generic supplier case flow containing various stages and activities that you must complete to close the supplier case. For more information, see Interact with Playbook.
+The case playbook provides step-by-step guidance for completing specific types of supplier cases. The case playbook includes a generic supplier case flow containing various stages and activities that you must complete to close the supplier case.
 
 When a supplier contact submits a request using the supplier catalog item from the Supplier Collaboration Portal or when a supplier manager or fulfiller creates a case from the Source-to-Pay Workspace, the application opens the case on the **Playbook** tab on the Details page.
 
@@ -112,12 +112,12 @@ As a supplier manager or fulfiller, you can update the state of the case and clo
 -   Select **Complete case**.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Manage supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)
+</table>**Parent Topic:**[Managing supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)
 
 **Related topics**  
 
 
-[Manage supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)
+[Managing supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)
 
 [Configure due dates for supplier cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configure-case-due-date.md)
 

@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-11-02"
 reading_time_minutes: 3
 keywords: [AIOps Supervisor, AIOps AI Specialist, ITOM AIOps, Service Operations Workspace, Event Management]
-breadcrumb: [Manage the AI specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Manage the AI specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
 # Overseeing AIOps AI Specialist in Service Operations Workspace

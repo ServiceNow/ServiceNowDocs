@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [data visualization library, library exploration, data visualizations]
 breadcrumb: [Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

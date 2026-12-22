@@ -9,6 +9,8 @@ last_updated: "2026-05-24"
 reading_time_minutes: 1
 keywords: [self-service quote, Partner Portal, quote management]
 breadcrumb: [Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote creation via Self-Service

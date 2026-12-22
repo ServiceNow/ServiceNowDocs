@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Retail store plans tracking, Retail store plans, Explore, Retail]
+category: translation-type:source
 ---
 
 # Scenarios for tracking store plans

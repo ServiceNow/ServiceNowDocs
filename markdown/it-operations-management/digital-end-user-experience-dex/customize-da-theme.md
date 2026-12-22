@@ -30,15 +30,15 @@ Role required: sn\_dex\_desktop.admin
 
     **Note:** Employee Center \(EC\) Theme is the default theme applied for Desktop Assistant.
 
-<table id="choicetable_eqs_cbd_phc"><thead><tr><th align="left" id="d315426e170">
+<table id="choicetable_eqs_cbd_phc"><thead><tr><th align="left" id="d326451e170">
 
 Method
 
-</th><th align="left" id="d315426e173">
+</th><th align="left" id="d326451e173">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d315426e179">
+</th></tr></thead><tbody><tr><td id="d326451e179">
 
 **Apply another available theme**
 
@@ -52,7 +52,7 @@ The selected theme is updated in the **Theme** field of the Desktop Assistant fo
 3.  Select **Update**.
 
 
-</td></tr><tr><td id="d315426e224">
+</td></tr><tr><td id="d326451e224">
 
 **Customize the default theme by modifying specific CSS variables**
 
@@ -67,7 +67,7 @@ The selected theme is updated in the **Theme** field of the Desktop Assistant fo
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d315426e294">
+</td></tr><tr><td id="d326451e294">
 
 **Customize a theme other than the default theme**
 

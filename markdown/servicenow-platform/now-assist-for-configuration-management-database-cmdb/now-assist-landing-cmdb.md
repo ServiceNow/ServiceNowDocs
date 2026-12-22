@@ -1,90 +1,279 @@
 ---
 title: ServiceNow Otto for Configuration Management Database \(CMDB\)
-description: Use ServiceNow Otto for Configuration Management Database \(CMDB\) to improve the quality of CMDB data, search the CMDB quickly, find and remedy issues with Service Graph Connector import sets, and several other processes.
+description: Work with CMDB data by using agentic workflows, AI agents, and skills.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.html
 release: australia
 product: Now Assist for Configuration Management Database \(CMDB\)
 classification: now-assist-for-configuration-management-database-cmdb
-topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 5
+topic_type: concept
+last_updated: "2026-11-19"
+reading_time_minutes: 6
+keywords: [AI agents, agentic workflows, agentic AI assets, ServiceNow Otto for CMDB]
 breadcrumb: [Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # ServiceNow Otto for Configuration Management Database \(CMDB\)
 
-Use ServiceNow Otto for Configuration Management Database \(CMDB\) to improve the quality of CMDB data, search the CMDB quickly, find and remedy issues with Service Graph Connector import sets, and several other processes.
+Work with CMDB data by using agentic workflows, AI agents, and skills.
 
-## Get started
+## Agentic AI assets and skills
 
-<table id="table_mzj_vxd_rcc" class="nav-card presentation"><tbody><tr><td>
+Choose the agentic workflows, standalone AI agents, and standalone skills that you want to use.
 
-[Explore\[Omitted image "bus-explore.svg"\] Alt text:Learn about ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-exploring.md)
+<table id="now-assist-landing-cmdb-cards" class="nav-card presentation"><tbody><tr><td>
 
-</td><td>
-
-[Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Activate ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-configuring.md)
-
-</td></tr><tr><td>
-
-[Using skills in ServiceNow Otto for CMDB\[Omitted image "bus-ai-otto.svg"\] Alt text:](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-using-skills.md)[Use ServiceNow Otto for CMDB skills to view a concise summary of key CI data, to help you to resolve deduplication tasks, and several other processes.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/common-service-data-model-csdm/csdm-content-frame-reference.md)
+[Agentic workflows\[Omitted image "bus-workflow.svg"\] Alt text:Find the agentic workflows that assign a request to a team of AI agents.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.md)
 
 </td><td>
 
-[Using agentic workflows in ServiceNow Otto for CMDB\[Omitted image "bus-ai-otto.svg"\] Alt text:Apply AI agentic workflows to accelerate results.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-using.md)
-
-</td></tr><tr><td>
-
-[Reference\[Omitted image "bus-learn.svg"\] Alt text:Reference topics provide additional information about the property settings that you use to configure and administer ServiceNow Otto for CMDB.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/common-service-data-model-csdm/csdm-content-frame-reference.md)
+[Standalone AI agents\[Omitted image "bus-ai-otto.svg"\] Alt text:Find the AI agents that run outside an agentic workflow.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.md)
 
 </td><td>
 
- 
+[Standalone skills\[Omitted image "bus-ai-sparkle.svg"\] Alt text:Find the skills that run outside an agentic workflow or AI agent.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.md)
 
 </td></tr></tbody>
-</table>**Important:**
+</table>## Agentic workflows
 
--   Not all model providers are available for customers with in-country SKUs, and some AI products/features are currently unavailable for in-country customers. For more information, see the [KB1584492](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584492) article in the Now Support Knowledge Base. Be sure to check for model provider availability updates in future releases.
--   Some AI products/features are currently unavailable for customers in the FedRAMP, NSC DOD IL5, or Australia IRAP-Protected data centers, self-hosted customers, or in other restricted environments. For more information, see the [KB0743854](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854) article in the Now Support Knowledge Base. Be sure to check for availability updates in future releases.
--   Some AI products/features are currently available only for customers in some regions. Be sure to check for availability updates in future releases.
--   Some AI products and skills are not available in Regulated Markets. For more information, see [KB2593939: Regulated Markets AI Products/Skills Not Available](https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e8d7cc82475aba90b7832920326d4362). Be sure to check for availability updates in future releases.
+An agentic workflow assigns a request to a team of one or more AI agents. The agents use tools and skills to complete the request.
 
-## Troubleshoot and get help
+<table id="otto-cmdb-agents-workflows-table"><thead><tr><th>
 
--   [Ask questions and explore other resources for  in the ServiceNow Community](https://www.servicenow.com/community/)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
--   [Contact Customer Service and Support](https://support.servicenow.com/now)
+Agentic workflow
 
-## AI limitations
+</th><th>
 
-This application uses artificial intelligence \(AI\) and machine learning, which are rapidly evolving fields of study that generate predictions based on patterns in data. As a result, this application may not always produce accurate, complete, or appropriate information. Furthermore, there is no guarantee that this application has been fully trained or tested for your use case. To mitigate these issues, it is your responsibility to test and evaluate your use of this application for accuracy, harm, and appropriateness for your use case, employ human oversight of output, and refrain from relying solely on AI-generated outputs for decision-making purposes. This is especially important if you choose to deploy this application in areas with consequential impacts such as healthcare, finance, legal, employment, security, or infrastructure. You agree to abide by [ServiceNow’s AI Acceptable Use Policy](https://www.servicenow.com/ai-acceptable-use-policy.html), which may be updated by ServiceNow.
+Description
 
-## Data processing
+</th><th>
 
-This application requires data to be transferred from ServiceNow customers' individual instances to a centralized ServiceNow environment, which may be located in a different data center region from the one where your instance is, and potentially to a third-party cloud provider, such as Microsoft Azure. This data is handled per ServiceNow's internal policies and procedures, including our policies available through our [CORE Compliance Portal](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564067).
+Best for
 
-## Data collection
+</th></tr></thead><tbody><tr><td>
 
-ServiceNow collects and uses the inputs, outputs, and edits to outputs of this application to develop and improve ServiceNow technologies including ServiceNow models and AI products. In addition, this application will collect incident data \(for Incident Assist and Knowledge Assist\) and chat transcripts \(for Chat Assist\). Customers can opt out of future data collection at any time, as described in the [AI Opt-Out page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md).
+[Create configuration item agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-ci-creator.md)
 
-For more information, see the [ServiceNow AI documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-products.md).
+</td><td>
 
-## Available LLMs
+Creates a CI in the CMDB from a class and attribute values that you provide in a conversation.
 
-You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/exploring-large-language-models.md).
+</td><td>
 
-## AI limitations
+Creating a CI in a conversation
 
-This application uses artificial intelligence \(AI\) and machine learning, which are rapidly evolving fields of study that generate predictions based on patterns in data. As a result, this application may not always produce accurate, complete, or appropriate information. Furthermore, there is no guarantee that this application has been fully trained or tested for your use case. To mitigate these issues, it is your responsibility to test and evaluate your use of this application for accuracy, harm, and appropriateness for your use case, employ human oversight of output, and refrain from relying solely on AI-generated outputs for decision-making purposes. This is especially important if you choose to deploy this application in areas with consequential impacts such as healthcare, finance, legal, employment, security, or infrastructure. You agree to abide by [ServiceNow’s AI Acceptable Use Policy](https://www.servicenow.com/ai-acceptable-use-policy.html), which may be updated by ServiceNow.
+</td></tr><tr><td>
 
-## Data processing
+[Assess CMDB Impact agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-impact-analysis.md)
 
-This application requires data to be transferred from ServiceNow customers' individual instances to a centralized ServiceNow environment, which may be located in a different data center region from the one where your instance is, and potentially to a third-party cloud provider, such as Microsoft Azure. This data is handled per ServiceNow's internal policies and procedures, including our policies available through our [CORE Compliance Portal](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564067).
+</td><td>
 
-## Data collection
+Assesses the impact of a proposed change or an active incident on CMDB configuration items.
 
-ServiceNow collects and uses the inputs, outputs, and edits to outputs of this application to develop and improve ServiceNow technologies including ServiceNow models and AI products. Customers can opt out of future data collection at any time, as described in the [AI Opt-Out page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md).
+</td><td>
 
-For more information, see the [ServiceNow AI documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-products.md).
+Reviewing the effect of a change or incident
+
+</td></tr><tr><td>
+
+[CMDB governance agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-wf-governance.md)
+
+</td><td>
+
+Assigns CMDB governance requests to the AI agent for data certification, data ownership, health metrics, life cycle policies, or principal classes.
+
+</td><td>
+
+Governing CMDB data
+
+</td></tr><tr><td>
+
+[Search CMDB agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-search.md)
+
+</td><td>
+
+Searches the CMDB from the ServiceNow Otto panel.
+
+</td><td>
+
+Finding CIs by asking in a conversation
+
+</td></tr><tr><td>
+
+[Ingestion optimizer agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-ingestion-optimizer-c.md)
+
+</td><td>
+
+Recommends Discovery patterns and specialized ingestion tools to close software data and attribute gaps.
+
+</td><td>
+
+Closing software data gaps
+
+</td></tr><tr><td>
+
+[Data model navigator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-data-model-navigator.md)
+
+</td><td>
+
+Classifies CIs and advises on the columns of CMDB tables.
+
+</td><td>
+
+Understanding the CMDB data model
+
+</td></tr><tr><td>
+
+[Recommend service graph connector agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-suggest-sgc-mappings.md)
+
+</td><td>
+
+Recommends Service Graph Connectors that capture the CI data that is missing for a class.
+
+</td><td>
+
+Choosing an integration for missing CI data
+
+</td></tr></tbody>
+</table>## Standalone AI agents
+
+Standalone AI agents run outside an agentic workflow.
+
+<table id="otto-cmdb-agents-agents-table"><thead><tr><th>
+
+AI agent
+
+</th><th>
+
+Description
+
+</th><th>
+
+Best for
+
+</th></tr></thead><tbody><tr><td>
+
+[Configuration item summarization AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-ci-summarization.md)
+
+</td><td>
+
+Generates a summary of a CI from its sys\_id by using the CI summarization skill.
+
+</td><td>
+
+Summarizing a single CI
+
+</td></tr><tr><td>
+
+[CMDB Staleness Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-staleness.md)
+
+</td><td>
+
+Groups stale CIs by recommended remediation and applies the option that you accept for each group.
+
+</td><td>
+
+Remediating stale CIs
+
+</td></tr></tbody>
+</table>## Standalone skills
+
+Standalone skills run in the ServiceNow Otto panel without an agentic workflow or AI agent.
+
+<table id="otto-cmdb-agents-skills-table"><thead><tr><th>
+
+Skill
+
+</th><th>
+
+Description
+
+</th><th>
+
+Best for
+
+</th></tr></thead><tbody><tr><td>
+
+[CI summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-ci-summarization.md)
+
+</td><td>
+
+Generates a concise, human-readable summary of the key information about a CI.
+
+</td><td>
+
+Summarizing a CI from its form
+
+</td></tr><tr><td>
+
+[Manage duplicate CIs skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-skill-manage-duplicate-cis.md)
+
+</td><td>
+
+Reviews unresolved de-duplication tasks and root causes of duplication, and remediates tasks with de-duplication templates in the ServiceNow Otto panel.
+
+</td><td>
+
+Remediating duplicate CIs
+
+</td></tr><tr><td>
+
+[Service Graph Connector diagnosis skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)
+
+</td><td>
+
+Diagnoses a failed import set that has processing errors and shows the results.
+
+</td><td>
+
+Fixing failed import sets
+
+</td></tr><tr><td>
+
+[Natural language search skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-search-result-classfy.md)
+
+</td><td>
+
+Searches the CMDB from the workspace Search tab by using natural language.
+
+</td><td>
+
+Searching the CMDB in your own words
+
+</td></tr><tr><td>
+
+[Summarize readiness skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-summ-rdy.md)
+
+</td><td>
+
+Generates a summary of the data findings and recommended remediation actions on the advisor dashboards.
+
+</td><td>
+
+Reviewing advisor dashboard findings
+
+</td></tr><tr><td>
+
+[De-duplication task resolution skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-dupe-task-resolution.md)
+
+</td><td>
+
+Recommends how to remediate a duplicate task and explains the reasoning without performing the remediation.
+
+</td><td>
+
+Resolving re-duplication tasks
+
+</td></tr></tbody>
+</table>## MCP server
+
+The MCP server exposes CMDB capabilities as tools to external AI clients, such as Claude Desktop, through the Model Context Protocol \(MCP\).
+
+The clients call the tools directly to work with your CMDB data without direct database access.
+
+For the supported clients, see [CMDB MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-c.md). For the tools, see [CMDB MCP Server tools reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-ref.md). For activation steps, see [Activate the CMDB MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server.md).
+
+## Installation
+
+Install ServiceNow Otto for CMDB before you use an agentic workflow, an AI agent, or a skill. For steps, see [Install ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-install.md).
 

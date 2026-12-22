@@ -167,15 +167,15 @@ Connector for interacting with SAP applications.For more information about the S
 
 7.  Perform the following steps for more plugin options.
 
-<table id="choicetable_sx3_1wd_b2c"><thead><tr><th align="left" id="d562489e568">
+<table id="choicetable_sx3_1wd_b2c"><thead><tr><th align="left" id="d568568e568">
 
 Action
 
-</th><th align="left" id="d562489e571">
+</th><th align="left" id="d568568e571">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d562489e577">
+</th></tr></thead><tbody><tr><td id="d568568e577">
 
 **Update a plugin version**
 
@@ -189,7 +189,7 @@ Steps
 6.  Save, close and reopen the project to load the updated plugins to the current project.
 
 
-</td></tr><tr><td id="d562489e620">
+</td></tr><tr><td id="d568568e620">
 
 **Remove a plugin**
 

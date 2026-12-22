@@ -7,8 +7,8 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 3
+last_updated: "2026-11-26"
+reading_time_minutes: 4
 breadcrumb: [Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
@@ -43,6 +43,14 @@ Integrate Source-to-Pay Operations with Coupa to handle sales orders, procuremen
 ## Source-to-Pay integration with Oracle Financial Cloud
 
 Integrate Source‑to‑Pay Operations with Oracle Financial Cloud to manage sales orders, procurement, and financial processes in Oracle Financial Cloud from your ServiceNow instance. For more information, see [Source-to-Pay integration with Oracle Financial Cloud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/source-to-pay-oracle-fin-cloud-integration.md).
+
+## Source-to-Pay integration through the SpendInt API
+
+Third parties send catalog, price, availability, order acknowledgement, shipment, and invoice data to the SpendInt REST API \(`POST /api/sn_spend_intg/spendint/<type>`\). The data lands in staging tables. The caller needs the Procurement Integrator \(`sn_spend_intg.procurement_integrator`\) role. For more information, see [Source-to-Pay integration framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/source-to-pay-integration-framework.md).
+
+## Source-to-Pay integration through file transfer
+
+The Procurement File Transfer Framework \(PFTF\) exchanges JSON files with suppliers over SFTP by using scheduled imports and FTP Integration Configurations. For more information, see [Source-to-Pay integration framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/source-to-pay-integration-framework.md).
 
 ## Integrations
 

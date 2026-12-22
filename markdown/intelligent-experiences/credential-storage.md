@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-08-31"
 reading_time_minutes: 2
 keywords: [stored credentials, web agent, login, desktop action parameters]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Enable AI experiences]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Enable AI experiences]
 ---
 
 # Credential and dynamic parameter management

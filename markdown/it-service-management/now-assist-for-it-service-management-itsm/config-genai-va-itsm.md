@@ -28,6 +28,8 @@ Detect and mask sensitive data using the Sensitive Data Handler so it is not vie
 
 ## About this task
 
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 The generative AI capabilities can provide a human-like catalog request experience over the Virtual Agent conversational interface. By using the generative AI capabilities with Virtual Agent, your organization can provide a conversational experience for request submissions.
 
 Drive productivity by providing a virtual agent on familiar channels, such as Slack, Microsoft Teams, and Microsoft Copilot.

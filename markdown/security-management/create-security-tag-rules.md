@@ -1,18 +1,18 @@
 ---
 title: Create security tag rules
-description: Security tag rules provide filtering for security tag access.
+description: Security tag rules automatically apply a security tag to records that match the rule conditions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/create-security-tag-rules.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Set up security tag groups and tags, Security Operations common functionality, Security Operations]
 ---
 
 # Create security tag rules
 
-Security tag rules provide filtering for security tag access.
+Security tag rules automatically apply a security tag to records that match the rule conditions.
 
 ## Before you begin
 

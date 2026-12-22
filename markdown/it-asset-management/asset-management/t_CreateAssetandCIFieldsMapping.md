@@ -20,7 +20,10 @@ When you map the asset and CI fields, synchronization happens both ways. Changes
 
 Role required: admin or asset
 
-**Note:** If you upgraded from a prior release and customized the AssetAndCISynchronizer script include before the upgrade, you must overwrite the customization and then recreate the custom mappings.
+**Note:**
+
+-   If you upgraded from a prior release and customized the AssetAndCISynchronizer script include before the upgrade, you must overwrite the customization and then recreate the custom mappings.
+-   Only **CI Install Status** and **CI Hardware Status** fields sync with the asset **State** field via the asset mapping tables.
 
 ## About this task
 

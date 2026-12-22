@@ -1,5 +1,5 @@
 ---
-title: Advanced configuration for voice
+title: Configure advanced voice features
 description: Configure Answering Machine Detection \(AMD\) to determine if a human has picked up the call or not.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/advanced-configure-voice.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configure Notify with Twilio, Configuring Notify, Notify, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Advanced configuration for voice
+# Configure advanced voice features
 
 Configure Answering Machine Detection \(AMD\) to determine if a human has picked up the call or not.
 
@@ -28,9 +28,9 @@ Role required: notify\_admin
 
 3.  Enter your **Auth Token**.
 
-4.  Click **Connect**.
+4.  Select **Connect**.
 
-5.  On the **Advance Voice Features** tab, check the **Detect answering machine**box.
+5.  On the **Advance Voice Features** tab, select the **Detect answering machine** check box.
 
 6.  On the **Advance Voice Features** tab, enter the number of seconds in the **Machine detection timeout** field to set a timeout value.
 

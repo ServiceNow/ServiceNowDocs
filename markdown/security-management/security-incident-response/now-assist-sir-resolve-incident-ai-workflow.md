@@ -16,6 +16,8 @@ breadcrumb: [Use agentic workflows, Use, Security Incident Response Workspace, S
 
 Chat with an AI agent in the ServiceNow Otto panel to help you create a resolution plan for a security incident and to resolve it.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
 ## Resolve security incident agentic workflow overview
 
 Use the Resolve security incident agentic workflow to fetch incident details, knowledge articles and similar closed security incidents, get a resolution plan, and resolve the security incident.

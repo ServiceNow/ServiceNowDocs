@@ -1,5 +1,5 @@
 ---
-title: Install ITOM AIOps apps using ServiceNow Otto for Setup
+title: Install ITOM AIOps apps using Setup Agent
 description: Install two plugins to enable ITOM AIOps functionality: ITOM AIOps and ServiceNow Otto for ITOM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/install-aiops-plugins.html
@@ -11,7 +11,7 @@ keywords: [ITOM AIOps, plugin installation, Now Assist, IT Operations Management
 breadcrumb: [ITOM AIOps, IT Operations Management]
 ---
 
-# Install ITOM AIOps apps using ServiceNow Otto for Setup
+# Install ITOM AIOps apps using Setup Agent
 
 Install two plugins to enable ITOM AIOps functionality: ITOM AIOps and ServiceNow Otto for ITOM.
 

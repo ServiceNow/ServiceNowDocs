@@ -16,6 +16,8 @@ breadcrumb: [HAM integrations, Hardware Asset Management, IT Asset Management, A
 
 Use the Hardware Asset Management \(HAM\) and Contract Management Pro integration to perform contract and obligation extraction from signed contract documents.
 
+\[Omitted video\] Description: This video shows how Contract Management Pro \(CM Pro\) integrates with Hardware Asset Management \(HAM\) to extract contract and obligation data with AI and to manage ad hoc obligation tasks.
+
 **Important:** This feature is available only with Hardware Asset Management Prime SKU, starting from Hardware Asset Management version 16.0.0 and Australia patch 6.
 
 ## Types of hardware contract obligations
@@ -82,4 +84,6 @@ With the Obligation Management \(sn\_cm\_obligation\) plugin activated, the foll
 
 
 [Hardware Asset Management integration with Zero Touch Mobility]()
+
+[Apple Business integration for Hardware Asset Management]()
 

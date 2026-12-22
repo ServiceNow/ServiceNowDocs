@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2025-10-27"
 reading_time_minutes: 2
-keywords: [How to copy a dashboard, How to copy inline dashboards]
+keywords: [dashboard duplication, dashboard copying, inline dashboards, dashboard tab duplication, dashboard tabs, inline editor]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -22,7 +22,7 @@ Role required: At least one internal role and access to the dashboard.
 **Note:**
 
 -   The user must be allowed to create dashboards. By default, anybody with an internal role can create a dashboard, but your organization might restrict this permission.
--   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see [UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/ui-builder-overview.md).
+-   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see .
 
 ## About this task
 
@@ -59,7 +59,7 @@ Duplicate a dashboard tab created in the in-line editor so that you can add rela
 
 Role required: At least one role, as well as edit rights to the dashboard.
 
-**Note:** This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see [UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/ui-builder-overview.md).
+**Note:** This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see .
 
 ### Procedure
 

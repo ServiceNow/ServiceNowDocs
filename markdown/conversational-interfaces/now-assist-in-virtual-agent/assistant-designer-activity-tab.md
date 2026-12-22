@@ -10,13 +10,14 @@ topic_type: concept
 last_updated: "2026-08-21"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Reviewing voice conversations
 
 Investigate completed voice interactions and troubleshoot individual interaction behavior from the **Conversations** tab in Assistant Designer.
 
-The **Conversations** tab in Assistant Designer shows a log of completed voice interactions across all voice assistants. Use the Conversations tab to review call outcomes, identify issues with tool executions or authentication, and access full transcripts for specific calls.
+The **Conversations** tab in Assistant Designer shows a log of completed voice interactions across all voice assistants. Use the **Conversations** tab to review call outcomes, identify issues with tool executions or authentication, and access full transcripts for specific calls.
 
 **Note:** The user intents and the intent log on this page depend on the intents and resolution criteria you define in the Asset library of AI Admin Center. To set them up, see [Create an intent in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-create-intent.md).
 
@@ -24,7 +25,7 @@ The **Conversations** tab in Assistant Designer shows a log of completed voice i
 
 ## Conversations list
 
-The Conversations list shows one row per completed voice interaction. The following columns appear by default. To show or hide columns, use the column selector.
+The Conversations list shows one row per completed voice interaction. The following columns are available. To show or hide columns, use the column selector.
 
 -   **Interaction**
 
@@ -48,7 +49,7 @@ The Conversations list shows one row per completed voice interaction. The follow
 
 -   **Resolution Status**
 
-    How the interaction ended. Possible values: **Resolved by AI**, **Resolved by AI and live agent**, or **Not Resolved**.
+    How the interaction ended. Possible values: **Resolved by AI**, **Resolved by live agent after transfer**, or **Not resolved**.
 
 -   **Agents invoked**
 
@@ -73,7 +74,7 @@ The Conversations list shows one row per completed voice interaction. The follow
 
 ## List view controls
 
-The top right corner of the Conversations list includes controls for searching, filtering, and customizing the view.
+The Conversations list includes controls for searching, filtering, and customizing the view.
 
 -   **Search**
 
@@ -98,13 +99,13 @@ The top right corner of the Conversations list includes controls for searching, 
 
 ## Interaction detail report
 
-Select any row in the Conversations list to open the interaction detail report for that call. The report shows performance metric tiles at the top and the following expandable sections:
+Select any row in the Conversations list to open the interaction detail report for that call. The report shows performance metric tiles and the following expandable sections.
 
 \[Omitted image "aiv-assistant-designer-activity-tab-drill-down.png"\] Alt text: Interaction detail report for a voice call showing call metrics, transcript, event log, tool execution results, intent log, and conversation insights.
 
 -   **Performance metrics**
 
-    Four metric tiles appear at the top of the report:
+    The report includes four metric tiles:
 
     -   Call duration, with a breakdown of bot talk time, caller talk time, and silence or pauses
     -   Authentication status and attempt count
@@ -122,7 +123,7 @@ Select any row in the Conversations list to open the interaction detail report f
 
 -   **Tool Execution**
 
-    Shows all tools invoked during the call. For each tool, the section shows: name, execution status, execution time in milliseconds, request parameters, and response.
+    Shows all tools invoked during the call. For each tool, the section shows the name, execution status, execution time in milliseconds, request parameters, and response.
 
 -   **Intent Log**
 

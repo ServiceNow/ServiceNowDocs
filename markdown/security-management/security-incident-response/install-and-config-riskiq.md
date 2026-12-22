@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [RiskIQ, installation, configuration]
 breadcrumb: [RISKIQ and WHOISIQ integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -42,7 +43,7 @@ The following roles are required for installation, configuration, and verificati
 
 </td></tr><tr><td>
 
-Obtain an Username and API key.
+Obtain a username and API key.
 
 </td><td>
 

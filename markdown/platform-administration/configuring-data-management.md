@@ -21,6 +21,8 @@ Data Management is a ServiceNow AI Platform capability that is active by default
 
 -   **[Install Live Archive](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/install-data-archiving-plugin.md)**  
 Install Live Archive to archive data in object storage.
+-   **[Prepare Live Archive for production](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/prepare-live-archive-production.md)**  
+Plan your production go-live of Live Archive with ServiceNow, and prepare your instance by reviewing customizations and archived records.
 
 **Parent Topic:**[Data Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/c_DataManagement.md)
 

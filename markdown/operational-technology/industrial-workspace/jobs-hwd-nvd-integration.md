@@ -7,7 +7,7 @@ release: australia
 product: Industrial Workspace
 classification: industrial-workspace
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Set up the Hardware Vulnerability Assessment of Operational Technology devices using guided setup, Configure, Industrial Workspace, Operational Technology]
 ---
@@ -22,7 +22,9 @@ Role required: sn\_otvr.vul\_event\_manager and admin
 
 ## About this task
 
-Hardware Vulnerability Assessment is based on the vulnerability assessment feature in Vulnerability Response. You must HVA run the NVD integrations to access the Common Vulnerabilities and Exposures \(CVEs\) data in the NVD database.
+Hardware Vulnerability Assessment is based on the vulnerability assessment feature in Vulnerability Response. Before you use HVA, you must run the NVD integrations to access the Common Vulnerabilities and Exposures \(CVEs\) data in the NVD database.
+
+The NVD integrations are part of the Vulnerability Response Integration with NVD \(sn\_vul\_nvd\) application, which HVA requires.If this application isn't installed on your instance, install it before you run the integrations.
 
 To understand what are the different NVD integrations and how do the integrations work, see:
 

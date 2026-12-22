@@ -48,6 +48,8 @@ Use the Facility Assets list to look up an asset and its related cases without l
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

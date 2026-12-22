@@ -6,6 +6,8 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add a recommended actions task to a legal matter

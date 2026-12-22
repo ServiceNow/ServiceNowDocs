@@ -24,7 +24,7 @@ You can create a supplier document configuration to configure various aspects of
 
 -   **[Create a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-doc-config.md)**  
 Create document configurations to define upload schedules, viewer access, and notification settings for documents.
--   **[Manually run a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)**  
+-   **[Run a supplier document configuration manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)**  
 Run a supplier document configuration to enable supplier managers, supplier owners, and supplier contacts to immediately upload the required documents.
 -   **[Uploading supplier documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/upload-doc-about.md)**  
 After you create and run a supplier document configuration, you can upload the required prerequisite documents.
@@ -50,7 +50,7 @@ Configure document attributes such as grace period, lead time, and reminder freq
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 
@@ -58,7 +58,7 @@ Configure document attributes such as grace period, lead time, and reminder freq
 
 [Create a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-doc-config.md)
 
-[Manually run a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
+[Run a supplier document configuration manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
 
 [Uploading supplier documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/upload-doc-about.md)
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [Core UI dashboards, upgraded instances, dashboard creation]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

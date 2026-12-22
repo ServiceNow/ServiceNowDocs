@@ -147,7 +147,5 @@ Previous parent of the workplace entity.This field is applicable for workplace e
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 

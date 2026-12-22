@@ -1,5 +1,5 @@
 ---
-title: Enable Now Assist Guardian in AI Agent Studio
+title: Enable AI Guardian in AI Agent Studio
 description: Identify and block offensive messages that are sent by human agents automatically by enabling AI Guardian in AI agents. With this capability, you can help reduce your agentic workflow or test from being exposed to harmful content.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aia-guardian-new.html
@@ -10,7 +10,7 @@ reading_time_minutes: 1
 breadcrumb: [AI Agent Studio settings, Configure AI Agent Studio, AI Agent Studio, Enable AI experiences]
 ---
 
-# Enable Now Assist Guardian in AI Agent Studio
+# Enable AI Guardian in AI Agent Studio
 
 Identify and block offensive messages that are sent by human agents automatically by enabling AI Guardian in AI agents. With this capability, you can help reduce your agentic workflow or test from being exposed to harmful content.
 

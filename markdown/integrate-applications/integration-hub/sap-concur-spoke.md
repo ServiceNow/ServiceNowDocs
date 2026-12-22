@@ -30,7 +30,7 @@ This spoke was built for SAP Concur API versions v3.0 and v4.0, but may be compa
 
 ## Spoke version
 
-SAP Concur spoke v2.3.3 is the latest version. For version history of the spoke, see [SAP Concur spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-concur.html).
+SAP Concur spoke v2.3.7 is the latest version. For version history of the spoke, see [SAP Concur spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-concur.html).
 
 ## Spoke requirements
 

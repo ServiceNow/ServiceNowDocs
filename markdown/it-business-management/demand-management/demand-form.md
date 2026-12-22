@@ -336,96 +336,20 @@ Business Applications
 If the demand is to change, enhance, or add one or more business applications, the applications associated with the demand. Business applications are defined in the Enterprise Architecture \(formerly Application Portfolio Management\) module. For more information, see [Exploring business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-portfolio-management/eaw-manage-business-applications.md).You can select any business application in your enterprise regardless of whether it’s related to a capability selected in the **Business Capabilities** field.
 
 </td></tr></tbody>
-</table><table id="table_t23_vj3_fdc"><thead><tr><th>
+</table>|Field|Description|
+|-----|-----------|
+|Strategic priority|Strategic priority of the goal selected in the **Primary goal** field. This field is read-only and is populated from the primary goal.|
+|Primary goal|Primary goal that the demand supports. The strategic priority of the selected goal is displayed in the **Strategic priority** field.|
+|Business case|Business arguments that support the demand.|
+|Risk of performing|Risks if the demand is approved and implemented.|
+|Risk of not performing|Risks if the demand isn’t approved, for example, risk of loss of opportunity.|
+|Enablers|Key enablers for the demand that would aid the demand to be completed. For example, clearly defined resource and cost plans.|
+|Barriers|Major barriers to the demand that would obstruct the demand's completion. For example, incomplete or unclear demand details.|
+|In scope|Scope of the demand, which is the set of boundaries that define the extent of a demand.|
+|Out of scope|Activities or deliverables not in the scope of the demand. Anything not defined in the scope is out of scope.|
+|Assumptions|Assumptions made for the demand. Assumptions help to define the scope and risks, and fine-tune the estimates for time and cost.|
 
-Field
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Strategic priority
-
-</td><td>
-
-Strategic objectives of the organization that the demand fulfills. A demand can fulfill multiple strategic objectives.If a business unit has been selected in the **Details** tab, the business strategies for the selected business unit along with other enterprise strategies are available for selection.
-
-</td></tr><tr><td>
-
-Primary goal
-
-</td><td>
-
-The primary goal associated with the strategy selected in the **Strategic priority** field.If a strategy hasn’t been selected, all goals are available for selection.
-
-</td></tr><tr><td>
-
-Business case
-
-</td><td>
-
-Business arguments that support the demand.
-
-</td></tr><tr><td>
-
-Risk of performing
-
-</td><td>
-
-Risks if the demand is approved and implemented.
-
-</td></tr><tr><td>
-
-Risk of not performing
-
-</td><td>
-
-Risks if the demand isn’t approved, for example, risk of loss of opportunity.
-
-</td></tr><tr><td>
-
-Enablers
-
-</td><td>
-
-Key enablers for the demand that would aid the demand to be completed. For example, clearly defined resource and cost plans.
-
-</td></tr><tr><td>
-
-Barriers
-
-</td><td>
-
-Major barriers to the demand that would obstruct the demand's completion. For example, incomplete or unclear demand details.
-
-</td></tr><tr><td>
-
-In scope
-
-</td><td>
-
-Scope of the demand, which is the set of boundaries that define the extent of a demand.
-
-</td></tr><tr><td>
-
-Out of scope
-
-</td><td>
-
-Activities or deliverables not in the scope of the demand. Anything not defined in the scope is out of scope.
-
-</td></tr><tr><td>
-
-Assumptions
-
-</td><td>
-
-Assumptions made for the demand. Assumptions help to define the scope and risks, and fine-tune the estimates for time and cost.
-
-</td></tr></tbody>
-</table><table id="table_c4b_wj3_fdc"><thead><tr><th>
+<table id="table_c4b_wj3_fdc"><thead><tr><th>
 
 Field
 
@@ -610,7 +534,7 @@ Score
 
 </td><td>
 
-The demand score is calculated based on the **risk**, **value**, and **size** attributes in the base system.The value of the **risk**, **value**, and **size** attributes are derived from the assessment metric category results. For more information, see [assessment categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/demand-management/t_CreateAnAssessmentCategory.md) and [assessment category results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/t_ViewACategoryResult.md).
+The demand score is calculated based on the **risk**, **value**, and **size** attributes in the base system.The value of the **risk**, **value**, and **size** attributes are derived from the assessment metric category results. For more information, see [assessment categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/demand-management/t_CreateAnAssessmentCategory.md) and assessment category results.
 
 -   When the **risk** and **size** values are high, the score of the demand is low.
 -   When the **value** setting is high, the score of the demand is high.

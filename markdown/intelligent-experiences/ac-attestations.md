@@ -9,6 +9,7 @@ last_updated: "2026-07-17"
 reading_time_minutes: 1
 keywords: [attestation, policy acknowledgement, compliance]
 breadcrumb: [Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Attestations

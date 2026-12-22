@@ -18,9 +18,7 @@ As a Change Advisory Board \(CAB\) manager, you can view and manage details of a
 
 You can view the details of a CAB meeting and its agenda by navigating to **Change** &gt; **Change Advisory Board** &gt; **CAB Workbench**. The calendar offers a view of your CAB meeting schedules for the day, week, or month. To view your meeting details, click the meeting and then click **Open** in the pop-up calendar. To start a meeting, click **Start meeting**.
 
-**Note:** If you click the first agenda item for the first time, a Confirmation window appears. If you want to start the meeting, click **Yes**, otherwise, click **No**.
-
-Watch this six-minute video to learn more about CAB meeting management.
+**Note:** If you click the first agenda item for the first time, a Confirmation window appears. To start the meeting, click **Yes**, otherwise, click **No**.
 
 \[Omitted image "start-cab-meeting.png"\] Alt text: Click Start meeting to attend a CAB meeting.
 
@@ -58,9 +56,9 @@ The text below the meeting name displays the total time allotted for the meeting
 </td><td>
 
 -   Click **Pause** to pause an agenda item.
--   Click **Next** if you want to skip an agenda item.
+-   Click **Next** to skip an agenda item.
 
-**Note:** The agenda item is added in the list of **All Agenda Items** list.
+**Note:** The agenda item is added in the **All Agenda Items** list.
 
 -   Click **Restore** if you again want the agenda item back in the **Pending Agenda Items** list.
 
@@ -79,7 +77,7 @@ The text below the meeting name displays the total time allotted for the meeting
 
 </td><td>
 
-You can filter the agenda items that you want to view. -   Click the **Pending Agenda Items** list, and select the **All Agenda Items**, **My Agenda Items**, or **Approved Agenda Items** option.
+You can filter the agenda items to view. -   Click the **Pending Agenda Items** list, and select the **All Agenda Items**, **My Agenda Items**, or **Approved Agenda Items** option.
 
 **Note:** The list of agenda items appears under the filter condition list, in the order that the items appear in the agenda.
 
@@ -110,7 +108,7 @@ You can view the details of a current change in the form view or in the calendar
 
  To customize the view, click the list contextual menu\[Omitted image "cab-workbench-list-context.png"\] Alt text: List contextual menu icon. and then click **View** &gt; **cab\_workbench**. On the Change Request form, right-click and navigate to **Configure** &gt; **Form Layout**. On the Configuring Change Request form, you can add fields and sections that you want to display in the form view.
 
- **Show calendar**: Click the show calendar icon \[Omitted image "show-calendar.png"\] Alt text: Show calendar icon. to display current change details on the calendar form. You can select the day or the month that you want to view meeting details for. In the day view, click the settings icon \[Omitted image "settings-icon.png"\] Alt text: Settings icon. and then click the configuration icon \[Omitted image "cab-workbench-configuration-icon.png"\] Alt text: Configuration icon. to set relevant filter conditions. If you turn on any of the configuration filter conditions, the related change records are displayed. The change records appear in the time slot of the day that the current change implementation is planned for. In the configuration settings, you can view other potential conflicts. The conflicts can be other change requests that are scheduled for implementation by the same assignee, assignment group, or for the same configuration item.
+ **Show calendar**: Select the show calendar icon \[Omitted image "show-calendar.png"\] Alt text: Show calendar icon. to display current change details on the calendar form. You can select the day or month for which you to view meeting details. In the day view, select the settings icon \[Omitted image "settings-icon.png"\] Alt text: Settings icon. and then select the configuration icon \[Omitted image "cab-workbench-configuration-icon.png"\] Alt text: Configuration icon. to set relevant filter conditions. If you turn on any of the configuration filter conditions, the related change records are displayed. The change records appear in the time slot of the day that the current change implementation is planned for. In the configuration settings, you can view other potential conflicts. The conflicts can be other change requests that are scheduled for implementation by the same assignee, assignment group, or for the same configuration item.
 
  The day and month view of the calendar displays the Blackout Schedule time, Maintenance Window, and the agenda item that is in progress. In the day view, the specific time slot of the planned blackout and maintenance window is highlighted. In the calendar view, the entire day is highlighted.
 

@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [field mapping, supported field types, source field, target field]
 breadcrumb: [ServiceNow CPQ, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field mapping supported field types

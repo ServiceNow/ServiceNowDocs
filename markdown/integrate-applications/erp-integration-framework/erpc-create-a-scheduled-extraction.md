@@ -25,7 +25,9 @@ If you have existing scheduled extractions and have upgraded to Zurich or Austra
 
 You must have a standard or custom ERP extraction table in place to use. For more information, see [Add an ERP extraction table in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/erp-integration-framework/erp-canvas-add-new-extraction-table.md).
 
-Role required: sn\_erp\_integration.erp\_user
+Role required: sn\_erp\_integration.erp\_admin
+
+Users with only the sn\_erp\_integration.erp\_user role can view scheduled extractions, but they can't create, edit, delete, or run them.
 
 This video was recorded in the Zurich release.
 

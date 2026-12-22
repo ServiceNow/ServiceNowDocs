@@ -1,6 +1,6 @@
 ---
 title: Playbooks
-description: The Playbook templates list has a record of Approval Playbook for Now Assist approvals and Asset lifecycle playbook templates.
+description: The Playbook templates list in Super Intelligence Control Tower has a record of Approval Playbook for Now Assist approvals and Asset lifecycle playbook templates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/playbooks.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Configurations, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Configurations, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Playbooks
 
-The Playbook templates list has a record of Approval Playbook for Now Assist approvals and Asset lifecycle playbook templates.
+The Playbook templates list in Super Intelligence Control Tower has a record of Approval Playbook for Now Assist approvals and Asset lifecycle playbook templates.
 
 The Now Assist approval is a workflow that facilitates the AI asset approval process.
 
@@ -38,7 +38,7 @@ For information about offboarding and creating offboard requests for AI assets, 
 
 \[Omitted image "aict-config-playbooks.png"\] Alt text: Playbooks on Configurations screen.
 
-For information on creating a playbook workflow in Control Tower for Now Assist approvals, see [Create a Playbook workflow in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
+For information on creating a playbook workflow in Control Tower for Now Assist approvals, see [Create a Playbook workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/create-a-playbook-workflow-for-now-assist-approvals.md).
 
 To view the Asset lifecycle stage, see [View AI assets by life-cycle stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/view-ai-assets-lifecycle-stage.md) and to view the completing of the Asset lifecycle stage, see [Complete AI asset lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/complete-ai-asset-lifecycle.md)
 

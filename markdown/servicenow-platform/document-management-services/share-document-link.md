@@ -50,7 +50,7 @@ The **Share document** button is visible only when the document has a valid defa
 **Related topics**  
 
 
-[Create a document record]()
+[Create document records]()
 
 [Document versions]()
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2025-10-24"
 reading_time_minutes: 2
-breadcrumb: [Explore, AI Agent Studio \(legacy\), Enable AI experiences]
+breadcrumb: [Explore, AI Agent Studio, Enable AI experiences]
 ---
 
 # Understand AI agents

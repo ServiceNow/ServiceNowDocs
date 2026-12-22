@@ -61,7 +61,7 @@ The minimum role needed to duplicate an agentic workflow is the sn\_aia.admin ro
 
 The OT knowledge generator AI agent is used to generate a KB article for a resolved OT incident.
 
-**Important:** This AI agent is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 **Parent Topic:**[Agentic AI for Operational Technology Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-incident-management/now-assist-otsm-use-cases.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Sales contract review requests, Requests, Legal Simple Contracts, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a sales contract review request
@@ -34,15 +36,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d631997e109">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d641907e113">
 
 Option
 
-</th><th align="left" id="d631997e112">
+</th><th align="left" id="d641907e116">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d631997e118">
+</th></tr></thead><tbody><tr><td id="d641907e122">
 
 **As an assignee**
 
@@ -54,7 +56,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d631997e147">
+</td></tr><tr><td id="d641907e151">
 
 **As a collaborator**
 

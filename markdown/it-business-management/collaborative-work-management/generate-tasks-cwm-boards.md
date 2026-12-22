@@ -8,9 +8,9 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-15"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [generate tasks, Collaborative Work Management, ServiceNow Otto, document intelligence]
-breadcrumb: [Add tasks to a CWM Board, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Add tasks to a CWM Board, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Create CWM tasks or stories from files or open prompts
@@ -19,16 +19,14 @@ Generate tasks or stories for a Board by describing the work in a natural langua
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
 -   Verify that ServiceNow Otto for Collaborative Work Management \(CWM\), including its prerequisites, is configured on your instance. See [Configure ServiceNow Otto for Collaborative Work Management \(CWM\) \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/configure-now-assist-for-collaborative-work-management.md).
--   A reference file in one of these formats: .doc, .docx, .pdf, .xls, .xlsx, .png, .jpg, or .jpeg. Maximum file size: 10 MB.
+-   If you attach reference files, each file must be in one of these formats: .doc, .docx, .pdf, .xls, .xlsx, .png, .jpg, or .jpeg. Maximum file size: 10 MB.
 
 Role required: sn\_cwm\_ai.cwm\_ai\_user
 
 ## About this task
 
-Turn narrative or semi-structured content, such as meeting notes, brainstorming planning docs, or epic PRDs documents, into a list of actionable tasks or stories on a Board. The actionable work items are identified by AI and mapped to the appropriate CWM fields. The tasks are created with a short description, description, and predefined columns. If the context is sufficient, it can create custom columns and map the fields accordingly.
+Turn narrative or semi-structured content, such as meeting notes, brainstorming planning docs, or epic PRDs documents, into a list of actionable tasks or stories on a Board. The actionable work items are identified by AI and mapped to the appropriate CWM fields. The tasks are created with a short description, description, and predefined columns. Unless your content specifies otherwise, generated stories are set to the Draft state and generated CWM tasks to the Open state. Both are set to 4 - Low priority. Generated tasks can include values for standard fields such as priority, state, and start and end dates, even if your Board doesn't show those columns. These values are shown when you review the tasks and saved with each task. If your source content assigns values to tasks using the name of an existing custom column on your Board, such as `Category: UX`, those values are added to that column. New custom columns aren't created.
 
 **Note:** AI-generated tasks are proposals based on the context you provide. Review each task for accuracy and completeness before adding it to the Board.
 
@@ -50,23 +48,29 @@ Turn narrative or semi-structured content, such as meeting notes, brainstorming 
 
 5.  From the **Work item type** list, select the type of record to generate tasks as.
 
-    You can choose **CWM Tasks** or **Stories**. The context to CWM column mapping in the next step depends on this choice.
+    You can choose **CWM Tasks** or **Stories**. The default is **CWM Tasks** each time you open the dialog. The context to CWM column mapping in the next step depends on this choice.
 
 6.  In the **Context** field, describe the tasks you want to generate.
 
+    Context is required if you don't attach a reference file. You can also provide both.
+
+    **Note:** Only the first 2,000 characters of context are used. For longer content, attach it as a reference file instead.
+
     For example: `6-month digital transformation to modernize legacy systems, migrate data to the cloud, and redesign the customer portal. Include tasks for change management and stakeholder communication.`
 
-7.  Select **Add file** to attach one or more reference documents for AI to analyze.
+7.  Select **Add file** to attach up to five reference files for AI to analyze.
 
     **Note:** If a document can't be processed, an error message indicates the issue. Corrupted or password-protected files show a specific error rather than a generic failure message. Other common causes include files that are too large or too complex.
 
 8.  Select **Proceed**.
 
-    AI analyzes your context and any attached documents, and the dialog advances to the **Review Tasks** step.
+    To stop processing, select **Cancel** in the progress panel. You return to the **Provide Context** step, and your attached files are kept.
+
+    AI analyzes your context and any attached documents, and the dialog advances to the **Review Tasks** step. If no tasks can be identified from your context or files, a message is displayed and you stay on the **Provide Context** step.
 
 9.  On the **Review Tasks** step, review the tasks to add.
 
-    A banner displays the number of tasks generated. No tasks are selected by default.
+    A banner displays the number of tasks generated. No tasks are selected by default. Custom columns appear in the preview only if at least one generated task has a value for them. You can't edit values in the preview. To change a task, add it to the Board, and then edit it there.
 
 10. Select the tasks to add.
 

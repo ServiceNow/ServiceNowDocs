@@ -50,15 +50,19 @@ Role required: evt\_mgmt\_integration
 
     \[Omitted image "em-rest-api-token.png"\] Alt text: Rest API token generated in the Token field.
 
-6.  In Grafana, continue using the same webhook configuration and add the REST API key in one of the following ways:
+6.  In Grafana, configure the webhook to use the REST API key in one of the following ways:
 
-    -   Add `x-sn-apikey=<rest_api_token>` as a query parameter to the webhook URL.
-    -   Add `x-sn-apikey` as a header name and the REST API key as the header value.
-    For example:
+    -   Add `x-sn-apikey=<rest_api_token>` as a query parameter.
 
-    ```
-    https://<instance_name>.service-now.com/api/sn_em_connector/em/inbound_event?source=grafana&x-sn-apikey=<rest_api_token>
-    ```
+        Set the webhook URL as `https://<instance_name>.service-now.com/api/sn_em_connector/em/inbound_event?source=grafana&x-sn-apikey=<rest_api_token>`
+
+    -   Add `x-sn-apikey=<rest_api_token>` as a header.
+
+        Set the webhook URL as `https://<instance_name>.service-now.com/api/sn_em_connector/em/inbound_event?source=grafana`
+
+        In the **Optional Webhook settings** section, under **Extra headers**, select **+Add**. Enter **x-sn-apikey** as the header name and the REST API key token as the header value.
+
+    In the **Optional Webhook settings** section, in the **HTTP Method** list, select **POST** for both scenarios.
 
 
 **Parent Topic:**[Integrate Grafana events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/grafana-integration.md)

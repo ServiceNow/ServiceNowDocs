@@ -20,6 +20,8 @@ Set up an application configuration to manage appointment booking settings acros
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
+[Enable or disable appointment booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appointment-booking-enable.md)
+
 ## About this task
 
 Field Service Management provides default application-level configurations:
@@ -37,7 +39,7 @@ For example, if you create application configuration for the table Work Order \[
 
     -   Select **New** to create a new configuration.
 
-    -   Click the name of an existing configuration to modify it.
+    -   Select the name of an existing configuration to modify it.
 
 3.  In the Appointment Booking Configuration form, fill in or modify the following fields as needed.
 
@@ -85,7 +87,7 @@ Advanced Calendar view for Portal
 
 </td><td>
 
-Select to activate the configuration and enable appointment booking.
+Select to use the advanced portal calendar widget, which shows the day view only.
 
 </td></tr><tr><td>
 
@@ -93,7 +95,7 @@ Active
 
 </td><td>
 
-Activates the application configuration and enables appointment booking.
+Activates the application configuration and enables appointment booking for the application.
 
 </td></tr><tr><td>
 
@@ -101,7 +103,7 @@ Auto acceptance
 
 </td><td>
 
-Automatically accepts tasks assigned through appointment booking, overriding the manual accept/reject requirement of the task-driven process lifecycle. If the Field Service Management configuration setting for **Process lifecycle** is set to **task-driven**, an agent must accept or reject an assigned task. Enable the **Auto acceptance** check box to override this configuration setting for appointment booking.
+Automatically accepts tasks assigned through appointment booking, overriding the manual accept/reject requirement of the task-driven process life cycle. If the Field Service Management configuration setting for **Process lifecycle** is set to **task-driven**, an agent must accept or reject an assigned task. Enable the **Auto acceptance** check box to override this configuration setting for appointment booking.
 
 </td></tr><tr><td>
 
@@ -132,4 +134,6 @@ The application configuration is created or modified. Appointment booking settin
 ## What to do next
 
 Create service configurations for each of the services available to the customers. For more information, see [Create or modify an application configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appt-booking-create-app-config.md).
+
+[Configure variables in a record producer for appointment booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-variable-in-catalog-record-producer-for-appoinment-booking.md)
 

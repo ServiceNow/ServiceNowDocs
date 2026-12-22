@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-09-03"
 reading_time_minutes: 2
 breadcrumb: [Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Action form

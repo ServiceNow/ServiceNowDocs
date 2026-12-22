@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio
 release: australia
 topic_type: task
 last_updated: "2026-07-22"
-reading_time_minutes: 3
-breadcrumb: [Working with digital integrations, Working with digital integration management in Enterprise Architecture Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 2
+breadcrumb: [Working with digital integrations, Working with digital integration management in Enterprise Architecture Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Register a digital integration conversationally
@@ -39,15 +39,15 @@ In the application that supports Virtual Agent, for example Employee Service Cen
 
     You can start with a basic instruction such as **Request a digital integration** or an elaborate instruction that includes the digital integration information. The following examples show how each instruction is handled in the chat.
 
-<table id="choicetable_ttr_fll_b2c"><thead><tr><th align="left" id="d38506e162">
+<table id="choicetable_ttr_fll_b2c"><thead><tr><th align="left" id="d38172e173">
 
 Instruction
 
-</th><th align="left" id="d38506e165">
+</th><th align="left" id="d38172e176">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d38506e171">
+</th></tr></thead><tbody><tr><td id="d38172e182">
 
 **Short: Request a digital integration**
 
@@ -65,7 +65,7 @@ Virtual Agent starts a conversation to ask more information from you about the b
 -   Can you please describe the digital integration you would like to enter?
  The information you provide is used to fill in the fields of the digital integration form. \[Omitted image "register-digital-integration.png"\] Alt text: Screenshot showing ServiceNow OttoVirtual Agent chat window showing a request for the requesting a digital integration.
 
-</td></tr><tr><td id="d38506e224">
+</td></tr><tr><td id="d38172e239">
 
 **Elaborate: Request the new digital integration for the subscriber business application BuyIt and provider business application is Case Management.**
 
@@ -80,8 +80,6 @@ Using the context that you provided, Virtual Agent automatically matches it to t
 
     You can choose to make changes or submit.
 
-
-**Parent Topic:**[Working with digital integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-digital-integrations.md)
 
 **Related topics**  
 

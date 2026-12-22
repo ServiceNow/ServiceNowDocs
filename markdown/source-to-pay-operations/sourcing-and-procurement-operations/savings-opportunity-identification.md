@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-11-17"
-reading_time_minutes: 8
+last_updated: "2026-11-24"
+reading_time_minutes: 9
 keywords: [savings opportunity, agentic workflow, savings lever, AI agent, category management]
 breadcrumb: [Spend and Savings Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Savings opportunity identification
@@ -33,15 +34,17 @@ The following plugins are required to use the Savings Opportunity Discovery agen
 
 Before you run the Savings Opportunity Finder Agents Scheduled Job, make sure that the ServiceNow Otto panel is available to the Savings Opportunity Discovery agentic workflow. If it is not, the scheduled job runs but no agent conversation starts, so no savings opportunities are created.
 
-1.  Make sure that the ServiceNow Otto panel is turned on. Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Experiences** &gt; **ServiceNow Otto Panel**. If the panel is turned off, select **Turn on**.
+1.  Make sure that the Savings Opportunity Discovery agentic workflow and the Contract, Supplier, and Spend Optimization Opportunity Finder agents are active. They are turned off by default when you install the application. In **All** &gt; **AI Agent Studio** &gt; **Create and manage**, activate the workflow and the agents. While they are off, the scheduled job does not start any agent conversation, and the **Learn more** action does not start a conversation.
+
+2.  Make sure that the ServiceNow Otto panel is turned on. Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Experiences** &gt; **ServiceNow Otto Panel**. If the panel is turned off, select **Turn on**.
 
     \[Omitted image "otto-panel-ai-admin-hub.png"\] Alt text: ServiceNow Otto Panel page in AI Admin Hub showing that the panel is turned on for users.
 
-2.  Make sure that the default ServiceNow Otto panel deployment is active. On the ServiceNow Otto Panel page, in the **Settings** section, select **Visit Assistant Designer**. In Assistant Designer, the **ServiceNow Otto panel - Platform \(default\)** assistant must have an **Active** status. If the deployment is not active, activate it.
+3.  Make sure that the default ServiceNow Otto panel deployment is active. On the ServiceNow Otto Panel page, in the **Settings** section, select **Visit Assistant Designer**. In Assistant Designer, the **ServiceNow Otto panel - Platform \(default\)** assistant must have an **Active** status. If the deployment is not active, activate it.
 
     \[Omitted image "otto-panel-default-deployment.png"\] Alt text: Assistant Designer showing the ServiceNow Otto panel - Platform \(default\) assistant with an Active status.
 
-3.  Turn on the ServiceNow Otto panel channel for the Savings Opportunity Discovery agentic workflow. The Contract, Supplier, and Spend Optimization Opportunity Finder agents are part of this workflow. Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage** &gt; **Agentic workflows**, and then open **Savings Opportunity Discovery**. If the workflow is read-only, select **Edit in original scope**. In the left pane, select **Select channels and status**, and then turn on **Display** for **Engage via the Otto panel**. Save your changes.
+4.  Turn on the ServiceNow Otto panel channel for the Savings Opportunity Discovery agentic workflow. The Contract, Supplier, and Spend Optimization Opportunity Finder agents are part of this workflow. Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage** &gt; **Agentic workflows**, and then open **Savings Opportunity Discovery**. If the workflow is read-only, select **Edit in original scope**. In the left pane, select **Select channels and status**, and then turn on **Display** for **Engage via the Otto panel**. Save your changes.
 
     \[Omitted image "otto-panel-workflow-channel.png"\] Alt text: Select channels and status step of the Savings Opportunity Discovery workflow with Display turned on for Engage via the Otto panel.
 

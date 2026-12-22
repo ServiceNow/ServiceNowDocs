@@ -32,7 +32,7 @@ Service Reliability Management \(SRM\) helps your organization respond, collabor
 
 </td></tr><tr><td>
 
-[Use\[Omitted image "bus-investor-relations-2.svg"\] Alt text:Work with services, teams, and reliability tasks in SRM.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/using-service-reliability-management.md)
+[Use\[Omitted image "bus-investor-relations-2.svg"\] Alt text:Work with services, teams, and reliability activity in SRM.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/using-service-reliability-management.md)
 
 </td><td>
 

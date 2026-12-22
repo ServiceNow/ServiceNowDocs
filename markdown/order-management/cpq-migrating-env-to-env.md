@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [blueprint migration environment export import Matrix Loader]
 breadcrumb: [Set up blueprints, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Migrate a blueprint between environments

@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-08-17"
 reading_time_minutes: 1
+keywords: [function fields, function field admin, report designer, calculated fields]
 breadcrumb: [Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

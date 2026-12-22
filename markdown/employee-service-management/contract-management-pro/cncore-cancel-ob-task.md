@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Obligation Management, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Cancel an obligation task
@@ -32,15 +34,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open an obligation task from the workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d372027e70">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d379325e74">
 
 Method
 
-</th><th align="left" id="d372027e73">
+</th><th align="left" id="d379325e77">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d372027e79">
+</th></tr></thead><tbody><tr><td id="d379325e83">
 
 **Contract Workspace**
 
@@ -53,7 +55,7 @@ Steps
 5.  Select the obligation task.
 
 
-</td></tr><tr><td id="d372027e127">
+</td></tr><tr><td id="d379325e131">
 
 **Workspace used by your application**
 

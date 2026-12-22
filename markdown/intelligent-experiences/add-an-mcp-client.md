@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-08-26"
 reading_time_minutes: 1
 breadcrumb: [Client registration and AI Gateway setup, Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add an MCP client
@@ -20,7 +21,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** and select an MCP server.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** and select an MCP server.
 
 2.  Select the **AI Gateway** tab.
 

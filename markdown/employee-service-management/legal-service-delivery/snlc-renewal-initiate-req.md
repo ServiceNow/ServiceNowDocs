@@ -11,6 +11,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 4
 keywords: [Renewal request, Submit renewal, Own paper renewal, Third-party renewal]
 breadcrumb: [Contract renewals, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a renewal request
@@ -43,15 +45,15 @@ A sample workflow while submitting a renewal request would be:
 
 1.  Navigate to the contract request form.
 
-<table id="choicetable_renewal-entry-points"><thead><tr><th align="left" id="d163997e138">
+<table id="choicetable_renewal-entry-points"><thead><tr><th align="left" id="d170254e142">
 
 Entry point
 
-</th><th align="left" id="d163997e141">
+</th><th align="left" id="d170254e145">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d163997e147">
+</th></tr></thead><tbody><tr><td id="d170254e151">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -62,7 +64,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal request**.
 
 
-</td></tr><tr><td id="d163997e194">
+</td></tr><tr><td id="d170254e198">
 
 **Legal Counsel Center landing page \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -73,7 +75,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal**.
 
 
-</td></tr><tr><td id="d163997e233">
+</td></tr><tr><td id="d170254e237">
 
 **Legal Counsel Center listing page \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -91,15 +93,15 @@ Navigation
 
 3.  Enter the contract details.
 
-<table id="choicetable_gh2_3mg_rkc"><thead><tr><th align="left" id="d163997e306">
+<table id="choicetable_gh2_3mg_rkc"><thead><tr><th align="left" id="d170254e310">
 
 Option
 
-</th><th align="left" id="d163997e309">
+</th><th align="left" id="d170254e313">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d163997e315">
+</th></tr></thead><tbody><tr><td id="d170254e319">
 
 **Select an existing contract**
 
@@ -118,7 +120,7 @@ Steps
     -   If the required contract is not listed, choose **Enter contract details manually** and provide the contract and renewal details.
 
 
-</td></tr><tr><td id="d163997e366">
+</td></tr><tr><td id="d170254e370">
 
 **Enter contract details manually**
 
@@ -140,15 +142,15 @@ Steps
 
     -   For own paper renewals: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper renewals: Adding documents is required. You must classify the attached document.
-<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d163997e446">
+<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d170254e450">
 
 Method
 
-</th><th align="left" id="d163997e449">
+</th><th align="left" id="d170254e453">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d163997e455">
+</th></tr></thead><tbody><tr><td id="d170254e459">
 
 **Choose a file**
 
@@ -158,7 +160,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d163997e479">
+</td></tr><tr><td id="d170254e483">
 
 **Drag and drop**
 

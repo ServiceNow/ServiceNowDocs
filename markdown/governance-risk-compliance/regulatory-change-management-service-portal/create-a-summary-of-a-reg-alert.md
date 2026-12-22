@@ -27,7 +27,7 @@ For more information on related roles and regulatory alerts, see [Types of alert
 
 Install the ServiceNow Otto for IRM application to generate regulatory alert summaries. For more information, see [ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-common-functions/now-assist-for-irm.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The summary for a regulatory alert is generated based on the prompts set during the configuration of the summarization skill. For example, if you select important dates, regulatory authority, summary of changes, penalties, and fines as key details to capture, the summary includes that information. After the summary is generated, you can directly use the summary and save it in the activity stream of the regulatory alert.
 
@@ -51,15 +51,15 @@ By default, all skills exist in the global domain. When you use AI in a domain-s
 
 4.  Review the summary and complete any of the following options.
 
-<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d161617e206">
+<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d164087e202">
 
 Option
 
-</th><th align="left" id="d161617e209">
+</th><th align="left" id="d164087e205">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d161617e215">
+</th></tr></thead><tbody><tr><td id="d164087e211">
 
 **Share to additional comments**
 
@@ -67,7 +67,7 @@ Description
 
 Select the **Share to additional comments** button to launch the Summarized result in an editor window. You can modify or review the summary and make any necessary corrections to improve its accuracy and completeness.
 
-</td></tr><tr><td id="d161617e230">
+</td></tr><tr><td id="d164087e226">
 
 **View more**
 
@@ -75,7 +75,7 @@ Select the **Share to additional comments** button to launch the Summarized resu
 
 Select this link to expand the summary.
 
-</td></tr><tr><td id="d161617e239">
+</td></tr><tr><td id="d164087e235">
 
 **View less**
 
@@ -83,7 +83,7 @@ Select this link to expand the summary.
 
 Select this link to collapse the summary.
 
-</td></tr><tr><td id="d161617e248">
+</td></tr><tr><td id="d164087e244">
 
 **Provide feedback**
 
@@ -93,7 +93,7 @@ Select the helpful icon \[Omitted image "782b0af82d02a8f89b5683cfe66de267c3a4c0b
 
  **Note:** Feedback improves the generative AI model and can help to improve future versions of this skill.
 
-</td></tr><tr><td id="d161617e274">
+</td></tr><tr><td id="d164087e270">
 
 **Copy the summary**
 
@@ -101,7 +101,7 @@ Select the helpful icon \[Omitted image "782b0af82d02a8f89b5683cfe66de267c3a4c0b
 
 Select the copy icon \[Omitted image "4a77b72651daa7f80649c76601bbaafcf4b6f999.png"\] Alt text: to copy the summary to the clipboard.
 
-</td></tr><tr><td id="d161617e291">
+</td></tr><tr><td id="d164087e287">
 
 **Regenerate the summary**
 

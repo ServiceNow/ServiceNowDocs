@@ -7,7 +7,7 @@ release: australia
 product: Test Management
 classification: test-management
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-12"
 reading_time_minutes: 1
 breadcrumb: [Activate Test Management 2.0, Test Management 2.0, Test Management applications, Strategic Portfolio Management]
 ---
@@ -17,6 +17,8 @@ breadcrumb: [Activate Test Management 2.0, Test Management 2.0, Test Management 
 Several types of components are installed with activation of the Test Management 2.0 plugin \(com.snc.sdlc.test\_management\), including tables, and user roles.
 
 ## Roles installed
+
+Depending on the installed plugins, the scrum\_user, project\_user, and safe\_scrum\_user roles also include sn\_test\_management.tester.
 
 <table id="table_dqt_pnp_kc0"><thead><tr><th>
 

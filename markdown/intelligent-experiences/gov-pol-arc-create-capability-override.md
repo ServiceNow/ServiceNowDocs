@@ -9,6 +9,7 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, capability override, auto mode, mcp lockdown, max task duration, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Create a capability override for an Arc policy
@@ -27,7 +28,7 @@ When more than one policy overrides the same capability for a user, the policy w
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
 
 2.  Select the policy you want to update.
 
@@ -55,7 +56,7 @@ Description
 
 </td><td>
 
-Policy the override belongs to. The field starts empty, so search for and select the policy you're updating.
+Policy the override belongs to.
 
 </td></tr><tr><td>
 

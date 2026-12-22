@@ -58,7 +58,7 @@ Complete the steps listed in [Run the fix script to enable access to Supplier Co
 The access is granted and the suppliers can now self-register.
 
 -   **[Run the fix script to enable access to Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-fix-script-supp-central.md)**  
-After you install the Supplier Collaboration Portal, you must run the fix script to enable access to the portal.
+Run the `Add Supplier Roles` fix script when supplier users can't access the Supplier Collaboration Portal, can't see their tasks, or find that some widgets don't load after you install or upgrade the portal.
 
 **Parent Topic:**[Post installation mandatory step for Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/post-install-steps.md)
 

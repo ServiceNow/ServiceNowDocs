@@ -31,8 +31,6 @@ Workspace notifications are simultaneously triggered for the agent who is workin
 
 The agent gets notifications when the requester has added a comment or an attachment to a request assigned to them.
 
-For more information on workspace notifications, see .
-
 ## Email notifications
 
 The requester and the agent both receive email notifications. It's sent when a request is raised, there's an update on the request from either personas, or the request is closed.

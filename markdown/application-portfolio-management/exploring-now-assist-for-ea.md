@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio
 release: australia
 topic_type: concept
 last_updated: "2026-08-04"
-reading_time_minutes: 8
+reading_time_minutes: 9
 breadcrumb: [ServiceNow Otto for Enterprise Architecture \(EA\), Enterprise Architecture]
 ---
 
@@ -20,13 +20,19 @@ ServiceNow Otto for EA includes generative AI skills and features that enable En
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-## Skills
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
-ServiceNow Otto for Enterprise Architecture \(EA\) includes the following generative AI skills.
+## Skills, AI agents, and agentic workflows
+
+ServiceNow Otto for Enterprise Architecture \(EA\) includes the following generative AI skills, AI agents, agentic workflows, and conversational experiences.
 
 -   **[Architectural Decision Record \(ADR\) summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/summarize-docs-genai-skill-ea.md)**
 
     Generate a concise summary of an Architectural Decision Record \(ADR\) artifact using ServiceNow Otto for EA. You can also shorten or elaborate selected text in the ADR document using the context menu, and insert the generated content directly into the record.
+
+-   **[Elaborate or shorten content in ADRs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/elaborate-shorten-content-ew.md)**
+
+    Elaborate or shorten selected text in an ADR document and insert the generated content into the record.
 
 -   **[Business application insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/generate-insights-into-ba.md)**
 
@@ -44,13 +50,17 @@ ServiceNow Otto for Enterprise Architecture \(EA\) includes the following genera
 
     Generate an editable business process map diagram from an uploaded image. ServiceNow Otto for EA identifies shapes, pools, lanes, and connections from the image and creates the diagram in the Enterprise Architecture Workspace.
 
+-   **[Review an AI-generated business process map diagram](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-review-ai-generated-bpm-diag.md)**
+
+    Review a diagram that was generated from an image, resolve shapes with low confidence scores, and accept or discard the diagram.
+
 -   **[Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-qna-overview.md)**
 
     Ask natural language questions about your enterprise architecture portfolio and get AI-generated answers grounded in your instance data. The agent queries across business applications, capabilities, value streams, technology standards, and information objects.
 
 -   **[Generate enterprise architecture diagram](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/now-assist-aiagents-ea-diagramming-usecase.md)**
 
-    Use the Generate enterprise architecture diagram agentic workflow to create Enterprise Modeling and Visualization diagrams for business applications hierarchy through a conversation with an AI agent in the ServiceNow Otto panel.
+    Use the Generate enterprise architecture diagram agentic workflow to create Enterprise Modeling and Visualization diagrams for business application hierarchies through a conversation with an AI agent in the ServiceNow Otto panel.
 
 -   **[Dashboard insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/generate-insights-ea-dashboard.md)**
 
@@ -89,6 +99,12 @@ Get a quick overview of the important information that is related to the Service
 
 [Exploring Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-qna-overview.md)
 
+[Use the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-qna-use.md)
+
+[Elaborate or shorten content in ADRs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/elaborate-shorten-content-ew.md)
+
+[Review an AI-generated business process map diagram](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-review-ai-generated-bpm-diag.md)
+
 [Enterprise Architecture AI agent diagramming agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/now-assist-aiagents-ea-diagramming-usecase.md)
 
 [Generate insights for Enterprise Architecture Workspace dashboard widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/generate-insights-ea-dashboard.md)
@@ -106,4 +122,8 @@ Get a quick overview of the important information that is related to the Service
 [Enable Knowledge Graph system properties for the Enterprise Architecture query agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/set-kg-system-properties-ea-qna.md)
 
 [Explore MCP for Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/exploring-ea-mcp-server.md)
+
+[Working with AI agents and agentic workflows in ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/using-na-ea-ai-agents.md)
+
+[Activate ServiceNow Otto for Enterprise Architecture \(EA\) AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/activate-ea-ai-agents-workflows.md)
 

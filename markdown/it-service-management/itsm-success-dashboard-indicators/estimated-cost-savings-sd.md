@@ -33,6 +33,14 @@ This dashboard provides the following features:
 -   Ability to configure persona groups, the hourly salary for each persona group, and the time saving for each persona group per indicator
 -   Ability to view the cost saved for individual components on the dashboard
 
+## Calculation of estimated cost savings
+
+The dashboard calculates the estimated cost saved for each indicator from the following inputs:
+
+-   The number of times the indicator occurred in the report range, for example the number of self-solved conversations.
+-   The time saved for each occurrence, which you configure for each persona group.
+-   The salary of the persona group that saved the time.
+
 ## Viewing the dashboard
 
 To view the dashboard, you must have the sn\_sd.success\_dashboard\_admin, sn\_sd.success\_dashboard\_read, or sn\_sd.success\_dashboard\_details\_read role. Navigate to **All** &gt; **Success Dashboard** &gt; **Success Dashboard**.

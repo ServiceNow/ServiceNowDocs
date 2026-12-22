@@ -16,6 +16,8 @@ This AI agent streamlines case creation by analyzing user conversations to accur
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent helps users complete tasks related to care team operations case creation.
 
 1.  From the request summaries generated, note the case type for each distinct request.

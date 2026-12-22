@@ -105,7 +105,7 @@ Once the connection is activated and validated, an information message is displa
 
     A confirmation message displays that the Provider connection is validated successfully.
 
-8.  Right-click the record and select **Save**.
+8.  Select and hold \(or right-click\) the record and select **Save**.
 
     After that the connection between Slack and ServiceNow AI Platform instance is successfully established.
 

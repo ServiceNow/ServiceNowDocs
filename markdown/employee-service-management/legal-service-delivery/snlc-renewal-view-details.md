@@ -11,6 +11,8 @@ last_updated: "2026-09-23"
 reading_time_minutes: 1
 keywords: [Renewal history, Contract history, View renewal details, Renewal chain, Executed contracts]
 breadcrumb: [Contract renewals, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View and track a renewal request

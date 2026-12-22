@@ -41,7 +41,14 @@ With ServiceNow Otto for SAM generative AI skills, organizations gain the follow
 -   Generate user resolution rules to support accurate mapping of incoming subscription data to SAM users.
 -   Create entitlements by extracting information from software contracts, reducing manual effort.
 -   Resolve entitlement import errors by normalizing the unresolved Publisher and Product field value.
--   Identify software purchases in imported spend transactions, extract raw publisher and raw product values, and match them to existing publisher and product records in Software Asset Management Content Library for accurate spend reporting.
+-   Identify software purchases in imported spend transactions and extract the raw publisher and product values. Match those values to existing publisher and product records in Software Asset Management Content Library for accurate spend reporting.
+-   Standardize raw, incomplete, or unrecognized publisher and product values submitted during entitlement import with the Software normalization skill.
+-   Confirm the correct product against a predicted product name with the Product match reviewer skill, which runs when Software normalization can't find a match.
+-   Generate publisher aliases and distinctive keywords with the Publisher Search Tags Generation skill to improve matching against the Content Library.
+-   Review candidate publisher matches from the Content Library with the Publisher Match Review skill and get reasoning for each verdict.
+-   Generate product aliases and distinctive keywords with the Product Search Tags Generation skill to improve matching against the Content Library.
+-   Review candidate product matches from the Content Library with the Product Match Review skill and get reasoning for each verdict.
+-   Select the correct product with the Product Resolution skill when multiple Content Library products match the source product.
 
 For more information about AI capabilities in ServiceNow Otto for SAM, see the following:
 

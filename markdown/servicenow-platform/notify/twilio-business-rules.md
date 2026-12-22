@@ -1,6 +1,6 @@
 ---
 title: Business rules installed with Twilio Direct driver
-description: Twilio installs the following business rules.
+description: Review the business rules that the Twilio Direct driver installs, such as those that verify configuration and check the machine detection timeout.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/twilio-business-rules.html
 release: australia
@@ -14,13 +14,13 @@ breadcrumb: [Components installed with Twilio Direct driver, Notify reference, N
 
 # Business rules installed with Twilio Direct driver
 
-Twilio installs the following business rules.
+Review the business rules that the Twilio Direct driver installs, such as those that verify configuration and check the machine detection timeout.
 
 |Business rule|Table|Description|
 |-------------|-----|-----------|
 |Account Connected Disconnected Message|\[sn\_twilio\_direct\_twilio\_config\]|Verifies if Twilio is completely configured and displays an info message.|
 |Calculate test duration|\[sn\_twilio\_direct\_callback\_test\]|Sets the duration for Twilio Callback tests.|
-|Machine detection timeout range check|\[sn\_twilio\_direct\_twilio\_config\]|Verifies the timeout values for detecting the answering machine if the **Detect answering machine**is enabled. The valid range of the timeout is 3-120 seconds.|
+|Machine detection timeout range check|\[sn\_twilio\_direct\_twilio\_config\]|Verifies the timeout values for detecting the answering machine if the **Detect answering machine** is enabled. The valid range of the timeout is 3-120 seconds.|
 |Move credentials|\[sn\_twilio\_direct\_twilio\_config\]|Moves the account credentials to \[sn\_twilio\_direct\_basic\_auth\]|
 |Populate Credentials|\[sn\_twilio\_direct\_twilio\_config\]|Populates the current SID and Auth token from the \[sn\_twilio\_direct\_basic\_auth\] table to display them.|
 |Set outbound calculated fields &amp; auth|\[sn\_twilio\_direct\_twilio\_config\]|Sets the account credentials in the basic auth profile|

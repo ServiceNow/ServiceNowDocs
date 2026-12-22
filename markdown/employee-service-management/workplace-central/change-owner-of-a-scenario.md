@@ -47,15 +47,15 @@ Change the ownership of a published scenario to enable other space planners to i
 
     Follow any one of the following paths.
 
-<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d426170e157">
+<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d433875e157">
 
 Path
 
-</th><th align="left" id="d426170e160">
+</th><th align="left" id="d433875e160">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d426170e166">
+</th></tr></thead><tbody><tr><td id="d433875e166">
 
 **From the Scenarios list section**
 
@@ -69,7 +69,7 @@ A list of all the scenarios created in the application are displayed.
 
 You can use the search and filter options on the list.
 
-</td></tr><tr><td id="d426170e191">
+</td></tr><tr><td id="d433875e191">
 
 **From the Buildings list section**
 

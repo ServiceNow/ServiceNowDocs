@@ -1,5 +1,5 @@
 ---
-title: Create remote record producers for Providers
+title: Create a remote record producers in a remote catalog in Service Exchange for Providers
 description: Create remote record producers as part of creating a Remote Catalog in Service Exchange for Providers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/service-exchange/service-bridge-v2-create-remote-rec-prod.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Create remote catalogs, Configure for providers, Service Exchange for Providers, Service Exchange]
 ---
 
-# Create remote record producers for Providers
+# Create a remote record producers in a remote catalog in Service Exchange for Providers
 
 Create remote record producers as part of creating a Remote Catalog in Service Exchange for Providers.
 
@@ -21,7 +21,7 @@ Create remote record producers as part of creating a Remote Catalog in Service E
 -   Ensure that the catalog scope is set to Global.
 -   Role required: admin, sn\_sb.admin
 
-**Note:** Users without the admin role must be granted a catalog admin role to modify and publish remote record producers.
+**Note:** Users without the admin role need the catalog\_admin role to modify and publish remote record producers and to create variable sets. If you don't have the catalog\_admin role, the remote record producer form displays the following message:`pending confirmation`. Ask your administrator to add the role.
 
 ## Procedure
 

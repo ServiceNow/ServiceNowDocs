@@ -28,15 +28,15 @@ When you create a template from a project, all the project attachments and check
 
 1.  Create a template.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d365343e68">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d372680e68">
 
 Option
 
-</th><th align="left" id="d365343e71">
+</th><th align="left" id="d372680e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d365343e77">
+</th></tr></thead><tbody><tr><td id="d372680e77">
 
 **From an existing template**
 
@@ -48,7 +48,7 @@ Steps
 4.  The Copy Template dialog box opens. The **Template** field is auto-filled with the current template name.
 
 
-</td></tr><tr><td id="d365343e122">
+</td></tr><tr><td id="d372680e122">
 
 **From a project**
 

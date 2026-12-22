@@ -22,8 +22,8 @@ When you want to add a document to a record, upload it as an attachment. Each ti
 
 You can generate and share the document link with authorized users for collaboration or to include the link on any page. The default version of the shared document will have public access and can be accessed by anyone within or outside the organization.
 
--   **[Create a document record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/document-management-services/create-new-doc.md)**  
-Create document records and include default versions for the documents.
+-   **[Create document records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/document-management-services/create-new-doc.md)**  
+Add document records and assign default versions in the Documents application.
 -   **[Document versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/document-management-services/document-mgt-versions.md)**  
 In the ServiceNow® Document Management application, documents display as versions in the record. You view these versions as a related list within the document record. A document can have many versions.
 -   **[Download a document](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/document-management-services/downloading-a-document.md)**  

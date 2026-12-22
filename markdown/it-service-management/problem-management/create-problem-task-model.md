@@ -111,5 +111,5 @@ Your custom problem task model is available as a choice for the roles specified 
 
 **Previous topic:**[Create a problem model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/create-problem-model.md)
 
-**Next topic:**[Applying CSDM guidelines to Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/pm-use-case-product-view.md)
+**Next topic:**[Problem state model customization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/problem-state-model-customization.md)
 

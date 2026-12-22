@@ -1,6 +1,6 @@
 ---
 title: Create capacity allocation schedule
-description: The capacity allocation schedule helps manage and distribute your resource capacity over a set period, ensuring that a certain percentage of your resources are reserved for high-priority or same-day tasks.
+description: Use a capacity allocation schedule to manage and distribute resource capacity over a set period. Reserve a percentage of resources for high-priority or same-day tasks.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/workforce-optimization-for-field-service/allocate-schedule-for-capaity-definition.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Capacity and Reservations Management, Set up workforce, Configure, 
 
 # Create capacity allocation schedule
 
-The capacity allocation schedule helps manage and distribute your resource capacity over a set period, ensuring that a certain percentage of your resources are reserved for high-priority or same-day tasks.
+Use a capacity allocation schedule to manage and distribute resource capacity over a set period. Reserve a percentage of resources for high-priority or same-day tasks.
 
 ## Before you begin
 
@@ -71,4 +71,8 @@ The available capacity and the reserved capacity is relative to the current day.
 By creating this allocation schedule, you ensure that enough capacity is reserved for urgent tasks that may arise on the same day, while still allowing a significant portion of your capacity to be booked in advance.
 
 \[Omitted image "capacity-allocation-schedule.png"\] Alt text: Tabular representation of capacity allocation schedule for Day 0 to Day 10
+
+## What to do next
+
+[Create a capacity definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/create-capacity-definitions.md).
 

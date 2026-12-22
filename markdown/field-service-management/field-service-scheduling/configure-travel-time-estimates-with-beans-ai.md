@@ -110,7 +110,7 @@ Use map provider time of day
 
 </td><td>
 
-When selected, sends the travel band's day and time window to the map provider to return a travel time estimate based on historical traffic data for that period.
+When selected, sends the travel band's time window to the map provider, which returns a travel time estimate for that time of day. **Note:** Beans.ai does not use the day of the week to calculate travel time. It returns the same estimate for a given time of day on every day, based on traffic averaged across all weekdays and holidays. Selecting different days in Days of week doesn't change the travel time that Beans.ai returns.
 
 </td></tr></tbody>
 </table>    5.  Select **Submit**.

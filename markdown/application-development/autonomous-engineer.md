@@ -10,6 +10,7 @@ reading_time_minutes: 4
 keywords: [Autonomous Engineer, Build Agent, implementation plan, agentic development, ServiceNow Studio, agent packs, work items, parallel execution]
 audience: programmer
 breadcrumb: [Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer
@@ -19,6 +20,8 @@ The ServiceNow® Autonomous Engineer application is an agentic AI worker that bu
 Autonomous Engineer takes your requirements as input, generates an implementation plan, and implements each work item in the plan. During planning and implementation, it applies implementation guidelines for the ServiceNow AI Platform. It also generates and runs Automated Test Framework \(ATF\) tests for each work item.
 
 Autonomous Engineer is available in ServiceNow Studio and supports custom applications.
+
+**Note:** You can use Autonomous Engineer if you have the admin role.Users who have the delegated admin permission for an application can also use Autonomous Engineer for that application's scope.
 
 ## Get started
 
@@ -45,7 +48,7 @@ Use the following resources to learn about related products and to get help:
 
 -   **Build Agent**
 
-    For information about the conversational agent that creates and updates applications, see [Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/build-agent.md).
+    For information about the chat agent that creates and updates applications, see [Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/build-agent.md).
 
 -   **Autonomous Engineer and Build Agent**
 

@@ -14,7 +14,7 @@ breadcrumb: [CSM centered chat interaction record page, Record pages, Record pag
 
 The Customer History component displays customer, consumer, or account history information, depending on the field selections on the interaction record.
 
-The Customer History component appears after the Interaction Controls component. This component is included with the [Customer Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/customer-central.md) plugin, which is activated as part of the CSM Configurable Workspace application.
+The Customer History component appears on the Customer tab in the left panel, below the contact or consumer lookup card. This component is included with the [Customer Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/customer-central.md) plugin, which is activated as part of the CSM Configurable Workspace application.
 
 The Customer History component includes the **Customer** tab. This tab displays customer, consumer, or account history information, depending on the customer information provided on the interaction record. This tab also includes a search field, filter, and date range selector that agents can use to find specific information in the history.
 

@@ -7,9 +7,9 @@ release: australia
 product: Workflow Studio
 classification: workflow-studio
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [Configure a playbook for ServiceNow mobile, Design Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Configure a playbook for ServiceNow mobile, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Embed a playbook in ServiceNow mobile
@@ -18,67 +18,81 @@ Embed a playbook in ServiceNow® mobile by creating a screen in Mobile App Build
 
 ## Before you begin
 
-Role required: admin
-
 If you haven't configured your playbook for ServiceNow® mobile in UI Builder yet, see [Configure a playbook for ServiceNow mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/configure-playbook-mobile.md).
+
+Role required: admin
 
 ## Procedure
 
-1.  Create a playbook screen
-2.  Navigate to **All** &gt; **System Mobile** &gt; **Mobile App Builder**.
+1.  Navigate to **All** &gt; **System Mobile** &gt; **Mobile App Builder**.
 
-3.  Search for and select the scope of the application that you want to create a screen for.
+2.  Search for and select the scope of the mobile application that you want to add a screen to.
 
-    \[Omitted image "mobile-app-builder-landing.png"\] Alt text: The Mobile App Builder landing page
+    \[Omitted image "mobile-app-builder-landing.png"\] Alt text: The Mobile App Builder landing page.
 
-4.  Navigate to **Screens**.
+3.  Create a mobile web screen to deliver the user experience.
 
-    \[Omitted image "mobile-app-builder-screens.png"\] Alt text: Navigating to Screens
+    1.  Navigate to **Screens**.
 
-5.  To create new screen, select **New**.
+        \[Omitted image "mobile-app-builder-screens.png"\] Alt text: Navigating to Screens.
 
-6.  In the **Create a screen** modal, select **Mobile Web**.
+    2.  Select **New**.
 
-    \[Omitted image "create-screen-mobile-web.png"\] Alt text: Create a screen modal
+    3.  In the **Create a screen** modal, select **Mobile Web** and **Continue**.
 
-    The form for a new mobile web screen appears.
+        \[Omitted image "create-screen-mobile-web.png"\] Alt text: Create a screen modal.
 
-    \[Omitted image "new-mobile-web-screen.png"\] Alt text: Form for a new mobile web screen
+    4.  Give your mobile web screen a **Name** and **Description**.
 
-7.  Give your mobile web screen a name and description.
+    5.  Choose an **Icon** for your mobile web screen.
 
-8.  Choose an icon for your mobile web screen.
+    6.  Under **Screen Settings**, enter the URL of your mobile playbook.
 
-9.  Under **Screen Settings**, enter the URL of your mobile playbook.
+        /now/playbook-mobile/playbook/interaction/-1/params/view/stages?web\_controller\_spinner=on
 
-    \[Omitted image "create-screen-mobile-web-form.png"\] Alt text: Properties for the mobile web screen
+        **Note:** Include the web\_controller\_spinner=on parameter so that the screen loads correctly on mobile devices.
 
-    **Important:** The **web\_controller\_spinner=on** parameter is important to include for proper loading behavior on mobile.
+        \[Omitted image "create-screen-mobile-web-form.png"\] Alt text: Properties for the mobile web screen.
 
-    /now/playbook-mobile/playbook/interaction/-1/params/view/stages​​​​​​​?web\_controller\_spinner=on
-
-10. If you have any roles you want to limit this screen to, or any other configurations you would like to learn more about, see [Configure a mobile web screen](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/mobile/sg-configure-url-screen.md).
-
-11. **Save** the screen.
+    7.  Select **Save**.
 
     Your mobile web screen is configured for your playbook.
 
-12. Configure the Mobile Agent
-13. Navigate back to the scope level by selecting the home icon \(\[Omitted image "home-icon-app-scope.png"\] Alt text: Home icon that brings you back to the scope level\).
+4.  Add the playbook screen to the launcher.
 
-14. Select **Mobile app configs**.
+    1.  Return to the scope level by selecting the home icon \(\[Omitted image "home-icon-app-scope.png"\] Alt text: Home icon that brings you back to the scope level\).
 
-    \[Omitted image "nav-to-mobile-agent.png"\] Alt text: Navigating to the Mobile Agent
+    2.  Select **Mobile app configs**.
 
-15. Select **Mobile Agent**.
+        \[Omitted image "nav-to-mobile-agent.png"\] Alt text: Navigating to the Mobile Agent.
 
-16. In the banner message at the top, select **Edit in original scope**.
+    3.  Select **Mobile Agent**.
 
-    \[Omitted image "edit-original-scope.png"\] Alt text: Edit in original scope banner message
+    4.  In the component tree, select the **Launcher screen** component.
 
-17. In the component tree, select the **Launcher screen** component.
+    5.  In the banner message at the top, select **Edit in original scope**.
 
-18. 
+    6.  Select **Open Record**.
+
+    7.  Select the icon section that you want your playbook to appear in.
+
+    8.  Under **Screens**, select **Choose**.
+
+    9.  In the **Choose an item** modal, select the playbook screen that you created, and then select **Apply**.
+
+    10. Select **Save**.
+
+    Your playbook screen is added to the icon section.
+
+5.  Verify the playbook screen.
+
+    1.  On your device, open ServiceNow® mobile and log in to your instance.
+
+    2.  Open the icon section that you configured, and then tap your playbook screen.
+
+    Your playbook opens at the URL that you entered in the screen settings.
+
+
 ## Result
 
 Your playbook is now embedded in ServiceNow® mobile.

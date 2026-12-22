@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Customer Contracts and Entitlements, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting up the Customer Contracts and Entitlements application
@@ -50,7 +52,7 @@ Assign roles to users. Use this feature to grant the sn\_customerservice\_manage
 
 </td></tr><tr><td>
 
-[Create customer accounts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/import-create-csm-accounts.md)**Note:** On the Accounts form, to view the customer contracts, remove the contract-related lists and configure the customer contracts related list.
+**Note:** On the Accounts form, to view the customer contracts, remove the contract-related lists and configure the customer contracts related list.
 
 </td><td>
 
@@ -58,7 +60,7 @@ Create an account and associate it to a customer contract.
 
 </td></tr><tr><td>
 
-[Create a consumer record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/create-a-consumer-record.md)
+
 
 </td><td>
 
@@ -66,7 +68,7 @@ Create a consumer record in Customer Service Management. A consumer can be assoc
 
 </td></tr><tr><td>
 
-[Create a sold product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/create-sold-item.md)
+
 
 </td><td>
 
@@ -74,7 +76,7 @@ Create a record for a product that is sold to an account or a consumer. A sold p
 
 </td></tr><tr><td>
 
-[Create an install base item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/create-install-base-item.md)
+
 
 </td><td>
 

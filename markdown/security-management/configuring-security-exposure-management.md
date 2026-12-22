@@ -47,7 +47,7 @@ Once you install USEM, you must configure rules, email notifications, dashboards
 
     Customize the Findings view page by selecting the columns and widgets you want to display, and manage their activation status and conditions.
 
-5.  [Configure Exception Management for Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md)
+5.  [Configure Exception Management for Unified Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md)
 
     Manage requests for exceptions and review, approve, or reject exceptions for findings or remediation tasks.
 

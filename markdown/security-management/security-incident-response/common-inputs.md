@@ -21,7 +21,7 @@ You can perform **Run Sighting Search** related integration capabilities action 
 1.  On the **Investigation** tab, navigate to the **Entry Points Lists** section displayed on the left side of the page.
 2.  Select the respective entry point and run the integration capability action.
 
-    **Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integrations capabilities action.
+    **Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integration capabilities action.
 
 
 **Parent Topic:**[Unified Experience examples](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/unified-expereince-example.md)
@@ -69,17 +69,17 @@ The available implementations are listed. Select the implementation\(s\), after 
 
     The Run Sighting Search Implementations modal dialogue box is displayed.
 
-    \[Omitted image "example2-run-sighting-search.png"\] Alt text: An example that shows on how to add common runtime inputs by selecting Sightings Search capability
+    \[Omitted image "example2-run-sighting-search.png"\] Alt text: An example that shows how to add common runtime inputs by selecting Sightings Search capability
 
 7.  Select one or more implementations from the list.
 
-8.  Click **Next**.
+8.  Select **Next**.
 
     After the selected records are submitted, a message is displayed that the Sighting search is being requested. Once the implementation is processed in the backend, the results are displayed in the **Sighting Search** related list section. Also, the respective implementation activity is displayed in the Activity section. Two activities are displayed, one is when the implementation execution is started and the second one is when the execution is completed.
 
 9.  Select the common run time input value.
 
-10. Click **Submit**.
+10. Select **Submit**.
 
     \[Omitted image "sighting-search-request.png"\] Alt text: Sighting search execution is under process
 

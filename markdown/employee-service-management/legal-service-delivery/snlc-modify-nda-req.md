@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Non-disclosure agreement requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify a non-disclosure agreement legal request
@@ -33,15 +35,15 @@ Note the following:
 
 1.  Open an NDA legal request.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d756736e105">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d768138e109">
 
 Method
 
-</th><th align="left" id="d756736e108">
+</th><th align="left" id="d768138e112">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d756736e114">
+</th></tr></thead><tbody><tr><td id="d768138e118">
 
 **__Employee Center__**
 
@@ -51,7 +53,7 @@ Actions
 2.  Select **My Requests** from the header.
 
 
-</td></tr><tr><td id="d756736e144">
+</td></tr><tr><td id="d768138e148">
 
 **__Legal Service Portal__**
 

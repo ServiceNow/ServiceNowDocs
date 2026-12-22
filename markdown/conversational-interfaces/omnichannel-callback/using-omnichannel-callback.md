@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Working on callback records

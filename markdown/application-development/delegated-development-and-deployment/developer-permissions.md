@@ -7,9 +7,9 @@ release: australia
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-07"
 reading_time_minutes: 4
-breadcrumb: [Delegate permissions, Administer, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Delegate permissions, Administer, Delegated Development, Application planning, Building applications]
 ---
 
 # Developer and deployment permissions

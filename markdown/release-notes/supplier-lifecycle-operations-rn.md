@@ -1,13 +1,13 @@
 ---
 title: Supplier Lifecycle Operations release notes
-description: The ServiceNow Supplier Lifecycle Operations application enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle. Supplier Lifecycle Operations was enhanced and updated in the Australia release.The Australia September 2026 release introduces FedEx Dataworks integration to enable relationship managers assess supplier risk during onboarding, and benchmark supplier performance — without leaving the supplier workspace.The ServiceNow Supplier Lifecycle Operations application enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle. Supplier Lifecycle Operations was enhanced and updated in the Australia release.
+description: The ServiceNow Supplier Lifecycle Operations application enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle. Supplier Lifecycle Operations was enhanced and updated in the Australia release.The Australia Patch 10 release turns off generative AI skills, AI agents, and the AI L1 SLO Service Desk Specialist by default.The Australia September 2026 release introduces FedEx Dataworks integration to enable relationship managers assess supplier risk during onboarding, and benchmark supplier performance — without leaving the supplier workspace.The ServiceNow Supplier Lifecycle Operations application enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle. Supplier Lifecycle Operations was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/supplier-lifecycle-operations-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 7
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 9
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Supplier Lifecycle Operations release notes
@@ -53,6 +53,26 @@ Australia Early Availability
 
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/source-to-pay-operations-rn-landing.md)
+
+## Australia Patch 10
+
+The Australia Patch 10 release turns off generative AI skills, AI agents, and the AI L1 SLO Service Desk Specialist by default.
+
+### What's changed
+
+-   **[AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/now-assist-slo-exploring.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+    -   AI skills: Supplier case summarization, Supplier performance summarization, Sentiment Analysis for supplier case, Email summary for supplier case, Email summary for supplier task, Email response for supplier case, Email response for supplier task, Kb article generation for supplier case, Compare Suppliers, and Case Activity Response in NACM for SLO.
+    -   AI agents: Supplier data steward AI agent, Supplier data validator AI agent, Supplier approval AI agent, and Supplier document strategy generator agent.
+    -   AI specialist: L1 SLO Service Desk Specialist.
+    **Note:** All AI assets are now turned off by default on new installations. Existing configurations are retained on upgrade.
+
+-   **[AI driven supplier onboarding playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/supplier-onboarding-agentic-workflow.md)**
+
+    Supplier onboarding playbook is put on hold when one or more related AI agent are inactive. In the Supplier Onboarding playbook, the **Onboarding on Hold: Agent Activation Needed** card appears when the onboarding AI agents are inactive and displays the list the inactive agents. After an admin activates the agents, select **Revalidate status** to restart the playbook and continue onboarding.
+
 
 ## September 2026
 

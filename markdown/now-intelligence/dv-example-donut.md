@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-23"
 reading_time_minutes: 6
+keywords: [donut visualization, semi-donut, proportion, example]
 breadcrumb: [Pie and donut visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

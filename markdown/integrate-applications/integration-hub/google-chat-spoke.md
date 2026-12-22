@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Chat spoke v1.2.0 is the latest spoke version. For version history of the spoke, see [Google Chat Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-chat-spoke.html).
+Google Chat spoke v1.2.1 is the latest spoke version. For version history of the spoke, see [Google Chat Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-chat-spoke.html).
 
 ## Supported versions
 

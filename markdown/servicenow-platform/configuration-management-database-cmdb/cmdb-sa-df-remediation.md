@@ -1,6 +1,6 @@
 ---
 title: Improving CMDB data quality for Data Foundations
-description: The Remediation actions panel available for a chart in the CMDB success advisor dashboard for Data Foundations displays suggestions for targeted actions to address Data Foundations data quality issues and improve the overall quality of your Configuration Management Database \(CMDB\). Select the Ask Otto action on a KPI card to start an agent conversation without waiting for the next scheduled agent run.
+description: The Remediation actions panel available for a chart in the CMDB success advisor dashboard for Data Foundations displays suggestions for targeted actions to address Data Foundations data quality issues and improve the overall quality of your Configuration Management Database \(CMDB\). Select the Remediate with Otto action on a KPI card to start an agent conversation without waiting for the next scheduled agent run.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-remediation.html
 release: australia
@@ -15,7 +15,7 @@ breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration M
 
 # Improving CMDB data quality for Data Foundations
 
-The Remediation actions panel available for a chart in the CMDB success advisor dashboard for Data Foundations displays suggestions for targeted actions to address Data Foundations data quality issues and improve the overall quality of your Configuration Management Database \(CMDB\). Select the Ask Otto action on a KPI card to start an agent conversation without waiting for the next scheduled agent run.
+The Remediation actions panel available for a chart in the CMDB success advisor dashboard for Data Foundations displays suggestions for targeted actions to address Data Foundations data quality issues and improve the overall quality of your Configuration Management Database \(CMDB\). Select the Remediate with Otto action on a KPI card to start an agent conversation without waiting for the next scheduled agent run.
 
 \[Omitted image "cmdb-sa-df-remediation-actions.png"\] Alt text: Example actions in the remediation actions panel shown for stale CIs not updated within the selected time period.
 
@@ -67,7 +67,7 @@ The remediation actions are available for the improvement of the following issue
     Remove or merge duplicate records within your principal classes. Duplicates can cause split incident history and routing errors in workflows.
 
 
-The Stale CIs card and the Duplicate CIs card on the Data Foundations advisor dashboard each display their own **Ask Otto** action, separate from this panel. For more information, see [Monitoring CMDB data quality using dashboard metrics in CMDB success advisor for Data Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-dashboard.md).
+The Stale CIs card and the Duplicate CIs card on the Data Foundations advisor dashboard each display their own **Remediate with Otto** action, separate from this panel. For more information, see [Monitoring CMDB data quality using dashboard metrics in CMDB success advisor for Data Foundations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-df-dashboard.md).
 
 ## Data Foundations specific remediation tips
 

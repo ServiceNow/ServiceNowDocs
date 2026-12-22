@@ -14,10 +14,7 @@ breadcrumb: [Enterprise Architecture Workspace, Enterprise Architecture]
 
 Understand the process required to set up Enterprise Architecture Workspace to work with key applications in the ServiceNow platform to provide a deep insight into the applications.
 
--   **[Enterprise Architecture Workspace integration with Lucidchart](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-integrate-with-lucid.md)**  
-Create enhanced architectural diagrams for your Business Applications and Business Capabilities in Lucidchart and access them from your ServiceNow instance.
-
-**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
+This page provides links to the available integrations for Enterprise Architecture Workspace. Select a child topic to find detailed information about a specific area.
 
 **Related topics**  
 
@@ -27,4 +24,8 @@ Create enhanced architectural diagrams for your Business Applications and Busine
 [Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/configure-eaw.md)
 
 [Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-managing-ea-workspace.md)
+
+[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-reference.md)
+
+[Enterprise Architecture Workspace integration with Lucidchart](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-integrate-with-lucid.md)
 

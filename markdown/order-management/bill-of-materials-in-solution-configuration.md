@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-26"
 reading_time_minutes: 1
 breadcrumb: [Solution configurations, ServiceNow CPQ Configurator, Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Bill of Materials in solution configuration

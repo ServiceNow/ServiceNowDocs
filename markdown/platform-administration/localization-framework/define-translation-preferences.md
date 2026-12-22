@@ -250,7 +250,7 @@ Enable projects
 
 </td><td>
 
-Option to enable the creation of the localization projects. **Note:** If you are using [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md), select this option \(set this option to on\). In Localization Workspace you don't need to add items to the project manually.
+Option to enable the creation of the localization projects. **Note:** If you are using [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md), select this option \(set this option to on\). In Language Governance Center you don't need to add items to the project manually.
 
 For Localization Framework: If this option is enabled, the localization requested items \(LRITMs\) are created upon request for translation of the artifact. You can then create a project and add the corresponding requested items to start the translation. You must have localization\_manager role to create a project. This option helps in the bulk translation of the artifacts to be done at the same time by adding them to a project. Then, the translation progress of the LRITMs is monitored at the project level.
 
@@ -260,7 +260,7 @@ Enable auto creation
 
 </td><td>
 
-Option to enable the auto creation of the localization projects in Localization Framework. This option appears only when the Enable projects option is selected.**Note:** If you are using [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md), clear this option \(do not set this option\).
+Option to enable the auto creation of the localization projects in Localization Framework. This option appears only when the Enable projects option is selected.**Note:** If you are using [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md), clear this option \(do not set this option\).
 
  For Localization Framework: When this option is enabled, translation requests for artifact items are created as follows: -   A localization project is auto created. The corresponding localization requested items \(LRITMs\) are created, bundled, and added to the localization project.
 -   The project starts automatically based on the Localization Framework settings.

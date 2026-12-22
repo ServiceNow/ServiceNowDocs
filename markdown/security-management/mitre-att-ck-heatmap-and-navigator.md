@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 18
+keywords: [MITRE ATT&amp;CK heat map, ATT&amp;CK navigator, technique coverage heat map, view MITRE matrix]
 breadcrumb: [Using MITRE-ATT&amp;CK to detect and analyze threats, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
 ---
 
@@ -42,7 +43,7 @@ With the heat map and navigator, you can:
 
 [Perform link analysis and threat hunting using MITRE-ATT&amp;CK specific filters]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 
 ## Access the MITRE-ATT&amp;CK heat map and navigator
 
@@ -66,24 +67,20 @@ You can review the heat map, use the filters to correlate, and perform link anal
 
     **Note:** Only the [collections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/setup-mitre-profile.md) and [matrices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/view-mitre-collection.md) that have been activated appear in the source list.
 
-    In the following illustration, you see how to navigate to the heat map and navigator, and how to select the source, which is Enterprise ATT&amp;CK in this example.
-
 3.  Use the search box to quickly find a particular tactic or technique by using its name or ID.
 
-    The following illustration shows how to search for a tactic, technique, or any information that is contained in them.
+4.  Select **Filters** and select a filter from the [Primary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md) or [Advanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md) filters.
 
-4.  Click **Filters** and select a filter from the [Primary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md) or [Advanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md) filters.
-
-5.  Click **Apply** and control the filters as follows:
+5.  Select **Apply** and control the filters as follows:
 
     -   To save your filters, [create a custom view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md). You can create and save three [custom views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-heatmap-and-navigator.md).
-    -   To remove the selected filters, click **Restore Default Filters** to load your default saved view.
-    -   To clear all filters and your existing view, click **Clear all filters**.
+    -   To remove the selected filters, select **Restore Default Filters** to load your default saved view.
+    -   To clear all filters and your existing view, select **Clear all filters**.
     **Note:** The views that you save are specific for a user.
 
-6.  Click **Hide Sub-Techniques** to remove all sub-techniques from the heatmap view.
+6.  Select **Hide Sub-Techniques** to remove all sub-techniques from the heatmap view.
 
-    If a technique has sub-techniques, you can click the expand icon to view the sub-techniques.
+    If a technique has sub-techniques, you can select the expand icon to view the sub-techniques.
 
 
 ## Using the custom views

@@ -17,7 +17,7 @@ Verify that a policy change works as intended before you apply it to all users.
 
 ## Before you begin
 
-Create the policy with user criteria that cover only a test user.
+The policy must have user criteria that cover only a test user.
 
 Role required: sn\_app\_arc.admin
 
@@ -33,7 +33,7 @@ The instance merges policies and sends only the result, so a mistake in a broadl
 
     Wait for the change to arrive, which happens in near real time, or ask the user to restart the sandbox from the Arc application on the client.
 
-3.  On the client, confirm the last policy sync time in **Settings** &gt; **Agent Sandbox**.
+3.  On the client, confirm that **Last Policy Sync** shows a time after you saved the policy, in **Settings** &gt; **Agent Sandbox**.
 
 4.  Run the action you intended to control, and confirm that the policy handles it as expected.
 

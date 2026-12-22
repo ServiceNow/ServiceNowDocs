@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Google Cloud Storage spoke v1.1.1 is the latest version. For version history of the spoke, see [Google Cloud Storage spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-storage.html).
+Google Cloud Storage spoke v1.1.2 is the latest version. For version history of the spoke, see [Google Cloud Storage spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-cloud-storage.html).
 
 ## Spoke dependencies
 

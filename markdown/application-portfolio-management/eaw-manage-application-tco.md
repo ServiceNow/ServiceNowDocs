@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring total cost of ownership \(TCO\) in Enterprise Architecture Workspace
@@ -59,11 +59,6 @@ For more details, see [Explore the Enterprise Architecture Workspace dashboard](
 ## Application TCO insights
 
 The Insights section in the Enterprise Architecture Workspace home page displays insights for your business applications.\[Omitted image "TCO-insights.png"\] Alt text: TCO insights
-
--   **[Manage application total cost of ownership \(TCO\) in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-app-tco.md)**  
-You can configure the application TCO source and cost type in the Enterprise Architecture Workspace.
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

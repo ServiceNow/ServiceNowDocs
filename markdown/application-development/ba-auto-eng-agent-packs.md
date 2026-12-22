@@ -10,6 +10,7 @@ reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, agent packs, Autonomous Engineer, Build Agent, implementation, ServiceNow products, ATF tests, run server side step, ATF list steps]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Agent packs for Autonomous Engineer
@@ -23,6 +24,8 @@ Agent packs are active during Autonomous Engineer execution.
 **Note:** You must install the Autonomous Engineer app from the ServiceNow Store. Check your entitlements to see whether you can use Autonomous Engineer.
 
 ## How agent packs work
+
+An agent pack is a bundle of domain knowledge, tools, and skills that background agents use to build accurate artifacts. Autonomous Engineer loads the agent packs it needs, so you don't install or select them.
 
 All agent packs share a common base that provides the core capabilities available to every background agent during Autonomous Engineer execution. Each agent pack extends this base with its own knowledge. For example, the Platform development pack adds knowledge of platform metadata. Autonomous Engineer activates the right agent pack when it needs it, and an active pack is available to every background agent working on a work item. You don't install agent packs. They ship as part of each release.
 

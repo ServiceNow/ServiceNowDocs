@@ -16,6 +16,8 @@ This AI voice agent assists users in finding and delivering catalog items. If th
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent operates only within approved channels and never creates, modifies, or deletes catalog items.
 
 1.  Ask the user to describe the catalog item.

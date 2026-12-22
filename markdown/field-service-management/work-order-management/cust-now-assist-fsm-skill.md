@@ -8,8 +8,8 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
-breadcrumb: [Customizing a skill, Configure, Set up work orders and tasks, Configure, Field Service Management]
+reading_time_minutes: 2
+breadcrumb: [Customizing a skill, Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
 ---
 
 # Customize a KB generation skill in ServiceNow Otto for Field Service Management \(FSM\)
@@ -60,11 +60,19 @@ The out-of-the-box \(OOB\) KB is generated for the following states: Close Compl
 
     2.  Select **Save and continue**.
 
-7.  Select the **Select display** tab.
+7.  Define which users who can access the skill and what roles are applied to the skill.
+
+    1.  In the User access - Access Control List \(ACL\) section, specify the roles that can access the skill.
+
+    2.  In the Role restrictions to skill section, specify what roles are used to restrict access to resources.
+
+        For example, entering `wm_read` restricts the skill to resources \(like tables and APIs\) that the wm\_read role can access.
+
+8.  Select the **Select display** tab.
 
     1.  Select either **In-product**, or **Servicenow Otto panel**.
 
-        -   **In-product**: When selected, the ServiceNow Otto KB generation skill is displayed on the forms and workspaces.
+        -   **In-product desktop**: When selected, the ServiceNow Otto KB generation skill is displayed on the forms and workspaces.
 
             For the skill to appear in the product, select the down arrow to identify the roles that can use the skill. The only supported roles are `wm_manager` and `wm_dispatcher`.
 
@@ -74,6 +82,6 @@ The out-of-the-box \(OOB\) KB is generated for the following states: Close Compl
 
     2.  Select **Save and continue**.
 
-8.  In the **Review and activate** page, review your choices and select **Done** to complete the skill customization.
+9.  In the **Review and activate** page, review your choices and select **Done** to complete the skill customization.
 
 

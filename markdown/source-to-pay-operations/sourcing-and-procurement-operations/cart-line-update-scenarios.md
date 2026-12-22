@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-15"
 reading_time_minutes: 2
 breadcrumb: [Shopping cart, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Cart line update scenarios

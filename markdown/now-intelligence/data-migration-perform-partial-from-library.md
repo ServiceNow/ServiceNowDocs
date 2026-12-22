@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-10-02"
 reading_time_minutes: 3
-keywords: [How to migrate a few dashboards]
+keywords: [partial dashboard migration from library]
 breadcrumb: [Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
 ---
 

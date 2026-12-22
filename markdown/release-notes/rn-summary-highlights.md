@@ -1,16 +1,16 @@
 ---
-title: Highlights for all Australia features and products
+title: Highlights
 description: Cumulative release notes summary on highlights of Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-highlights.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 153
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 151
+breadcrumb: [Release summaries]
 ---
 
-# Highlights for all Australia features and products
+# Highlights
 
 Cumulative release notes summary on highlights of Australia features and products.
 
@@ -318,17 +318,6 @@ See [Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/
 
 </td></tr><tr><td>
 
-Advanced Approval Management AI
-
-</td><td>
-
--   Enable approval requesters and approvers to access quote approval information and perform approval actions directly from MCP-compatible clients.
--   Use natural language in an MCP client to get details on quote approval status and perform tasks such as submitting approval requests or approving or rejecting approval requests.
-
-See [Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/order-management/explore-advanced-approval-mgmt-ai.md) for more information.
-
-</td></tr><tr><td>
-
 Advanced Risk
 
 </td><td>
@@ -451,6 +440,7 @@ Application Vulnerability Response
 
 </td><td>
 
+-   Import Wiz Code SAST findings from your repositories. Findings are mapped to application vulnerable items \(AVITs\) within the Application Vulnerability Response application to support triage and remediation of static code vulnerabilities. Use the Comprehensive variant for a full pull of all SAST findings.
 -   Import application vulnerability response data that includes application, Software Composition Analysis \(SCA\) and secrets data with the Wiz Application Vulnerability Response Integration.
 -   If you're currently using Application Vulnerability Response and you want to upgrade to Unified Security Exposure Management \(USEM\), see [Unified Security Exposure Management \(USEM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/secops-sem-rn.md) for more information about USEM and the Unified Security Exposure Management migration.
 -   Integrate with supported third-party scanners to import vulnerability data and use automated workflows to prioritize, remediate, and manage findings \(application vulnerable items \(AVITs\)\). Each application vulnerability represents a vulnerability entry in the Common Weakness Enumeration \(CWE\) or third-party libraries.
@@ -760,7 +750,7 @@ Collaborative Work Management
 -   Generate scrum tasks for user stories using AI and improve visibility into sprint work.
 -   Add inline comments and @mention colleagues in Docs and receive email notifications for replies and mentions.
 
-See [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/cwm-landing.md) for more information.
+See [Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/cwm-landing.md) for more information.
 
 </td></tr><tr><td>
 
@@ -1275,18 +1265,18 @@ For more information, see  documentation.
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
--   See active outages and scheduled maintenance directly on the Employee Slate for ITSM home page, without navigating to a separate page.
+-   See active outages and scheduled maintenance directly on the EmployeeWorks Web App for ITSM home page, without navigating to a separate page.
 -   Investigate service status in more depth from a dedicated Service Status page.
 -   Ask Otto to summarize current active outages in one select, directly from the home page banner.
 -   Ask natural-language questions about outages -- by service, by outage number, or by date range -- and get a summarized answer with suggested follow-ups.
 -   Check in for a walk-up visit to the tech lounge or schedule an in-person appointment directly from the home page with available time slots.
 -   Ask Otto to request a tech lounge visit in natural language, and get routed to walk-in visit or a booking.
 
-See [Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/employee-works-itsm.md) for more information.
+See [EmployeeWorks Web App for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/employee-works-itsm.md) for more information.
 
 </td></tr><tr><td>
 
@@ -1739,6 +1729,7 @@ Australia
 -   Configure AI Agents or AI users by selecting the `AI` option from the Identity type drop-down menu.
 -   Use the ai\_user\_admin role for creating, editing, and role management of AI users. Using the role you can view, create, edit, assign roles to, and delete users with the identity type as `AI`.
 -   Use role masking for AI agents and agentic workflows to limit the inherited roles during tool execution, verifying that AI agents run with restricted privileges, minimizing potential security risks and helping prevent unintended actions.
+-   Issue and sign AI Passport from Control Tower to keep a verified record for each agent. Each passport is stored as the authoritative record for its agent. You can view passports, manage their lifecycle, reissue them, and retrieve them through the passport API.
 
 See [Identity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/identity-landing.md) for more information.
 
@@ -2013,6 +2004,22 @@ See [L1 IT Service Desk AI Specialist](https://raw.githubusercontent.com/Service
 
 </td></tr><tr><td>
 
+Language Governance Center
+
+</td><td>
+
+-   Set up language providers and language groups with confidence, assisted by the new Guided Tours in the Language Governance Center interface.
+-   Upload your glossaries to the new **Language Asset Management** tab for editing and storage.
+-   Export a glossary from **Language Asset Management**.From version 3.1.0.
+-   Assign the Terminology Manager role to users working with glossaries in **Language Asset Management**. From version 3.1.0.
+-   Cancel translation requests, delete draft requests, and review archived requests from the Language Governance Center landing page.
+-   View the translation method from the translation request summary.
+-   Use intelligent due date suggestions based on the size and scope of your requests when creating translation requests.
+
+See [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/localization-workspace.md) for more information.
+
+</td></tr><tr><td>
+
 Lead Management
 
 </td><td>
@@ -2087,22 +2094,6 @@ For more information, see [Access your ServiceNow data using Live Connect](https
 
 </td></tr><tr><td>
 
-Localization Workspace
-
-</td><td>
-
--   Set up language providers and language groups with confidence, assisted by the new Guided Tours in the Localization Workspace interface.
--   Upload your glossaries to the new **Language Asset Management** tab for editing and storage.
--   Export a glossary from **Language Asset Management**.From version 3.1.0.
--   Assign the Terminology Manager role to users working with glossaries in **Language Asset Management**. From version 3.1.0.
--   Cancel translation requests, delete draft requests, and review archived requests from the Localization Workspace landing page.
--   View the translation method from the translation request summary.
--   Use intelligent due date suggestions based on the size and scope of your requests when creating translation requests.
-
-See [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/localization-workspace.md) for more information.
-
-</td></tr><tr><td>
-
 Lux
 
 </td><td>
@@ -2126,7 +2117,7 @@ Lux Lab
 
 -   Start a project from a base experience, an extension of an existing application, or a collection, and let Lux Lab scaffold it for you.
 -   Extend existing applications by adding extension targets from the file explorer's right-click menu.
--   Create collection pages and control which page each user sees by adding access rules in a guided, two-step flow.
+-   Create page variants and control which page each user sees by adding access rules in a guided, two-step flow.
 -   Preview your application locally and deploy it to your instance without leaving the app.
 -   Edit code with the built-in editor and source control, including inline Git blame that shows who last changed each line.
 -   Get started quickly with a first-launch setup that checks your environment and signs you in to your instance.
@@ -2359,79 +2350,11 @@ For more information, see [Operational Technology Discovery](https://raw.githubu
 
 </td></tr><tr><td>
 
-Operational Technology Incident Management
-
-</td><td>
-
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
-
-[Australia Patch 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-6.md)
-
--   The Now LLM Service is being prepared for future deprecation.
-
-[Australia Patch 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-5.md)
-
--   Now Assist for Operational Technology Service Management \(OTSM\) has been changed to ServiceNow Otto for OT Service Management.
-
-[Australia Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-4.md)
-
--   The Now LLM Service is no longer the default model provider for new or inactive AI assets.
-
-[Australia Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-1.md)
-
--   The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available.
-
-Australia Early Availability
-
--   Quickly understand the OT incident context and respond to user inquiries by using the OT incident summarization skill.
--   Help save time by automatically updating the resolution notes for an OT incident.
--   Generate a KB article when an OT incident is resolved by using an agentic workflow.
--   Report an OT incident without an OT incident role using the Employee Center for OT.
-
-See [Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/operational-technology-incident-management-landing-page.md) for more information.
-
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
-
-</td></tr><tr><td>
-
-Operational Technology Manager
-
-</td><td>
-
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
-
-[Australia Patch 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-6.md)
-
--   The Now LLM Service is being prepared for future deprecation.
-
-[Australia Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-4.md)
-
--   The Now LLM Service is no longer the default model provider for new or inactive AI assets.
-
-[Australia Patch 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-3.md)
-
--   Help promote system security by using Enhanced Access Control for OT.
-
-[Australia Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-1.md)
-
--   The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available.
-
-Australia Early Availability
-
--   Get a deeper look into your OT network with the OT network map in the Industrial Workspace, where you can view a site, its subnets, and the OT devices in each subnet.
--   Keep your OT device data updated by using the Configuration Management Database \(CMDB\) OT class model updates and UI enhancements.
-
-See for [Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/operational-technology-manager.md) more information.
-
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
-
-</td></tr><tr><td>
-
 Operational Technology Setup
 
 </td><td>
 
--   By navigating through Admin Home and Product Hub using the ServiceNow Otto for Setup framework, you can access the OT Configuration Console.
+-   By navigating through Admin Home and Product Hub using the Setup Agent framework, you can access the OT Configuration Console.
 -   Complete admin configuration items in a consolidated location without having to navigate back and forth between pages.
 
 See [Operational Technology Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/ot-setup-landing.md) for more information.
@@ -2844,30 +2767,6 @@ See [Exploring Recommended Actions for HRSD](https://raw.githubusercontent.com/S
 
 </td></tr><tr><td>
 
-Recommended Actions for Operational Technology Service Management \(OTSM\)
-
-</td><td>
-
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
-
-[Australia Patch 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-6.md)
-
--   The Now LLM Service is being prepared for future deprecation.
-
-[Australia Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-4.md)
-
--   The Now LLM Service is no longer the default model provider for new or inactive AI assets.
-
-Australia Early Availability
-
--   Use the AI Enhanced Recommended Actions for OTSM feature to access external sources related to an OT incident and review why the document is relevant to the incident.
-
-See [Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/recommended-actions-for-otsm.md) and [AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/ai-enhanced-ra-otsm-landing.md) for more information.
-
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
-
-</td></tr><tr><td>
-
 Recruitment workspace
 
 </td><td>
@@ -3243,6 +3142,17 @@ See [ServiceNow Lux Lab for VS Code extension](https://raw.githubusercontent.com
 
 </td></tr><tr><td>
 
+ServiceNow Otto for Advanced Approval Management
+
+</td><td>
+
+-   Enable approval requesters and approvers to access quote approval information and perform approval actions directly from MCP-compatible clients.
+-   Use natural language in an MCP client to get details on quote approval status and perform tasks such as submitting approval requests or approving or rejecting approval requests.
+
+See [ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/order-management/explore-advanced-approval-mgmt-ai.md) for more information.
+
+</td></tr><tr><td>
+
 ServiceNow Otto for App Engine
 
 </td><td>
@@ -3284,6 +3194,8 @@ ServiceNow Otto for Cloud Cost Management \(CCM\)
 -   Optimize cloud costs using recommendations to reduce unnecessary spending.
 
 See [AI in Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/ai-ccm.md) for more information.
+
+**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
 
 </td></tr><tr><td>
 
@@ -3539,19 +3451,6 @@ See [ServiceNow Otto for Operational Technology \(OT\) Service Management](https
 
 </td></tr><tr><td>
 
-ServiceNow Otto for Setup
-
-</td><td>
-
--   Automates setup and configuration by installing required products and applying default settings.
--   Simplifies administration with a clear, modular Admin Home UI that centralizes access and accelerates task completion.
--   Introduces Product Hubs to centralize discovery, installation, and configuration of entitled ServiceNow Otto products through guided, modular setup flows.
--   Delivers an intuitive, customizable experience with streamlined access to critical tools based on user entitlements.
-
-See [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md) for more information.
-
-</td></tr><tr><td>
-
 ServiceNow Otto for Software Asset Management \(SAM\)
 
 </td><td>
@@ -3692,6 +3591,19 @@ ServiceNow Vault
 See [ServiceNow Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/servicenow-vault-landing.md) for more information.
 
 **Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+-   Automates setup and configuration by installing required products and applying default settings.
+-   Simplifies administration with a clear, modular Admin Home UI that centralizes access and accelerates task completion.
+-   Introduces Product Hubs to centralize discovery, installation, and configuration of entitled ServiceNow Otto products through guided, modular setup flows.
+-   Delivers an intuitive, customizable experience with streamlined access to critical tools based on user entitlements.
+
+See [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md) for more information.
 
 </td></tr><tr><td>
 
@@ -3941,6 +3853,19 @@ Australia Early Availability
 
 **Note:** This facility is already enabled for supplier managers in the previous releases. They can upload documents from the workspace even if the supplier document configuration isn’t done.
 
+
+</td></tr><tr><td>
+
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   Open your assigned surveys from the **Surveys** quick link on the EmployeeWorks Web App home page.
+-   Review all of your assigned surveys in one place. Each card shows the survey title, a short description, and, when applicable, your progress and due date.
+-   Save your progress as you move between pages, and return to the survey later.
+-   Answer questions and submit the survey, including attaching files where a question accepts them.
+
+See [Surveys for EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/surveys-employeeworks.md) for more information.
 
 </td></tr><tr><td>
 
@@ -4270,5 +4195,5 @@ Zero Copy Connectors
 See [Zero Copy Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/zero-copy-connectors.md) for more information.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

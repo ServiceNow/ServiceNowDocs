@@ -29,8 +29,6 @@ You can search for Operational Technology \(OT\) configuration items \(CIs\) and
 The Operational Technology \(OT\) Manager Foundation AI agent operates within agentic workflows to complete tasks autonomously.
 -   **[Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/service-graph-connector-for-OT-excel.md)**  
 The Service Graph Connector for Microsoft Excel function enables you to import your existing Operational Technology data from a populated Microsoft Excel flat-file spreadsheet. You use it in the Integration Hub Extract Transform Load \(ETL\) to upload this data to the Configuration Management Database \(CMDB\).
--   **[Create an Operational Technology device in the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/create-ot-ci-industrial-workspace.md)**  
-Create an Operational Technology \(OT\) device in the Industrial Workspace.
 -   **[Edit or view OT devices after import or discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/view-ot-assets.md)**  
 Use the options on the Operational Technology \(OT\) menu to edit or view detailed information for the OT devices in your enterprise.
 -   **[Managing Network Intrusion Detection System appliances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/managing_network_intrusion_detection_system_nids_appliances.md)**  

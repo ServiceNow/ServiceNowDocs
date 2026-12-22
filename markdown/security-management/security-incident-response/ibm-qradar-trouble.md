@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [IBM QRadar, event ingestion, security incident response]
 breadcrumb: [IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -27,7 +28,7 @@ This section covers important troubleshooting tips and frequently asked question
 -   Validate profile: To validate if the integration is working correctly, check the profile states, last pulled date of profile, offense import table, offense to task table records.
 -   MID server configuration: If you are installing the IBM QRadar application on-premise, after configuring the MID server, you must create a MID server application. The MID server application name should be used in integration configurations tile instead of the MID server name.
 
-    **Note:** The default MID serve timeout is 30 seconds. To see instructions on disabling the timeout period, see &lt;link&gt;. Note that this is a system-wide change and may impact other integrations.
+    **Note:** The default MID server timeout is 30 seconds. To see instructions on disabling the timeout period, see &lt;link&gt;. Note that this is a system-wide change and may impact other integrations.
 
 -   Offense Updates: If you have enabled the `sn_sec_qradar.get_offense_updates` property and you notice a delay in the creation of security incidents, then disable the property. Do not enable this property when the polling interval is low and the offenses load on QRadar is high as this increases the queue load.
 -   Missing event, flow data, remote\_ip, or users data in a security incident: If you observe that event, flow data, remote\_ip, or users data is missing in a security incident, then increase the timeout \(seconds\) for `sn_sec_qradar.sid_ttl` parameter. Increasing the duration delays the creation of the security incident until the AQLs complete parsing each offense.

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/healthcare-life-sciences/hco-now-assist-cto-voice-triggers.html
 release: australia
 topic_type: task
-last_updated: "2026-04-01"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for Care Team Operations, Healthcare and Life Sciences]
 ---
@@ -16,7 +16,7 @@ Change the trigger phrases used to call on the Care Team Operations Case Creatio
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_aia.admin
 
 ## About this task
 
@@ -32,15 +32,21 @@ These phrases can be adjusted for your use case as needed.
 
 ## Procedure
 
-1.  Navigate to **AI Agent Studio** &gt; **Create and manage** &gt; **AI Agents**.
+1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Agentic Solutions**.
 
-2.  Select **Care Team Operations Case Creation AI voice agent**.
+2.  Select the **AI agents** tab.
 
-3.  In **Define the specialty**, navigate to **AI agent description**.
+3.  Select **Care Team Operations Case Creation Voice AI Agent**.
 
-4.  Replace the existing instructions and examples with desired context.
+    The node map opens.
 
-5.  Select **Save**.
+4.  On the agent node, select **View**.
+
+5.  In **Definitions**, go to **Description for LLM discovery**.
+
+6.  Replace the existing instructions and examples with desired context.
+
+7.  Select **Save**.
 
 
 ## Result

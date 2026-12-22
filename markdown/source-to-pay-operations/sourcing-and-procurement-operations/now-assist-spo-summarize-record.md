@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-17"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Use ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Use AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Summarize a procurement record in Source-to-Pay Workspace
@@ -86,15 +87,15 @@ To generate a summary for the following procurement records:-   Negotiation
 
 7.  After ServiceNow Otto for SPO generates the summary, you can add it to the work notes, expand or collapse it, provide feedback, copy it, or view information about it.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d236858e325">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d242157e327">
 
 Option
 
-</th><th align="left" id="d236858e328">
+</th><th align="left" id="d242157e330">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d236858e334">
+</th></tr></thead><tbody><tr><td id="d242157e336">
 
 **Save the summary information by adding it to the record work notes**
 
@@ -105,7 +106,7 @@ Procedure
 3.  Select **Save to work notes**.
 
 
-</td></tr><tr><td id="d236858e364">
+</td></tr><tr><td id="d242157e366">
 
 **Expand or collapse the summary**
 
@@ -113,7 +114,7 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: Expand card icon.\) or the collapse card icon \(\[Omitted image "icon-collapse.png"\] Alt text: Collapse card icon.\) to see more details or fewer summary details.
 
-</td></tr><tr><td id="d236858e385">
+</td></tr><tr><td id="d242157e387">
 
 **Provide feedback for the summary**
 
@@ -121,7 +122,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text: Expa
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill.
 
-</td></tr><tr><td id="d236858e408">
+</td></tr><tr><td id="d242157e410">
 
 **Copy the record summary**
 
@@ -129,7 +130,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 Select the copy to clipboard icon \(\[Omitted image "icon-copy-spo.png"\] Alt text: Copy to clipboard icon.\) to use the record summary information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d236858e424">
+</td></tr><tr><td id="d242157e426">
 
 **View the information about the record summary**
 
@@ -137,7 +138,7 @@ Select the copy to clipboard icon \(\[Omitted image "icon-copy-spo.png"\] Alt te
 
 If you want to check some details about the summary, select the more info icon \(\[Omitted image "icon-more-info.png"\] Alt text: More info icon.\).
 
-</td></tr><tr><td id="d236858e439">
+</td></tr><tr><td id="d242157e441">
 
 **Refresh the record summary**
 

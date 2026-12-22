@@ -7,9 +7,10 @@ release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-05-18"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
 breadcrumb: [Configure, Conversational Integration with WhatsApp \(WhatsApp Cloud API\), Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure WhatsApp Cloud API provider properties
@@ -24,7 +25,7 @@ Role required: admin
 
 1.  In the filter navigator, enter `sys_cs_provider.list`.
 
-2.  In the Connections list, select **VA Whatsapp Adapter Provider**.
+2.  In the Connections list, select **VA WhatsApp Adapter Provider**.
 
 3.  Select the **Provider Properties** tab.
 
@@ -33,6 +34,8 @@ Role required: admin
     **Note:** If a message appears about the application scope, select here to be able to edit the record.
 
 5.  Update the **Value** field and select **Update**.
+
+    For example, to show the original tracked links in synthesized response citations instead of shortened links, set **shorten\_citation\_links** to `false`.
 
 
 ## Result

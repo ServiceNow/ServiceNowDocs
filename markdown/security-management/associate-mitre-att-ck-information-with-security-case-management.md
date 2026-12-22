@@ -58,7 +58,7 @@ Role required: sn\_si.analyst
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 
 [Add artifacts to a case]()
 

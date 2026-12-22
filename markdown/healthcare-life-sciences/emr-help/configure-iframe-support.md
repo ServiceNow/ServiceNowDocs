@@ -7,7 +7,7 @@ release: australia
 product: EMR Help
 classification: emr-help
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, EMR Help, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
 ---
@@ -24,15 +24,17 @@ For any ServiceNow page or portal to be launched within an iframe, an HTTP Respo
 
 ## Procedure
 
-1.  Set your scope to **Global** and elevate your role to **security\_admin**.
+1.  Set your scope to **Global**.
 
-2.  Navigate to **All** &gt; **HTTP Response Headers** \(or type in sys\_response\_header.list\).
+2.  In the navigation filter, enter `sys_response_header.list` and press Enter.
 
-3.  Select the **Global** response header.
+3.  Open the EMR Help response header record.
+
+    EMR Help installs this record with the description **EMR Help HTTP Response Header for Epic Hyperspace/Hyperdrive support**.
 
 4.  Add the domain name for your Epic hyperspace instance to the list of values.
 
-    For example, \*.yourdomain.com
+    In the **Value** field, replace the placeholder text with the domain that loads EMR Help in Epic Hyperspace or Hyperdrive. Keep `frame-ancestors 'self'` at the start of the value. For example, `frame-ancestors 'self' *.yourdomain.com`. To allow every subdomain, start the domain with a wildcard \(\*.\). Separate multiple domains with a space.
 
 5.  Confirm that **Active** is set to true.
 

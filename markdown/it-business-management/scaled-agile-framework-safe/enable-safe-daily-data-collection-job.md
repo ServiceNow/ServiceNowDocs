@@ -7,7 +7,7 @@ release: australia
 product: Scaled Agile Framework \(SAFe\)
 classification: scaled-agile-framework-safe
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-12"
 reading_time_minutes: 1
 breadcrumb: [Performance Analytics Content Pack for Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
 ---
@@ -35,6 +35,8 @@ Role required: pa\_admin or admin
     1.  Scroll down to the Job parameters section.
 
     2.  Set the **Run as** field to pa\_admin, pa\_data\_collector or admin roles.
+
+        Use an active user account that is not locked out. If the Run as user is inactive or locked out, the job does not run and collects no scores. The job log shows the error "User name is not active" or "User name is locked out". To avoid missed collection, use a dedicated service account instead of a personal account. For more information, see .
 
     3.  Verify that the time zone in the **Run As tz** field is appropriate for your organization.
 

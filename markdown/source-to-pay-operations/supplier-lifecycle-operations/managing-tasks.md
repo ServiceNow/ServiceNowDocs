@@ -32,13 +32,13 @@ You can mark a supplier task as complete when you finish all the activities rela
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Offboard a supplier from the Source-to-Pay Workspace]()
 

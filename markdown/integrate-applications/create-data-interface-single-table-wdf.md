@@ -16,7 +16,7 @@ Create a governed data interface on a single source table and publish it to the 
 
 ## Before you begin
 
-Role required: data\_product\_admin, delegated\_developer, df\_data\_steward, and delegatedadmin \(scope admin\)
+Role required: data\_product\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

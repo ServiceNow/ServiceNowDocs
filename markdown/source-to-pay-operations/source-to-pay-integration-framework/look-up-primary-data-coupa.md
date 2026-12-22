@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Source-to-Pay integration with Coupa, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -28,7 +28,6 @@ You can manually run jobs for the following entities:
 |FX Currency rates|Look up FX rates from Coupa.|[FX Rate Stage inbound staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/spo-fx-rate-inbound-table.md)|
 |Legal entities|Look up legal entities from Coupa.|[Legal Entity Stage inbound staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/spo-legal-entity-inbound-table.md)|
 |Purchase Line Shipment Details|Look up purchase line shipment details from Coupa.|[Purchase Requisition staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/purchase-requisition-staging-table.md)|
-|Shipment Notices|Look up shipment notices from Coupa|-|
 |Suppliers|Look up suppliers from Coupa.|[Supplier Location inbound staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/slo-supp-location-inbound-table.md)|
 |Cost Centers|Look up cost centers from Coupa.|[Cost Center Stage inbound staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/spo-cost-center-inbound-table.md)|
 |Supplier Payment Information|Look up supplier payment information from Coupa.|[Supplier Payment inbound staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/slo-supp-payment-inbound-table.md)|

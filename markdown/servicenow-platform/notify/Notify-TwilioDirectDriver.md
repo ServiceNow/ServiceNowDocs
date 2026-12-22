@@ -34,9 +34,9 @@ To enhance the security, another set of user credentials are added in the system
 
 **Note:** Twilio Direct creates the Standard type API keys.
 
-If the instance is connected to Twilio and you upgrade to Australia, the Twilio will not be disconnected from your instance and continues to use the Account SID and Auth key. However, if the administrator disconnects Twilio from the instance and re-connect the Twilio service, the additional record will be created to enhance the security.
+If the instance is connected to Twilio and you upgrade to Australia, the Twilio isn't disconnected from your instance and continues to use the Account SID and Auth key. However, if the administrator disconnects Twilio from the instance and reconnects the Twilio service, the system creates an additional record to enhance security.
 
-## Activation Information
+## Activation information
 
 For new customers, only the Notify-Twilio Direct driver is available by default. For customers upgrading to the latest version, both the Notify-Twilio Direct and Notify-Twilio drivers are available.
 

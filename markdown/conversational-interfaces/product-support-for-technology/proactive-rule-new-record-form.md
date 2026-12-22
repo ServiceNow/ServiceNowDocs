@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Reference, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Proactive Rule form

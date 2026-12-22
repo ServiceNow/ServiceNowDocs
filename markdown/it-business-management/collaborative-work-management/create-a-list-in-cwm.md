@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-08-25"
 reading_time_minutes: 2
 keywords: [create list, My lists, Collaborative Work Management]
-breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Create a custom list in My lists
@@ -35,15 +35,15 @@ Role required: sn\_cwm.cwm\_user
 
 5.  Create a version of an existing list or define a new list.
 
-<table id="choicetable_vn1_4m3_jkc"><thead><tr><th align="left" id="d343595e130">
+<table id="choicetable_vn1_4m3_jkc"><thead><tr><th align="left" id="d350813e130">
 
 Goal
 
-</th><th align="left" id="d343595e133">
+</th><th align="left" id="d350813e133">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d343595e139">
+</th></tr></thead><tbody><tr><td id="d350813e139">
 
 **Create a version of an existing list**
 
@@ -55,7 +55,7 @@ Action
 4.  Add filter conditions that determine which records appear in the list.
 
 
-</td></tr><tr><td id="d343595e163">
+</td></tr><tr><td id="d350813e163">
 
 **Define a new list**
 

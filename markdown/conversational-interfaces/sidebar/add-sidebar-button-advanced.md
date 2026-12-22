@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configuring Sidebar, Sidebar, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add the Discuss button for non-task tables

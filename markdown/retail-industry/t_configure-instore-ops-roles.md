@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [configure roles, assign roles, access control, ACL, in-store operations]
 breadcrumb: [Configure, Retail]
+category: translation-type:source
 ---
 
 # Configure case and task roles and permissions

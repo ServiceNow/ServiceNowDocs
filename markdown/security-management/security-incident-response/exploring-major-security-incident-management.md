@@ -23,7 +23,7 @@ Track and manage various activities that are typically part of resolving a major
 -   **[Get started with MSIM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/get-started-with-msim.md)**  
 Review the following information before you start working with Major Security Incident Management.
 -   **[Checklist for MSIM setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msim-checklist.md)**  
-Before using the ServiceNow® Major Security Incident Management \(MSIM\) application, download the application from the ServiceNow® Store.
+Use this checklist to track setup, installation, and configuration of the ServiceNow® Major Security Incident Management \(MSIM\) application.
 -   **[Major Security Incident Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msi-roles.md)**  
 Assign roles to ensure that users can perform all necessary actions within the MSIM application.
 -   **[Environment reference for MSIM setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msim-environment-reference.md)**  

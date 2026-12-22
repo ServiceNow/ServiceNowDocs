@@ -279,7 +279,7 @@ Sourcing Event Outbound Queue\[sn\_spend\_intg\_ne\_out\_queue\]
 
 </td><td>
 
-Stores outbound negotiation event details, including the negotiation objectives, type, and integration status, sent to an external sourcing or negotiation tool.
+Stores outbound sourcing event details, including the negotiation objectives, type, and integration status, sent to an external sourcing or negotiation tool.
 
 </td></tr><tr><td>
 

@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-30"
 reading_time_minutes: 4
 keywords: [Relational Database Service, RDS, Amazon RDS]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -227,9 +227,9 @@ Network mask for the IP address. Value is set to 0.0.0.0.
 |-----|-----------|
 |Object ID \[object\_id\]|Virtual Private Cloud \(VPC\) identifier for the network containing the database instance.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS Relational Database Service pattern creates these relationships to support Amazon RDS discovery.
+The Amazon AWS Relational Database Service pattern creates these relationships to support Amazon RDS discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -238,9 +238,15 @@ The Amazon AWS Relational Database Service pattern creates these relationships t
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Uses::Used by|Cloud Network \[cmdb\_ci\_network\]|
 |Cloud Network \[cmdb\_ci\_network\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Hosted on::Hosts|AWS Outpost Infrastructure \[cmdb\_ci\_aws\_outpost\_infrastructure\]\*|
 
-## AWS Tag discovery
+\*Starting with Discovery and Service Mapping Patterns version 1.37.0, databases that are hosted on an AWS Outpost are also listed with the other AWS Outpost resources. To view the list, navigate to **All** &gt; **Configuration** &gt; **AWS** &gt; **AWS Outpost Databases**.
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+## AWS tag discovery
 
 The Amazon AWS Relational Database Service pattern collects tags and populates them in the Key Value \[cmdb\_key\_value\] table.
 
@@ -251,4 +257,9 @@ The Amazon AWS Relational Database Service pattern collects tags and populates t
 |Configuration item \[configuration\_item\]|References the Cloud DataBase \[cmdb\_ci\_cloud\_database\] table.|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+
+**Related topics**  
+
+
+[AWS Outpost pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
 

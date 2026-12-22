@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-11-05"
 reading_time_minutes: 4
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Receipt tasks

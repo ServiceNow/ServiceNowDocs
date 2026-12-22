@@ -35,10 +35,6 @@ Health Log Analytics supports Elasticsearch version 7.10.2 or later.
 
     If you decide to use a MID Server cluster, verify the following:
 
-    -   The MID Server cluster includes only MID Servers that support basic authentication.
-
-        **Note:** mTLS is not supported for log ingestion.
-
     -   Log ingestion is enabled for each MID Server in the cluster.
 
         **Note:** If log ingestion is not enabled for the active MID Server, Health Log Analytics enables it automatically.

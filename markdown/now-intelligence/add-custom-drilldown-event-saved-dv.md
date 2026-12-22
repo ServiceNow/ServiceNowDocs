@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-18"
 reading_time_minutes: 3
-keywords: [Add a drilldown event to a data visualization in UI Builder, Add a drilldown event to a report in UI Builder]
+keywords: [drilldown event addition, saved visualization drilldown events]
 breadcrumb: [Technical dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

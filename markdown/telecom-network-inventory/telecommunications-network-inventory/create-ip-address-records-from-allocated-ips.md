@@ -7,7 +7,7 @@ release: australia
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 breadcrumb: [Manage IP addresses, Inventory number allocation, Define inventory records, Use, Telecommunications Network Inventory]
 ---
@@ -24,7 +24,7 @@ The IP Subnetwork must contain allocated IP records. If it does not, see [Alloca
 
 The IP Subnetwork must not have an existing subnet-level IP Address record. If it does, delete that record first, or use the From allocated IPs method on a different subnetwork.
 
-Role required: `core.dc_ops_agent, sn_ni_core.inventory_agent`
+Role required: `sn_ni_core.dc_ops_agent, sn_ni_core.inventory_agent`
 
 ## About this task
 
@@ -99,4 +99,6 @@ The corresponding allocated IP record's **Is Managed** flag is set to selected a
 [IP Address form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/ip-address-form.md)
 
 [CMDB relationships for IP address records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/cmdb-relationships-for-ip-address-records.md)
+
+[Create Allocated IPs for a subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/convert-a-subnetwork-cidr-to-allocated-ips-by-using-a-change-request.md)
 

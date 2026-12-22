@@ -24,6 +24,8 @@ Configure the refresh interval for security incident lists for automatic update 
 Configure whether the contextual menu panel for a security incident is expanded or collapsed by default.
 -   **[Configure the preview modal for attachment upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-attachment-upload-preview-modal.md)**  
 Configure whether the preview modal appears when security analysts attach files to a security incident record.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-details-tab-layout.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-details-tab-layout.md)**  
+
 
 **Parent Topic:**[Configuring SIR Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-security-incident-response-workspace.md)
 
@@ -32,7 +34,7 @@ Configure whether the preview modal appears when security analysts attach files 
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

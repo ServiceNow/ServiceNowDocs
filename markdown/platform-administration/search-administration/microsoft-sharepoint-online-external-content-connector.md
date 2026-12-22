@@ -7,8 +7,8 @@ release: australia
 product: Search Administration
 classification: search-administration
 topic_type: concept
-last_updated: "2026-07-13"
-reading_time_minutes: 4
+last_updated: "2026-11-19"
+reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, External Content Connectors, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
@@ -20,6 +20,16 @@ The Microsoft SharePoint Online external content connector retrieves pages from 
 Connector administrators can run or schedule content crawls to retrieve updated content and access permissions from your source system, or user permissions crawls to retrieve updated security principals from your source system. Both types of crawl feed their data to AI Search for indexing.
 
 The indexed content and metadata are stored as records in a connector-specific indexed source. Search administrators can create search sources from this indexed source and link them to search profiles to make the indexed records searchable in AI Search applications.
+
+## Permissions for the Microsoft SharePoint Online external content connector
+
+The Microsoft SharePoint Online external content connector requires either the Sites.FullControl.All permission or the Sites.Select permission. It uses these permissions to read content, metadata, and security information from your Microsoft SharePoint Online source system.
+
+**Note:** If you specify the Sites.Selected permission, you must grant the connector FullControl permission on each site collection that you want it to crawl. For details on this procedure, see [Configure site and site collection access for the Microsoft SharePoint Online external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/configure-site-collection-access-spo-external-content-connector.md).
+
+Read-only permission on the selected sites isn't sufficient for the connector to index content. Without the FullControl permission, the connector can't index content from the source system.
+
+The Microsoft SharePoint Online external content connector doesn't add, modify, or delete content in your source system. It doesn't implement the sending of write, update, delete, or permission-change requests to Microsoft SharePoint Online.
 
 ## Microsoft SharePoint Online static and dynamic page content
 

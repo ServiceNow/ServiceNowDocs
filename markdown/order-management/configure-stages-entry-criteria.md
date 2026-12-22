@@ -9,6 +9,8 @@ last_updated: "2026-06-29"
 reading_time_minutes: 4
 keywords: [approvals, stages, entry criteria, rule groups, configuration]
 breadcrumb: [Set up the environment to manage approvals, Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure stages and entry criteria

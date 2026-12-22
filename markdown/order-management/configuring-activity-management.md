@@ -9,6 +9,8 @@ last_updated: "2026-07-06"
 reading_time_minutes: 3
 keywords: [configure]
 breadcrumb: [Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Activity Management
@@ -17,7 +19,7 @@ Install and configure the necessary plugins for enabling Activity Management fea
 
 **Important:**
 
-To use personal email mailbox in Activity Management, you must install the User Mailbox Integration plugin \(com.glide.email.user\_mailbox.integration\) on your ServiceNow instance. For setup instructions, see [Personal corporate mailbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/personal-corporate-mailbox.md).
+To use personal email mailbox in Activity Management, you must install the User Mailbox Integration plugin \(com.glide.email.user\_mailbox.integration\) on your ServiceNow instance. For setup instructions, see .
 
 The Omnichannel Callback for Customer Service Management \(com.sn\_omnichannel\_callback\) application must be installed with CRM Touchpoints to enable the click-to-call feature so agents can call customers from the touchpoint record.
 
@@ -61,7 +63,7 @@ Install and configure the AI sales activity association application to automatic
 
     You can install the AI sales activity association application \(com.sn\_act\_assoc\_agent\) if you have the admin role.
 
-2.  [Personal corporate mailbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/personal-corporate-mailbox.md)
+2.  
 
     Install and configure the User Mailbox Integration plugin \(com.glide.email.user\_mailbox.integration\) so that emails from sales representative's personal mailbox can be imported into the Staged Email \[sys\_email\_staging\] table.
 

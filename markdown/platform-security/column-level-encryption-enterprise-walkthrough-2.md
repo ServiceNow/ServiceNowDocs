@@ -38,7 +38,7 @@ Attachments can also be encrypted and only visible to users who are granted acce
 
 2.  Create a cryptographic module for column\_level\_encryption.
 
-    See [Create cryptographic module for Column Level Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/create-PE-cryptographic-module-2.md) [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-cryptographic-module.md) for more information.
+    See [Create cryptographic module for Column Level Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/create-PE-cryptographic-module-2.md)  for more information.
 
 3.  Navigate to **System Security** &gt; **Encrypted Field Configurations**.
 
@@ -60,7 +60,7 @@ Attachments can also be encrypted and only visible to users who are granted acce
 
 6.  Click **Submit**.
 
-    Establish a Module Access Policy to assign access to the cryptographic module. See [Create a module access policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/create-module-access-policy.md) for additional information.
+    Establish a Module Access Policy to assign access to the cryptographic module. See  for additional information.
 
 7.  Navigate to **Key Management** &gt; **Module Access Policies** &gt; **** &gt; **Create New** &gt; **.**
 

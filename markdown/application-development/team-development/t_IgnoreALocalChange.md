@@ -1,20 +1,20 @@
 ---
 title: Ignore a local change
-description: Ignoring a local change prevents updates to a record from generating new versions in the Local Changes list.
+description: Ignore a local change to stop updates to a record from generating new versions in the Local Changes list.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/team-development/t\_IgnoreALocalChange.html
 release: australia
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # Ignore a local change
 
-Ignoring a local change prevents updates to a record from generating new versions in the Local Changes list.
+Ignore a local change to stop updates to a record from generating new versions in the Local Changes list.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: none.
 
 ## About this task
 
-An ignored local change always points to the current version for the record. You cannot push ignored records to another instance.
+An ignored local change points to the current version for the record. You cannot push ignored records to another instance.
 
 |Action|Result|
 |------|------|
@@ -36,35 +36,29 @@ An ignored local change always points to the current version for the record. You
 
 1.  Navigate to **All** &gt; **Team Development** &gt; **Team Dashboard**.
 
-2.  Filter the Local Changes list to show only the changes that you want to ignore.
+2.  Filter the **Local Changes** list to show only the changes that you want to ignore.
 
-    For example, filter the list to show all changes in the Default Update Set.
+    For example, filter the list to show all changes in the **Default** Update Set.
 
-    \[Omitted image "IgnoreChangesDefault.png"\] Alt text: Ignore changes default
+3.  Select **Ignore All**.
 
-3.  Click **Ignore All**.
+4.  Review the **Ignored** list to confirm that the correct changes are ignored.
 
-4.  Review the Ignored list to ensure that the correct changes are ignored.
-
-    This step is a recommended best practice.
-
-<table id="choicetable_nvm_53c_bq"><tbody><tr><td id="d244139e201">
+<table id="choicetable_nvm_53c_bq"><tbody><tr><td id="d249253e192">
 
 **To stop ignoring changes**
 
 </td><td>
 
-Select the check boxes beside the rows and select **Do Not Ignore** from the Actions choice list.
+Select the check boxes beside the rows and select **Do Not Ignore** from the **Actions** list.
 
-</td></tr><tr><td id="d244139e216">
+</td></tr><tr><td id="d249253e207">
 
 **To stop ignoring changes and add them to the queue instead**
 
 </td><td>
 
-Select the check boxes beside the rows and select **Queue for Push** from the Actions choice list.
+Select the check boxes beside the rows and select **Queue for Push** from the **Actions** list.
 
 </td></tr></tbody>
-</table>    \[Omitted image "Ignored.png"\] Alt text: The Ignored tab
-
-
+</table>

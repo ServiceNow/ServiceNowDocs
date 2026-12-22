@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-04-01"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [configure sourcing request priority, priority defaulting for sourcing requests, decision table, business owner, job code, organizational hierarchy, procurement administrator, demo rules, work prioritization, SPO]
 breadcrumb: [Configuring work prioritization, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure work prioritization for sourcing requests
@@ -40,7 +41,7 @@ If your organization does not use job code hierarchy as the basis for sourcing p
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Sourcing and Purchasing Automation** &gt; **Decision Tables**.
+1.  Navigate to **All** &gt; **Sourcing and Purchasing Automation** &gt; **Administration** &gt; **Decision Tables**.
 
 2.  In the decision tables list, select **Priority defaulting for sourcing requests**.
 

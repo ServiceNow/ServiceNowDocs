@@ -19,7 +19,7 @@ Analyze and enrich regulatory alerts by using the get regulatory analysis agenti
 
 ## Before you begin
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 Role required: sn\_grc\_comp\_genai.reg\_change\_ai\_agent\_user
 
@@ -55,15 +55,15 @@ When you modify an agentic workflow, AI agent, or tool, make sure that you updat
 
 4.  Analyze and enrich regulatory alerts by adding enriched insights or generating recommended impacted areas.
 
-<table id="choicetable_hf2_xq3_zgc"><thead><tr><th align="left" id="d434103e248">
+<table id="choicetable_hf2_xq3_zgc"><thead><tr><th align="left" id="d436409e244">
 
 Option
 
-</th><th align="left" id="d434103e251">
+</th><th align="left" id="d436409e247">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d434103e257">
+</th></tr></thead><tbody><tr><td id="d436409e253">
 
 **Add enriched insights**
 
@@ -78,7 +78,7 @@ In the ServiceNow Otto panel, ask the agent to enrich a regulatory alert with we
 -   You can discard the overview and create your own summary manually.
 
 
-</td></tr><tr><td id="d434103e296">
+</td></tr><tr><td id="d436409e292">
 
 **Recommend impacted areas**
 

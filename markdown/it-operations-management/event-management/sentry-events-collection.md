@@ -7,7 +7,7 @@ release: australia
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-25"
 reading_time_minutes: 2
 breadcrumb: [Integrate with push connectors, Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
@@ -65,7 +65,10 @@ Webhook URL
 
 </td><td>
 
-The default format of the URL to push events from Sentry to the ServiceNow AI Platform instance. For example, `https://<username>:<password>@<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=sentry`.
+The default format of the URL to push events from Sentry to the ServiceNow AI Platform instance. The following are the example URLs:-   Using basic authentication: `https://<username>:<password>@<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=sentry`
+-   Using REST API key in URL: `https://<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=sentry&x-sn-apikey=<api_key_token>`
+-   Using REST API key in headers: `https://<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=sentry then in “Webhook headers” provide as x-sn-apikey:<api_key_token>`
+To know how to generate ServiceNow AI Platform REST API key, see [Generate ServiceNow AI Platform REST API key](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/generate-servicenow-ai-platform-rest-api-key.md)
 
 </td></tr><tr><td>
 

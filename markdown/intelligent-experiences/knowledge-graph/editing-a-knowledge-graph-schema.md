@@ -37,13 +37,13 @@ Role required: kg\_admin
     |Field|Description|
     |-----|-----------|
     |Display Name|Display name of the Knowledge Graph schema.|
-    |Name|Name of the Knowledge Graph schema.|
+    |Name|Name of the Knowledge Graph schema. This field is read-only.|
     |Scope|Scope used to create the Knowledge Graph schema.|
     |Description|Knowledge Graph schema overview for users.|
 
 5.  To save the changes, select **Save**.
 
-6.  Delete all the changes made to the Knowledge Graph schema by selecting **Discard**.
+6.  To delete all the changes made to the Knowledge Graph schema, you can select **Discard**.
 
     \[Omitted image "discard-changes-in-kg-schema.png"\] Alt text: Discard changes.
 

@@ -7,14 +7,21 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
+keywords: [Splunk Enterprise, event ingestion, integration overview]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Splunk Enterprise Event Ingestion integration for Security Operations by ServiceNow
 
 The Splunk Enterprise event and alert data integration with the Security Incident Response \(SIR\) product allows security incident analysts to collect and process security logs and related event data.
+
+**Note:**
+
+-   For Basic Authentication, users need the list\_storage\_passwords capability in Splunk.
+-   For OAuth, users need the list\_storage\_passwords and edit\_storage\_passwords capabilities.
+-   The Splunk admin role has these capabilities by default.
 
 ## Overview of Splunk Enterprise Event Ingestion
 
@@ -46,11 +53,11 @@ The following Security Operations applications must be installed and activated f
 
 For more information about installing the Security Operations core applications, see [Get entitlement for a Security Operations product or application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/entitle-secops-product.md) and [Activate a ServiceNow Store application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/activate-entitled-store-app.md).
 
-## ServiceNow Addons
+## ServiceNow add-on
 
-The ServiceNow Security Operations Event Ingestion Addon for Splunk Enterprise is required only if you prefer to forward events manually from your Splunk Enterprise console into your ServiceNow AI Platform instance. This ServiceNow addon is available in [splunkbase](https://splunkbase.splunk.com/).
+The ServiceNow Security Operations Event Ingestion add-on for Splunk Enterprise is required only if you prefer to forward events manually from your Splunk Enterprise console into your ServiceNow AI Platform instance. This ServiceNow add-on is available in [splunkbase](https://splunkbase.splunk.com/).
 
-This ServiceNow Security Operations Event Ingestion Addon for Splunk Enterprise application in splunkbase is not required for the automated alert ingestion that is supported by the integration.
+This ServiceNow Security Operations Event Ingestion add-on for Splunk Enterprise application in splunkbase is not required for the automated alert ingestion that is supported by the integration.
 
 ## Splunk Supported versions
 

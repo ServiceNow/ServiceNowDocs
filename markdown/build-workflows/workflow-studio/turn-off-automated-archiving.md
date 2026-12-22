@@ -18,7 +18,7 @@ Turn off the automatic archiving of context records for your complete and cancel
 
 ## Before you begin
 
-Role required: playbook.admin
+Role required: maint
 
 If you want to change the number of days to before a playbook is archived instead, see [Configure archive settings for process contexts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/config-archive-settings-process-contexts.md).
 
@@ -41,7 +41,7 @@ If you want to change the number of days to before a playbook is archived instea
 
 ## Turn off archiving
 
-\[Omitted image "turn-off-archiving.gif"\] Alt text: The process to edit the archiving property.
+\[Omitted video\] Description: Configure automated archival
 
 **Parent Topic:**[Archive process contexts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/archive-process-executions.md)
 

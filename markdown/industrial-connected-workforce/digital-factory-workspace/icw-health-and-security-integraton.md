@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [explore]
 breadcrumb: [Explore, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Exploring Industrial Connected Workforce Integration with Health and Safety Incident Management

@@ -42,7 +42,7 @@ Remote Catalog items are ordered from the consumer instance, and create provider
 
 The process for agency providers to create a remote catalog is as follows:
 
-1.  Create a remote record producer in a remote catalog. For information on how to do this, see [Create remote record producers for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/service-exchange/service-bridge-v2-create-remote-rec-prod.md).
+1.  Create a remote record producer in a remote catalog. For information on how to do this, see [Create a remote record producers in a remote catalog in Service Exchange for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/service-exchange/service-bridge-v2-create-remote-rec-prod.md).
 2.  Create variables for remote record producers. For information on how to do this, [Create variables for remote record producers for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/service-exchange/service-bridge-v2-assign-variables-ser-defn.md).
 3.  Associate flows to the record producers.
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Workday Financials spoke v2.2.0 is the latest version. For version history of the spoke, see [Workday Financials spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-financials.html).
+Workday Financials spoke v2.2.3 is the latest version. For version history of the spoke, see [Workday Financials spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-workday-financials.html).
 
 ## Supported versions
 

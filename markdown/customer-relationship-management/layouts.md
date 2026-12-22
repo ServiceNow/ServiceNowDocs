@@ -9,6 +9,7 @@ last_updated: "2026-07-14"
 reading_time_minutes: 3
 keywords: [Playbook layouts, horizontal layout, vertical layout, playbooks]
 breadcrumb: [Playbooks on Configurable Workspace, Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Layouts

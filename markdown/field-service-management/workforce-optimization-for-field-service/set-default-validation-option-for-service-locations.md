@@ -33,6 +33,14 @@ Role required: admin
     -   **Using map**: Add locations using a Google map interface. For information about selecting the default location when the map is opened, see [Set the default location on a map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-default-location-while-using-map.md).
     -   **Without map**: Provide location details to add locations without map. The location details will be validated using the global.ServiceLocationAddressValidationExtPoint API.
     -   **No validation**: The provided location details will not be validated.
-4.  Click **Save**.
+4.  Select **Save**.
 
+
+## Result
+
+Service locations are validated according to the selected option.
+
+## What to do next
+
+[Customize fields for mapping location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/customize-fields-for-mapping-location.md)
 

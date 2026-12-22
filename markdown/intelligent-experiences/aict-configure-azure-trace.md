@@ -5,10 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-configure-azure-trace.html
 release: australia
 topic_type: task
-last_updated: "2026-06-30"
+last_updated: "2026-12-11"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring trace connections, Configuring integrations, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add an Azure trace connection
@@ -30,9 +31,9 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
 
-2.  On the **Available** sub-tab, select **Azure**.
+2.  On the **Available connectors** sub-tab, select **Azure**.
 
 3.  Select the Azure source systems to integrate with.
 
@@ -41,15 +42,15 @@ Role required: sn\_ai\_governance.ai\_steward
     -   **Application Insights** — collects traces from Azure Monitor Application Insights.
 4.  Fill in the credentials for the source system you selected.
 
-<table id="choicetable-azure-credentials"><thead><tr><th align="left" id="d357249e175">
+<table id="choicetable-azure-credentials"><thead><tr><th align="left" id="d384457e177">
 
 Source system
 
-</th><th align="left" id="d357249e178">
+</th><th align="left" id="d384457e180">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d357249e184">
+</th></tr></thead><tbody><tr><td id="d384457e186">
 
 **Classic Foundry**
 
@@ -59,20 +60,20 @@ Steps
 
 The name distinguishes this connection from others you create. For instance, you may choose a name that identifies the account, project, or environment.
 
-2.  Select the Azure AI Services OAuth 2.0 credential alias in the **Azure AI Services Credential Alias** field.
-3.  Select the Azure Machine Learning Services OAuth 2.0 credential alias in the **Azure Machine Learning Credential Alias** field.
-4.  Enter the interval, in minutes, at which the MID Server polls for new trace data in the **Collection frequency \(minutes\)** field.
-
-The default is 30. Set a lower value to return results sooner or set a higher value to reduce overhead for lower-volume systems.
-
-5.  Select the MID Server that runs trace collection.
+2.  Select the Azure Machine Learning Services OAuth 2.0 credential alias in the **Azure Machine Learning Credential Alias** field.
+3.  Select the MID Server that runs trace collection.
 
 The MID Server must be active and validated. Select **Go to Mid server installation** to install or configure one.
 
-6.  Select **Active** to begin collecting traces when you save. Clear this option to save the connection without starting collection. You can activate the connection later from its record.
+4.  Select the Azure AI Services OAuth 2.0 credential alias in the **Azure AI Services Credential Alias** field.
+5.  Enter the interval, in minutes, at which the MID Server polls for new trace data in the **Collection frequency \(minutes\)** field.
+
+The default is 30. Set a lower value to return results sooner or set a higher value to reduce overhead for lower-volume systems.
+
+6.  Select **Activate connection** to begin collecting traces when you save. Clear this option to save the connection without starting collection. You can activate the connection later from its record.
 
 
-</td></tr><tr><td id="d357249e236">
+</td></tr><tr><td id="d384457e238">
 
 **New Foundry**
 
@@ -82,24 +83,24 @@ The MID Server must be active and validated. Select **Go to Mid server installat
 
 The name distinguishes this connection from others you create. For instance, you may choose a name that identifies the account, project, or environment.
 
-2.  Select the Application Insights API key credential in the **Application Insights Credential** field.
-3.  Select the Azure Machine Learning Services OAuth 2.0 credential in the **Azure Machine Learning Credential** field.
-4.  Enter the **Application Insights Application ID**.
-
-Find this value in the Azure portal, under your Application Insights resource settings.
-
-5.  Select the MID Server that runs trace collection.
+2.  Select the Azure Machine Learning Services OAuth 2.0 credential in the **Azure Machine Learning Credential** field.
+3.  Select the MID Server that runs trace collection.
 
 The MID Server must be active and validated. Select **Go to Mid server installation** to install or configure one.
+
+4.  Select the Application Insights API key credential in the **Application Insights Credential** field.
+5.  Enter the **Application Insights Application ID**.
+
+Find this value in the Azure portal, under your Application Insights resource settings.
 
 6.  Enter the interval, in minutes, at which the MID Server polls for new trace data in the **Collection frequency \(minutes\)** field.
 
 The default is 30. Set a lower value to return results sooner or set a higher value to reduce overhead for lower-volume systems.
 
-7.  Select **Active** to begin collecting traces when you save. Clear it to save the connection without starting collection. You can activate the connection later from its record.
+7.  Select **Activate connection** to begin collecting traces when you save. Clear it to save the connection without starting collection. You can activate the connection later from its record.
 
 
-</td></tr><tr><td id="d357249e296">
+</td></tr><tr><td id="d384457e298">
 
 **Application Insights**
 
@@ -109,21 +110,21 @@ The default is 30. Set a lower value to return results sooner or set a higher va
 
 The name distinguishes this connection from others you create. For instance, you may choose a name that identifies the account, project, or environment.
 
-2.  Select the Azure App Insights OAuth 2.0 credential alias in the **Azure App Insights Credential** field.
-3.  Select the Azure Machine Learning Services OAuth 2.0 credential alias in the **Azure Machine learning credential** field.
-4.  Enter the **Application Insights Resource ID**.
-
-Find this value in the Azure portal, under your Application Insights resource settings.
-
-5.  Select the MID Server that runs trace collection.
+2.  Select the Azure Machine Learning Services OAuth 2.0 credential alias in the **Azure Machine learning credential** field.
+3.  Select the MID Server that runs trace collection.
 
 The MID Server must be active and validated. Select **Go to Mid server installation** to install or configure one.
+
+4.  Select the Azure App Insights OAuth 2.0 credential alias in the **Azure App Insights Credential** field.
+5.  Enter the **Application Insights Resource ID**.
+
+Find this value in the Azure portal, under your Application Insights resource settings.
 
 6.  Enter the interval, in minutes, at which the MID Server polls for new trace data in the **Collection frequency \(minutes\)** field.
 
 The default is 30. Set a lower value to return results sooner or set a higher value to reduce overhead for lower-volume systems.
 
-7.  Select **Active** to begin collecting traces when you save. Clear it to save the connection without starting collection. You can activate the connection later from its record.
+7.  Select **Activate connection** to begin collecting traces when you save. Clear it to save the connection without starting collection. You can activate the connection later from its record.
 
 
 </td></tr></tbody>
@@ -132,7 +133,7 @@ The default is 30. Set a lower value to return results sooner or set a higher va
 
 ## Result
 
-The trace connection appears on the **Established** sub-tab. If the connection is active, Control Tower begins collecting trace data after the first polling interval.
+The trace connection appears on the **Established connections** sub-tab. If the connection is active, Control Tower begins collecting trace data after the first polling interval.
 
 ## What to do next
 

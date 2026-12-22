@@ -9,7 +9,7 @@ classification: team-development
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Versions, Administer, Team Development, Planning your application, Building applications]
+breadcrumb: [Versions, Administer, Team Development, Application planning, Building applications]
 ---
 
 # Versions transferring

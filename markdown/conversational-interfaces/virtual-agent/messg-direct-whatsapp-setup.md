@@ -1,20 +1,21 @@
 ---
 title: Set up Conversational Integration with WhatsApp \(WhatsApp Cloud API\)
-description: Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNowVirtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or Live Agent.
+description: Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNow Virtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or Live Agent.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/conversational-interfaces/virtual-agent/messg-direct-whatsapp-setup.html
 release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 6
+last_updated: "2026-12-08"
+reading_time_minutes: 5
 breadcrumb: [Configure, Conversational Integration with WhatsApp \(WhatsApp Cloud API\), Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Set up Conversational Integration with WhatsApp \(WhatsApp Cloud API\)
 
-Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNowVirtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or Live Agent.
+Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNow Virtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or Live Agent.
 
 ## Before you begin
 
@@ -29,14 +30,19 @@ Before you begin, do the following:
 -   Set up the following applications on your ServiceNow instance:
     -   Integration Hub
     -   Conversational Integration with WhatsApp \(WhatsApp Cloud API\)
+    -   Conversational Custom Chat Integration \(com.glide.cs.custom.adapter\)
+    -   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+    -   Agent-Initiated Messaging Interface \(sn\_agent\_initiated\). Optional, required only if agent-initiated messaging is used.
+    -   Glide Virtual Agent \(com.glide.cs.chatbot\)
+    -   Conversational Messaging \(com.glide.messaging.awa\)
 
-Role required: external\_app\_install\_admin or va\_admin
+Role required: admin
 
 ## Procedure
 
 1.  Set up required on the meta developer account and Facebook business account.
 
-    1.  Create a Meta developer app by completing the prerequisites and step 1 in the [WhatsApp Cloud API Get Started](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started) guide.
+    1.  Create a Meta developer app by completing steps 1 and 2 in the [WhatsApp Cloud API Get Started](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started) guide.
 
     2.  Copy the App Secret:
 
@@ -60,7 +66,7 @@ Role required: external\_app\_install\_admin or va\_admin
 
 2.  To receive messages from WhatsApp in your ServiceNow instance, verify and configure the webhook URL.
 
-    1.  In the navigation filter, enter `sys_properties.list`.
+    1.  Navigate to **All**, and then enter `sys_properties.list` in the navigation filter.
 
     2.  Locate and open the **sn\_va\_whatsapp.webhook\_verify\_token** property.
 
@@ -68,7 +74,7 @@ Role required: external\_app\_install\_admin or va\_admin
 
     4.  Select **Save**.
 
-    5.  In the Meta developer console, navigate to **WhatsApp** &gt; **Configuration** &gt; **WhatsApp Configuration**.
+    5.  In the Meta developer console, navigate to **WhatsApp** &gt; **Configuration** &gt; **WhatsApp Configuration**.follow the steps in [WhatsApp use case configuration](https://developers.facebook.com/documentation/development/create-an-app/whatsapp-use-case#configuration) to open **WhatsApp Configuration**.
 
     6.  Under the webhook section, in the callback URL field, enter the URL in the format `https://<instance-name>.service-now.com/api/sn_va_whatsapp/va_whatsapp_adapter`.
 
@@ -80,7 +86,7 @@ Role required: external\_app\_install\_admin or va\_admin
 
 3.  To authenticate incoming hash messages from the WhatsApp account, create a Hash Message Verification record that stores the authentication token.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `hash_message_verification.list`.
+    1.  Navigate to **All**, and then enter `hash_message_verification.list` in the navigation filter.
 
     2.  In the Hash Message Verifications list, select **New**.
 
@@ -100,7 +106,7 @@ Name
 
 </td><td>
 
-Name of the record in the Hash Message Verification \[hash\_message\_verification\] table that stores the authentication token that is associated with your company's WhatsApp business phone number. For example, `WhatsappTestAppInboundToken`.
+Name of the record in the Hash Message Verification \[hash\_message\_verification\] table that stores the authentication token that is associated with your company's Meta app. For example, `WhatsappTestAppInboundToken`.
 
 </td></tr><tr><td>
 
@@ -125,7 +131,7 @@ App secret for the application that was set up in the Meta Developer Console.
 
 4.  To send messages with the required authentication headers to the WhatsApp account, create a Token Verification record that stores the system user access token.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `token_verification.list`.
+    1.  Navigate to **All**, and then enter `token_verification.list` in the navigation filter.
 
     2.  In the Token Verifications list, select **New**.
 
@@ -143,84 +149,30 @@ App secret for the application that was set up in the Meta Developer Console.
 
 5.  Associate outbound message records with a Message Auth record.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `message_auth.list` and select **New**.
+    1.  Navigate to **All**, and then enter `message_auth.list` in the navigation filter.
 
-    2.  On the form, fill in the fields.
+    2.  Select **New**.
 
-<table id="table_nb4_vvr_cmb"><thead><tr><th>
+    3.  On the form, fill in the fields.
 
-Field
+        |Field|Description|
+        |-----|-----------|
+        |Name|Name of the record in the Message Auth \[message auth\] table. For example, `VA WhatsApp Test App Message Auth`.|
+        |Provider|Provider of the auth token. Enter `WhatsApp`.|
+        |Group name|Optional. Name of the group that you created.|
+        |Service Portal|Optional. Customer service portal that you created.|
+        |Inbound message verification|Name of the Hash Message Verification record that you created for the inbound hash messages.|
+        |Outbound message verification|Name of the Token Verification record that you created for the authentication of outbound messages.|
 
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Name
-
-</td><td>
-
-Name of the record in the Message Auth \[message auth\] table. For example, `VA WhatsApp Test App Message Auth`.
-
-</td></tr><tr><td>
-
-Provider
-
-</td><td>
-
-Provider of the auth token. Enter `WhatsApp`.
-
-</td></tr><tr><td>
-
-Group name
-
-</td><td>
-
-Name of the group that you created.
-
-</td></tr><tr><td>
-
-Service Portal
-
-</td><td>
-
-Customer service portal that you created.
-
-</td></tr><tr><td>
-
-Outbound service token
-
-</td><td>
-
-A unique token used by the ServiceNow AI Platform to authenticate and authorize access to an external service or API. The token is a credential that enables the ServiceNow AI Platform to securely interact with other systems. This token is generated by the external service and provided to the ServiceNow AI Platform so that the platform can make requests and access resources.
-
-</td></tr><tr><td>
-
-Inbound message verification
-
-</td><td>
-
-Name of the Hash Message Verification record that you created for the inbound hash messages.
-
-</td></tr><tr><td>
-
-Outbound message verification
-
-</td><td>
-
-Name of the Token Message Verification record that you created for the inbound hash messages.**Note:** The values for the **Inbound message verification** and **Inbound message verification** fields are the same.
-
-</td></tr></tbody>
-</table>    3.  Select **Submit**.
+    4.  Select **Submit**.
 
 6.  Associate the Message Auth record with the WhatsApp-enabled phone number.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `sys_cs_provider.list`.
+    1.  Navigate to **All**, and then enter `sys_cs_provider.list` in the navigation filter.
 
-    2.  In the Provider Channels list, select **VA Whatsapp Adapter Provider** from the **Name** column corresponding to the WhatsApp channel.
+    2.  In the Provider Channels list, select **VA WhatsApp Adapter Provider** from the **Name** column corresponding to the WhatsApp channel.
 
-        If the WhatsApp entry isn’t present, enter `sys_cs_provider_application.list` in the navigation filter to create the list.
+        If the WhatsApp entry isn’t present, navigate to **All**, and then enter `sys_cs_provider_application.list` in the navigation filter to create the list.
 
     3.  In the Provider Channel Identity related list, select **New**.
 
@@ -252,9 +204,9 @@ Name of the Token Message Verification record that you created for the inbound h
 
 8.  Enable the server to download media content sent by you.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `sys_cs_provider.list`.
+    1.  Navigate to **All**, and then enter `sys_cs_provider.list` in the navigation filter.
 
-    2.  In the Provider Channels list, select **VA Whatsapp Adapter Provider** from the Name column corresponding to the WhatsApp channel.
+    2.  In the Provider Channels list, select **VA WhatsApp Adapter Provider** from the Name column corresponding to the WhatsApp channel.
 
     3.  Enter `lookaside.fbsbx.com` in the trusted media domains field.
 
@@ -262,17 +214,20 @@ Name of the Token Message Verification record that you created for the inbound h
 
 9.  Enable ServiceNow Otto for Virtual Agent for the WhatsApp channel.
 
-    1.  In the navigation filter of your ServiceNow instance, enter `sys_now_assist_channel_config.list`.
+    1.  Navigate to **All**, and then enter `sys_now_assist_deployment_channel.list` in the navigation filter.
 
     2.  Select **New**.
 
-    3.  In the **Device Type** field, select **Whatsapp**.
+    3.  On the form, fill in the fields.
 
-        Accept the default values for the other fields.
+        |Field|Description|
+        |-----|-----------|
+        |Document Table|Select Provider Channel Identity from the dropdown.|
+        |Document Id|Select the Provider Channel Identity \[sys\_cs\_provider\_application\] record corresponding to VA WhatsApp Adapter Provider.|
+        |Now Assist Deployment|Select ServiceNow Otto for Virtual Agent \(default\).|
+        |Active|Select the **Active** checkbox.|
 
     4.  Select **Submit**.
-
-    You can also enable ServiceNow Otto for Virtual Agent for the WhatsApp channel from the display experience settings of your assistant. For more information, see [Display your assistant on a portal, channel, or mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/display-assistant-portal-channel.md).
 
 
 **Parent Topic:**[Configure Conversational Integration with WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/messg-direct-whatsapp-configure.md)

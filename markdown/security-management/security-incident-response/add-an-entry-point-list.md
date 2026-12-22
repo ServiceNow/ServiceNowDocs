@@ -28,7 +28,7 @@ Role required: admin
 
     \[Omitted image "entry-points.png"\] Alt text: Entry points list configs page
 
-2.  Click **Edit Investigation View** button to add an entry point list to the investigation screen.
+2.  Select **Edit Investigation View** button to add an entry point list to the investigation screen.
 
     The **Configuring related lists on Security Incident form** is displayed.
 
@@ -36,7 +36,7 @@ Role required: admin
 
 3.  Add or remove the entry point list from the slush bucket view.
 
-4.  Click **Save**.
+4.  Select **Save**.
 
     **Note:** The view corresponding to the Investigation screen holding the entry point lists is called **SI Investigation View** and this is by default selected when you navigate to **Edit Investigation View** page.
 

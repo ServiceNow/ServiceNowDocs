@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-28"
 reading_time_minutes: 3
 breadcrumb: [Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create shopping controls
@@ -22,7 +23,7 @@ Role required: sn\_shop.shopping\_hub\_admin
 
 ## About this task
 
-Employees who meet these conditions cannot see products from specified suppliers or product categories while browsing or searching on the Shopping Hub portal.
+Users who meet these conditions cannot see products from specified suppliers or product categories while browsing or searching on the Shopping Hub portal.
 
 For example, you define a shopping control for an employee, Jane Doe, to exclude visibility for all products of the Apparel and Bags category. So, Jane Doe cannot see any products of this category on the Shopping Hub portal.
 
@@ -72,7 +73,7 @@ User criteria
 
 </td><td>
 
-Select from existing user criteria to whom the controls must apply.
+Existing user criteria to apply to the shopping control.
 
 </td></tr><tr><td>
 
@@ -80,7 +81,7 @@ User conditions
 
 </td><td>
 
-Define conditions to identify the user to whom the shopping controls must apply. For example, **User ID** **is** **jane.doe**.
+Conditions that identify the user to whom the shopping controls apply. For example, **User ID** **\[User ID\] \[is\] \[jane.doe\]**.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -92,20 +93,14 @@ Exclude supplier products if
 
 </td><td>
 
-Define conditions to identify products that must not be visible to the employees who meet the defined user conditions.For example,
+Conditions that identify products not visible to employees who meet the defined user conditions.For example,
 
- **Product Category** **is** **Computer Displays** **OR**
+ **\[Product Category\] \[is\] \[Computer Displays\] OR**
 
  **Max known price** **is** **1000 USD**.
 
 </td></tr></tbody>
-</table>    **Note:**
-
-    If the shopping control is set to **Active**, a scheduled job is run once per day to find and update any new users or supplier products with the appropriate controls. This job considers:
-
-    -   Users created after the last scheduled job run time.
-    -   Supplier products created after the last scheduled job run time
-    **Note:** A shopping control applies only to the supplier products that meet the conditions that you define. If a condition uses the **ERP source** field, supplier products with an empty or different ERP source value are not affected by the control.
+</table>    A shopping control applies only to the supplier products that meet the conditions that you define. If a condition uses the **ERP source** field, supplier products with an empty or different ERP source value are not affected by the control.
 
     **Note:**
 
@@ -129,9 +124,9 @@ Define conditions to identify products that must not be visible to the employees
         -   The Supplier Products related list is populated with the records of supplier products that meet the conditions in Supplier Product Criteria.
 -   You can choose to deactivate any active shopping control.
 
-    1.  Deselect the **Active** check box.
-    2.  select **Update**
-    Any user which references to this shopping control is then updated so that this control is no longer applied to that user. On reloading the form, you can see that the User Control and Supplier Products related lists are empty.
+    1.  Clear the **Active** check box.
+    2.  Select **Update**
+    Any user who references this shopping control is then updated so that this control is no longer applied to that user. On reloading the form, you can see that the User Control and Supplier Products related lists are empty.
 
 
 **Parent Topic:**[Setting up primary data for ShoppingHub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/set-up-master-data-shopping-hub.md)

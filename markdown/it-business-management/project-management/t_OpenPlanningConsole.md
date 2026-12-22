@@ -24,15 +24,15 @@ Role required: it\_project\_manager
 
 -   Open the planning console using any of the following methods.
 
-<table id="choicetable_tt5_jhn_sdb"><thead><tr><th align="left" id="d307904e68">
+<table id="choicetable_tt5_jhn_sdb"><thead><tr><th align="left" id="d314404e68">
 
 Option
 
-</th><th align="left" id="d307904e71">
+</th><th align="left" id="d314404e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d307904e77">
+</th></tr></thead><tbody><tr><td id="d314404e77">
 
 **From project workspace**
 
@@ -42,7 +42,7 @@ Steps
 2.  Select the **Planning** tab.
 
 
-</td></tr><tr><td id="d307904e105">
+</td></tr><tr><td id="d314404e105">
 
 **From a project record**
 
@@ -52,7 +52,7 @@ Steps
 2.  Select the **Planning Console** related link.
 
 
-</td></tr><tr><td id="d307904e129">
+</td></tr><tr><td id="d314404e129">
 
 **From Project Workbench**
 

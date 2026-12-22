@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-08-03"
 reading_time_minutes: 8
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Collaborative Work Management release notes
@@ -22,7 +22,7 @@ The ServiceNow® Collaborative Work Management \(CWM\) application provides a ce
 -   Generate scrum tasks for user stories using AI and improve visibility into sprint work.
 -   Add inline comments and @mention colleagues in Docs and receive email notifications for replies and mentions.
 
-See [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/cwm-landing.md) for more information.
+See [Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/cwm-landing.md) for more information.
 
 ## Activation and other requirements
 

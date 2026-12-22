@@ -39,7 +39,7 @@ The secure sandbox is an isolated environment on the device where tool execution
 
 ## Connected systems
 
-Users provide a task to Arc through chat. Arc uses its connectors to gather context and take action in connected systems, including Slack, Microsoft 365, GitHub, Model Context Protocol \(MCP\) endpoints, and the ServiceNow instance. The same policy managed connectors handle both incoming work and outgoing actions.
+Users provide a task to Arc through chat. Arc uses its connectors to gather context and take action in connected systems, including Microsoft 365, GitHub, Model Context Protocol \(MCP\) endpoints, and the ServiceNow instance. The same policy managed connectors handle both incoming work and outgoing actions.
 
 Arc runs tasks on the user's desktop. The Arc runtime, memory, and tool execution stay on the device. Some data leaves the device:
 

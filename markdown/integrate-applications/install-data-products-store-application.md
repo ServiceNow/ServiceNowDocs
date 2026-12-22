@@ -23,7 +23,7 @@ Role required: admin
 
 ## About this task
 
-Installing Data products automatically installs the [Data Catalog application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/data-catalog.md) as a dependency.
+Installing Data products automatically installs the [Data Catalog application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/data-catalog.md) and[Zero Copy Connectors application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/zero-copy-connectors.md) as dependencies.
 
 The following items are installed with Data products:
 

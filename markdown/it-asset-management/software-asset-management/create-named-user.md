@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [create custom SAP named user type, SAP named user type, custom named user type, samp\_named\_user\_type, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -18,9 +19,9 @@ Create a custom SAP named user type so that you can track and manage your SAP li
 
 ## Before you begin
 
-Role required: sam\_admin
+**Important:** You can create custom SAP named user types in both the Software Asset Management classic application and the Software Asset Workspace. Use the following steps to create custom SAP named user types in the Software Asset Management classic application. For details on how to create custom named user types in the Software Asset Workspace, see [Create a custom named user type in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sap-named-usertypes-workspace.md).
 
-**Important:** You can create custom SAP named user types in both the Software Asset Management classic application and the Software Asset Workspace. Use the following steps to create custom named SAP user types in the Software Asset Management classic application. For details on how to create custom named user types in the Software Asset Workspace, see [Create a custom named user type in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sap-named-usertypes-workspace.md).
+Role required: sam\_admin
 
 ## About this task
 
@@ -28,7 +29,7 @@ Role required: sam\_admin
 
 ## Procedure
 
-1.  On the page header of your ServiceNow® instance, select **All**.
+1.  On the page header of your ServiceNow instance, select **All**.
 
 2.  In the menu navigation filter, enter `samp_named_user_type_list.do`.
 
@@ -40,11 +41,11 @@ Role required: sam\_admin
 
     |Field|Description|
     |-----|-----------|
-    |Name|Name of custom named user.|
+    |Name|Name of the custom named user type.|
     |Price list|Default price list.|
     |Is developer|Option that indicates the user has a developer role.|
-    |Grants access to|Grant access to a named user type.|
-    |Value|Value associated with the named user type. This value can be either numbers or letters.|
+    |Grants access to|Applications that the named user type has access to.|
+    |Value|Value associated with the named user type. This value can contain numbers, letters, or both.|
     |Rank|Priority of the named user type during reconciliation. Lower rank values take precedence.|
     |Is licensable|Option that indicates the named user type license status.|
     |Active|Option that indicates if the named user type is active.|
@@ -58,7 +59,7 @@ The named user type is added to the Named User Types \[samp\_named\_user\_type\]
 
 ## What to do next
 
-After you have added the custom named user, create a software model designating the custom named user in the form.
+After you add the custom named user type, create a software model that designates the custom named user type in the form.
 
 **Parent Topic:**[Software Asset Management publisher pack for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sap-publisher-pack.md)
 
@@ -67,7 +68,7 @@ After you have added the custom named user, create a software model designating 
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -90,8 +91,6 @@ After you have added the custom named user, create a software model designating 
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

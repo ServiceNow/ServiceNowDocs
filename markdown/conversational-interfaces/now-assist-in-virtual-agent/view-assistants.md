@@ -11,6 +11,7 @@ last_updated: "2025-09-10"
 reading_time_minutes: 6
 keywords: [Now Assist, Virtual Agent, LLM, Large language model]
 breadcrumb: [Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # View assistants

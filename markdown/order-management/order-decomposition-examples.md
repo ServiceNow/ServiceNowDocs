@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2025-10-03"
 reading_time_minutes: 7
 breadcrumb: [Order decomposition, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Order decomposition examples
@@ -32,7 +34,7 @@ After receiving a service order for adding a Managed Firewall service, a service
 
 Next, the ServiceNow AI Platform triggers a fulfillment workflow for the decomposed service and resource orders. This workflow generates the required order tasks for fulfilling the domain orders and uses decision tables to identify the workflow for a decomposed order. The selected workflow is based on various attributes in the original service order. These attributes include the specification category, and an order line item action \(Add, Change, or Delete\), among others.
 
-To learn more about decision tables, see [Decision tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/decision-table.md):
+To learn more about decision tables, see Decision tables:
 
 ## Example of an order decomposition that is based on specification relationships
 

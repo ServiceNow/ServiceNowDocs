@@ -26,10 +26,6 @@ Create and manage custom applications in a simple, low-code environment.
 
     Use Creator Studio to quickly create a request/fulfill app based on Service Catalog using helpful templates.
 
--   ****
-
-    Use Zero Copy Connector for ERP to connect to an ERP \(Enterprise Resource Planning\) system, create an ERP model, and extract data from the ERP system, such as sales orders, data records, and purchase documents. You can then use the ERP data when building low-code apps on the ServiceNow AI Platform.
-
 -   **[ServiceNow CLI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/servicenow-cli/servicenow-cli.md)**
 
     ServiceNow CLI enables you to create custom commands to manage applications from your local system's command line.

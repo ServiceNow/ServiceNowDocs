@@ -9,7 +9,7 @@ classification: work-order-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configure, Set up work orders and tasks, Configure, Field Service Management]
+breadcrumb: [Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
 ---
 
 # Skill inputs for ServiceNow Otto for Field Service Management \(FSM\)

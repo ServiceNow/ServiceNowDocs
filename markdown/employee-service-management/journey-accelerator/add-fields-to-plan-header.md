@@ -42,13 +42,17 @@ You can customize the plan header for each role. You can also customize role-bas
 
 4.  Open the plan header configuration that you created.
 
-5.  Click **New** .
+5.  Click **New**.
 
 6.  In the Details list, select **Mentors can edit**.
 
-7.  In the **Custom label** field, enter `buddy` and click **Update**.
+7.  In the **Custom label** field, add your custom label.
 
-8.  Click **Update** again.
+    For example, enter `buddy`.
+
+8.  Click **Update**
+
+9.  Click **Update** again.
 
     Any plan type role that uses this plan header displays the label buddy in the plan header. Labels apply to individual roles. Each role can have its own customized labels.
 

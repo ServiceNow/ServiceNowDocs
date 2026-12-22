@@ -8,7 +8,7 @@ product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Servicenow Otto, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Digital End-User Experience, IT Operations Management]
 ---
@@ -28,8 +28,8 @@ To access the DEX issue diagnosis and resolution agentic workflow, make sure tha
 
 **Note:**
 
--   Before you begin, review these .
--   For all available ITSM agentic AI applications, see .
+-   Before you begin, review these [Important considerations for using ServiceNow Otto for IT Service Management \(ITSM\) agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/important-considerations-itsm-agentic-ai.md).
+-   For all available ITSM agentic AI applications, see [Use agentic AI in ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/now-assist-itsm-ai-agents-use-cases.md).
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
@@ -40,7 +40,7 @@ The DEX issue diagnosis and resolution agentic workflow uses two AI agents to co
 -   DEX diagnosis AI agent
 -   DEX resolution plan AI agent
 
-For more information, see .
+For more information, see [DEX issue diagnosis and resolution agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/now-assist-itsm-dex-diagnosis-resolution-workflow.md).
 
 ## AI skills in DEX
 
@@ -48,6 +48,6 @@ The DEX AI skills help diagnose and resolve specific device and application issu
 
 |Skill name|Description|Link|
 |----------|-----------|----|
-|Investigating Zoom call issues|Investigates Zoom call quality issues by analyzing Zoom telemetry and device data and provides resolutions for the issues.||
-|Investigating boot time issues|Investigates boot time issues by analyzing comprehensive boot performance metrics on Windows devices and provides resolutions for the issues.||
+|Investigating Zoom call issues|Investigates Zoom call quality issues by analyzing Zoom telemetry and device data and provides resolutions for the issues.|[Investigate Zoom call issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/investigate-and-resolve-zoom-call-issues.md)|
+|Investigating boot time issues|Investigates boot time issues by analyzing comprehensive boot performance metrics on Windows devices and provides resolutions for the issues.|[Investigate boot time issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/investigate-and-resolve-boot-time-issues.md)|
 

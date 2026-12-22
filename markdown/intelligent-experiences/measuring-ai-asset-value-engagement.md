@@ -9,6 +9,7 @@ last_updated: "2026-07-29"
 reading_time_minutes: 1
 keywords: [value and engagement, AI system metrics, productivity gains, net AI returns, total AI cost, total AI actions]
 breadcrumb: [Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Viewing value metrics for an AI system

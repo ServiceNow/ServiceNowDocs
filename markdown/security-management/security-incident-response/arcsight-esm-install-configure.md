@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [ArcSight ESM, installation, configuration]
 breadcrumb: [Set up instance, ArcSight ESM Event Ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -32,23 +33,23 @@ Role required: sn\_si.admin
 
 5.  On the form, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d365697e142">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d374232e148">
 
 Field
 
-</th><th align="left" id="d365697e145">
+</th><th align="left" id="d374232e151">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d365697e151">
+</th></tr></thead><tbody><tr><td id="d374232e157">
 
 **Name**
 
 </td><td>
 
-Unique name for the ArcSight ESM Manager that will be used in the integration profile configuration to distinguish amongnst multiple ArcSight ESM Manager sources if required.Spaces are supported for names, but parentheses are not supported.
+Unique name for the ArcSight ESM Manager that will be used in the integration profile configuration to distinguish amongst multiple ArcSight ESM Manager sources if required.Spaces are supported for names, but parentheses are not supported.
 
-</td></tr><tr><td id="d365697e169">
+</td></tr><tr><td id="d374232e175">
 
 **ArcSight API Endpoint URL**
 
@@ -56,7 +57,7 @@ Unique name for the ArcSight ESM Manager that will be used in the integration pr
 
 URL for your ArcSight ESM Manager server. Note that the URL should include the API port, for example: `https://arcsight-esm.com:8443`
 
-</td></tr><tr><td id="d365697e184">
+</td></tr><tr><td id="d374232e190">
 
 **API Account User Name**
 
@@ -64,7 +65,7 @@ URL for your ArcSight ESM Manager server. Note that the URL should include the A
 
 User name that you created for your API user account in the ArcSight ESM Manager console.
 
-</td></tr><tr><td id="d365697e196">
+</td></tr><tr><td id="d374232e202">
 
 **API Password**
 
@@ -72,7 +73,7 @@ User name that you created for your API user account in the ArcSight ESM Manager
 
 Password that you created for your API user account in the ArcSight ESM Manager console.
 
-</td></tr><tr><td id="d365697e209">
+</td></tr><tr><td id="d374232e215">
 
 **On Premises Deployment**
 
@@ -82,7 +83,7 @@ Default is unchecked. If you are using the cloud-based version of ArcSight ESM t
 
  For an on-premises deployment, select this check box and specify the MID Server Application.
 
-</td></tr><tr><td id="d365697e227">
+</td></tr><tr><td id="d374232e233">
 
 **MID Server Application**
 

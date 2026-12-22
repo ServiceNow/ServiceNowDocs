@@ -35,7 +35,7 @@ Role required: sn\_slm.contact or sn\_slm.admin
 The selected supplier contact is removed.
 
 -   **[Remove a supplier contact from the My contacts widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/remove-supp-contact.md)**  
-Remove a supplier contact that you no longer require.
+Remove a supplier contact that you no longer require directly from the Supplier Collaboration Portal home page and reassign their open tasks to another contact.
 
 **Parent Topic:**[Managing supplier contacts from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-contacts-scp.md)
 

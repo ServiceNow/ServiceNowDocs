@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-06-26"
 reading_time_minutes: 1
 keywords: [contract management, supporting documents, multi-file upload, document management, signatory roles, electronic signature roles]
-breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Contract Management Pro release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Contract Management Pro release notes

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-06-09"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [AI voice agent testing, Deploy AI voice agents, AI Agent Studio \(legacy\), Enable AI experiences]
 ---
 
@@ -46,7 +46,7 @@ As the conversation progresses, the Analysis tab shows a turn-by-turn breakdown 
     -   Right panel: Assistant summary showing the assistant name, primary language and persona, secondary language and persona \(if configured\), and the Analysis tab.
     \[Omitted image "ai-voice-assistant-test-window.png"\] Alt text: Voice assistant testing window
 
-2.  Test your voice assistant.
+2.  Test your voice assistant in voice mode.
 
     1.  In voice mode, select **Start call** \(green phone button\) to begin voice-based testing.
 
@@ -60,11 +60,25 @@ As the conversation progresses, the Analysis tab shows a turn-by-turn breakdown 
 
         \[Omitted image "NAinVA-assistant-designer-analytics-voice-testing-voice-mode.png"\] Alt text: Voice assistant testing in Voice mode
 
-    3.  Continue the conversation to test different scenarios and intents.
+    3.  To test keypad input, select **Keypad** next to **End call**, and then select the keys to send.
+
+        Use the keypad to test how the voice assistant handles dual-tone multi-frequency \(DTMF\) input, such as a number that a caller presses to select a language. The keypad doesn't open automatically.
+
+        The keypad has the keys 1 to 9, an asterisk \(\*\), 0, and a pound sign \(\#\). The letters under the numbers are labels only, and a key sends only its number or symbol. Each key is sent to the voice assistant as soon as you select it, and the digit appears in the transcript as a caller message.
+
+        \[Omitted image "ai-voice-assistant-test-keypad.png"\] Alt text: Voice test window during a call with the Keypad button next to End call and the Keypad popup open, showing keys 1 to 9, an asterisk, 0, and a pound sign.
+
+        To close the keypad, select the close icon \(×\) in the upper-right corner of the keypad. The keypad is available only during a voice call, and it closes when the call ends.
+
+        If the voice assistant doesn't accept a key, a warning appears with the message `Keypad input was not sent. Try again.` The call continues.
+
+    4.  Continue the conversation to test different scenarios and intents.
 
         If the voice assistant is configured with multiple languages, test in each secondary language to verify that the assistant responds correctly and uses the expected voice persona for that language.
 
-    4.  When finished, select **End call** \(red phone button\) to disconnect.
+    5.  When finished, select **End call** \(red phone button\) to disconnect.
+
+3.  Test your voice assistant in chat mode.
 
     1.  In chat mode, type your message in the **Reply** field at the bottom of the conversation panel.
 
@@ -78,7 +92,7 @@ As the conversation progresses, the Analysis tab shows a turn-by-turn breakdown 
 
     3.  Continue the conversation to test different scenarios and intents.
 
-3.  Select the **Analysis** tab in the right panel to view real-time analysis.
+4.  Select the **Analysis** tab in the right panel to view real-time analysis.
 
     The Analysis tab shows a turn-by-turn breakdown of the conversation. For each user utterance, the following details are displayed where applicable:
 
@@ -92,7 +106,7 @@ As the conversation progresses, the Analysis tab shows a turn-by-turn breakdown 
         -   **Tool response**
     The Analysis tab displays a turn-by-turn breakdown of AI voice agents invoked, tools executed, and tool execution latency for the conversation.
 
-4.  Select **Restart** to start a new voice conversation or close the browser window to exit testing.
+5.  Select **Restart** to start a new voice conversation or close the browser window to exit testing.
 
     Selecting **Restart** clears the current conversation and resets the testing session.
 

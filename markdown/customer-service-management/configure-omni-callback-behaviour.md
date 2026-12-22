@@ -1,18 +1,18 @@
 ---
 title: Configure the callback behavior for Omnichannel Callback for Customer Service Management
-description: such as enabling agent-scheduled callbacks, setting the maximum number of retry attempts or defining the expiration time, in Omnichannel Callback for Customer Service Management.
+description: Configure the callback behavior of the callback, such as enabling agent-scheduled callbacks, setting the maximum number of retry attempts or defining the expiration time, in Omnichannel Callback for Customer Service Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/configure-omni-callback-behaviour.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Omnichannel Callback, Configure voice, Configure omnichannel, Configure, Customer Service Management]
 ---
 
 # Configure the callback behavior for Omnichannel Callback for Customer Service Management
 
-such as enabling agent-scheduled callbacks, setting the maximum number of retry attempts or defining the expiration time, in Omnichannel Callback for Customer Service Management.
+Configure the callback behavior of the callback, such as enabling agent-scheduled callbacks, setting the maximum number of retry attempts or defining the expiration time, in Omnichannel Callback for Customer Service Management.
 
 ## Before you begin
 
@@ -32,5 +32,7 @@ Role required: admin
     |sn\_callback.callback\_max\_retry\_attempts|5|Maximum retry attempts after which the callback task is closed.|
     |sn\_callback.enable\_scheduled\_callback|true|Option to enable scheduled callbacks by enabling customers to select a time slot for callback.|
     |sn\_callback.enable\_agent\_scheduled\_callback|Boolean|Enable the agent-scheduled callback feature. When enabled, agents can schedule callbacks on behalf of customers from CSM/FSM Configurable Workspace.|
+
+    **Note:** To set the retry interval, update the **Value** of the **callback\_reattempt\_interval** property in the Custom Adapter Properties \[`sys_cs_custom_adapter_property`\] table. This property isn't a system property, so it doesn't appear in the `sys_properties` list. The default value is 5 minutes.
 
 

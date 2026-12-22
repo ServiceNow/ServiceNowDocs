@@ -11,6 +11,8 @@ last_updated: "2026-06-04"
 reading_time_minutes: 1
 keywords: [offline signature, contract request, Contract Management Pro]
 breadcrumb: [Signature workflow for a request, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate an offline signature for a contract request

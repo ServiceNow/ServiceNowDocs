@@ -1,6 +1,6 @@
 ---
-title: Control user access to application services
-description: Assign user roles to service groups to grant users access to application services in your organization. Your organization may restrict access to some services for security or secrecy reasons.
+title: Control access to service instances
+description: Assign user roles to service groups to grant users access to service instances in your organization. Your organization may restrict access to some services for security or secrecy reasons.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/configuration-management-database-cmdb/control-user-access-to-business-services.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 4
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Control user access to application services
+# Control access to service instances
 
-Assign user roles to service groups to grant users access to application services in your organization. Your organization may restrict access to some services for security or secrecy reasons.
+Assign user roles to service groups to grant users access to service instances in your organization. Your organization may restrict access to some services for security or secrecy reasons.
 
 ## Before you begin
 
@@ -24,13 +24,13 @@ Make sure that you have performed the user provisioning tasks for the users you 
 2.  [Create new roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_CreateARole.md).
 3.  [Assign roles to users or user groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AssignRoleToGroup.md).
 
-Also, make sure that you have created service groups as described in [Group application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/organizing_services-into-groups.md).
+Also, make sure that you have created service groups as described in [Group service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/organizing_services-into-groups.md).
 
 Role required: app\_service\_admin or service\_mapping\_admin
 
 ## About this task
 
-In the base system, the following roles provide access to application services:
+In the base system, the following roles provide access to service instances:
 
 -   **app\_service\_admin**
 
@@ -79,7 +79,7 @@ Event Management provides these preconfigured roles:
 
 Typically, enterprises have hundreds of services which makes it impractical to manage them individually. Service groups can make service lists much shorter and easier to manage, especially in large organizations or service providers. In a hierarchy of service groups, access to a parent service group automatically grants access to all the child service groups.
 
-Users inherit permissions from roles that are assigned to them. You can assign some roles directly to service groups to allow all users with this role to access all application services belonging to this group. However, most enterprises choose to organize their roles as a hierarchy. It helps to manage roles across multiple ServiceNow applications. For example, the Service Mapping administrator \[service\_mapping\_admin\] can be part of a broader administrator role like administrator \[admin\]. You can add users to user groups and then assign roles to the user groups to give permissions of this role simultaneously to all the group users.
+Users inherit permissions from roles that are assigned to them. You can assign some roles directly to service groups to allow all users with this role to access all service instances belonging to this group. However, most enterprises choose to organize their roles as a hierarchy. It helps to manage roles across multiple ServiceNow applications. For example, the Service Mapping administrator \[service\_mapping\_admin\] can be part of a broader administrator role like administrator \[admin\]. You can add users to user groups and then assign roles to the user groups to give permissions of this role simultaneously to all the group users.
 
 \[Omitted image "AccessToBusinessServiceGroups.png"\] Alt text: Assigning a role to an service instance group for user access
 
@@ -132,5 +132,5 @@ To manage access to services that contain sensitive financial information in you
 2.  Create a new user role, financial services administrator \[financial\_services\_admin\] role, that contains the \[app\_service\_admin\] role.
 3.  Assign the Financial Services administrator role to the Financial Services group.
 
-As a result, only users with the Financial Services administrator role can access application services belonging to the Financial Services group.
+As a result, only users with the Financial Services administrator role can access service instances belonging to the Financial Services group.
 

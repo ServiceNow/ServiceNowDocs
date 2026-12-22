@@ -1,20 +1,20 @@
 ---
-title: Convert IT hardware to OT devices in a bulk edit
-description: Choose multiple IT hardware devices and convert them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
+title: Contextualize IT hardware to OT devices in a bulk edit
+description: Choose multiple IT hardware devices and contextualize them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/operational-technology-manager/bulk-edit-to-convert-it-records-into-ot-records.html
 release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-03"
 reading_time_minutes: 2
 breadcrumb: [OT device related items and related lists, Edit or view OT devices after import or discovery, Use, Operational Technology Manager, Operational Technology]
 ---
 
-# Convert IT hardware to OT devices in a bulk edit
+# Contextualize IT hardware to OT devices in a bulk edit
 
-Choose multiple IT hardware devices and convert them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
+Choose multiple IT hardware devices and contextualize them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
 
 ## Before you begin
 
@@ -26,16 +26,16 @@ Role required: cmdb\_ot\_admin or admin
 
 2.  In the Industrial Workspace, navigate to the All IT Hardware list.
 
-3.  If you want to filter the All IT Hardware list, do the following actions:
+3.  If you want to filter the All IT Hardware list, complete the following steps:
 
     -   Select the filter \[Omitted image "filter-list-icon.png"\] Alt text: Filter icon. icon.
     -   Add the filter that you want applied to the list.
     -   Select **Update**.
-4.  Select the check box next to each of the IT hardware devices that you want to convert.
+4.  Next to each of the IT hardware devices that you want to contextualize, select the check box
 
     If you want to select all IT hardware devices in the list, select the check box next to the Name column.
 
-5.  Select the **Convert to OT devices** button.
+5.  Select the **Contextualize to OT devices** button.
 
 6.  On the form, fill in the fields.
 
@@ -55,7 +55,7 @@ OT Device Type
 
 The category type that the OT device is classified as. The device type is also the function that the device plays on the OT network. For example:
 
- An IT device, such as a server, can be converted to an OT device, and the function it plays on the network is an HMI. Therefore, its class is **server** and its device type is **HMI**.
+ An IT device, such as a server, can be contextualized to an OT device, and the function it plays on the network is an HMI. Therefore, its class is **server** and its device type is **HMI**.
 
  **Note:** In some cases, there are OT devices with no OT function or OT devices where the device type is unknown. For OT devices with no OT function, select **No OT Function**. For OT devices where the device type is unknown, select **Unknown**.
 
@@ -77,7 +77,7 @@ Purdue Level
 
 Assigned Purdue level. The level ranges are 0–5.
 
-**Note:** To learn more about the Purdue levels in Industrial Control Systems, see [https://subscription.packtpub.com/book/networking\_and\_servers/9781788395151/1/ch01lvl1sec10/the-purdue-model-for-industrial-control-systems](https://subscription.packtpub.com/book/networking_and_servers/9781788395151/1/ch01lvl1sec10/the-purdue-model-for-industrial-control-systems).
+**Note:** To learn more about the Purdue levels in Industrial Control Systems, see [The Purdue model for Industrial control systems](https://subscription.packtpub.com/book/security/9781788395151/1/ch01lvl1sec04/the-purdue-model-for-industrial-control-systems).
 
 </td></tr><tr><td>
 
@@ -96,16 +96,16 @@ Site
 Top-level parent entity, or industrial site, where the device is located or assigned to.
 
 </td></tr></tbody>
-</table>7.  Select **Convert**.
+</table>7.  Select **Contextualize**.
 
     A banner appears to notify that the process has started. To check the All OT Devices list for updates, you can select the link in the banner.
 
 
 ## Result
 
-The selected IT hardware devices have been converted into OT devices.
+The selected IT hardware devices have been contextualized to OT devices.
 
-You can also use the Bulk Update Ruleset for Reassigning IT to OT feature to create a scheduled job that automatically converts IT hardware to OT devices. For more information, see [Automatically convert your IT records to OT devices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/automatically-convert-it-records-to-ot-devices.md).
+You can also use the Bulk Update Ruleset for Reassigning IT to OT feature to create a scheduled job that automatically contextualizes IT hardware to OT devices. For more information, see [Automatically convert your IT records to OT devices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/automatically-convert-it-records-to-ot-devices.md).
 
 **Parent Topic:**[OT device related items and related lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/ot-assets-related-links-and-lists.md)
 

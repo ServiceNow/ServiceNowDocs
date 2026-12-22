@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Obligation Management, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Approve or reject obligation tasks
@@ -24,15 +26,15 @@ Role required: sn\_cm\_obligation.obligation\_fulfiller
 
 1.  Open the obligation task from the notification email, Employee Center, or Contract Workspace.
 
-<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d737166e64">
+<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d748356e68">
 
 Options
 
-</th><th align="left" id="d737166e67">
+</th><th align="left" id="d748356e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d737166e73">
+</th></tr></thead><tbody><tr><td id="d748356e77">
 
 **From the email notification**
 
@@ -40,7 +42,7 @@ Steps
 
 Select the link in the notification email sent when an obligation task is assigned to you for approval to access the obligation task.
 
-</td></tr><tr><td id="d737166e82">
+</td></tr><tr><td id="d748356e86">
 
 **From Employee Center**
 
@@ -51,7 +53,7 @@ Select the link in the notification email sent when an obligation task is assign
 3.  Select the obligation task under the **Open** tab.
 
 
-</td></tr><tr><td id="d737166e124">
+</td></tr><tr><td id="d748356e128">
 
 **From Contract Workspace**
 
@@ -69,15 +71,15 @@ Select the link in the notification email sent when an obligation task is assign
 </td></tr></tbody>
 </table>2.  Review the obligation task and approve or reject it.
 
-<table id="choicetable_ygc_svh_tcc"><thead><tr><th align="left" id="d737166e194">
+<table id="choicetable_ygc_svh_tcc"><thead><tr><th align="left" id="d748356e198">
 
 Options
 
-</th><th align="left" id="d737166e197">
+</th><th align="left" id="d748356e201">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d737166e203">
+</th></tr></thead><tbody><tr><td id="d748356e207">
 
 **From Employee Center**
 
@@ -87,7 +89,7 @@ Steps
 -   To reject the task, select **Reject**.
 
 
-</td></tr><tr><td id="d737166e230">
+</td></tr><tr><td id="d748356e234">
 
 **From Contract Workspace**
 

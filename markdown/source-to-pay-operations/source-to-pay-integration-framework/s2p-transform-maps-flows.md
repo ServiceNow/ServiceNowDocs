@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-26"
 reading_time_minutes: 4
 breadcrumb: [Source-to-Pay integration framework, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -50,6 +50,19 @@ The following transform maps transform the source-to-pay data from the inbound s
 |Invoice line import|Transforms invoice line details from the sn\_spend\_intg\_imp\_invoice\_line staging table to the sn\_shop\_invoice\_line primary table.|
 |Invoice payment detail import|Transforms invoice payment details from the sn\_spend\_intg\_imp\_invoice\_payment\_detail staging table to the sn\_shop\_invoice\_payment\_detail primary table.|
 |Transform organization tax details|Transforms organization tax details data from the sn\_fcms\_intg\_org\_tax\_detail\_inbound staging table to the sn\_fin\_org\_tax\_detail primary table.|
+
+## File transfer transform maps
+
+The following transform maps load the JSON file content from the file transfer staging tables to the import tables.
+
+|Transform map|Staging table|Target table|
+|-------------|-------------|------------|
+|Load Spend Catalog Import Interface|sn\_spend\_ftp\_intg\_catalog\_stage|sn\_spend\_intg\_imp\_catalog|
+|Load Order Acknowledgement Import Interface|sn\_spend\_ftp\_intg\_order\_ack\_stage|sn\_spend\_intg\_imp\_purchase\_order\_ack|
+|Load Shipment Import Interface|sn\_spend\_ftp\_intg\_shipment\_stage|sn\_spend\_intg\_imp\_shipment|
+|Load Invoice Import Interface|sn\_spend\_ftp\_intg\_invoice\_stage|sn\_spend\_intg\_imp\_invoice|
+
+Each transform map script passes the file content to the Procurement Integration Framework payload processor instead of writing the target table directly. The properties `sn_spend_ftp_intg.filebased.payload.processor.factory` and `sn_spend_intg.rest.payload.processor.factory` \(default `DefaultPayloadProcessorFactory`\) set the processor factory. Price and availability files use the catalog transform map.
 
 ## Subflows
 

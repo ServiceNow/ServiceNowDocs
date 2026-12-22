@@ -1,18 +1,18 @@
 ---
 title: Configure notifications for Simplified Change Management
-description: Add and manage notifications for Change Management to keep users informed about approvals, status updates, and task assignments at key steps in the change process.
+description: Add and manage notifications to keep users informed about approvals, status updates, and task assignments in the change process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/configure-notifications-for-simplified-change-management.html
 release: australia
 topic_type: task
-last_updated: "2026-05-11"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
 ---
 
 # Configure notifications for Simplified Change Management
 
-Add and manage notifications for Change Management to keep users informed about approvals, status updates, and task assignments at key steps in the change process.
+Add and manage notifications to keep users informed about approvals, status updates, and task assignments in the change process.
 
 ## Before you begin
 
@@ -42,11 +42,11 @@ The following types of pre-configured notifications are available:
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Notifications**. \[Omitted image "simplified-change-notifications.png"\] Alt text: Notifications configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Notifications**. \[Omitted image "simplified-change-notifications.png"\] Alt text: Notifications configuration page
 
     The **Notifications** list displays the pre-configured change notifications based on change definitions, showing each notification's name, active status, category, email template, and trigger conditions.
 
-5.  To create a new notification, select **Add a notification** on the top-right corner of the list.
+5.  To create a new notification, select **Add a notification** in the list header.
 
 6.  Fill in the following fields.
 

@@ -1,6 +1,6 @@
 ---
 title: Customize fields for mapping location
-description: Customize ad-hoc fields for setting location appropriate location for work orders pr work order tasks when you add location using map interface.
+description: Customize ad-hoc fields to set appropriate location for work orders or work order tasks when you add location using map interface.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/workforce-optimization-for-field-service/customize-fields-for-mapping-location.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Service Locations, Set up workforce, Configure, Field Service Manag
 
 # Customize fields for mapping location
 
-Customize ad-hoc fields for setting location appropriate location for work orders pr work order tasks when you add location using map interface.
+Customize ad-hoc fields to set appropriate location for work orders or work order tasks when you add location using map interface.
 
 ## Before you begin
 
@@ -39,7 +39,11 @@ For example, you can customize the location to add additional fields like **Sub-
 
 ## Result
 
-The location table and records will be updated as per the customized location.
+The location table and records will be updated according to the customized location.
+
+## What to do next
+
+[Add Service Locations to work order catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configure-service-location-record-producer.md)
 
 **Related topics**  
 

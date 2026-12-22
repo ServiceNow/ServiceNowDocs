@@ -96,7 +96,7 @@ Business Applications and Business Capabilities modules are also available withi
 ## Applications and features
 
 -   [Now Assist for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/now-assist-for-strategic-portfolio-management-spm/now-assist-spm.md)
--   [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
+-   [Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
 -   [Now Assist for CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/now-assist-for-collaborative-work-management-cwm/now-assist-for-cwm-landing.md)
 -   [Retail Strategic Portfolio Management Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/spm-retail-suite-landing-page.md)
 -   [Product Feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/product-feedback/product-feedback-landing.md)

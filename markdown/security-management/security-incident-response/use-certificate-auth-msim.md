@@ -36,7 +36,7 @@ Role required: admin
 
 2.  Select **Certificates &amp; secrets** from the **Manage** section.
 
-3.  In the **Certificates** tab, click **Upload Certificate**.
+3.  In the **Certificates** tab, select **Upload Certificate**.
 
 4.  On the form, fill these values.
 

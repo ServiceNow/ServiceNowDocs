@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring needs analysis
@@ -39,9 +41,9 @@ You configure decision trees by adding nodes, defining paths, and attaching guid
 
 Before creating decision trees for needs templates, review how decision trees work:
 
--   [Decision trees in Guided decision](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/decision-trees-in-guided-decisions.md) - Learn the basic elements of a decision tree, such as node types, linking inputs in nodes, and decision tree paths.
--   [Example configuration of a decision tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/example-decision-tree.md) - Review an example decision tree, including preparations for creating a decision tree, to understand the end-to-end configuration of a decision tree.
--   [Answer types for questions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/type-of-answer.md) - Learn about the various types of answers to questions, such as Choice, Date, or Integers.
+-    - Learn the basic elements of a decision tree, such as node types, linking inputs in nodes, and decision tree paths.
+-    - Review an example decision tree, including preparations for creating a decision tree, to understand the end-to-end configuration of a decision tree.
+-    - Learn about the various types of answers to questions, such as Choice, Date, or Integers.
 
 ## Setting up needs analysis
 

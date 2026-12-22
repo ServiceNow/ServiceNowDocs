@@ -16,6 +16,8 @@ This AI voice agent helps users reset their password during phone-based interact
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent sends a password reset link through email or SMS to ensure a successful reset.
 
 1.  Ensure you have the name of the password reset application. If not provided, ask the user to describe or name the application.

@@ -10,6 +10,7 @@ reading_time_minutes: 2
 keywords: [ServiceNow Otto, Financial Services Operations, FSO, AI skills, case summarization, disputes intake, customer profile summarization, Agentic Contact Center, configuration, generative AI]
 audience: administrator
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+category: AI and automation
 ---
 
 # Configure Financial Services Operations AI skills

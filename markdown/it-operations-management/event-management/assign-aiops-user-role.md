@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-04-22"
 reading_time_minutes: 1
 keywords: [EM group roles]
-breadcrumb: [Configure Event Management using ServiceNow Otto for Setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Configure Event Management using ITOM Configuration Console, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Assign Event Management admin role to group

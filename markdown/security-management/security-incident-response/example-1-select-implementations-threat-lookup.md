@@ -25,7 +25,7 @@ You can perform **Run Threat Lookup** related integration capabilities action us
 
 \[Omitted image "investation-tab-related-list.png"\] Alt text: Investigation tab related records list
 
-**Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integrations capabilities action.
+**Note:** You can also navigate to the **Related Records** tab on the workspace to perform the integration capabilities action.
 
 **Threat Look Up** is one of the example which is described in detail on how to perform the integrations.
 

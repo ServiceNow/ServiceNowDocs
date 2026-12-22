@@ -8,7 +8,7 @@ product: Integration Hub
 classification: integration-hub
 topic_type: concept
 last_updated: "2026-08-31"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
 
@@ -27,6 +27,21 @@ This spoke requires an Integration Hub subscription. For more information, see [
 ## Spoke version
 
 Coupa spoke v4.17.0 is the latest version. For version history of the spoke, see [Coupa Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-coupa.html).
+
+## Spoke dependencies
+
+If you’re having trouble installing the app, ensure that these dependent plugins are installed:
+
+-   Utility Spoke \(sn\_utility\_spoke\)
+-   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow IntegrationHub Action Step - Payload \(com.glide.hub.action\_step.payload\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   Remote Tables \(com.glide.script.vtable\)
+
+**Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 
 ## Supported versions
 
@@ -171,7 +186,7 @@ Look up Contracts Stream
 
 Looks up the required contract records in Coupa using the Coupa query.
 
-</td></tr><tr><td rowspan="9">
+</td></tr><tr><td rowspan="8">
 
 Primary Data Management
 
@@ -222,14 +237,6 @@ Look up Advanced Shipment Notices Stream After Updated Date
 </td><td>
 
 Retrieves details of advance shipment notices after filtering by the specified updated at field in Coupa.
-
-</td></tr><tr><td>
-
-Look up Advance Shipment Notice by Purchase Order Line ID
-
-</td><td>
-
-Retrieves details of the advance shipment notice for the specified purchase order line ID.
 
 </td></tr><tr><td>
 

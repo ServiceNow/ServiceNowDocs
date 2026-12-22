@@ -7,7 +7,7 @@ release: australia
 product: AIOps LEAP \(Learning-Enhanced Automation Playbooks\)
 classification: aiops-leap-learning-enhanced-automation-playbooks
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
 ---
@@ -28,7 +28,7 @@ and the application scope must be LEAP.
 
 1.  Navigate to **Workspaces** &gt; **LEAP**.
 
-2.  Select **Admin** &gt; **AI Admin Hub**.
+2.  Select **Admin** &gt; **AI admin Hub**.
 
 3.  Select **AI Skills** &gt; **Platform** &gt; **LEAP**.
 
@@ -50,4 +50,8 @@ and the application scope must be LEAP.
 
     If errors are encountered, then LEAP provides links to knowledge base articles to understand the root cause and steps to resolve issues.
 
+
+## Result
+
+The LEAP skill is activated. AI agents, generative AI skills, and agentic workflows are enabled when LEAP is activated.
 

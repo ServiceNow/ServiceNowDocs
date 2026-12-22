@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-11-05"
 reading_time_minutes: 7
 breadcrumb: [Configure punchout third-party site purchases, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
+solution_area: Finance and Supply Chain
+solution_area: Finance and Supply Chain
+solution_area: Finance and Supply Chain
 ---
 
 # Configure extension point for Product search API

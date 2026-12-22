@@ -24,15 +24,15 @@ Role required: sn\_si.analyst
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response Workspace** &gt; **Upcoming**.
 
-2.  Click **Today** tab to view the tasks that are due on the same day.
+2.  Select **Today** tab to view the tasks that are due on the same day.
 
 3.  Select **Tomorrow** tab to view the tasks that are overdue to the next day.
 
     The upcoming section lists the security incidents or response tasks that are overdue based on the due date and that breached the SLA definition.
 
-4.  Click **Refresh** icon to refresh the upcoming section list.
+4.  Select **Refresh** icon to refresh the upcoming section list.
 
-    For example, if you click on the link, **More than 10 security incidents with breached SLA** then the list of breached SLA incidents are displayed in a new tab within the workspace.
+    For example, if you select the link, **More than 10 security incidents with breached SLA** then the list of breached SLA incidents is displayed in a new tab within the workspace.
 
     \[Omitted image "breached-sla.png"\] Alt text: security incidents that breached SLAs.
 

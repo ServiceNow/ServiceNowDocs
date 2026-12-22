@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Knowledge Graph release notes
@@ -86,7 +86,7 @@ The ServiceNow® Knowledge Graph application enables you to create and manage a 
 
 ### What's new
 
--   **[Tagging in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)**
+-   **[Tags in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)**
 
     The Knowledge Graph landing page now includes a dedicated tagging section that allows users to create, edit, and manage tags.
 

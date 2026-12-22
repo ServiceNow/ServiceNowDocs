@@ -50,7 +50,7 @@ Cloud Encryption supports production and non-production instances for MariaDB an
 
 ## Licensing and enabling Cloud Encryption
 
-For information about licensing Cloud Encryption, see [Encryption and Key Management subscription bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/encryption-sku.md).
+For information about licensing Cloud Encryption, see .
 
 For licensed customers with new instances, the new instance provisioning will include Cloud Encryption.
 

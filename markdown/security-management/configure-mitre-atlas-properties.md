@@ -40,7 +40,7 @@ Roll up MITRE ATLAS information automatically from child security incidents to p
 
 Roll up MITRE ATLAS information automatically from child security incidents to parent security incident.
 
- Default value: No
+ Default value: Yes
 
 </td></tr></tbody>
 </table>3.  Select **Save**.

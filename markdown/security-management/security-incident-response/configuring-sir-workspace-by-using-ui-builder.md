@@ -33,7 +33,7 @@ For more information, see [UI Builder](https://raw.githubusercontent.com/Service
 **Related topics**  
 
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

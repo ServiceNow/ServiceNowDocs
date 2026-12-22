@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Engage with outside counsel, Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Approve or reject outside counsel engagement request
@@ -24,15 +26,15 @@ Role required: sn\_lg\_matter.matter\_fulfiller, sn\_lg\_ops.legal\_fulfiller
 
 1.  Open the outside counsel engagement approval request.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d640308e51">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d650400e55">
 
 Method
 
-</th><th align="left" id="d640308e54">
+</th><th align="left" id="d650400e58">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d640308e60">
+</th></tr></thead><tbody><tr><td id="d650400e64">
 
 **Using Legal Counsel Center homepage**
 
@@ -43,7 +45,7 @@ Action
 3.  From the list, open the record for approval.
 
 
-</td></tr><tr><td id="d640308e98">
+</td></tr><tr><td id="d650400e102">
 
 **Using Legal Counsel Center lists**
 
@@ -55,7 +57,7 @@ Action
 4.  From the list, open the record for approval.
 
 
-</td></tr><tr><td id="d640308e151">
+</td></tr><tr><td id="d650400e155">
 
 **Using platform view**
 

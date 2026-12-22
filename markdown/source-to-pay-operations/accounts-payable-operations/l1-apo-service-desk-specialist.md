@@ -55,7 +55,7 @@ The following table describes the key components of the L1 APO Service Desk Spec
 To access the AI L1 APO Service Desk Specialist, the following plugins must be installed:
 
 -   ServiceNow Otto for Accounts Payable Operations \(APO\)
--   Zero Touch Service Desk plugin \(`com.snc.sn_ztsd`\)
+-   Zero Touch Service Desk plugin \(`snc.sn_ztsd`\)
 
 ## Knowledge sources
 

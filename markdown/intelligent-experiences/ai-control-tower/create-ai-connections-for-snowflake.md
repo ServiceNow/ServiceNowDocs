@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for Snowflake
-description: Create an AI connection for Snowflake in Control Tower using the  AI Service Graph Connector for Snowflake \(version 2.0.5\).
+description: Create an AI connection for Snowflake in Super Intelligence Control Tower using the  AI Service Graph Connector for Snowflake \(version 2.0.5\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-connections-for-snowflake.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-05-03"
 reading_time_minutes: 1
-breadcrumb: [Snowflake, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Snowflake, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for Snowflake
 
-Create an AI connection for Snowflake in Control Tower using the  AI Service Graph Connector for Snowflake \(version 2.0.5\).
+Create an AI connection for Snowflake in Super Intelligence Control Tower using the  AI Service Graph Connector for Snowflake \(version 2.0.5\).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **AI Connector for Snowflake** from the available connectors and then select **Create connection**.
 

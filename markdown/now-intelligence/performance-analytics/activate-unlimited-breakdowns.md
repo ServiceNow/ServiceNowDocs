@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [Raptor database, subscription requirements, instance enablement, indicator eligibility, record editing, per-indicator enablement]
 breadcrumb: [Data snapshots and multiple breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

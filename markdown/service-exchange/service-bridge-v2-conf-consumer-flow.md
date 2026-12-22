@@ -25,7 +25,7 @@ Role required: admin
 
 ## About this task
 
-You can attach a subflow with a Service Exchange remote record producer and run processes such as approvals, before syncing a task with the provider. When a new provider task is created, the attached subflow is executed before the data is synced between the consumer and provider instances. The subflow must set a field called **Sync** on the Provider task to **true** for the record to sync to the provider. If the remote record producer doesn’t have an attached subflow, provider tasks are immediately synced to the provider instance.
+You can attach a subflow with a Service Exchange remote record producer and run processes such as approvals, before syncing a task with the provider. When a new provider task is created, the attached subflow is executed before the data is synced between the consumer and provider instances. The subflow must set a field called **Sync** on the Provider task to **true** for the record to sync to the provider. Attachments added when the request is submitted are sent to the provider when the subflow sets Sync to true. If the remote record producer doesn’t have an attached subflow, provider tasks are immediately synced to the provider instance.
 
 ## Procedure
 

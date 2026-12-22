@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2025-03-18"
 reading_time_minutes: 7
 breadcrumb: [Create a chat assistant, View assistants, Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage an assistant chat experience
@@ -87,7 +88,7 @@ Greeting topic
 
 Greeting - requestor is the default greeting topic for ServiceNow Otto for Virtual Agent assistants.Greeting - fulfiller is the default greeting topic for ServiceNow Otto panel assistants.
 
-Select a custom greeting if you want to replace the default greeting topic.
+Select a custom greeting if you want to replace the default greeting topic. If you replace the default greeting topic with a custom topic, the custom topic runs at the start of every new chat session that uses this assistant.
 
 For premium messages, choose between the default greeting message, the static greeting message, or use a custom greeting topic.
 

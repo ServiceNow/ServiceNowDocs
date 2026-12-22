@@ -25,6 +25,10 @@ Roles required: sn\_si.analyst, sn\_si.manager, or sn\_si.basic
 
 If the Close code or Close notes fields are already updated for a security incident, ServiceNow Otto will not modify these fields, regardless of the incident’s current state. To enable ServiceNow Otto to update these fields, verify that both the Close Code and Closure Notes fields are left empty.
 
+## About this task
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
 ## Procedure
 
 1.  In the legacy Core UI, navigate to **All** &gt; **Security Incident** &gt; **Incidents** and open a security incident that is assigned to you.
@@ -33,15 +37,15 @@ If the Close code or Close notes fields are already updated for a security incid
 
 3.  Close the security incident.
 
-<table id="choicetable_dkw_4rr_1cc"><thead><tr><th align="left" id="d311104e118">
+<table id="choicetable_dkw_4rr_1cc"><thead><tr><th align="left" id="d317989e127">
 
 Option
 
-</th><th align="left" id="d311104e121">
+</th><th align="left" id="d317989e130">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d311104e127">
+</th></tr></thead><tbody><tr><td id="d317989e136">
 
 **Close the security incident in legacy Core UI16**
 
@@ -51,7 +55,7 @@ Description
 
 The Closure modal is displayed.
 
-2.  Click on the **Close notes** section. The close notes will be auto-generated if no text exists, or you can modify the existing text as needed by choosing the required option from NACM.
+2.  Select the **Close notes** section. The close notes will be auto-generated if no text exists, or you can modify the existing text as needed by choosing the required option from NACM.
 
 **Note:** You might want to review the generated text and make sure it's accurate before you close the security incident. Edit the notes or delete them to provide your own. You can also **Elaborate** or **Shorten** the generated text.
 
@@ -62,7 +66,7 @@ The resolution summary is displayed in the Resolution Information section on the
 
 **Note:** Using the ServiceNow Otto context menu, you can directly add or generate the resolution notes in the **Close notes** section on the incident record itself, when the incident is in the **Review** state. For more information, see the screen shot below.
 
-</td></tr><tr><td id="d311104e203">
+</td></tr><tr><td id="d317989e212">
 
 **Close the security incident from the Security Incident Response Workspace**
 
@@ -74,7 +78,7 @@ The stepper modal is displayed.
 
 2.  Review each step and select **Next**.
 3.  Select **Provide resolution details**
-4.  Click on the **Close notes** section. The close notes will be auto-generated if no text exists, or you can modify the existing text as needed using the NowAssist options.
+4.  Select the **Close notes** section. The close notes will be auto-generated if no text exists, or you can modify the existing text as needed using the NowAssist options.
 
 **Note:** You might want to review the generated text and make sure it's accurate before you close the security incident. Edit the notes or delete them to provide your own. You can also **Elaborate** or **Shorten** the generated text.
 

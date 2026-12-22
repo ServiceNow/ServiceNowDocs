@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-23"
 reading_time_minutes: 1
+keywords: [data migration, migration relaunch, repeat migration, Migration Center]
 breadcrumb: [Perform full data migration, Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
 ---
 

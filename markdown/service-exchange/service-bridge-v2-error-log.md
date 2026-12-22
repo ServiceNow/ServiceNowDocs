@@ -8,7 +8,7 @@ product: Service Exchange
 classification: service-exchange
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Reference, Service Exchange]
 ---
 
@@ -25,6 +25,7 @@ Track errors on recent transactions, provide connection status, run health check
 3.  During Registration for consumer: Captures errors from the creation of the Provider Connection record through closed complete. An email notification with the list of errors captured in the last one hour along with the cause and solution is sent to the Service Exchange administrator.
 4.  Remote system inbound and outbound errors
 5.  Heartbeat connection
+6.  Remote task parent deleted: Captures an error when a parent task linked to a remote task is deleted. The linked remote task is set to the Error state.
 
 You can view and diagnose errors and follow the steps provided to resolve the errors. Errors are logged as they occur, and if there have been any new ones in the last hour, an email notification is sent to the Service Exchange administrators. Each error record provides the following details:
 
@@ -58,4 +59,6 @@ Role required: admin
     |Connection|This field is populated if the error is caused by connection issue.|
     |Created|Date and time at which the error occurred.|
 
+
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-reference.md)
 

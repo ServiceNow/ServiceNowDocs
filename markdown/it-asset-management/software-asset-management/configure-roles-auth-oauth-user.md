@@ -8,9 +8,9 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: task
 last_updated: "2026-05-12"
-reading_time_minutes: 1
-keywords: [OAuth user role, SAP authorizations, PFCG, OAuth SAP role]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+reading_time_minutes: 2
+keywords: [OAuth user role, SAP authorizations, PFCG, OAuth SAP role, authorization objects, OAuth system user, S\_SERVICE, S\_BTCH\_ADM, S\_BTCH\_JOB, S\_SCOPE, S\_PROGNAM, OData service access, background job execution, SAP Basis administrator]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Configure roles and authorizations for the OAuth user
@@ -19,9 +19,9 @@ Create a role in SAP and assign the required authorization objects to the OAuth 
 
 ## Before you begin
 
-The OAuth client must be configured in SAP before assigning roles to the OAuth user. See [Configure an OAuth client in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/configure-oauth-client-sap.md).
+The OAuth client must be configured in SAP before you assign roles to the OAuth user. See [Configure an OAuth client in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/configure-oauth-client-sap.md).
 
-SAP Role required: SAP Basis administrator
+Role required: SAP Basis administrator
 
 ## About this task
 
@@ -41,7 +41,7 @@ Use transaction code **PFCG** to create a role and assign the authorization obje
 
 4.  Add authorization object `S_BTCH_ADM` and select the **N \(No Administrator Authorization\)** option in the **Activities** field.
 
-    \[Omitted image "sap-role-auth-admin.png"\] Alt text: Adding authorization object for administration and activities in the SAP
+    \[Omitted image "sap-role-auth-admin.png"\] Alt text: Adding authorization object for administration and activities in SAP
 
 5.  Add authorization object `S_BTCH_JOB`, select **RELE \(Release Jobs\)** in the **Activities** field, and leave the **JOBGROUP** field empty.
 
@@ -51,7 +51,7 @@ Use transaction code **PFCG** to create a role and assign the authorization obje
 
     \[Omitted image "sap-config-oauth-scope.png"\] Alt text: Adding authorization object for OAuth scope
 
-7.  Add authorization object `S_PROGNAM` and the following values in the corresponding fields.
+7.  Add authorization object `S_PROGNAM` and add the following values in the corresponding fields.
 
     -   **P\_ACTION** — `BTCSUBMIT`
     -   **P\_PROGNAM** — `/NOW/SAMP_USER_PROG_BCKJOB_RUN`

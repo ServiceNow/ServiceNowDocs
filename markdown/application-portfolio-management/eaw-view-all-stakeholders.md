@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-08-02"
 reading_time_minutes: 1
 keywords: [stakeholders, business architecture, portfolio, influence level, interest level]
-breadcrumb: [Manage stakeholders, Using business architecture, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage stakeholders, Using business architecture, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # View all stakeholders

@@ -11,6 +11,7 @@ last_updated: "2026-05-17"
 reading_time_minutes: 2
 keywords: [SQDC Analytics, Delivery dashboard, IGT completion, CIL, deviations, root cause analysis]
 breadcrumb: [Industrial Analytics and Reporting, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # View the SQDC Analytics Delivery dashboard

@@ -7,7 +7,7 @@ release: australia
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-10-22"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 breadcrumb: [Explore, AI Search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
@@ -31,6 +31,8 @@ AI Search provides users with clear answers for their search queries.
     Configure Genius Results to analyze search query intent and put the best answers first. Search users can read a Knowledge article, view a user's profile or organization chart, or request a Catalog Item directly from a Genius Result answer card.
 
     Search administrators can link Genius Results to search profiles, modify their settings, and create new configurations. To learn more about Genius Results configurations, see [Genius Results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/genius-results-ais.md).
+
+    Administrators can configure display of citation links in Genius Result answers as standard HTML anchors that can be opened in new browser tabs using the browser's native right-click/long-press functionality. To learn how to configure this display mode for Genius Result citation links, see [Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/display-genius-result-links-standard-html-anchors.md).
 
 -   **Boost, block, or promote search results**
 

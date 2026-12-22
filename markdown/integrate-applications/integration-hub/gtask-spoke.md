@@ -30,7 +30,7 @@ API version v1.
 
 ## Spoke version
 
-Google Tasks spoke v1.4.0 is the latest version. For version history of the spoke, see [Google Tasks spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-tasks.html).
+Google Tasks spoke v1.4.1 is the latest version. For version history of the spoke, see [Google Tasks spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-google-tasks.html).
 
 ## Spoke subflows
 

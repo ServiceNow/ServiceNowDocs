@@ -18,6 +18,8 @@ As an employee with journeys in Journey designer, view your journey overview and
 
 The Journeys page on Employee Center portal provides you with a bird's eye view of all your journeys, your team's journeys, involved journeys, and other information.
 
+**Note:** When a user is both the employee and Journey owner on a journey or lifecycle event case, employee view takes precedence.
+
 ## Journey overview
 
 Gives you an overview of all the journey details. Use the filters available to look at various tasks on Employee Center. Use the filters available to look at various tasks.

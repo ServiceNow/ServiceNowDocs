@@ -11,6 +11,7 @@ last_updated: "2026-10-15"
 reading_time_minutes: 12
 keywords: [purchase requisition states, purchase order states, sourcing request states, state transitions, procurement lifecycle, Sourcing and Procurement Operations]
 breadcrumb: [Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase requisition, purchase order, and sourcing request states
@@ -443,7 +444,7 @@ Qualified
 
 </td><td>
 
-Set when qualification is complete and the sourcing request is ready for negotiation setup. Also set during the active negotiation phase when a negotiation event exists but the negotiation has not yet advanced beyond the qualification stage for all lines. In this case, the sourcing request re-enters this state from Negotiation in Progress, not from the initial qualification step.
+Set when qualification is complete and the sourcing request is ready for negotiation setup. Also set during the active negotiation phase when a sourcing event exists but the negotiation has not yet advanced beyond the qualification stage for all lines. In this case, the sourcing request re-enters this state from Negotiation in Progress, not from the initial qualification step.
 
 </td><td>
 
@@ -455,11 +456,11 @@ Pending Negotiation
 
 </td><td>
 
-Set when a negotiation event has been created for the sourcing request but has not yet opened for bidding.
+Set when a sourcing event has been created for the sourcing request but has not yet opened for bidding.
 
 </td><td>
 
-Negotiation in Progress \(when the negotiation event opens\)
+Negotiation in Progress \(when the sourcing event opens\)
 
 </td></tr><tr><td>
 
@@ -467,7 +468,7 @@ Negotiation in Progress
 
 </td><td>
 
-Set when a negotiation event is active and supplier bids are being collected. Also set when pricing has been obtained but a negotiation event is not yet fully completed.
+Set when a sourcing event is active and supplier bids are being collected. Also set when pricing has been obtained but a sourcing event is not yet fully completed.
 
 </td><td>
 
@@ -480,7 +481,7 @@ Pending Resubmission
 
 </td><td>
 
-Set when bids have been received but the negotiation event requires suppliers to resubmit revised bids.
+Set when bids have been received but the sourcing event requires suppliers to resubmit revised bids.
 
 </td><td>
 
@@ -492,7 +493,7 @@ Awaiting Supplier Response
 
 </td><td>
 
-Set when the negotiation event has closed and the system is waiting for supplier bid responses to be evaluated.
+Set when the sourcing event has closed and the system is waiting for supplier bid responses to be evaluated.
 
 </td><td>
 
@@ -509,8 +510,8 @@ Set when pricing has been obtained but one or more active sourcing-dependent pro
 
 </td><td>
 
--   Requires Decision \(when all blocking cases and tasks are closed and no negotiation event is linked to the sourcing request\)
--   Negotiation in Progress \(when all blocking cases and tasks are closed and a negotiation event is linked\)
+-   Requires Decision \(when all blocking cases and tasks are closed and no sourcing event is linked to the sourcing request\)
+-   Negotiation in Progress \(when all blocking cases and tasks are closed and a sourcing event is linked\)
 
 </td></tr><tr><td>
 
@@ -518,7 +519,7 @@ Requires Decision
 
 </td><td>
 
-Set when pricing has been obtained, no active negotiation event is blocking the sourcing request, and no open cases or tasks remain. A buyer decision is required to award or decline the sourcing.
+Set when pricing has been obtained, no active sourcing event is blocking the sourcing request, and no open cases or tasks remain. A buyer decision is required to award or decline the sourcing.
 
 </td><td>
 

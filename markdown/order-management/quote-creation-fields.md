@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-05-29"
 reading_time_minutes: 2
 breadcrumb: [Partner Relationship Management, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote creation via Self-Service fields for Channel Partners

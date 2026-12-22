@@ -116,7 +116,7 @@ Used in agentic workflows
 -   Help repair hardware assets
 
 </td></tr></tbody>
-</table>Learn more about Asset Management at [Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/asset-management-landing-page.md).
+</table>Learn more about Asset Management at .
 
 **Parent Topic:**[Asset Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itam-ai-agents-overview.md)
 

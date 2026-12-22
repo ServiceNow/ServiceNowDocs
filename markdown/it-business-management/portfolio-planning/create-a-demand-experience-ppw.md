@@ -102,7 +102,7 @@ Form view
 
 </td><td>
 
-Form view that displays demand records that use this experience. If you don't select a form view, the APW Default view applies.
+Form view that displays demand records that use this experience. If you don't select a form view, the APW Default view applies. The list includes custom views that you create in Form Layout.
 
 </td></tr></tbody>
 </table>4.  Under **Show modules**, clear the check box for any module that you don't want to show for demands that use this experience.

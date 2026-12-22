@@ -8,7 +8,7 @@ product: Discovery
 classification: discovery
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 8
 keywords: [Agent Client Collector, Kubernetes Visibility Agent Informer, Informer, Kubernetes, Visibility, installation, deployment, Cloud Native Operations for Visibility, CNO for Visibility]
 breadcrumb: [Configure, Kubernetes discovery using Kubernetes Visibility Agent, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -64,7 +64,21 @@ Kubernetes Visibility Agent supports Helm 4. Existing releases created with Helm
 
                     The `--server-side=true` flag explicitly migrates the Informer to Helm 4's Server-Side Apply model for improved conflict resolution.
 
-            2.  In the command, configure additional settings as needed:
+            2.  If the cluster is hosted on Amazon EKS, Azure AKS, or Google GKE, add the **clusterResourceId** parameter and set it to the cloud resource ID of the cluster. You can also set this parameter later with the `helm upgrade` command. The Helm chart passes this value to the Informer deployment as the `CLUSTER_RESOURCE_ID` environment variable.
+
+                ```
+                --set clusterResourceId=CLUSTER_RESOURCE_ID
+                ```
+
+                For an EKS cluster, the cloud resource ID is the cluster ARN, in the format `arn:aws:eks:<region>:<account-id>:cluster/<cluster-name>`. For example:
+
+                ```
+                --set clusterResourceId=arn:aws:eks:us-east-1:<account-id>:cluster/<cluster-name>
+                ```
+
+                **Note:** Don't edit the `CLUSTER_RESOURCE_ID` environment variable directly on a deployment that you installed with Helm. The next `helm upgrade` resets it to the value of the **clusterResourceId** parameter.
+
+            3.  In the command, configure additional settings as needed:
                 -   [Configure informer pod memory limit and memory request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cnov-config-informer-memory.md)
                 -   [Change the full discovery frequency in Kubernetes Visibility Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cnov-config-full-discovery-frequency.md)
                 -   [Deactivate continuous discovery in Kubernetes Visibility Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cnov-config-continuous-discovery-off.md)
@@ -102,6 +116,13 @@ Kubernetes Visibility Agent supports Helm 4. Existing releases created with Helm
             -   Replace all occurrences of &lt;NAMESPACE&gt; with the namespace in which you want to install the Informer.
             -   Replace all occurrences of &lt;INSTANCE\_NAME&gt; with the name of your instance, without the domain name.
             -   Replace &lt;CLUSTER\_NAME&gt; with the name of your cluster as it appears in the CMDB.
+            -   If the cluster is hosted on Amazon EKS, Azure AKS, or Google GKE, set the `CLUSTER_RESOURCE_ID` environment variable to the cloud resource ID of the cluster. For example, for an EKS cluster:
+
+                ```
+                - name: CLUSTER_RESOURCE_ID
+                  value: "arn:aws:eks:<region>:<account-id>:cluster/<cluster-name>"
+                ```
+
             -   If the Informer is installed in OpenShift, change the value of the OPENSHIFT environment variable to `true`.
             -   [Enabling application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/enabling-application-service-maps.md)
         4.  If you use the Hybrid service maps to map resources both inside and outside the Kubernetes cluster, set the following parameters:
@@ -115,6 +136,32 @@ Kubernetes Visibility Agent supports Helm 4. Existing releases created with Helm
             ```
             kubectl apply -f k8s_informer.yaml
             ```
+
+    **Important:** If another application, such as Discovery patterns or a Service Graph Connector, also discovers the cluster and you don't set a cluster resource ID when you install the Informer, your instance can't reconcile the cluster CI that the Informer creates with the cluster CI that the other application creates. Duplicate cluster CIs then appear in the Kubernetes Cluster \[cmdb\_ci\_kubernetes\_cluster\] table in the CMDB. For more information about this parameter, see the [Kubernetes Visibility Agent Advanced Configuration \[KB1648891\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648891) article in the Now Support Knowledge Base.
+
+2.  Set the cluster resource ID from your instance.
+
+    Role required: discovery\_admin or admin
+
+    You can set or change the cluster resource ID without editing the Informer deployment. A value that you set in the Kubernetes Informer Parameters \[sn\_acc\_visibility\_kubernetes\_informer\_parameters\] table replaces the value set on the Informer deployment, and it persists across Helm upgrades.
+
+    The Informer reads its parameters from this table each time it starts. When you create or update a record, your instance sends the new value to the Informer. By default, the Informer then updates its deployment and restarts its pod to apply the value. If self-patching is disabled, the Informer uses the new value, but its deployment isn't updated.
+
+    1.  In the navigation filter, enter `sn_acc_visibility_kubernetes_informer_parameters.list`.
+
+    2.  Select **New**.
+
+    3.  On the form, fill in the fields.
+
+        |Field|Description|
+        |-----|-----------|
+        |Name|`CLUSTER_RESOURCE_ID`|
+        |Value|Cloud resource ID of the cluster. For an EKS cluster, use the cluster ARN, for example, `arn:aws:eks:us-east-1:<account-id>:cluster/<cluster-name>`.|
+        |Informer|Informer to apply the parameter to. This field is required for the `CLUSTER_RESOURCE_ID` parameter.|
+
+    4.  Select **Submit**.
+
+    **Note:** If you delete the record, the Informer clears the cluster resource ID. The value from the Helm chart or YAML file is restored only when you run `helm upgrade` or apply the YAML file again.
 
 
 ## Result

@@ -47,7 +47,7 @@ Role required:
 
         In Action 10, the flow ends.
 
-6.  If the server/endpoint/VM was used for credential dumping, then in Action 11, reach out the user.
+6.  If the server/endpoint/VM was used for credential dumping, then in Action 11, reach out to the user.
 
 7.  In Action 12, reach out to the user to validate the business justification.
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
-breadcrumb: [Gantt view of TLM and TRM lifecycle timelines, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Gantt view of TLM and TRM lifecycle timelines, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # TLM lifecycle timelines on Gantt chart

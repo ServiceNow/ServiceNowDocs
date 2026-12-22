@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Amazon AWS Organizations, AWS Organizations, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -91,14 +91,17 @@ Parent account \[parent\_account\]
 References the Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] table \(management account\).
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Amazon AWS Organizations pattern creates these relationships to support AWS Organizations account discovery.
+The Amazon AWS Organizations pattern creates these relationships and references to support AWS Organizations account discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|Members::Member of|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|
-|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(member account\)|Parent account \[parent\_account\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\] \(management account\)|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

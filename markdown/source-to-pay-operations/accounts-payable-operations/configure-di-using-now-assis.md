@@ -25,10 +25,13 @@ Scope: Accounts Payable Operations with Document Intelligence.
 
 Plugins required:
 
--   ServiceNow Otto in Document Intelligence
+-   Content Understanding
 -   Account Payable Invoice Processing
 -   ServiceNow Otto for Accounts Payable Operations \(APO\)
 -   Document Intelligence for Accounts Payable Operations Content Pack
+
+    **Important:** Important: This product has been deprecated and replaced by [Document Intelligence \(Legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/document-intelligence-landing.md)which is now Content Understanding — the GenAI-powered evolution of Document Intelligence. NADI fully supports document extraction, processing, and multimodal capabilities through GenAI and third-party frontier models, with no model training required.
+
 
 ## Procedure
 

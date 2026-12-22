@@ -7,8 +7,8 @@ release: australia
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2024-12-19"
-reading_time_minutes: 1
+last_updated: "2026-11-19"
+reading_time_minutes: 2
 keywords: [home dashboard, metrics, overview, risk indicators]
 breadcrumb: [Monitor, Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
 ---
@@ -19,7 +19,9 @@ The Cryptographic Asset Compliance Home page provides centralized visibility int
 
 The Home page presents information to help you assess your post-quantum cryptography \(PQC\) readiness and plan migration strategies.
 
-## Key Metrics
+## Key metrics
+
+The Home page provides the following key metrics about your cryptographic asset inventory:
 
 -   Cryptographic assets: The total number of inventoried assets.
 -   PQC compliant: Assets that use post-quantum-safe algorithms.
@@ -32,7 +34,13 @@ Recent risk indicator cards summarize current risk conditions such as assets usi
 
 ## Compliance status
 
-The compliance status is the percentage of PQC compliance for each supported regulation: NIST FIPS 204/ML-DSA, NIST FIPS 203/ML-KEM, and ISO/IEC 27001 Annex A 8.24. The available compliance statuses are: Not compliant, Partially compliant, and Compliant.
+The compliance status section assesses assets against standards from the National Institute of Standards and Technology \(NIST\), the International Organization for Standardization \(ISO\), and the International Electrotechnical Commission \(IEC\):
+
+-   NIST Federal Information Processing Standard \(FIPS\) 204/Module-Lattice-Based Digital Signature Algorithm \(ML-DSA\)
+-   NIST FIPS 203/ML-KEM \(Module-Lattice-Based Key-Encapsulation Mechanism\)
+-   ISO/IEC 27001 Annex A 8.24
+
+The available compliance statuses are: Not compliant, Partially compliant, and Compliant.
 
 ## Quantum-vulnerable algorithms
 
@@ -42,7 +50,11 @@ Quantum-vulnerable algorithms are ranked by the number of affected assets, with 
 
 Per-asset-type counts with key risk indicators.
 
--   Certificates: The total, at critical risk, weak algorithm, and trusted CA risk assets.
--   AWK KMS Keys: The total, weak algorithms, and pending deletion assets.
--   Azure Key Vault Keys: The total, critical risk, weak algorithm, and expired assets.
+-   Certificates: The total, at critical risk, weak algorithm, and trusted certificate authorities \(CA\) risk assets.
+-   AWS KMS Keys: The total, weak algorithm, and pending deletion assets.
+-   Azure Key Vault Keys: The total, at critical risk, weak algorithm, and expired assets.
+
+## AI insights unavailable banner
+
+When the Cryptographic Asset Details Summarizer skill is turned off, the Home page displays a banner at the top of the page that AI insights are unavailable. To turn on the skill, see [Configure AI insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/turn-on-ai-insights.md).
 

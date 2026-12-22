@@ -58,8 +58,6 @@ Automatically generate closure notes and close eligible risk signals at the end 
 Send the email to instance to create the touchpoint and meeting records directly from the inbound email using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\).
 -   **[Analyze metric data trend](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-media-technology/now-assist-for-telecom-media-and-technology/now-assist-tmt-analyze-metric-trend.md)**  
 Retrieves and analyzes health metric data for an engagement.
--   **[Generate a product adoption roadmap using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-media-technology/now-assist-for-telecom-media-and-technology/now-assist-tmt-generate-par-roadmap.md)**  
-Generate a product adoption roadmap with products or capabilities organized into lanes based on engagement data and insights from similar engagements.
 -   **[Renewal insight engine skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-media-technology/now-assist-for-telecom-media-and-technology/renewal-insight.md)**  
 Analyzes the renewal likelihood and expansion potential of an engagement or contract and generates recommended actions.
 -   **[Automate transforms with ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-media-technology/now-assist-for-telecom-media-and-technology/now-assist-tmt-generate-transform-maps.md)**  

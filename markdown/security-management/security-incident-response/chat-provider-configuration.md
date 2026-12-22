@@ -28,9 +28,9 @@ Once the connection is activated and validated, an information message is displa
 
 2.  Select **Microsoft Teams record**.
 
-3.  Click **Validate Connection**.
+3.  Select **Validate Connection**.
 
-    A confirmation message displays that, Provider connection is validated successfully.
+    A confirmation message displays that Provider connection is validated successfully.
 
 4.  Select **Active** check box to activate the provider record.
 

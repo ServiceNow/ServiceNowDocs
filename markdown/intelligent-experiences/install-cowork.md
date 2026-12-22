@@ -1,20 +1,26 @@
 ---
 title: Download and install ServiceNow Arc for macOS
-description: Install ServiceNow Arc on a Mac with an M-series processor to use the AI desktop agent on your computer.
+description: Install ServiceNow Arc on a macOS with an M-series processor.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/install-cowork.html
 release: australia
 topic_type: task
 last_updated: "2026-09-24"
 reading_time_minutes: 1
+keywords: [install on Mac, macOS installer, install for all users, install for me only]
 breadcrumb: [Configure, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Download and install ServiceNow Arc for macOS
 
-Install ServiceNow Arc on a Mac with an M-series processor to use the AI desktop agent on your computer.
+Install ServiceNow Arc on a macOS with an M-series processor.
 
 ## Before you begin
+
+Your computer must meet the following requirements:
+
+-   About 10 GB of free disk space.
+-   If your organization's IT team doesn't deploy Arc for you, use the **Install for me only** option.
 
 Role required: sn\_app\_arc.admin or sn\_app\_arc.user
 
@@ -28,29 +34,30 @@ To install Arc on Windows, see [Download and install Arc on Windows](https://raw
 
 2.  Download the Mac installer.
 
-3.  Go to your **Downloads** folder and select ServiceNow Arc installer package.
+3.  In your **Downloads** folder, open the ServiceNow Arc installer package.
 
-4.  Open the ServiceNow Arc installer package.
+4.  On the Introduction screen, select **Continue**.
 
-5.  On the Introduction screen, select **Continue**.
+5.  On the Installation Type screen, select **Install** to perform a standard installation in your home folder.
 
-6.  On the Installation Type screen, select **Install** to perform a standard installation in your home folder.
+6.  To choose a different destination, select **Change Install Location**.
 
-7.  Select **Change Install Location** to select a destination.
+7.  On the Destination Select screen, select how you want to install the software.
 
-8.  On the Destination Select screen, select how you want to install the software.
+    -   **Install for all users of this computer**: Installs Arc for every user account on the computer.Use this option when your organization deploys Arc through MDM. One signed in user at a time can use it.
+    -   **Install for me only**: Installs Arc in your home folder. Only you can use the software.
+    **Important:** Install Arc only one way on a computer, either for all users or for you only. Both copies share the same data, so having both can cause unpredictable behavior. Remove the existing copy before you switch.
 
-    -   Install for all users of this computer: Installs Arc for every user account on the computer.
-    -   Install for me only: Installs Arc in your home folder. Only you can use the software.
-    -   Install on a specific disk: Installs Arc on a disk that you choose.
-9.  Select **Continue**.
+8.  Select **Continue**.
 
-10. After the installation completes, select **Close**.
+9.  After the installation completes, select **Close**.
 
 
 ## What to do next
 
-After you install Arc, it keeps itself up to date. It checks for updates at startup, and when you check for updates from **Settings**.
+After you install Arc, it keeps itself up to date. It checks for updates at startup and whenever you check for updates in **Settings**.
+
+If you install for all users, updating from Arc requires an administrator password. If your organization manages updates through MDM, it delivers new versions, and **Settings** &gt; **About** shows **Managed by your organization**. For more information, see [Deploying Arc to managed computers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/deploy-arc-mdm.md).
 
 **Parent Topic:**[Configuring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-cowork-configuring.md)
 

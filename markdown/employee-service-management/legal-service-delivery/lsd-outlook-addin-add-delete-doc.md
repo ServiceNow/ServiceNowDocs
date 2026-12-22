@@ -7,9 +7,11 @@ release: australia
 product: Legal Service Delivery
 classification: legal-service-delivery
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Microsoft Outlook Add-In for Legal Service Delivery, Microsoft Outlook Add-In for Legal Service Delivery, Integration with Third-party applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage attachments from Microsoft Outlook Add-In for Legal Service Delivery
@@ -40,15 +42,15 @@ Role required: sn\_lg\_ops.request\_fulfiller or sn\_lg\_matter.matter\_fulfille
 
         For legal matter, select the artifact from the Artifact section and then select Add attachments icon \(\[Omitted image "icon-add-attachment.png"\] Alt text: Add attachments icon\)
 
-<table id="choicetable_tly_21d_xbc"><thead><tr><th align="left" id="d705449e150">
+<table id="choicetable_tly_21d_xbc"><thead><tr><th align="left" id="d716714e154">
 
 Method
 
-</th><th align="left" id="d705449e153">
+</th><th align="left" id="d716714e157">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d705449e159">
+</th></tr></thead><tbody><tr><td id="d716714e163">
 
 **Add file from the system**
 
@@ -59,7 +61,7 @@ Steps
 3.  Select **Open**
 
 
-</td></tr><tr><td id="d705449e185">
+</td></tr><tr><td id="d716714e189">
 
 **Drag and drop file from the email**
 

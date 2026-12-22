@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/cloud-c
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 5
-breadcrumb: [Asset Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 4
+breadcrumb: [Asset Management release notes, Product release notes]
 ---
 
 # Cloud Cost Management release notes
@@ -40,10 +40,6 @@ See [Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/Service
 The Version 11.0.0 release introduces standardized business context for unified cost reporting with total cost of ownership \(TCO\), business insights using the Unit Economics dashboard, and a reorganized Cloud Cost Management Workspace with enhanced navigation, and reusable saved views.
 
 ### What's new
-
--   **[Get complete cost visibility with TCO and unit economics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/business-insights-ccm-ws.md)**
-
-    Enhance total spend analysis with TCO insights for your business applications by combining cloud costs with non-cloud costs such as hardware, software licensing, and labor. Upload business data to track revenue, units, and margins alongside your cloud costs using the Unit Economics view. Use the new Business Insights view to analyze spending trends by application owner, business application, department, business unit, and cost center.
 
 -   **[Get complete cost visibility with TCO and unit economics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/business-insights-ccm-ws.md)**
 

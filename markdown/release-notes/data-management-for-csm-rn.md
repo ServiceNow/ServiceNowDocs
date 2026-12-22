@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 10
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Data Management for CSM release notes
@@ -38,7 +38,7 @@ See [Data management for Customer Service Management](https://raw.githubusercont
 
 -   **Browser requirements**
 
-    Starting with the Australia release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/browser-support.md).
+    Starting with the Australia release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 **Parent Topic:**[Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/customer-service-mgmt-rn-landing.md)

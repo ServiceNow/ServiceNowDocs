@@ -18,7 +18,7 @@ Update a published data interface in place when source data or consumer requirem
 
 The data interface must be in the Published state.
 
-Role required: data\_product\_admin, df\_data\_steward, delegated\_developer, and delegatedadmin \(scope admin\)
+Role required: data\_product\_author, df\_data\_steward, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-07-23"
 reading_time_minutes: 1
 breadcrumb: [Explore, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Supported models and versions

@@ -71,7 +71,7 @@ The number of days before the document expiry date when a document upload task i
 
 [Create a supplier document configuration]()
 
-[Manually run a supplier document configuration]()
+[Run a supplier document configuration manually]()
 
 [Uploading supplier documents]()
 

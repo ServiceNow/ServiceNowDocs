@@ -84,3 +84,7 @@ Include the transformURLParams method in the sn\_ind\_rmt\_help.RemoteHelpParamT
 </table>5.  On the Extension Point form, click **Update**.
 
 
+## What to do next
+
+To have EMR Help create a different type of record, such as one from another record producer, create a request definition that references that record producer. For more information, see [Configure request definitions for EMR systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/healthcare-life-sciences/emr-help/configure-emr-help-req-def.md).
+

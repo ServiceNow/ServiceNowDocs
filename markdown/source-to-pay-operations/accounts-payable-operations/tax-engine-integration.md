@@ -119,7 +119,7 @@ Calculates the tax and returns the response. The response is processed, tax line
 </td></tr></tbody>
 </table>## How the Vertex integration works
 
-The Tax Engine Integration with Vertex \(com.sn\_fsc\_vertex\) enables seamless connectivity between ServiceNow and Vertex tax system to automate tax calculation and validation.
+The Tax Engine Integration with Vertex \(sn\_fsc\_vertex\) enables seamless connectivity between ServiceNow and Vertex tax system to automate tax calculation and validation.
 
 The integration processes an invoice through the following stages:
 

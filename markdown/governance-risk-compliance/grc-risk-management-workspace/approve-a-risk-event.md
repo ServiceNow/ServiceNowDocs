@@ -20,6 +20,10 @@ A user with the sn\_risk.manager role must approve a valid risk event. If any ri
 
 Role required: sn\_risk.manager
 
+## About this task
+
+Whether a risk event needs approval depends on the approval thresholds on its applicable risk event response template. If a threshold requires approval and names an approval group, the request goes to the members of that group. If a threshold requires approval but names no approver, approval type, or approval group, the event is approved automatically without an approval request. For more information, see [Create a risk event response template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-risk-management-workspace/create-risk-event-response-template.md).
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **My Approvals**.

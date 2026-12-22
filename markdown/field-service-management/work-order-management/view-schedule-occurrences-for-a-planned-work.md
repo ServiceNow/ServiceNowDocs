@@ -8,7 +8,7 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Create a work order for the planned work, Manage work orders, Prepare work orders, Use, Field Service Management]
 ---
 
@@ -221,4 +221,15 @@ Reference to the parent schedule occurrence when grouping of work orders is enab
 </td></tr></tbody>
 </table>    **Note:** Admins can configure the fields to be displayed.
 
+
+**Related topics**  
+
+
+[Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md)
+
+[Generate work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/generate-work-orders.md)
+
+[Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/planned-work-management.md)
+
+[Configuring Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configuring-planned-work-management.md)
 

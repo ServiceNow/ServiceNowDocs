@@ -11,6 +11,7 @@ last_updated: "2026-11-17"
 reading_time_minutes: 3
 keywords: [contract optimization, price escalation, renewal cap, payment terms, savings opportunity]
 breadcrumb: [Savings opportunities, Spend and Savings Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Contract optimization savings opportunities
@@ -21,7 +22,13 @@ The Contract Optimization Opportunity Finder Agent analyzes supplier contracts t
 
 ## Prerequisites
 
-Before the Contract Optimization Opportunity Finder Agent can run, turn on the ServiceNow Otto panel channel for the Savings Opportunity Discovery agentic workflow, and make sure that the default ServiceNow Otto panel deployment is active. For the steps, see [Savings opportunity identification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/savings-opportunity-identification.md).
+Before the Contract Optimization Opportunity Finder Agent can run, make sure that:
+
+-   The ServiceNow Otto panel is turned on.
+-   The default ServiceNow Otto panel deployment is active.
+-   The ServiceNow Otto panel channel is turned on for the Savings Opportunity Discovery agentic workflow.
+
+For the steps, see [Savings opportunity identification: Prerequisites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/savings-opportunity-identification.md).
 
 ## Price escalation and renewal cap opportunities
 

@@ -202,15 +202,15 @@ If you’re using Software Asset Workspace, the option to create the Jira integr
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d131895e814">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d134108e814">
 
 Interface
 
-</th><th align="left" id="d131895e817">
+</th><th align="left" id="d134108e817">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d131895e823">
+</th></tr></thead><tbody><tr><td id="d134108e823">
 
 **Core UI**
 
@@ -221,7 +221,7 @@ Action
 3.  Select **Jira Integration Profile**.
 
 
-</td></tr><tr><td id="d131895e865">
+</td></tr><tr><td id="d134108e865">
 
 **Software Asset Workspace**
 

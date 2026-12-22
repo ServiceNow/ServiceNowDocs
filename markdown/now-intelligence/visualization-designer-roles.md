@@ -7,6 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [visualization designer roles, data visualization roles, library, sharing]
 breadcrumb: [Reference, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -9,6 +9,7 @@ last_updated: "2026-07-13"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure evaluation scoring for ServiceNow AI systems, Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Activate evaluation scoring for ServiceNow AI systems
@@ -17,7 +18,7 @@ Assess the quality of your ServiceNow AI systems by activating evaluation scorin
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -25,7 +26,7 @@ ServiceNow AI systems are scored by the AI Skill Kit scoring engine. No addition
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  On the **AI evaluations** sub-tab, select **ServiceNow AI systems**.
 

@@ -7,7 +7,7 @@ release: australia
 product: Document Management Services
 classification: document-management-services
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Document versions, Document repository, Use, Document Management, Document Services, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
@@ -22,35 +22,45 @@ Role required: admin
 
 ## About this task
 
-In the navigation filter, enter `sys_property.list` and ensure **glide.documents.compare.enabled** property is set to **true**.
+In the navigation filter, enter `sys_properties.list` and verify the **glide.documents.compare.enabled** property is set to **true**.
 
 ## Procedure
 
-1.  [Create an experience for UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/create-experience.md), if an experience is already created, go to Step 5.
+1.  [Create an experience for UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/create-experience.md).
 
-2.  [Create a page from a template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/reuse-page-definitions.md).
+2.  Or use an existing experience.
+3.  In the experience, create a page using the Attachment template.
 
-3.  Go to created page template and select **Use template**.
+    1.  Ensure that the URL field is set to Attachment.
 
-4.  Go to home page, select **Workspaces**.
+    2.  In the form that opens, give any name like "Compare Doc Files".
 
-5.  Select the workspace and the record.
+    3.  Click **Next** and keep the other values as they are.
 
-6.  Select the **Documents** tab, select the document from the list of documents.
+4.  Select the workspace and open the record.
 
-7.  Select the **Versions** tab.
+5.  Select the document from the list in the **Documents** tab.
 
-8.  Select the **Compare** button.
+    **Note:** The related list for the workspace should be configured to show Documents in the related list
 
-9.  Select the **Source version** and the **Target version** you want to compare and select **Compare**.
+6.  Select the **Versions** tab.
 
-    **Note:** Both the versions must be in the same format. Only .doc and .docx formats are supported.
+7.  Select **Compare**.
 
-10. A new **Compare** tab opens up showing the comparison summary with Total changes, Edited, Deleted, and Format changes.
+8.  Select the **Source version** and the **Target version** you want to compare.
 
-11. You can review the changes and have the option to hide the redlines on the side by selecting **hide redlines**.
+    **Note:**
 
-12. To download the document, select **Download redlined document** showing the changes.
+    -   Both versions must be in the same format. Only `.doc` and `.docx` formats are supported.
+    -   The page size is limited to 500 pages.
+    -   The file size is limited to 25 MB.
+9.  A new **Compare** tab opens showing the comparison summary with **Total changes**, **Edited**, **Deleted**, and **Format changes**.
+
+10. Review the changes.
+
+    To hide the redlines, select **Hide redlines**.
+
+11. Select **Download redlined document**.
 
 
 **Parent Topic:**[Document versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/document-management-services/document-mgt-versions.md)

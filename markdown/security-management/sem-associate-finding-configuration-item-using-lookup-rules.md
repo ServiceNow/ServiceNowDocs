@@ -44,10 +44,10 @@ Each integration plugin includes its own set of rules:
 
 -   Qualys: Qualys HOST ID, FQDN, NetBIOS, DNS, IP
 -   Rapid7: MacAddress, FQDN, HostName, IP
--   Tenable.io: FQDN, NETBIOS, HOSTNAME, MacAddress, DNS
--   Tenable.sc: MacAddress, FQDN, NETBIOS
+-   Tenable Vulnerability Management: FQDN, NETBIOS, HOSTNAME, MacAddress, DNS
+-   Tenable Security Center: MacAddress, FQDN, NETBIOS
 
-    **Note:** Tenable.io lookup rules prioritize and populate the non-empty network interface values \(FQDN, IPV4, and MacAddress\) over the regular FQDN, IPV4, and MacAddress values for a discovered item. When these network interface values are empty, the regular FQDN, IPV4, and MacAddress values are populated for a discovered item.
+    **Note:** Tenable Vulnerability Management lookup rules prioritize and populate the non-empty network interface values \(FQDN, IPV4, and MacAddress\) over the regular FQDN, IPV4, and MacAddress values for a discovered item. When these network interface values are empty, the regular FQDN, IPV4, and MacAddress values are populated for a discovered item.
 
 
 **Managing Lookup rules**

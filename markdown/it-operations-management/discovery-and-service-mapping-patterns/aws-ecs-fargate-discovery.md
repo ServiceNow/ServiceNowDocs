@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -165,7 +165,7 @@ In this example, the AWS Cloud ECS Cluster CI is hosted on an AWS Datacenter. It
 
 \[Omitted image "cluster-1st-level-dependency-view.png"\] Alt text: CIs and connections on a Dependency Views map
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - ECS pattern creates the following relationships and references to support Amazon ECS resource discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -194,8 +194,8 @@ The Amazon AWS - ECS pattern creates the following relationships and references 
 
 \*The launch type determines which relationship is created. For Fargate launch type tasks, the relationship is created with the AWS Cloud ECS Cluster. For EC2 launch type tasks, the relationship is created with the Virtual Machine Instance.
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|AWS Cloud ECS Cluster \[cmdb\_ci\_cloud\_ecs\_cluster\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|AWS Cloud ECS TaskDefinition \[cmdb\_ci\_cloud\_ecs\_task\_definition\]|

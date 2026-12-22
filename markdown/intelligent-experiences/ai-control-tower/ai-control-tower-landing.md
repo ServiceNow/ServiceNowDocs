@@ -1,6 +1,6 @@
 ---
-title: Control Tower \(legacy\)
-description: The Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
+title: Super Intelligence Control Tower \(legacy\)
+description: Super Intelligence Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/ai-control-tower-landing.html
 release: australia
@@ -13,9 +13,9 @@ keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large lang
 breadcrumb: [Enable AI experiences]
 ---
 
-# Control Tower \(legacy\)
+# Super Intelligence Control Tower \(legacy\)
 
-The Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
+Super Intelligence Control Tower is a platform that connects different parts of an organization to speed up the AI adoption.
 
 ## Get started
 
@@ -39,7 +39,7 @@ The following topics describe how to set up and use the legacy Control Tower wor
 
 </td></tr><tr><td>
 
-[Risk and Compliance\[Omitted image "bus-learn.svg"\] Alt text:AI Risk and compliance application to manage your artificial intelligence \(AI\) capabilities ethically, mitigate AI risks, and ensure compliance.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-risk-and-compliance.md)
+Risk and Compliance\[Omitted image "bus-learn.svg"\] Alt text:AI Risk and compliance application to manage your artificial intelligence \(AI\) capabilities ethically, mitigate AI risks, and ensure compliance.
 
 </td><td>
 

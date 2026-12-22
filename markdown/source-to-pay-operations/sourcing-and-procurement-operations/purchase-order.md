@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 6
+last_updated: "2026-12-02"
+reading_time_minutes: 7
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase order
@@ -116,7 +117,7 @@ Total amount
 
 </td><td>
 
-The total cost of purchase requisition calculated as the sum from all related purchase lines.
+The total cost of purchase requisition calculated as the sum from all related purchase lines.The estimated shipping and estimated tax that are carried over from the purchase requisition are for reference only. They aren’t included in the purchase order total amount or in the total line amount of the purchase order lines.
 
 </td></tr><tr><td>
 
@@ -216,7 +217,7 @@ Amount due to the supplier for the order.This field is visible for standard orde
 The receipt fields \(**Received amount** and **Received percent**\) on the Accounting Details section of a purchase order are summations of the receipt fields on the child purchase order lines, which are populated based on the following conditions:
 
 -   For purchase order line of goods:
-    -   When goods have been received: The received quantity is populated when a receipt is created. The received amount and received percent are calculated based on the received quantity.
+    -   When goods have been received: The received quantity is populated when a receipt is created. The received amount and received percent are calculated based on the received quantity. The remaining quantity is calculated as the purchased quantity minus the sum of the received quantity and the returned quantity.
     -   When goods haven’t been received: The received amount is populated with the line amount invoiced \(editable field\) when the status of the invoice line associated with the purchase order line is Invoice Confirmed. The received quantity and received percent are calculated based on the received amount.
 -   For purchase order line of services:
 
@@ -228,7 +229,7 @@ The receipt fields \(**Received amount** and **Received percent**\) on the Accou
     -   When the acknowledgment type is service acknowledgment: The received amount is populated based on the approved invoice line amount. The received quantity and received percent are calculated based on the received amount.
     -   When the acknowledgment type is a two-way match: The received amount is populated with the line amount invoiced \(editable field\) when the status of the invoice line associated with the purchase order line is Invoice Confirmed. The received quantity and received percent are calculated based on the received amount.
 
-For more information on purchase order lines, see [Purchase order lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/purchase-order-lines.md).
+The **Received quantity** and **Remaining quantity** fields are available on the purchase order lines. The purchase order shows only the summed received amount and received percent.For more information on purchase order lines, see [Purchase order lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/purchase-order-lines.md).
 
 The following are the key related lists of a purchase order record:
 

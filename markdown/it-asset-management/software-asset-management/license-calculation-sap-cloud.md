@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [SAP cloud use types, FUE license calculation, Full Usage Equivalent, FUE, weighting factors, SAP S/4HANA Cloud, Self-Service Use, Core Use, Advanced Use, Developer Use, SAP Private Cloud licensing, SAP license compliance]
 breadcrumb: [Reference, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -24,7 +25,7 @@ Weighting factor can be defined as a numeric value associated with a cloud use t
 |------------------|-----------------------|----------------|
 |Advanced|Cloud for advanced use|1|
 |Core|Cloud for core use|5|
-|Self-service|Cloud for self-service use|30|
+|Self-Service|Cloud for self-service use|30|
 |Developer|Cloud, Developer Access|0.5|
 
 **Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/references.md)

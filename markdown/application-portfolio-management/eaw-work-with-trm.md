@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Working with Technology Reference Model \(TRM\) in EA Workspace
@@ -28,12 +28,16 @@ You can view all available Technology Reference Model \(TRM\) products in the En
 You can request a TRM product using the TRM catalog to add a new software or hardware to the TRM library.
 -   **[Request a TRM product lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-request-a-trm-product-lifecycle.md)**  
 You can add a new request to create a life cycle for a TRM product.
+-   **[View or update your TRM requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-view-update-trm-requests.md)**  
+View all your product requests, product lifecycle requests, track their statuses, and edit your existing requests. You can also manage the approvers for your request
+-   **[Approve or reject TRM requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-approve-trm-req.md)**  
+As an Enterprise Architect, approve or reject a TRM product or product lifecycle requests submitted by other users.
 -   **[Add a TRM product in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-create-trm-prod-lifecycle.md)**  
 As an Enterprise Architect, you can add a new TRM product to the TRM library.
--   **[Associate an Architectural Artifact to a TRM product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-assoicate-artifact-trm-prod.md)**  
-As an Enterprise Architect, you can associate an architectural artifact to a TRM product.
 -   **[Add a TRM product lifecycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-create-trm-prod-lifecycle-req.md)**  
 As an Enterprise Architect, you can add a new TRM product lifecycle.
+-   **[Associate an Architectural Artifact to a TRM product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-assoicate-artifact-trm-prod.md)**  
+As an Enterprise Architect, you can associate an architectural artifact to a TRM product.
 -   **[View product capabilities associated with a Technology Reference Model product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-view-capabilities-associated-with-trm-product.md)**  
 You can view the list of product capabilities associated with Technology Reference Model \(TRM\) product, in the Enterprise Architecture Workspace.
 -   **[Create product capabilities and associate it with a Technology Reference Model product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-create-a-new-product-capability-and-assoc-trm-product.md)**  
@@ -63,7 +67,7 @@ Run a scheduled job to sync the names of Technology Reference Model \(TRM\) prod
 -   **[Export Technology Reference Model product category data to Excel or CSV](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-export-trm-prod-cat-data.md)**  
 Export the Technology Reference Model \(TRM\) list view data to Microsoft Excel or CSV so that you can use the data to share with stakeholders and prepare for analysis.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

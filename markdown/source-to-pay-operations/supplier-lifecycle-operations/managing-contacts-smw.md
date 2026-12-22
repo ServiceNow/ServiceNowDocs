@@ -32,11 +32,11 @@ Remove the primary contact role for a contact to prevent them from accessing all
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

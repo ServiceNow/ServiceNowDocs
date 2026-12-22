@@ -18,9 +18,9 @@ Create parent determination rules that facilitate assignment of a parent to a se
 
 ## Before you begin
 
-The Field Service with Service Locations support plugin must be active to enable setting the parent determination rules.
-
 Role required: wm\_admin
+
+[Activate Field Service with Service Locations Support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/activate-service-location-plugin.md)
 
 ## Procedure
 
@@ -29,6 +29,8 @@ Role required: wm\_admin
 2.  On the Parent Determination Configuration page, click **New**.
 
 3.  Choose the determining factor for the rule to use and provide the value.
+
+    For more information, see [Mapping a service location to a parent location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/determining-parent-location.md).
 
     |Criterion|Rule action|
     |---------|-----------|
@@ -41,10 +43,11 @@ Role required: wm\_admin
 **|Assigns the city and state to a parent location.|
     |**State**|Assigns the state to a parent location.|
 
-    The **Country** and **Parent** fields are required.
+    **Note:**
 
-    **Note:** Once you select the determining criterion, the other fields are grayed out and cannot be selected.
+    -   The **Country** and **Parent** fields are required.
 
+    -   Once you select the determining criterion, the other fields are grayed out and cannot be selected.
 4.  Enter the **Country** name in the text field.
 
 5.  In the **Parent** field, click the Lookup using list icon \( \[Omitted image "magnifying-glass.png"\] Alt text: Lookup icon.\) and select the parent location from the region list.
@@ -57,4 +60,8 @@ Role required: wm\_admin
 ## Result
 
 The parent location is configured and can be associated with a service location.
+
+## What to do next
+
+[Set the default validation option for service locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-default-validation-option-for-service-locations.md)
 

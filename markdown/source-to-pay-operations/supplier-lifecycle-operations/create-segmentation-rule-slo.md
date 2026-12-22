@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [SLO, Supplier Lifecycle Operations, segmentation rule, segmentation table, condition builder, categorizing suppliers, Supplier Relationship and Performance Management]
-breadcrumb: [Configure Supplier Relationship and Performance Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Supplier Relationship and Performance Management configuration, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Create segmentation rule
@@ -19,7 +19,7 @@ Create a segmentation rule that defines criteria for categorizing suppliers into
 
 ## Before you begin
 
-Role required: sn\_kpi.admin or sn\_slm.manager or sn\_slm.admin
+Role required: sn\_slm.manager or sn\_slm.admin
 
 ## About this task
 
@@ -36,7 +36,7 @@ For more information, see [Add KPI templates to a segmentation rule](https://raw
 2.  Do one of the following:
 
     -   Under Quick actions, select **Create segmentation rule**.
-    -   Select the list icon \(\[Omitted image "cases-list-icon.png"\] Alt text: List icon.\), navigate to **Lists** &gt; **Relationship management** &gt; **Segmentation rules**, and then select **New**.
+    -   Select the list icon \[Omitted image "cases-list-icon.png"\] Alt text: List icon., navigate to **Lists** &gt; **Relationship management** &gt; **Segmentation rules**, and then select **New**.
 3.  On the form, fill in the fields.
 
 <table id="table_k2y_2cw_1lc"><thead><tr><th>
@@ -47,11 +47,7 @@ Field
 
 Description
 
-</th></tr></thead><tbody><tr><td class="sub-head" colspan="2">
-
-Basic details
-
-</td></tr><tr><td>
+</th></tr></thead><tbody><tr><td>
 
 Name
 
@@ -81,7 +77,7 @@ Owner
 
 </td><td>
 
-The person who owns the segmentation rule.
+Person who owns the segmentation rule.
 
 </td></tr><tr><td>
 
@@ -89,24 +85,29 @@ Frequency
 
 </td><td>
 
-The frequency at which the segmentation rule automatically runs. The available options are:-   Ad-hoc
+Frequency at which the segmentation rule automatically runs. The available options are:-   Ad-hoc
 -   Weekly
 -   Monthly
 -   Quarterly
 -   Yearly
 
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr></tbody>
+</table><table id="table_cond_a11y"><thead><tr><th>
 
-Conditions
+Field
 
-</td></tr><tr><td>
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
 
 Segmentation table
 
 </td><td>
 
-Extracts data from the specified table.
+Table from which the segmentation rule extracts data.
 
 </td></tr><tr><td>
 
@@ -129,7 +130,7 @@ Add KPI templates to a segmentation rule to define the KPIs that are generated f
 -   **[Add suppliers to a segmentation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/add-supplier-segmentation-rule.md)**  
 Add suppliers to a segmentation rule so that KPIs are generated for them when the rule runs.
 
-**Parent Topic:**[Configure Supplier Relationship and Performance Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configuring-supplier-performance-mgmt.md)
+**Parent Topic:**[Supplier Relationship and Performance Management configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/configuring-supplier-performance-mgmt.md)
 
 **Related topics**  
 

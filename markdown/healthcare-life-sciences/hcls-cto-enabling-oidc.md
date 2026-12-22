@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/healthcare-life-sciences/hcls-cto-enabling-oidc.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Embed Care Team Portal in Epic, Configure, Care Team Portal, Healthcare Operations, Healthcare and Life Sciences]
 ---
@@ -26,7 +26,7 @@ Role required: admin
 
 1.  Set your scope to **Global**.
 
-2.  Navigate to **Multi SSO** &gt; **Properties** and fill in the fields as follows.
+2.  Navigate to **All** &gt; **Multi-Provider SSO** &gt; **Properties** and fill in the fields as follows.
 
     -   Set **Enable multiple provider SSO** to true.
     -   Set **Enable debug logging for the multiple provider SSO integration** to true.

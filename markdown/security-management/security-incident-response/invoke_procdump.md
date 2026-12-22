@@ -26,7 +26,7 @@ Reasons the procdump can fail includes:
 
 -   Invalid dump path
 -   Invalid file share path
--   Unable to fetch the fully-qualified domin name of the Windows machine the procdump is running on
+-   Unable to fetch the fully-qualified domain name of the Windows machine the procdump is running on
 -   The process name is not specified
 -   The PROCDUMP environment variable not found
 -   A copy of the dump file fails to copy from the dump path to the file share path

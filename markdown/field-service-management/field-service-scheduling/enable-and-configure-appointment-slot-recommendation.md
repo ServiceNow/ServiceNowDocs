@@ -22,3 +22,8 @@ The steps to enable and configure Appointment Booking slot recommendation are:
 2.  [Create or modify an appointment booking slot recommendation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-or-modify-an-appointment-booking-slot-recommendation-rule.md)
 3.  [Add selection criteria for an appointment slot recommendation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/add-selection-criteria-for-an-appointment-slot-recommendation-rule.md)
 
+**Related topics**  
+
+
+[Managing appointments on behalf of a customer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/appointment-booking/managing-appts-on-behalf-of-customer.md)
+

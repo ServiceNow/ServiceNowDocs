@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [solution navigation, solution navigation sidebar, layout, solution configuration]
 breadcrumb: [Solution configurations, ServiceNow CPQ Configurator, Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Solution navigation and layout

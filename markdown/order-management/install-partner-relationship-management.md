@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/install-partner-relationship-management.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Partner Relationship Management
@@ -45,15 +47,15 @@ For more information on viewing components that are installed with an applicatio
 
 4.  If you want to install demo data, do one of the following depending on your entitlements.
 
-<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d182845e144">
+<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d186714e149">
 
 Demo data install task
 
-</th><th align="left" id="d182845e147">
+</th><th align="left" id="d186714e152">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d182845e153">
+</th></tr></thead><tbody><tr><td id="d186714e158">
 
 **If demo data is available and you want to install it**
 
@@ -63,7 +65,7 @@ Description
 2.  Select **Install**.
  **Important:** If you don't load the demo data during installation, it's unavailable to load later.
 
-</td></tr><tr><td id="d182845e183">
+</td></tr><tr><td id="d186714e188">
 
 **If the Load Demo Data option isn’t available but you want demo data**
 

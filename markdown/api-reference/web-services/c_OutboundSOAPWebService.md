@@ -18,8 +18,6 @@ The SOAP Message module can be used to develop, prototype, and save outbound SOA
 
 You can use outbound SOAP messages in scripts using the SOAPMessageV2 API and the SOAPResponseV2 API. Examples detailing how to script outbound SOAP are available.
 
--   **[Outbound SOAP video tutorial](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/r_OutboundSOAPVideoTutorial.md)**  
-The following video tutorial demonstrates how to configure outbound SOAP web service messages to consume third-party web services from an instance.
 -   **[SOAP message](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/c_SOAPMessage.md)**  
 Information needed to send SOAP requests is stored in SOAP message records.
 -   **[Connectivity details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/c_ConnectivityDetails.md)**  

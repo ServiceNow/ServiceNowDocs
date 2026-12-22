@@ -1,6 +1,6 @@
 ---
-title: Create ad hoc task-specific crews
-description: Create an ad hoc task-specific crew for a task if existing crews are not available to work on the task or the task requires specific skills.
+title: Create task-specific crews
+description: Create a task-specific crew \(ad-hoc crew\) for a task if existing crews aren't available to work on the task or the task requires specific skills.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 1
 breadcrumb: [Crew Operations, Set up workforce, Configure, Field Service Management]
 ---
 
-# Create ad hoc task-specific crews
+# Create task-specific crews
 
-Create an ad hoc task-specific crew for a task if existing crews are not available to work on the task or the task requires specific skills.
+Create a task-specific crew \(ad-hoc crew\) for a task if existing crews aren't available to work on the task or the task requires specific skills.
 
 ## Before you begin
 
@@ -22,9 +22,9 @@ Role required: wm\_crew\_moderator
 
 ## About this task
 
-The Create Crew option is available in the work order task form if the following conditions are met:
+The **Create Crew** option is available in the work order task form if the following conditions are met:
 
--   Task is in the Pending Dispatch state.
+-   Task is in the **Pending Dispatch** state.
 -   Dispatch Group is selected.
 -   The **Needs Crew** option is active.
 -   The task is scheduled for the present date or future dates.
@@ -33,7 +33,7 @@ The Create Crew option is available in the work order task form if the following
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Manager** &gt; **&gt; Work Order Tasks.**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Manager** &gt; **Work Order Tasks.**.
 
 2.  Open a work order task that is in the **Pending Dispatch** state.
 
@@ -127,5 +127,5 @@ Option to indicate whether the crew is available for selection when assigning a 
 
 ## Result
 
-An ad hoc task-specific crew is created along with the related list records, such as Details, Groups, Skills, and Task Assignees.
+A task-specific \(ad-hoc\) crew is created.
 

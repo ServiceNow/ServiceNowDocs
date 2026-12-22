@@ -9,6 +9,8 @@ last_updated: "2026-05-27"
 reading_time_minutes: 4
 keywords: [opportunity summarization, generative AI skill, customize skill]
 breadcrumb: [Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize the opportunity summarization skill in ServiceNow Otto for Sales Automation
@@ -124,7 +126,7 @@ Description of the base input field value.
 
 6.  Customize the prompt output.
 
-    Review and test the default prompt. To customize prompts, select **Edit prompt in AI Skill Kit**. For more information, see [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skill-kit-landing.md).
+    Review and test the default prompt. To customize prompts, select **Edit prompt in AI Skill Kit**. For more information, see .
 
     1.  Select a record in the Test output section and test the prompt response by selecting **Run Test**.
 

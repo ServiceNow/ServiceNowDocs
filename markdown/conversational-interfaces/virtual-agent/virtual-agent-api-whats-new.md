@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-07-27"
 reading_time_minutes: 15
 breadcrumb: [Explore, Virtual Agent API, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Supported features in Virtual Agent API

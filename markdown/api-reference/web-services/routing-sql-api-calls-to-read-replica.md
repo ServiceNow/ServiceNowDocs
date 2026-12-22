@@ -49,5 +49,9 @@ Query routing directs SELECT queries to a Read Replica database instead of the p
 6.  Select **Update**.
 
 
+## Result
+
+Live Connect SELECT queries are routed to the Read Replica database. The primary database handles only write operations.
+
 **Parent Topic:**[Configuring Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/configuring-sql-api.md)
 

@@ -10,6 +10,7 @@ reading_time_minutes: 3
 keywords: [Autonomous Engineer, Build Agent, agentic development, ServiceNow Studio, agent packs, update sets]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer and Build Agent
@@ -22,7 +23,7 @@ Autonomous Engineer and Build Agent are separately entitled products. Check your
 
 -   **Build Agent**
 
-    An autonomous AI agent that creates and updates ServiceNow applications through a conversational chat interface in ServiceNow Studio and the ServiceNow IDE. You interact with Build Agent directly through natural language to build, edit, and deploy applications to update sets.
+    An autonomous AI agent that creates and updates ServiceNow applications through a chat interface in ServiceNow Studio and the ServiceNow IDE. You interact with Build Agent directly through natural language to build, edit, and deploy applications to update sets.
 
 -   **Autonomous Engineer**
 

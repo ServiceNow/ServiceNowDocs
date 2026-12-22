@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Procurement Workspace, KPI collection task, KPI template, quantitative KPI value, qualitative KPI value, segmentation rule]
 breadcrumb: [Using Supplier Relationship and Performance Management, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -21,7 +21,7 @@ Submit KPI performance data from Source-to-Pay Workspace to complete assigned KP
 
 ## Before you begin
 
-Role required: sn\_kpi.admin or sn\_slm.manager or sn\_slm.admin
+Role required: sn\_slm.manager or sn\_slm.admin
 
 A KPI is instantiated when:
 
@@ -37,7 +37,7 @@ A KPI collection task is also generated when an automated KPI fails to extract d
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Source-to-Pay Workspace**.
 
-2.  Select the list icon \(\[Omitted image "cases-list-icon.png"\] Alt text: List icon.\) and navigate to **Lists** &gt; **Performance management** &gt; **KPIs**.
+2.  Select the list icon \[Omitted image "cases-list-icon.png"\] Alt text: and navigate to **Lists** &gt; **Performance management** &gt; **KPIs**.
 
 3.  In the Name column, select the link to a KPI.
 

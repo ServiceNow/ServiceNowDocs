@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/create-facet-customer-central.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 2
 breadcrumb: [Configure the Customer History view, Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -14,8 +14,6 @@ breadcrumb: [Configure the Customer History view, Configure Customer Central, Ag
 
 Create facets to group the data and enable customer service agents to filter and display the data they want to see in the activity feed.
 
-Learn more about configuring facets from the following video tutorial.
-
 ## Before you begin
 
 -   Role required: admin
@@ -23,9 +21,9 @@ Learn more about configuring facets from the following video tutorial.
 
 ## About this task
 
-An activity context is the person or user who is interacting with the customer service agent. There are two predefined activity contexts: consumer and contact. Facets group the data, which enables customer service agents to filter and display the data they want to see in the activity feed. Each facet represents an activity group.
+An activity context is the person or user who is interacting with the customer service agent. There are three predefined activity contexts: account, consumer, and contact. Facets group the data, which enables customer service agents to filter and display the data they want to see in the activity feed. Each facet represents an activity group.
 
-Facets are displayed in the Customer History view in Agent Workspace. Dynamic facets display record details associated with the facet.
+Facets are displayed in the Customer History view in CSM Configurable Workspace. Dynamic facets display record details associated with the facet.
 
 \[Omitted image "dynamic-facet.png"\] Alt text: Customer History tab displaying Cases facet with list of cases and with a brief description.
 

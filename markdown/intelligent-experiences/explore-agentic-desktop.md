@@ -56,7 +56,11 @@ Build desktop automations by transforming task mining observations into producti
 -   Technical users generate automation blocks \(on-screen and background tasks\) and create desktop actions and associated AI agent in Automation Center.
 -   Authorized users execute the completed automations \(desktop actions\) in AI Desktop Actions using the deployed AI agent.
 
-To learn more about desktop action creation journey from Task Mining, see [Building desktop automations from Task Mining data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/better-together/creating-desktop-actions-tm-ac.md).
+To learn more about desktop action creation journey from Task Mining, see .
+
+## Automating web tasks in ServiceNow Arc
+
+AI Desktop Actions can automate web-based tasks within ServiceNow Arc. When you ask Arc to complete a task on a website, Arc decides how to handle it and runs the web steps in Arc's in-app browser. You can watch each step, take control at any time, and complete sign-ins, multifactor authentication, and CAPTCHAs yourself. For how the browser panel works, which sites it can open, and its limits, see [Web Automation in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/in-app-browser-arc.md).
 
 ## Impersonating users
 

@@ -34,7 +34,7 @@ You can add the following participants:
 
 2.  Open the conference call that you want to add a participant to.
 
-3.  Click the **Add Participant** related link.
+3.  Select the **Add Participant** related link.
 
 4.  In the dialog box that appears, select the participants you want to add to the conference.
 
@@ -44,7 +44,7 @@ You can add the following participants:
 
 5.  You can send a message for the participant who you want to add in the **Include a brief message for participants** field.
 
-6.  Click **Add Participant**.
+6.  Select **Add Participant**.
 
     The selected user, group, or phone number is added to the selected conference call.
 

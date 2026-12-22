@@ -7,8 +7,8 @@ release: australia
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 breadcrumb: [Integrate Datadog platform events, Integrate with push connectors, Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
@@ -50,46 +50,75 @@ Configure the Event Management environment for the collection of events from Dat
 
     1.  Navigate to **Menu** &gt; **Integration** &gt; **Integrations**, and search for webhooks.
 
-    2.  Create a webhook that includes the user ID and password of the ServiceNow user in the endpoint.
+    2.  Include the user ID and password of the ServiceNow user in the endpoint.
 
         For example, use `https://<username>:<password>@<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=datadog`.
 
         **Note:** Ensure that the selected user is assigned the evt\_mgmt\_integration role. To ensure proper authentication, use the least privileged user with the evt\_mgmt\_integration role, rather than a high privileged user.
 
-    3.  Add in the following payload structure.
+    3.  Add the required payload structure.
 
-        ```
-        { 
-            "body": "$EVENT_MSG", 
-            "last_updated": "$LAST_UPDATED", 
-            "event_type": "$EVENT_TYPE", 
-            "title": "$EVENT_TITLE", 
-            "date": "$DATE", 
-            "org": { 
-                "id": "$ORG_ID", 
-                "name": "$ORG_NAME" 
-            }, 
-            "id": "$ID", 
-            "alert_id": "$ALERT_ID", 
-            "alert_metric": "$ALERT_METRIC", 
-            "metric_namespace": "$METRIC_NAMESPACE",
-            "alert_priority": "$ALERT_PRIORITY", 
-            "alert_transition": "$ALERT_TRANSITION", 
-            "alert_status": "$ALERT_STATUS", 
-            "alert_title": "$ALERT_TITLE", 
-            "alert_type": "$ALERT_TYPE", 
-            "host_name": "$HOSTNAME", 
-            "priority": "$PRIORITY", 
-            "tags": "$TAGS", 
-            "alert_scope": "$ALERT_SCOPE" 
-        }  
-        ```
+        -   Add the following payload structure for monitoring alerts.
+
+            ```
+            { 
+                "body": "$EVENT_MSG", 
+                "last_updated": "$LAST_UPDATED", 
+                "event_type": "$EVENT_TYPE", 
+                "title": "$EVENT_TITLE", 
+                "date": "$DATE", 
+                "org": { 
+                    "id": "$ORG_ID", 
+                    "name": "$ORG_NAME" 
+                }, 
+                "id": "$ID", 
+                "alert_id": "$ALERT_ID", 
+                "alert_metric": "$ALERT_METRIC", 
+                "metric_namespace": "$METRIC_NAMESPACE",
+                "alert_priority": "$ALERT_PRIORITY", 
+                "alert_transition": "$ALERT_TRANSITION", 
+                "alert_status": "$ALERT_STATUS", 
+                "alert_title": "$ALERT_TITLE", 
+                "alert_type": "$ALERT_TYPE", 
+                "host_name": "$HOSTNAME", 
+                "priority": "$PRIORITY", 
+                "tags": "$TAGS", 
+                "alert_scope": "$ALERT_SCOPE" 
+            }  
+            ```
+
+        -   Add the following payload structure for monitoring work items.
+
+            ```
+            {
+              "id": "$CASE_ID",
+              "type": "$CASE_TYPE",
+              "status": "$CASE_STATUS",
+              "priority": "$CASE_PRIORITY",
+              "title": "$EVENT_TITLE",
+              "body": "$EVENT_MSG",
+              "assignee": {
+                "id": "$CASE_ASSIGNEE_ID",
+                "name": "$CASE_ASSIGNEE_NAME",
+                "email": "$CASE_ASSIGNEE_EMAIL"
+              },
+              "attributes": $CASE_ATTRIBUTES,
+              "correlated_alerts": $CASE_CORRELATED_ALERTS,
+              "date_created": "$DATE",
+              "date_updated": "$LAST_UPDATED",
+              "tags": "$TAGS"
+            }
+            ```
+
+        ServiceNow auto-detects the case payload and represents it as a work Item alert \(message key `Datadog_Case_<case_id>`\).
 
 3.  In the Datadog console, define rules:
 
     1.  Navigate to **Menu** &gt; **Monitors** &gt; **Manage Monitors**, and configure rules on when to create a problem from Datadog on the managed hosts.
 
     2.  In the **Notify your team** section, select the webhook on which the problem should be notified.
+
+    Similarly, create notifications for cases or work items that triggers on events such as creation, priority change, status change, or closure. In the notification rules, select the ServiceNow custom webhook you created. When one of these events occurs, the rule sends a notification to the webhook.
 
 
 ## Result

@@ -17,6 +17,8 @@ breadcrumb: [Use agentic workflows, Use, Security Incident Response Workspace, S
 
 The Wrap up security incident agentic workflow enables security analysts to close a security incident.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
 ## Wrap up security incident agentic workflow overview
 
 Using the Wrap up security incident agentic workflow, cancel the associated response tasks, generate resolution notes, close notes, close code and post incident analysis \(PIA\) during a security incident closure, and provide feedback and adjust content in natural language​ from the ServiceNow Otto panel.

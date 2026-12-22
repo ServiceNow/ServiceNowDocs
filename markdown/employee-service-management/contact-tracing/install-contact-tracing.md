@@ -343,16 +343,6 @@ Deletes contact tracing data after the retention period is over from the last up
 
 </td></tr><tr><td>
 
-Devvio
-
- Integration
-
-</td><td>
-
-Runs daily at 00:00:00 instance time and populates the Devvio Users Risk Report for organizations that use Devvio wearables and the DevvTrace platform.
-
-</td></tr><tr><td>
-
 Load Mist Systems
 
 </td><td>
@@ -449,16 +439,6 @@ Daily Log Notes\[sn\_imt\_tracing\_daily\_log\_note\]
 </td><td>
 
 Names of users outside of the organization, such as visitors and contractors submitted using daily contact logs by another user.
-
-</td></tr><tr><td>
-
-Devvio Users Risk Report
-
- \[sn\_imt\_tracing\_devvio\_users\_risk\_report\]
-
-</td><td>
-
-Devvio users and their risk scores captured by Devvio wearables. The records in this table are imported from the DevvTrace platform and updated daily.
 
 </td></tr><tr><td>
 

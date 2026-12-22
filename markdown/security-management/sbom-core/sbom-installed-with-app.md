@@ -40,6 +40,8 @@ This role is installed with the SBOM Response application.
 
  This role permits you to resolve licenses to components.
 
+ This role is deprecated starting with the Xanadu release.
+
 </td><td>
 
 None
@@ -325,4 +327,6 @@ Contains version information and published dates for components.
 |OSV Integration Comprehensive|Retrieves all publicly known vulnerabilities associated with all packages that have been imported.|
 |Deps.dev Integration|Retrieves all publicly known versions for packages and used with to identify components in **Stale** and **Abandoned** states.|
 |Update vuln\_based\_criticality on bom components|Updates criticality for components with vulnerabilities.|
+|SBOM Reports Data Collector||
+|SBOM Data Collector||
 

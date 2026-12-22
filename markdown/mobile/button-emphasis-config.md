@@ -34,15 +34,15 @@ Button emphasis configuration is performed in web-based UI. For more information
 
 4.  Select a button emphasis for the chosen function location type.
 
-<table id="choicetable_gy3_yrp_3sb"><thead><tr><th align="left" id="d111757e119">
+<table id="choicetable_gy3_yrp_3sb"><thead><tr><th align="left" id="d112761e119">
 
 Function location
 
-</th><th align="left" id="d111757e122">
+</th><th align="left" id="d112761e122">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d111757e128">
+</th></tr></thead><tbody><tr><td id="d112761e128">
 
 **Swipe action**
 
@@ -57,7 +57,7 @@ Action
 4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d111757e178">
+</td></tr><tr><td id="d112761e178">
 
 **Top menu action or Quick action function**
 
@@ -72,7 +72,7 @@ Action
 4.  Select **Submit**.
 
 
-</td></tr><tr><td id="d111757e227">
+</td></tr><tr><td id="d112761e227">
 
 **Footer function or Media section**
 

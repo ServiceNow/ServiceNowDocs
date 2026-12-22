@@ -8,7 +8,7 @@ product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: concept
 last_updated: "2026-08-05"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, odata, connection]
 breadcrumb: [Connecting Zero Copy Connector for ERP to SAP ECC and SAP S/4HANA, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
 ---
@@ -29,160 +29,21 @@ To give users OData access, see the following instructions on the SAP help site:
 
 ## Enabling download of XML files
 
-The glide.attachment.extensions system property restricts the file types that can be downloaded. This property is empty by default. Check that the xml file extension hasn't been added to this property. For more information, see .
+The glide.attachment.extensions system property restricts the file types that can be downloaded. This property is empty by default. Check that the xml file extension hasn't been added to this property. For more information, see [Restrict attachment file extensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_DisablingTheDragAndDropFeature.md).
 
 ## System properties
 
 The following are properties related to OData.
 
-<table id="table_qkj_xs4_bdc"><thead><tr><th>
-
-Property
-
-</th><th>
-
-Type
-
-</th><th>
-
-Description
-
-</th><th>
-
-Create manually?
-
-</th><th>
-
-Role needed to edit property
-
-</th></tr></thead><tbody><tr><td>
-
-sn\_erp\_integration.catalog\_service\_path
-
-</td><td>
-
-string
-
-</td><td>
-
-After the hostname and port, this path is used to connect with the SAP catalog service on every ERP system in the instance. The default is `/sap/opu/odata/iwfnd/CATALOGSERVICE;v=2/ServiceCollection`.
-
- The value must be the address of the OData Service Catalog. This property applies to all ERP systems in the instance. You can't set a different catalog service path for each system. If an ERP system exposes its catalog service at a different path, its services aren't retrieved. To use those services, add them manually. For more information, see [Add an OData service manually in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/erp-integration-framework/erp-add-a-service-manually.md).
-
- After creating the property and setting its value to the catalog service path, a list of all services is retrieved from SAP. The information is stored in an XML file and attached to the system record. The XML can be used later. For example, parse the XML while offline with no connection to SAP.
-
- **Note:** To update the table catalog information after the catalog service changes, first remove the attachment displayed on the ERP Systems page. Then, run the retrieval process again to refresh the list.
-
-</td><td>
-
-Yes
-
-</td><td>
-
-admin
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.odata\_max\_record\_fetch\_limit
-
-</td><td>
-
-integer
-
-</td><td>
-
-Limits the number of records fetched for GET calls by adding the $top parameter to the OData calls. This reduces the number of records read from the OData endpoint.
-
-</td><td>
-
-No
-
-</td><td>
-
-admin
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.odata\_service\_path
-
-</td><td>
-
-string
-
-</td><td>
-
-After the hostname and port, this path is used to connect with any SAP OData service. Add a URL in **Value** to specify the OData service. The value is a single path, not a list of paths. The default is `/sap/opu/odata/sap`.
-
-</td><td>
-
-Yes
-
-</td><td>
-
-admin
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.response\_timeout
-
-</td><td>
-
-integer
-
-</td><td>
-
-Specifies the timeout value for OData response. If OData calls time out frequently, increase the timeout value. Specify the value in seconds. The default is 100 seconds. This value is used for responses both from external web and from a MID Server.
-
-</td><td>
-
-No
-
-</td><td>
-
-admin or sn\_erp\_integration.erp\_admin
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.use\_cookies
-
-</td><td>
-
-true \| false
-
-</td><td>
-
-Specifies whether to use cookies for an OData connection.
-
-</td><td>
-
-No
-
-</td><td>
-
-admin or sn\_erp\_integration.erp\_admin
-
-</td></tr><tr><td>
-
-sn\_erp\_integration.use\_csrf\_token
-
-</td><td>
-
-true \| false
-
-</td><td>
-
-Indicates whether a CSRF token is sent for OData calls in Zero Copy Connector for ERP operations.
-
-</td><td>
-
-No
-
-</td><td>
-
-admin or sn\_erp\_integration.erp\_admin
-
-</td></tr></tbody>
-</table>**Note:** To add a property manually, verify that your scope is set to Zero Copy Connector for ERP, then navigate to sys\_properties.list and select **New**.
+|Property|Type|Description|Create manually?|Role needed to edit property|
+|--------|----|-----------|----------------|----------------------------|
+|sn\_erp\_integration.odata\_max\_record\_fetch\_limit|integer|Limits the number of records fetched for GET calls by adding the $top parameter to the OData calls. This reduces the number of records read from the OData endpoint.|No|admin|
+|sn\_erp\_integration.odata\_service\_path|string|After the hostname and port, this path is used to connect with any SAP OData service. Add a URL in **Value** to specify the OData service. The value is a single path, not a list of paths. The default is `/sap/opu/odata/sap`.|Yes|admin|
+|sn\_erp\_integration.response\_timeout|integer|Specifies the timeout value for OData response. If OData calls time out frequently, increase the timeout value. Specify the value in seconds. The default is 100 seconds. This value is used for responses both from external web and from a MID Server.|No|admin or sn\_erp\_integration.erp\_admin|
+|sn\_erp\_integration.use\_cookies|true \| false|Specifies whether to use cookies for an OData connection.|No|admin or sn\_erp\_integration.erp\_admin|
+|sn\_erp\_integration.use\_csrf\_token|true \| false|Indicates whether a CSRF token is sent for OData calls in Zero Copy Connector for ERP operations.|No|admin or sn\_erp\_integration.erp\_admin|
+
+**Note:** To add a property manually, verify that your scope is set to Zero Copy Connector for ERP, then navigate to sys\_properties.list and select **New**.
 
 ## Heartbeat information
 

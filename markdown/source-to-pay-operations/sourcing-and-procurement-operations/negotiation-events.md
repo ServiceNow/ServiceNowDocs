@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 4
+last_updated: "2026-09-10"
+reading_time_minutes: 5
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing events
@@ -38,7 +39,7 @@ Number
 
 </td><td>
 
-System-generated unique identifier of the sourcing event.
+System-generated unique identifier of the sourcing event. The number is prefixed with SE, followed by seven digits. For example, SE0001001.
 
 </td></tr><tr><td>
 

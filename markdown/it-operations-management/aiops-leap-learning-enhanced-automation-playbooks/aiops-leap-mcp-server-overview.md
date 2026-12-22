@@ -50,7 +50,7 @@ LEAP MCP tools are registered as **Action** tools on the ITOM MCP Server Console
 
 ## Set up the MCP connection
 
-To connect an external AI client to LEAP MCP tools, you must configure OAuth authentication on the ITOM MCP Server Console. A banner on the MCP Server Console Console confirms when OAuth setup is required. For setup instructions, see and [Activate the ITOM MCP Server Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/activate-itom-mcp-server.md).
+To connect an external AI client to LEAP MCP tools, you must configure OAuth authentication on the ITOM MCP Server Console. A banner on the MCP Server Console Console confirms when OAuth setup is required. For setup instructions, see [Configure an MCP client to connect to an MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-client-connect-server.md)and [Activate the ITOM MCP Server Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/activate-itom-mcp-server.md).
 
 ## What to explore next
 

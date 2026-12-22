@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Promote, Demote, LLM, Large language model, assist, topics, Virtual Agent Designer]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Promote or demote LLM conversational subflows, actions, and topics in Assistant Designer

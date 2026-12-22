@@ -47,7 +47,7 @@ Consider these points while implementing the CSDM framework.
 
 **Parent Topic:**[Configuring Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/configuring-problem-mgmt.md)
 
-**Previous topic:**[Create a problem task model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/create-problem-task-model.md)
+**Previous topic:**[Test a problem state](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/test-new-problem-state.md)
 
 **Next topic:**[Problem Management and CSDM tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/pm-use-case.md)
 

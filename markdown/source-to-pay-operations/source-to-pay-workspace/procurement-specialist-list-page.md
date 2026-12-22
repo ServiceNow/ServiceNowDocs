@@ -35,7 +35,7 @@ As a sourcing manager working on certain procurement objects, you can view all t
     -   Task SLAs
     -   Contract requests
 
-        **Note:** This tab is available for sourcing requests, negotiation events, negotiations, purchase requisitions, and purchase lines, only if you have the Source-to-Pay Operations with Contract Management Pro plugin \(com.snc.sn\_spend\_clm\) installed.
+        **Note:** This tab is available for sourcing requests, sourcing events, negotiations, purchase requisitions, and purchase lines, only if you have the Source-to-Pay Operations with Contract Management Pro plugin \(com.snc.sn\_spend\_clm\) installed.
 
     -   Cases
     -   Interaction-related records
@@ -52,7 +52,7 @@ As a sourcing manager working on certain procurement objects, you can view all t
     -   Sourcing requests
     -   Negotiations
     -   Purchase lines
-    **Note:** This tab is typically available for negotiation events.
+    **Note:** This tab is typically available for sourcing events.
 
 -   **Emails**
     -   Draft emails
@@ -66,7 +66,7 @@ As sourcing and purchasing fulfillers working on sourcing requests in the Source
 
 -   Sourcing Request
 -   Requested Product
--   Negotiation Event
+-   Sourcing Event
 
 The Purchase Lines and Contract Requests related lists also display the information that are most important for the sourcing and purchasing fulfillers.
 
@@ -99,7 +99,7 @@ From the contextual side panel, you can view relevant information such as Agent 
 
 For information on Agent Assist, see [Agent assist in Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/agent-assist-procurement-workspace.md). For information on procurement and supplier case creation, see [Create a procurement case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/create-procurement-case.md) and [Create a supplier case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/create-supplier-case-spo.md). For information on procurement task creation, see [Create a procurement task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/create-procurement-task.md).
 
-As sourcing managers and fulfillers, you also get a contextual view of supplier profile cards for procurement objects​ such as purchase requisitions​, sourcing requests​, negotiation event​s, negotiations​, and procurement cases​. These supplier profile cards help you with key relevant information such as supplier name, industry, onboarded flag, website, supplier contact, if any, and so on​. All the relevant suppliers for each procurement object are visible in the contextual side panel. For example, if a sourcing request is being worked on with three suppliers, then all the three supplier profile cards are visible in the contextual panel. ​You can further drill down into the supplier 360-degree view by selecting the individual supplier cards, and gather details about them.
+As sourcing managers and fulfillers, you also get a contextual view of supplier profile cards for procurement objects​ such as purchase requisitions​, sourcing requests​, sourcing event​s, negotiations​, and procurement cases​. These supplier profile cards help you with key relevant information such as supplier name, industry, onboarded flag, website, supplier contact, if any, and so on​. All the relevant suppliers for each procurement object are visible in the contextual side panel. For example, if a sourcing request is being worked on with three suppliers, then all the three supplier profile cards are visible in the contextual panel. ​You can further drill down into the supplier 360-degree view by selecting the individual supplier cards, and gather details about them.
 
 As administrators, you can customize the look and feel or the information to be displayed in these supplier profile cards, from the supplier manager workspace experience in UI Builder. You can also add these supplier cards to more procurement objects in Source-to-Pay Workspace by modifying the conditions of the object record pages. Any conflicts arising from previous customizations with the record page can be handled by identifying the difference in the macroponent file and merging the changes as required.​
 

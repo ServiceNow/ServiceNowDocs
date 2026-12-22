@@ -287,7 +287,7 @@ Playbook
 
 Playbooks are sets of automated activities that occur based on a trigger. For example, you can create a playbook for your app to send an email when a request is approved.
 
- For more information, see [Building your first playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/getting-started-processes.md).
+ For more information, see .
 
 </td><td>
 

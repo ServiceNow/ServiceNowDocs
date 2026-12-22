@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-04-07"
 reading_time_minutes: 4
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Renewal pricing for products with price and quantity ramps

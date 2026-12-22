@@ -28,11 +28,11 @@ Role required: sn\_si.admin
 
 2.  Select **New**.
 
-    Refer to the [ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-platform/now-platform-landing.md) documentation to know how to create these actions. In this example, Skip is implemented as a server script.
+    For information about creating activity actions, see [Create an activity action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/create-activity-action.md).
 
 3.  **Playbook override:**
 
-    You can also override the existing activity experience type. For more information, see ServiceNow AI Platform documentation. No Playbook overrides are added in this example.
+    You can also override the existing activity experience type. No Playbook overrides are added in this example.
 
 
 **Parent Topic:**[Example Activity Definition: Send email](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/example-activity-definition-send-email.md)

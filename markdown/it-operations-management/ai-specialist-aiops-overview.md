@@ -1,23 +1,27 @@
 ---
-title: AIOps AI Specialist
+title: AIOps AI specialist
 description: The AIOps Manager can create, configure, and manage an AI specialist. AI specialist is an AI-powered team member \(not human\) that works alongside your operators, handling routine alert triage so your people can focus on what requires human judgment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/ai-specialist-aiops-overview.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-01"
-reading_time_minutes: 7
+last_updated: "2026-11-30"
+reading_time_minutes: 10
 keywords: [AI specialist, AIOps, overview]
 breadcrumb: [ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
-# AIOps AI Specialist
+# AIOps AI specialist
 
 The AIOps Manager can create, configure, and manage an AI specialist. AI specialist is an AI-powered team member \(not human\) that works alongside your operators, handling routine alert triage so your people can focus on what requires human judgment.
 
-The AIOps AI Specialist is an AI team member that takes the first pass on every in-scope alert. It triages the alert, reduces noise, identifies the likely cause, maps the impact, and suggests a next step.
+The AIOps AI specialist is an AI team member that takes the first pass on every in-scope alert. It triages the alert, reduces noise, identifies the likely cause, maps the impact, and suggests a next step.
 
 Your operators review the findings and make the final decision. Nothing changes in your environment until an operator approves it.
+
+## Plugins and properties
+
+The AIOps AI specialist depends on 13 AI skills. These skills ship turned off. A system administrator must turn them on before you can add the specialist to your team.
 
 ## The problem it solves
 
@@ -63,8 +67,38 @@ Each capability is a task module that you can turn on or off.
 |Noise reduction|Closes alerts that history or service impact shows need no action.|Noise reduction|Review closed alerts|
 |Root cause analysis|Names a probable cause, with supporting evidence from related alerts, recent changes, and knowledge articles.|Investigation|Review findings|
 |Impact analysis|Maps the alert to affected service instances, service offerings, and technical business services.|Investigation|Review findings|
+|Third-party impact analysis|Summarizes findings from the observability tool that generated the alert, including impact and recommended actions.|Investigation|Review findings|
 |Knowledge lookup|Reads the knowledge bases that you select, so the investigation uses your playbooks and history.|Investigation|Review references|
 |Remediation suggestions|Finds automation that is available as alert management rules and ranks the best actions.|Remediation|Activate the action|
+
+## AIOps AI Specialist agentic system
+
+The AIOps AI specialist depends on 5 AI agents and 14 AI skills. These agents and skills deployed disabled. A system admin must enable all of them before you can add the specialist to your team. For more information, see [Configure AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/conf-console-ai-specialist.md).
+
+|AI agent|What it does|
+|--------|------------|
+|AIOps specialist AI agent|Takes the first pass on in-scope alerts. Triages them, closes noise, identifies the likely cause, maps the impact, and suggests remediation for an operator to activate.|
+|Alert impact verification AI agent|Checks whether an alert is eligible for impact analysis and passes eligible alerts to the next agent.|
+|Alert remediation AI agent|Ranks remediation subflows for an alert and runs the subflow that an operator selects.|
+|Manage alerts AI agent|Generates an alert report and saves a summary with key insights and recommended next steps to the alert record.|
+|Observability AI agent|Investigates an alert using evidence from the observability tool that generated it, and saves a report with the probable cause, affected services, and next steps.|
+
+|AI skill|What it does|
+|--------|------------|
+|AI Investigation report for alert|Generates a report of investigation findings and recommended next steps.|
+|Alert analysis|Analyzes alert details to help determine a likely cause.|
+|Alert Hypothesizer|Proposes possible causes for an alert.|
+|Alert impact analysis|Analyzes the potential impact of an alert and gathers context for a response.|
+|Alert investigation|Analyzes related incidents, timelines, and resolutions to investigate an alert.|
+|Alert Investigation Insight|Summarizes investigation findings for an alert.|
+|Alert noise handler|Detects noisy alerts and can close them.|
+|Alert Remediation Subflow Ranking|Ranks remediation subflows that might resolve an alert.|
+|Autonomous Styled Output|Formats agent output in a consistent style.|
+|KB Summarization Skill|Summarizes a knowledge article.|
+|Proactive Grouping|Groups related alerts.|
+|Related Changes Analysis Skill|Identifies recent changes that might relate to an alert.|
+|Summarize alert AI insights|Summarizes the AI insights generated for an alert.|
+|Triage and investigate alerts|Triages an alert and investigates it by using available context.|
 
 ## Specialist monitoring and value per role
 
@@ -196,10 +230,11 @@ The specialist is just as careful in the other direction. If a known pattern alm
 
 ## Prerequisites
 
--   Platform version Australia Patch 8 or later.
+-   Platform version Brazil Patch 2 or later.
 -   ServiceNow Otto for IT Operations Management \(ITOM\) application, version 2.10.0 or later.
 -   AIOps Experience application, version 27.2.68 or later.
 -   AIOps AI Specialist \(sn\_ai\_aiops\_force\) plugin, version 3.0.0 or later.
+-   Verify that all AI agents and skills that the specialist uses are enabled. A system admin enables them in bulk in the Configuration Console. Enabling them doesn't add the specialist to your team. See [Configure AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/conf-console-ai-specialist.md).
 
 ## Known limitation
 
@@ -227,5 +262,7 @@ Use the AIOps home page to view and manage the alerts assigned to the AIOps AI S
 **Related topics**  
 
 
-[bundle-platai.ai-workforce]
+[Autonomous Workforce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-workforce.md)
+
+[AI specialists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-ai-specialist.md)
 

@@ -26,6 +26,6 @@ Use the Node configuration form to configure the settings such as the primary la
 |Tooltip|Tooltip to be displayed when hovering over the node, for example, Name.|
 |Context menu options|
 |Configuration for set as main node|Nexus map configuration required to enable the "Make this primary" functionality at the node level. This configuration reflects the hierarchy flow for the node that is designated as primary.|
-|Configuration for 360° view|360° configuration to open the 360 view of the record when you right-select on that particular node.|
+|Configuration for 360° view|360° configuration to open the 360 view of the record when you select and hold \(or right-click\) on that particular node.|
 |Context record|Context record to show or consider for the side panel and other context areas when you select that particular node.|
 

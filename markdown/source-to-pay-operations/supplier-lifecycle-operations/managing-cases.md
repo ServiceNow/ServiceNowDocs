@@ -1,5 +1,5 @@
 ---
-title: Manage supplier cases from the Source-to-Pay Workspace
+title: Managing supplier cases from the Source-to-Pay Workspace
 description: You can create and manage supplier cases for suppliers in the Source-to-Pay Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.html
@@ -7,16 +7,16 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
-# Manage supplier cases from the Source-to-Pay Workspace
+# Managing supplier cases from the Source-to-Pay Workspace
 
 You can create and manage supplier cases for suppliers in the Source-to-Pay Workspace.
 
-On the Source-to-Pay Workspace List page, navigate to **Lists** &gt; **Cases** and select any of the sub-modules to view a list of cases. Select the link to the case in the Number column to open the Case Details page.
+On the Source-to-Pay Workspace List page, navigate to **Lists** &gt; **Cases** and select any of the submodules to view a list of cases. Select the link to the case in the **Number** column to open the Case Details page.
 
 For more information about viewing cases in the Source-to-Pay Workspace, see [View a supplier case from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/view-supp-case-ws.md).
 
@@ -36,9 +36,16 @@ Multi-tab interface
 
 </td><td>
 
-When you select a link for a case, each case opens in a separate tab in the top-left corner, which enables you to easily navigate between multiple open cases. Each case displays information in the following tabs:
+When you select a link for a case, each case opens in a separate tab, which enables you to navigate between multiple open cases. Each case displays information in the following tabs:
 
 -   **Playbook** tab: Displays either the playbook to onboard a supplier or the generic playbook depending on the case type. For more information, see [Use the supplier onboarding playbook to onboard suppliers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/use-playbooks-onboard-supp.md) and [Case playbook for specific supplier case types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/gen-playbook-cases.md).
+
+**Note:** The visibility of the **Playbook** tab on a supplier case depends on your role and on how you're related to the case:
+
+    -   Users with the admin or Supplier Administrator \[sn\_slm.admin\] role see the tab on all supplier cases.
+    -   Users with the Supplier Manager \[sn\_slm.manager\] role see the tab on all the cases of the suppliers that they own.
+    -   Users with the Supplier Agent \[sn\_slm.agent\], Supplier Owner \[sn\_slm.owner\], or Supplier Fulfiller \[sn\_slm.fulfiller\] role see the tab only on the cases that are assigned to them.
+    -   Users who opened or requested a case see the tab on that case.
 -   **Details** tab: Contains the Supplier Case, Summary Details, and Resolution Information sections.
     -   Supplier Case: Displays information about the supplier case.
     -   Summary Details: Displays the parent case, related location, start and end dates for the case.
@@ -47,11 +54,11 @@ When you select a link for a case, each case opens in a separate tab in the top-
 -   **Supplier Tasks** tab: Lists the supplier tasks for the supplier case.
 -   **Related Cases** tab: Lists the child supplier cases related to the parent supplier case.
 
-If you've not installed Third-party Risk Management, the playbook creates supplier cases of types **Risk assessment** and **Tiering assessment**. The Supplier Risk Assessment and Supplier Tiering Assessment cases are child cases of the parent **Onboard a Supplier** case and are displayed on the **Related Cases** tab. The supplier owner or supplier manager assigns these assessment cases to the TPR assessor.
+If you've not installed Third-party Risk Management, the playbook creates supplier cases of types **Risk assessment** and **Tiering assessment**. The Supplier Risk Assessment and Supplier Tiering Assessment cases are child cases of the parent **Onboard a Supplier** case and are displayed on the **Related Cases** tab. The supplier owner or supplier manager assigns these assessment cases to the third-party risk \(TPR\) assessor.
 
 -   **Approvals** tab: Lists the approval records, their approval status, and the persons who need to approve this case.
 
-**Important:** Supplier Lifecycle Operations creates an approval record if the "Ask For Approval" action is a part of any SLO flow. This approval record can be approved by the user who belongs to the Supplier Administrators group \(sys\_user\_group table\). For more information, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AddAUserToAGroup.md).
+**Note:** Supplier Lifecycle Operations creates an approval record if the "Ask For Approval" action is a part of any SLO flow. This approval record can be approved by the user who belongs to the Supplier Administrators group \(sys\_user\_group table\). For more information, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AddAUserToAGroup.md).
 
 -   **Risk Assessments** tab: Displays the risk assessments for a supplier.
 
@@ -64,7 +71,7 @@ If you have installed Third-party Risk Management, the playbook creates the tier
 **Note:** The **Risk Assessments** and **Tiering Assessments** tabs are shown only for a supplier case of type **Supplier onboarding**.
 
 -   **Draft Emails** tab: Displays a list of emails you saved as draft.
--   **Documents** tab: Enables you to manage supplier documents by uploading, updating and downloading the required documents
+-   **Documents** tab: Enables you to manage supplier documents by uploading, updating and downloading the required documents.
 
 </td></tr><tr><td>
 
@@ -88,9 +95,9 @@ Contextual side panel
 
 </td><td>
 
-This panel appears below the UI actions. Select the supplier overview icon \(\[Omitted image "supp-overview-icon.png"\] Alt text: Supplier overview icon.\) to open the following panels:
+This panel appears below the UI actions. Select the supplier overview icon \[Omitted image "supp-overview-icon.png"\] Alt text: to open the following panels:
 
--   Supplier overview: Displays the following information about the supplier.
+-   Supplier overview: Displays the following information about the supplier:
     -   **Supplier**: Name of the supplier.
     -   **Short description**: Brief description about the supplier.
     -   **Risk rating**: The risk rating of the supplier.
@@ -108,14 +115,14 @@ For more information about risk ratings and risk scores, see [Set up risk rating
 
     -   **Onboarded**: Status of whether the supplier is onboarded into the ERP system. The options are Yes or No.
     -   **DUNS number**: Unique, 9-digit identifier for a supplier.
-    -   Website: Website of the supplier.
+    -   **Website**: Website of the supplier.
     -   **Industry**: Industry to which the supplier belongs.
     -   **Country of Registration**: The country in which the supplier is registered.
 -   Supplier contacts: Displays information about the supplier contacts. An Admin label next to the contact's name indicates that the contact is a primary contact. If a supplier has more than five supplier contacts, the **View all** option is displayed. Select **View all** to view a list of all the contacts for the supplier.
 
- Select the attachments icon \(\[Omitted image "attachments-icon.png"\] Alt text: Attachments icon.\) to open the Attachments panel, which enables you to attach documents to the case.
+ Select the attachments icon \[Omitted image "attachments-icon.png"\] Alt text: to open the Attachments panel, which enables you to attach documents to the case.
 
- Select the agent assist icon \(\[Omitted image "agent-assist-icon.png"\] Alt text: Agent Assist icon.\) to open the Agent Assist panel, which enables you to search for information across multiple sources such as catalog items, knowledge articles, supplier cases, problems, and open incidents.
+ Select the agent assist icon \[Omitted image "agent-assist-icon.png"\] Alt text: to open the Agent Assist panel. You can search for information across multiple sources, including catalog items, knowledge articles, supplier cases, problems, and open incidents.
 
 </td></tr></tbody>
 </table>-   **[View information on supplier cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supp-info-tab.md)**  
@@ -150,7 +157,7 @@ Using Relish integration, checking supplier's banking details, tax information, 
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 

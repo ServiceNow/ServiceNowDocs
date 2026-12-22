@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-plan-dashboard.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-09"
+last_updated: "2026-12-14"
 reading_time_minutes: 4
 keywords: [Autonomous Engineer, Build Agent, plan dashboard, work items, milestones, pre-flight verification, Overview tab, Work items tab]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Using the dashboard
@@ -55,17 +56,28 @@ The plan header displays the plan title, a status badge, and a last-updated time
 
 The **Work items** tab lists every work item in the current plan scope. Each row shows the work item name, its current state, and any relevant status indicators. The list updates incrementally as background agents progress through execution, so you don't have to refresh the dashboard.
 
+\[Omitted image "ae-work-items-dash-dec-26.png"\] Alt text: Dashboard showing work item execution progress and status counts. For details, refer to the surrounding description.
+
 Select a work item row to open the work item record. From there you can:
 
 -   Read the generated artifacts and Test Agent \(ATF\) test results. For more information, see [Test Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/test-agent-landing-page.md).
+-   Follow the activity of the agents that work on the work item, including Test Agent messages, in the **Work item log** tab.
 -   Edit the work item content and ask Autonomous Engineer to retry.
--   Roll back the changes for that work item if the output doesn't meet your requirements. For more information, see [Checkpoints and conversation change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-conversational-change-log.md).
+-   Roll back the changes for that work item if the output doesn't meet your requirements. For more information, see [Checkpoints and chat change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-conversational-change-log.md).
 -   When the work item completes, an update set is available and includes all the changes for the work item.
 -   Mark the work item complete when you're satisfied with the results.
 
-\[Omitted image "ae-work-items-dash.png"\] Alt text: Dashboard showing work item execution progress and status counts. For details, refer to the surrounding description.
+    \[Omitted image "ae-work-item-mark-complete.png"\] Alt text: Work item displaying the option to mark the item complete.
+
+-   Mark all work items in a group that are in review complete at one time by selecting the **Mark complete** button in the group header.
+-   Cancel the work item if you no longer need it. Cancelling a work item also cancels the dependent work items.
+
+    \[Omitted image "ae-work-item-cancel.png"\] Alt text: Work item displaying the option to cancel the item.
+
 
 Work items that require your attention, for example because they failed automated retries or surfaced a question during execution, are highlighted in the list and chat panel.
+
+Draft work items appear in the **Needs Attention** section. To start a draft work item, select the **Submit for Execution** button.
 
 ## Chat panel context
 

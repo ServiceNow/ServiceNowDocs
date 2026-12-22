@@ -8,7 +8,7 @@ product: Cloud Cost Management
 classification: cloud-cost-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Explore, Cloud Cost Management, IT Asset Management, Asset Management]
 ---
 
@@ -22,7 +22,7 @@ Each successful Billing Download job triggers Business hours, along with the Bud
 
 \[Omitted image "bh-policy-flow-diagram.png"\] Alt text: An example process flow for Business hours for the finance department
 
-The Business hours process runs as follows:
+Cloud Cost Management uses the resources that Discovery finds, so run Discovery before you run Business hours policies. The Business hours process runs as follows:
 
 1.  For each Business hours policy, the system queries the CMDB to identify resources that match the policy criteria.
 2.  For each matching resource, the system updates Business hours reports showing spend during and outside business hours for the last 30 days.
@@ -39,6 +39,12 @@ The Business hours process runs as follows:
 AWS only: AWS Auto Scaling group \(ASG\) operations maintain minimum capacity for ASG-member resources. To avoid conflicts, the Cloud Cost Management application excludes all ASG-member instances from Business hours operations. You can view excluded resources on the **Excluded Resources** tab for Business hours.
 
 Google Cloud only: Instances can be defined as Managed instance groups \(MIGs\), which run identical VMs across multiple zones with automated autoscaling, auto-healing, and automatic updating. VMs that are part of an MIG are excluded from Business Hours policies because MIGs automatically restart stopped instances.
+
+## Business hours schedules
+
+A Business hours schedule sets the days of the week and times of day when a resource should be running. Each Business hours policy applies one schedule to the resources it matches. Outside the scheduled hours, the system powers off the resources, and inside them, it powers them on.
+
+You can use an existing schedule or create one by navigating to **Cloud Cost Management Workspace** &gt; **Operations** &gt; **Administration** &gt; **Business hours schedules**. For more information, see [Create Business hours schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/create-bh-schedule.md).
 
 ## Cloud Cost Management recommendations for Business hours
 
@@ -72,6 +78,8 @@ The approval type you select in a policy determines what actions the system take
     -   Generate a recommendation to apply the specified business hours.
     -   Add the resource to the Business hours reports.
 
+**Important:** You must configure the Change Management application for the Auto-approval and Manual approval policies to work. If it isn't set up, the schedule fails at the time of execution, and the policy doesn't take effect.
+
 **Related topics**  
 
 
@@ -82,4 +90,10 @@ The approval type you select in a policy determines what actions the system take
 [Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/c_ITILChangeManagement.md)
 
 [Exclude a resource from all Cloud Cost Management reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/exclusion-list-add-to-cloudin.md)
+
+[Improve resource usage with Business hours](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/improve-res-use-business.md)
+
+[Configure Business hours operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/bh-settings-config-cloudin.md)
+
+[Create Business hours schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/create-bh-schedule.md)
 

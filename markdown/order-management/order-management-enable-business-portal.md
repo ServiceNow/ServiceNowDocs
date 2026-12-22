@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Business Portal, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable the Business Portal
@@ -41,7 +43,7 @@ See [Configuring the Business Portal](https://raw.githubusercontent.com/ServiceN
 
 ## What to do next
 
-Customize the Business Portal to match your organization's branding and user experience requirements. For more information, see [Set up Business and Consumer Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/customize-business-portals.md).
+Customize the Business Portal to match your organization's branding and user experience requirements. For more information, see .
 
 **Related topics**  
 

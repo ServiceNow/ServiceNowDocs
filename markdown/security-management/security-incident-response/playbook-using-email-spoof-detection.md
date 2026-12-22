@@ -1,6 +1,6 @@
 ---
 title: Use the Email Domain Spoofing Detection playbook
-description: Use this playbook to find a similarity match between the Phisher's sender email domain with a trusted domain name exists in the observable repository. The following steps give you a walkthrough of the actions, tasks, and subflows that are available in the Email Domain Spoofing Detection playbook.
+description: Use this playbook to find a similarity match between the Phisher's sender email domain with a trusted domain name that exists in the observable repository. The following steps give you a walkthrough of the actions, tasks, and subflows that are available in the Email Domain Spoofing Detection playbook.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/playbook-using-email-spoof-detection.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Playbook for Email Domain Spoofing Detection, Flow-based Playbooks,
 
 # Use the Email Domain Spoofing Detection playbook
 
-Use this playbook to find a similarity match between the Phisher's sender email domain with a trusted domain name exists in the observable repository. The following steps give you a walkthrough of the actions, tasks, and subflows that are available in the Email Domain Spoofing Detection playbook.
+Use this playbook to find a similarity match between the Phisher's sender email domain with a trusted domain name that exists in the observable repository. The following steps give you a walkthrough of the actions, tasks, and subflows that are available in the Email Domain Spoofing Detection playbook.
 
 ## Before you begin
 

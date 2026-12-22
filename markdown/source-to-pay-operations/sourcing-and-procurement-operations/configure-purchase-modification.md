@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
-breadcrumb: [Purchase modification configuration, ShoppingHub configuration, Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Purchase modification configuration, User interface configuration, ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure purchase modification record producers
@@ -18,7 +19,7 @@ Configure the conditions to make the purchase modification records available for
 
 ## Before you begin
 
-Role required: sn\_shop.shopping\_hub\_admin or sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## Procedure
 

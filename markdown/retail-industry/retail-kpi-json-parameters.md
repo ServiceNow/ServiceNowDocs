@@ -8,6 +8,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Add and configure the Retail KPI widget, Configure, Retail]
+category: translation-type:source
 ---
 
 # Retail KPI JSON parameters

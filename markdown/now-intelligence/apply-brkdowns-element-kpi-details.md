@@ -5,8 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/apply-brkdowns-element-kpi-details.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
+keywords: [breakdown filter, breakdown elements, indicator scores, KPI details, aggregate score, multiple elements, separate time series, breakdown elements]
 breadcrumb: [Examining indicators, KPI Details, Platform Analytics experience, Platform Analytics]
 ---
 

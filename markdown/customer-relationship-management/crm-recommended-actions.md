@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-04-16"
 reading_time_minutes: 5
 breadcrumb: [Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Recommended Actions

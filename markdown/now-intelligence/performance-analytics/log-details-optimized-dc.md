@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 7
+keywords: [entry formats, Tokyo release, classic comparison]
 breadcrumb: [Data collection, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

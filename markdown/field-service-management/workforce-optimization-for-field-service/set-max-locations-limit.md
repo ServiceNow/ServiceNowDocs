@@ -30,6 +30,14 @@ Role required: admin
 
     The default value is 10.
 
-3.  Click **Save**.
+3.  Select **Save**.
 
+
+## Result
+
+The maximum limit is set and an external user can't add locations beyond the maximum limit.
+
+## What to do next
+
+[Set the default location on a map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-default-location-while-using-map.md)
 

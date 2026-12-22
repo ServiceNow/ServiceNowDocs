@@ -25,7 +25,7 @@ The **Health safety incident patterns assistant** agentic workflow helps safety 
 -   Retrieve supporting evidence
 -   Recommend corrective actions within the dashboard or pattern-specific contexts.
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** This agentic workflow is turned on by default. For more information, see .
 
 This agentic workflow is automatically available to users with sn\_ohs\_im.manager, sn\_ohs\_im.admin, and sn\_ohs\_im.agent roles and can be used from the ServiceNow Otto panel.
 

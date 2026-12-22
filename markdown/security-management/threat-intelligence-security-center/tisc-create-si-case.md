@@ -18,7 +18,7 @@ Create security incidents and associate observables to the security incidents fr
 
 ## Before you begin
 
-Role required: sn\_si\_basic
+Role required: sn\_si.basic
 
 ## Procedure
 

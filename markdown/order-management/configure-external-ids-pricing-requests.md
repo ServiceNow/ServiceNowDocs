@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-04-29"
 reading_time_minutes: 2
 breadcrumb: [External ID support in Sales CRM Pricing API, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure context variables for external IDs

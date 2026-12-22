@@ -39,7 +39,7 @@ Role required: sn\_ohs\_im.document\_writer
 
 5.  On the form, fill in the fields.
 
-    For information on the document field descriptions, see [Create a document record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-new-doc.md).
+    For information on the document field descriptions, see [Create document records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-new-doc.md).
 
 6.  In the Access Settings section, select the document access settings.
 

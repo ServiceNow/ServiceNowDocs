@@ -7,7 +7,7 @@ release: australia
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
 keywords: [create work order, AI agent, image]
 breadcrumb: [Manage work orders, Prepare work orders, Use, Field Service Management]
@@ -19,6 +19,8 @@ Use ServiceNow Otto for Field Service Management \(FSM\) to create a work order 
 
 ## Before you begin
 
+Make sure that an admin has turned on the Create work order AI agent and the Create a work order agentic workflow. The workflow must be switched on for the ServiceNow Otto® panel. For more information, see [Configure the Create work order AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-the-create-work-order-agentic-workflow.md).
+
 Role required: wm\_qualifier or wm\_dispatcher or wm\_agent
 
 ## About this task
@@ -29,7 +31,7 @@ Role required: wm\_qualifier or wm\_dispatcher or wm\_agent
 
 1.  Select the ServiceNow Otto panel icon \[Omitted image "now-assist-panel-icon.png"\] Alt text:.
 
-2.  Select **Create work order**, or ask AI to create a work order.
+2.  Select **Create a work order**, or ask AI to create a work order.
 
 3.  Provide a description of the issue for the work order.
 

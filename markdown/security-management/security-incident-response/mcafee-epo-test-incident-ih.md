@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
+keywords: [McAfee ePO, integration verification, response actions]
 breadcrumb: [McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -64,7 +65,7 @@ After a request to isolate a host machine is submitted, as a user with an approv
 
         After you process the request, the workflow may take a few moments to run. On the record at the top, a message is displayed as shown in the following figure if the transaction takes more than a few seconds.
 
-        After a few moments, in the approval record that is displayed, the State column changes from `Requested` to `Approved`. No additional approvals are required to isolate the host machine for this request. If the request is rejected, the host is not isolated and the request remains pending. As a user with the sn\_si.analyst role, if the request is rejected, you're required to submit a new request if you still wish to isolate the endpoint.
+        After a few moments, in the approval record that is displayed, the State column changes from `Requested` to `Approved`. No additional approvals are required to isolate the host machine for this request. If the request is rejected, the host is not isolated and the request remains pending. As a user with the sn\_si.analyst role, if the request is rejected, you're required to submit a new request if you still want to isolate the endpoint.
 
         The request to isolate the host machine in the preceding figure is approved.
 
@@ -80,7 +81,7 @@ After a request to isolate a host machine is submitted, as a user with an approv
 
 8.  To remove the host from quarantine and return it to the network, follow these steps.
 
-    1.  If the McAfee ePO Isolate Host Entries table is not displayed, navigate to **McAfee epO Integration** &gt; **Mcafee epO integration Isolate Host Entries**.
+    1.  If the McAfee ePO Isolate Host Entries table is not displayed, navigate to **McAfee ePO Integration** &gt; **McAfee ePO Integration Isolate Host Entries**.
 
         The Isolate Host Entries list is displayed. At the top of the list in the Status column, search for the asset you isolated.
 

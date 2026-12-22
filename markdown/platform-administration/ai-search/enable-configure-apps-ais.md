@@ -7,8 +7,8 @@ release: australia
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-12-10"
+reading_time_minutes: 3
 breadcrumb: [Configure, AI Search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
@@ -37,6 +37,8 @@ For details on configuring and using AI Search as the Now Mobile search engine, 
 [Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/c_ServicePortal.md) is a portal framework that enables administrators to build a mobile-friendly self-service experience for users. It interacts with parts of the ServiceNow AI Platform, so users can access specific platform features using Service Portal.
 
 For details on enabling and using AI Search as the Service Portal search engine, see [Enable and configure AI Search in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/enable-ais-sp.md).
+
+If a portal uses the dynamic window enhanced chat experience, portal search uses the search application configuration specified for the chat assistant by default. To use separate search application configurations for portal search and the chat assistant, see [Separating portal search and chat assistant search application configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/portal-search-separate-config-ais.md).
 
 ## Virtual Agent
 

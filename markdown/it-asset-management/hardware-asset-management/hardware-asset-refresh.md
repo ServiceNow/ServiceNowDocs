@@ -218,15 +218,15 @@ After sourcing the new assets, the asset refresh is completed through the follow
 
 1.  Select the hardware asset refresh request.
 
-<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d339249e818">
+<table id="choicetable_upl_qst_ywb"><thead><tr><th align="left" id="d344060e818">
 
 Interface
 
-</th><th align="left" id="d339249e821">
+</th><th align="left" id="d344060e821">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d339249e827">
+</th></tr></thead><tbody><tr><td id="d344060e827">
 
 **Core UI**
 
@@ -236,7 +236,7 @@ Action
 2.  Select the request number of the hardware asset refresh request that you want to fulfill.
 
 
-</td></tr><tr><td id="d339249e860">
+</td></tr><tr><td id="d344060e860">
 
 **Hardware Asset Workspace**
 

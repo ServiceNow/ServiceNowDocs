@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Configure a playbook for Service Portal, Playbooks in Service Portal, Design Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Configure a playbook for Service Portal, Playbooks in Service Portal, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Portal Playbook Widget
@@ -70,7 +70,7 @@ Application
 
 </td><td>
 
-Choose an application scope that you want your widget to run in. Selecting **Global** lets your playbook run in any application scope. For more information, see Application scope.
+Choose an application scope that you want your widget to run in. Selecting **Global** lets your playbook run in any application scope. For more information, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/c_ApplicationScope.md).
 
 </td></tr><tr><td>
 

@@ -9,6 +9,7 @@ last_updated: "2026-04-17"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Measuring AI systems

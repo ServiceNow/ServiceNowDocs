@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-mana
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 6
+reading_time_minutes: 5
 breadcrumb: [Reference, Workplace Space Mapping, Workplace Service Delivery, Employee Service Management]
 ---
 
@@ -28,7 +28,7 @@ sn\_wsd\_space\_map.mapping\_technology
 
 </td><td>
 
-Map provider used for workplace reservations and wayfinding.You can select Mappedin or Indoor Mapping as the map provider for your instance.
+Map provider used for workplace reservations and wayfinding.
 
 </td></tr><tr><td>
 
@@ -93,14 +93,6 @@ sn\_wsd\_space\_map.pattern\_booked
 </td><td>
 
 Name of the image that you want to use for reserved space patterns.
-
-</td></tr><tr><td>
-
-sn\_wsd\_space\_map.margin\_between\_labels
-
-</td><td>
-
-Adjusts the margin between labels measured in pixels. The range of values is between `1` and `50`. This property is specific to Mappedin.
 
 </td></tr><tr><td>
 

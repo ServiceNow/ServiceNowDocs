@@ -1,20 +1,20 @@
 ---
 title: Source-to-Pay integration with Oracle EBS
-description: The Source-to-Pay integration with Oracle EBS enables you to handle sales orders, procurement, finance, and so on, in Oracle EBS from your ServiceNow instance.
+description: The Source-to-Pay integration with Oracle EBS lets you handle sales orders, procurement, finance, and so on, in Oracle EBS from your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/source-to-pay-integration-framework/source-to-pay-oracle-ebs-integration.html
 release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
 # Source-to-Pay integration with Oracle EBS
 
-The Source-to-Pay integration with Oracle EBS enables you to handle sales orders, procurement, finance, and so on, in Oracle EBS from your ServiceNow instance.
+The Source-to-Pay integration with Oracle EBS lets you handle sales orders, procurement, finance, and so on, in Oracle EBS from your ServiceNow instance.
 
 ## Key features
 
@@ -42,5 +42,5 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 ## How it works
 
-The subflows enable a plug-and-play experience for the integration scenarios. Integration Hub Actions provide the building blocks for Source-to-Pay subflows and connects to the Oracle EBS system through REST APIs.
+The subflows provide a plug-and-play experience for the integration scenarios. Integration Hub Actions provide the building blocks for Source-to-Pay subflows and connects to the Oracle EBS system through REST APIs.
 

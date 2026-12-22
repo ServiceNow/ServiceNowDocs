@@ -73,7 +73,7 @@ The following table provides the list of plugins for Supplier Case Management, a
 View the consolidated list of plugins required to use AI capabilities for supplier case management in Supplier Lifecycle Operations.
 -   **[Prerequisites for upgrading Supplier Case Management to Washington DC or later releases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/smw-upgrade.md)**  
 Starting with the Washington DC release, Supplier Manager Workspace is being prepared for future deprecation. It will be hidden from the navigation and no longer be activated on new instances but will continue to be supported. Source-to-Pay Workspace provides the latest experience for this functionality.
--   **[Configure properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md)**  
+-   **[Properties for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-prop-supp-mgmt.md)**  
 Use these properties to configure settings for the Supplier Case Management application from the Properties page.
 -   **[Post-upgrade tasks for Supplier Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/post-upgrade-tasks-slo.md)**  
 After you upgrade to Washington DC, you must review all the post-upgrade tasks and complete them as needed.
@@ -97,7 +97,7 @@ After you upgrade to Washington DC, you must review all the post-upgrade tasks a
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 

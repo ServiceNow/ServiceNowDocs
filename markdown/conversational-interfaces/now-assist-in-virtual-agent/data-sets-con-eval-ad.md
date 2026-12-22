@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-05"
 reading_time_minutes: 19
 breadcrumb: [Testing assistant conversations, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Data sets for conversation evaluations

@@ -24,6 +24,8 @@ The following skills must be activated:
 -   Generate process configuration skill: For more information, see [Generate process configuration using AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/process-mining/activate-pro-config-skill.md).
 -   Generate state responsibility mapping skill: For more information, see [Generate state responsibility mapping using AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/process-mining/activate-gen-state-resp.md).
 
+**Note:** These skills are turned on by default if the subscription is available.
+
 Role required: sn\_process\_mining\_power\_user or sn\_process\_mining\_admin
 
 ## About this task

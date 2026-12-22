@@ -20,7 +20,7 @@ By using remote catalogs, providers can maintain the development of shared catal
 
 The process for providers to create a remote catalog is as follows:
 
-1.  Create a remote record producer in a remote catalog. See [Create remote record producers for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-create-remote-rec-prod.md).
+1.  Create a remote record producer in a remote catalog. See [Create a remote record producers in a remote catalog in Service Exchange for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-create-remote-rec-prod.md).
 2.  Create variables for remote record producers. See [Create variables for remote record producers for Providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-assign-variables-ser-defn.md).
 3.  Associate flows to the record producers.
 

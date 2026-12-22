@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Procurement Case Management, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create a task from a procurement case
@@ -38,7 +39,7 @@ Role required: sn\_spend\_psd.psd\_admin, sn\_spend\_psd.agent
 
 6.  Select **New** on the associated Procurement Tasks list.
 
-    The Create a new task pop-up is displayed.
+    The Create new task pop-up is displayed.
 
 7.  In the **What task would you like to create?** field, select a task type.
 

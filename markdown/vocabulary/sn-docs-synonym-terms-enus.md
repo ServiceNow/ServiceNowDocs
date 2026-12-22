@@ -6,7 +6,7 @@ Each row maps a **canonical term** to its known **synonyms** — including abbre
 
 - Source: `enus-vocabulary-deployed.csv`
 - Term groups: 234
-- Last generated: 2026-11-19
+- Last generated: 2026-12-22
 
 | Canonical Term | Synonyms |
 |---|---|

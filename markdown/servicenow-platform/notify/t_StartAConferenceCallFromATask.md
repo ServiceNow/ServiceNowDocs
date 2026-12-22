@@ -22,17 +22,17 @@ Role required: notify\_view, or itil
 
 Notify must be set up before you can use Notify on task. Ensure there are Notify phone numbers \(E.164 or short code\) in number groups with phone call workflow.
 
-Use **glide.enable.notify\_on\_task** property to enable Notify integration for Task table and its extensions. Entering phone number in **glide.notify.task.phone\_number** property is equivalent to setting **glide.enable.notify\_on\_task** to true.
+Use the **glide.enable.notify\_on\_task** property to enable Notify integration for Task table and its extensions. Entering a phone number in **glide.notify.task.phone\_number** property is equivalent to setting **glide.enable.notify\_on\_task** to true.
 
 ## Procedure
 
 1.  Navigate to any task record, such as an incident or change request.
 
-2.  Click the **Start conference call** related link.
+2.  Select the **Start conference call** related link.
 
 3.  Select one or more **Recipients** to participate in the conference call.
 
-4.  Click **Start**.
+4.  Select **Start**.
 
     Any conference call records created from a task are associated with that task. You can view associated conference calls from the task record in the **Conference calls** related list. You may need to configure the form to add the related list.
 

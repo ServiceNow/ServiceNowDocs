@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/add-integration.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Set up a use case, Information Extraction skill, Configure, Content Understanding, Enable AI experiences]
 ---
@@ -40,7 +40,7 @@ Role required: DocIntel Admin \[sn\_docintel.admin\] or DocIntel Manager \[sn\_d
 
 5.  Select the **Create Flow** option to create a flow for this integration in Workflow Studio.
 
-    **Tip:** This option should be selected, unless you're planning to write your own custom script to set up the integration.Be sure the integration is activated on Workflow Studio. For more information, see [Building flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/flows.md).
+    **Tip:** This option should be selected, unless you're planning to write your own custom script to set up the integration.Be sure the integration is activated on Workflow Studio. For more information, see .
 
 6.  Select **Save**.
 

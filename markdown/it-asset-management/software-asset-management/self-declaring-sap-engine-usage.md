@@ -1,6 +1,6 @@
 ---
 title: Self-declaring SAP engine license usage
-description: You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Use this information to gain more comprehensive visibility into your SAP license compliance position so that you can optimize your licensing costs.
+description: You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Self-declared usage is included in your SAP license compliance position.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/self-declaring-sap-engine-usage.html
 release: australia
@@ -8,13 +8,14 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 2
+keywords: [SAP engine license usage, self-declare SAP engines, SAP license compliance, SAP engine measurement, SAP self-declaration products]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Self-declaring SAP engine license usage
 
-You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Use this information to gain more comprehensive visibility into your SAP license compliance position so that you can optimize your licensing costs.
+You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Self-declared usage is included in your SAP license compliance position.
 
 -   **[Self-declare SAP engine license usage in the Software Asset Management classic application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/self-declare-sap-products.md)**  
 Use the Software Asset Management classic application to self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process.
@@ -28,7 +29,7 @@ Use the Software Asset Workspace to self-declare the license usage for any SAP e
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -51,8 +52,6 @@ Use the Software Asset Workspace to self-declare the license usage for any SAP e
 [SAP USMM-based optimization]()
 
 [User transaction activity for named user types]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/setup-personal-auth-zcc.html
 release: australia
 topic_type: task
-last_updated: "2026-11-11"
-reading_time_minutes: 1
+last_updated: "2026-12-10"
+reading_time_minutes: 2
 keywords: [personal authentication setup, per-user access, OAuth integration type Personal]
 breadcrumb: [Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
@@ -33,6 +33,8 @@ Set the OAuth integration type of a connection to Personal so that each user aut
 1.  Start creating a connection for a connector that supports personal authentication.
 
 2.  For the authentication method, select **OAuth**.
+
+    For a ServiceNow Remote Instance connection, skip this step. That connection form has no authentication method selection, so go straight to the OAuth credential type.
 
 3.  Select **Access Token** as the OAuth credential type.
 

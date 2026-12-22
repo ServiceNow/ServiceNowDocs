@@ -1,6 +1,6 @@
 ---
 title: Set agent limits and safeguards
-description: Set limits on how long the agent runs and when it checks in with you, so it doesn't use more time or resources than a task needs and you stay in control of long runs.
+description: Limit how long the agent runs and when it checks in with you, so that you stay in control of long runs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/set-agent-limits-safeguards.html
 release: australia
@@ -13,7 +13,7 @@ breadcrumb: [Use, ServiceNow Arc, Enable AI experiences]
 
 # Set agent limits and safeguards
 
-Set limits on how long the agent runs and when it checks in with you, so it doesn't use more time or resources than a task needs and you stay in control of long runs.
+Limit how long the agent runs and when it checks in with you, so that you stay in control of long runs.
 
 ## Before you begin
 
@@ -21,9 +21,8 @@ Role required: sn\_app\_arc.user
 
 ## About this task
 
-These limits work alongside the agent's own retry limit. When the agent makes several attempts at the same task without success, it stops and reports the problem instead of retrying indefinitely.
-
-When a policy blocks an action, the agent reports the block and the reason and makes no further attempts. It doesn't try to work around the block.
+-   These limits work alongside the agent's own retry limit. When the agent makes several attempts at the same task without success, it stops and reports the problem instead of retrying indefinitely.
+-   When a policy blocks an action, the agent reports the block and the reason and makes no further attempts. It doesn't try to work around the block.
 
 ## Procedure
 
@@ -37,25 +36,25 @@ When a policy blocks an action, the agent reports the block and the reason and m
 
     To turn off the pause, move the slider to 0. Set this value lower than **Max turns** so that the pause occurs before the hard stop.
 
-5.  Select **Let the agent decide** to have the agent evaluate its own progress at the **Check-in at turn** instead of pausing.
+5.  To have the agent evaluate its own progress at the check in turn instead of pausing, select **Let the agent decide**.
 
-    The agent still pauses when it cannot determine how to proceed.
+    The agent still pauses when it can't determine how to proceed.
 
-6.  Select **Read Aloud** to listen to long responses through your browser's built-in text-to-speech feature.
+6.  To listen to long responses read aloud, select **Read Aloud**.
 
     A speaker button appears on agent responses.
 
-7.  Select **Soft Deletes** to keep deleted files and folders recoverable.
+7.  To keep deleted files and folders recoverable, select **Soft Deletes**.
 
     The agent moves deleted items to a `dump/` directory with restore instructions instead of removing them permanently.
 
-8.  In **Retention \(days\)**, specify how many days to keep deleted items.
+8.  In the **Retention \(days\)** field, enter the number of days to keep deleted items.
 
-    On startup, items older than the retention period are permanently removed.
+    When Arc starts, it permanently removes items older than the retention period.
 
-9.  Select **Browse Deleted Files** to view or restore deleted items.
+9.  To view or restore deleted items, select **Browse Deleted Files**.
 
-10. Select **Reset to defaults** to return all settings to their original values.
+10. To return all settings to their default values, select **Reset to defaults**.
 
 
 ## Result

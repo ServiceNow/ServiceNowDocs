@@ -7,8 +7,8 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 4
+last_updated: "2026-09-10"
+reading_time_minutes: 5
 keywords: [Patterns, Google, Cloud, Discovery]
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -82,6 +82,10 @@ You can discover global and regional resources.
 -   **\(Optional\) Populate Service Account and Logical Datacenter fields in cloud CIs**
 
     Starting with Discovery and Service Mapping Patterns version 1.30.2, you can improve query performance by populating Service Account and Logical Datacenter fields directly in cloud CIs. For more information, see [Improved query performance with direct field population in CI tables]().
+
+-   **\(Optional\) Discover datacenters only for new members**
+
+    Starting with Zurich Patch 2, you can discover datacenters only for new members added since the last discovery. For more information, see [Discover datacenters only for new cloud accounts]().
 
 
 ## Verify the REST API permissions

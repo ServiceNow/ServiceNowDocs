@@ -10,6 +10,7 @@ reading_time_minutes: 2
 keywords: [Financial Services Operations, AI agents, AI Agent Studio, Knowledge Graph, agentic AI, ACH dispute, banking CSR, insurance CSR, agent configuration, triggers, access controls]
 audience: administrator
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+category: AI agents
 ---
 
 # Configure Financial Services Operations AI agents
@@ -79,5 +80,5 @@ The following shows each FSO application's knowledge graph tag records that list
 
 [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/knowledge-graph-landing.md)
 
-[Tagging in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)
+[Tags in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)
 

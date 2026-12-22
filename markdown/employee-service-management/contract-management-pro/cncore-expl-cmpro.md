@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 8
 keywords: [Contract Template, Agreement Template, Contract Draft Template, Predefined Contract, Standard Contract Format, Legal Contract Template, Reusable Contract Template, Master Contract Template, Document templates, word content controls, ms word document templates, clause management, Word document templates, contract metadata extraction]
 breadcrumb: [Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Exploring Contract Management Pro
@@ -34,7 +36,7 @@ Contract requests can be submitted in two ways:
     Contract requests tied to a business unit entity using the Initiate Plug and Play modal. Entry points include purchase requisitions and sourcing events.
 
 
-You can submit a own paper or third-party based contract requests. Regardless of the entry point, contract requests follow the same own paper or third-party paper workflows described in the following sections.
+You can submit an own paper or third-party based contract requests. Regardless of the entry point, contract requests follow the same own paper or third-party paper workflows described in the following sections.
 
 ## Contract Management Pro users
 
@@ -60,7 +62,7 @@ Contracts Core configurator
 
 </td><td>
 
-Manages the configurations related to Contract Management Pro. They configure contract templates, external systems, and configuration rules.
+Manages the configurations related to Contract Management Pro. Configure contract templates, external systems, and configuration rules.
 
 </td></tr><tr><td>
 
@@ -117,7 +119,7 @@ AI configurator
 
 </td><td>
 
-Configures the use case mappings for theServiceNow Otto for Contract Management Pro application.
+Configures the use case mappings for the ServiceNow Otto for Contract Management Pro application.
 
 </td></tr><tr><td>
 
@@ -197,7 +199,7 @@ A workflow for non-self-served contract request might progress as follows:
 |[Clause Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-expl-clause-mgmt.md)|Effectively manage a library of clause variations. Use clause variations to dynamically place content in a contract depending on the specified conditions.|Contract configurator|
 |[Microsoft Word add-in for ServiceNow Contracts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-expl-snc-addin.md)|Use Microsoft Word documents to add content controls that act as placeholders for the content. Word templates are easier to review, mark up, and modify.|Contract configurator|
 |[Contract, amendment and renewal requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-expl-ss-nss-contracts.md)|Initiate own paper or third-party paper contract requests.|Contract user|
-|Standalone contract request submission|Submit contract requests directly without requiring a parent record such as a purchase requisition or sourcing event.|Contract user, Contract fulfiller|
+|[Standalone contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-sa-submit.md)|Submit contract requests directly without requiring a parent record such as a purchase requisition or sourcing event.|Contract user, Contract fulfiller|
 |[Contract amendments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cmpro-amend-landing.md)|Initiate and manage amendment requests.|Contract user, Contract fulfiller|
 |[Contract renewals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cmpro-renewal-landing.md)|Initiate and manage renewal requests.|Contract user, Contract fulfiller|
 |[Obligation Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-obligation-management.md)|Track and manage contract obligations to help ensure compliance and minimize risks.|Obligation fulfiller or Obligation user|

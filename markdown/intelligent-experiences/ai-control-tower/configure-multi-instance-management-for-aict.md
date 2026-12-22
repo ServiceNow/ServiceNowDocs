@@ -1,6 +1,6 @@
 ---
-title: Configure Multi-Instance management for Control Tower
-description: Configuring Multi-Instance management for Control Tower.
+title: Configure multi-instance management
+description: Configuring Multi-Instance management for Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/configure-multi-instance-management-for-aict.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [multi-instance management, AI governance workspace, instance configuration, manager instance]
-breadcrumb: [Configure, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Configure, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Configure Multi-Instance management for Control Tower
+# Configure multi-instance management
 
-Configuring Multi-Instance management for Control Tower.
+Configuring Multi-Instance management for Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -37,7 +37,7 @@ Role required: AI Steward \[sn\_ai\_governance.ai\_steward\]
 
 2.  Select **New**.
 
-3.  Select the **Application**: AI Control Tower Core.
+3.  Select the **Application**: Super Intelligence Control Tower Core.
 
 4.  Select the **Manager Instance**.
 

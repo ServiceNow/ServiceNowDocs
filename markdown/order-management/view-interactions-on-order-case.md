@@ -9,6 +9,8 @@ last_updated: "2026-06-04"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Order case self-service, Business Portal, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View customer context for an order exception chat
@@ -17,7 +19,7 @@ View the customer's account and contact details on the interaction record and th
 
 ## Before you begin
 
-Chat Summarization must be configured by your admin to enable the AI summarization and recommendation features in Active Chat. For more information, see [Configure chat summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/configure-chat-summarization-in-now-assist_0.md).
+Chat Summarization must be configured by your admin to enable the AI summarization and recommendation features in Active Chat. For more information, see .
 
 Role required: sn\_order\_case.order\_agent, awa\_agent, and now\_assist\_panel\_user
 
@@ -47,5 +49,5 @@ When a customer's chat for an order exception is escalated to a live agent, the 
 **Related topics**  
 
 
-[Order Operations Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/csm-case-mgmt-order-ops.md)
+[bundle-csm.csm-case-mgmt-order-ops]
 

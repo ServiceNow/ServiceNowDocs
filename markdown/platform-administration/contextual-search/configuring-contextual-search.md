@@ -8,13 +8,23 @@ product: Contextual Search
 classification: contextual-search
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Contextual search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
 # Configuring contextual search
 
 You can configure different components of contextual search.
+
+To configure contextual search, define a search context, configure the table that uses it, and set the properties that limit the search. You can also create filter configurations to limit the results that users see.
+
+The following topics describe the configuration tasks and reference information:
+
+-   [Define a search context](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/t_DefineSearchContext.md): Define where agents can search for a particular resource.
+-   [Configure table for a contextual search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/t_DefineContextualSearchForForm.md): Set the options for the contextual search that a table performs.
+-   [Filter configuration for contextual search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/filter-configuration-for-cxs.md): Limit the search results by using filter conditions.
+-   [Configure search resource context properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/t_ApplyConfigurationToSearch.md): Limit the search to a specific catalog or knowledge base.
+-   [Contextual search properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/contextual-search-properties.md): Review the system properties that control contextual search behavior.
 
 -   **[Contextual search properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/contextual-search/contextual-search-properties.md)**  
 Contextual search properties are used to control the fields that you can search from and the number of results displayed per page.

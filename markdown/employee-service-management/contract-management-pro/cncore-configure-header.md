@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Contract request header, BU configuration]
 breadcrumb: [Configure CM Pro for your workspace, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure the contract request form header

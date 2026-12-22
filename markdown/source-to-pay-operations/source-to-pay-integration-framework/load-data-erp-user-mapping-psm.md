@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration settings on Source-to-Pay side, Source-to-Pay integration framework, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -26,11 +26,11 @@ Role required: sn\_shop.procurement\_administrator
 
 2.  Select **Create table** and enter a label for the new table in the **Label** field.
 
-3.  In the **Source of the import** field, select File, and then click **Choose File** to select the source Excel spreadsheet.
+3.  In the **Source of the import** field, select File, and then select **Choose File** to select the source Excel spreadsheet.
 
 4.  If appropriate, specify the Work sheet and Header row number.
 
-5.  Click **Submit**.
+5.  Select **Submit**.
 
     The imported data is now available in the new Import Set table.
 

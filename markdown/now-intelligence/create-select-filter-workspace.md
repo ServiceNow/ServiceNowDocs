@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-11-02"
 reading_time_minutes: 10
+keywords: [single select filter, multiple select filter, cascading filter, filter]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
 ---
 

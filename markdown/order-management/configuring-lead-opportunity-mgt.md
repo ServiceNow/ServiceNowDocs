@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-05"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the sales automation applications

@@ -1,18 +1,19 @@
 ---
 title: Add costs for integrated vendors
-description: Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
+description: Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Super Intelligence Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mc-add-and-configure-costs-for-integrated-vendors.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add costs for integrated vendors
 
-Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
+Add the cost of a vendor or sub-vendor integrated with ServiceNow so that Super Intelligence Control Tower includes it in the total Enterprise AI cost. Set a sub-vendor rate when a specific service is billed differently from the vendor.
 
 ## Before you begin
 
@@ -21,6 +22,8 @@ Role required: AI steward \(sn\_ai\_governance.ai\_steward\).
 ## About this task
 
 The system automatically captures token usage from integrated LLM providers, such as Amazon Bedrock, Google Cloud AI, ServiceNow, and Microsoft. However, you must configure the cost rates for each vendor based on your specific commercial agreements.
+
+**Note:** If observability isn't available on your instance, for example in regulated markets, only ServiceNow is listed in the Add integrated vendor costs step. To track costs for vendors such as Microsoft, Google, and Amazon, add them manually. For more information, see [Add costs for other vendors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mc-add-and-configure-costs-for-non-integrated-vendors.md).
 
 ## Procedure
 

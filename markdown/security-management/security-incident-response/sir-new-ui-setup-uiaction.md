@@ -25,7 +25,7 @@ The Security Incident Response UI \[sn\_app\_secops\_ui\] is no longer deployed,
 To add a Related List Group, follow these steps:
 
 1.  Navigate to **Security Incidents** &gt; **Analyst Workspace Setup \(New UI\)** &gt; **Related List Configurations**.
-2.  Click **New** to add a new Related List Group. Enter the Group Name and the Order in which it should be appear on the Incidents \(New UI\) page.
+2.  Click **New** to add a new Related List Group. Enter the Group Name and the Order in which it should appear on the Incidents \(New UI\) page.
 3.  Click **Submit**. The newly added group appears in the Related List Groups page.
 
 **Add a Related List**

@@ -1,6 +1,6 @@
 ---
 title: Upcoming section
-description: This section displays the upcoming tasks such as the security incidents and response tasks that are due as on the same day and next day.
+description: This section displays the upcoming tasks such as the security incidents and response tasks that are due on the same day and next day.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/upcoming-section.html
 release: australia
@@ -14,11 +14,11 @@ breadcrumb: [Explore, Security Incident Response Workspace, Security Incident Re
 
 # Upcoming section
 
-This section displays the upcoming tasks such as the security incidents and response tasks that are due as on the same day and next day.
+This section displays the upcoming tasks such as the security incidents and response tasks that are due on the same day and next day.
 
 The security incidents and response tasks list that is displayed is based on the due date field and SLA definition defined for those records.
 
-If this section contains more than one security incident or response task then the incident or records opens all those records in a new tab.
+If this section contains more than one security incident or response task then the incident or records open all those records in a new tab.
 
 \[Omitted image "upcoming-events.png"\] Alt text: Upcoming section
 

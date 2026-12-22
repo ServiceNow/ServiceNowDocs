@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [parallel signing order, parallel signature, signing order, sequential order, Wet/Offline signature, Signatories tab, Contract Workspace, DocuSign, AdobeSign]
-breadcrumb: [Contract Management Pro release notes, Contract Management Pro release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Contract Management Pro release notes, Contract Management Pro release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # September 2026

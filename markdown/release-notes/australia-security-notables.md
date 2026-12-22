@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/austral
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 108
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 107
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia security and notable fixes
@@ -18,7 +18,7 @@ The Australia release contains important problem fixes.
     -   03-04-2026\_1355
     -   glide-australia-02-11-2026\_\_patch0-02-24-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -6893,5 +6893,5 @@ Refer to the listed KB article for details.
 
 To view a list of all other PRBs fixed in Australia, refer to [All other Australia fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-all-other-fixes.md).
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

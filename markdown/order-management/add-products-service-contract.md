@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Customer Contracts and Entitlements, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a sold product or install base item to a customer contract
@@ -32,15 +34,15 @@ A sold product or an install base item can be added to a Customer Contracts and 
 
 1.  Navigate to the ServiceNow AI Platform interface or the CSM Configurable Workspace.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d100601e88">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d103170e92">
 
 Interface
 
-</th><th align="left" id="d100601e91">
+</th><th align="left" id="d103170e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d100601e97">
+</th></tr></thead><tbody><tr><td id="d103170e101">
 
 **ServiceNow AI Platform interface**
 
@@ -48,7 +50,7 @@ Action
 
 Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements**.
 
-</td></tr><tr><td id="d100601e120">
+</td></tr><tr><td id="d103170e124">
 
 **CSM Configurable Workspace**
 
@@ -61,15 +63,15 @@ Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements*
 </td></tr></tbody>
 </table>2.  Add the sold product or install base item covered to customer contracts, contract lines, or entitlements.
 
-<table id="choicetable_zqd_tnc_pzb1"><thead><tr><th align="left" id="d100601e170">
+<table id="choicetable_zqd_tnc_pzb1"><thead><tr><th align="left" id="d103170e174">
 
 Add to
 
-</th><th align="left" id="d100601e173">
+</th><th align="left" id="d103170e177">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d100601e179">
+</th></tr></thead><tbody><tr><td id="d103170e183">
 
 **Customer Contracts**
 
@@ -83,7 +85,7 @@ Procedure
 3.  From the Products Covered or Install Base Items Covered related list, select **New**.
 
 
-</td></tr><tr><td id="d100601e220">
+</td></tr><tr><td id="d103170e224">
 
 **Customer Contract Lines**
 
@@ -98,7 +100,7 @@ Procedure
 4.  From the Sold Product Covered or Install Base Items Covered related list, select **New**.
  **Note:** When a sold product or an install base item covered is added to a contract line, it is not added to the related entitlements.
 
-</td></tr><tr><td id="d100601e267">
+</td></tr><tr><td id="d103170e271">
 
 **Entitlements**
 
@@ -129,7 +131,7 @@ Procedure
     -   The state of the entity shouldn't be Expired or Canceled.
 3.  On the Sold Product Covered form, fill in the fields.
 
-    For a description of the field values, see [Sold product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/sold-product-form.md).
+    For a description of the field values, see .
 
 4.  Select **Submit**.
 

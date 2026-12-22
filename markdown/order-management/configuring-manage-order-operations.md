@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 1
 breadcrumb: [Business Portal, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring the Manage Order Operations application
@@ -20,7 +22,7 @@ Before you can use the AI agents for managing order operations from the Business
 2.  [Configure scripted extension points for the manage order operations AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/create-atp-api-call.md)
 3.  [Email notifications for order cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/order-case-email-notifications.md)
 
-Enable AI voice agent support on your phone channels by installing the ServiceNow Otto Voice \[sn\_voice\_aia\] plugin. For more information, see [Deploy AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/deploy-ai-agents-for-voice.md).
+Enable AI voice agent support on your phone channels by installing the ServiceNow Otto Voice \[sn\_voice\_aia\] plugin. For more information, see .
 
-Configure Chat Summarization to enable the AI summarization and recommendation features in Active Chat. For more information, see [Configure chat summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/configure-chat-summarization-in-now-assist_0.md).
+Configure Chat Summarization to enable the AI summarization and recommendation features in Active Chat. For more information, see .
 

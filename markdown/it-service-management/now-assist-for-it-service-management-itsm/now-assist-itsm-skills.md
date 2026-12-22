@@ -239,6 +239,18 @@ The following table lists the property for the chat summarization skill.
 |--------|-----------|
 |Bulleted list|If selected, the chat summary is displayed as an unordered list.|
 
+**Historical chat summaries**
+
+To generate historical chat summaries, enable the **Activate topic clustering for Now Assist ITSM dashboard** scheduled job and configure the **sn\_itsm\_gen\_ai.historical\_chat\_summary\_max\_records** system property.
+
+By default, the scheduled job logs historical chat summarizations using the summarizeHistoricalChats call with **dryRun** set to `true`. Set this value to `false` to generate historical chat summaries.
+
+To configure how many historical chats you want to summarize:
+
+1.  Navigate to **All** &gt; **System Properties** &gt; **All Properties**.
+2.  Select the **sn\_itsm\_gen\_ai.historical\_chat\_summary\_max\_records** system property.
+3.  In the **Value** field, enter the number of interactions for which to generate chat summaries each time the scheduled job runs. The default value is 500.
+
 ## Chat reply recommendation skill
 
 For the chat reply recommendation skill, select the triggers that determine when a chat reply recommendation is generated.

@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform administration release notes
@@ -32,16 +32,16 @@ The ServiceNow® External Content Connectors applications make content and metad
 The ServiceNow® Instance Scan engine is used to interrogate your instance for configurations that indicate health issues and identify opportunities to address ideal configurations. Instance Scan was enhanced and updated in the Australia release.
 -   **[Legacy Application Manager release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/legacy-application-manager-rn.md)**  
 The ServiceNow® Legacy Application Manager application enables administrators to install and manage applications. This application is deprecated as of Australia patch 1.
--   **[Localization Workspace release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/localization-workspace-rn.md)**  
-The ServiceNow® Localization Workspace application is a targeted translation management experience for content owners and translation fulfillers that you can use to manage and deliver multilingual content at scale. Localization Workspace was enhanced and updated in the Australia release.
+-   **[Language Governance Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/localization-workspace-rn.md)**  
+The ServiceNow® Language Governance Center application is a targeted translation management experience for content owners and translation fulfillers that you can use to manage and deliver multilingual content at scale. Language Governance Center was enhanced and updated in the Australia release.
 -   **[MCP Server Console release notes]()**  
 The ServiceNow® MCP Server Console application enables secure and governed access to functionality on a ServiceNow instance for AI applications with Model Context Protocol \(MCP\) servers. MCP servers extend ServiceNow AI Platform® functionality into any external MCP client and employee experience over the Model Context Protocol. MCP Server Console is a new application in the Australia release.
 -   **[Notifications release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/notifications-rn.md)**  
 The ServiceNow® Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. Notifications was enhanced and updated in the Australia release.
 -   **[Notifications release notes]()**  
 The ServiceNow® Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. Notifications was enhanced and updated in the Australia release.
--   **[ServiceNow Otto for Setup release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-for-setup-rn.md)**  
-The ServiceNow® ServiceNow Otto for Setup application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. ServiceNow Otto for Setup is a new application in the Australia release.
+-   **[Setup Agent release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-for-setup-rn.md)**  
+The ServiceNow® Setup Agent application centralizes instance management through a modular, personalized Admin Home dashboard, reducing administrative ambiguity and improving task efficiency. Setup Agent is a new application in the Australia release.
 -   **[ServiceNow AI Platform core feature release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/core-platform-rn.md)**  
 The ServiceNow AI Platform® core features provide configurations for applications and other parts of the ServiceNow AI Platform. The ServiceNow AI Platform core features were enhanced and updated in the Australia release.
 -   **[Subscription Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/subscription-management-rn.md)**  
@@ -51,5 +51,5 @@ The ServiceNow® System Localization application enables users to interact with 
 -   **[Upgrade Console release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/upgrade-console-rn.md)**  
 The ServiceNow® Upgrade Console application guides you for a comprehensive and efficient upgrade experience. Upgrade Console was enhanced and updated in the Australia release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

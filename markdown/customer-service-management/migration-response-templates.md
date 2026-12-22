@@ -1,28 +1,24 @@
 ---
-title: Configure response templates
-description: Response templates let agents insert standard, prewritten replies into email and chat responses. They aren't available in CSM Agent Workspace, so there's nothing to migrate. Configure them in CSM Configurable Workspace to help agents respond faster and more consistently.
+title: Response templates
+description: Response templates let agents insert standard, prewritten replies into email and chat responses. Configure them in CSM Configurable Workspace to help agents respond faster and more consistently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/migration-response-templates.html
 release: australia
 topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 1
-breadcrumb: [Migrate to CSM Configurable Workspace, Migrating to CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
+breadcrumb: [Migrate Agent Workspace features to CSM/FSM Configurable Workspace, Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
-# Configure response templates
+# Response templates
 
-Response templates let agents insert standard, prewritten replies into email and chat responses. They aren't available in CSM Agent Workspace, so there's nothing to migrate. Configure them in CSM Configurable Workspace to help agents respond faster and more consistently.
-
-## Before you begin
-
-Role required: admin
+Response templates let agents insert standard, prewritten replies into email and chat responses. Configure them in CSM Configurable Workspace to help agents respond faster and more consistently.
 
 ## About this task
 
-Response templates give agents a library of approved, reusable replies, such as an acknowledgment message or a standard set of troubleshooting steps. Agents can add a template to an email or chat in one click, which reduces typing and keeps customer messages consistent.
+Response templates give agents a library of approved, reusable replies.
 
-**Note:** Response templates are different from form templates. Form templates prefill fields on a record and carry over from CSM Agent Workspace. Response templates insert text into the email or chat composer and are new in CSM Configurable Workspace.
+**Procedure**
 
 ## Procedure
 
@@ -30,7 +26,7 @@ Response templates give agents a library of approved, reusable replies, such as 
 
 2.  Select **New**.
 
-3.  Enter a **Name** and **Short Name** for the template, and in the **Table** field, select the table that the template applies to, such as Case.
+3.  Enter a **Name** and **Short Name** for the template, and in the **Table** field, select the table that the template applies to, such as **Case**.
 
 4.  In the **Template body** field, enter the template text.
 
@@ -43,5 +39,5 @@ Response templates give agents a library of approved, reusable replies, such as 
 
 ## Result
 
-Open a case in CSM Configurable Workspace and confirm that the response template is available in the email and chat composer.
+Open a case in CSM Configurable Workspace and confirm that the response template is available in the Response Templates tab of the contextual side panel.
 

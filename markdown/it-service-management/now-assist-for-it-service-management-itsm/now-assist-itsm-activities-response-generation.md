@@ -7,7 +7,7 @@ release: australia
 product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
@@ -19,9 +19,11 @@ Automatically generate a response in an incident record activity stream using th
 
 ## Before you begin
 
-These skills are inactive by default. Your administrator must enable the skills that you want to use.
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
-Role required: itil
+The Incident activity response generation skill is inactive by default. Your administrator must enable the skills that you want to use. For more information on customizing and activating the skill, see [Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident activity response generation skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-activity-response-skill.md).
+
+Role required: itil, sn\_service\_desk\_agent
 
 ## Procedure
 

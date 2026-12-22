@@ -24,6 +24,8 @@ Role required: sn\_telco\_adr\_mgmt.manager
 
 Disputes can be submitted directly by the customer or by an authorized representative such as a legal guardian, legal firm, or regulatory body.
 
+You can also create a customer dispute from an existing case. Open a customer service case or a service problem case and select **Create Customer Dispute**. The contact, account, consumer, and product values of the case are copied to the new dispute form. This action is visible only to users with the sn\_telco\_adr\_mgmt.manager role.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Workspaces** &gt; **CSM/FSM Configurable Workspace**.

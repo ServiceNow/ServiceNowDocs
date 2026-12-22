@@ -1,12 +1,13 @@
 ---
 title: Integrations Capabilities framework 2.0
-description: The new Integration Capabilities Framework 2.0 has been redesigned to enable implementation of integrations in a simple and consistent manner. This ensures a consistent experience for similar types of integrations \(for example: observable reputation lookup\).The Security Incident Response plugin includes all the capability flows listed in Integration Capabilities Framework 2.0, and standard high-level filters that you can enable or disable depending on your requirement.This section describes the configurations available in the new framework.This section describes how to use the new capability framework for an existing integration.Use the steps below to create a flow and call the subflow provided by the new capability framework.The Capability Executions option provides detailed information on each capability that has been executed.
+description: The new Integration Capabilities Framework 2.0 has been redesigned to enable implementation of integrations in a simple and consistent manner. This ensures a consistent experience for similar types of integrations \(for example: observable reputation lookup\).The Security Incident Response plugin includes all the capability flows listed in Integration Capabilities Framework 2.0, and standard high-level filters that you can enable or disable depending on your requirement.This section describes the configurations available in the capability framework.This section describes how to use the new capability framework for an existing integration.Use the steps to create a flow and call the subflow provided by the new capability framework.The Capability Executions option provides detailed information on each capability that has been executed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/cj-sir-capfmw-about.html
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 12
+reading_time_minutes: 11
+keywords: [Capability Framework with an installed integration, Capability implementation]
 breadcrumb: [Security Operations Integration Reference, Security Operations common functionality, Security Operations]
 ---
 
@@ -26,7 +27,7 @@ Benefits from the enhanced framework implementation include:
 -   Ability to configure conditional triggering of the capabilities or the integrations. This provides flexibility to automatically launch automations based on incident category.
 -   A default filter condition has been introduced on all capabilities to filter allow listed observables before inputs are provided to the integrations.
 
-**Note:** This new capability framework does not upgrade the current capability framework. Both frameworks can work in parallel. For instructions on how to leverage the new capability framework, see [Using the new Capability Framework with an installed integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md) and [Using the new Capability Framework with a Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md).
+**Note:** This new capability framework does not upgrade the current capability framework. Both frameworks can work in parallel. For instructions on how to leverage the new capability framework, see [Capability Framework for installed integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md) and [Using the Capability Framework with a Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md).
 
 **Parent Topic:**[Security Operations Integration Reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/secops-integ-ref.md)
 
@@ -96,13 +97,13 @@ The new Capability Integration Framework includes the following components:
     -   Enables or Disables Automated Lookups or Enrichments: Setting that activates or deactivates the scheduled job that performs automated threat lookup or enrichment of observables when observables are added to security incidents in the current capability framework.
     -   Enables or Disables the scheduled job, Lookup Security Incident Observables: This job automatically schedules a Threat Lookup or Enrich Observables job when observables are added to a security incident.
 
-## Configurations in the new Capability Framework
+## Configurations in the Capability Framework
 
-This section describes the configurations available in the new framework.
+This section describes the configurations available in the capability framework.
 
 ### Before you begin
 
-Role required: sn\_si.admin, flow\_designer, action\_designer
+Role required: sn\_si.admin
 
 ### Procedure
 
@@ -139,7 +140,7 @@ Role required: sn\_si.admin, flow\_designer, action\_designer
 
     The Name, Application, Description, and the Flow that the capability implements is displayed.
 
-6.  Select the **Active** check box to activate the capability.
+6.  Select the **Active** check box to activate the capability implementation.
 
     You can specify the following details:
 
@@ -157,7 +158,7 @@ Active
 
 </td><td>
 
-Select this check box to enable disable this integration.**Note:** If you configure this integration using the integration tile in the **Security Operations** &gt; **Integrations** &gt; **Integrations Configurations**page, this flag is automatically set to **Active**.
+Select this check box to enable disable this integration.**Note:** If you configure this integration using the integration tile in the **Security Operations** &gt; **Integrations** &gt; **Integration Configurations**page, this flag is automatically set to **Active**.
 
 </td></tr><tr><td>
 
@@ -267,57 +268,47 @@ The default sighting search queries that can be executed.
 </table>    Select the Name link in the Filter Conditions section to configure the conditions defined for the implementation. Add or delete filter conditions, modify the script if required and update the record.
 
 
-## Using the new Capability Framework with an installed integration
+## Capability Framework for installed integration
 
 This section describes how to use the new capability framework for an existing integration.
 
-Use the steps below to enable an already installed and configured integration \(see supported list of Integrations in [Supported integrations and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md)\) to use the new capability framework.
+Use these steps to enable an already installed and configured integration \(see supported list of Integrations in [Supported integrations and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md)\) to use the new capability framework.
 
 **Note:** Integration Capability Framework 2.0 available with Security Incident Response 10.0.2 supports implementations for the **Threat Lookup** and **Enrich Observable** capabilities. Implementations for other capabilities will be made available in a future release.
 
-**Before you begin**
-
--   Role required: sn\_si.admin
--   Security Incident Response 10.0.2
+**Before you begin** Role required: sn\_si.admin
 
 1.  Navigate to **Security Operations** &gt; **Integrations** &gt; **Capabilities**.
-2.  Click on **Threat Lookup** capability.
-3.  Click the Capabilities Implementation tab.
+2.  Select **Threat Lookup** capability.
+3.  Select the Capabilities Implementation tab.
 
     \[Omitted image "cj-sir-capfmw-new-cap.png"\] Alt text: Capability framework: New capability
 
 4.  4. View the Capability Implementation record for the integration of interest \(example: Crowdstrike Falcon Intelligence\). The **Active** column should have the value as **False**.
-5.  Click the **Name** link to view the implementation record.
-
-    \[Omitted image "cj-sir-capfmw-new-cap-det.png"\] Alt text: Capability framework: New capability implementation record
-
+5.  Select the **Name** link to view the implementation record.
 6.  Select the **Active** check box.
-7.  Ensure the implementation record is pointing to the right configuration record \(the tile name for the integration in **Integration Configurations** &gt; **Show Configurations \(Yes\)**\).
+7.  Verify if the implementation record is pointing to the right configuration record \(the tile name for the integration in **Integration Configurations** &gt; **Show Configurations \(Yes\)**\).
 
     \[Omitted image "cj-sir-capfmw-config-tile.png"\] Alt text: Capability Framework: Configuration Tile
 
 8.  The implementation is enabled for use with the new framework.
 
-**Note:** All supported Integrations when installed with Security Incident Response 10.0.2 will automatically be enabled under the new Integration Capability framework.
+## Using the Capability Framework with a Flow
 
-## Using the new Capability Framework with a Flow
-
-Use the steps below to create a flow and call the subflow provided by the new capability framework.
+Use the steps to create a flow and call the subflow provided by the new capability framework.
 
 ### Before you begin
 
--   Role required: sn\_si.admin, flow\_designer, action\_designer
+-   Role required: flow\_designer
 -   Install one of the supported integrations \(see [Supported integrations and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/cj-sir-capfmw-about.md)\)
-
-The steps below describe how to create a sample flow and call one of the subflows provided with the new capability framework.
 
 ### Procedure
 
-1.  Navigate to **All** &gt; **Flow Designer** &gt; **Designer**.
+1.  Navigate to **All** &gt; **Process Automation** &gt; **Flow Designer**.
 
-2.  Select **New** and then select **Flow** to create a new flow and provide the necessary information for the properties.
+2.  Select **New** and then select **Flow** to create a flow and provide the necessary information for the properties.
 
-    \[Omitted image "cj-sir-capfmw-create-flow.png"\] Alt text: Capability Framework: Create new flow
+    \[Omitted image "cj-sir-capfmw-create-flow.png"\] Alt text: Capability Framework: Create flow
 
     **Note:** Select **System User** in the Run As choice list as shown in the above image.
 
@@ -327,13 +318,13 @@ The steps below describe how to create a sample flow and call one of the subflow
 
     You can select an action from the actions provided with the base system with the Security Support Common Spoke.
 
-    \[Omitted image "cj-sir-capfmw-create-flow-action.png"\] Alt text: Capability Framework: Create new flow: action
+    \[Omitted image "cj-sir-capfmw-create-flow-action.png"\] Alt text: Capability Framework: Create flow: action
 
 5.  In step 2, select a subflow \(for example, Threat Lookup\).
 
-6.  Configure the subflow you have selected as shown below:
+6.  Configure the subflow you have selected as shown:
 
-    \[Omitted image "cj-sir-capfmw-create-flow-subflow-config.png"\] Alt text: Capability Framework: Create new flow: configure subflow
+    \[Omitted image "cj-sir-capfmw-create-flow-subflow-config.png"\] Alt text: Capability Framework: Create flow: configure subflow
 
 7.  Save and publish the flow.
 

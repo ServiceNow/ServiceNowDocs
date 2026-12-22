@@ -22,7 +22,7 @@ Role required: notify\_view, notify\_admin, major\_incident\_manager, or communi
 
 Before starting this procedure, ensure there is an active conference call with one or more participants.
 
-**Note:** Any participant with the host flag set to active, can mute or kick a participant from a conference call.
+**Note:** Any participant with the host flag set to active can mute or kick a participant from a conference call.
 
 ## Procedure
 
@@ -32,7 +32,7 @@ Before starting this procedure, ensure there is an active conference call with o
 
 3.  In the **Notify Conference Call Participants** related list, select a participant.
 
-4.  Click **Mute** or **Kick**.
+4.  Select **Mute** or **Kick**.
 
     **Note:** You can unmute a muted participant. A kicked participant may rejoin the conference call by calling in again.
 

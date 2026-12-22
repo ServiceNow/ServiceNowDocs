@@ -26,5 +26,5 @@ Create a renewal playbook to define processes to simplify contract renewals and 
 **Related topics**  
 
 
-[Playbook builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/exploring-process-automation-designer.md)
+[Playbook designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/exploring-process-automation-designer.md)
 

@@ -46,7 +46,7 @@ In this workflow:
     Application portal: Employee Center.
 
 4.  Work assignment rules route the sourcing request to an assigned procurement specialist.
-5.  The procurement specialist, with the contained role of a sourcing manager, adds the sourcing request to a negotiation event. For more information, see [Add a sourcing request to a sourcing event](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/add-a-sourcing-request-to-a-negotiation-event.md).
+5.  The procurement specialist, with the contained role of a sourcing manager, adds the sourcing request to a sourcing event. For more information, see [Add a sourcing request to a sourcing event](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/add-a-sourcing-request-to-a-negotiation-event.md).
 
     Role: sn\_shop.procurement\_specialist.
 

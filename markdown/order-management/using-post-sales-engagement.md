@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using post-sales engagement applications
 
 Learn how to use post-sales engagement applications.
 
-[Customer Life Cycle Management Workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/customer-life-cycle-management-workflows.md)
+
 
 Modify, suspend, resume, or disconnect the sold products and their complete hierarchy.
 

@@ -51,3 +51,5 @@ The Define PO exception mitigation strategy workflow assesses the material deliv
 
 [Automated purchase order exception creation from emails]()
 
+[Automated purchase order confirmation creation from emails]()
+

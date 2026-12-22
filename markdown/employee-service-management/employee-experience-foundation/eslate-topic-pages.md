@@ -52,6 +52,10 @@ Access topic pages through the side navigation or by selecting **Explore** to br
     Default layout that administrators can override for an individual topic and extend to child topics.
 
 
+**Note:**
+
+Topic pages aren't evaluated for connected content before it is displayed on the portal. Mark the hide\_topics\_with\_no\_content \[sn\_ex\_ai\_portal.hide\_topics\_with\_no\_content\] property true to enable the evaluation and hide topics with no connected content.
+
 Topic pages adapt to screen size and display subtopics responsively.
 
 **Related topics**  

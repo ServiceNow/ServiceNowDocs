@@ -105,7 +105,7 @@ Used in agentic workflows
 Triage legal requests
 
 </td></tr></tbody>
-</table>Learn more about Legal Service Delivery at [Legal Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/legal-management-overview.md).
+</table>Learn more about Legal Service Delivery at .
 
 **Parent Topic:**[Legal Service Delivery AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/lsd-ai-agents-overview.md)
 

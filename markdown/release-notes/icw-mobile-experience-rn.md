@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 keywords: [centerline audit task, setting definition, deviation, work set task, LOTO, line status]
-breadcrumb: [Industrial Connected Workforce release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Industrial Connected Workforce release notes, Product release notes]
 ---
 
 # Industrial Connected Workforce Mobile Experience release notes

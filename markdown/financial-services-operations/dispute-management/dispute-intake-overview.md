@@ -51,7 +51,7 @@ The dispute intake process provides a unified experience enabling cardholders, a
 
 Using a generic questionnaire design streamlines the dispute resolution process across different card and non-card networks. Each network has unique questions for specific transactions. When a customer initiates a dispute and selects a transaction, the system triggers a set of generic questions in the case workflow. If the case involves only one transaction, a single dispute questionnaire activity will include all required questions.
 
-For disputes involving multiple transactions in a single case, a common questionnaire provides a unified approach for gathering insights into the dispute. The system updates this set with transaction-specific questions, ensuring that only relevant questions for the appropriate Network ID of the transaction are asked. These responses are automatically applied to the disputed transactions. Users can review and update them under the Fill Additional Questionnaire activity when adding transaction-specific details.
+For disputes involving multiple transactions in a single case, a common questionnaire provides a unified approach for gathering insights into the dispute. Further, the system prompts the customer to fill an additional transactions questionnaire, ensuring that only relevant questions for the appropriate Network ID of the transaction are asked.These responses are automatically applied to the disputed transactions. Users can review and update them under the Fill Additional Questionnaire activity when adding transaction-specific details.
 
 A generic questionnaire design:
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [MITRE ATT&amp;CK techniques, deactivate technique, technique active field, MITRE import overwrites, attack patterns, revoked techniques]
 breadcrumb: [MITRE-ATT&amp;CK administration, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
 ---
 
@@ -34,6 +35,8 @@ Role required:
 2.  To review and deactivate techniques that aren't relevant, go to the list view for the selected technique and under the Active column, update the setting to **false**, and save.
 
     Deactivate the techniques that aren't used by the other objects in the MITRE-ATT&amp;CK repository.
+
+    **Important:** Each import of the MITRE collection, whether scheduled or started by selecting **Execute Now**, sets all objects that are present in the MITRE data to active and not revoked. Manual deactivations are overwritten. Objects that are no longer in the MITRE data are marked as revoked and inactive. You can't exclude MITRE objects permanently, so you might need to redo your customizations, such as deactivations, after each import.
 
 3.  To prioritize a technique, assign a priority in the **Relevant Priority \(Custom\)** field.
 

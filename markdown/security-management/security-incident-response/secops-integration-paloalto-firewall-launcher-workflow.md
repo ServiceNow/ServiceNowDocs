@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Palo Alto Networks NGFW, security incident response, SecOps integration, security operations integration workflow, palo alto networks firewall launcher]
 breadcrumb: [Palo Alto Networks - Firewall integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -22,5 +23,5 @@ Role required: sn\_si.analyst
 
 ## About this task
 
-\[Omitted image "PANFirewallWorkflow.png"\] Alt text: Palo Alto Networks - Firewall workworkflow diagram
+\[Omitted image "PANFirewallWorkflow.png"\] Alt text: Palo Alto Networks - Firewall workflow diagram
 

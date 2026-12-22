@@ -21,10 +21,6 @@ Arc is connected to your ServiceNow instance.
 
 Role required: sn\_app\_arc.user
 
-## About this task
-
-**Note:** App development isn't supported on Windows.
-
 ## Procedure
 
 1.  In a chat, describe the app you want to build.

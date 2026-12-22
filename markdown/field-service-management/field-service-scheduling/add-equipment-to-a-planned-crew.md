@@ -69,15 +69,15 @@ Role required: wm\_ admin, wm\_dispatcher
 
 3.  Use either the dispatcher calendar or the dispatcher calendar sidebar to add equipment to a crew.
 
-<table id="choicetable_pvs_vdv_dwb"><thead><tr><th align="left" id="d140362e339">
+<table id="choicetable_pvs_vdv_dwb"><thead><tr><th align="left" id="d143962e339">
 
 Method
 
-</th><th align="left" id="d140362e342">
+</th><th align="left" id="d143962e342">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d140362e348">
+</th></tr></thead><tbody><tr><td id="d143962e348">
 
 **Dispatcher calendar**
 
@@ -88,7 +88,7 @@ Action
 3.  Select a crew to add the equipment to.
 
 
-</td></tr><tr><td id="d140362e378">
+</td></tr><tr><td id="d143962e378">
 
 **Dispatcher calendar sidebar**
 

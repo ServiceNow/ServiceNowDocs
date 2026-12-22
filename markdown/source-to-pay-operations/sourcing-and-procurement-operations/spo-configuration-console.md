@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-08-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [configuration console, SPO setup, procurement configuration, configuration wizard]
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing and Procurement Operations Configuration Console
@@ -68,7 +69,7 @@ For the procedure to open the console and an overview of what you can do from it
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -80,13 +81,13 @@ For the procedure to open the console and an overview of what you can do from it
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

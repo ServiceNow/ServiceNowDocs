@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Approve or reject outside counsel engagement request, Engage with outside counsel, Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Assign task created for filling Legal Tracker details
@@ -32,15 +34,15 @@ Role required:
 
 1.  Open a task.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d669617e78">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d680495e82">
 
 Method
 
-</th><th align="left" id="d669617e81">
+</th><th align="left" id="d680495e85">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d669617e87">
+</th></tr></thead><tbody><tr><td id="d680495e91">
 
 **Using Legal Counsel Center homepage**
 
@@ -53,7 +55,7 @@ Action
 5.  From the list, open an unassigned task.
 
 
-</td></tr><tr><td id="d669617e131">
+</td></tr><tr><td id="d680495e135">
 
 **Using Legal Counsel Center lists**
 
@@ -67,7 +69,7 @@ Action
 6.  From the list, open an unassigned task.
 
 
-</td></tr><tr><td id="d669617e191">
+</td></tr><tr><td id="d680495e195">
 
 **Using platform view**
 

@@ -45,10 +45,6 @@ Planned Work Management enhances maintenance operations by supporting dynamic sc
     Access complete maintenance cycle history for any asset or inventory item to support audits, compliance, and informed decision making.
 
 
-## Request apps on the Store
-
-Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
 **Related topics**  
 
 
@@ -57,6 +53,8 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 [Create a work order for the planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/creating-work-orders-from-planned-work.md)
 
 [Work plan example](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/example-planned-work.md)
+
+[Planned Work Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/planned-work-components.md)
 
 [Planned Work Management Home page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/pwm-dashboard.md)
 

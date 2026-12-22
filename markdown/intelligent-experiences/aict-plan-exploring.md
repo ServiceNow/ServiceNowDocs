@@ -1,6 +1,6 @@
 ---
-title: Exploring Control Tower Plan
-description: AI Plan in Control Tower gives portfolio managers and AI COE leads a single place within Control Tower to view goals, intake, and delivery work scoped to AI investments.
+title: Exploring Plan
+description: AI Plan in Super Intelligence Control Tower gives portfolio managers and AI COE leads a single place within Control Tower to view goals, intake, and delivery work scoped to AI investments.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-plan-exploring.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-04-27"
 reading_time_minutes: 3
 keywords: [AI Plan, Strategize, Prioritize, Execute, AI governance, Control Tower, portfolio management]
 breadcrumb: [Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Exploring Control Tower Plan
+# Exploring Plan
 
-AI Plan in Control Tower gives portfolio managers and AI COE leads a single place within Control Tower to view goals, intake, and delivery work scoped to AI investments.
+AI Plan in Super Intelligence Control Tower gives portfolio managers and AI COE leads a single place within Control Tower to view goals, intake, and delivery work scoped to AI investments.
 
 ## AI Plan overview
 
@@ -57,7 +58,7 @@ AI Plan organizes AI portfolio work across three stages.
 ## What to explore next
 
 -   [Configuring AI Plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-configuring.md)
--   [Planning and tracking AI work in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
+-   [Planning and tracking AI work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
 -   [AI Plan reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-reference.md)
 
 **Related topics**  

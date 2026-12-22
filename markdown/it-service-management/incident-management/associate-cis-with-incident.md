@@ -1,6 +1,6 @@
 ---
 title: Associate CIs with incident
-description: Associate affected or impacted configuration items \(CIs\) with an incident record to find out how the incident affects other CIs with dependent relationships.
+description: Associate configuration item \(CI\), affected CIs or impacted CIs with an incident record to find out how the incident affects other CIs with dependent relationships.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/incident-management/associate-cis-with-incident.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Managing incidents, Incident Management, IT Service Management]
 
 # Associate CIs with incident
 
-Associate affected or impacted configuration items \(CIs\) with an incident record to find out how the incident affects other CIs with dependent relationships.
+Associate configuration item \(CI\), affected CIs or impacted CIs with an incident record to find out how the incident affects other CIs with dependent relationships.
 
 ## Before you begin
 

@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-07-23"
 reading_time_minutes: 2
 keywords: [project task, child task, add child, context menu]
-breadcrumb: [Integration with Project Workspace, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Integration with Project Workspace, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Create a CWM task or story under a project task

@@ -39,7 +39,7 @@ BIG-IP 13.1.0.
 
 ## Spoke version
 
-F5 BIG-IP spoke v1.3.0 is the latest version. For version history of the spoke, see [F5 BIG-IP spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-f5.html).
+F5 BIG-IP spoke v1.3.1 is the latest version. For version history of the spoke, see [F5 BIG-IP spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-f5.html).
 
 ## Spoke flows
 

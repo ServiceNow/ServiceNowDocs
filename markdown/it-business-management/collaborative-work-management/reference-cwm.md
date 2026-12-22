@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Collaborative Work Management reference
@@ -27,5 +27,5 @@ Learn how various tasks assigned to you are grouped based on their State and Pri
 -   **[Project task access in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-access-via-project-permissions.md)**  
 Learn how project users and CWM users can access project tasks and CWM tasks within the Collaborative Work Management workspace.
 
-**Parent Topic:**[Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
+**Parent Topic:**[Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
 

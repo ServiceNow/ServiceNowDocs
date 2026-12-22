@@ -20,7 +20,7 @@ If your security incident has one or more configuration items \(servers, compute
 
 The Vulnerability Response plugin must be activated.
 
-Role required: sn\_si.write
+Role required: sn\_si.basic
 
 ## Procedure
 
@@ -42,7 +42,7 @@ Role required: sn\_si.write
 
     \[Omitted image "ScanRequest.png"\] Alt text: Scan request with link
 
-4.  You can Select the scan request number to view the scan record.
+4.  You can select the scan request number to view the scan record.
 
     The incident details show the results of the scan in the Security Scan Request record.
 

@@ -1,6 +1,6 @@
 ---
 title: Initialize IA orchestrator AI agent
-description: This ServiceNow Otto for Setup agent automatically triggers the appropriate Virtual Agent topic to streamline setup and onboarding for users on your ServiceNow instance.
+description: This Setup Agent agent automatically triggers the appropriate Virtual Agent topic to streamline setup and onboarding for users on your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/plat-setup-initialize-ia-orchestrator-agent-ai-agent.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # Initialize IA orchestrator AI agent
 
-This ServiceNow Otto for Setup agent automatically triggers the appropriate Virtual Agent topic to streamline setup and onboarding for users on your ServiceNow instance.
+This Setup Agent agent automatically triggers the appropriate Virtual Agent topic to streamline setup and onboarding for users on your ServiceNow instance.
 
 ## Workflow
 
@@ -104,7 +104,7 @@ Used in agentic workflows
 Default VA Workflow
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

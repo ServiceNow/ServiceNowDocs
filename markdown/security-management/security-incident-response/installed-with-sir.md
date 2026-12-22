@@ -8,7 +8,8 @@ product: Security Incident Response
 classification: security-incident-response
 topic_type: reference
 last_updated: "2026-07-03"
-reading_time_minutes: 12
+reading_time_minutes: 13
+keywords: [what is installed with SIR, SIR plugins and dependencies, SIR user roles installed, SIR components]
 breadcrumb: [Install and configure Security Incident Response, Security Incident Response setup, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -43,7 +44,7 @@ The default category nodes that are displayed in the Relationship Graph tab with
 </td><td>
 
 -   **Type**: string
--   **Default value**: sn\_ti\_m2m\_task\_observables,sn\_si\_m2m\_task\_affected\_user,sn\_si\_incident
+-   **Default value**: sn\_ti\_m2m\_task\_observable,sn\_si\_m2m\_task\_affected\_user,sn\_si\_incident
 
 </td></tr><tr><td>
 
@@ -179,7 +180,7 @@ Set the maximum number of security analysts to be processed by auto-assignment a
 
 </td><td>
 
-The system has an absolute limit of 300 security analysts. If you specify more than 300, it sets the value to that level. The system cannot auto-dispatch a task for a dispatch group that contains more security analysts than the value configured.-   **Type**: integer
+The system has an absolute limit of 300 security analysts. If you specify more than 300, it sets the value to that level. The system can't auto-dispatch a task for a dispatch group that contains more security analysts than the value configured.-   **Type**: integer
 -   **Default value**: 100
 -   **Location**: **Security Incident** &gt; **Administration** &gt; **Properties**
 
@@ -312,7 +313,7 @@ Security Incident Analyst\[sn\_si.analyst\]
 
 </td><td>
 
-Manage security incidents. Underlying role for basic Security access. Users with this role can create and update security incidents, requests, and tasks, as well as problems, changes, and outages related to their incidents.
+Manage security incidents. Underlying role for basic Security access. Users with this role can create and update security incidents, requests, and tasks, and problems, changes, and outages related to their incidents.
 
 </td><td>
 
@@ -322,7 +323,6 @@ Manage security incidents. Underlying role for basic Security access. Users with
 -   sn\_msi.proposer
 -   sn\_si.basic
 -   sn\_ti.malicious\_attachment\_access
--   awa\_agent
 
 </td></tr><tr><td>
 
@@ -330,7 +330,7 @@ Security Incident Basic\[sn\_si.basic\]
 
 </td><td>
 
-Underlying role for basic Security access. Users with this role can create and update security incidents, requests, and tasks, as well as problems, changes, and outages related to their incidents.
+Underlying role for basic Security access. Users with this role can create and update security incidents, requests, and tasks, and problems, changes, and outages related to their incidents.
 
 </td><td>
 
@@ -373,7 +373,7 @@ Security Incident External\[sn\_si.external\]
 
 View any security incidents that belong to their particular group.**Note:** The following two rules are applicable throughout ServiceNow irrespective of scoped admin or scope app.
 
--   When you add any user to a group, you are also assigning roles to that group. Similarly, when you remove a user from a group, the inherited roles will also get removed.
+-   When you add any user to a group, you're also assigning roles to that group. Similarly, when you remove a user from a group, the inherited roles will also get removed.
 -   Every role is assignable by some higher precedence role.
 
 </td><td>
@@ -509,6 +509,42 @@ N/A
 
 </td></tr><tr><td>
 
+Security Incident External Read\[sn\_si.external\_si\_read\]
+
+</td><td>
+
+Grants read-only access to security incidents. Users with this role can't create or update security incidents or view restriction details.
+
+</td><td>
+
+N/A
+
+</td></tr><tr><td>
+
+Security Incident External Write\[sn\_si.external\_si\_write\]
+
+</td><td>
+
+Grants read, create, and update access to security incidents. Users with this role can't update restriction or special access fields, or change closed or canceled security incidents.
+
+</td><td>
+
+sn\_si.external\_si\_read
+
+</td></tr><tr><td>
+
+Security Incident CAM Read\[sn\_si.cam\_read\]
+
+</td><td>
+
+Grants read access to security incidents within the user's authorization boundary. Use this role for Continuous Authorization Management personas instead of the sn\_si.read role, which grants read access to all security incidents.
+
+</td><td>
+
+N/A
+
+</td></tr><tr><td>
+
 Secops Setup Assistant Administrator\[sn\_secops\_setup.admin\]
 
 </td><td>
@@ -520,7 +556,9 @@ Full control over Setup Assistant configuration. This role is required to access
 N/A
 
 </td></tr></tbody>
-</table>## Scheduled jobs installed
+</table>To delegate application-level development permissions for the Security Incident Response application, see [Create collaboration descriptors to assign permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/create-collaboration-descriptors.md).
+
+## Scheduled jobs installed
 
 |Scheduled job|Description|
 |-------------|-----------|
@@ -618,7 +656,7 @@ Extends from the base table \(sn\_sec\_cmn\_enrichment\_data\_base\) and include
 
 </td></tr><tr><td>
 
-Security Incident Enrichment Running Processes\[sn\_si\_enrichment\_running \_processes\]
+Security Incident Enrichment Running Processes\[sn\_si\_enrichment\_running\_processes\]
 
 </td><td>
 

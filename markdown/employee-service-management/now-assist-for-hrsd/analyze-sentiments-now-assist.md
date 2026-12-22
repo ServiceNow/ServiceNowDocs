@@ -21,6 +21,8 @@ HR agents can prioritize cases based on case sentiment.
 
 Role required: sn\_hr\_core.case\_writer
 
+The Sentiment analysis for HR Case skill must be activated: .
+
 ## About this task
 
 \[Omitted image "sentiment-analysis-view.png"\] Alt text: Sentiment analysis provides a sentiment of positive, neutral, or negative, sentiment score and sentiment trend

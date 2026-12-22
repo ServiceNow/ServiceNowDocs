@@ -7,7 +7,7 @@ release: australia
 product: Goal Framework
 classification: goal-framework
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Explore, Goal Framework and Goal Framework for SPM, Strategic Portfolio Management]
 ---
@@ -22,7 +22,7 @@ The ServiceNow® Control Tower workspace enables you to track and monitor all yo
 
 Populate the **Type** field for strategic priorities and the **Category** field for goals with the **Artificial Intelligence** option to monitor their progress in the Control Tower workspace. For more information, see [Create a strategic priority](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/goal-framework/create-strategic-priority.md) and [Create a goal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/goal-framework/create-goal.md).
 
-When Control Tower is installed, the **AI strategy** tab appears in the Control Tower workspace, featuring different widgets for AI strategies, goals, and targets details. For more information, see [AI strategy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-strategy-ai-control-tower.md).
+When Control Tower is installed, the **AI strategy** tab appears in the Control Tower workspace, featuring different widgets for AI strategies, goals, and targets details. For more information, see .
 
 ## Goal Framework with Operational Sustainability Workspace
 

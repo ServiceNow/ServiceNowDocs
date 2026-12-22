@@ -1,6 +1,6 @@
 ---
-title: Register an MCP server via Control Tower
-description: When MCP Servers are registered through Control Tower, connecting them to an agent happens in two steps: first register the server at the instance level in AI Agent Studio, then add it as a tool within the specific agent.
+title: Register an MCP server and add it to an agent
+description: When MCP Servers are registered through Super Intelligence Control Tower, connecting them to an agent happens in two steps: first register the server at the instance level in AI Agent Studio, then add it as a tool within the specific agent.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-add-a-new-mcp-server-to-an-agent.html
 release: australia
@@ -8,11 +8,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure agents to use MCP servers, Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Register an MCP server via Control Tower
+# Register an MCP server and add it to an agent
 
-When MCP Servers are registered through Control Tower, connecting them to an agent happens in two steps: first register the server at the instance level in AI Agent Studio, then add it as a tool within the specific agent.
+When MCP Servers are registered through Super Intelligence Control Tower, connecting them to an agent happens in two steps: first register the server at the instance level in AI Agent Studio, then add it as a tool within the specific agent.
 
 ## Before you begin
 
@@ -75,7 +76,7 @@ Role required: sn\_aia.admin
 
     8.  Select the MCP server from the list.
 
-        **Note:** In AWH for AI Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
+        **Note:** In AWH for Super Intelligence Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
 
 10. Select the specific tools from the MCP server that the agent should use.
 

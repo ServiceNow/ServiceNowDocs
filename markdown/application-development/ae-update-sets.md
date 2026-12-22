@@ -15,7 +15,7 @@ breadcrumb: [Use, Autonomous Engineer, Agentic development on the ServiceNow AI 
 
 When you work with Autonomous Engineer, your changes are automatically tracked in update sets so you can review, revert, and deploy them without leaving ServiceNow Studio.
 
-Autonomous Engineer tracks every change it makes to your application in update sets. Changes from each checkpoint in a conversation are captured together in a single update set. You can access, review, and open the update sets directly from the Autonomous Engineer chat panel. You can also open the update sets from the Current Changes List \(CCL\) page in ServiceNow Studio, without navigating to the platform.
+Autonomous Engineer tracks every change it makes to your application in update sets. Changes from each checkpoint in a chat are captured together in a single update set. You can access, review, and open the update sets directly from the Autonomous Engineer chat panel. You can also open the update sets from the Current Changes List \(CCL\) page in ServiceNow Studio, without navigating to the platform.
 
 Update sets use descriptive names to help identify what each update set contains. Names follow this pattern: *application-name* `build agent install 1`, `build agent install 2`, and so on.
 
@@ -36,7 +36,7 @@ Autonomous Engineer automatically captures changes to the app and metadata that 
 
 A checkpoint is created automatically after you approve each task plan. When Autonomous Engineer reaches a checkpoint, the changes associated with that checkpoint are captured in the update set. You can view and open the relevant update set directly from each checkpoint in the chat panel. For more information on checkpoints, see [View changes in the change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-ccl-preview-tab.md).
 
-When Autonomous Engineer prepares to create the next checkpoint, it checks whether any changes exist in the manual edit update set. If no changes are present, Autonomous Engineer removes the update set. If changes exist, Autonomous Engineer completes the update set and renders it with the other update sets from your conversation. You can access manual edit update sets directly from the checkpoints panel in your Autonomous Engineer conversation.
+When Autonomous Engineer prepares to create the next checkpoint, it checks whether any changes exist in the manual edit update set. If no changes are present, Autonomous Engineer removes the update set. If changes exist, Autonomous Engineer completes the update set and renders it with the other update sets from your chat. You can access manual edit update sets directly from the checkpoints panel in your Autonomous Engineer chat.
 
 ## Deploy update sets
 

@@ -24,15 +24,15 @@ Role required: admin
 
 1.  Disable Document Viewer at the instance level or for specific tables.
 
-<table id="choicetable_ehk_xyh_43b"><thead><tr><th align="left" id="d33637e67">
+<table id="choicetable_ehk_xyh_43b"><thead><tr><th align="left" id="d34534e67">
 
 Option
 
-</th><th align="left" id="d33637e70">
+</th><th align="left" id="d34534e70">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d33637e76">
+</th></tr></thead><tbody><tr><td id="d34534e76">
 
 **Disable Document Viewer at the instance level**
 
@@ -43,7 +43,7 @@ Description
 3.  Click **Update**.
 
 
-</td></tr><tr><td id="d33637e109">
+</td></tr><tr><td id="d34534e109">
 
 **Disable Document Viewer at the table level**
 

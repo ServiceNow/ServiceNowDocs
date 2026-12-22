@@ -1,6 +1,6 @@
 ---
 title: Tables installed with Notify
-description: Notify adds the following tables.
+description: Review the tables that Notify installs for conference calls, calls, call queues, and call statuses.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_NotifyTables.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Components installed with Notify, Notify reference, Notify, Manage 
 
 # Tables installed with Notify
 
-Notify adds the following tables.
+Review the tables that Notify installs for conference calls, calls, call queues, and call statuses.
 
 <table id="table_fn1_3kq_4y"><thead><tr><th>
 
@@ -54,7 +54,7 @@ Notify Call Status\[notify\_call\_status\]
 
 </td><td>
 
-List of possible statuses of calls, such as; initiated, ringing, etc.
+List of possible statuses of calls, such as initiated, ringing, and so on.
 
 </td></tr><tr><td>
 

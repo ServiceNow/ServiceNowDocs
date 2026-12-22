@@ -1,23 +1,24 @@
 ---
 title: Configure overview security metrics
-description: If you have external AI agent data you want reflected in the Privileged AI agents metric, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
+description: If you have external AI agent data you want reflected in the Privileged AI agents metric in Super Intelligence Control Tower, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/gov-sec-configure-overview.html
 release: australia
 topic_type: task
-last_updated: "2026-06-24"
+last_updated: "2026-11-24"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure overview security metrics
 
-If you have external AI agent data you want reflected in the Privileged AI agents metric, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
+If you have external AI agent data you want reflected in the Privileged AI agents metric in Super Intelligence Control Tower, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
 
 ## Before you begin
 
-Role required: AI Observability admin \[sn\_ai\_observe.ai\_observability\_admin\]
+Role required: sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -41,7 +42,7 @@ You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As p
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
 
 2.  Select **Add**.
 
@@ -64,13 +65,13 @@ You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As p
 5.  Select **Save**.
 
 
-**Parent Topic:**[Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-sec-configuring.md)
+**Parent Topic:**[Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-sec-configuring.md)
 
 ## Trace-based analysis configuration \(vendor-agnostic\)
 
 ### Before you begin
 
-Role required: AI Control Tower admin \[sn\_ai\_observe.ai\_observability\_admin\]
+Role required: sn\_ai\_observe.ai\_observability\_admin
 
 External AI systems require trace data so it can be shown in the Privileged AI agents metric. Unlike ServiceNow AI systems, which are automatically instrumented, external AI systems must be connected to send trace data to Control Tower.
 

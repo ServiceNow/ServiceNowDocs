@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [create work item for store, create case, portal, store manager, record producer]
 breadcrumb: [Quick case and task creation for in-store issues, Retail]
+category: translation-type:source
 ---
 
 # Create work item for store on the Retail Portal

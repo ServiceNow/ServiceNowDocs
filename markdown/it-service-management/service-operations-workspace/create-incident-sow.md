@@ -24,15 +24,15 @@ Role required: itil or admin
 
 1.  Perform one of the following actions to start creating an incident.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d419576e52">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d232652e52">
 
 Option
 
-</th><th align="left" id="d419576e55">
+</th><th align="left" id="d232652e55">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d419576e61">
+</th></tr></thead><tbody><tr><td id="d232652e61">
 
 **From the List menu**
 
@@ -43,7 +43,7 @@ Description
 3.  Select **New Incident**.
 
 
-</td></tr><tr><td id="d419576e100">
+</td></tr><tr><td id="d232652e100">
 
 **From an incident list**
 
@@ -61,7 +61,7 @@ Description
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d419576e140">
+</td></tr><tr><td id="d232652e140">
 
 **From an interaction**
 

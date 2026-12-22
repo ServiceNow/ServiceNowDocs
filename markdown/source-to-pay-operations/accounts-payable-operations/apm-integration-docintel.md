@@ -1,6 +1,6 @@
 ---
 title: Install Accounts Payable Operations integration with Document Intelligence
-description: Accounts Payable Operations integration with Document Intelligence \(com.sn\_ap\_ic\) is installed automatically with Accounts Payable Invoice Processing \(com.sn\_ap\_apm\) to enable invoice data extraction.
+description: Accounts Payable Operations integration with Document Intelligence \(sn\_ap\_ic\) is installed automatically with Accounts Payable Invoice Processing \(sn\_ap\_apm\) to enable invoice data extraction.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/accounts-payable-operations/apm-integration-docintel.html
 release: australia
@@ -15,7 +15,7 @@ breadcrumb: [Configure, Accounts Payable Operations, Finance and Supply Chain]
 
 # Install Accounts Payable Operations integration with Document Intelligence
 
-Accounts Payable Operations integration with Document Intelligence \(com.sn\_ap\_ic\) is installed automatically with Accounts Payable Invoice Processing \(com.sn\_ap\_apm\) to enable invoice data extraction.
+Accounts Payable Operations integration with Document Intelligence \(sn\_ap\_ic\) is installed automatically with Accounts Payable Invoice Processing \(sn\_ap\_apm\) to enable invoice data extraction.
 
 ## Required plugins
 

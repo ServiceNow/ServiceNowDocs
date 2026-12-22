@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-07-28"
-reading_time_minutes: 7
+last_updated: "2026-12-03"
+reading_time_minutes: 8
 breadcrumb: [ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)
@@ -24,7 +25,7 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
 
-The following AI skills for fulfillers are activated by default:
+The following AI skills for fulfillers are included in the application:
 
 -   Email response for acknowledgement task
 -   Email response for negotiation
@@ -40,8 +41,12 @@ The following AI skills for fulfillers are activated by default:
 -   Negotiation summarization for fulfillers
 -   Purchase requisition summarization for fulfillers
 -   Procurement case summarization for fulfillers
+-   KB article generation for procurement case
+-   SPO Case Activity Response in NACM
 
-If the AI skills are turned off, you can reactivate them or configure them using the AI Admin Hub. The console contains everything that you need to install the plugins and configure the generative AI skills. For more information, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configuring-now-assist.md).
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
+To turn on or configure the AI skills, use the AI Admin Hub. The console contains everything that you need to install the plugins and configure the generative AI skills. For more information, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configuring-now-assist.md).
 
 You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/exploring-large-language-models.md).
 
@@ -141,15 +146,15 @@ On the skill card that you want to activate, select **Activate skill**.
 
 10. Select **Define availability** and choose one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d233160e687">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d238430e705">
 
 Option
 
-</th><th align="left" id="d233160e690">
+</th><th align="left" id="d238430e708">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d233160e696">
+</th></tr></thead><tbody><tr><td id="d238430e714">
 
 **Skill is always available**
 
@@ -157,7 +162,7 @@ Description
 
 Skill is continuously available to users.
 
-</td></tr><tr><td id="d233160e705">
+</td></tr><tr><td id="d238430e723">
 
 **Customize skill availability**
 
@@ -170,15 +175,15 @@ The skill is available only when the certain conditions are met \(Default\).Use 
 
 12. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d233160e741">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d238430e759">
 
 Option
 
-</th><th align="left" id="d233160e744">
+</th><th align="left" id="d238430e762">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d233160e750">
+</th></tr></thead><tbody><tr><td id="d238430e768">
 
 **In-product desktop**
 
@@ -186,7 +191,7 @@ Description
 
 AI skills are displayed on forms and workspaces.
 
-</td></tr><tr><td id="d233160e759">
+</td></tr><tr><td id="d238430e777">
 
 **ServiceNow Otto panel**
 

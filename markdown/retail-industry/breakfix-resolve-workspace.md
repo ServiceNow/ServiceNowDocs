@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/breakfix-resolve-workspace.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
-breadcrumb: [Manage Break-Fix cases, Retail]
+breadcrumb: [Create and manage Break-Fix cases, Retail]
+category: translation-type:source
 ---
 
 # Resolve Cases in Workspace through HQ Agents
@@ -72,7 +73,7 @@ Case transitions to "Resolution Proposed" state. Requestor receives notification
 
 If requestor rejects resolution, case reopens to your queue with their reason documented. Propose an alternative resolution. See [Respond to Resolutions \(Portal and Mobile\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-respond-resolution.md) to understand the requestor's actions.
 
-**Parent Topic:**[Manage Break-Fix cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-manage-cases.md)
+**Parent Topic:**[Create and manage Break-Fix cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/breakfix-manage-cases.md)
 
 **Related topics**  
 

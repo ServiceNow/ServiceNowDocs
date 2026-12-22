@@ -8,7 +8,7 @@ product: API Reference
 classification: api-reference
 topic_type: concept
 last_updated: "2026-09-02"
-reading_time_minutes: 74
+reading_time_minutes: 73
 breadcrumb: [API reference, API implementation and reference]
 ---
 

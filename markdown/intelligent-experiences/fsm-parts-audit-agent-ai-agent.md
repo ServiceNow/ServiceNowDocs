@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/fsm-parts-audit-agent-ai-agent.html
 release: australia
 topic_type: reference
-last_updated: "2026-08-14"
+last_updated: "2026-11-25"
 reading_time_minutes: 2
 breadcrumb: [Field Service Management AI agents, Field Service Management, AI agents library, AI assets, Enable AI experiences]
 ---
@@ -13,6 +13,8 @@ breadcrumb: [Field Service Management AI agents, Field Service Management, AI ag
 # Parts audit AI agent
 
 This AI agent assists technicians in conducting thorough parts validation only for work order tasks. It streamlines the process of verifying and reporting parts usage, ensuring accuracy and accountability.
+
+**Important:** Starting with the December 2026 release, this AI agent is inactive after a first install. Before activating it, turn on the Usable asset matching and Removable asset matching skills in AI Admin Hub. To activate the agent, navigate to **All** &gt; **AI Agent Studio**. Select **Field Service Management AI agent collection** in the application picker, then select **Agentic solutions**. Select the **AI Agents** tab, select **Parts Audit Agent**, then select **Activate**. Activating it does not turn on the Validate parts workflow. Upgrading doesn't change whether these items are active or inactive.
 
 ## Workflow
 
@@ -72,11 +74,11 @@ Remove part action
 
 Use part action
 
--   **Generative AI skills**
+-   **Generative AI skills \(must be turned on in AI Admin Hub\)**
 
-Removable asset matching tool
+Removable asset matching skill
 
-Usable asset matching tool
+Usable asset matching skill
 
 
 </td></tr><tr><td>
@@ -109,7 +111,9 @@ Channels
 
 </td><td>
 
-Configure an assistant for Virtual Agent or ServiceNow Otto panel using [Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md).
+This agent is not offered directly in a channel. Users reach it through the Validate parts agentic workflow.
+
+ Configure an assistant for Virtual Agent or ServiceNow Otto panel using [Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md).
 
 </td></tr><tr><td>
 

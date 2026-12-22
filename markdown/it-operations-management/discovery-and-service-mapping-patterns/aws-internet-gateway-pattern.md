@@ -42,7 +42,7 @@ Discovery populates the data in the CMDB when running the Amazon AWS - Internet 
 |Name \[name\]|Name or ID if no Name is specified for the internet gateway.|
 |Object ID \[object\_id\]|ID of the internet gateway.|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - Internet Gateway \(LP\) pattern creates the following relationships and references to support AWS Internet Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -52,8 +52,8 @@ The Amazon AWS - Internet Gateway \(LP\) pattern creates the following relations
 |Internet Gateway \[cmdb\_ci\_internet\_gateway\]|Implement End Point To::Implement End Point From|Internet Gateway Endpoint \[cmdb\_ci\_endpoint\_intgateway\]|
 |Cloud Network \[cmdb\_ci\_network\]|Use End Point To::Use End Point From|Internet Gateway Endpoint \[cmdb\_ci\_endpoint\_intgateway\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Internet Gateway \[cmdb\_ci\_internet\_gateway\]|
 
 ## AWS Tag discovery

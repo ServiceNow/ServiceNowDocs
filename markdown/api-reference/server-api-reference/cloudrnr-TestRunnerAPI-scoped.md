@@ -44,27 +44,6 @@ Sets the test runner job to complete status and cancels any generated tests that
 |----|-----------|
 |null|Null if successful, error message otherwise.|
 
-The following example shows how to cancel a test job using snboqId:
-
-```
-var testRunnerApi = new sn_atf_tg.TestRunnerApi();
-
-// Cancel job using snboqId
-var cancelResult = testRunnerApi.cancelJob('f6e5d4c3b2a1908070605040302010ab', null);
-
-if (cancelResult.status === 'success') {
-  gs.info('Test job cancelled successfully');
-} else {
-  gs.error('Failed to cancel test job: ' + cancelResult.message);
-}
-```
-
-Output:
-
-```
-Test job cancelled successfully
-```
-
 ## TestRunnerApi – progress\(String snboqId\)
 
 Provides the status of each test ran for a provided Browser Orchestration Queue \(BOQ\) record.

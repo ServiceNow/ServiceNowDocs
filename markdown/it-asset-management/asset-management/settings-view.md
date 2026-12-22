@@ -16,6 +16,8 @@ breadcrumb: [Views in AI Cost Management, Explore, AI Cost Management, IT Asset 
 
 The Settings view enables you to set up integrations,spend limits and alerts, and enter subscription costs to use with the AI Cost Management application.
 
+**Note:** The Settings view is not available for AI cost users.
+
 The Settings view is divided into the following sections, where you can perform relevant tasks:
 
 -   **Integrations**: Create and manage integrations with AI provider accounts. For detailed instructions, see [Integrating with AI providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/integrating-ai-saas-providers.md).

@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 3
 keywords: [solution configuration, CPQ, blueprints, solution root]
 breadcrumb: [ServiceNow CPQ Configurator, Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Solution configurations

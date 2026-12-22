@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Security Response Center spoke v1.3.0 is the latest version. For version history of the spoke, see [Microsoft Security Response Center Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-src.html).
+Microsoft Security Response Center spoke v1.3.1 is the latest version. For version history of the spoke, see [Microsoft Security Response Center Spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-src.html).
 
 ## Supported versions
 

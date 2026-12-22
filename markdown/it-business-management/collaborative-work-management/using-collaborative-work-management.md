@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [use]
-breadcrumb: [Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Using Collaborative Work Management
@@ -42,5 +42,5 @@ Manage all kinds of documentation for work such as meeting notes, project requir
 -   **[Templates in CWM for Boards and Docs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/templates-in-cwm-for-spaces-boards-and-docs.md)**  
 By enabling creation of Boards and Docs from predefined or custom templates, Collaborative Work Management \(CWM\) helps improve efficiency, save time, and reduce inconsistencies in format.
 
-**Parent Topic:**[Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
+**Parent Topic:**[Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/cwm-landing.md)
 

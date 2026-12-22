@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/field-service-managem
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 22
+reading_time_minutes: 23
 breadcrumb: [Schedule Optimization components, Reference, Field Service Management]
 ---
 
@@ -228,11 +228,13 @@ Maximize SLA compliance buffers
 
 </td><td>
 
-Reward for each hour that a task finishes earlier than its window end. The reward is smaller for tasks with longer SLA windows.
+Reward for each hour that a task finishes earlier than its SLA due time. The reward is smaller for tasks with longer SLA windows.
 
 </td><td>
 
 Shift "A" is scheduled from 9:00 a.m. to 5:00 p.m.. Tasks "X" and "Y" each have a 1-hour duration and SLA due times of 12:00 p.m. and 5:00 p.m.**Result:** Applying the objective prioritizes finishing tasks before their SLA due times, with smaller rewards for tasks that have longer SLA windows. Scheduling task "X" to finish at 10:00 a.m. earns a larger reward than scheduling task "Y" at the same time because task "X" has a shorter SLA window.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -240,11 +242,13 @@ Minimize SLA violation \(fixed\)
 
 </td><td>
 
-Penalty for each task that finishes later than its SLA due date.
+Penalty for each task that finishes later than its SLA due time.
 
 </td><td>
 
 Shift "A" is scheduled from 9:00 a.m. to 5:00 p.m. Tasks "X", "Y", and "Z" each have a 2-hour duration and SLA due times of 8:00 a.m., 1:00 p.m., and 2:00 p.m. Assume zero travel time between locations.**Result:** When the objective applies, the assignment prioritizes scheduling tasks before their SLA due times. Tasks "Y" and "Z" can be scheduled to finish at 11:00 a.m. and 1:00 p.m., meeting their SLAs and incurring no penalties. Task "X" cannot meet its SLA because its due time \(8:00 a.m.\) is before Shift "A" begins \(9:00 p.m.\), so it incurs a penalty regardless of when it is scheduled.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -252,11 +256,13 @@ Minimize SLA violation \(hourly\)
 
 </td><td>
 
-Penalty for each hour that a task finishes later than its SLA due date.
+Penalty for each hour that a task finishes later than its SLA due time.
 
 </td><td>
 
 Shift "A" is scheduled from 9:00 a.m. to 5:00 p.m. Tasks "X", "Y", and "Z" each have a 2-hour duration and SLA due times of 8:00 a.m., 1:00 p.m., and 2:00 p.m.. Assume zero travel time between locations.**Result:** When the objective applies, the assignment minimizes the total number of hours tasks exceed their SLA due times. Scheduling tasks "X," "Y," and "Z" to finish at 11:00 a.m. \(3-hour violation\), 1:00 p.m. \(0-hour violation\), and 3:00 p.m. \(1-hour violation\) results in a total SLA violation of 4 hours, which is the minimum possible when assigning all tasks. Any other task order would lead to more total hours of SLA violation.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -276,7 +282,7 @@ Minimize task time penalties \(fixed\)
 
 </td><td>
 
-Penalty for each task that finishes later than its penalty time.
+Penalty for each task that finishes later than its penalty time. The penalty amount comes from the Penalty fixed cost field.
 
 </td><td>
 
@@ -288,7 +294,7 @@ Minimize task time penalties \(hourly\)
 
 </td><td>
 
-Penalty for each hour that a task finishes later than its penalty time.
+Penalty for each hour that a task finishes later than its penalty time. The penalty amount comes from the Penalty per minute cost field.
 
 </td><td>
 
@@ -595,5 +601,8 @@ Technicians Alex and Brain belong to territory "X". Alex is associated with dema
 If none of the technicians are available or support the task's demand channel, the task is not scheduled and is shown in the run summary for the optimization run. For more information, see [Viewing task assignments from Schedule Optimization runs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/viewing-task-assignments-from-so-runs.md).
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/schedule-optimization-components.md)
+</table>-   **[How objective weights affect optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/how-objective-weights-affect-optimization.md)**  
+Understand how objective weights influence optimization results when objectives use different measures.
+
+**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/schedule-optimization-components.md)
 

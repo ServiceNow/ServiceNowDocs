@@ -30,15 +30,15 @@ Role required: sn\_shift\_planning.admin​
 
 3.  Exclude or Include specific CRUD access for users to events.
 
-<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d197041e101">
+<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d327089e101">
 
 To
 
-</th><th align="left" id="d197041e104">
+</th><th align="left" id="d327089e104">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d197041e110">
+</th></tr></thead><tbody><tr><td id="d327089e110">
 
 **Exclude users for which you do not want to enable specific access to event types.__Important:__ For exclusion, a __Create__ access will deny the user from creating events because it excludes that access for the user. The same principle applies to any of the CRUD operations.
 
@@ -57,7 +57,7 @@ Do this
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d197041e167">
+</td></tr><tr><td id="d327089e167">
 
 **Include users for which you want to enable specific access to event types.__Important:__
 

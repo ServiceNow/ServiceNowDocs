@@ -31,15 +31,15 @@ Select investment currency as an additional currency, which can be different fro
 
     In the **Currency** field, the current system currency is displayed. For example, if your Functional currency is in USD, the field is displayed as **USD \(Functional\)**.
 
-<table id="choicetable_d3h_yqx_jhc"><thead><tr><th align="left" id="d257669e110">
+<table id="choicetable_d3h_yqx_jhc"><thead><tr><th align="left" id="d263256e110">
 
 Planning item type
 
-</th><th align="left" id="d257669e113">
+</th><th align="left" id="d263256e113">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d257669e119">
+</th></tr></thead><tbody><tr><td id="d263256e119">
 
 **Demands**
 
@@ -56,7 +56,7 @@ Edit investment currency modal is displayed with options to select investment cu
 3.  Define investment currency for the future artifacts using the **Investment currency for converted artefact** list.
 
 
-</td></tr><tr><td id="d257669e165">
+</td></tr><tr><td id="d263256e165">
 
 **Project, Epic, Feature, and Capability**
 

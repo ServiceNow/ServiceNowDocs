@@ -9,6 +9,7 @@ last_updated: "2026-05-05"
 reading_time_minutes: 2
 keywords: [AI asset, use and purpose, system autonomy, human involvement, interaction type, intended outcome]
 breadcrumb: [Managing AI asset details, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Update the use and purpose of an AI asset
@@ -17,9 +18,9 @@ Update the use and purpose values for an AI asset when its operating characteris
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward or sn\_ai\_asset\_mgmt.ai\_asset\_owner
+**Note:** Users with the sn\_ai\_asset\_mgmt.ai\_asset\_owner role can view details for any asset but can update only the assets that they own.
 
-**Note:** Users with the AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role can view details for any asset but can only update assets that they own.
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -27,7 +28,7 @@ Use and purpose values describe how an AI system operates and what outcome it pr
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**.
 
 2.  Open the asset record for the AI asset that you want to update.
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-25"
 reading_time_minutes: 6
+keywords: [pivot visualization, pivot table, cross-tab, example]
 breadcrumb: [Pivot table visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -9,6 +9,7 @@ last_updated: "2026-06-30"
 reading_time_minutes: 1
 keywords: [store audit reference, roles, tables, workspace configuration, sn\_rtl\_store\_audit]
 breadcrumb: [Components installed with plugins, Reference, Retail]
+category: translation-type:source
 ---
 
 # Components installed with Store Audit Operations

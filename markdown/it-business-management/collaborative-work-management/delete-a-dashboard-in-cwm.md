@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-08-20"
 reading_time_minutes: 1
 keywords: [delete dashboard, dashboard selector, CWM]
-breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Monitor and track work using dashboards in CWM, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Delete a dashboard in Collaborative Work Management
@@ -25,7 +25,7 @@ Role required: sn\_cwm.cwm\_user
 
 ## About this task
 
-Space owner or the dashboard owner can delete a dashboard.
+Any user with write access to the Space, can delete a dashboard.
 
 You can't delete the predefined dashboards: Team progress and Team sprint tracker.
 

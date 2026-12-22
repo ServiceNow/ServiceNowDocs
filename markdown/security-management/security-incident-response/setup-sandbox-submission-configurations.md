@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [CrowdStrike Falcon Sandbox, configuration, file analysis]
 breadcrumb: [CrowdStrike Falcon X Sandbox integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -120,7 +121,7 @@ Option that allows you to select the type of network settings used while submitt
 
 ## What to do next
 
-After you configure sandbox submissions, the next step is to [manually submit files or ULRs to Sandbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/submit-files-or-urls-to-sandbox.md)
+After you configure sandbox submissions, the next step is to [manually submit files or URLs to Sandbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/submit-files-or-urls-to-sandbox.md)
 
 .
 

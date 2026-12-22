@@ -11,6 +11,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [question bank, reuse questions, Industrial Guided Task Manager, IGT standard]
 breadcrumb: [Industrial Guided Tasks, Explore, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Question bank in Industrial Guided Tasks

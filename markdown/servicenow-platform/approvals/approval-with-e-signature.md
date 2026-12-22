@@ -82,7 +82,7 @@ The Approval with e-Signature plugin \(com.glide.e\_signature\_approvals\) allow
 -   **[De-activate e-signatures](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/approvals/r_DeactivateESignatures.md)**  
 Use this procedure to de-activate e-signatures.
 -   **[Select an approval table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/approvals/t_SelectAnApprovalTable.md)**  
-By default, activating the Approval with E-signature plugin enables e-signature for all tables for which an approval exists.
+By default, activating the Approval with E-signature plugin enables e-signature for the Change Request \[change\_request\] and Standard Change Proposal \[std\_change\_proposal\] tables.
 -   **[Set up an approval from a local database](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/approvals/t_SetUpAnApprovalFromALocalDb.md)**  
 Enable users to authorize e-signature approvals using local database credentials.
 -   **[Use Multi-Provider SSO to set up an SSO approval for a SAML 2.0 authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/approvals/sso-esignature-approval-SAML.md)**  

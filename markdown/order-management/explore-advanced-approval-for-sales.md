@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [explore]
 breadcrumb: [Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Advanced Approval Management

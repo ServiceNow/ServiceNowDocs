@@ -26,7 +26,7 @@ Roles
 
 </th></tr></thead><tbody><tr><td>
 
-[AWA](https://www.servicenow.com/docs/access?context=roles_awa&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[AWA](https://servicenow-development.fluidtopics.net/access?context=roles_awa&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -40,7 +40,7 @@ AWA manager \[awa\_manager\]
 
 </td></tr><tr><td>
 
-[Customer Service Management](https://www.servicenow.com/docs/access?context=roles_customerservicemanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Customer Service Management](https://servicenow-development.fluidtopics.net/access?context=roles_customerservicemanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -80,7 +80,7 @@ Recipients list user \[sn\_publications\_recipients\_list\_user\]
 
 </td></tr><tr><td>
 
-[Data Management](https://www.servicenow.com/docs/access?context=roles_datamanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Data Management](https://servicenow-development.fluidtopics.net/access?context=roles_datamanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -88,7 +88,7 @@ Data Management tools admin \[data\_mgt\_tools\_admin\]
 
 </td></tr><tr><td>
 
-[Document Intelligence](https://www.servicenow.com/docs/access?context=roles_documentintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Document Intelligence](https://servicenow-development.fluidtopics.net/access?context=roles_documentintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -104,7 +104,7 @@ DocIntel Manager \[sn\_docintel.manager\]
 
 </td></tr><tr><td>
 
-[Document Services](https://www.servicenow.com/docs/access?context=roles_documentservices&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Document Services](https://servicenow-development.fluidtopics.net/access?context=roles_documentservices&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -112,7 +112,7 @@ Administrator \[platform\_document\_management\_admin\]
 
 </td></tr><tr><td>
 
-[Hermes Messaging Service](https://www.servicenow.com/docs/access?context=roles_hermesmessagingservice&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Hermes Messaging Service](https://servicenow-development.fluidtopics.net/access?context=roles_hermesmessagingservice&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -124,7 +124,7 @@ Kafka namespace administrator \[kafka\_namespace\_admin\]
 
 </td></tr><tr><td>
 
-[IDR](https://www.servicenow.com/docs/access?context=roles_idr&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Instance Data Replication](https://servicenow-development.fluidtopics.net/access?context=roles_idr&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -136,7 +136,7 @@ IDR rest \[idr\_rest\]
 
 </td></tr><tr><td>
 
-[Knowledge Management](https://www.servicenow.com/docs/access?context=roles_knowledgemanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Knowledge Management](https://servicenow-development.fluidtopics.net/access?context=roles_knowledgemanagement&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -162,7 +162,7 @@ KCS publisher \[kcs\_publisher\]
 
 </td></tr><tr><td>
 
-[MetricBase](https://www.servicenow.com/docs/access?context=roles_metricbase&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[MetricBase](https://servicenow-development.fluidtopics.net/access?context=roles_metricbase&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -178,7 +178,7 @@ MetricBase REST put \[clotho\_rest\_put\]
 
 </td></tr><tr><td>
 
-[Predictive Intelligence](https://www.servicenow.com/docs/access?context=roles_predictiveintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Predictive Intelligence](https://servicenow-development.fluidtopics.net/access?context=roles_predictiveintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -190,7 +190,7 @@ ML Report User \[ml\_report\_user\]
 
 </td></tr><tr><td>
 
-[Reporting](https://www.servicenow.com/docs/access?context=roles_reporting&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Reporting](https://servicenow-development.fluidtopics.net/access?context=roles_reporting&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -208,7 +208,7 @@ Report description administrator \[report\_description\_admin\]
 
 </td></tr><tr><td>
 
-[Service Catalog](https://www.servicenow.com/docs/access?context=roles_servicecatalog&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Service Catalog](https://servicenow-development.fluidtopics.net/access?context=roles_servicecatalog&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -224,7 +224,7 @@ Catalog builder editor \[catalog\_builder\_editor\]
 
 </td></tr><tr><td>
 
-[Service Portal](https://www.servicenow.com/docs/access?context=roles_serviceportal&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Service Portal](https://servicenow-development.fluidtopics.net/access?context=roles_serviceportal&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -238,7 +238,7 @@ Portal analytics viewer \[portal\_analytics\_viewer\]
 
 </td></tr><tr><td>
 
-[Task Intelligence](https://www.servicenow.com/docs/access?context=roles_taskintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Task Intelligence](https://servicenow-development.fluidtopics.net/access?context=roles_taskintelligence&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
@@ -250,11 +250,11 @@ Task Intelligence Analyst \[tia\_analyst\]
 
 </td></tr><tr><td>
 
-[Virtual Agent](https://www.servicenow.com/docs/access?context=roles_virtualagent&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
+[Virtual Agent](https://servicenow-development.fluidtopics.net/access?context=roles_virtualagent&version=australia&pubname=australia-roles-by-product&ft:locale=en-US)
 
 </td><td>
 
-ServiceNow Otto for Creator \[now.assist.creator\]
+Now Assist for Creator \[now.assist.creator\]
 
 Issue auto resolution administrator \[iar\_admin\]
 

@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing and Procurement Operations reference
@@ -39,7 +40,7 @@ The primary data tables for Sourcing and Procurement Operations store important 
 -   **[Sourcing and Procurement Operations glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/spo-glossary.md)**  
 Learn about the terms and concepts used in Sourcing and Procurement Operations \(SPO\).
 -   **[Address deletion permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/address-deletion-access-control.md)**  
-Only the user who saved a delivery address can delete it. If you shop on behalf of another user, you have the same ability to delete addresses saved under that account.
+Delivery addresses can be deleted only by the user who saved them or by a delegated shopper acting on behalf of that user.
 
 **Parent Topic:**[Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/psm-overview.md)
 

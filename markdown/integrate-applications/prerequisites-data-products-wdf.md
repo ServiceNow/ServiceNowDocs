@@ -22,7 +22,7 @@ Build and test data interfaces and data products in a development or subproducti
 
 The following roles are required to work with data products:
 
--   df\_data\_steward: Required to create and manage data interfaces in Data Workbench.
+-   data\_interface\_author: Required to create and manage data interfaces in Data Workbench.
 -   data\_product\_admin: Required to create, update, and publish data products.
 -   data\_product\_user: Read-only access. Required for consumers who query published data products.
 

@@ -18,7 +18,7 @@ Change models help streamline change requests by tailoring a fit-for-purpose pro
 
 Change models define the process for managing specific change use cases. A model-based approach simplifies change implementation and improves change governance. Change models help record only the data needed for the specific change use case more efficiently and then use this data for risk evaluation and change approval decisions.
 
-Change models are defined using several elements such as change states, change state transitions, approval policies, and change templates. These elements are managed as individual records and can be reused across different models. For more information, see [Enhanced change data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/change-data-model.md).
+Change models are defined using several elements such as change states, change state transitions, approval policies, and change templates. These elements are managed as individual records and can be reused across different models. For more information, see .
 
 By default, the following models are provided as examples for ITIL mode 1 and mode 2 processes.
 
@@ -41,10 +41,12 @@ The following change models are based on the federated change types that combine
 -   App: Change model used for application based change requests that skip the assessment state.
 -   Low Risk: Change model used for low risk based changes.
 -   Patching: Change model used for low risk defect and patching related changes.
+-   Change Registration: Used to capture change requests in an external system. There are no approvals associated with this model.
+-   Site Reliability Ops: Used for site reliability operations.
 
-Change models can be tailored to address specific use cases and role-based access is configured to maintain compliance and mitigate risks. Change models can be made available while creating new change requests and standard information for specific fields can be configured to be displayed when a new change request is created using the model.
+Each change model addresses a specific use case and uses role-based access to maintain compliance and mitigate risks. When a change model is available during change request creation, it can display standard information in specific fields of the new change request.
 
-Define fields that are displayed for change requests created using the change model. For more information, see [Create a Change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/create-a-change-model.md).
+The change models provided by default are examples and might not cover every use case in your organization. To support your change processes, create your own change models based on your requirements. For more information, see [Create a Change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/create-a-change-model.md).
 
 Change models can be configured so that each change can go through a series of states based on the use case. For example, a normal change would go through all major assessment and approval states, while an emergency change would skip some states for emergency handling and quicker resolution.
 
@@ -55,7 +57,7 @@ After creating a change model, you can create a change template for the model to
 -   **[Change Models properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/change-models-properties.md)**  
 Configure the Change Models properties to access the Change models capabilities when creating a Change request.
 -   **[Create a user criteria record for Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/create-user-criteria.md)**  
-Create a user criteria record and add it to a change model to control which users can view and use that change model.
+Create a user criteria record to control user access to widgets.
 
 **Parent Topic:**[Exploring Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/exploring-change-management.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-08-06"
 reading_time_minutes: 5
 keywords: [win probability, opportunity scoring, score and insights, predictive intelligence]
 breadcrumb: [Opportunity Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up ML-based opportunity scoring and insights

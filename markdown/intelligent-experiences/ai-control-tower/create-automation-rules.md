@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-03-28"
 reading_time_minutes: 1
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an Automation rule
@@ -22,7 +22,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configuration** &gt; **Controls** &gt; **Automation rules**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configuration** &gt; **Controls** &gt; **Automation rules**.
 
 2.  Select **+Create new**.
 

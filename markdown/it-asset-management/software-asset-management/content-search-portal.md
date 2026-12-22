@@ -1,6 +1,6 @@
 ---
 title: Content Library portal for Software Asset Management
-description: The Content Library portal gives you visibility into the data stored in the Content Library as part of the IT Asset Management Content Service via an intuitive user interface.
+description: The Content Library portal gives you visibility into the data stored in the Content Library as part of the IT Asset Management Content Service through a user interface.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/content-search-portal.html
 release: australia
@@ -9,12 +9,13 @@ classification: software-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [content library portal, content lookup, software content, software publisher, software product, discovery map, DMAP, publisher part number, PPN, software product life cycle, software metrics, cumulative trend, AI search, historical data collection, content service, sam\_user role]
 breadcrumb: [Software Asset Workspace, Explore, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Content Library portal for Software Asset Management
 
-The Content Library portal gives you visibility into the data stored in the Content Library as part of the IT Asset Management Content Service via an intuitive user interface.
+The Content Library portal gives you visibility into the data stored in the Content Library as part of the IT Asset Management Content Service through a user interface.
 
 The Content Library is a repository of software product names and all additional information such as software product lifecycle dates, discovery maps, and publisher part numbers \(PPNs\). This information is stored in different tables in the Content Library. For more details on the Content Service, see [Software Asset Management Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/c_SAMContentService.md).
 
@@ -22,31 +23,68 @@ The Content library portal application is available in the ServiceNow Store. Aft
 
 The Content Library portal enables you to do the following:
 
--   Search for a speciﬁc software publisher, product, Discovery Map, life cycle, and PPN.
+-   Search for a specific software publisher, product, Discovery Map, life cycle, and PPN.
 -   View the entire list of software publishers, products, lifecycles, PPNs, and Discovery Maps in the Content Service.
--   View additional details related to software products such as software version, and software product life cycles.
+-   View additional details related to software products such as software version and software product life cycles.
 -   View the days remaining for the next content update.
 
 Access the Content Library portal by navigating to **Software Asset Workspace** &gt; **Content lookup**.
 
-**Note:** After installing the Content library portal application, when you access Content Library portal for the first time, the charts aren’t populated on the page due to the absence of historical data. To load the charts, execute the Historical Data Collection jobs. For details, see the [Historical Data Collection job](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2229665) article in the Now Support Knowledge Base.
+**Note:** After installing the Content library portal application, when you access Content Library portal for the first time, the charts aren't populated on the page due to the absence of historical data. To load the charts, execute the Historical Data Collection jobs. For details, see the [Historical Data Collection job \[KB2229665\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2229665) article in the Now Support Knowledge Base.
+
+## Roles and content tabs
+
+Your roles and the installed applications determine which content tabs you can view in the following table.
+
+<table id="table_content_tabs_by_role"><thead><tr><th>
+
+Role
+
+</th><th>
+
+Installed applications
+
+</th><th>
+
+Content tabs you can view
+
+</th></tr></thead><tbody><tr><td>
+
+sam\_user
+
+</td><td>
+
+Software Asset Management Professional
+
+</td><td>
+
+-   Software Overview
+-   Software Publishers
+-   Software Products
+-   Software DMAPs
+-   Software Lifecycles
+-   Software PPNs
+
+</td></tr><tr><td>
+
+sam\_user and asset
+
+</td><td>
+
+Software Asset Management Professional and Hardware Asset Management
+
+</td><td>
+
+Software tabs and hardware content tabs
+
+</td></tr></tbody>
+</table>For more information about the Hardware Asset Management Content Library portal, see [Content lookup portal for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/content-lookup-ham.md). To install the application and its plugins, see [Install Content library portal for Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/install-contentlookup.md).
 
 \[Omitted image "contentlookup.png"\] Alt text: Software Content library portal displaying software content information
 
-On the Content Library portal, you can view the information based on the applications that are installed.
+The Content Library portal uses the AI search functionality and helps you search for a specific software publisher, product, Discovery Maps, life cycles, and PPNs.
 
--   If only the Software Asset Management Professional application is installed and you have the sam\_user role, you can view the following tabs showing the data stored in the Software Asset Management Content Service:
-    -   Software Overview
-    -   Software Publishers
-    -   Software Products
-    -   Software DMAPs
-    -   Software Lifecycles
-    -   Software PPNs
--   If both Software Asset Management Professional and Hardware Asset Management applications are installed and you have both sam\_user and asset roles, you can view both software and hardware content tabs. For more information about the Hardware Asset Management Content Library portal, see the [Content lookup portal for Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/content-lookup-ham.md).
-
-The Content Library portal uses the AI search functionality and helps you to search for a specific software publisher, product, Discovery Maps, life cycles, and PPNs.
-
-After you enter your search criteria in the search bar, the search results are listed with the most relevant matches at the top. Using the Filters section, you narrow down the result further.
+After you enter your search criteria in the search bar, the search results are listed with the most relevant matches at the top. Using the Filters section, you narrow the results further.
 
 Based on your search criteria, the information in the Content Service is pulled from multiple tables, such as:
 

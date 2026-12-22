@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-11-01"
 reading_time_minutes: 2
 keywords: [task modules, AI specialist, deflect, investigate, remediate, configure]
-breadcrumb: [Onboard the AIOps specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Onboard the AIOps specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
 # Configure task modules for the AIOps AI Specialist
@@ -48,11 +48,15 @@ Role required: evt\_mgmt\_admin or evt\_aiops\_manager
 
     3.  Enable **Impact Analysis** if you want the AI to assess which services and business services are affected.
 
-    4.  Under **Knowledge Sources**, select the knowledge bases you want the AI Specialist to reference during investigation.
+    4.  Enable **Investigate with observability tools** to gather additional context from the tool that generated the alert.
+
+        To use this option, configure your observability tools to work with the AIOps AI specialist. See [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/configure-integration-agents-for-now-assist.md).
+
+    5.  Under **Knowledge Sources**, select the knowledge bases you want the AI Specialist to reference during investigation.
 
         Including relevant knowledge sources improves the quality of the AI's probable cause assessment. Select the sources your operators already use for alert investigation.
 
-    5.  Select **Save**.
+    6.  Select **Save**.
 
 3.  Configure the Remediate module.
 
@@ -69,7 +73,7 @@ Role required: evt\_mgmt\_admin or evt\_aiops\_manager
 
 ## Example
 
-**Tip:** A team new to AI Specialists starts with only Investigate enabled, with root cause and impact analysis on, and Noise Reduction and Remediate off. After two weeks, they review the AI's findings, confirm accuracy, and then enable Noise Reduction. Once they validate automation in an KB, they enable Remediate. This phased approach builds team confidence before expanding AI autonomy.
+**Tip:** A team new to the AIOps AI specialist starts with only Investigation enabled and Noise reduction and Remediation off. After two weeks, they review the AI findings, confirm accuracy, and then enable Noise reduction. Once they validate automation in a KB, they enable Remediation. This phased approach builds team confidence before expanding AI autonomy.
 
 ## What to do next
 

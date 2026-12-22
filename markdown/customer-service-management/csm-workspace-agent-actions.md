@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/csm-workspace-agent-actions.html
 release: australia
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-10"
 reading_time_minutes: 7
 breadcrumb: [CSM Configurable Workspace features, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -28,6 +28,8 @@ Use visual indicators in CSM Configurable Workspace such as icons and background
 -   Tooltips identify each updated field.
 
 Field updates include manual changes made by the agent, by the application of a template, or automatic updates made by AI. These visual indicators are removed when the agent saves the form.
+
+\[Omitted image "csm-config-workspace-unsaved-field-indicators.png"\] Alt text: Case form in CSM Configurable Workspace. The Channel field has been changed but not saved, so a dot icon appears next to the field label and on the record tab, and the field has a colored background.
 
 This feature is available for the following CSM Configurable Workspace [record pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-config-workspace-record-pages.md):
 
@@ -64,11 +66,12 @@ This feature is available on the following CSM Configurable Workspace record pag
 The editable record header feature includes the following benefits:
 
 -   The system validates the text entered in the record header field.
+-   Agents can enter up to 160 characters in the record header field.
 -   The **Short description** field \(primary field\) automatically updates with the changes made in the record header field.
--   Changes to the record header field are saved when the agent saves the record.
+-   Changes to the record header field are saved only when the agent saves the record.
 -   Empty record header fields display placeholder text. For example, default placeholder text such as **Enter short description here** is displayed for new record forms.
 -   The text in the record header field is truncated if it is longer than the field width. Hovering over the field displays the full text.
--   Editing permissions for the record header field are restricted to authorized agent roles.
+-   Agents can edit the record header field on the record pages that they can access. For example, the Front-line case page is available to users with the front-line agent role \(sn\_cwf\_wrkspc.frontline\_agent\), and the CSM default record page is available to users with agent or manager roles.
 
 **Note:** The record header is not editable if the form field used as the record header is either read-only or not present on the form.
 

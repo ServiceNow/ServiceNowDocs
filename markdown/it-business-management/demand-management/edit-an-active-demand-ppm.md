@@ -29,15 +29,15 @@ Role required: snc\_internal
 
 2.  Open a demand from **My Demands** or **Requests**.
 
-<table id="choicetable_dx3_nxp_jkc"><thead><tr><th align="left" id="d64679e108">
+<table id="choicetable_dx3_nxp_jkc"><thead><tr><th align="left" id="d67464e108">
 
 Goal
 
-</th><th align="left" id="d64679e111">
+</th><th align="left" id="d67464e111">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d64679e117">
+</th></tr></thead><tbody><tr><td id="d67464e117">
 
 **From My Demands**
 
@@ -49,7 +49,7 @@ Action
     2.  Select a demand from the list.
 
 
-</td></tr><tr><td id="d64679e143">
+</td></tr><tr><td id="d67464e143">
 
 **From Requests**
 

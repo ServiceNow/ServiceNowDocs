@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Zoom extension for Omnichannel Callback, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Setting up Zoom extension for Omnichannel Callback

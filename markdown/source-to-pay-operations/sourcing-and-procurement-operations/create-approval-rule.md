@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 5
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create an approval rule
@@ -138,7 +139,7 @@ Approval sequence
 
 </td><td>
 
-Sequence in which the approval rules should be triggered. For more information on this, see [Approval rule grouping and sequencing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/approval-rule-sequencing.md).
+Determines whether approval requests are sent all at once or one at a time. Select **Send Approvals in Parallel** to send them to all approvers at the same time, or **Send Approvals Sequentially** to send them one at a time. To trigger several rules in a defined order, see [Approval rule grouping and sequencing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/approval-rule-sequencing.md).
 
 </td></tr><tr><td>
 
@@ -146,7 +147,30 @@ Approval required from
 
 </td><td>
 
-Determines the managers who should receive the approval request during the purchase requisition process.
+Determines whether all approvers must approve or any one approver can approve. Select **All Approvers Must Approve** or **Any Approver Can Approve**.
+
+</td></tr><tr><td>
+
+Send approval request to
+
+</td><td>
+
+Determines who receives the approval request. The options are:
+
+ -   **Direct Manager**
+-   **Most Senior Manager**
+-   **All Managers in Hierarchy**
+-   **All Users up to the User with Authorized Code**
+-   **Most Junior User with an Authorized Code**
+ The first three options apply to Managerial Hierarchy rules. The last two apply to Managerial Job Code Hierarchy rules. For more information, see [Approval rule types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/approval-rule-types.md).
+
+</td></tr><tr><td>
+
+Up to job level
+
+</td><td>
+
+Highest job level to which the approval request is sent. It applies to Managerial Hierarchy rules that send the request to the most senior manager or to all managers in the hierarchy. If you leave it empty, the rule continues to the top of the management chain.
 
 </td></tr><tr><td>
 
@@ -158,19 +182,19 @@ Determines if self-approval is to be enabled. By default, this flag is checked o
 
 </td></tr><tr><td>
 
-Purchasing user
+Purchasing user \(deprecated\)
 
 </td><td>
 
-User for whom approvals are triggered.
+User for whom approvals are triggered. This field is deprecated.
 
 </td></tr><tr><td>
 
-Send approval to purchasing users
+Send approval to purchasing user's \(deprecated\)
 
 </td><td>
 
-Options to send an approval dynamically to a user or group related to the purchasing user.
+Options to send an approval dynamically to a user or group related to the purchasing user. This field is deprecated.
 
 </td></tr><tr><td>
 
@@ -182,27 +206,11 @@ One or more job codes that can automatically approve purchases up to the specifi
 
 </td></tr><tr><td>
 
-Approved purchasing limit
+Approval limit
 
 </td><td>
 
 Reference currency threshold within which users with the specified job codes can approve purchase requisitions.
-
-</td></tr><tr><td>
-
-Approval routing method
-
-</td><td>
-
-Method of routing the approvals. The options are sequentially and in parallel.
-
-</td></tr><tr><td>
-
-Approval decision method
-
-</td><td>
-
-Method of approving the rule. You can select if all approvers must approve the rule or any approver can approve it.
 
 </td></tr><tr><td>
 

@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure Sourcing and Procurement Operations
@@ -43,7 +44,7 @@ Role required: admin
     |Choice|Description|
     |------|-----------|
     |**Configuration Summary in the left navigation pane**|Provides a summary of configuration activity and progress across modules.|
-    |**Configure with AI**|Opens ServiceNow Otto to configure the selected item. Availability depends on whether that configuration item supports agent assistance. For more information about the ServiceNow Otto panel and the configuration page options in general, see [Understand the Configuration page flow in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-configure-il.md).|
+    |**Configure with AI**|Opens ServiceNow Otto to configure the selected item. Availability depends on whether that configuration item supports agent assistance.|
     |**Configurations under Platform and Procurement Case Management in the left navigation pane**|For each module, view the default configuration \(if available\) and modify it if necessary. For the configuration areas available under Procurement Case Management, see [Configuring case management in Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/configuring-case-management-spo.md).|
     |**Package and download**|Packages configuration changes into an update set and downloads it, for promotion to another instance.|
 
@@ -58,7 +59,7 @@ Configure case types, routing rules, specialist workspace, notifications, and AI
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -70,13 +71,13 @@ Configure case types, routing rules, specialist workspace, notifications, and AI
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

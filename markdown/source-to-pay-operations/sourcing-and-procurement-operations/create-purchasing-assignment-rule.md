@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create a purchasing assignment rule
@@ -70,7 +71,11 @@ Conditions
 
 Combination of conditions that must be met before the task is assigned to a user or group. You must add at least one filter condition, select a field type, and specify a value, for the condition to be set.
 
- **Note:** The rule is applied only if the task is not already assigned to another user or group.
+ **Note:**
+
+The rule is applied only if the task is not already assigned to another user or group.
+
+Negotiations are assigned by default to the user who creates them. When a negotiation is created from the sourcing intake playbook, the creating user is System, so **Assigned to** is set to System and a purchasing assignment rule is not applied to the negotiation. You can assign the negotiation to a user or group by updating the **Assigned to** or **Assignment group** field on the negotiation record.
 
 </td></tr></tbody>
 </table>5.  Select the **Assign To** tab and fill in the fields.

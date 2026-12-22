@@ -28,15 +28,15 @@ A test is a set of conditions or steps that determine whether a feature works co
 
 1.  Create a test using either of the following options.
 
-<table id="choicetable_fmy_53j_5cb"><thead><tr><th align="left" id="d314262e67">
+<table id="choicetable_fmy_53j_5cb"><thead><tr><th align="left" id="d321101e67">
 
 Option
 
-</th><th align="left" id="d314262e70">
+</th><th align="left" id="d321101e70">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d314262e76">
+</th></tr></thead><tbody><tr><td id="d321101e76">
 
 **From Test Management 2.0**
 
@@ -46,7 +46,7 @@ Description
 2.  To create a test, click **New**.
 
 
-</td></tr><tr><td id="d314262e106">
+</td></tr><tr><td id="d321101e106">
 
 **From Agile Development 2.0**
 

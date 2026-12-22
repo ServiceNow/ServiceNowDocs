@@ -1,5 +1,5 @@
 ---
-title: Activate the business rule for the Triage legal requests agentic workflow
+title: Activate business rule for the Triage legal requests agentic workflow
 description: Activate the business rules for the Triage legal requests agentic workflow in the ServiceNow Otto for Legal Service Delivery \(LSD\) application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/legal-request-management/lsd-agentic-config-BR.html
@@ -7,13 +7,15 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, ServiceNow Otto, generative AI]
-breadcrumb: [Configure agentic workflow, Configure AI capabilities for LSD, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Configure Triage request agentic workflow, Configure AI capabilities, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
-# Activate the business rule for the Triage legal requests agentic workflow
+# Activate business rule for the Triage legal requests agentic workflow
 
 Activate the business rules for the Triage legal requests agentic workflow in the ServiceNow Otto for Legal Service Delivery \(LSD\) application.
 

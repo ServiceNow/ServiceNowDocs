@@ -1,6 +1,6 @@
 ---
 title: Accounts Payable Operations integration with Document Intelligence
-description: Accounts Payable Operations integration with Document Intelligence \(com.sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
+description: Accounts Payable Operations integration with Document Intelligence \(sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/accounts-payable-operations/apo-docintel-integration.html
 release: australia
@@ -15,7 +15,7 @@ breadcrumb: [Explore, Accounts Payable Operations, Finance and Supply Chain]
 
 # Accounts Payable Operations integration with Document Intelligence
 
-Accounts Payable Operations integration with Document Intelligence \(com.sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
+Accounts Payable Operations integration with Document Intelligence \(sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
 
 Accounts Payable Operations integration with Document Intelligence uses the capabilities of the ServiceNow® Document Intelligence application to quickly and accurately extract information from invoice documents that are received as attachment via email, and creates invoice records in the Accounts Payable Operations application.
 

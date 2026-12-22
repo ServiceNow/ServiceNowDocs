@@ -11,6 +11,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 4
 keywords: [Renewal request, Work on renewal, Renewal workflow, Contract fulfiller]
 breadcrumb: [Contract renewals, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a renewal request
@@ -67,15 +69,15 @@ Identify the legal and contract requests created for renewal using the following
 
 3.  Modify the legal request.
 
-<table id="choicetable_renewal-modify"><thead><tr><th align="left" id="d659020e226">
+<table id="choicetable_renewal-modify"><thead><tr><th align="left" id="d669756e230">
 
 Options
 
-</th><th align="left" id="d659020e229">
+</th><th align="left" id="d669756e233">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d659020e235">
+</th></tr></thead><tbody><tr><td id="d669756e239">
 
 **Add collaborators**
 
@@ -83,7 +85,7 @@ Steps
 
 Add collaborators in the **Collaborators** field to get help from other fulfillers. Collaborators are notified by email.**Note:** Users with the sn\_lg\_contracts.contracts\_fulfiller role are listed in the **Collaborators** field.
 
-</td></tr><tr><td id="d659020e252">
+</td></tr><tr><td id="d669756e256">
 
 **Update watch list and requested for**
 

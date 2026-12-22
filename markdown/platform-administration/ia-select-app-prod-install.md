@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-26"
 reading_time_minutes: 3
-breadcrumb: [Mandatory and optional app selection modal, Administer, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Mandatory and optional app selection modal, Administer, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
 # Select apps during product installation

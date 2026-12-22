@@ -36,6 +36,7 @@ The Purchase Order Confirmation Line \[sn\_poem\_po\_confirmation\_line\] table 
 |Created by|String|Supplier contact who created this purchase order confirmation.|
 |Confirmation status|Choice|Confirmation status provided by the supplier for this order line and quantity.|
 |Sequence number|String|An identifier used to define sequence order when multiple confirmation segments for the same purchase order line are present.|
+|Current|True/False|Indicates whether this confirmation line is used to calculate the confirmation status and confirmability of the purchase order line. Set to false when a newer confirmation for the same purchase order line supersedes this line.|
 |Updates|Integer|Number of fields edited every time the record is updated.|
 |Unit|Reference|Unit of measure of this confirmation line.|
 

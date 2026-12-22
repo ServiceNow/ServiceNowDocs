@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-10-13"
 reading_time_minutes: 1
+keywords: [column filters, data visualization library, library filtering]
 breadcrumb: [View, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

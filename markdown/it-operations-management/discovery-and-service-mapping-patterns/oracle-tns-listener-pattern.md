@@ -7,8 +7,8 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-08-05"
-reading_time_minutes: 1
+last_updated: "2026-11-22"
+reading_time_minutes: 2
 keywords: [Oracle TNS Listener pattern-based discovery, TNS Listener, Oracle patterns, application pattern]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -17,6 +17,8 @@ breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by
 
 Discovery and Service Mapping Patterns uses the Oracle - TNS Listener pattern to find Transparent Network Substrate \(TNS\) Listener instances running on Windows servers. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 
+Starting with version 1.37.0 of Discovery and Service Mapping Patterns, the Oracle - TNS Listener pattern creates Oracle Database Listener \[cmdb\_ci\_db\_ora\_listener\] CIs. In earlier versions, the pattern created Application \[cmdb\_ci\_appl\] CIs. If you ran the pattern before version 1.37.0, the Application records that it created remain in the CMDB, but they are no longer updated. To remove these records, see [Delete CIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/delete-class-records-ci-class-mgr.md).
+
 ## Pattern-based discovery and mapping requirements
 
 -   **Verify that the following applications are up to date**
@@ -24,6 +26,10 @@ Discovery and Service Mapping Patterns uses the Oracle - TNS Listener pattern to
     -   Visibility Content
     -   CMDB CI Class Models
     -   ITOM Content Service
+-   **Activate the ITOM Content Service classifier**
+
+    The classifier for this pattern is inactive by default. Activate it only if you want to discover this product. For more information, see [Enable discovery with ITOM Content Service]().
+
 -   **Create Windows credentials**
 
     For more information, see [Windows credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/r_WindowsCredentialsForm.md).
@@ -60,11 +66,11 @@ The Oracle - TNS Listener pattern creates the following relationships and refere
 
 |CI|Relationship|CI|
 |---|------------|---|
-|Application \[cmdb\_ci\_appl\]|Runs on::Runs|Windows Server \[cmdb\_ci\_win\_server\]|
+|Oracle Database Listener \[cmdb\_ci\_db\_ora\_listener\]|Runs on::Runs|Windows Server \[cmdb\_ci\_win\_server\]|
 
 |CI|Field|Referenced CI|
 |---|-----|-------------|
-|Application \[cmdb\_ci\_appl\]|Software Install \[software\_install\]|Software Installation \[cmdb\_sam\_sw\_install\]\*|
+|Oracle Database Listener \[cmdb\_ci\_db\_ora\_listener\]|Software Install \[software\_install\]|Software Installation \[cmdb\_sam\_sw\_install\]\*|
 
 \* Populated only when a Software Asset Management plugin is activated.
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-10-02"
 reading_time_minutes: 2
 breadcrumb: [Industrial Centerlines, Explore, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Setting plans and specifications

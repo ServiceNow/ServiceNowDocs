@@ -60,10 +60,10 @@ After you have enabled either Dynamic Translation or native translation, transla
 
 Multilingual service is enabled for ServiceNow Otto applications.
 
--   **[Multilingual service for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/translation-for-now-assist.md)**  
-Now Assist applications use the multilingual capabilities of large language models \(LLMs\) to translate user-generated content.
--   **[Microsoft Azure OEM for Dynamic Translation in Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/dynamic-translation-na-ms-azure-oem.md)**  
-Support multi-language input in Now Assist applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
+-   **[Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/translation-for-now-assist.md)**  
+AI applications use the multilingual capabilities of large language models \(LLMs\) to translate user-generated content.
+-   **[Microsoft Azure OEM for Dynamic Translation in AI Applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/dynamic-translation-na-ms-azure-oem.md)**  
+Support multi-language input in AI applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
 
 **Parent Topic:**[AI Admin Hub Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-now-assist-admin-settings.md)
 

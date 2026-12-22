@@ -1,20 +1,21 @@
 ---
 title: Add Zscaler Internet Access URL category lists
-description: Add the URL categories that are available in the Zscaler Internet Access product to the ServiceNow AI Platform instance to specify an action for each URL so that you have easy access for granular filtering and policy creation.
+description: Add Zscaler URL categories to your ServiceNow AI Platform instance to set an action for each URL and simplify filtering and policy creation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/create-zscaler-internet-access-url-category-manually.html
 release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-07"
 reading_time_minutes: 2
+keywords: [URL category list, Zscaler Internet Access, URL filtering]
 breadcrumb: [Security Incident Response integration with Zscaler, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Add Zscaler Internet Access URL category lists
 
-Add the URL categories that are available in the Zscaler Internet Access product to the ServiceNow AI Platform instance to specify an action for each URL so that you have easy access for granular filtering and policy creation.
+Add Zscaler URL categories to your ServiceNow AI Platform instance to set an action for each URL and simplify filtering and policy creation.
 
 ## Before you begin
 
@@ -30,9 +31,9 @@ The URL categories that you add in the ServiceNow AI Platform instance should al
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ZScaler Integration** &gt; **ZScaler URL Category Lists**.
+1.  Navigate to **All** &gt; **Zscaler Integration** &gt; **Zscaler URL Category Lists**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -76,7 +77,7 @@ Expiration Period \(days\)
 
 Expiration period of the URL category list. 0 \(by default\) indicates that the URL category list entry never expires.
 
- By changing this value, any observable that was added to this URL category is active for the number of days that you enter. You can enter a minimum value of 1.
+ By changing this value, any observable that was added to this URL category is active for the number of days that you enter. Enter 0 for no expiry, or 1 or more days.
 
  For example, if you set the expiration period to 30 days, the entries are removed from the category list after 30 days.
 
@@ -117,7 +118,7 @@ Description
 Description of the Zscaler URL category list. Use this field for adding more details about the URL category record.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
     A successful submission triggers an email notification to the approval group.
 

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 2
 breadcrumb: [Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Browse punchout and native catalog items from the Categories and Suppliers lists in Shopping Hub \(SH\)

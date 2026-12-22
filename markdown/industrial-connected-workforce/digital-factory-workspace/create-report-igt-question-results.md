@@ -11,6 +11,7 @@ last_updated: "2026-09-25"
 reading_time_minutes: 1
 keywords: [Industrial Guided Tasks, question results, create report]
 breadcrumb: [Industrial Guided Tasks, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Create a report on IGT question results

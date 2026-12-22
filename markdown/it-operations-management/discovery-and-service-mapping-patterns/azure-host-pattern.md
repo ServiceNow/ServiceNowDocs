@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Azure Host, Azure discovery, Azure Dedicated Host, Azure patterns, Host pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -34,16 +34,19 @@ Discovery populates the data in the CMDB when running the Azure - Host \(LP\) pa
 |Is Virtual \[virtual\]|Indicates whether this is a virtual host. Value is set to false.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Host \(LP\) pattern creates these relationships to support Azure Host discovery.
+The Azure - Host \(LP\) pattern creates these relationships and references to support Azure Host discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Host \[cmdb\_ci\_cloud\_host\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Host \[cmdb\_ci\_cloud\_host\]|
 |Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|Runs on::Runs|Host \[cmdb\_ci\_cloud\_host\]|
-|Key Value \[cmdb\_key\_value\]|References|Host \[cmdb\_ci\_cloud\_host\] or Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Host \[cmdb\_ci\_cloud\_host\] or Virtual Machine Instance \[cmdb\_ci\_vm\_instance\]|
 
 ## Azure Tag discovery
 

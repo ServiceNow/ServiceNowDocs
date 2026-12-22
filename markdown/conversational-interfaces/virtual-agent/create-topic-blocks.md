@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 7
 keywords: [Reusable, Topic, Block, Virtual Agent, subflow, conversations]
 breadcrumb: [Maximizing code reuse with topic blocks, Exploring other Virtual Agent features, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create a reusable topic block

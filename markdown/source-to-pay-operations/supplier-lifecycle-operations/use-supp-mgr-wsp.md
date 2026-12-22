@@ -20,13 +20,13 @@ As a supplier manager, use the Source-to-Pay Workspace to import or create suppl
 
 -   **[Create a supplier from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/new-supplier.md)**  
 Create a supplier to quickly onboard the supplier using playbooks and start purchasing goods and services.
--   **[Manage supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)**  
+-   **[Managing supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)**  
 As a supplier manager, view all the information about a supplier, view supplier locations, manage cases, and view procurement information.
 -   **[Manage internal stakeholders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/manage-internal-stakeholders.md)**  
 Internal stakeholders represent key relationship types associated with a supplier such as Business owner, Category manager, or Procurement manager. Mapping internal stakeholders to a unique relationship type enhances governance data visibility and facilitates effective relationship management with a supplier.
 -   **[Manage supplier contacts from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-contacts-smw.md)**  
 Add or remove supplier contacts, elevate access or remove elevated access to contacts from the Source-to-Pay Workspace.
--   **[Manage supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)**  
+-   **[Managing supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md)**  
 You can create and manage supplier cases for suppliers in the Source-to-Pay Workspace.
 -   **[Manage supplier tasks from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-tasks.md)**  
 You can create and manage tasks for suppliers and internal users in the Source-to-Pay Workspace.

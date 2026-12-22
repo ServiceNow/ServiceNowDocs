@@ -28,15 +28,15 @@ Role required: evt\_mgmt\_admin
 
 2.  Handle a single CI candidate or multiple CI candidates together.
 
-<table id="choicetable_ywx_ypy_qrb"><thead><tr><th align="left" id="d92266e103">
+<table id="choicetable_ywx_ypy_qrb"><thead><tr><th align="left" id="d97672e103">
 
 Option
 
-</th><th align="left" id="d92266e106">
+</th><th align="left" id="d97672e106">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d92266e112">
+</th></tr></thead><tbody><tr><td id="d97672e112">
 
 **Take action on a single CI candidate**
 
@@ -56,7 +56,7 @@ The CI is added to the CMDB. In the CMDB table for the relevant class type, the 
     -   If the CI candidate is irrelevant, delete it by selecting **Delete**.
 
 
-</td></tr><tr><td id="d92266e182">
+</td></tr><tr><td id="d97672e182">
 
 **Take action on multiple CI candidates at the same time**
 

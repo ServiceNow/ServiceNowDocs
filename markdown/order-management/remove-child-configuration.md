@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [remove configurable product, remove child configuration, solution, buyer]
 breadcrumb: [Using ServiceNow CPQ, ServiceNow CPQ Configurator, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Remove a configurable product from a solution

@@ -23,22 +23,24 @@ Create an extension project in Lux Lab to add pages and widgets to an experience
 
 ## Procedure
 
-1.  Select the project name in the title bar.
+1.  Start a new project in one of the following ways:
 
-2.  Select **New Project**.
+    -   Select the name of the current project to open the project menu, and then select **New Project**.
+    -   If no file is open, select **New Project** in the editor area.
+2.  In the **Create New Project** dialog, on the **Create New** tab, select the **Extension template**.
 
-3.  In the **Create New Project** dialog, on the **Create New** tab, select the **Extension template**.
+3.  Enter a **Project Name**.
 
-4.  Enter a **Project Name**.
+4.  Select a **Project Location** on your local drive.
 
-5.  Select a **Project Location** on your local drive.
+5.  Confirm or edit the **Scope**.
 
-6.  Confirm or edit the **Scope**.
-
-7.  Select **Create Project**.
+6.  Select **Create Project**.
 
 
 ## Result
 
 Lux Lab scaffolds your extension project and opens it in the app automatically.
+
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/using-lux-lab.md)
 

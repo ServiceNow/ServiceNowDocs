@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 4
+last_updated: "2026-11-19"
+reading_time_minutes: 8
 breadcrumb: [Create an approval rule, Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Approval rule types
@@ -84,7 +85,7 @@ Approvals are triggered based on the specified users or groups. The approval rou
 
 </td><td>
 
- 
+If approvals for certain purchases must always go to the same people, the rule sends an approval to every user in the **Users** field and to every member of the groups in the **Groups** field.
 
 </td></tr><tr><td>
 
@@ -103,7 +104,87 @@ If the cost of a purchase requisition is allocated across many cost centers, app
  Cost center managers receive email notifications for their approval with details of the purchase and the allocated amount needing approval. They can provide their approval directly from the email, or​ complete their approval in Shopping Hub, Employee Center, Virtual Agent, or Shopping Hub Mobile.
 
 </td></tr></tbody>
-</table>## Self-approved purchases
+</table>## How approvers are chosen
+
+Each rule type picks its approvers differently. A rule creates an approval plan only when it finds at least one approver.
+
+<table id="table_approvers_chosen_a1"><thead><tr><th>
+
+Approval rule type
+
+</th><th>
+
+How the approver is chosen
+
+</th></tr></thead><tbody><tr><td>
+
+Specified Users or Groups
+
+</td><td>
+
+The users in the **Users** field and the members of the groups in the **Groups** field.
+
+</td></tr><tr><td>
+
+Dynamic Users or Groups
+
+</td><td>
+
+The user or group found through each field selected in **Base approvals on**. You can dot-walk, for example from the purchase requisition to its cost center and then to the cost center manager. A field that resolves to a group adds the members of that group. Fields that are empty or can't be resolved are skipped.
+
+</td></tr><tr><td>
+
+Managerial Hierarchy
+
+</td><td>
+
+The rule starts from the user in **Base approvals on** and uses the option in **Send approval request to**:
+
+ -   **Direct Manager**: the manager of that user.
+-   **Most Senior Manager** and **All Managers in Hierarchy**: the rule walks up the management chain, one manager at a time, until it reaches the job level in **Up to job level** or runs out of managers. **Most Senior Manager** picks the last manager reached. **All Managers in Hierarchy** picks every manager reached. If **Up to job level** is empty, the walk continues to the top of the chain.
+
+ If the user has no manager, or is already at the job level in **Up to job level**, there is no approver.
+
+</td></tr><tr><td>
+
+Managerial Job Code Hierarchy
+
+</td><td>
+
+The rule compares the total amount of the purchase requisition, in the reference currency, with the authorized job codes and approval limits on the rules. If the job code of the user in **Base approvals on** is authorized for that amount, that user is the approver. Otherwise, the rule walks up the management chain until it finds a manager with an authorized job code:
+
+ -   **All Users up to the User with Authorized Code**: picks every manager reached, including the manager with the authorized job code.
+-   **Most Junior User with an Authorized Code**: picks only the first manager with an authorized job code.
+
+ A job code counts as authorized if it's listed in any active Managerial Job Code Hierarchy rule for the same approving object whose approval limit covers the amount, not only in the current rule. Outside an approval rule group, only one Managerial Job Code Hierarchy rule applies to a purchase requisition: the active rule with the lowest approval limit that still covers the requisition total.
+
+ If the chain ends before a manager with an authorized job code is found, there is no approver. If the requisition amount is empty or zero, the rule doesn't walk up the chain.
+
+</td></tr><tr><td>
+
+Cost Center Managers
+
+</td><td>
+
+The manager of each cost center that the lines of the purchase requisition are allocated to. Each manager receives one approval for the total amount allocated to their cost center.
+
+</td></tr></tbody>
+</table>## When no approver is found
+
+If a rule applies to a purchase requisition but finds no approver, that rule creates no approval plan and is skipped. If no rule creates an approval plan for a purchase requisition, no approval is requested and the requisition lines are marked as approved.
+
+## Routing and decision methods
+
+Two settings on the rule control how the approval requests reach the approvers and how many approvals are needed:
+
+-   **Approval sequence**: **Send Approvals in Parallel** sends the approval requests to all approvers at the same time. **Send Approvals Sequentially** sends them one at a time.
+-   **Approval required from**: **All Approvers Must Approve** requires every approver to approve. **Any Approver Can Approve** requires only one approver to approve.
+
+## When several rules apply
+
+Each approval rule is evaluated separately. A rule applies to the purchase requisition lines that meet its approval trigger conditions, so one requisition can have several approval plans, one for each rule. For Specified Users or Groups, Dynamic Users or Groups, Managerial Hierarchy, and Cost Center Managers rules, the business owner and the person who submitted the requisition are removed from the approvers, unless the business owner is the only approver. For more information, see Self-approved purchases. To trigger rules in a defined order, group them as described in [Approval rule grouping and sequencing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/approval-rule-sequencing.md).
+
+## Self-approved purchases
 
 For requesters who possess the right purchasing authority, job code, or belong to designations that meet a defined purchasing approval matrix, their purchases are self-approved. An audit trail is made available, where an approval plan is created with the approval type as Self Approved, and in the Closed Complete state, though no actual approval tasks are created.
 

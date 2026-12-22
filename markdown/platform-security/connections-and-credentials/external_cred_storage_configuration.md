@@ -8,7 +8,7 @@ product: Connections and Credentials
 classification: connections-and-credentials
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 9
+reading_time_minutes: 10
 breadcrumb: [External credential storage, Get started with credentials, Connections and Credentials, Access Management]
 ---
 
@@ -264,7 +264,11 @@ Verify the following items:
 
     1.  To use a custom external credential storage vault, navigate to Vault Configurations \[vault\_configuration.list\] in the instance.
 
-    2.  Create a new record using a name associated an imported JAR file for a custom credential resolver.
+    2.  Create a record in Vault Configurations.
+
+        In the **Name** field, enter a name for the vault. In the **Vault resolver FQCN** field, enter the fully qualified class name of the credential resolver in your JAR file. The fully qualified class name is the package name followed by the class name. For example, for the sample JAR in [Create a JAR file to resolve credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/connections-and-credentials/external_cred_storage_configuration.md), enter **com.snc.discovery.CredentialResolver**.
+
+        After you create the record, select the vault configuration name as the **Credential storage vault** on each credential that uses this vault.
 
         See the procedures [Create a JAR file to resolve credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/connections-and-credentials/external_cred_storage_configuration.md) and [Import a JAR file to resolve credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/connections-and-credentials/external_cred_storage_configuration.md) for information on creating a custom external credential storage vault.
 

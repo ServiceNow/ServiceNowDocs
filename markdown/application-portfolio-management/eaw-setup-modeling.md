@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Configure Enterprise Modeling and Visualization
@@ -25,13 +25,15 @@ Create diagram actions for newly added custom shapes that can be used in Enterpr
 -   **[Edit a modeling configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-edit-modeling-menu.md)**  
 As an administrator, you can edit an existing configuration details for modeling. You can also make the configuration active or inactive.
 -   **[Add or edit an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-add-edit-entity.md)**  
-Add an entity or edit an existing entity details that are included in the Enterprise Modeling and Visualization diagram.
+Add or edit entities in the Enterprise Modeling and Visualization diagram.
+-   **[Map a shape to an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-modeling-map-shape-entity.md)**  
+Map a shape to an entity so that the shape can represent records from the entity's table on Enterprise Modeling and Visualization diagrams.
 -   **[Add or update shape icon for an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-add-update-entity-icon.md)**  
 Add a shape icon to an entity or edit an existing one to use them in creating Enterprise Modeling and Visualization diagram.
 -   **[Add or edit a relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-add-edit-relationship.md)**  
 Add or edit a relationship configuration details available for the Enterprise Modeling and Visualization in the Enterprise Architecture Workspace.
 
-**Parent Topic:**[Configure EA Workspace using the Setup page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-config-eaw-using-setup-page.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

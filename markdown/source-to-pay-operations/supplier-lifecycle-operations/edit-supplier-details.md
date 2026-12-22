@@ -9,7 +9,7 @@ classification: supplier-lifecycle-operations
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Manage supplier details, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Managing supplier details, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Edit supplier details from the Source-to-Pay Workspace
@@ -32,7 +32,7 @@ Role required: sn\_slm.manager, sn\_slm.owner, or sn\_slm.admin
 
 3.  Select the **Details** tab and update the fields in the Supplier and General sections as needed.\[Omitted image "edit-supplier-details-source-to-pay-workspace.png"\] Alt text: Selected tab for editing supplier details.
 
-    For descriptions of the fields on the **Details** tab, see [Manage supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md).
+    For descriptions of the fields on the **Details** tab, see [Managing supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md).
 
 4.  Select **Save**.
 
@@ -41,7 +41,7 @@ Role required: sn\_slm.manager, sn\_slm.owner, or sn\_slm.admin
 
 The edited supplier details are updated in the system.
 
-**Parent Topic:**[Manage supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)
+**Parent Topic:**[Managing supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)
 
 **Related topics**  
 

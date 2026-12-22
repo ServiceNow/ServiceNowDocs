@@ -1,6 +1,6 @@
 ---
 title: Create a ServiceNow Arc agent policy
-description: Create a policy to define what ServiceNow Arc can do, which actions need human approval, and which actions are blocked.
+description: Create a policy to define what ServiceNow Arc can do, which actions require human approval, and which actions are blocked.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/create-cowork-agent-policy.html
 release: australia
@@ -13,7 +13,7 @@ breadcrumb: [Configure, ServiceNow Arc, Enable AI experiences]
 
 # Create a ServiceNow Arc agent policy
 
-Create a policy to define what ServiceNow Arc can do, which actions need human approval, and which actions are blocked.
+Create a policy to define what ServiceNow Arc can do, which actions require human approval, and which actions are blocked.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ A policy record sets which users the policy applies to and its priority. After y
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policy**.
+1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policies**.
 
 2.  Select **New**.
 
@@ -33,7 +33,7 @@ A policy record sets which users the policy applies to and its priority. After y
 
 4.  In the **User Criteria** field, select the user criteria record.
 
-    The user criteria decide which users the policy applies to.
+    The user criteria determine which users the policy applies to.
 
 5.  In the **Description** field, enter a description of the policy.
 

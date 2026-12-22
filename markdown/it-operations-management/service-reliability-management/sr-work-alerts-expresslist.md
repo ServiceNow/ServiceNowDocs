@@ -9,7 +9,7 @@ classification: service-reliability-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Working with alerts in SRM
@@ -37,5 +37,5 @@ In SRM, integrations create alerts or you create alerts manually. Visit the foll
 -   **[Manually create an SRM alert](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-create-alert.md)**  
 Create an alert for testing purposes or if you think an issue poses a risk.
 
-**Parent Topic:**[Working with SRM reliability tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
+**Parent Topic:**[Working with SRM reliability activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
 

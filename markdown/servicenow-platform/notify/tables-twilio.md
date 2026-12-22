@@ -1,6 +1,6 @@
 ---
 title: Tables installed with Twilio Direct driver
-description: The tables installed with Twilio Direct driver are described below.
+description: Review the tables that the Twilio Direct driver installs, such as the callback processor table that handles Twilio callback payloads.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/tables-twilio.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Components installed with Twilio Direct driver, Notify reference, N
 
 # Tables installed with Twilio Direct driver
 
-The tables installed with Twilio Direct driver are described below.
+Review the tables that the Twilio Direct driver installs, such as the callback processor table that handles Twilio callback payloads.
 
 <table id="table_qcf_3bp_1kb"><thead><tr><th>
 
@@ -30,7 +30,7 @@ Description
 
 </td><td>
 
-Extends the application file. Contains scripts which process callback payloads from Twilio and generate appropriate response XML or TwiML document.**Note:** Use caution when editing, deleting or adding new Callback Processor scripts as they are one of the key core components of the driver.
+Extends the application file. Contains scripts which process callback payloads from Twilio and generate appropriate response XML or TwiML document.**Note:** Use caution when editing, deleting or adding new Callback Processor scripts because they are one of the key core components of the driver.
 
 </td></tr><tr><td>
 

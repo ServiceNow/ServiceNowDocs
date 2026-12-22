@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 3
+last_updated: "2026-11-19"
+reading_time_minutes: 4
 breadcrumb: [Purchase revision flows, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Edit a purchase line from a purchase requisition or order
@@ -54,15 +55,15 @@ Role required: sn\_spend\_psd.requestor or shopper
 
     For goods, we will show the fields related to delivery dates, for service lines, we show the fields related to service dates.
 
-<table id="choicetable_xc4_3x3_fdc"><thead><tr><th align="left" id="d66580e196">
+<table id="choicetable_xc4_3x3_fdc"><thead><tr><th align="left" id="d68827e200">
 
 Field
 
-</th><th align="left" id="d66580e199">
+</th><th align="left" id="d68827e203">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d66580e205">
+</th></tr></thead><tbody><tr><td id="d68827e209">
 
 **Current Quantity**
 
@@ -70,7 +71,7 @@ Description
 
 Displays the existing or current numerical quantity of the product to purchase.The current quantity can be viewed but not edited.
 
-</td></tr><tr><td id="d66580e217">
+</td></tr><tr><td id="d68827e221">
 
 **New Quantity**
 
@@ -78,7 +79,7 @@ Displays the existing or current numerical quantity of the product to purchase.T
 
 Update the new numerical quantity of the product to purchase.You can view existing quantity by referring to the Current Quantity field.
 
-</td></tr><tr><td id="d66580e228">
+</td></tr><tr><td id="d68827e232">
 
 **Current delivery date**
 
@@ -88,7 +89,7 @@ Update the new numerical quantity of the product to purchase.You can view existi
 
 Displays the existing or current delivery date of the product.The current delivery date can be viewed but not edited.
 
-</td></tr><tr><td id="d66580e245">
+</td></tr><tr><td id="d68827e249">
 
 **New delivery date**
 
@@ -98,7 +99,7 @@ Displays the existing or current delivery date of the product.The current delive
 
 Update the delivery date of the product according to your preference.
 
-</td></tr><tr><td id="d66580e260">
+</td></tr><tr><td id="d68827e264">
 
 **Current start date**
 
@@ -108,7 +109,7 @@ Update the delivery date of the product according to your preference.
 
 Displays the current start date of the service.The current start date can be viewed but not edited.
 
-</td></tr><tr><td id="d66580e276">
+</td></tr><tr><td id="d68827e280">
 
 **New start date**
 
@@ -118,7 +119,7 @@ Displays the current start date of the service.The current start date can be vie
 
 Update the new start date of the service.
 
-</td></tr><tr><td id="d66580e290">
+</td></tr><tr><td id="d68827e294">
 
 **Current end date**
 
@@ -128,7 +129,7 @@ Update the new start date of the service.
 
 Displays the current end date of the service.The current end date can be viewed but not edited.
 
-</td></tr><tr><td id="d66580e306">
+</td></tr><tr><td id="d68827e310">
 
 **New end date**
 
@@ -138,7 +139,7 @@ Displays the current end date of the service.The current end date can be viewed 
 
 Update the new end date of the service.
 
-</td></tr><tr><td id="d66580e320">
+</td></tr><tr><td id="d68827e324">
 
 **Would you like to edit something else?**
 
@@ -148,7 +149,7 @@ Update the new end date of the service.
 -   Select **No** if you don't have anything to update on the purchase order.
 
 
-</td></tr><tr><td id="d66580e344">
+</td></tr><tr><td id="d68827e348">
 
 **Why are you editing this purchase?**
 
@@ -156,7 +157,7 @@ Update the new end date of the service.
 
 Enter the reason for editing the purchase requisition or order.
 
-</td></tr><tr><td id="d66580e354">
+</td></tr><tr><td id="d68827e358">
 
 **Add attachments**
 
@@ -169,6 +170,16 @@ Browse and select the related attachments for updating the purchase requisition 
 
     The purchase line is updated with the changes.
 
+
+## What to do next
+
+**Note:** If the **Edit** option isn't available on a purchase, check the following:
+
+-   The Edit user actions are active in the ShoppingHub Configuration records.
+-   The user has the `sn_shop.shopper` or `sn_shop.shopping_hub_admin` role. Only users with one of these roles can read the configured user actions.
+-   If the user is shopping on behalf of another user, the `sn_spend_uib.purchased_behalf.enable.card_actions` property is set to true, or the purchase belongs to the user they are shopping as.
+
+For more information, see [Enable user actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/config-shoppinghub-request-revisions.md).
 
 **Parent Topic:**[Purchase revision flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/purchase-revision-flows.md)
 

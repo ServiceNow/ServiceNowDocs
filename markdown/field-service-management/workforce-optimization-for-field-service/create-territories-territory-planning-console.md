@@ -32,7 +32,7 @@ When creating a new territory, you have the option to copy an existing territory
 
 1.  Open either Territory Planning platform or Territory Planning console.
 
-    -   Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territories** &gt; **New**.
+    -   Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory** &gt; **New**.
     -   Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory Planning Console** &gt; **Create Territory**.
 2.  On the form, fill in the fields.
 

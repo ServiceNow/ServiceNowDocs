@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-10-04"
 reading_time_minutes: 1
-breadcrumb: [Contract Management Pro release notes, Contract Management Pro release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Contract Management Pro release notes, Contract Management Pro release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # October 2026

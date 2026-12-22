@@ -41,15 +41,15 @@ The agent verifies the prerequisites at the beginning of the agentic workflow. I
 
 1.  Either initiate the Analyze potential impact agentic workflow using a change request number or from an open change request.
 
-<table id="choicetable_rkr_bbt_3gc"><thead><tr><th align="left" id="d339491e147">
+<table id="choicetable_rkr_bbt_3gc"><thead><tr><th align="left" id="d351132e147">
 
 Situation
 
-</th><th align="left" id="d339491e150">
+</th><th align="left" id="d351132e150">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d339491e156">
+</th></tr></thead><tbody><tr><td id="d351132e156">
 
 **Change request number is known**
 
@@ -60,7 +60,7 @@ Steps
 3.  When prompted, enter the change request number.
 
 
-</td></tr><tr><td id="d339491e191">
+</td></tr><tr><td id="d351132e191">
 
 **Open change request**
 

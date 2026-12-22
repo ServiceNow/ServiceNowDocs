@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/australia/order-management/expl
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [explore]
 breadcrumb: [Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow CPQ Configurator

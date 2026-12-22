@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Source-to-Pay integration with SAP Ariba, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -36,7 +36,7 @@ If the application requires multiple SAP Ariba instances, create separate entiti
 
     For example, select **Invoices**.
 
-4.  To edit the ERP source, select **here** from the label **To edit this record click here**.
+4.  To edit the ERP source, select **here**.
 
 5.  On the integration service record, update the fields to modify the configurations.
 

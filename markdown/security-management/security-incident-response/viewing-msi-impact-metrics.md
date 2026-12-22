@@ -64,7 +64,7 @@ Displays the different response teams and team members from each team who are ac
 
 </td><td>
 
-**By incident state**: View the distribution of linked security incidents based on a incident state such as Analysis, Contain, Eradicate, Recover, or Review.**Trends by incident state**: Further indicates the trend view of how the number of linked incidents are progressing based on incident state.
+**By incident state**: View the distribution of linked security incidents based on an incident state such as Analysis, Contain, Eradicate, Recover, or Review.**Trends by incident state**: Further indicates the trend view of how the number of linked incidents are progressing based on incident state.
 
 Selecting each incident state link allows you to navigate and view the linked security incident details directly on the **Linked SI/VI** tab of the workspace.
 

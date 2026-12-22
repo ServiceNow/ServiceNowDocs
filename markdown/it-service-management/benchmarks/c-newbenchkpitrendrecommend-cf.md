@@ -9,7 +9,7 @@ classification: benchmarks
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [New Benchmarks Dashboard, Use, Benchmarks, IT Service Management]
+breadcrumb: [Benchmarks Dashboard, Use, Benchmarks, IT Service Management]
 ---
 
 # Benchmarks KPI performance trend

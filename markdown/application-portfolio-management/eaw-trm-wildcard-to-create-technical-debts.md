@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Technology Reference Model in Enterprise Architecture Workspace, Exploring Technology Portfolio view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Technology Reference Model in Enterprise Architecture Workspace, Exploring Technology Portfolio view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Technology Reference Model \(TRM\) lifecycle with wildcard
@@ -36,7 +36,7 @@ You must be a part of the enterprise architects group to be able to create a TRM
 
 ## Limitations of TRM lifecycle with wildcard
 
-A TRM wildcard can’t create technical debts when the full version of a particular TRM software product exists.
+If a TRM product lifecycle exists for the exact version of a software product, the wildcard lifecycle doesn’t apply to that version. The exact-version lifecycle governs it, and any technical debt for that version is based on the exact-version lifecycle’s phase.
 
 **Parent Topic:**[Technology Reference Model in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-managing-the-technology-portfolio.md)
 

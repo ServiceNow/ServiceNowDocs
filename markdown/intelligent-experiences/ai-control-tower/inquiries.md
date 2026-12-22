@@ -1,6 +1,6 @@
 ---
 title: Inquiries
-description: You can view all the assigned and unassigned inquiries in a list view in the Control Tower.
+description: You can view all the assigned and unassigned inquiries in a list view in the Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/inquiries.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Inquiries
 
-You can view all the assigned and unassigned inquiries in a list view in the Control Tower.
+You can view all the assigned and unassigned inquiries in a list view in the Super Intelligence Control Tower.
 
 ## Inquiries list view
 
@@ -28,5 +28,5 @@ The following image displays all the AI inquiries in a list view.
 
 \[Omitted image "aict-inquiries.png"\] Alt text: Inquiries in a list view on the AI assets page.
 
-For information about creating AI inquiries from the AI cases tab in the Control Tower workspace, see [Create an AI issue in the Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/create-an-ai-issue-in-the-ai-control-tower.md)
+For information about creating AI inquiries from the AI cases tab in the Control Tower workspace, see [Create an AI issue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-control-tower/create-an-ai-issue-in-the-ai-control-tower.md)
 

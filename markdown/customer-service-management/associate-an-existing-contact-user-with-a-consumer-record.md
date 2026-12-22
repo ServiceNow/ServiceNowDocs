@@ -24,9 +24,9 @@ Role required: admin
 
 2.  Select the contact from the contact record.
 
-3.  In the login details related list, select the User lookup icon \[Omitted image "lookup-list.jpg"\] Alt text: Lookup icon. to open the list of consumer\_contact.
+3.  In the login details record, select the User lookup icon \[Omitted image "lookup-list.jpg"\] Alt text: Lookup icon. to open the list of consumer\_contact.
 
-4.  On the contacts form, select the user to associate with the consumer record.
+4.  On the consumer form, select the user to associate with the consumer record.
 
     **Note:** If the unified consumer is activated, you can select the user type from the interceptor form.
 

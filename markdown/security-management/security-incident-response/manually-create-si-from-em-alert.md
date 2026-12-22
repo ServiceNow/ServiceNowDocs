@@ -26,10 +26,10 @@ Role required: evt\_mgmt\_admin, evt\_mgmt\_operator, or evt\_mgmt\_user
 
 1.  Navigate to **All** &gt; **Event Management** &gt; **All Alerts**.
 
-2.  Click the alert **Number**.
+2.  Select the alert **Number**.
 
-3.  Click **Create Security incident**.
+3.  Select **Create Security incident**.
 
-4.  Click **Update**.
+4.  Select **Update**.
 
 

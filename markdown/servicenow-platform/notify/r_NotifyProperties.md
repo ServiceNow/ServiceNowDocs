@@ -1,6 +1,6 @@
 ---
 title: Properties installed with Notify
-description: Notify adds the following properties.
+description: Notify installs properties that control conference calls, SMS messages, and integrations with other applications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_NotifyProperties.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Components installed with Notify, Notify reference, Notify, Manage 
 
 # Properties installed with Notify
 
-Notify adds the following properties.
+Notify installs properties that control conference calls, SMS messages, and integrations with other applications.
 
 <table id="table_adn_xgq_4y"><thead><tr><th>
 
@@ -54,7 +54,7 @@ glide.enable.notify\_on\_task
 
 </td><td>
 
-Use this property to enable Notify integration for Task table and its extensions. Entering phone number in 'glide.notify.task.phone\_number' property is equivalent to setting this to true.
+Use this property to enable Notify integration for Task table and its extensions. Entering phone number in **glide.notify.task.phone\_number** property is equivalent to setting this to true.
 
 </td></tr><tr><td>
 
@@ -62,7 +62,7 @@ glide.notify.endpoint
 
 </td><td>
 
-If the instance is accessible on public internet using some other name, which can happen if the instance is within a private network and is accessible via a reverse proxy from outside. In that case the public name needs to be provided here. e.g. https://some\_public\_domain.com
+If the instance is accessible on public internet using some other name, which can happen if the instance is within a private network and is accessible through a reverse proxy from outside. In that case the public name needs to be provided here. For example, `https://www.example.com`
 
 </td></tr><tr><td>
 
@@ -70,7 +70,7 @@ glide.notify.sms.save\_confirmation\_in\_db
 
 </td><td>
 
-Check **Yes**if you want track the confirmation of opt-in/out requests SMS. The confirmations are saved in notify\_message table.
+Select **Yes** to track confirmation of opt-in and opt-out SMS requests. The confirmations are saved in notify\_message table.
 
 </td></tr><tr><td>
 
@@ -78,7 +78,7 @@ com.snc.iam.enable\_notify
 
 </td><td>
 
-Use this property to enable Notify integration for Incident Communications Management. Entering phone number in 'com.snc.iam.notify\_number' property is equivalent to setting this to true.
+Use this property to enable Notify integration for Incident Communications Management. Entering phone number in **com.snc.iam.notify\_number** property is equivalent to setting this to true.
 
 </td></tr><tr><td>
 
@@ -94,7 +94,7 @@ com.snc.on\_call\_rotation.notify\_webrtc\_number
 
 </td><td>
 
-Specify a valid Notify number with voice capability. This will enable On-Call integration with Notify which allows On-Call users to directly call people on rosters from the browser.
+Specify a valid Notify number with voice capability. This enables On-Call integration with Notify which allows On-Call users to directly call people on rosters from the browser.
 
 </td></tr><tr><td>
 
@@ -102,7 +102,7 @@ sn\_major\_inc\_mgmt.notify\_webrtc\_number
 
 </td><td>
 
-Specify a valid Notify Number with voice capability. This will enable a specific Major Incident Management integration with Notify which allows Workbench users to directly call people from the browser.
+Specify a valid Notify Number with voice capability. This enables a specific Major Incident Management integration with Notify which allows Workbench users to directly call people from the browser.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Components installed with Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/installed-with-notify2.md)

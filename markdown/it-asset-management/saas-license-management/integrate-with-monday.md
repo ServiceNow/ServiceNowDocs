@@ -103,15 +103,15 @@ If you’re using Software Asset Workspace, the option to create the monday.com 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d175303e532">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d177986e532">
 
 Interface
 
-</th><th align="left" id="d175303e535">
+</th><th align="left" id="d177986e535">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d175303e541">
+</th></tr></thead><tbody><tr><td id="d177986e541">
 
 **Core UI**
 
@@ -122,7 +122,7 @@ Action
 3.  Select **monday.com Integration Profile**.
 
 
-</td></tr><tr><td id="d175303e583">
+</td></tr><tr><td id="d177986e583">
 
 **Software Asset Workspace**
 

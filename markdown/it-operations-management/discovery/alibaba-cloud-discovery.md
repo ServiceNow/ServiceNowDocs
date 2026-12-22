@@ -151,7 +151,7 @@ Assign users with discovery\_admin roles and give them permission for discovery
 
 </td><td>
 
-
+[Managing roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ua-creating-roles.md)
 
 </td></tr><tr><td>
 

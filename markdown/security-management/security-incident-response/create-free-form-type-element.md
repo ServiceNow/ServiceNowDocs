@@ -44,15 +44,15 @@ Role required: sn\_msi.workspace\_manager
 
 9.  On the Free Form tab, fill in the fields.
 
-<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d447789e142">
+<table id="choicetable_dyq_gmn_ysb"><thead><tr><th align="left" id="d458716e142">
 
 Field
 
-</th><th align="left" id="d447789e145">
+</th><th align="left" id="d458716e145">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d447789e151">
+</th></tr></thead><tbody><tr><td id="d458716e151">
 
 **Field title**
 
@@ -60,13 +60,13 @@ Description
 
 Name of the field title. For example, Overview.
 
-</td></tr><tr><td id="d447789e160">
+</td></tr><tr><td id="d458716e160">
 
 **Field value \(Placeholder\)**
 
 </td><td>
 
-Enter the description of the field value. For example, Here’s a sample Overview text.`We made good progress containing affected assets. However, we just discovered attackers are still penetrating systems – Including Windows. Containing Linus assets is progressing, but taking longer than expected. The new estimated resolution day is 5 days from today.`
+Enter the description of the field value. For example, Here’s a sample Overview text.`We made good progress containing affected assets. However, we just discovered attackers are still penetrating systems – Including Windows. Containing Linux assets is progressing, but taking longer than expected. The new estimated resolution day is 5 days from today.`
 
 </td></tr></tbody>
 </table>

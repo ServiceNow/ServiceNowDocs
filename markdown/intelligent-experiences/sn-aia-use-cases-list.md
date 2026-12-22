@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/sn-aia-use-cases-list.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-17"
-reading_time_minutes: 7
+last_updated: "2026-12-14"
+reading_time_minutes: 8
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [AI assets, Enable AI experiences]
 ---
@@ -18,6 +18,8 @@ Agentic workflows are AI‑driven workflow orchestrations that use one or more A
 Agentic workflows are designed to handle routine but variable procedures, such as investigation, remediation, and analysis, where the exact steps may differ from case to case.
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-native-sku-overview.md).
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aias-landing.md).
 
 ## Agentic workflows overview
 
@@ -73,12 +75,12 @@ Available agentic workflows
 
 </th></tr></thead><tbody><tr><td>
 
-[Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/enterprise-asset-management.md)
+Enterprise Asset Management
 
 </td><td>
 
--   [Help repair enterprise assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-eam-help-repair-enterprise-assets-workflow.md)
--   [Help manage enterprise asset requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-eam-help-manage-enterprise-asset-requests-workflow.md)
+-   Help repair enterprise assets
+-   Help manage enterprise asset requests
 
 </td></tr><tr><td>
 
@@ -118,12 +120,12 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for Hardware Asset Management \(HAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-ham.md)
+ServiceNow Otto for Hardware Asset Management \(HAM\)
 
 </td><td>
 
--   [Help manage hardware asset requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-ham-fulfill-req-agent-workflow.md)
--   [Help repair hardware assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-ham-repair-agent-workflow.md)
+-   Help manage hardware asset requests
+-   Help repair hardware assets
 
 </td></tr><tr><td>
 
@@ -151,22 +153,22 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-sam.md)
+ServiceNow Otto for Software Asset Management \(SAM\)
 
 </td><td>
 
--   [Create software reclamation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-sam-create-software-reclamation-rule-workflow.md)
--   [Evaluate software removal candidate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-sam-evaluate-removal-candidate-workflow.md)
--   [Help manage software asset requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/now-assist-sam-fulfill-sw-asset-requests-workflow.md)
+-   Create software reclamation rule
+-   Evaluate software removal candidate
+-   Help manage software asset requests
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/now-assist-spm.md)
+ServiceNow Otto for Strategic Portfolio Management
 
 </td><td>
 
--   [Generate Agile stories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/generate-agile-story-planning-items.md)
--   [Monitor project tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/na-spm-task-monitoring-usecase.md)
+-   Generate Agile stories
+-   Monitor project tasks
 
 </td></tr></tbody>
 </table>## Security and Risk
@@ -181,14 +183,14 @@ Available agentic workflows
 
 </th></tr></thead><tbody><tr><td>
 
-[ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/now-assist-for-irm.md)
+ServiceNow Otto for Integrated Risk Management \(IRM\)
 
 </td><td>
 
--   [Generate regulatory action plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/generate_regulatory_action_plans.md)
--   [Get regulatory analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/get-rcm-reg-insight.md)
--   [Identify risks for an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/identify-risks-for-entity.md)
--   [Optimize issue resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/generate-grc-issue-resolution.md)
+-   Generate regulatory action plans
+-   Get regulatory analysis
+-   Identify risks for an entity
+-   Optimize issue resolution
 
 </td></tr><tr><td>
 
@@ -251,11 +253,11 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/field-service-management/fsm-application-landing-page.md)
+Field Service Management
 
 </td><td>
 
-[Create a work order](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/field-service-management/create-work-order-now-assist-fsm.md)
+Create a work order
 
 </td></tr><tr><td>
 
@@ -335,12 +337,12 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cncore-cmpro-landing-page.md)
+Contract Management Pro
 
 </td><td>
 
--   [Conversational contract search and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cncore-conf-converse-skill.md)
--   [Manage contract repository](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cmpro-na-reminder-agentic-wf.md)
+-   Conversational contract search and insights
+-   Manage contract repository
 
 </td></tr><tr><td>
 
@@ -352,37 +354,37 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for Health and Safety](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-hs-landing.md)
+ServiceNow Otto for Health and Safety
 
 </td><td>
 
--   [Create actions for safety incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/create-actions-safety-incidents.md)
--   [Help resolve health and safety cases agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/help-resolve-safety-cases-agentic-workflow.md)
--   [Health safety incident patterns assistant agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/hs-incident-pattern-analysis-agentic-workflow.md)
+-   Create actions for safety incidents
+-   
+-   
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-hrsd.md)
+ServiceNow Otto for HR Service Delivery \(HRSD\)
 
 </td><td>
 
--   [Help resolve tuition requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-hrsd-ai-agents-policy-resolving-tr-usecase.md)
--   [Help resolve tuition reimbursement requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/resolve-tuition-reimbursement-requests.md)
--   [Predict service and transfer HR cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/predict-transfer-hrcase.md)
--   [Resolve noncritical HR cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/employee-issue-resolver-na.md)
--   [Resolve critical HR cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/employee-issue-resolve-critical.md)
--   [Generate onboarding ramp-up plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/onboarding-ramp-up-plan-agentic-wf.md)
--   [Recommend catalog and order guide tasks in Onboarding Journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/onboarding-ramp-up-plan-agentic-wf.md)
--   [Schedule interviews](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/use-ai-agents-to-schedule-interviews.md)
+-   Help resolve tuition requests
+-   Help resolve tuition reimbursement requests
+-   Predict service and transfer HR cases
+-   Resolve noncritical HR cases
+-   Resolve critical HR cases
+-   Generate onboarding ramp-up plan
+-   Recommend catalog and order guide tasks in Onboarding Journey
+-   Schedule interviews
 
 </td></tr><tr><td>
 
-[Legal Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/legal-management-overview.md)
+Legal Service Delivery
 
 </td><td>
 
--   [Conversational contract search and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cmpro-agentic-use-conv-search.md)
--   [Triage legal requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/trans-legal-request-agent.md)
+-   Conversational contract search and insights
+-   Triage legal requests
 
 </td></tr><tr><td>
 
@@ -394,15 +396,15 @@ Available agentic workflows
 
 </td></tr><tr><td>
 
-[ServiceNow Otto for Workplace Service Delivery \(WSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-wsd-landing.md)
+ServiceNow Otto for Workplace Service Delivery \(WSD\)
 
 </td><td>
 
--   [Automate map updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/automate-map-updates-agent-ai.md)
--   [Help manage workplace reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/manage-workplace-reservations-agent-ai.md)
--   [Manage temporary space closures](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/maintenance-meeting-room-agent-ai.md)
--   [Optimize cleaning activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/optimize-cleaning-activities-agent.md)
--   [Workplace Concierge](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/workplace-concierge-ai-agent.md)
+-   Automate map updates
+-   Help manage workplace reservations
+-   Manage temporary space closures
+-   Optimize cleaning activities
+-   Workplace Concierge
 
 </td></tr></tbody>
 </table>## AI Platform
@@ -417,11 +419,11 @@ Available agentic workflows
 
 </th></tr></thead><tbody><tr><td>
 
-[Now Assist for Zero Copy Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/now-assist-for-zero-copy-connector-for-erp.md)
+Now Assist for Zero Copy Connector
 
 </td><td>
 
-[Explore ERP models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/now-assist-erp-aiagents-data-explorer-workflow.md)
+Explore ERP models
 
 </td></tr><tr><td>
 
@@ -457,8 +459,8 @@ Available agentic workflows
 
 </td><td>
 
--   [Create configuration item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-awf-ci-creator.md)
--   [Provide advice on CMDB governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-awf-governance.md)
+-   [Create configuration item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/otto-cmdb-agt-ci-creator.md)
+-   [Provide advice on CMDB governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/otto-cmdb-wf-governance.md)
 -   [Search CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-awf-search.md)
 
 </td></tr><tr><td>
@@ -467,16 +469,15 @@ Available agentic workflows
 
 </td><td>
 
--   [Access observer configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-access-observer-config.md)
 -   [Field encryption with Vault module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-field-encryption-module.md)
 -   [Securing custom apps with Vault agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-securing-custom-apps-agents.md)
--   [Summarize access observer logs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-access-observer-logs.md)
 
 </td></tr></tbody>
 </table>## App development
 
 |Product|Available agentic workflows|
 |-------|---------------------------|
-|[Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/build-agent.md)|[Create in-app agents, skills, and workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/create-custom-ai-agent.md)|
-|[ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/now-assist-for-creator-landing.md)|[Create a theme using ServiceNow Otto®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/create-theme-now-assist.md)|
+|Build Agent|Create in-app agents, skills, and workflows|
+|ServiceNow Otto for Creator|[Create a theme using ServiceNow Otto®](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/create-theme-now-assist.md)|
+||Automation explorer|
 

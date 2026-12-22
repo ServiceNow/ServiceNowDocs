@@ -8,8 +8,8 @@ product: Industrial Process Manager
 classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Defining equipment model templates, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+reading_time_minutes: 1
+breadcrumb: [Defining equipment model templates, Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Create sorting levels for equipment model templates
@@ -103,5 +103,5 @@ Number that indicates the position of the level in the equipment model hierarchy
 
 For information, see [Create equipment model level types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/create-equipment-model-template-type.md).
 
-**Parent Topic:**[Defining equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)
+**Parent Topic:**[Equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)
 

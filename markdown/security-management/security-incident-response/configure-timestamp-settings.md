@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 3
+keywords: [FireEye HX, configuration, security incident response]
 breadcrumb: [FireEye Endpoint Security integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -60,6 +61,6 @@ You can use the Timestamp Settings tab on the Automatic Triage Settings page to 
     -   Select **Disk Utilization Limits** from the **Admin** menu.
     -   In the **Acquisition space limit** area, specify the maximum amount of disk space \(in GB\) that can be used to store triage, file and data acquisitions. Valid values and defaults vary based on your Endpoint Security appliance model. The values appropriate for your model are shown on the Disk Utilization Limits page.
     -   Click **Save**.
-    **Note:** All the mentioned settings are honoured and in case of any failures or errors, ServiceNow AI Platform just returns those errors.
+    **Note:** All the mentioned settings are honored and in case of any failures or errors, ServiceNow AI Platform just returns those errors.
 
 

@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-07-08"
 reading_time_minutes: 1
 breadcrumb: [Reference, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Industrial Guided Task form

@@ -31,15 +31,15 @@ Role required: admin
 
     The following dependent plugins must be installed to support the functionality of Data Collection apps:
 
-<table id="choicetable_jpr_lyl_k2c"><thead><tr><th align="left" id="d46566e99">
+<table id="choicetable_jpr_lyl_k2c"><thead><tr><th align="left" id="d46993e99">
 
 Data Collection Content Pack
 
-</th><th align="left" id="d46566e102">
+</th><th align="left" id="d46993e102">
 
 Dependent plugins
 
-</th></tr></thead><tbody><tr><td id="d46566e108">
+</th></tr></thead><tbody><tr><td id="d46993e108">
 
 **IT Operations Management \(ITOM\)**
 
@@ -47,7 +47,7 @@ Dependent plugins
 
 Event Management Core \(sn\_em\_ai\)
 
-</td></tr><tr><td id="d46566e117">
+</td></tr><tr><td id="d46993e117">
 
 **HR Service Delivery \(HRSD\)
 
@@ -57,7 +57,7 @@ Event Management Core \(sn\_em\_ai\)
 
 Human Resources Scoped App: Core \(com.sn\_hr\_core\)
 
-</td></tr><tr><td id="d46566e129">
+</td></tr><tr><td id="d46993e129">
 
 **Strategic Portfolio Management \(SPM\)
 
@@ -69,7 +69,7 @@ Human Resources Scoped App: Core \(com.sn\_hr\_core\)
 -   Goal Framework \(sn\_gf\)
 
 
-</td></tr><tr><td id="d46566e150">
+</td></tr><tr><td id="d46993e150">
 
 **Application Portfolio Management \(APM\)**
 
@@ -77,7 +77,7 @@ Human Resources Scoped App: Core \(com.sn\_hr\_core\)
 
 Enterprise Architecture \(com.snc.apm\)
 
-</td></tr><tr><td id="d46566e160">
+</td></tr><tr><td id="d46993e160">
 
 **App Engine**
 
@@ -85,7 +85,7 @@ Enterprise Architecture \(com.snc.apm\)
 
 App Engine Studio \(sn\_app\_eng\_studio\)
 
-</td></tr><tr><td id="d46566e169">
+</td></tr><tr><td id="d46993e169">
 
 **Customer Service \(CSM\)**
 
@@ -93,7 +93,7 @@ App Engine Studio \(sn\_app\_eng\_studio\)
 
 Customer Service Management\(com.sn\_customerservice\)
 
-</td></tr><tr><td id="d46566e178">
+</td></tr><tr><td id="d46993e178">
 
 **Security Operations \(SecOps\)
 
@@ -107,7 +107,7 @@ Customer Service Management\(com.sn\_customerservice\)
 -   Vulnerability Response \(sn\_vul\)
 
 
-</td></tr><tr><td id="d46566e205">
+</td></tr><tr><td id="d46993e205">
 
 **Hardware Asset Management \(HAM\)**
 
@@ -115,7 +115,7 @@ Customer Service Management\(com.sn\_customerservice\)
 
 Hardware Asset Management \(sn\_hamp\)
 
-</td></tr><tr><td id="d46566e214">
+</td></tr><tr><td id="d46993e214">
 
 **Software Asset Management \(SAM\)
 
@@ -127,7 +127,7 @@ Hardware Asset Management \(sn\_hamp\)
 -   SaaS License Management plugin \(com.sn\_sam\_saas\_int\)
 
 
-</td></tr><tr><td id="d46566e235">
+</td></tr><tr><td id="d46993e235">
 
 **Integrated Risk Management \(IRM\)
 
@@ -141,7 +141,7 @@ Hardware Asset Management \(sn\_hamp\)
 -   ServiceNow risk assessment \(sn\_risk\_assessment\)
 
 
-</td></tr><tr><td id="d46566e263">
+</td></tr><tr><td id="d46993e263">
 
 **IT Service Management**
 

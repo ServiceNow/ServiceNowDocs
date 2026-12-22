@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/sem-prioritizing-vulnerabilities-other-findings.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 5
+last_updated: "2026-09-10"
+reading_time_minutes: 6
 breadcrumb: [Automating prioritization and triaging, Security Exposure Management workflow, Explore, Unified Security Exposure Management, Security Operations]
 ---
 
@@ -29,6 +29,7 @@ The base system includes the following roll-up calculators:
 -   **Organization Risk Score Rollup**: Roll up the risk scores for all vulnerable items and configuration issues in an organization, to provide an overall risk score for the entire organization for unified dashboard.
 -   **Patch Update Rollup**: Rolls up the risk scores for all findings with same patch update, to provide an overall risk score for the patch update.
 -   **Remediation Effort Rollup**: Provides an overall risk score for records within a remediation effort.
+-   **Priority rating rollup calculators**: Roll up the highest priority rating from the findings in a remediation task to the remediation task. For more information, see [Vulnerability Response Rollup Calculators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-vuln-rollup-calculator.md).
 
 ## Configuring roll-up calculators
 
@@ -91,6 +92,23 @@ Once the counts of VIT, AVIT, CVIT, and test results are obtained, they’re add
 
 The same process is followed for calculating the average risk score. The risk scores for AVIT, configuration issues, test results, and other scores are summed up, and then divided by the total count to obtain the average risk score. Finally, all the risk scores are added to derive the organization risk score.
 
+## Priority rating roll-up calculators
+
+During priority roll-up, the remediation task receives the highest priority among its associated findings. For example, if a remediation task contains findings with priorities P2, P4, and P5, the remediation task receives P2.
+
+Priority roll-up is performed by priority rating rollup calculators. The base system includes one for each findings table:
+
+-   **Host Remediation Task Priority Rollup**: Rolls up the priority rating for all host findings in a remediation task.
+-   **Application Remediation Task Priority Rollup**: Rolls up the priority rating for all application findings in a remediation task.
+-   **Container Remediation Task Priority Rollup**: Rolls up the priority rating for all container findings in a remediation task.
+-   **Compliance Remediation Task Priority Rollup**: Rolls up the priority rating for all compliance findings in a remediation task.
+
+**Note:** The priority rating rollup calculators ship **Inactive** by default. An admin must activate the calculator for a table before priority rating values roll up to remediation tasks for that table.
+
+The roll-up runs as a scheduled job every 15 minutes. This is the same scheduled job that processes risk roll-ups, so a change to a priority rating doesn't roll up to the remediation task immediately.
+
+Risk scores and risk ratings reflect the risk that findings pose. To direct remediation teams based on business urgency instead, you can assign a **Priority rating** to findings. For more information, see [Assigning priority ratings to findings using prioritization rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-prioritization-rules.md).
+
 -   **[Vulnerability Response Rollup Calculators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-vuln-rollup-calculator.md)**  
 After your initial assessment of risk calculators in the Setup Assistant, use the vulnerability rollup calculators to configure how the cumulative risk score is computed for remediation tasks and imported vulnerabilities.
 
@@ -99,5 +117,5 @@ After your initial assessment of risk calculators in the Setup Assistant, use th
 **Related topics**  
 
 
-[Configuring roll-up calculator rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-risk-rules.md)
+[Create a risk calculator and rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-risk-rules.md)
 

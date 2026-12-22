@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/crea
 release: australia
 topic_type: task
 last_updated: "2026-11-02"
-reading_time_minutes: 3
+reading_time_minutes: 4
+keywords: [date filter, predefined periods, custom dates, date range]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
 ---
 

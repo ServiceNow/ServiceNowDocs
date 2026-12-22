@@ -1,6 +1,6 @@
 ---
 title: Create AI model assets
-description: Create AI assets to track and manage the life cycles of your AI models.
+description: Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your AI models.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-model-assets.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Now Assist, generative AI]
-breadcrumb: [Creating AI assets, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Creating AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create AI model assets
 
-Create AI assets to track and manage the life cycles of your AI models.
+Create AI assets in Super Intelligence Control Tower to track and manage the life cycles of your AI models.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ An AI model is a program that is trained to process data and generate outputs, s
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

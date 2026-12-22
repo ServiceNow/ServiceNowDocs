@@ -7,7 +7,8 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Manage store plans, Retail]
+breadcrumb: [Create and manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Fulfill In-store operations cases and tasks in Retail Mobile
@@ -27,5 +28,5 @@ Use the Search function in Retail Mobile to find cases or tasks based on relevan
 -   **[Complete a questionnaire for a store task on Retail mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-complete-questionnaire.md)**  
 Complete task-based questionnaires for HQ-to-store communication directly on the mobile app.
 
-**Parent Topic:**[Manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
+**Parent Topic:**[Create and manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
 

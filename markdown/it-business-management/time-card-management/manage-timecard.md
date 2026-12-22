@@ -34,15 +34,15 @@ Manage your time cards by submitting the time card, viewing or adding notes, edi
 
 4.  Manage your time cards.
 
-<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d245098e87">
+<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d250522e87">
 
 Action
 
-</th><th align="left" id="d245098e90">
+</th><th align="left" id="d250522e90">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d245098e96">
+</th></tr></thead><tbody><tr><td id="d250522e96">
 
 **Submit time card**
 
@@ -50,7 +50,7 @@ Steps
 
 Tap **Submit time card**.**Note:** This option is available only when hours are posted for a day against the task.
 
-</td></tr><tr><td id="d245098e111">
+</td></tr><tr><td id="d250522e111">
 
 **View your time card**
 
@@ -58,7 +58,7 @@ Tap **Submit time card**.**Note:** This option is available only when hours are 
 
 Tap **View time card** to view the time card details such as task, hours, resource plan, and notes.
 
-</td></tr><tr><td id="d245098e123">
+</td></tr><tr><td id="d250522e123">
 
 **View notes associated with your time cards**
 
@@ -68,18 +68,18 @@ To view notes associated with the time card:-   Tap **Time card notes**.
 -   Tap back icon to go back to the time sheet.
 
 
-</td></tr><tr><td id="d245098e144">
+</td></tr><tr><td id="d250522e144">
 
 **Add notes to your time cards**
 
 </td><td>
 
 To add notes to the time card:-   Tap **Time card notes**.
--   Tap **Add new note** to add a new note.
--   Enter the information in the text box and click **Submit**.
+-   Tap **Add new note** to add note.
+-   Enter the information in the text box and select **Submit**.
 
 
-</td></tr><tr><td id="d245098e175">
+</td></tr><tr><td id="d250522e175">
 
 **Delete a time card**
 

@@ -113,15 +113,15 @@ Option to enable table statistics. Optimize SQL queries using table statistics b
 </td></tr></tbody>
 </table>4.  Configure the authentication method that you want to use with Snowflake.
 
-<table id="choicetable_ckm_bgh_b3c"><thead><tr><th align="left" id="d142409e271">
+<table id="choicetable_ckm_bgh_b3c"><thead><tr><th align="left" id="d145818e273">
 
 Option
 
-</th><th align="left" id="d142409e274">
+</th><th align="left" id="d145818e276">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d142409e280">
+</th></tr></thead><tbody><tr><td id="d145818e282">
 
 **JWT**
 
@@ -129,7 +129,7 @@ Description
 
 Option to use key pair authentication. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(private key, connection user, passphrase, role\).
 
-</td></tr><tr><td id="d142409e299">
+</td></tr><tr><td id="d145818e301">
 
 **OAuth**
 
@@ -140,6 +140,7 @@ Option to use OAuth authentication. Select the OAuth credential type that you wa
  -   **Client credentials**: option to enter OAuth credentials directly from your identity provider. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(client ID, client secret, token request URL, scope\).
 -   **Access Token**: option to use a pre-configured OAuth entity profile, with either a shared \(**System**\) or per-user \(**Personal**\) integration type. See [Snowflake authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/snowflake-authentication-method-fields-zcc.md) for the specific fields \(OAuth entity profile, OAuth integration type\).
 
+Before you use the Access Token credential type, create a record in the Application Registries \[oauth\_entity\] table with an OAuth entity profile for your data source or identity provider. For details, see [Use a third-party OAuth provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/t_UseAThirdPartyOAuthProvider.md).
 
 </td></tr></tbody>
 </table>5.  Select **Connect**.

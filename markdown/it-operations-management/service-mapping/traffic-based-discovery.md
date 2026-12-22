@@ -24,7 +24,7 @@ Depending on your configuration, the behavior of traffic-based discovery can var
 
 If discovery based on Predictive Intelligence isn't enabled, Service Mapping automatically adds traffic-based connections using data from the CMDB to the service instances. However, to keep your service instances well-organized, you might need to manually remove connections to irrelevant CIs.
 
-Typically, if the connection suggestions feature is turned off, you use traffic-based discovery at the initial stages of discovering application services. To maintain a clean, organized service map, you can opt to turn off traffic-based discovery after you have completed the discovery and fine-tuning of your application services. For more information, see [Fine-tune application services to implement owner requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/review-implement-business-service-maps.md).
+Typically, if the connection suggestions feature is turned off, you use traffic-based discovery at the initial stages of discovering service instances. To maintain a clean, organized service map, you can opt to turn off traffic-based discovery after you have completed the discovery and fine-tuning of your service instances. For more information, see [Fine-tune service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/review-implement-business-service-maps.md).
 
 Connections created only through traffic-based discovery aren’t removed. However, if pattern-based discovery runs after traffic-based discovery has run, it might create duplicate connections between CIs. To avoid duplicates, the system removes any connections that were created by traffic-based discovery if they’re also created by pattern-based discovery.
 
@@ -43,7 +43,7 @@ In base systems, which are the default or standard configurations, traffic-based
 
 ## Enabling traffic-based discovery in the system
 
-Traffic-based discovery using commands is available in Service Mapping for use at any level. You can enable it at different levels ranging from the most global to the most specific. For more information, see [Enable traffic-based discovery for an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/enable-traffic-based-discovery-business-service.md).
+Traffic-based discovery using commands is available in Service Mapping for use at any level. You can enable it at different levels ranging from the most global to the most specific. For more information, see [Enable traffic-based discovery for a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/enable-traffic-based-discovery-business-service.md).
 
 -   **Product level**
 
@@ -51,7 +51,7 @@ Traffic-based discovery using commands is available in Service Mapping for use a
 
     **Important:** You can’t enable traffic-based discovery at other levels unless it’s enabled at the product level.
 
-    The connection suggestions feature works at the product level. The **sa\_ml.connection\_suggestions.active** property controls this feature. If you enabled traffic-based discovery before the Quebec release and used it to discover at least one application service, the connection suggestions feature is turned off by default.
+    The connection suggestions feature works at the product level. The **sa\_ml.connection\_suggestions.active** property controls this feature. If you enabled traffic-based discovery before the Quebec release and used it to discover at least one service instance, the connection suggestions feature is turned off by default.
 
 -   **Service instance level**
 
@@ -83,7 +83,7 @@ Traffic-based discovery using commands is available in Service Mapping for use a
 
 [Manage CI connections for a single service using suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-remove-ci-connections-services.md)
 
-[Remove CIs not belonging to application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/remove-cis-not-belonging-business-services.md)
+[Remove CIs not belonging to service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/remove-cis-not-belonging-business-services.md)
 
 [Data collection and discovery using Netflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/data-collection-netflow-mapping.md)
 

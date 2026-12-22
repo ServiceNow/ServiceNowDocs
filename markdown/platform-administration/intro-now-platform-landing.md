@@ -58,7 +58,7 @@ Learn about the ServiceNow AI Platform and these important applications:
 
     One location to install, update, and manage licensed applications and plugins for your instance.
 
--   **ServiceNow Otto for Setup**
+-   **Setup Agent**
 
     A guided experience to install, configure, and deploy certain ServiceNow products.
 

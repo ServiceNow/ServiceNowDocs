@@ -28,15 +28,15 @@ Stockrooms are separate, standalone entities in the Asset Management application
 
 1.  Create a stockroom.
 
-<table id="choicetable_njv_thg_kyb"><thead><tr><th align="left" id="d382071e91">
+<table id="choicetable_njv_thg_kyb"><thead><tr><th align="left" id="d387791e91">
 
 Interface
 
-</th><th align="left" id="d382071e94">
+</th><th align="left" id="d387791e94">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d382071e100">
+</th></tr></thead><tbody><tr><td id="d387791e100">
 
 **Core UI**
 
@@ -46,7 +46,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d382071e136">
+</td></tr><tr><td id="d387791e136">
 
 **Hardware Asset Workspace**
 

@@ -8,7 +8,7 @@ product: Journey Designer
 classification: journey-designer
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
 ---
 
@@ -31,20 +31,26 @@ Some features may require integration with a related application, see [Integrati
 
 -   **[Journey view for a manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/manager-journeys-view.md)**  
 As a manager, here's how you can view all your journeys and your team's journeys in Journey designer on the Employee Center portal.
+-   **[Manager can view and update the next tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/manager-view-your-next-tasks-jd.md)**  
+View your next tasks using the **Your next tasks** widget on the My Teams Journeys page to understand the next steps for your team's journey.
 -   **[Create a journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-dsgnr-create-journey.md)**  
 Users that are managers and have Modifier \[sn\_jny.writer\] permission create journeys for employees and assign mentors to help with the journey.
 -   **[Create a journey using Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/create-journey-na.md)**  
 Create and modify journeys for employees using Now Assist.
 -   **[Activate the Journey Summarization for Managers skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/activate-jny-summarization.md)**  
 Activate the Journey Summarization for Managers skill in ServiceNow Otto for HRSD using the AI Admin Hub console. Managers use this generative AI skill to produce and view a summary of an employee's journey based on the information that appears on the Journey detail page.
--   **[Cancel Journey Accelerator Journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/cancel-ja-journeys.md)**  
-You can now cancel Journey Accelerator only journeys from the Employee Center portal.
+-   **[Cancel Journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/cancel-ja-journeys.md)**  
+You can cancel journeys from the Employee Center portal.
+-   **[Change the date for journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/ja-change-start-date.md)**  
+Update a journeys date when the planned date changes after the journey has already been initiated.
 -   **[Create a task template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-dsgnr-create-task-template.md)**  
 Journey owners \(managers\) and mentors create templates of tasks, such as scheduling a meeting or taking a learning course, to assign to employees' journeys.
 -   **[Add task template to journey](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-add-task-template-journey.md)**  
 Use task templates to quickly add pre-configured tasks to an employee's journey, such as scheduling a meeting or taking a learning course.
 -   **[Mentors can modify and manage journeys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-dsgnr-mentor.md)**  
 Mentors with the appropriate permission can modify journeys and add other mentors.
+-   **[Mentors can view and update the next tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/mentor-view-your-next-tasks-jd.md)**  
+View your next tasks using the **Your next tasks** widget on the Involved Journeys page to understand the next steps in your journey.
 -   **[Add, edit, or delete journey quick links](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/jny-dsgnr-mngr-mntr-quick-links.md)**  
 Journey owners and mentors add, edit, and delete quick links in a journey.
 -   **[Journey view for an employee](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/journey-designer/view-journey-overview.md)**  

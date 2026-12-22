@@ -7,7 +7,7 @@ release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [DCS, control system]
 breadcrumb: [Use, Operational Technology Manager, Operational Technology]
@@ -16,6 +16,8 @@ breadcrumb: [Use, Operational Technology Manager, Operational Technology]
 # Modeling an Operational Technology system service
 
 You can model an Operational Technology \(OT\) system service to create other control systems, such as a distributed control system \(DCS\).
+
+## OT system service overview
 
 An OT system service refers to a category of technology and systems that are used to manage, control, and monitor physical processes, machinery, and industrial operations. OT system services are typically employed in sectors such as manufacturing, energy, utilities, and transportation.
 

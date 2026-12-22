@@ -8,7 +8,7 @@ product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Tanium Atlas Endpoints, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -43,7 +43,7 @@ The playbook experience for onboarding connectors is activated with SGC Central 
     -   Navigate to **Workspaces** &gt; **CMDB Workspace** &gt; **SGC Central**.
 2.  On the Overview page, select **Create connection**.
 
-3.  On the Create connection window, select the Tanium Endpoints connector type, and then select **Create connection**.
+3.  On the Create connection window, select the Tanium Atlas Endpoints connector type, and then select **Create connection**.
 
 4.  Complete the initial prerequisites when setting up a connection for the first time.
 
@@ -69,7 +69,7 @@ Connection name
 
 </td><td>
 
-Name to identify the Service Graph connection record for Tanium Endpoints.
+Name to identify the Service Graph connection record for Tanium Atlas Endpoints.
 
 </td></tr><tr><td>
 
@@ -110,13 +110,11 @@ Name of the MID Server used by the connector.This field appears only when the **
 
 6.  Configure additional sensors.
 
-    You can configure additional sensors from the list of available sensors in the SG-Tanium-Endpoints Sensors table. To skip this step, select **Skip**.
-
-    For information about Tanium sensors, see [What is a sensor?](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/interact_questions.html#What_is_a_Sensor), [Managing sensors for collecting endpoint data](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/authoring_sensors.html), and [Example: Multi-column sensors](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/authoring_example_multicolumn_sensor.html).
+    You can configure additional sensors later from the list of available sensors in the SG-Tanium-Atlas-Endpoints Sensors \[sg\_tanium\_atlas\_ep\_custom\_sensors\] table \(see [Configure additional sensors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/sgc-tanium-endpoints-configure-addtnl-sensors.md)\). To skip this step, select **Skip**.
 
     1.  In the **Setup** stage, select **Configure additional sensors**.
 
-    2.  Select **Fetch sensors** to populate the SG-Tanium-Endpoints Sensors table with the list of available additional sensors.
+    2.  Select **Fetch sensors** to populate the SG-Tanium-Atlas-Endpoints Sensors table with the list of available additional sensors.
 
     3.  Set the **Ingest** field to `true` for the sensors from which data is to be imported.
 
@@ -145,9 +143,13 @@ Name of the MID Server used by the connector.This field appears only when the **
              }
             ```
 
-        **Note:** The normalized sensor name \(in the SG-Tanium-Endpoints Sensors table\) is used to look up the sensor's data in the endpoint JSON payload. This name is derived from the sensor name by removing whitespaces and replacing special characters with underscores. Use this value when configuring Robust Transform Engine \(RTE\) mappings or for any downstream lookup that references the sensor by its JSON key.
+        For information about Tanium sensors, see [What is a sensor?](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/interact_questions.html#What_is_a_Sensor), [Managing sensors for collecting endpoint data](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/authoring_sensors.html), and [Example: Multi-column sensors](https://help.tanium.com/bundle/ug_console_cloud/page/platform_user/authoring_example_multicolumn_sensor.html).
 
-    5.  Select **Mark as complete**.
+    5.  Note down the **Normalized Sensor Name** to use when you're configuring Robust Transform Engine \(RTE\) mappings for the sensors.
+
+        The **Normalized Sensor Name** is used to look up the sensor's data in the endpoint JSON payload. This name is derived from the sensor name by removing whitespaces and replacing special characters with underscores. For example, the sensor name `Computer Name` is converted to the normalized sensor name `ComputerName`.
+
+    6.  Select **Mark as complete**.
 
 7.  Configure the import schedule.
 
@@ -167,4 +169,11 @@ Name of the MID Server used by the connector.This field appears only when the **
 Select **View all connections** to review the connection details.
 
 You can manage connections from the SGC Central view of the CMDB Workspace. For more information, see [Managing connections added for Service Graph Connectors in SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/sgcc-managing-connection.md).
+
+**Related topics**  
+
+
+[Supported Tanium Atlas Endpoints sensors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/cmdb-sgc-tanium-endpoints-resource-types.md)
+
+[Configure additional sensors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/sgc-tanium-endpoints-configure-addtnl-sensors.md)
 

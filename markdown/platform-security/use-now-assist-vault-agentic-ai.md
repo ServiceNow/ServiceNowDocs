@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/use
 release: australia
 topic_type: concept
 last_updated: "2026-03-23"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [ServiceNow Vault]
 ---
@@ -20,11 +20,9 @@ Use the ServiceNow Otto for Vault agentic workflows to complete tasks autonomous
 |Agentic workflow name|Description|Available AI agents|
 |---------------------|-----------|-------------------|
 |Securing custom apps with Vault agents|Proposes data classifications and available protections for a custom application.|Custom app recommendations|
-|Access observer configuration|Views, creates, deactivates, and deletes Access Observer settings for a particular field.|Access observer configuration manager|
-|Summarize access observer logs|Reviews and summarizes access logs for a specific field, identifying access sources, users, and their roles.|Access observer log analyzer|
 |Field encryption with Vault module|Encrypts specific fields and configure secure access to users with designated roles.|Vault crypto module manager|
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 ## AI model providers
 
@@ -40,10 +38,6 @@ There might be AI agents installed on your instance that are not used in agentic
 
 -   **[Securing custom apps with the Vault agents agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/now-assist-vault-securing-custom-apps-agents.md)**  
 Use the securing custom apps with Vault agents agentic workflow to get recommended data classifications and available protections for a custom application.
--   **[Access Observer configuration agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/now-assist-vault-access-observer-config.md)**  
-Use the Access Observer configuration agentic workflow to view, create, deactivate, and delete Access Observer settings for a particular field.
--   **[Summarize Access Observer logs agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/now-assist-vault-access-observer-logs.md)**  
-Use the summarize Access Observer logs agentic workflow to review and summarize access logs for a specific field, identifying access sources, users, and their roles.
 -   **[Field encryption with Vault module agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/now-assist-vault-field-encryption-module.md)**  
 Use the field encryption with Vault module agentic workflow to encrypt specific fields and configure secure access to users with designated roles.
 

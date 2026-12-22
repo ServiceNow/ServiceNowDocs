@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [signal notifications, email reminders, responsible user, KPI signals]
 breadcrumb: [Configure, KPI Signals, Platform Analytics experience, Platform Analytics]
 ---
 

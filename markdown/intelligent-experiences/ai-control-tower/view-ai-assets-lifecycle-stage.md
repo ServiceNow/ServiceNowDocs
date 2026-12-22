@@ -1,6 +1,6 @@
 ---
 title: View AI assets by life-cycle stage
-description: View AI assets based on the AI asset life-cycle stage that they are currently in. Use this information to determine which AI assets require your attention.
+description: View AI assets in Super Intelligence Control Tower based on the AI asset life-cycle stage that they are currently in. Use this information to determine which AI assets require your attention.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/view-ai-assets-lifecycle-stage.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
-breadcrumb: [Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # View AI assets by life-cycle stage
 
-View AI assets based on the AI asset life-cycle stage that they are currently in. Use this information to determine which AI assets require your attention.
+View AI assets in Super Intelligence Control Tower based on the AI asset life-cycle stage that they are currently in. Use this information to determine which AI assets require your attention.
 
 ## Before you begin
 
@@ -23,7 +23,7 @@ Role required: sn\_ai\_governance.ai\_steward or sn\_ai\_asset\_mgmt.ai\_asset\_
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

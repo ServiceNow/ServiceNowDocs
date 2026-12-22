@@ -24,15 +24,15 @@ Role required: asset or inventory\_admin
 
 1.  View the list of asset attestations.
 
-<table id="choicetable_z4q_vfz_rfc"><thead><tr><th align="left" id="d337303e62">
+<table id="choicetable_z4q_vfz_rfc"><thead><tr><th align="left" id="d342127e62">
 
 UI option
 
-</th><th align="left" id="d337303e65">
+</th><th align="left" id="d342127e65">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d337303e71">
+</th></tr></thead><tbody><tr><td id="d342127e71">
 
 **Inventory view**
 
@@ -42,7 +42,7 @@ Action
 2.  Select the **Asset attestations** tab.
 
 
-</td></tr><tr><td id="d337303e104">
+</td></tr><tr><td id="d342127e104">
 
 **Asset operations view**
 

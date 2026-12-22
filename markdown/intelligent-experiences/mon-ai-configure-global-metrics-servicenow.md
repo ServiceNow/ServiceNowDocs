@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure evaluation scoring for ServiceNow AI systems, Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure global metrics for ServiceNow AI systems
@@ -17,7 +18,7 @@ Choose which metrics Super Intelligence Control Tower evaluates for ServiceNow A
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -25,7 +26,7 @@ After activating evaluation for ServiceNow AI systems, configure the global metr
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  On the **AI evaluations** sub-tab, select **ServiceNow AI systems**.
 
@@ -47,15 +48,15 @@ After activating evaluation for ServiceNow AI systems, configure the global metr
 
     **Important:** Adding more metrics increases the visibility you gain into each session, but also increases assist usage to evaluate it. Select the metrics that give you the insight you need.
 
-<table id="choicetable_add_remove_metrics_sn"><thead><tr><th align="left" id="d301720e183">
+<table id="choicetable_add_remove_metrics_sn"><thead><tr><th align="left" id="d325433e185">
 
 Option
 
-</th><th align="left" id="d301720e186">
+</th><th align="left" id="d325433e188">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d301720e192">
+</th></tr></thead><tbody><tr><td id="d325433e194">
 
 **Add metrics**
 
@@ -67,7 +68,7 @@ Description
 4.  Select **Done**.
 
 
-</td></tr><tr><td id="d301720e222">
+</td></tr><tr><td id="d325433e224">
 
 **Remove metrics**
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: reference
 last_updated: "2026-08-14"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [IT Service Management AI agents, IT Service Management, AI agents library, AI assets, Enable AI experiences]
 ---
 
@@ -15,6 +15,8 @@ breadcrumb: [IT Service Management AI agents, IT Service Management, AI agents l
 This AI agent can find similar known error articles for an incident and attach them to the incident. It can also resolve the incident.
 
 ## Workflow
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 1.  Use the Fetch similar knowledge articles tool to retrieve similar known error articles. If none are found, ask the user to provide a known error article number.
 2.  If approved by the user, attach articles to the incident.

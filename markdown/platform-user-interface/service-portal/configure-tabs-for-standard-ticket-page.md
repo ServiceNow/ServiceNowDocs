@@ -24,7 +24,7 @@ Role required: admin and sp\_admin
 
 -   By default, the Activity and Attachments type tab configurations are available for all standard configurations. Other default tab configurations may vary based on the task-extended table. For example, for the sc\_req\_item configuration, the Variable Editor \(Read-Only\) type is also available.
 -   You can’t duplicate any tab type other than Custom.
--   You can configure a maximum of six tabs.
+-   You can configure up to 20 tabs for a ticket page. The Standard Ticket Tab widget displays as many tabs as fit in the available space and moves the remaining tabs into a More menu.
 -   You can add either Variable Editor \(Read-Only\) or the Variable Summarizer tab type.
 
 ## Procedure
@@ -58,6 +58,9 @@ Tab type based on which a widget is displayed. Possible options are:-   Activity
 -   Variable Editor \(Read-Only\)
 -   Variable Summarizer
 
+Displays the variables that were submitted with the request, along with their values. The Variable Summarizer doesn't apply catalog UI policies or catalog client scripts. Variable that UI policy or client script hides on the item form still appears in the summary if it has a value and Visible on Summaries is selected.
+
+**Note:** The Variable Editor \(Read-Only\) and Variable Summarizer tabs appear only when the record has at least one variable. If a requested item has no variables, the Standard Ticket Tab widget skips both tabs, even if they're configured.
 
 </td></tr><tr><td>
 

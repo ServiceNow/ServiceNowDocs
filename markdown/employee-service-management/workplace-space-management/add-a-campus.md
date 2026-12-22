@@ -214,9 +214,7 @@ Search and select the Indoor Mapping campus that you want to integrate with Work
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/configure-act-contexts-ca.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Configure the Customer History view, Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -14,17 +14,13 @@ breadcrumb: [Configure the Customer History view, Configure Customer Central, Ag
 
 Add the activity groups and activity types that you created to an activity context, depending on who you want to display the information for.
 
-Learn more about associating an activity group to an activity context from the following video tutorial.
-
-Learn more about associating an activity type to an activity context from the following video tutorial.
-
 ## Before you begin
 
 Role required: admin
 
 ## About this task
 
-An activity context is the person or user who is interacting with the customer service agent. There are two predefined activity contexts: consumer and contact. Add the activity groups and activity types that you created to the activity context, depending on who you want to display the information for.
+An activity context is the person or user who is interacting with the customer service agent. There are three predefined activity contexts: account, consumer, and contact. Add the activity groups and activity types that you created to the activity context, depending on who you want to display the information for.
 
 ## Procedure
 
