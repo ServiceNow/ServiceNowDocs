@@ -50,7 +50,7 @@ Security Incidents
 
 View the list of security incidents and navigate to the desired incident to start working on them. The following lists are available:-   **Visible to Me**: Security incidents that are visible to the logged in user.
 -   **Assigned to Me**: Security incidents that are assigned to the analyst.
--   **Assigned to the Team**: Security incidents that are assigned to all the teams that the analysts belongs to.
+-   **Assigned to the Team**: Security incidents that are assigned to all the teams that the analysts belong to.
 -   **Unassigned**: List of unassigned security incidents.
 -   **All Open**: List of all open security incidents.
 -   **All**: List of all security incidents.
@@ -61,7 +61,7 @@ View the list of security incidents and navigate to the desired incident to star
 -   The analyst can select one or more security incident\(s\) and assign those incidents to the other users.
 -   The analyst can delete the security incidents.
 -   The analyst can create a new security incident.
--   The analyst can apply the quick filters. Apply the filters by clicking on the **Quick Filters** option instead of using the advance **Filter** option. Using the quick filters, you can quickly filter the list of security incidents that needs immediate attention. For more information, see [Working with quick filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-quick-filters.md).
+-   The analyst can apply the quick filters. Apply the filters by clicking on the **Quick Filters** option instead of using the advance **Filter** option. Using the quick filters, you can quickly filter the list of security incidents that need immediate attention. For more information, see [Working with quick filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-quick-filters.md).
 -   The analysts can refresh the list of incidents.
 -   The analyst can export the list view to Excel, CSV, JSON, and PDF formats.
 
@@ -71,17 +71,17 @@ Shift Handover Records
 
 </td><td>
 
-View the list of Shift Handover records. The following lists are available:-   **Assigned to the Team**: Shift Handover records that are assigned to all the teams/user groups that the analysts belongs to.
--   **All**: List of all security incidents.
+View the list of Shift Handover records. The following lists are available:-   **Assigned to the Team**: Shift Handover records that are assigned to all the teams/user groups that the analysts belong to.
+-   **All**: List of all Shift Handover records.
 
 </td><td>
 
 Shift Handover supports the following three roles:-   Admin: Shift owner role
 -   Security Analyst: Shift analyst role
--   Security Manager: Shift owner role, but doesn't have access to user group to which the Shift Handover record is assigned to.
+-   Security Manager: Shift analyst role
 
--   The users with the Shift Owner/Analyst role who are part of the user group in the active shift can add or modify content in the shift handover records in the draft state.
--   The users who don't have the Shift owner/analyst role or are not part of the user group in the active shift can only view the content in the Shift Handover records.
+-   The users with the Shift Owner role who are part of the user group in the active shift can add or modify content in the shift handover records in the draft state. Users with the Shift Analyst role who are part of the user group can contribute to the records in the in-progress state.
+-   The users who don't have the Shift owner/analyst role or aren't part of the user group in the active shift can only view the content in the Shift Handover records.
 
 </td></tr><tr><td>
 
@@ -90,7 +90,7 @@ Response Tasks
 </td><td>
 
 View the list of response tasks and navigate to the desired response task to start working on them. The list view contains:-   **Assigned to Me**: Response tasks that are assigned to the analyst.
--   **Assigned to the Team**: Response tasks that are assigned to the teams to the analysts belongs to.
+-   **Assigned to the Team**: Response tasks that are assigned to the teams to the analysts belong to.
 -   **Unassigned**: List of unassigned response tasks.
 -   **All Open**: List of all open response tasks.
 -   **All**: List of all response tasks.
@@ -99,8 +99,8 @@ View the list of response tasks and navigate to the desired response task to sta
 
 -   On the List view, the Analyst can configure the list of columns by clicking on the gear icon which is available above the incident columns.
 -   The analyst can select one or more response task\(s\) and assign those tasks to other users.
--   The analyst can create a new response task.
--   The analyst can apply the quick filters. Apply the filters by clicking on the **Quick Filters** option instead of using the advance **Filter** option. Using the quick filters, you can quickly filter the list of response tasks that needs immediate attention.
+-   The analyst can create a response task.
+-   The analyst can apply the quick filters. Apply the filters by clicking on the **Quick Filters** option instead of using the advance **Filter** option. Using the quick filters, you can quickly filter the list of response tasks that need immediate attention.
 -   The analysts can refresh the list of response tasks.
 -   The analyst can export the list view to Excel, CSV, JSON, and PDF formats. For more information, see [Export Security Incidents or Response Tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/export-security-incidents-or-response-tasks.md).
 
@@ -137,11 +137,11 @@ Security analysts or managers can personalize the security incidents or response
 -   **[Apply quick filters on Security Incidents and Response Tasks lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/use-quick-filters-for-security-incidents.md)**  
 Apply the predefined quick filters on Security Incidents and Response Tasks lists to get the desired work items.
 -   **[Assign Security Incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/assign-security-incident.md)**  
-Assign security incidents.
+You can assign security incidents to another user or group. You can also assign security incidents to yourself from the list or from the security incident form.
 -   **[Close multiple security incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/close-multiple-incidents-sir.md)**  
 Close multiple security incidents at the same time to avoid having to close related incidents individually, such as incidents created with a common root cause or false positive incidents.
 -   **[Assign Response Tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/assign_response_tasks.md)**  
-Assign Response tasks for a security issue.
+Assign Response Tasks for a security issue.
 -   **[Report Phish Email](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/report-phish-email.md)**  
 Report phishing emails from the lists view.
 -   **[Working with quick filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-quick-filters.md)**  

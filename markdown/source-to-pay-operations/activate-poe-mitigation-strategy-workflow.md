@@ -1,6 +1,6 @@
 ---
-title: Review the define PO exception mitigation strategy workflow
-description: Review the define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
+title: Review the Define PO exception mitigation strategy workflow
+description: Review the Define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/activate-poe-mitigation-strategy-workflow.html
 release: australia
@@ -10,9 +10,9 @@ reading_time_minutes: 3
 breadcrumb: [Configure ServiceNow Otto for POM, ServiceNow Otto for POM, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
-# Review the define PO exception mitigation strategy workflow
+# Review the Define PO exception mitigation strategy workflow
 
-Review the define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
+Review the Define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: admin
 
 ## About this task
 
-**Important:** This agentic workflow is active by default. All fields are read-only. To modify other fields, clone the workflow. Currently, you can't edit agent prompts or provide feedback for training.
+**Important:** Starting from December 2026 release, this workflow and the AI agent are inactive by default and must be activated before users can use them. To modify fields, clone the workflow. Currently, you can't edit agent prompts or provide feedback for training.
 
 Users with \[sn\_poem\_core.operational\_buyer\] role and the Fulfiller \[sn\_poem\_gen\_ai.now\_assist\_fulfiller\] role will get mitigation strategies using the Define PO exception mitigation strategy agentic workflow in the Now Assist panel.
 

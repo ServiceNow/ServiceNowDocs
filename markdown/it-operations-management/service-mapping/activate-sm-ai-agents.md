@@ -30,6 +30,8 @@ Role required: service\_mapping\_admin
 
 The AI Agents are inactive by default. You can activate one or both AI Agents. After activation, the agents run automatically in the background without further input. You can deactivate an agent at any time.
 
+After you activate the Service Mapping AI Agent, the Tag-Based Service Map Creation AI Agent runs automatically.
+
 **Note:** If the ITOM AI Agents for Service Mapping application is not installed, the **Support your team with an AI Agent** section does not appear on the home page.
 
 ## Procedure
@@ -41,10 +43,6 @@ The AI Agents are inactive by default. You can activate one or both AI Agents. A
 3.  On the card for the AI Agent you want to activate, select **Activate**.
 
     The button changes to **Deactivate** and an **Active** badge appears on the card. The AI Agent begins running in the background.
-
-4.  Repeat the previous step for the second AI Agent.
-
-    The activated AI Agents run automatically. You can monitor their activity in the list navigation under **AI Activity**.
 
 
 ## Result

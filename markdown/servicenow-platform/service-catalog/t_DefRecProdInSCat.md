@@ -20,8 +20,6 @@ You can create a record producer for tables and database views that are in the s
 
 Role required: catalog\_admin or admin
 
-## About this task
-
 ## Procedure
 
 1.  Navigate to **All** &gt; **Service Catalog** &gt; **Catalog Definition** &gt; **Record Producers**.

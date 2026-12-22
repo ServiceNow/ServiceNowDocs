@@ -1,6 +1,6 @@
 ---
 title: Manage AI assets list
-description: The AI assets list in Control Tower shows all AI assets that have been discovered or registered.
+description: The AI assets list in Super Intelligence Control Tower shows all AI assets that have been discovered or registered.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/manage-ai-assets-list.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-06-18"
 reading_time_minutes: 1
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Manage AI assets list
 
-The AI assets list in Control Tower shows all AI assets that have been discovered or registered.
+The AI assets list in Super Intelligence Control Tower shows all AI assets that have been discovered or registered.
 
 The AI asset inventory in Control Tower organizes AI assets into two governance states: Managed and Unmanaged. The Unmanaged view lists AI assets that exist in your ServiceNow environment but have not been brought under active governance. The Unmanaged AI assets aren't monitored, not subject to policy enforcement, and don't appear in governance reports until they are moved to managed status.
 

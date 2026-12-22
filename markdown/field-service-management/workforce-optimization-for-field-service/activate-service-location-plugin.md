@@ -22,7 +22,7 @@ Role required: admin
 
 ## About this task
 
-Activation of Field Service with Service Locations Support \(com.snc.fsm\_service\_locations\) plugin activates Field Service Management \(com.snc.work\_management\) and sn-fsm-components \(com.sn\_fsm\_components\) plugins if they are not already active.
+Activation of Field Service with Service Locations Support \(com.snc.fsm\_service\_locations\) plugin activates Field Service Management and sn-fsm-components \(com.sn\_fsm\_components\) plugins if they aren't already active.
 
 For more information, see [Field Service with Service Locations Support components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/service-locations-components.md).
 

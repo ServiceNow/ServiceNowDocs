@@ -48,15 +48,15 @@ Role required: now\_assist\_data\_privacy\_admin
 
 4.  In the **Data Channel** field, select the data channel to be used.
 
-<table id="choicetable_ikl_yng_b2c"><thead><tr><th align="left" id="d79608e157">
+<table id="choicetable_ikl_yng_b2c"><thead><tr><th align="left" id="d80526e157">
 
 Channel
 
-</th><th align="left" id="d79608e160">
+</th><th align="left" id="d80526e160">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d79608e166">
+</th></tr></thead><tbody><tr><td id="d80526e166">
 
 **Data Kit**
 
@@ -64,7 +64,7 @@ Description
 
 Data, which AI models are using for evaluation, is sanitized by discovering and de-identifying sensitive data
 
-</td></tr><tr><td id="d79608e175">
+</td></tr><tr><td id="d80526e175">
 
 **Data Extraction**
 
@@ -72,7 +72,7 @@ Data, which AI models are using for evaluation, is sanitized by discovering and 
 
 Data is sanitized before being sent for model training
 
-</td></tr><tr><td id="d79608e184">
+</td></tr><tr><td id="d80526e184">
 
 **Now Assist**
 
@@ -80,7 +80,7 @@ Data is sanitized before being sent for model training
 
 Data is sanitized before being sent to GenAI Controller
 
-</td></tr><tr><td id="d79608e194">
+</td></tr><tr><td id="d80526e194">
 
 **Virtual Agent**
 

@@ -74,5 +74,5 @@ An aggregated view of the MITRE ATT&amp;CK information for the selected observab
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 

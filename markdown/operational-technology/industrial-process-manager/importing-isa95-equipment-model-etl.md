@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Importing equipment model data
@@ -55,5 +55,5 @@ Create and populate a Microsoft Excel spreadsheet with your existing ISA equipme
 -   **[Import equipment model data from an Excel spreadsheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/import-equipment-model-data-using-data-source-and-scheduled-import.md)**  
 After you enter the equipment model data into your Microsoft Excel spreadsheet, import it into the ServiceNow AI Platform by using the data source and scheduled import.
 
-**Parent Topic:**[Configure the Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
+**Parent Topic:**[Industrial Process Manager configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
 

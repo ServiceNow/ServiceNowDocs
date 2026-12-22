@@ -7,7 +7,8 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Manage store plans, Retail]
+breadcrumb: [Create and manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Track In-store operations cases and tasks
@@ -21,5 +22,5 @@ Monitor the progress of an In-store operations task from the CSM/FSM Configurabl
 -   **[Track an In-store operations task on Retail mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-track-in-store-tasks-mobile.md)**  
 Monitor the progress of an In-store operations task on Retail mobile app.
 
-**Parent Topic:**[Manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
+**Parent Topic:**[Create and manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
 

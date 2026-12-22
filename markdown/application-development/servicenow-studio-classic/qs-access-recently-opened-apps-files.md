@@ -26,15 +26,15 @@ Role required: admin or delegated\_developer
 
 2.  Open a recently accessed app or file from one of the following locations.
 
-<table id="choicetable_ncs_cfb_qcc"><thead><tr><th align="left" id="d149080e111">
+<table id="choicetable_ncs_cfb_qcc"><thead><tr><th align="left" id="d152792e111">
 
 Location in ServiceNow Studio
 
-</th><th align="left" id="d149080e116">
+</th><th align="left" id="d152792e116">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d149080e122">
+</th></tr></thead><tbody><tr><td id="d152792e122">
 
 **ServiceNow Studio home page**
 
@@ -49,7 +49,7 @@ Steps
 
 \[Omitted image "sn-studio-recents-label-column.png"\] Alt text: On the Recents tab, select an app or file under the Label column to open it.
 
-</td></tr><tr><td id="d149080e182">
+</td></tr><tr><td id="d152792e182">
 
 **Navigator panel**
 

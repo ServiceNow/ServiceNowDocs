@@ -59,7 +59,7 @@ Analytics Q &amp; A
 
 </td><td>
 
-[Create a report with Analytics Q&amp;A](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-intelligence/t_CreateYourOwnReport.md)
+Create a report with Analytics Q&amp;A
 
 </td></tr><tr><td>
 

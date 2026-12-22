@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configuring business organizations, Setting up inter-organization support, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configuring business organizations serviced by a business organization, Setting up inter-organization support, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Associate customers or business organizations to a service organization

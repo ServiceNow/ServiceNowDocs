@@ -8,7 +8,7 @@ product: GRC: Compliance Management Workspace
 classification: grc-compliance-management-workspace
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 6
 breadcrumb: [Manage control objectives and policies, Use, GRC Compliance workspace, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
 ---
 
@@ -37,6 +37,14 @@ Field
 Description
 
 </th></tr></thead><tbody><tr><td>
+
+Number
+
+</td><td>
+
+A read-only, automatically generated identifier for the policy.
+
+</td></tr><tr><td>
 
 Name
 
@@ -154,6 +162,14 @@ Approval method for dynamic approval configuration. Available options are:-   Ma
 
 </td></tr><tr><td>
 
+Approval rule
+
+</td><td>
+
+A read-only field that is automatically filled with the approval rule that matches the policy. This field applies when the approval method is Use approval rules.
+
+</td></tr><tr><td>
+
 Approvers
 
 </td><td>
@@ -230,6 +246,38 @@ Acknowledgement setup
 
 </td></tr><tr><td>
 
+Frequency
+
+</td><td>
+
+How often acknowledgement requests are sent to the audience. Available options are Monthly, Quarterly, Semi-annually, and Annually. When you select a frequency, the First acknowledgement, Audience, and Number of days to respond fields become mandatory.
+
+</td></tr><tr><td>
+
+First acknowledgement
+
+</td><td>
+
+The date on which the first policy acknowledgement request is sent to the audience. This field is mandatory when you select a frequency. If an acknowledgement campaign is already active for the policy, the date must be after today.
+
+</td></tr><tr><td>
+
+Next acknowledgement
+
+</td><td>
+
+A read-only field that shows the date on which the next acknowledgement request is scheduled to be sent, based on the first acknowledgement date and the selected frequency.
+
+</td></tr><tr><td>
+
+Number of days to respond
+
+</td><td>
+
+The number of days that users have to acknowledge, decline, or request an exception for the policy after receiving the acknowledgement request. Enter a positive whole number that doesn’t exceed the number of days in the selected frequency or the period between the Valid from and Valid to dates. This field is mandatory when you select a frequency.
+
+</td></tr><tr><td>
+
 Audience
 
 </td><td>
@@ -271,6 +319,30 @@ Maximum exception duration \(days\)
 </td><td>
 
 Enter the maximum number of days for which a policy exception can be requested for a given policy.
+
+</td></tr><tr><td class="sub-head" colspan="2">
+
+Activity
+
+</td></tr><tr><td>
+
+Additional comments
+
+</td><td>
+
+Enter additional information about the policy. Comments are recorded in the activity history of the policy.
+
+</td></tr><tr><td class="sub-head" colspan="2">
+
+Settings
+
+</td></tr><tr><td>
+
+Functional domain
+
+</td><td>
+
+Select one or more functional domains to place the policy, and its related records, in the workspaces that display them. For example, selecting the IT risk and compliance functional domain displays the record in the Compliance Workspace for an IT Compliance Manager.
 
 </td></tr></tbody>
 </table>4.  Select **Save**.

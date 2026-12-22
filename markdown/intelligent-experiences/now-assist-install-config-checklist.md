@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/now-assist-install-config-checklist.html
 release: australia
 topic_type: concept
-last_updated: "2025-07-31"
-reading_time_minutes: 8
+last_updated: "2026-12-03"
+reading_time_minutes: 9
 keywords: [installing Now Assist, AI features, AI products, updating Now Assist, solutions, Now Assist, GenAI, generative AI, configure Now Assist]
 breadcrumb: [ServiceNow AI implementation, Enable AI experiences]
 ---
@@ -49,7 +49,7 @@ I can't find agent spokes
 
 </td><td>
 
-Install the ServiceNow Otto for Spokes application from the ServiceNow Store. For details, see [ServiceNow Otto for Integration Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/now-assist-spokes.md).
+Install the ServiceNow Otto for Spokes application from the ServiceNow Store. For details, see .
 
 </td></tr><tr><td>
 
@@ -130,6 +130,7 @@ Features/skills are missing or generally not working
 -   Verify that the user has the correct role for the skill.
 -   Try clearing the cookies and cache in the web browser.
 -   Try repairing Generative AI Controller. For details, see [Repair a ServiceNow application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/repair-app.md).
+-   Try repairing AI Skill Kit. For details, see [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-skill-kit/now-assist-skill-kit-landing.md).
 
 </td></tr><tr><td>
 
@@ -249,7 +250,7 @@ Don't see code suggestions
 
 -   Verify that the skill is active. For details, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-a-now-assist-skill.md).
 -   Verify that the user has the appropriate role. Any authenticated builder can use the related active skill.
--   Verify that autocomplete is enabled. For details, see [Generate code with autocomplete](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/scripts/generate-code-with-autocomplete.md).
+-   Verify that autocomplete is enabled. For details, see .
 
 </td></tr><tr><td>
 
@@ -263,6 +264,22 @@ Skills not available or not working
 
 -   Verify that the skill is active in AI Admin Hub.
 -   Verify that the user has the appropriate role. Any authenticated builder can use the related active skill.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+The panel icon appears but the panel is blank or displays "Unable to load."
+
+</td><td>
+
+1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistants**.
+2.  Verify that the ServiceNow Otto panel - Platform \(default\) assistant exists and is active.
+3.  If the assistant does not exist, repair the Now Assist Core plugin.
+4.  Verify that all AI and ServiceNow Otto plugins are up to date.
+5.  Clear the browser cache.
 
 </td></tr><tr><td>
 
@@ -290,7 +307,7 @@ Can't access skills in the ServiceNow Otto panel
 </td><td>
 
 -   Verify that the skill is configured to display in the ServiceNow Otto panel. For details, see [Edit an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/edit-a-now-assist-skill.md).
--   If you're using ServiceNow Otto for Virtual Agent, verify that search sources were configured for the ServiceNow Otto panel. You can specify search sources for a ServiceNow Otto panel assistant when you set it up. Search sources are essential for the panel and Virtual Agent. Without them, they cannot discover or rank skills and agentic workflows. For details, see [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md) and [Assign search sources to a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/add-info-sources-assistant.md).
+-   If you're using ServiceNow Otto for Virtual Agent, verify that search sources were configured for the ServiceNow Otto panel. You can specify search sources for a ServiceNow Otto panel assistant when you set it up. Search sources are essential for the panel and Virtual Agent. Without them, they cannot discover or rank skills and agentic workflows. For details, see [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md) and .
 
 If ServiceNow Otto for Virtual Agent is not installed, the ServiceNow Otto panel uses default search sources.
 
@@ -333,6 +350,36 @@ The sn\_nowassist\_admin.user role provides read-only access only. To make confi
 
 </td></tr><tr><td>
 
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel does not load after the instance is cloned.
+
+</td><td>
+
+Repair the now-chat-window plugin by following these steps:1.  Navigate to **System Definition** &gt; **Plugins**.
+2.  In the Search window, enter `now-chat-window`.
+3.  Select the Installed tab.
+4.  Select the now-chat-window tile.
+5.  Under Quick Actions, select **Repair**.
+6.  Select **CTRL** + **SHIFT** + **R** to perform a hard refresh.
+7.  Reopen the ServiceNow Otto panel.
+
+</td></tr><tr><td>
+
+ServiceNow Otto panel
+
+</td><td>
+
+ServiceNow Otto panel standard chat displays even though the system is configured to display enhanced chat.
+
+</td><td>
+
+In the sys\_now\_assist\_deployment\_channel record, set the Experience field to `Self Service Dialogue`.
+
+</td></tr><tr><td>
+
 ServiceNow Otto for Virtual Agent
 
 </td><td>
@@ -341,8 +388,8 @@ Topic not returning as expected
 
 </td><td>
 
--   Verify that the Virtual Agent topic is in the Active state and is published. For details, see [Publish a Virtual Agent topic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/publish-virtual-agent-topic.md).
--   Verify that the topics are using LLM topic discovery. NLU/keyword topics cannot be used in a portal that is using ServiceNow Otto for Virtual Agent. You can migrate NLU/keyword topics to LLM, however. For details, see [Migrating NLU/keyword Virtual Agent topics to LLM topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/llm-topic-migration.md).
+-   Verify that the Virtual Agent topic is in the Active state and is published. For details, see .
+-   Verify that the topics are using LLM topic discovery. NLU/keyword topics cannot be used in a portal that is using ServiceNow Otto for Virtual Agent. You can migrate NLU/keyword topics to LLM, however. For details, see .
 
 </td></tr><tr><td>
 
@@ -354,7 +401,7 @@ Can't add topics to the portal
 
 </td><td>
 
-Verify that the topics are using LLM topic discovery. NLU/keyword topics cannot be added to a portal that is using ServiceNow Otto for Virtual Agent. You can migrate these topics to LLM, however. For details, see [Migrating NLU/keyword Virtual Agent topics to LLM topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/llm-topic-migration.md).
+Verify that the topics are using LLM topic discovery. NLU/keyword topics cannot be added to a portal that is using ServiceNow Otto for Virtual Agent. You can migrate these topics to LLM, however. For details, see .
 
 </td></tr><tr><td>
 
@@ -393,7 +440,7 @@ Chat is not showing search results
 
 -   Verify that all of your AI or ServiceNow Otto plugins are up to date. For details, see [Install an update to a ServiceNow Store application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_InstallUpdates.md).
 -   Verify that AI Search and ServiceNow Otto for AI Search are set up and configured. For details, see [Configuring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/configuring-ais.md) and [Install ServiceNow Otto for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/install-now-assist-ais.md).
--   Verify that search sources were configured for the Virtual Agent assistant. You can specify search sources for an assistant when you set it up. Search sources are essential for Virtual Agent and the ServiceNow Otto panel. Without them, they cannot discover or rank skills and agentic workflows. For details, see [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md) and [Assign search sources to a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/add-info-sources-assistant.md).
+-   Verify that search sources were configured for the Virtual Agent assistant. You can specify search sources for an assistant when you set it up. Search sources are essential for Virtual Agent and the ServiceNow Otto panel. Without them, they cannot discover or rank skills and agentic workflows. For details, see [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md) and .
 
 </td></tr><tr><td>
 
@@ -405,7 +452,7 @@ Error when attempting to migrate Virtual Agent NLU conversations to LLM
 
 </td><td>
 
-Verify that you have the correct role, either virtual\_agent\_admin or sn\_vad\_genai.topic\_migration\_admin. For more information, see [Migrate NLU topics to LLM topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/migrate-nlu-llm.md).
+Verify that you have the correct role, either virtual\_agent\_admin or sn\_vad\_genai.topic\_migration\_admin. For more information, see .
 
 </td></tr></tbody>
 </table>

@@ -7,7 +7,7 @@ release: australia
 product: Integration Hub
 classification: integration-hub
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Workday Learning Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
 ---
@@ -60,7 +60,7 @@ User with access to report creation and the Learning Enrollments data source.
 
     1.  Access the **Create Custom Report** task.
 
-    2.  Provide the report name, for example, `Test -Learning Assignment`.
+    2.  Provide the report name, for example, `RPT_Learning_Enrollment`.
 
     3.  Select report type as **Advanced**.
 

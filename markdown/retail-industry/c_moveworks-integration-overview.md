@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2025-07-01"
 reading_time_minutes: 1
 breadcrumb: [Configure, Retail]
+category: translation-type:source
 ---
 
 # ServiceNow Otto integration overview

@@ -43,7 +43,7 @@ Plugin dependencies
 
 Source-to-Pay Common Architecture
 
- \[com.snc.sn\_shop\]
+ \[snc.sn\_shop\]
 
 </td><td>
 
@@ -51,8 +51,8 @@ Maintains primary data such as Enterprise Resource Planning \(ERP\) sources, leg
 
 </td><td>
 
--   Finance Common Architecture \[com.sn\_fin\]
--   Service Delivery Common \[com.sn\_spend\_sdc\]
+-   Finance Common Architecture \[sn\_fin\]
+-   Service Delivery Common \[sn\_spend\_sdc\]
 
 </td></tr><tr><td>
 
@@ -62,7 +62,7 @@ Maintains primary data such as Enterprise Resource Planning \(ERP\) sources, leg
 
 Source-to-Pay Workspace
 
- \[com.sn\_spend\_workspace\]
+ \[sn\_spend\_workspace\]
 
 </td><td>
 
@@ -80,7 +80,7 @@ Provides a single environment for Procurement Specialists to work on purchase re
 
 Supplier Collaboration Portal
 
- \[com.snc.sn\_supplier\_sp\]
+ \[snc.sn\_supplier\_sp\]
 
 </td><td>
 
@@ -88,7 +88,7 @@ Includes demo data and relatedServiceNow Store applications and plugins.
 
 </td><td>
 
-Supplier Common Architecture \[com.snc.sn\_slm\]
+Supplier Common Architecture \[snc.sn\_slm\]
 
 </td></tr><tr><td>
 
@@ -114,7 +114,7 @@ Activate the virtual agent chatbot \(chat channel\) in the supplier portal for s
 
 Advanced Work Assignment for Source-to-Pay Operations
 
- \[com.snc.sn\_spend\_awa\]
+ \[snc.sn\_spend\_awa\]
 
 </td><td>
 
@@ -122,8 +122,8 @@ Provides configurations to support automatic routing, queuing, and assignment of
 
 </td><td>
 
--   Advanced Work Assignment \[com.glide.awa\]
--   Agent chat \[com.glide.interaction.awa\]
+-   Advanced Work Assignment \[glide.awa\]
+-   Agent chat \[glide.interaction.awa\]
 
 </td></tr><tr><td>
 
@@ -133,7 +133,7 @@ Provides configurations to support automatic routing, queuing, and assignment of
 
 Document Intelligence
 
- \[com.snc.docintel\]
+ \[snc.docintel\]
 
 </td><td>
 
@@ -143,7 +143,7 @@ Provide solutions that enables any organization to automate and accelerate the p
 
 sn-docintel-iframe
 
- \[com.sn\_docintel\_iframe\]
+ \[sn\_docintel\_iframe\]
 
 </td></tr><tr><td>
 
@@ -153,7 +153,7 @@ sn-docintel-iframe
 
 Document Intelligent Admin
 
- \[com.snc.docintel\_admin\]
+ \[snc.docintel\_admin\]
 
 </td><td>
 
@@ -163,7 +163,7 @@ Provides full access to the Document Intelligence application, apart from modify
 
 sn-docintel-iframe
 
- \[com.sn\_docintel\_iframe\]
+ \[sn\_docintel\_iframe\]
 
 </td></tr><tr><td>
 
@@ -183,7 +183,7 @@ Enables you to automatically capture data from incoming invoices, thus significa
 
 Document Intelligence
 
- \[com.snc.docintel\]
+ \[snc.docintel\]
 
 </td></tr><tr><td>
 
@@ -201,8 +201,8 @@ Includes demo data and relatedServiceNow Store applications and plugins.
 
 </td><td>
 
--   Source-to-Pay Common Architecture \[com.snc.sn\_shop\]
--   Source-to-Pay Workspace \[com.sn\_spend\_workspace\]
+-   Source-to-Pay Common Architecture \[snc.sn\_shop\]
+-   Source-to-Pay Workspace \[sn\_spend\_workspace\]
 
 </td></tr><tr><td>
 

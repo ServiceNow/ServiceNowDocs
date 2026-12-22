@@ -70,7 +70,7 @@ Invoice case management enables agents to resolve invoice discrepancies and exce
 -   **[Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/acc-pay-workspace.md)**  
 Use the Source-to-Pay Workspace to manage cases and tasks related to invoices and invoice exceptions.
 -   **[Accounts Payable Operations integration with Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/apo-docintel-integration.md)**  
-Accounts Payable Operations integration with Document Intelligence \(com.sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
+Accounts Payable Operations integration with Document Intelligence \(sn\_ap\_ic\) automatically extracts invoice data from emails and creates invoice records in Accounts Payable Operations, reducing manual effort.
 
 **Parent Topic:**[Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/acc-pay-mgmt-landing-page.md)
 

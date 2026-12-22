@@ -8,7 +8,7 @@ product: Notify
 classification: notify
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Using Notify, Notify, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -46,9 +46,9 @@ Mute or remove a participant from an active conference call if you are a host.
 -   **[Send a message to conference call participants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/send-sms-confcall-participants.md)**  
 Send a brief text or voice message to conference call participants to give them context for the call.
 -   **[Viewing conference call information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/r_IAViewConferenceCallInformation.md)**  
-Conference calls are listed as system activities in the **Activity** section of the Incident Communication Plan form and also are listed in the **Conference Calls** related list.
+View conference calls in the **Activity** section and **Conference Calls** related list of an incident communication plan.
 -   **[List of Notify calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/view-list-of-notify-calls.md)**  
-If you are a Notify administrator, you can view a list of calls and the status of a call made to or from Notify. The call records help in reporting and analytics.
+View the list of calls made to or from Notify, and their statuses, to support reporting and analytics.
 
 **Parent Topic:**[Using Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/using-notify.md)
 

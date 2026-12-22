@@ -11,6 +11,7 @@ last_updated: "2026-05-19"
 reading_time_minutes: 1
 keywords: [functional location, vertical navigation, breadcrumb]
 breadcrumb: [Functional location vertical navigation, Operational Equipment Model, Industrial Data Models, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Functional location vertical navigation elements

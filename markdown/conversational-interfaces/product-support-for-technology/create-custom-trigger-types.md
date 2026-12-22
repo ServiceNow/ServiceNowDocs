@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create custom trigger types

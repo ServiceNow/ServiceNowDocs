@@ -28,7 +28,7 @@ Role required: df\_connection\_admin
 
 3.  Update the connection details.
 
-    **Important:** Changing connection details can affect data mapping in the data fabric tables created using this connection. If you need to preserve the current data mapping, consult the data source administrator before updating the connection to ensure the data mapping isn't affected.
+    **Warning:** Changing connection details can affect data mapping in the data fabric tables created using this connection. If you need to preserve the current data mapping, consult the data source administrator before updating the connection to ensure the data mapping isn't affected.
 
     1.  Select **Edit**.
 

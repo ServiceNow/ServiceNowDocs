@@ -110,7 +110,7 @@ Used in agentic workflows
 Create stories
 
 </td></tr></tbody>
-</table>Learn more about Strategic Portfolio Management at [Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-business-management/r_ITBusinessManagement.md).
+</table>Learn more about Strategic Portfolio Management at .
 
 **Parent Topic:**[Strategic Portfolio Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/spm-ai-agents-overview.md)
 

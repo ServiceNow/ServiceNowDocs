@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Invite a member to access the Supplier Collaboration Portal, Using Supplier Collaboration Portal, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
@@ -23,6 +23,8 @@ Role required: sn\_slm.contact
 ## About this task
 
 After a supplier contact invites you as a member, you receive an email with the registration link to the Supplier Collaboration Portal.
+
+**Note:** If you previously had an account with this email address and the email address passes all validation checks, your account is reactivated and linked to the new supplier. You receive an email with a password-reset link instead of a registration link.
 
 ## Procedure
 
@@ -53,5 +55,5 @@ After a supplier contact invites you as a member, you receive an email with the 
 
 ## Result
 
-Your registration is complete. You can now log in to the Supplier Collaboration Portal.
+Your registration is complete. You can log in to the Supplier Collaboration Portal.
 

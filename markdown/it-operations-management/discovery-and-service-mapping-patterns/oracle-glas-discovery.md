@@ -111,8 +111,6 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
     -   CMDB CI Class Models
 -   **Verify operating system privileges**
 
-    Verify that your Windows or UNIX user can write temporary files under `/tmp`.
-
     Verify that you can run the following operating system commands:
 
     -   ls
@@ -129,7 +127,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 -   **Verify the following Oracle privileges**
 
-    Verify that you have applicative credentials for the Oracle instance \(cmdb\_ci\_db\_ora\_instance\) that have the following privileges:
+    Verify that the Oracle user has the following privileges:
 
     -   Read permissions on the `tnsnames.ora` file.
     -   Permissions to execute the `sqlplus` command.
@@ -455,7 +453,7 @@ DMSYS.DM$MODEL
 
 -   **Use Oracle Wallet authentication instead of applicative credentials**
 
-    For more information, see [Oracle Wallet authentication for database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
+    Oracle Wallet authentication is an alternative to applicative credentials for Oracle database discovery. The Oracle credentials stay in a wallet that you manage on the database host or the MID Server host, and they aren't stored on the ServiceNow AI Platform. A central wallet on the MID Server host is currently supported only for Oracle databases running on Linux and UNIX based OS systems, and the MID Server must run on Windows. For more information, see [Oracle Wallet authentication for database discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/oracle-wallet-authentication.md).
 
 -   **For virtual machines: Verify virtual machine credentials**
 
@@ -677,7 +675,7 @@ In the pattern flow, the Java processes are discovered by Application Dependency
 
 For information about privileged user access, see [KB1705845](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1705845).
 
-For more information about Agent Client Collector with patterns, see [Application patterns for Agent Client Collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/application-patterns-acc.md).
+For more information about Agent Client Collector with patterns, see [Application patterns for the Agent Client Collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/application-patterns-acc.md).
 
 For more information about Agent Client Collector with file-based discovery, see [Discover Java installation data using Agent Client Collector for Visibility Content File-Based Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/agent-client-collector/acc-file-based-discovery.md).
 

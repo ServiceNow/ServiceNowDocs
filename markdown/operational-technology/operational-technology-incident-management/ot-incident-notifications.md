@@ -9,7 +9,7 @@ classification: operational-technology-incident-management
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
 ---
 
 # Incident email notifications
@@ -209,5 +209,5 @@ Subject: &lt;Incident \#&gt; - State changed
  URL to the incident
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+</table>**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

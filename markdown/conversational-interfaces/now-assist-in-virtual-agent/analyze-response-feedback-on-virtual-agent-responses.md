@@ -11,6 +11,7 @@ last_updated: "2026-11-12"
 reading_time_minutes: 4
 keywords: [Virtual Agent Feedback Analysis, response feedback, Accepted, Rejected, free text feedback]
 breadcrumb: [Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Analyze response feedback on Virtual Agent responses
@@ -47,7 +48,7 @@ The dashboard reports on feedback that is stored in the Now Assist analytics tab
 
 -   AI Analytics version 5.2.5 or later is installed.
 -   The `sn_nowassist_va.analytics.persistence_strategy` system property is set to `table` or `both`. Set the property to `both` to keep the data already stored in the legacy table while also writing to the Now Assist analytics tables. If the property is set to `event`, the dashboard shows no data. For more information about the property and the tables that store feedback, see [Virtual Agent feedback data tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/virtual-agent-feedback-analysis-dashboard.md).
--   Response feedback is turned on for your assistant. For more information, see [Manage response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/manage-sentiment-survey.md). To change the feedback options that users see, see [Configure response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/nava-configure-response-feedback-manually.md).
+-   Response feedback is turned on for your assistant. For more information, see [Manage response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/manage-sentiment-survey.md).
 
 The dashboard supports standard chat, enhanced chat, premium chat, and the full-page experience.
 

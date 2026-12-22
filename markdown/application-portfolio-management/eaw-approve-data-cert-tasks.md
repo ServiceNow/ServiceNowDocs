@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio
 release: australia
 topic_type: task
 last_updated: "2026-03-30"
-reading_time_minutes: 3
-breadcrumb: [Working with data certification, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 2
+breadcrumb: [Working with data certification, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Review and certify data certification tasks
@@ -77,6 +77,4 @@ The certification task is completed only after all records are reviewed. Records
 Certification results are applied only to fields that are still pending review. Fields already marked as certified are not affected when you fail certification.
 
 Certification fields are indicated by a check mark in the column header. Other fields are displayed only to help identify the record.
-
-**Parent Topic:**[Working with data certification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-data-cert.md)
 

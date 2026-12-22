@@ -30,7 +30,7 @@ Using the condition builder feature, the risk heatmap workbench enables you to f
 
 2.  From the Home page, select the launch workbench icon \(\[Omitted image "risk\_heatmap\_workbench.png"\] Alt text: Launch workbench icon.\).
 
-3.  Select the filter\[Omitted image "filter-icon.png"\] Alt text: Filter icon. icon.
+3.  Select the funnel-shaped filter\[Omitted image "filter-icon.png"\] Alt text: Filter icon. icon \(tooltip: Select to open the filtered view\). It appears above the heatmap only once the heatmap has data to display.
 
 4.  In the Advanced view dialog box, provide the values for field, operator, and value.
 
@@ -40,9 +40,11 @@ Using the condition builder feature, the risk heatmap workbench enables you to f
 
 6.  To view the filter conditions that you have built and applied, select **Filter Overview**.
 
-7.  To clear the filter condition results, select **Clear results**.
+7.  To clear the filter results, delete the filter condition as described in the last step.
 
 8.  To save the filter, select the save filter button \(\[Omitted image "save-filter.png"\] Alt text: Save icon.\) in the Contextual side panel.
+
+    To make the filter available to all users, select **Everyone** in the Permissions options when you save it from the Advanced view. The save button in the Contextual side panel doesn't offer this option.
 
     1.  In the **Title** field, provide a title for the filter.
 

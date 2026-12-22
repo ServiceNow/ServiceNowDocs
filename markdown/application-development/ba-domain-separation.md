@@ -5,10 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ba-domain-separation.html
 release: australia
 topic_type: concept
-last_updated: "2026-08-27"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Domain separation and Build Agent
@@ -47,6 +48,7 @@ The following general guidelines apply to data model behavior when working with 
 -   When Build Agent creates a table that extends a base system table with `sys_domain`, for example `task` or `cmdb_ci`, the domain column is automatically inherited. Don't redeclare it.
 -   GlideRecord queries in scripts that Build Agent creates are automatically filtered by domain. Queries that must run across domains require elevated privileges configured by a platform administrator.
 -   Reference fields that point to a domain-separated table display only records visible in the current domain.
+-   Metadata search queries are filtered by the `sys_domain` field. When you work in a domain, the results include only the records within the domain.
 
 ## Roles and responsibilities
 

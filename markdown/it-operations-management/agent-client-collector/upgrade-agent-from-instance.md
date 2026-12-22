@@ -18,7 +18,7 @@ Perform selective self-upgrade instead of bulk upgrade for enhanced efficiency w
 
 ## Before you begin
 
-**Note:** Selective upgrade is available for the agents version 2.7.0 and above.
+Selective upgrade is available for the agents version 2.7.0 and above.
 
 Supported Operating Systems: Windows, Linux and macOS.
 
@@ -130,7 +130,15 @@ macOS
 2.7
 
 </td></tr></tbody>
-</table>When connecting via a MID Server, ACC installs need to access one of the following URLs:
+</table>Role required:
+
+-   Windows: Local SYSTEM account \(Agent Client Collector service running as **Local System**\)
+-   Linux: `sudo rpm/dpkg/systemd-run`
+-   macOS: `sudo pkg`
+
+## About this task
+
+When connecting via a MID Server, ACC installs need to access one of the following URLs:
 
 -   `https://<MID-WEBSERVER-URI:PORT>/static/acc_installers`
 -   `https://install.service-now.com/`
@@ -151,15 +159,7 @@ Select the version to which you want to upgrade your agent.
 
 If you do not select a version, the agent automatically upgrades to the current Agent Client Collector Framework scoped app version.
 
-Role required:
-
--   Windows: Local SYSTEM account \(Agent Client Collector service running as **Local System**\)
--   Linux: sudo rpm/dpkg/systemd-run
--   macOS: sudo pkg
-
-## About this task
-
-Selective upgrade doesn't support Agent Client Collector to MID Server communication via mTLS.
+Selective upgrade doesn't support Agent Client Collector to MID Server authentication via mTLS.
 
 ## Procedure
 
@@ -178,7 +178,7 @@ Selective upgrade doesn't support Agent Client Collector to MID Server communica
 5.  View the log for the agent upgrade in the **Message** column.
 
     -   For a failed upgrade on a Linux machine, navigate to the `<cache directory location>/upgrade/agent-client-collector-upgrade.rpm` file. Ensure that the configurations are set for the relevant OS, according to the Linux Operating Systems table, above.
-    -   For a failed upgrade on a Windows machine, check the relevant log file, located at `<user folder>\AppData\Local\Temp\ACC_Logs`:
+    -   For a failed upgrade on a Windows machine, check the relevant log file, located at `C:\\Windows\Temp\ACC_Logs`:
 
         -   ACC logs: `ACC_Upgrade.log`
         -   MSI logs: `MSI_ACC_Upgrade.log`

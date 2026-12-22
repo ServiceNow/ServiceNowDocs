@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-05-06"
 reading_time_minutes: 2
-breadcrumb: [Working with Enterprise Modeling and Visualization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Enterprise Modeling and Visualization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Create a blank diagram using modeling in the EA Workspace

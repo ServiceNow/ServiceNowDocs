@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-11-05"
 reading_time_minutes: 4
 breadcrumb: [Understanding punchout, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # How L1 punchout works

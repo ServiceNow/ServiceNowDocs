@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Alibaba, Service Account Validation]
 breadcrumb: [Alibaba Cloud discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -85,13 +85,13 @@ Datacenter URL.Example URLs:
 -   For commercial cloud: **htpps://ecs.aliyuncs.com**
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI references
 
-Discovery creates this reference to support the Alibaba Cloud service account discovery.
+Discovery creates this reference to support the Alibaba Cloud service account discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
-|CI|Relationship|CI|
-|---|------------|---|
-|Key Value \[cmdb\_key\_value\]|References|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
 
 ## Tag discovery
 

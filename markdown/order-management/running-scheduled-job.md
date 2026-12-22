@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Asynchronous order processing, Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a scheduled job for asynchronous order creation
@@ -50,5 +52,5 @@ Customer order records are created.
 **Related topics**  
 
 
-[Advanced options for scheduled jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/advanced-options-for-scheduled-jobs.md)
+[bundle-platadm.advanced-options-for-scheduled-jobs]
 

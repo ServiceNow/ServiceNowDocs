@@ -1,32 +1,35 @@
 ---
-title: Configure an entity table to use special handling notes
-description: Configure an entity table to use special handling notes.
+title: Configure a table to use special handling notes
+description: Configure a table, such as the Case table, to use special handling notes and bring important information to the agent's attention.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/t\_ConfigEntityToUseSHNotes.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Configure special handling notes, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
-# Configure an entity table to use special handling notes
+# Configure a table to use special handling notes
 
-Configure an entity table to use special handling notes.
+Configure a table, such as the Case table, to use special handling notes and bring important information to the agent's attention.
 
 ## Before you begin
 
-Role required: sn\_shn.admin
+Role required: csm\_guided\_setup\_user, sn\_shn.admin, or admin
 
 ## About this task
 
-Configuring an entity to use special handling notes adds the **Create Special Handling Notes** related link to the corresponding form.
+Configuring an entity to use special handling notes adds the following actions to the records in that table:
+
+-   CRM Workspace: Adds the **Special Handling Notes** to the More Actions menu in the action bar.
+-   UI16: Adds the **Create Special Handling Notes** link in the Related Links section.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Special Handling Notes** &gt; **Configuration**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Select a table in the **Table name** field.
 
@@ -34,7 +37,7 @@ Configuring an entity to use special handling notes adds the **Create Special Ha
 
     You can also display notes from related entities by including those fields in the configuration. For example, you can display notes for the account and contact associated with a customer service case by selecting the **Account** and **Contact** fields on the Case form.
 
-5.  Click **Submit**.
+5.  Select **Submit**.
 
     The configuration is added to the Special Handling Configuration list.
 

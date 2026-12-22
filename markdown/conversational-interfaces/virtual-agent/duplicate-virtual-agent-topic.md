@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Virtual Agent, topic, duplicate, duplication, copy, NLU, LLM]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Duplicating a Virtual Agent topic

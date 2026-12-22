@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 2
 keywords: [compliance score, AI system compliance, scheduled jobs, AI Risk and Compliance]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # AI system compliance score calculation reference
@@ -54,7 +55,7 @@ The Compliance score card shows the score on a colored gauge. The gauge's color 
 
 ## Properties
 
-The following table lists the properties that select the two priority frameworks of each type that appear on the Compliance score card. For steps to configure these properties, see [Set up AI Risk and Compliance properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/configure-airc-properties.md).
+The following table lists the properties that select the two priority frameworks of each type that appear on the Compliance score card. For steps to configure these properties, see .
 
 |Property|Purpose|
 |--------|-------|

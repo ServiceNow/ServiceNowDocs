@@ -30,7 +30,7 @@ In a Virtual Agent conversation, when a requester chooses to connect to a live a
 
 The chat summarization admin configuration for ITSM and HR are similar. If at least one of them is enabled, you can generate a chat summary from both workspaces.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can make a copy of this skill to configure it to meet your business needs. For more information, see [Make a copy of an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md).
 

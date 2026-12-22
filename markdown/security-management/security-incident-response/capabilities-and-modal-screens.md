@@ -47,7 +47,7 @@ So, only screen 1 is presented to the Security Analyst to select one or more imp
 -   Metadefender
 -   Threatcrowd
 -   Have I Been Pawned?
--   Crowd Strike Falcon Intelligence
+-   CrowdStrike Falcon Intelligence
 
 </td></tr><tr><td>
 
@@ -84,9 +84,9 @@ For integrations that don’t require these inputs, for example FireEye HX, they
 
 -   Splunk-incident Enrichment
 -   Carbon Black
--   Elastic search
+-   Elasticsearch
 -   FireEye HX
--   McaFee ESM
+-   McAfee ESM
 -   MSFT Defender for endpoint
 -   Splunk Sighting
 -   Qradar sighting search
@@ -133,7 +133,7 @@ So, only screen 1 is presented to the Security Analyst to select one or more imp
 
 </td><td>
 
--   Palo Alto Network NGFW
+-   Palo Alto Networks NGFW
 -   Check Point NGFW
 -   Security Incident Response Integration with Zscaler
 

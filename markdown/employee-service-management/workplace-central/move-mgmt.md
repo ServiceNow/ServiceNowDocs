@@ -73,3 +73,5 @@ For more information about the Move management workspace, refer to [Move managem
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

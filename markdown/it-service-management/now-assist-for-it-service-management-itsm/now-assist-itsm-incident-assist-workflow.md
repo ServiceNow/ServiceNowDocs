@@ -19,6 +19,8 @@ Use the Incident assist agentic workflow to get answers to questions about an in
 
 **Important:** Starting with the Australia Patch 2, the Incident assist skill has been deprecated, moved to the **Archive** section, and is no longer available for use. For more information, see [Incident assist skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/now-assist-itsm-incident-assist.md)
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 As an IT support agent, use the Incident assist agentic workflow to ask questions about an incident. Based on your question, the workflow routes to the appropriate specialist AI agent, which retrieves data from the incident record and related tables and returns a direct answer in the ServiceNow Otto panel.
 
 The Incident assist agentic workflow is available by default.
@@ -50,12 +52,32 @@ The Incident assist agentic workflow consists of the following specialist agents
 
 **Note:** All agents return 10 records at a time. You can continue through results or ask a new question at any point.
 
-|AI agent name|AI agent role|
-|-------------|-------------|
-|Incident context AI agent|Answers questions about the incident record and related data including SLAs, CIs, changes, outages, problems, and child incidents.|
-|Additional incident context AI agent|Retrieves information based on on-call experts, callers recent incidents, caller's hardware assets, similar resolved incidents.|
+<table><thead><tr><th>
 
-## How the Incident assist agentic workflow works
+AI agent name
+
+</th><th>
+
+AI agent role
+
+</th></tr></thead><tbody><tr><td>
+
+Incident context AI agent
+
+</td><td>
+
+Answers questions about the incident record and related data including SLAs, CIs, changes, outages, problems, and child incidents.
+
+</td></tr><tr><td>
+
+Additional incident context AI agent
+
+</td><td>
+
+Retrieves information based on on-call experts, callers recent incidents, caller's hardware assets, similar resolved incidents.**Note:** For more relevant similar resolved incidents, optionally set the **documentMatchThreshold** parameter above 0.75 in the script include.
+
+</td></tr></tbody>
+</table>## How the Incident assist agentic workflow works
 
 Here's the workflow sequence when you ask a question in the Otto panel on an incident record.
 

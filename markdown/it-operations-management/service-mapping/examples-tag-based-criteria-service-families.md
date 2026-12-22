@@ -1,6 +1,6 @@
 ---
 title: Tag-based mapping criteria examples for service families
-description: When preparing to map application services based on tags, create tag categories that contain tags with similar use. Define a tag-based service family and the tags you want to use for mapping. In addition to tag categories, you can also define tag values to narrow the criteria for the service candidates created by Service Mapping. Use these examples for guidance.
+description: Use these examples to create tag categories, define tag values, and set up a tag-based service family before you map service instances based on tags. Tag values narrow the criteria for the service candidates that Service Mapping creates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/examples-tag-based-criteria-service-families.html
 release: australia
@@ -8,15 +8,15 @@ product: Service Mapping
 classification: service-mapping
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Tag-based mapping criteria examples for service families
 
-When preparing to map application services based on tags, create tag categories that contain tags with similar use. Define a tag-based service family and the tags you want to use for mapping. In addition to tag categories, you can also define tag values to narrow the criteria for the service candidates created by Service Mapping. Use these examples for guidance.
+Use these examples to create tag categories, define tag values, and set up a tag-based service family before you map service instances based on tags. Tag values narrow the criteria for the service candidates that Service Mapping creates.
 
-For detailed information about defining service families in tag-based mapping, see [Prepare for mapping application services based on tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/prepare-map-service-tag.md).
+For detailed information about defining service families in tag-based mapping, see [Prepare for tag-based mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/prepare-map-service-tag.md).
 
 **Note:** Starting with Service Mapping Plus version 1.16.3, take advantage of the Tag-based Service Mapping workspace to efficiently map you application services. For more information, see [Tag-based mapping in the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-based-mapping-dashboard.md) and [Tag-based discovery for the Service Mapping Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/tag-discovery-service-mapping-workspace.md).
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Exploring total cost of ownership \(TCO\) in Enterprise Architecture Workspace, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring total cost of ownership \(TCO\) in Enterprise Architecture Workspace, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Manage application total cost of ownership \(TCO\) in Enterprise Architecture Workspace
@@ -26,8 +26,6 @@ The application TCO cost type refers to the categorization of business applicati
 -   Operating expenditure \(Opex\): The expenditure incurred by you to use a business application on a day-to-day basis.
 
 The application TCO cost type helps you to evaluate and manage the capital and operating expenditures associated with your business application.
-
-**Parent Topic:**[Exploring total cost of ownership \(TCO\) in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-manage-application-tco.md)
 
 **Related topics**  
 

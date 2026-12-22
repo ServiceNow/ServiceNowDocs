@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-04-22"
 reading_time_minutes: 4
+keywords: [dashboard elements, data visualization elements, filters]
 breadcrumb: [Explore, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

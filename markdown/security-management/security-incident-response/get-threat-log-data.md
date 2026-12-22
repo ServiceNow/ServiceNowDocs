@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Palo Alto Networks firewall, security incident response, SecOps integration, get threat log data from the firewall to enrich security incident observables, Palo Alto Networks firewall, security incident response, SecOps integration, Firewall flow actions, Get Log action, Palo Alto Networks firewall, security incident response, SecOps integration, get job data action]
 breadcrumb: [Palo Alto Networks - Firewall integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 

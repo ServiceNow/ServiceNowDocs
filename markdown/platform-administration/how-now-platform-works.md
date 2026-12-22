@@ -36,7 +36,7 @@ The ServiceNow AI Platform is built for enterprise scale, with global datacenter
 
 ## Administration
 
-The ServiceNow AI Platform [Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/admin-center/admin-center-intro.md) gives business administrators at-a-glance information and access to configuration management and AI-powered implementation with [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-landing.md).
+The ServiceNow AI Platform [Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/admin-center/admin-center-intro.md) gives business administrators at-a-glance information and access to configuration management and AI-powered implementation with [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-landing.md).
 
 Localization is available in more than a dozen languages and currencies. In-house and third-party translation services handle communications, virtual agent chat, user input translation, and more. For more information, see [Translation and localization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/system-localization/translation-and-localization.md).
 

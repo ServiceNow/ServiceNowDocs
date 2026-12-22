@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-11"
 reading_time_minutes: 1
-breadcrumb: [Salesforce, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Salesforce, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Salesforce APIs

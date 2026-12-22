@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/teradata-zcc.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
@@ -43,30 +43,28 @@ For details on how personal authentication works and which connectors support it
 
 The following table lists supported Teradata data types and the default matching data types in a data fabric table.
 
-**Important:** Teradata data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
+**Note:** Teradata data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Teradata|Data fabric table|
-|--------|-----------------|
-|TINYINT|Long|
-|SMALLINT|Long|
-|INTEGER|Long|
-|BIGINT|Long|
-|REAL|Decimal|
-|FLOAT|Decimal|
-|DOUBLE|Decimal|
-|NUMERIC|Decimal|
-|DECIMAL|Decimal|
-|NUMBER|Decimal|
-|CHAR|Char|
-|CHARACTER|Char|
-|VARCHAR|String|
-|BINARY|File Attachment|
-|VARBINARY|File Attachment|
-|DATE|Date|
-|TIME|Date/Time|
-|TIMESTAMP|Date/Time|
-|TIME WITH TIME ZONE|Date/Time|
-|TIMESTAMP WITH TIME ZONE|Date/Time|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
+|binary|String|
+|byteint|Long|
+|char|Char|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|float|Floating Point Number|
+|integer|Long|
+|longvarchar|String|
+|numeric|Decimal|
+|real|Floating Point Number|
+|smallint|Long|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|tinyint|Long|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

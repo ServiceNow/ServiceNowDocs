@@ -9,6 +9,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 4
 keywords: [approvals, quote, submit, workflow]
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a quote for approval

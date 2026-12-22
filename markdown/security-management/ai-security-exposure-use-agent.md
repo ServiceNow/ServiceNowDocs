@@ -46,7 +46,7 @@ Before providing the agent with instructions, use the AI guardrails helper skill
 
     -   **Create exception rule**
 
-        Create exception rules to automatically defer future AI validation findings that have guardrails as mitigations already present in the AI security platform. See [Configure Exception Management for Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md) for more information about exception management.
+        Create exception rules to automatically defer future AI validation findings that have guardrails as mitigations already present in the AI security platform. See [Configure Exception Management for Unified Security Exposure Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/sem-configure-exp-mngmt-vr.md) for more information about exception management.
 
     -   **Learn about guardrails**
 

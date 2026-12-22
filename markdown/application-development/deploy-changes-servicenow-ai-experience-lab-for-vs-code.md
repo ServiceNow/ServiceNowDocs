@@ -95,7 +95,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>## Procedure

@@ -9,6 +9,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 3
 keywords: [approvals, setup, prerequisites, configuration]
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up the environment to manage approvals

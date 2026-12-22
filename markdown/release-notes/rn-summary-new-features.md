@@ -1,16 +1,16 @@
 ---
-title: New features and products in Australia
+title: What's new
 description: Cumulative release notes summary on new Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-new-features.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 408
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 410
+breadcrumb: [Release summaries]
 ---
 
-# New features and products in Australia
+# What's new
 
 Cumulative release notes summary on new Australia features and products.
 
@@ -552,7 +552,7 @@ Use Continuous Controls Monitoring to automate control verification and gather r
 
 After upgrading to version 22.5.x, if you have the AI Asset Owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role, you can access and act on risk and compliance life cycle tasks, such as impact assessments and control attestations, from the Activity Center in AI Control Tower. The Activity Center surfaces AI asset tasks, issues, policy exceptions, and AI cases for the asset owner. On the asset record page, all life cycle tasks specific to the assigned assets can be accessed and performed.
 
--   **[AI Risk and Compliance lifecycle tasks in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/risk-compliance-lifecycle-tasks-aict.md)**
+-   **[AI Risk and Compliance lifecycle tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/risk-compliance-lifecycle-tasks-aict.md)**
 
 After upgrading to version 22.5.x, if you have the AI Steward \[sn\_ai\_governance.ai\_steward\] and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] roles, you can take and manage risk assessments directly from the playbook within the Control Tower workspace, without switching between workspaces.
 
@@ -595,6 +595,10 @@ Preserve your search state in portal search and global/workspace search by confi
 -   **[Display search result title links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/display-search-result-links-standard.md-anchors.md)**
 
 Preserve your search state in portal search and global/workspace search by configuring display of search result title links as standard HTML anchors. With this setting configured, you can open search results in new browser tabs using your browser's native right-click or long-press functionality.
+
+-   **[Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/display-genius-result-links-standard.md-anchors.md)**
+
+Preserve your search state in portal search and global/workspace search by configuring display of Genius Result citation links as standard HTML anchors. With this setting configured, you can open Genius Result citations in new browser tabs using your browser's native right-click or long-press functionality.
 
 
 -   **[ServiceNow Otto for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/now-assist-ais.md)**
@@ -717,6 +721,14 @@ setAggregateWorkflow\(\)
 
 -   getOAuthTokenExpiryInfo\(\)
 -   isPersonalAuthEnabled\(\)
+
+</td></tr><tr><td>
+
+[PlaybookExperience - Scoped](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/server-api-reference/PlaybookExperienceScopedAPI.md)
+
+</td><td>
+
+launchPlaybookSecure\(\)
 
 </td></tr></tbody>
 </table><table id="table_nds_wxf_gfc"><thead><tr><th>
@@ -1225,32 +1237,6 @@ Monitor approval progress and access approval history that provides detailed sta
 
 </td></tr><tr><td>
 
-Advanced Approval Management AI
-
-</td><td>
-
--   **Using MCP tools as a requester**
-
-As a requester, you can use the MCP client to:
-
-    -   Get quote details
-    -   Track approval status by viewing approval history for a quote
-    -   Preview approval routing for a quote
-    -   Add an ad-hoc approver
-    -   Submit a quote for approval
-    -   Recall an approval request for a quote
--   **Using MCP tools as an approver**
-
-As an approver, you can use the MCP client to:
-
-    -   Get quote details
-    -   Track approval status by viewing approval history for a quote
-    -   View pending approval requests
-    -   Add an ad-hoc approver
-    -   Approve or reject an approval request
-
-</td></tr><tr><td>
-
 Advanced Risk
 
 </td><td>
@@ -1647,6 +1633,10 @@ Starting with Australia Patch 9, you can use the Anthropic Claude Opus 5.5 model
 -   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/ba-models-versions.md)**
 
 Starting with Australia Patch 8, you can use OpenAI GPT 6.1 Sol and Google Gemini 3.8 Flash models with Build Agent and Autonomous Engineer.
+
+-   **[Reusable test support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/build-agent-testing.md)**
+
+You can define reusable tests for the Automated Test Framework \(ATF\) in ServiceNow Fluent and call them from other tests to avoid redundant test steps.
 
 
 -   **[Generate implementations from specifications with Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/autonomous-engineer.md)**
@@ -2090,7 +2080,7 @@ Exclude change requests from the conflict check process by setting the **Exclude
 
 Control mandatory and read-only fields for change models by configuring change templates and defining template field policies. Change templates provide baseline standardization for common changes, making changes easier to create as well as driving a higher standard of change and compliance. Similar to the concepts used for existing standard change templates, templates used for change models can be proposed, reviewed, versioned, or retired.
 
--   **[Enhanced data model for change templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/change-data-model.md)**
+-   **Enhanced data model for change templates**
 
 Use the enhanced data model that supports better categorization and role-based access for change templates for all change models automatically. This feature is optional for newly created standard changes.
 
@@ -2135,10 +2125,6 @@ The Clone Request page now displays an estimated completion time beneath the sel
 Cloud Cost Management
 
 </td><td>
-
--   **[Get complete cost visibility with TCO and unit economics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/business-insights-ccm-ws.md)**
-
-Enhance total spend analysis with TCO insights for your business applications by combining cloud costs with non-cloud costs such as hardware, software licensing, and labor. Upload business data to track revenue, units, and margins alongside your cloud costs using the Unit Economics view. Use the new Business Insights view to analyze spending trends by application owner, business application, department, business unit, and cost center.
 
 -   **[Get complete cost visibility with TCO and unit economics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/business-insights-ccm-ws.md)**
 
@@ -2615,7 +2601,7 @@ Automate assignment of the CBS requester role to enable admins reduce repetitive
 Access all CBS customer insights in one place to monitor and review request activity across departments, both detailed and in AI-enabled summaries on the Core Business Suite Analytics Dashboard.
 
 
--   **[Configure Core Business Suite using Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/configure-cbs-using-now-assist.md)**
+-   ****
 
 Use a guided flow to set up the CBS.
 
@@ -2766,44 +2752,44 @@ Data Catalog
 
 </td><td>
 
--   **SQL Server Reporting Services \(SSRS\) metadata collector**
+-   **[SQL Server Reporting Services \(SSRS\) metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/sql-server-reporting-services-collector.md)**
 
 Collect and catalog metadata from your SSRS environment. The collector harvests datasets, data sources, folders, KPIs, reports, and linked reports, including lineage between datasets, data sources, and reports.
 
--   **Databricks Unity Catalog metric views**
+-   **[Databricks Unity Catalog metric views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/databricks-metadata-collector.md)**
 
 The Databricks collector harvests Unity Catalog metric views, including dimensions, measures, YAML definition, source table, filter, and materialization status. Lineage from a metric view to its source table is available even if the metric view has never been queried.
 
--   **Salesforce OAuth authorization code flow**
+-   **[Salesforce OAuth authorization code flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/salesforce-metadata-collector.md)**
 
 The Salesforce collector supports OAuth authorization code flow using a refresh token, alongside the existing username and password and OAuth client ID and secret options. This aligns the collector with Salesforce External Client App requirements.
 
--   **Download lineage nodes and edges as CSV**
+-   **[Download lineage nodes and edges as CSV](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Download the nodes, edges, or both from your current lineage view to a CSV file to analyze dependencies in other tools.
 
 
--   **Metadata enrichment with ServiceNow Otto**
+-   **[Metadata enrichment with ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/ai-metadata-enrichment-overview-dc.md)**
 
 Accelerate catalog curation using AI-powered enrichment. Enrich asset names and descriptions across multiple assets in a single request, review AI-generated recommendations, and publish richer metadata to your catalog with less manual effort.
 
--   **Lineage search facet and CSV export**
+-   **[Lineage search facet and CSV export](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 A new "Has lineage" search facet shows how much of your catalog has lineage and which assets have a lineage view in Graph Explorer. Download your current lineage view to CSV to analyze and use the data in other tools.
 
--   ****
+-   **[Microsoft Fabric metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/microsoft-fabric-metadata-collector.md)**
 
 Automatically collect and synchronize metadata from Microsoft Fabric using metadata collectors.
 
--   **MID Server routing for metadata collectors**
+-   **[MID Server routing for metadata collectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/metadata-collector-deployment-models.md)**
 
 Choose whether a connection runs in the ServiceNow hosted cloud infrastructure \(the default\) or through a MID Server to reach your data sources. When a collector is configured to run on a MID Server, three routing models control how the system assigns a MID Server to the collection job.
 
--   **Email notifications for collector runs**
+-   **[Email notifications for collector runs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/subscribe-to-collector-run-notifications.md)**
 
 When a collector run completes or fails, the platform sends an email notification to the collector owner and any subscribers. Notifications use the ServiceNow Notification framework.
 
--   **Data classification with Vault**
+-   **[Data classification with Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/enable-vault-classification.md)**
 
 Enable a metadata collector to classify harvested columns using ServiceNow Vault. The following metadata collector types support Vault classification:
 
@@ -2817,25 +2803,25 @@ Enable a metadata collector to classify harvested columns using ServiceNow Vault
     -   Microsoft SQL Server
     -   SAP HANA
 
--   **Bulk import and export glossary terms**
+-   **[Bulk import and export glossary terms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/managing-glossary-terms.md)**
 
 Quickly manage large volumes of glossary terms by importing and exporting them in bulk through XLSX files. Preview changes before committing, and get detailed feedback on any rows that fail so you can correct and re-upload. Skip manual entry and reduce glossary enrichment time significantly.
 
--   **Rich text editing and image embedding in data assets**
+-   **[Rich text editing and image embedding in data assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/update-data-asset.md)**
 
 Document your data assets with rich text formatting and embedded images. Edit with bold, italics, lists, and links, then embed images directly into catalog fields and resize them as needed.
 
--   **Cloud collectors for metadata collection**
+-   **[Cloud collectors for metadata collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/metadata-collector-deployment-models.md)**
 
 ****
 
 Collect metadata from your data sources without hosting and maintaining a MID Server.
 
--   **SAP HANA metadata collector**
+-   **[SAP HANA metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/sap-hana-metadata-collector.md)**
 
 Automatically collect and synchronize metadata from SAP HANA using metadata collectors.
 
--   **Salesforce metadata collector**
+-   **[Salesforce metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/salesforce-metadata-collector.md)**
 
 Automatically collect and synchronize metadata from Salesforce using metadata collectors.
 
@@ -2861,23 +2847,15 @@ Automatically collect and synchronize metadata from external data platforms usin
 Organize and classify data assets using tags and domains to reflect your organization's structure and governance policies. Apply tags to individual assets or in bulk. Group assets into domains to control visibility and delegate stewardship to responsible teams.
 
 
--   ****
+-   **[Data quality for data assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/view-data-asset-details.md)**
 
-Automatically collect and synchronize metadata from Amazon S3 using metadata collectors.
+Review data quality information for table and column assets, including the overall data quality status, the total number of rules, the number of passed rules, and any quality badges awarded to the resource. View each rule with its source, asset type, asset name, category, status, and last run time, and filter or search to locate a specific rule. External data quality tools submit rule results through the Data Quality API.
 
--   ****
-
-Automatically collect and synchronize metadata from Teradata using metadata collectors.
-
--   **Data quality for data assets**
-
-Review data quality information for table and column assets directly in the Data Catalog. The Overview tab surfaces a quality summary — overall status, rule count, passed rules, and last evaluation time — and the new Quality tab lists each rule with its source, asset type, category, status, and last run time. External data quality tools submit rule results through the Data Quality API.
-
--   **Classifier field for columns**
+-   **[Classifier field for columns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/view-data-asset-details.md)**
 
 View column-level classification directly from a data asset's Columns tab. The new Classifier field shows the classification assigned to each column by the ServiceNow collector, or displays null if classification hasn't run on the table. Access to this feature depends on your entitlements.
 
--   **Email notifications for owner and steward assignments for data assets**
+-   **[Email notifications for owner and steward assignments for data assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/update-data-asset.md)**
 
 When you add or remove an owner or steward on a data asset, the system sends an email notification to that user.
 
@@ -2885,9 +2863,13 @@ When you add or remove an owner or steward on a data asset, the system sends an 
 
 Clone an existing metadata collector connection to create data source connection faster. When you clone a connection, the system copies the connection type, collection settings, filters, and advanced parameters to a new connection record with an auto-generated name. Sensitive information is not carried over. Update credentials and any other environment-specific details before activating the new connection.
 
--   **[Data quality for data assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/view-data-asset-details.md)**
+-   **[Amazon S3 metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/amazon-s3-metadata-collector.md)**
 
-Review data quality information for table and column assets, including the overall data quality status, the total number of rules, the number of passed rules, and any quality badges awarded to the resource. View each rule with its source, asset type, asset name, category, status, and last run time, and filter or search to locate a specific rule. External data quality tools submit rule results through the Data Quality API.
+Automatically collect and synchronize metadata from Amazon S3 using metadata collectors.
+
+-   **[Teradata metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/teradata-metadata-collector.md)**
+
+Automatically collect and synchronize metadata from Teradata using metadata collectors.
 
 -   **[Azure Data Factory metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/azure-data-factory-metadata-collector.md)**
 
@@ -3141,7 +3123,7 @@ Use Now Assist for Zoom call issues to identify the root cause of call quality d
 Monitor device boot time to identify slow start-up issues and use Now Assist to investigate the root cause and get suggested resolutions, including remedial actions, self-help instructions, and knowledge articles to resolve boot performance problems quickly.
 
 
--   **[Reviewing top processes by resource usage for DEX incident investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/process-snapshot.md)**
+-   **[Top processes by resource usage in DEX incident investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/process-snapshot.md)**
 
 Service desk agents can now view automated snapshots of the top 10 CPU and memory-consuming processes directly in the **Investigation** tab of incident records. The snapshots that are captured every 30 minutes are initially triggered when an incident is created and a configuration item is tagged. You can refresh and filter snapshots over different time ranges and monitor processes causing device issues.
 
@@ -3462,6 +3444,13 @@ Employee Slate
 
 </td><td>
 
+-   **[ServiceNowEmployeeWorks Web App Mobile Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/employeeworks-mobile-experience.md)**
+
+Manage your tasks and requests from your phone. Submit and track requests, complete tasks, search for services, and find knowledge articles in Now Mobile® without going back to a desktop.
+
+EmployeeWorks Mobile Experience is available with the latest version of ServiceNow EmployeeWorks Web App, so there is no need for a separate app to install.
+
+
 -   **[Tasks and requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/emp-slate-inbox.md)**
 
 Manage long task and request lists using date-range filters for requests and due date, task type, and sort options for tasks, and apply or clear filters conversationally using chat. Use the Now sidekick to assist in handling the tasks and requests in split view.
@@ -3544,17 +3533,11 @@ Provides time-aware information through calendar management with My Calendar wid
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
--   **Surveys for EmployeeWorks**
-
-Answer the questions in a survey assigned to you, save your progress, and submit your responses.
-
-
--   **[Use Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/use-employee-works-itsm.md)**
-    -   Answer the questions in a survey assigned to you, save your progress, and submit your responses.
+-   **[Use EmployeeWorks Web App for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/use-employee-works-itsm.md)**
     -   Send email notifications to keep you updated on your walk-in visit.
     -   Send email notifications when a user subscribes to a service to keep them informed of the subscription status.
 
@@ -3569,7 +3552,7 @@ Complete a tech lounge appointment booking or reach the walk-up experience by ma
 
 -   **[Viewing outages and maintenance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/use-employee-works-itsm.md)**
 
-View active outages and upcoming scheduled maintenance directly on the Employee Slate for ITSM home page. Active outages appear first with a red accent, followed by scheduled maintenance with an amber accent. When no issues are active, the card displays an "All systems operational" state.
+View active outages and upcoming scheduled maintenance directly on the EmployeeWorks Web App for ITSM home page. Active outages appear first with a red accent, followed by scheduled maintenance with an amber accent. When no issues are active, the card displays an "All systems operational" state.
 
 -   **[Service status page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/use-employee-works-itsm.md)**
 
@@ -4298,7 +4281,7 @@ Use request item tools to create and manage your own tickets in the ITSM MCP Ser
 
 For example:
 
-    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.create_incident`.
+    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.incident.create`.
     -   Escalate an incident's urgency with a mandatory reason using `requester.escalate`.
     -   Add customer-visible comments to your open incidents or requested items using `requester.add_comment`.
 -   **[Managing on-call schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/manage-on-call-schedule-itsm-mcp-server.md)**
@@ -4875,7 +4858,7 @@ A visual interface to build and run Knowledge Graph queries without coding, enab
 Enables users to ask natural language questions about how services, servers, databases, and other CIs relate to one another without writing queries or navigating CMDB tables directly.
 
 
--   **[Tagging in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)**
+-   **[Tags in Knowledge Graph Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/tagging-in-knowledge-graph.md)**
 
 The Knowledge Graph landing page now includes a dedicated tagging section that allows users to create, edit, and manage tags.
 
@@ -4954,6 +4937,30 @@ View the task execution history of the L1 IT Service Desk AI Specialist to track
 
 </td></tr><tr><td>
 
+Language Governance Center
+
+</td><td>
+
+-   **[Export a glossary from Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-lam-export-glossary.md)**
+
+Download a glossary from Language Asset Management as a CSV or spreadsheet file. From version 3.1.0.
+
+-   **[Terminology Manager role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/localization-workspace-roles.md)**
+
+Control access to glossary and terminology management with the Terminology Manager role \(sn\_lw.terminology\_manager\). This role contains roles that were previously contained in sn\_lw.user. The sn\_lw.user role is required for all users in Language Governance Center. From version 3.1.0.
+
+
+-   **[Guided tours in the Language Governance Center interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-language-setup.md)**
+
+Leverage new guided tours that assist users with setting up language providers and language groups.
+
+-   **[Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-language-asset-management.md)**
+
+Upload, store, and edit multiple glossaries in the new **Language Asset Management** tab of Language Governance Center. Each glossary can include terms translated into multiple languages. In the Australia release, Language Asset Management provides upload, storage, and editing functions only.
+
+
+</td></tr><tr><td>
+
 Lead Management
 
 </td><td>
@@ -5018,30 +5025,6 @@ Live Connect
 </td><td>
 
 The following features are new in this release.
-
-</td></tr><tr><td>
-
-Localization Workspace
-
-</td><td>
-
--   **[Export a glossary from Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-lam-export-glossary.md)**
-
-Download a glossary from Language Asset Management as a CSV or spreadsheet file. From version 3.1.0.
-
--   **[Terminology Manager role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/localization-workspace-roles.md)**
-
-Control access to glossary and terminology management with the Terminology Manager role \(sn\_lw.terminology\_manager\). This role contains roles that were previously contained in sn\_lw.user. The sn\_lw.user role is required for all users in Localization Workspace. From version 3.1.0.
-
-
--   **[Guided tours in the Localization Workspace interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-language-setup.md)**
-
-Leverage new guided tours that assist users with setting up language providers and language groups.
-
--   **[Language Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/lw-language-asset-management.md)**
-
-Upload, store, and edit multiple glossaries in the new **Language Asset Management** tab of Localization Workspace. Each glossary can include terms translated into multiple languages. In the Australia release, Language Asset Management provides upload, storage, and editing functions only.
-
 
 </td></tr><tr><td>
 
@@ -5602,7 +5585,7 @@ Operational Technology Setup
 
 </td><td>
 
--   **[OT use case for ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/ot-sn-otto-setup.md)**
+-   **[OT use case for Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/ot-sn-otto-setup.md)**
 
 You can access the Admin Home, Product Hub, and OT Configuration Console to help automate the completion of admin tasks, such as user creation, group creation, and user or group role assignments.
 
@@ -6362,7 +6345,7 @@ Help HR agents resolve cases more quickly by listing relevant KB articles and si
 
 </td></tr><tr><td>
 
-Recommended Actions for Operational Technology Service Management \(OTSM\)
+Recommended Actions for OTSM
 
 </td><td>
 
@@ -7075,13 +7058,13 @@ View ServiceNow Arc as an application in Usage Insights, with active users, mont
 
 Build funnels, cohorts, and retention reports, and drill down from aggregate charts to individual users and tasks. Data is scoped to your instance only, and user IDs are hashed.
 
--   **[Observability in AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-trace-evaluation.md)**
+-   **[Observability in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-trace-evaluation.md)**
 
-Register ServiceNow Arc as a managed AI system in AI Control Tower to monitor its use across your organization. Sessions and traces flow into AI Control Tower, where each trace receives quality, safety, and risk assessment scores. You can drill down from a session to its individual steps, including tool calls and policy decisions.
+Register ServiceNow Arc as a managed AI system in Control Tower to monitor its use across your organization. Sessions and traces flow into Control Tower, where each trace receives quality, safety, and risk assessment scores. You can drill down from a session to its individual steps, including tool calls and policy decisions.
 
--   **[Kill switch and heartbeat monitoring in AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-architecture-arc.md)**
+-   **[Kill switch and heartbeat monitoring in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/cowork-architecture-arc.md)**
 
-Monitor and control ServiceNow Arc across your organization from AI Control Tower. The fleet view shows who installs ServiceNow Arc and who is active. Heartbeat monitoring checks each installation at regular intervals and flags any that stop responding, so you can find offline installations before they affect users. If an agent takes unsafe actions, use the kill switch to stop them from escalating. The kill switch revokes credentials and terminates running actions.
+Monitor and control ServiceNow Arc across your organization from Control Tower. The fleet view shows who installs ServiceNow Arc and who is active. Heartbeat monitoring checks each installation at regular intervals and flags any that stop responding, so you can find offline installations before they affect users. If an agent takes unsafe actions, use the kill switch to stop them from escalating. The kill switch revokes credentials and terminates running actions.
 
 -   **[Predictable retry behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/set-agent-limits-safeguards.md)**
 
@@ -7154,7 +7137,7 @@ Load, configure, and save multiple Product Inventory with MACD support including
 
 Use the CPQ Configurator to configure price and quantity ramps for subscription products with recurring pricing. View and manage ramp segments through a summary table and detailed modal, apply quantity updates as a delta across segments, and relaunch the configurator for ramped products to support MACD scenarios.
 
--   **Source line configuration field mappings**
+-   ****
 
 Reduce manual data entry during configuration by defining mappings in the CPQ admin UI that automatically populate config fields when a session initializes. Map incoming request data such as line or characteristics to product picker subfields and other config fields, and import or export mappings as part of a blueprint export or standalone CSV.
 
@@ -7278,6 +7261,32 @@ Support multiple page variations on the same route by creating collection pages 
 
 </td></tr><tr><td>
 
+ServiceNow Otto for Advanced Approval Management
+
+</td><td>
+
+-   **Using MCP tools as a requester**
+
+As a requester, you can use the MCP client to:
+
+    -   Get quote details
+    -   Track approval status by viewing approval history for a quote
+    -   Preview approval routing for a quote
+    -   Add an ad-hoc approver
+    -   Submit a quote for approval
+    -   Recall an approval request for a quote
+-   **Using MCP tools as an approver**
+
+As an approver, you can use the MCP client to:
+
+    -   Get quote details
+    -   Track approval status by viewing approval history for a quote
+    -   View pending approval requests
+    -   Add an ad-hoc approver
+    -   Approve or reject an approval request
+
+</td></tr><tr><td>
+
 ServiceNow Otto for App Engine
 
 </td><td>
@@ -7342,7 +7351,7 @@ ServiceNow Otto for Configuration Management Database \(CMDB\)
 
 </td><td>
 
--   **[Analyzing the impact of a change or incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-awf-impact-analysis-using.md)**
+-   ****
 
 The Assess CMDB Impact agentic workflow identifies the upstream services and CIs that are likely to be affected by an incident or by a proposed change. The workflow reasons about propagation likelihood based on CMDB dependency topology and the nature of the change. The workflow returns a structured list with impact levels and the reasoning.
 
@@ -7694,6 +7703,11 @@ ServiceNow Otto for Legal Service Delivery \(LSD\)
 
 </td><td>
 
+-   **[Legal operations AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/ztsd-lsd.md)**
+
+The legal operations AI specialist agent searches knowledge articles and historical legal request data to identify matching resolutions and close eligible General Legal Requests. When a matching resolution is not found, the agent returns the request to the **New** state for human follow-up. If the triage legal request agentic workflow is enabled, it triggers when the legal request returns to the **New** state.
+
+
 -   **[Submit COI request using ServiceNow Otto conversational intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-lsd-convi.md)**
 
 Submit a Conflict of Interest \(COI\) request through a natural language conversation. The conversational intake for Legal Conflict of Interest is available in the base system.
@@ -7724,59 +7738,6 @@ Automatically generate a KB article for an OT incident when the state of the inc
     -   Resolution notes
     -   KB Base
     -   Author
-
-</td></tr><tr><td>
-
-ServiceNow Otto for Setup
-
-</td><td>
-
--   **[Tiered SKU support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
-
-ServiceNow Otto for Setup added support for Advanced and Prime SKUs across Simplified ITSM and CBS, including entitlement-driven experiences and flows.
-
--   **[Product Hub experience enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-apps.md)**
-
-Enhanced the Product Hub experience with updates to the Resources section and guided content.
-
--   **[LitJS component support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-configure-il.md)**
-
-Enabled support for importing and using LitJS components within ServiceNow Otto Panel to support a consistent component framework.
-
--   **[Configuration tracking and Admin Home guidance enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
-
-Enhanced configuration tracking and updated Admin Home banners and messaging to provide improved visibility into updates and guide users through setup tasks and implementation milestones.
-
--   **[Zero-touch implementation enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
-
-Expanded zero‑touch installation to automatically install Setup Hub with selected applications and plugins for new ServiceNow customer in supported non‑production instances, with installation status tracking and readiness for configuration.
-
--   **[Configuration Console page UI enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-configure-il.md)**
-
-Enhanced the Configuration Console with search support, task management actions, configuration status indicators, and integrated ServiceNow Otto agent guidance.
-
-
--   **[Mandatory and optional app selection modal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-mandatory-optional-select-modal.md)**
-
-Enhanced the app selection experience for product bundle installations. Platform admins can review required and optional apps, validate licensing, and install bundles through a guided workflow.
-
-
--   **[Enhanced Admin Home experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
-
-Leverage an enhanced Admin Home dashboard to centralize access to Now Assist for Setup and key applications, with context‑aware guidance and recommended next actions, available after installing the Now Assist for Setup store app.
-
--   **[Centralized application setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-administer.md)**
-
-You can now set up Now Assist Admin and other entitled applications directly from Admin Home using a guided experience that installs required components and applies default configurations from a single starting point.
-
--   **[Product module Product Hubs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
-
-You can now access product‑specific Product Hubs from Admin Home to discover, install, and configure entitled Now Assist products through guided setup flows that install required components and apply default configurations.
-
--   **[Guided module configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-config-landing.md)**
-
-Configure the Platform module and applicable product modules from a unified configuration experience that guides you through module‑specific setup, with the Platform module appearing only when the selected product includes platform‑level changes for the installation.
-
 
 </td></tr><tr><td>
 
@@ -8006,11 +7967,11 @@ Use Ask Now Assist to enhance your security posture autonomously by identifying,
 
 Propose data classifications and available protections for a custom application. When you install ServiceNow Otto for Vault, this agentic workflow is turned on by default.
 
--   **[Access Observer configuration agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-access-observer-config.md)**
+-   ****
 
 View, create, deactivate, and delete Access Observer settings for a particular field. The access observer configuration agentic workflow helps you monitor the people and processes that access data on your instance. When you install ServiceNow Otto for Vault, this agentic workflow is turned on by default.
 
--   **[Summarize Access Observer logs agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-vault-access-observer-logs.md)**
+-   ****
 
 Review and summarize access logs for a specific field, identifying access sources, users, and their roles. For example, you can ask Now Assist to summarize access logs to view users who accessed a field, along with their roles and how they accessed the data. When you install ServiceNow Otto for Vault, this agentic workflow is turned on by default.
 
@@ -8026,6 +7987,59 @@ Identify unprotected sensitive data across your configured tables using the AI I
 -   **[Guided setup for custom applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/use-vault-guided-setup.md)**
 
 Autoclassify and protect the occurrences of sensitive data within your custom applications using guided setup for Vault. This flow helps you to quickly start using Vault capabilities in your own applications.
+
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+-   **[Tiered SKU support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
+
+Setup Agent added support for Advanced and Prime SKUs across Simplified ITSM and CBS, including entitlement-driven experiences and flows.
+
+-   **[Product Hub experience enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-apps.md)**
+
+Enhanced the Product Hub experience with updates to the Resources section and guided content.
+
+-   **[LitJS component support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-configure-il.md)**
+
+Enabled support for importing and using LitJS components within ServiceNow Otto Panel to support a consistent component framework.
+
+-   **[Configuration tracking and Admin Home guidance enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
+
+Enhanced configuration tracking and updated Admin Home banners and messaging to provide improved visibility into updates and guide users through setup tasks and implementation milestones.
+
+-   **[Zero-touch implementation enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
+
+Expanded zero‑touch installation to automatically install Setup Hub with selected applications and plugins for new ServiceNow customer in supported non‑production instances, with installation status tracking and readiness for configuration.
+
+-   **[Configuration Console page UI enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-configure-il.md)**
+
+Enhanced the Configuration Console with search support, task management actions, configuration status indicators, and integrated ServiceNow Otto agent guidance.
+
+
+-   **[Mandatory and optional app selection modal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-mandatory-optional-select-modal.md)**
+
+Enhanced the app selection experience for product bundle installations. Platform admins can review required and optional apps, validate licensing, and install bundles through a guided workflow.
+
+
+-   **[Enhanced Admin Home experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
+
+Leverage an enhanced Admin Home dashboard to centralize access to Now Assist for Setup and key applications, with context‑aware guidance and recommended next actions, available after installing the Now Assist for Setup store app.
+
+-   **[Centralized application setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-administer.md)**
+
+You can now set up Now Assist Admin and other entitled applications directly from Admin Home using a guided experience that installs required components and applies default configurations from a single starting point.
+
+-   **[Product module Product Hubs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-explore.md)**
+
+You can now access product‑specific Product Hubs from Admin Home to discover, install, and configure entitled Now Assist products through guided setup flows that install required components and apply default configurations.
+
+-   **[Guided module configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-config-landing.md)**
+
+Configure the Platform module and applicable product modules from a unified configuration experience that guides you through module‑specific setup, with the Platform module appearing only when the selected product includes platform‑level changes for the installation.
 
 
 </td></tr><tr><td>
@@ -8172,6 +8186,11 @@ Software Asset Management
 
 </td><td>
 
+-   **[Identify SaaS software installs without subscriptions using a new predefined report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/installs-without-matching-subs-report.md)**
+
+Address SaaS governance gaps using the new predefined report in the Software Asset Management application to identify SaaS software installs not linked to a user subscription and users with installs but no active subscription. Filter and export the report data to support SaaS governance and inventory cleanup. Refresh report data on demand or on a schedule to keep the results current.
+
+
 -   **[Install the Software Asset Management application from the Product Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/sam-product-hub.md)**
 
 Streamline onboarding by installing Software Asset Management and its dependent applications from the Product Hub. The Product Hub is the central location to view and manage all applications included in your Software Asset Management subscription. Access product documentation, videos, release notes, and community links from the same place.
@@ -8305,7 +8324,7 @@ Source-to-Pay Operations Integrations
 </td><td>
 
 -   **[Source-to-Pay integration with Oracle Financial Cloud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-oracle-fin-cloud-integration.md)**
-    -   You can use this integration to perform Integration Hub actions for invoices, cost centers, product models, payment terms, purchasing organizations, departments, GL accounts, currencies, FX rates, invoice payment details, suppliers, plant addresses, and legal entities.
+    -   Use this integration to perform Integration Hub actions on invoices, suppliers, payment terms, cost centers, GL accounts, currencies, FX rates, legal entities, and other related records.
     -   You can also fetch currencies, GL accounts, legal entities, and payment terms information from Oracle Financial Cloud.
 
 </td></tr><tr><td>
@@ -8548,6 +8567,10 @@ Super Intelligence Control Tower
 
 Create policies and rules that control ServiceNow Arc usage.
 
+-   **[AI Gateway client-based access policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gw-controlling-client-access.md)**
+
+Create client access policies that grant each MCP \(Model Context Protocol\) client access to specific tools on an MCP server. When you turn on access management for the server, clients can use only the tools that their policies grant.
+
 
 -   **[Monitor agent activity chart improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/mon-ai-monitoring-overview.md)**
 
@@ -8569,15 +8592,10 @@ Change who an Explicit Block policy blocks, what they're blocked from using, or 
 
 Scope an Explicit Block policy to a department so everyone in that department is blocked from a specific AI agent, model, or domain.
 
--   **[Use new role to contain AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-manage-ai-agents-using-kill-switch-protocol.md)**
-
-Perform AI agent containment \(kill switch\) with the AI Security Operator role. You can deactivate an AI agent without requiring full AI Steward–level access.
-
 -   **[Check whether the Security Analyzer agent is enabled](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/plat-ai-aict-security-analyzer-agent-ai-agent.md)**
 
-Check the status of the Security Analyzer agent which determines security event severity and insights for your top recommendations, data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation metrics. Available on the Security Insights tab in Settings &gt; Rules and templates &gt; Security.
+Check the status of the Security Analyzer agent which determines security event severity and insights for your top recommendations, data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation metrics. Available on the Security Insights tab in **Settings****&gt; Rules and templates****&gt; Security**.
 
--   ****
 -   **[Cost types and sub-vendor rates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/mc-ai-cost-types-and-sub-vendor-rates.md)**
 
 Set a rate for a specific service from an integrated vendor, such as an agent platform. The sub-vendor rate takes precedence over the vendor rate. The vendor rate applies to any usage that doesn't have a sub-vendor rate.
@@ -8665,7 +8683,7 @@ Analyze exactly the period you need by specifying an exact start and end date, u
 
 Identify configuration issues in AI agents, tools, MCP servers, and system prompts that could lead to security risk with AI security posture metrics.
 
--   **[AI Inventory Intelligence Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
+-   **[Enriching asset data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
 
 AI Inventory Intelligence Agent automatically analyzes the AI asset inventory, identifies assets with incomplete metadata, and generates enrichment recommendations to improve data quality and governance readiness.
 
@@ -8760,12 +8778,12 @@ Discover and import Anthropic AI Models and track usage data \(per-user AI asset
 
 Publish the ServiceNow Agents to Microsoft Agent 365 ensuring the ServiceNow agents are sent to external registries.
 
--   **[Service Graph Connectors for Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/service-graph-connectors-for-ai-control-tower.md)**
+-   **[Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/service-graph-connectors-for-ai-control-tower.md)**
 
 AI Service Graph Connector for Databricks discover AI agents and import to AI Control Tower from Databricks environment.
 
 
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/security-privacy-tab.md)**
     -   Customize the AI asset security score by weighting LLM guardrail categories that comprise the score. The score formula was changed to an average across all AI assets. The score was renamed to the AI asset security score.
     -   Measure whether your model's output or behavior potentially violates predefined LLM guardrail policies using the Data integrity incident detection chart.
     -   Review potential threats in AI agent output in Agent goal deviation, output with PII detected, and Agentic output injection detection charts.
@@ -8909,6 +8927,17 @@ Use the sentiment analysis skill to analyze supplier case fields and determine t
 -   **[Generate an email response for supplier cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/generate-email-response-for-supplier-case.md)**
 
 Use the email response skill to analyze the supplier case details and generate professional email response regardless of the record type using past email responses, KB articles, and related tasks.
+
+
+</td></tr><tr><td>
+
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   **[Use Surveys for EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/use-surveys-employeeworks.md)**
+
+Answer the questions in a survey assigned to you, save your progress, and submit your responses.
 
 
 </td></tr><tr><td>
@@ -9203,6 +9232,20 @@ Trigger UI interactions directly from events in UI Builder, allowing you to link
 Unified Security Exposure Management \(USEM\)
 
 </td><td>
+
+-   **[Activating USEM AI skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/activate-skills-now-assist-vulnerability-response.md) and [Activating USEM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/activate-ai-agent.md)**
+
+    -   Starting with AP10, the generative AI skills and AI agents included with the tiered product applications are deactivated by default.
+    -   [Install ServiceNow Otto® plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md). Depending on your license, you can download and install Unified Security Exposure Management \(USEM\) Foundation, Advanced, or Prime applications from the ServiceNow® Store.
+    -   The ServiceNow Otto for Unified Security Exposure Management application \(sn\_vul\_ai\) is listed in the ServiceNow® Store, but this application is installed automatically if you download one of the ServiceNow product tiers: Unified Security Exposure Management \(USEM\) Foundation, Advanced, or Prime applications.
+    -   Downloading and installing the ServiceNow Otto for Unified Security Exposure Management \(sn\_vul\_ai\) application from the ServiceNow Store was required before the introduction of the product tiers.
+    -   When you update the ServiceNow Otto for Unified Security Exposure Management application, its dependency applications are automatically updated.
+Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+-   **[Wiz AI Service Graph Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/wiz-ai-sgc.md)**
+
+This integration imports AI inventory data from Wiz and populates the CMDB in your ServiceNow AI Platform instance. In addition to inventory data, this integration imports critical security metrics related to AI vulnerabilities and configuration issues into AI control tower.
+
 
 -   **[Schedule patch deployments through Change Request approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/vr-ws-patch-schedule-change-request.md)**
 
@@ -9901,5 +9944,5 @@ Configure OAuth authentication in Databricks, Oracle, and Snowflake connectors.
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

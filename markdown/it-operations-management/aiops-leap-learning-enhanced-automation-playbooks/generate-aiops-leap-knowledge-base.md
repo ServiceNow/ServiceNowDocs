@@ -7,7 +7,7 @@ release: australia
 product: AIOps LEAP \(Learning-Enhanced Automation Playbooks\)
 classification: aiops-leap-learning-enhanced-automation-playbooks
 topic_type: task
-last_updated: "2026-08-10"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [LEAP knowledge base, KB article generation, resolution steps, automation opportunity, KB routing, knowledge base selection]
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
@@ -55,7 +55,7 @@ When the LEAP AI agent automatically creates an article, it is routed to the def
 
     A dialog opens to configure the location and category of the knowledge base where the article created should reside.
 
-    **Tip:** You can also generate a knowledge base article by selecting the \[Omitted image "Otto-01.svg"\] Alt text: Ask Otto button to open the ServiceNow Otto panel and selecting the **draft KB article** option from the menu. Articles created this way route to the default knowledge base configured in LEAP properties.
+    **Tip:** You can also generate a knowledge base article by selecting the \[Omitted image "Otto-01.svg"\] button to open the ServiceNow Otto panel and selecting the **draft KB article** option from the menu. Articles created this way route to the default knowledge base configured in LEAP properties.
 
 5.  In the dialog, select a knowledge base from the **Select knowledge base** list.
 

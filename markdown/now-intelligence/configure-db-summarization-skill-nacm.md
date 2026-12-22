@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-06-02"
 reading_time_minutes: 1
+keywords: [context menu, Dashboard Summary, Now Assist, skills configuration, NACM]
 breadcrumb: [Add a ServiceNow Otto context menu, Add elements, Edit a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

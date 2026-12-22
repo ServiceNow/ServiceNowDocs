@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-05-11"
 reading_time_minutes: 3
-keywords: [How to schedule dashboard refresh interval, How to change dashboard background colors, Where to set up dashboard insights]
+keywords: [dashboard refresh interval, dashboard background colors, dashboard insights]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

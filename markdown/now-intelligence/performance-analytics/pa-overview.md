@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2023-02-02"
 reading_time_minutes: 1
+keywords: [PA overview, performance analytics overview, PA landing page]
 breadcrumb: [Platform Analytics]
 ---
 
@@ -40,7 +41,7 @@ Performance Analytics tools including KPI Composer, KPI Details, and Spotlight, 
 </table>## Troubleshoot and get help
 
 -   [Ask questions and share your expertise on the ServiceNow Community](https://community.servicenow.com/community/performance-analytics)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
+-   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=known_error_portal)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now?draw=case)
 -   Performance Analytics Training
     -   [Platform Analytics Overview](https://learning.servicenow.com/lxp/en/now-intelligence/platform-analytics-pa-overview?id=learning_course_prev&course_id=fb9decf8932f06905402393d6cba10f6)

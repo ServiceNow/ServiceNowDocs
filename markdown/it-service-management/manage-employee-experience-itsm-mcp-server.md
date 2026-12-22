@@ -39,16 +39,7 @@ For information on tools, see [ITSM MCP Server tools reference](https://raw.gith
 
     **Note:** The tools enforce ownership. You can access only tickets where you are the caller or requester.
 
-    -   **1. requester.create\_incident: Create an incident through a guided workflow that searches for self-service solutions, redirects to matching catalog items, and detects duplicate incidents before creating a ticket.**
-
-        **Note:** This tool uses the [Create incident AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/itsm-create-incident-ai-agent.md) as an MCP tool. To configure, see [Configure the Create incident AI agent as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-ai-agent-as-mcp-tool.md).
-
-        Example prompts:
-
-        -   "Create an incident. My laptop won't start."
-        -   "I need to log an issue. My VPN keeps disconnecting."
-        -   "File a ticket. I can't access my email."
-    -   **2. requester.check\_status: Check the status and details of your own incidents and requested items.**
+    -   **1. requester.check\_status: Check the status and details of your own incidents and requested items.**
 
         Example prompts:
 
@@ -56,7 +47,7 @@ For information on tools, see [ITSM MCP Server tools reference](https://raw.gith
         -   "Show me details for RITM0123456."
         -   "What is the status of my VPN ticket?"
         -   "Show me all my open requests."
-    -   **3. request.modify: Add a customer-visible comment to your requested item.**
+    -   **2. request.modify: Add a customer-visible comment to your requested item.**
 
         Example prompts: "Add a comment to RITM0123456: The issue persists after the fix."
 

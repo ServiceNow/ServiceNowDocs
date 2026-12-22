@@ -45,7 +45,7 @@ For detailed information on configuring and using On Call Scheduling features, r
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

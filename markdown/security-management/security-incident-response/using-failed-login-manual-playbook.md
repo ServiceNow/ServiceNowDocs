@@ -44,7 +44,7 @@ Role required: sn\_si.admin or sn\_si.manager or sn\_si.analyst
 
     You have the option to change them according to your requirements. If there’s any remaining activity or user action that you need to perform, it is displayed in the respective phase.
 
-7.  If there’s any remaining activity or user action required in any of the phases, click the respective phase and perform the action to complete the activity.
+7.  If there’s any remaining activity or user action required in any of the phases, select the respective phase and perform the action to complete the activity.
 
 
 **Parent Topic:**[Playbook for Failed Login Manual](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-failed-login.md)

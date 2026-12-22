@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-10-04"
 reading_time_minutes: 1
-breadcrumb: [Activate plugins, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Activate plugins, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Activate the Business Location plugin

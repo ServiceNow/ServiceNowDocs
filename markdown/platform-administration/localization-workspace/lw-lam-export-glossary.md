@@ -9,7 +9,7 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-05-28"
 reading_time_minutes: 1
-breadcrumb: [Language Asset Management, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
+breadcrumb: [Language Asset Management, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
 # Export a glossary from Language Asset Management
@@ -18,7 +18,7 @@ Download your glossary as a CSV or spreadsheet file to share with stakeholders, 
 
 ## Before you begin
 
--   Requires Localization Workspace version 3.1.0 or later.
+-   Requires Language Governance Center version 3.1.0 or later.
 -   Roles required: both sn\_lw.user and sn\_lw.terminology\_manager.
 
 ## About this task
@@ -29,7 +29,7 @@ Translations into custom \(self-localized\) languages can't be exported. Only gl
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Localization Workspace** &gt; **Language Asset Management**.
+1.  Navigate to **All** &gt; **Language Governance Center** &gt; **Language Asset Management**.
 
 2.  Select the **Glossaries** tab in Language Asset Management.
 

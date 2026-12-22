@@ -22,7 +22,7 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
 
-**Important:** These generative AI skills are turned on by default. The skills will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release,these generative AI skills are turned OFF by default.
 
 ## Procedure
 

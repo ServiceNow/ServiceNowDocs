@@ -43,12 +43,14 @@ You can add terms and conditions to a contract only when the contract state is *
             **Note:** If you attempt to enter a duplicate terms and conditions record for a contract and save the record, an error message appears and the new duplicate record is not added.
 
     -   If you are using the Hardware Asset Workspace, use the following steps:
-        1.  On the **Terms and Conditions** tab, click **Add**.
+        1.  On the **Terms and Conditions** tab, select **Add**.
         2.  When prompted, provide the required information.
     -   If you are using the Enterprise Asset Workspace, use the following steps:
-        1.  On the **Terms and Conditions** tab, click **Add**.
+        1.  On the **Terms and Conditions** tab, select **Add**.
         2.  In the dialog box, select the check box for each term and condition that you want to add.
-        3.  Click **Add**.
+        3.  Select **Add**.
+    **Note:** Avoid inline styles, such as text color, background color, font style, and text size, in the Description field. Inline styles override the active theme, so the text might not be readable in dark themes such as Dark Coral or Dark Polaris. Without inline styling, the content uses the theme’s default styling.
+
 
 **Parent Topic:**[Terms and conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/contract-management/c_TermsAndConditions.md)
 

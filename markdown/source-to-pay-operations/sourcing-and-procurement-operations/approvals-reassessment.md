@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-15"
 reading_time_minutes: 3
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Approvals reassessment

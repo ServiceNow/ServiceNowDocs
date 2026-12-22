@@ -24,7 +24,7 @@ Role required: localization\_admin and script\_include\_admin.
 
 ## About this task
 
-From the Zurich release, your custom artifacts can be made available in [Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md). For information about making custom artifacts selectable in Localization Workspace translation requests, see [Dynamic artifact detection in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md).
+From the Zurich release, your custom artifacts can be made available in [Language Governance Center \(formerly Localization Workspace\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md). For information about making custom artifacts selectable in Language Governance Center translation requests, see [Dynamic artifact detection in Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-dynamic-artifact-detection.md).
 
 ## Procedure
 

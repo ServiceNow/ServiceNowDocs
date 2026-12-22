@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-07-03"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [NICE CXone, NICE, voice assistant, voice integration, CCaaS, telephony provider, AI voice agent, SIP]
 breadcrumb: [Integrating voice assistant with CCaaS provider, Deploy AI voice agents, AI Agent Studio \(legacy\), Enable AI experiences]
 ---
@@ -31,7 +31,7 @@ Connect your CXone contact center to a ServiceNow voice assistant using the Sess
 
 1.  Navigate to **All** &gt; **Conversational Interfaces** &gt; **Assistant Designer** &gt; **Assistants**.
 
-2.  Find the voice assistant that you want to connect to CXone and select **Edit**.
+2.  Find the voice assistant to connect to CXone and select **Edit**.
 
 3.  Select the **Settings** tab.
 
@@ -41,9 +41,9 @@ Connect your CXone contact center to a ServiceNow voice assistant using the Sess
 
 6.  Select the **Telephony provider** tab.
 
-7.  From the **Communication channel** dropdown, select **Session Initiation Protocol \(SIP\)**.
+7.  From the **Communication channel** list, select **Session Initiation Protocol \(SIP\)**.
 
-8.  From the **CCaaS provider** dropdown, select **Nice**.
+8.  From the **CCaaS provider** list, select **Nice**.
 
     Enter the values in the **Nice API credentials** section.
 
@@ -68,15 +68,19 @@ Connect your CXone contact center to a ServiceNow voice assistant using the Sess
 
     3.  If the attribute does not exist, navigate to `sys_now_assist_deployment_config.list`, open your voice assistant's deployment configuration record, and copy its `sys_id`.
 
-        To copy the `sys_id`, right-click the record header bar and select **Copy sys\_id**.
+        To copy the `sys_id`, select and hold \(or right-click\) the record header bar and select **Copy sys\_id**.
 
-    4.  Navigate to `sys_now_assist_deployment_config_attributes.list`, click **New**, set **Deployment Configuration** to the `sys_id` you copied, **Name** to `persist_context_data`, and **Value** to `true`, then click **Submit**.
+    4.  Navigate to `sys_now_assist_deployment_config_attributes.list`, select **New**, set **Deployment Configuration** to the `sys_id` you copied, **Name** to `persist_context_data`, and **Value** to `true`, then select **Submit**.
 
     When `persist_context_data` is enabled, the voice assistant saves the session context as an `interaction_context` record named `bot_context_data` after each call. For details about the stored fields, see [Bot context data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/voice-agent-reference.md).
 
 10. Work with Nice to set up a SIP trunk between your CXone account and the voice assistant, using the **ServiceNow SIP FQDN**. Configure the trunk to pass the **x-snc-param** value copied in the previous step as a SIP header on outbound calls to the voice assistant.
 
     SIP trunk setup for CXone might require a request to Nice. For SIP trunk details including IP addresses and FQDNs per region, see [KB3023612](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3023612).
+
+11. Configure context passing to send the caller's language, call reason, and other details from NICE CXone to the voice assistant.
+
+    See [Configure context passing for NICE CXone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-nice.md).
 
 
 ## Result
@@ -86,6 +90,9 @@ CXone is connected to your ServiceNow voice assistant. Incoming calls routed thr
 ## What to do next
 
 Configure the **Onsignal** event action flow in your CXone account. When a voice agent call ends or transfers to a live agent, ServiceNow automatically notifies CXone by sending a signal to the `/interactions/{contactId}/signal` API endpoint, which triggers the Onsignal event action flow. For configuration details, see the [CXone developer documentation](https://developer.niceincontact.com/Documentation/GettingStarted).
+
+-   **[Configure context passing for NICE CXone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-nice.md)**  
+Send the caller's language, call reason, and custom variables from NICE CXone to a ServiceNow voice assistant, so callers don't have to repeat information.
 
 **Parent Topic:**[Integrating voice assistant with CCaaS provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md)
 

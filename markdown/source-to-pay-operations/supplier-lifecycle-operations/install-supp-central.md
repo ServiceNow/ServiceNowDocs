@@ -65,7 +65,7 @@ Ensure that you complete the post installation mandatory steps. For more informa
 -   **[Post installation mandatory step for Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/post-install-steps.md)**  
 After you install the Supplier Collaboration Portal, ensure that you enable access to Supplier Collaboration Portal.
 -   **[Configure self-registration for external users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/config-reg-for-external-users-slm.md)**  
-Configure self-registration for external users.
+Configure self-registration so that supplier contacts can register as external users and access the Supplier Collaboration Portal.
 -   **[Restricted caller access approvals for Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/rca-approvals.md)**  
 After you install the Supplier Collaboration Portal application from ServiceNow Store, you might encounter Restricted Caller Access \(RCA\) approval messages requesting for an update in the access request. You can approve the RCA privileges either manually or by running the fix script.
 -   **[Set the property to configure activity configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/set-sys-prop-activity-config.md)**  
@@ -92,7 +92,7 @@ After installing the Supplier Collaboration Portal application, you can activate
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 

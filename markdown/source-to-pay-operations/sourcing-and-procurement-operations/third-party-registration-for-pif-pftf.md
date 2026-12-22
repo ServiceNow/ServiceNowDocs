@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-26"
 reading_time_minutes: 1
 breadcrumb: [Procurement File Transfer Framework, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Third‑party registration for PIF and PFTF integrations
@@ -17,6 +18,14 @@ breadcrumb: [Procurement File Transfer Framework, Integrate, Sourcing and Procur
 Third‑party registration enables you to configure supplier integrations for Source-to-Pay Integration Framework \(PIF\) and Procurement File Transfer Framework \(PFTF\).
 
 Navigate to **All** &gt; **Procurement Integrations** &gt; **Setup** &gt; **Third-Party Registration**. For third-party registration, following are the fields:
+
+Supplier is required. The form has three options that decide which sections appear:
+
+-   **cXML punchout support**: shows the cXML punchout setup section, which contains **Require catalog index file upload?**, **cXML domain** and **cXML identity** \(both required\), **User agent**, and a list of third-party cXML connections.
+-   **APIs exchange**: shows the APIs configuration section with a list of third-party API connections.
+-   **SpendInt API**: shows the SpendInt API section.
+
+When you select **SpendInt API**, **Customer id** and **Provider name** are required.
 
 |Field|Description|
 |-----|-----------|

@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
@@ -24,7 +24,7 @@ Role required: sn\_slm.manager, sn\_slm.owner, or sn\_slm.admin
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Source-to-Pay Workspace**.
 
-2.  Under Quick actions, select **Create new supplier**.\[Omitted image "create-supplier-from-source-to-pay-workspace.png"\] Alt text: Create new supplier
+2.  Under Quick actions, select **Create new supplier**.\[Omitted image "create-supplier-from-source-to-pay-workspace.png"\] Alt text: Quick actions section of the Source-to-Pay Workspace with the Create new supplier option highlighted.
 
 3.  On the form, fill in the fields.
 
@@ -58,7 +58,7 @@ Parent company name
 
 </td><td>
 
-Name of the parent company. This field comes up if the **This supplier is owned by another company** check box is selected.**Note:** This field is added after Xanadu December 2024 release.
+Name of the parent company. This field appears only when the **This supplier is owned by another company** check box is selected.**Note:** This field is added after Xanadu December 2024 release.
 
 </td></tr><tr><td>
 
@@ -74,7 +74,7 @@ Subsidiary list
 
 </td><td>
 
-List of the subsidiary companies. This field comes up if the **This supplier owns other companies** check box is selected.**Note:** This field is added after Xanadu December 2024 release.
+List of the subsidiary companies. This field appears only when the **This supplier owns other companies** check box is selected.**Note:** This field is added after Xanadu December 2024 release.
 
 </td></tr><tr><td>
 
@@ -106,7 +106,7 @@ Contact email
 
 </td><td>
 
-Email of the supplier contact.
+Email of the supplier contact. If the contact can't be used, a message is displayed and this field is highlighted after you select **Create**. Correct the email address and select **Create** again. For the rules that the contact email must meet, see [Enable M2M mapping between supplier contact and suppliers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/enable-m2m-supplier-contacts.md).
 
 </td></tr><tr><td>
 
@@ -151,13 +151,13 @@ If a supplier has subsidiaries, you can add them to that supplier from the Sourc
 **Related topics**  
 
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

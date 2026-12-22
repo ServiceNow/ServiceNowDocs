@@ -1,13 +1,13 @@
 ---
 title: Create supplier tasks for the action plan
-description: Create supplier tasks for the affected KPIs in the action plan.
+description: Create supplier tasks for the affected KPIs in an action plan so that suppliers can view and complete the tasks in the portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/create-supplier-tasks-for-the-action-plan.html
 release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [supplier task, affected KPI, KPI Admin, action plan item, action plan, supplier case]
 breadcrumb: [Create action plan for KPIs, Using Supplier Relationship and Performance Management, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -15,13 +15,13 @@ breadcrumb: [Create action plan for KPIs, Using Supplier Relationship and Perfor
 
 # Create supplier tasks for the action plan
 
-Create supplier tasks for the affected KPIs in the action plan.
+Create supplier tasks for the affected KPIs in an action plan so that suppliers can view and complete the tasks in the portal.
 
 \[Omitted video\] Description: Create action plan for KPIs.
 
 ## Before you begin
 
-Role required: sn\_kpi.admin
+Role required: sn\_slm.fulfiller
 
 ## Procedure
 
@@ -33,9 +33,9 @@ Role required: sn\_kpi.admin
 
 3.  Select **Supplier task**.
 
-4.  Select the user who will be assigned this task.
+4.  Select the user to assign the task to.
 
-5.  Select the action type required to close the task:
+5.  Select one of the following action types to close the task:
 
     -   Mark complete
     -   Play video
@@ -53,8 +53,7 @@ Role required: sn\_kpi.admin
     |Due date|Target date for the milestone|
     |Opened by|User who created the supplier task|
     |Short description|Brief description of the milestone|
-    |**Summary details**|
-    |Supplier case|The case to which the task is related|
+    |Supplier case|Case to which the task is related|
     |Expected start|Expected start date of the supplier task|
     |Actual start|Actual start date of the supplier task|
     |Actual end|Actual end date of the supplier task|

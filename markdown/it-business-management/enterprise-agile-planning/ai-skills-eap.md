@@ -21,6 +21,10 @@ Use ServiceNow Otto skills to accelerate epic and story creation, refine accepta
 
 The EAP application includes ServiceNow Otto skills and features. These enable product managers, portfolio managers, and agile teams to streamline epic and story creation, refinement, and tracking.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+To activate the skills, see [Activate ServiceNow Otto skills for EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/activate-ai-skills-eap.md). To activate the Create stories agentic workflow, see [Configure Create stories agentic workflow with ServiceNow Otto for SPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/configure-create-stories-agentic-workflow-now-assist-for-spm.md).
+
 -   **[Assess the status of an epic using ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/assess-epic-status-now-assist-eap.md)**
 
     Use ServiceNow Otto to automatically evaluate epic health across six risk dimensions: story health, blocked stories, dependencies, progress, timeline, and ownership. The skill returns a red, yellow, or green status with plain-English reasoning, giving portfolio managers a consolidated risk view without manually reviewing stories, timelines, and assignments.

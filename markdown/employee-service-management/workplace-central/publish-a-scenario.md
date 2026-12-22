@@ -1,24 +1,30 @@
 ---
 title: Publish a scenario
-description: After creating a scenario and implementing the space allocation and assignment, assignment type change for a department, cost center, or neighborhood publish the scenario. Share the scenario with your colleagues or stake holders.
+description: Publish a scenario to make it available to other users in read-only mode and to enable sending it for approval.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/workplace-central/publish-a-scenario.html
 release: australia
 product: Workplace Central
 classification: workplace-central
 topic_type: task
-last_updated: "2026-03-25"
-reading_time_minutes: 4
+last_updated: "2026-12-08"
+reading_time_minutes: 5
 breadcrumb: [Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
 ---
 
 # Publish a scenario
 
-After creating a scenario and implementing the space allocation and assignment, assignment type change for a department, cost center, or neighborhood publish the scenario. Share the scenario with your colleagues or stake holders.
+Publish a scenario to make it available to other users in read-only mode and to enable sending it for approval.
 
 ## Before you begin
 
-[Create a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)
+Before you publish, make sure that:
+
+-   The scenario must be created. See [Create a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown).
+-   The scenario is in the Draft state and has finished processing. You can’t open a scenario that is still processing.
+-   All changes to space allocations and assignments must be saved.
+-   The Clipboard is empty.
+-   The `ALLOCATION_TYPE` system property matches the **Group by** option of the scenario. For example, if the scenario is grouped by workplace entities, the property is set to Workplace entity. If they don’t match, you can’t modify the scenario.
 
 **Important:** If allocation changes in your instance impact the scenario, the system displays a warning on the Space Details panel. You must review the changes, edit the scenario accordingly, then select **Move to valid** before continuing. For more information about allocation changes, see [Reviewing allocation changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-space-management/reviewing-allocation-changes.md).
 
@@ -28,33 +34,33 @@ Role required: sn\_wsd\_spcmgmt.space\_planner
 
 ## About this task
 
-Publish a scenario after it’s created so that it’s available for others to view in a read-only mode. Share the scenario with your colleagues or stakeholders to review in a read-only mode. Access the published scenario from the Space optimization module.
+You must be the scenario owner to publish a scenario. Other users, including space admins who don’t own the scenario, can’t edit it, send it for approval, or deploy it. Access the published scenario from the Space optimization module.
 
-When you publish a scenario, the state of the scenario changes from **Draft** state to **Ready** state. For more information about the states of a scenario, refer to [Scenario and Building - Views, states, settings, and key features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/scenario-planning-views-actions-keyfeatures-.md).
+When you publish a scenario, the state of the scenario changes from Draft state to Ready state. For more information about the states of a scenario, refer to [Scenario and Building - Views, states, settings, and key features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/scenario-planning-views-actions-keyfeatures-.md).
 
 ## Procedure
 
 1.  Navigate to any one of the following locations:
 
-    -   **All** &gt; **Workplace Central** &gt; **Workplace Central**.
+    -   **All** &gt; **Workplace Central** &gt; **Workplace Central**
     -   **All** &gt; **Scenario Planning** &gt; **My Scenario Plans**
 2.  Select the **Space Optimization** icon \(\[Omitted image "space-optimization-icon.png"\] Alt text: Space optimization icon.\).
 
     The Space optimization dashboard opens.
 
-3.  Open the scenario that you want to publish.
+3.  Open the scenario to publish.
 
     Follow any one of the following paths.
 
-<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d112986e159">
+<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d118739e186">
 
 Path
 
-</th><th align="left" id="d112986e162">
+</th><th align="left" id="d118739e189">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d112986e168">
+</th></tr></thead><tbody><tr><td id="d118739e195">
 
 **From the Scenarios list section**
 
@@ -62,24 +68,24 @@ Action
 
 1.  At the end of the scenarios list, select **View all**.
 
-A list of all the scenarios created in the application are displayed.
+A list of all the scenarios created in the application is displayed.
 
-2.  Select the scenario that you want to publish.
+2.  Select the scenario to publish.
 
 You can use the search and filter options on the list.
 
-</td></tr><tr><td id="d112986e193">
+</td></tr><tr><td id="d118739e220">
 
 **From the Buildings list section**
 
 </td><td>
 
-1.  Select the building of which you want to publish the scenario.
+1.  Select the building that contains the scenario.
 
 The stack plan view of the building opens.
 
 2.  Select **Related scenarios**.
-3.  Select the scenario that you want to publish.
+3.  Select the scenario to publish.
 
 
 </td></tr></tbody>
@@ -89,18 +95,30 @@ The stack plan view of the building opens.
 
     Refer to [Review a scenario](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/review-a-scenario.md).
 
-5.  Select **Publish**.
+5.  If you made any changes, select **Save**.
+
+    The **Publish** button stays inactive until you save your changes.
+
+6.  Select **Publish**.
 
     The **Publish** button is available on both the Stack plan and the Floor map for a selected scenario.
 
-    The scenario is published.
+    A notification confirms that the scenario was published successfully.
 
 
 ## Result
 
-The scenario is published.
+The scenario is published and the **Send for approval** button is enabled.
 
-View all the scenario real estate and allocation changes in detail using the **Space Deployment plan** or the **User Deployment plan** tab. The details of all the changes that you performed in the scenario are displayed. View details related to space, floor, building, type of change, current value, scenario value, and workplace cases.
+You can view all the real estate and allocation changes in the scenario on the **Space Deployment plan** or the **User Deployment plan** tab. The details of all the changes that you performed in the scenario are displayed. The details include space, floor, building, type of change, current value, scenario value, and workplace cases.
+
+If the scenario is grouped by workplace entities, each allocation change on the **Space Deployment plan** tab shows the source and the target. For example, spaces taken from the available spaces of the parent entity show the parent entity as the source and the child entity as the target. Spaces taken from unallocated spaces show Unallocated as the source.
+
+If **Publish** is inactive, save your changes and make sure that the Clipboard is empty.
+
+If you can’t open the scenario, wait until processing completes and refresh the page.
+
+If the scenario shows an allocation warning or you can’t continue, select **Move to valid**. If a workplace entity used in the scenario became inactive, remove its allocations from the scenario, save, and then select **Move to valid**. A change in the parent of a workplace entity doesn’t require any data fix.
 
 ## What to do next
 

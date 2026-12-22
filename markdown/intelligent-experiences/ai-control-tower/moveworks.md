@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for Moveworks
-description: The AI Service Graph Connector for Moveworks enables you to discover and import AI assets from Moveworks environments into ServiceNow Control Tower.
+description: The AI Service Graph Connector for Moveworks enables you to discover and import AI assets from Moveworks environments into ServiceNow Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/moveworks.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-05-26"
 reading_time_minutes: 1
-breadcrumb: [Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for Moveworks
 
-The AI Service Graph Connector for Moveworks enables you to discover and import AI assets from Moveworks environments into ServiceNow Control Tower.
+The AI Service Graph Connector for Moveworks enables you to discover and import AI assets from Moveworks environments into ServiceNow Super Intelligence Control Tower.
 
 The connector integrates with your Moveworks account to catalog AI systems, agents, models, and prompts. Usage data is automatically collected and populated into the Control Tower value dashboard, providing comprehensive visibility and governance of your AI operations.
 

@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [FireEye HX, configuration, security incident response]
 breadcrumb: [FireEye Endpoint Security integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -69,7 +70,7 @@ Before you enable the approval option for profiles, verify that you have created
 
 </td><td>
 
-An optional approval workflow is available for isolating host machines, restoring them back to the network, getting file, and running additional actions on end point.If your organization wants an extra level of control over these actions, enable the Require approval option during the configuration of the profiles.
+An optional approval workflow is available for isolating host machines, restoring them back to the network, getting file, and running additional actions on endpoint.If your organization wants an extra level of control over these actions, enable the Require approval option during the configuration of the profiles.
 
  In the absence of a profile if a capability is invoked from the Related List directly, Approvals can be handled from the FireEye default setting module.
 

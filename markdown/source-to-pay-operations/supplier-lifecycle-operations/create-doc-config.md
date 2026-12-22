@@ -26,15 +26,15 @@ Role required: sn\_slm.manager or sn\_slm.admin
 
 1.  Do one of the following.
 
-<table id="choicetable_ur2_ykv_dvb"><thead><tr><th align="left" id="d65321e70">
+<table id="choicetable_ur2_ykv_dvb"><thead><tr><th align="left" id="d67561e70">
 
 To
 
-</th><th align="left" id="d65321e73">
+</th><th align="left" id="d67561e73">
 
 Do This
 
-</th></tr></thead><tbody><tr><td id="d65321e79">
+</th></tr></thead><tbody><tr><td id="d67561e79">
 
 **Create a document configuration from the Platform UI**
 
@@ -42,7 +42,7 @@ Do This
 
 Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Administration** &gt; **Document Configuration**
 
-</td></tr><tr><td id="d65321e103">
+</td></tr><tr><td id="d67561e103">
 
 **Create a document configuration from the Source-to-Pay Workspace**
 
@@ -83,7 +83,7 @@ When to run
 
 When you want the configuration to run. The choices are:-   **On demand**: The configuration runs when you select **Execute Now** on the Supplier Document Configuration form.
 
-You can use this option to run the configuration immediately without waiting for the other run conditions to be met. For more information, see [Manually run a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md).
+You can use this option to run the configuration immediately without waiting for the other run conditions to be met. For more information, see [Run a supplier document configuration manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md).
 
 -   **When supplier record inserted**: The configuration runs when a new supplier record is created.
 -   **When supplier record updated**: The configuration runs when an existing supplier record is updated.
@@ -294,13 +294,13 @@ A brief description of the document type.
 **Related topics**  
 
 
-[Manually run a supplier document configuration]()
+[Run a supplier document configuration manually]()
 
 [Uploading supplier documents]()
 
 [Configure document expiration monitoring attributes]()
 
-[Manually run a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
+[Run a supplier document configuration manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
 
 [Uploading supplier documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/upload-doc-about.md)
 

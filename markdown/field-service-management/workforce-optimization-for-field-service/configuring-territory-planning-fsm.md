@@ -47,3 +47,5 @@ For more information about setting up Territory planning in the CSM/FSM Configur
 
 [Field Service Territory Performance Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/territory-planning-dashboard.md)
 
+[Configuring Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configuring-capacity-management.md)
+

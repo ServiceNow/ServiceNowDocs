@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Supplier Lifecycle Operations, Source-to-Pay Workspace, supplier performance, KPI Management, ServiceNow Otto, SLO, generative AI skill]
 breadcrumb: [Use, ServiceNow Otto for SLO, Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -19,19 +19,21 @@ Generate comprehensive performance summary including overall performance scores,
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Role required: sn\_kpi.admin, slm manager
 
 ## About this task
 
-You can use the supplier performance summarization skill in the Source-to-Pay Workspace in the **KPI Management** tab.
+Use the supplier performance summarization skill to generate a performance summary for a supplier from the **KPI Management** tab of the supplier details page in Source-to-Pay Workspace. ServiceNow Otto analyzes the KPIs available for the supplier and displays the summary in the **Supplier performance summarized by ServiceNow Otto** card.
+
+**Note:** The card appears only when the supplier performance summarization skill is active. For information about activating the skill, see [Configure ServiceNow Otto for Supplier Lifecycle Operations \(SLO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/now-assist-slo-configuring.md).
 
 ## Procedure
 
 1.  Navigate to **Source-to-Pay Workspace**.
 
-2.  Select the list icon \(\[Omitted image "cases-list-icon.png"\] Alt text: List icon.\).
+2.  Select the list icon \[Omitted image "cases-list-icon.png"\] Alt text:.
 
 3.  Navigate to **Lists** &gt; **Suppliers** and select the legal name of the supplier for which you want to generate the performance summary.
 
@@ -45,7 +47,7 @@ You can use the supplier performance summarization skill in the Source-to-Pay Wo
 
     -   **Supplier performance score**: Latest overall supplier performance score calculated from the weighted average scores of all KPIs.
     -   **Trend**: KPI failure patterns over time, performance trends, and recurring areas of concern.
-    -   **Performance details**: Lists all the failing KPIs, failing KPIs in action plans, and at-risk KPIs.
-    -   **Historical context**: Lists the number of action plans created, targets achieved, and previous focus areas.
-    -   **Steps ahead**: Lists the actions that the supplier managers must take next.
+    -   **Performance details**: All failing KPIs, failing KPIs in action plans, and at-risk KPIs.
+    -   **Historical context**: Number of action plans created, targets achieved, and previous focus areas.
+    -   **Steps ahead**: Actions that the supplier managers must take next.
 

@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-04-04"
 reading_time_minutes: 6
 keywords: [Visa, chargeback, dispute rules, reason codes, eligibility rules, transaction data, fraud, AVS, Address Verification Service, authorization, financial services]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Dispute Rules Content Pack for Visa release notes

@@ -9,6 +9,7 @@ last_updated: "2026-10-01"
 reading_time_minutes: 3
 keywords: [actionable intelligence, stalled lifecycle tasks, significant issues, AI insight, Your top recommendations]
 breadcrumb: [Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Detecting governance insights

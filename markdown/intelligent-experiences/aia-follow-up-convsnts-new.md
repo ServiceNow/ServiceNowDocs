@@ -81,7 +81,7 @@ Application
 
 </td><td>
 
-The application scope for the agent property record: Now Assist AI agents.
+The application scope for the agent property record: ServiceNow Otto AI agents.
 
 </td></tr></tbody>
 </table>4.  Select **Submit**.

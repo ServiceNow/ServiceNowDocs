@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/industr
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 2
+breadcrumb: [Product release notes]
 ---
 
 # Industrial Connected Workforce release notes
@@ -27,5 +27,5 @@ The ServiceNow® Industrial Centerlines application helps you identify and maint
 -   **[Industrial Analytics and Reporting release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/icw-analytics-rn.md)**  
 The ServiceNow® Industrial Analytics and Reporting application provides embedded dashboards that track safety, quality, delivery, and cost performance, plus execution analytics for Industrial Guided Tasks, directly in the Digital Factory Workspace. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

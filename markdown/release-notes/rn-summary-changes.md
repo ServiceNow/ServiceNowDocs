@@ -1,16 +1,16 @@
 ---
-title: Changes to Australia features and products
+title: What's changed
 description: Cumulative release notes summary on changes to Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-changes.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 193
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 196
+breadcrumb: [Release summaries]
 ---
 
-# Changes to Australia features and products
+# What's changed
 
 Cumulative release notes summary on changes to Australia features and products.
 
@@ -106,6 +106,17 @@ Several features are updated to improve the user experience.
 AI Agent Studio
 
 </td><td>
+
+-   **[AI agents available in ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/channels-access-aia-new.md)**
+
+Configure AI agents for use in both the ServiceNow Otto panel and Otto assistants. AI agents can be used directly in the panel without an agentic workflow wrapper.
+
+-   **AI agents and agentic workflows default OFF**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+See [Activate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activate-aia-new.md) for specific instructions for turning on agentic AI features.
+
 
 -   **[New setup processes for agentic AI assets in redesigned AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md)**
 
@@ -1094,6 +1105,11 @@ Core Business Suite
 
 </td><td>
 
+-   **[Core Business Suite AI skills and agents are no longer active by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/now-assist-cbs.md)**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+
 -   **[Exploring employee support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/exploring-emp-home.md) [Exploring supplier support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/core-business-suite/exploring-supplr-home.md)**
 
 Provide CBS admins with ia\_admin and ia\_user roles to give them broader permissions and control. The roles aren't available for the CBS admin by default.
@@ -1198,25 +1214,25 @@ Data Catalog
 
 </td><td>
 
--   **ServiceNow collector includes application short descriptions**
+-   **[ServiceNow collector includes application short descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/servicenow-metadata-collector.md)**
 
 The ServiceNow metadata collector harvests the short description field from system application assets. Catalog users get more context when browsing or searching for ServiceNow application metadata.
 
--   **Metadata Enrichment AI Agent display updates**
+-   **[Metadata Enrichment AI Agent display updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/ai-metadata-enrichment-overview-dc.md)**
 
 Review enrichment suggestions with a more consistent interface. Labels, fonts, and formats are standardized, asset type is now visible in the enrichment view, and terminology uses "asset" consistently.
 
 
--   **Graph Explorer performance improvements**
+-   **[Graph Explorer performance improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Lineage views open faster by showing the nearest upstream and downstream connections first instead of waiting for the full diagram to load.
 
--   **ServiceNow collector lineage from Import Set Transform Map**
+-   **[ServiceNow collector lineage from Import Set Transform Map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/servicenow-metadata-collector.md)**
 
 The ServiceNow collector harvests lineage edges based on the platform's native Import Set Transform Map framework.
 
 
--   **Data assets lineage improvements**
+-   **[Data assets lineage improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Transform nodes now display transformations and processing steps in your lineage diagram with enhanced visualizations. Interact with transform nodes to view additional details about what data transformations occur at each step, helping you understand your data flow more clearly.Lineage graphs now load progressively by level, reducing the risk of timeouts when viewing large graphs. The system displays lineage in stages, allowing you to explore relationships without waiting for the entire graph to load, which improves overall responsiveness and performance.
 
@@ -1577,6 +1593,11 @@ Employee Slate
 
 </td><td>
 
+-   **Mobile experience setup for Australia Patch 2**
+
+Admins can now enable and configure the Mobile experience from the Mobile setup page on the ServiceNow EmployeeWorks Web App. Earlier versions still follow the manual setup procedure. For more information on manual set up, refer to [Set up mobile experience manually for ServiceNow EmployeeWorks Web App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/set-up-mobile-experience-manually-for-servicenow-employeeworks.md).
+
+
 -   **[Edit widgets inline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/eslate-configure-browse-pages-inline-config.md)**
 
 Instance options to customize widgets on the home page and topic pages are no longer available. Customize your portal pages with the Admin editor.
@@ -1717,7 +1738,7 @@ The **Quota usage** metric has been renamed **Connector limit** for clarity.
 In the external content connector editor, the **Crawl schedules** tab has been renamed to **Manage crawls**.
 
 
--   **[ServiceNow® instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
+-   **[ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/servicenow-instance-external-content-connector.md)**
 
 You can now create and run multiple ServiceNow instance connectors on a single ServiceNow AI Platform instance.
 
@@ -2095,7 +2116,7 @@ Key Management
 
 </td><td>
 
--   **[Updated workflow for creating cryptographic modules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/create-cryptographic-module.md)**
+-   **Updated workflow for creating cryptographic modules**
 
 Use the streamlined workflow designed for faster, easier creation of cryptographic modules.
 
@@ -2170,15 +2191,7 @@ The L1 IT Service Desk AI Specialist now fills catalog item variables from the i
 
 </td></tr><tr><td>
 
-Live Connect
-
-</td><td>
-
-The following UI changes are in this release.
-
-</td></tr><tr><td>
-
-Localization Workspace
+Language Governance Center
 
 </td><td>
 
@@ -2194,6 +2207,14 @@ View the translation method, such as TMS or machine translation, from the transl
 
 Use intelligent due date suggestions, which provide an estimated completion date for your translations, based on the size and scope of your translation request. You can accept the suggested due date when submitting your request.
 
+
+</td></tr><tr><td>
+
+Live Connect
+
+</td><td>
+
+The following UI changes are in this release.
 
 </td></tr><tr><td>
 
@@ -2800,7 +2821,7 @@ Now Assist in Document Intelligence
 Changed the label in the extraction review panel banner from Document Q&amp;A to Extracted data.
 
 
--   **[Now Assist in Document Intelligence skills are now turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Now Assist in Document Intelligence skills are now turned on by default**
 
 The new default behavior works as follows:
 
@@ -3588,7 +3609,7 @@ Build on existing quote approval workflows with greater control and flexibility
 
 </td></tr><tr><td>
 
-Recommended Actions for Operational Technology Service Management \(OTSM\)
+Recommended Actions for OTSM
 
 </td><td>
 
@@ -4032,7 +4053,7 @@ ServiceNow Otto for Configuration Management Database \(CMDB\)
 ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.The Now LLM Service is no longer the default model provider for new or inactive AI assets. A third-party LLM is now selected by default, while existing configurations using the Now LLM Service continue unchanged. The Now LLM Service is still available for manual selection.
 
 
--   **[New role required for the Create configuration item agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-awf-ci-creator.md)**
+-   **New role required for the Create configuration item agentic workflow**
 
 The sn\_cmdb\_admin role is now required to use the 'Create configuration item' agentic workflow \(was sn\_cmdb\_editor\).
 
@@ -4046,6 +4067,11 @@ AI skills that execute in the Now Assist panel now require both the cmdb\_dedup\
 ServiceNow Otto for Contract Management Pro
 
 </td><td>
+
+-   **[AI capabilities in Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cncore-exp-now-assist-land.md)**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 -   **[Search in contracts document](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cmpro-na-converse-ask-ques-new.md)**
 
@@ -4195,7 +4221,7 @@ Provide details such as class, location, and environment to find configuration i
 Enhance security for the change request risk explanation skill by enabling admins to limit roles that are inherited by the user.
 
 
--   **[Some generative AI skills are turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Some generative AI skills are turned on by default**
 
 The new default behavior works as follows:
 
@@ -4242,6 +4268,11 @@ The Virtual Agent topics listed in this table have been renamed and are now avai
 ServiceNow Otto for Legal Service Delivery \(LSD\)
 
 </td><td>
+
+-   **[ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-lsd-exploring.md)**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 -   **[Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/now-assist-lsd-summarize-case.md)**
 
@@ -4558,7 +4589,7 @@ Source-to-Pay Operations Integrations
 
 -   **[Source-to-Pay integration with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-sap-integration.md)**
     -   Enhanced integration to support data retrieval from SAP ECC, SAP OData, and SAP HANA RFC using the updated Buyer Group staging process.
-    -   Enhanced integration to support Read-Only security directives to strengthen data protection, applying required field-level changes in alignment with the Read-only field remediation guidelines to ensure compliance and consistency across integrations.
+    -   Enhanced integration to support read-only security directives, applying required field-level changes per the read-only field remediation guidelines to strengthen data protection and verify conformance across integrations.
     -   Updated entity naming convention from Department to Buyer Groups for improved standardization.
 -   **[Source-to-Pay integration with SAP Ariba](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-integration-sap-ariba.md)**
     -   Enhanced integration to support fetch shipment details from SAP Ariba.
@@ -4683,15 +4714,15 @@ Super Intelligence Control Tower
 
 -   **[Security settings usability improvements and AI usage consent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configuring.md)**
 
-Configure security settings using new sub-tabs in security settings: Overview, Runtime, Post-runtime, and Security insights. These sub-tabs correspond to metrics they configure, except Security insights. Security insights shows the status of the AICT Security Analyzer agent. In the Runtime sub-tab, the link to configure data patterns changed to go to Anonymization policies in Data Privacy. In the Post-runtime and Security insights sub-tabs, you're prompted to consent to consumption of assists when enabling settings.
+Configure security settings using new sub-tabs in security settings: **Overview**, **Runtime**, **Post runtime**, and **Security insights**. The Overview, Runtime, and Post runtime sub-tabs correspond to the metrics they configure. Security insights shows the status of the AICT Security Analyzer agent and lets you enable it. In the Runtime sub-tab, the link to configure data patterns opens Anonymization policies in Data Privacy. In the Post runtime and Security insights sub-tabs, you're prompted to consent to assist consumption when enabling settings.
 
 -   **[Agent containment list filter and rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-review-kill-switch-protocol-log.md)**
 
 Filter the list of contained or reinstated agents by a particular agent. The Contained agents list is renamed to Agent containment list.
 
--   **[Post-runtime metrics configuration change and category rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
+-   **[Post runtime metrics configuration change and category rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
 
-When you select Configure, you're directed to Settings to update your configuration instead of to a side panel. AICT correctness detection is renamed to Correctness detection.
+Select **Configure** to go to Settings and update your configuration instead of a side panel. AICT correctness detection is renamed to Correctness detection.
 
 
 -   **[View input and output in trace details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/mon-ai-session-details.md)**
@@ -4719,25 +4750,21 @@ To reduce token consumption, screening for data integrity incident detection, sy
 
 Use Control Tower on a domain-separated instance. In Security, detail pages for some metrics include a Domain column that shows the domain the AI asset belongs to, or shows `global` or is empty if domain separation isn't configured.
 
--   **[Domain separation and Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-domain-separation.md)**
-
-Use Control Tower on a domain-separated instance. In Security, detail pages for some metrics include a Domain column that shows the domain the AI asset belongs to, or shows `global` or is empty if domain separation isn't configured.
-
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
 Agent status is renamed to Access posture on the Security tab for an AI asset. Also, Detection time is now the first column in the list of events.
 
--   **[Design-time metrics reorganized into subtabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
+-   **[Security design-time metrics reorganized into subtabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
 
 Design-time metrics are organized into three subtabs: AI security posture, AI vulnerabilities, and AI validation. If the AI Security Exposure Management plugin isn't installed, use the source dropdown to filter the metrics by asset source \(for example, ServiceNow or AWS Bedrock\).
 
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
-On the Security tab for an AI asset, a metric isn't shown if there's no data available for the asset. Also, access issues and access posture don't appear for AI models.
+On the Security tab for an AI asset, access issues and access posture metrics aren't shown for AI models.
 
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
-AI agent containment using kill switch protocol is now available directly from an AI asset's Overview tab, not just its Security tab, for security events of any severity. It also supports retrying a failed or partial containment operation. You can also deactivate any managed AI agent directly from its asset record, whether or not it has an associated security event.
+AI agent containment \(kill switch\) supports retrying a failed or partial containment operation from the asset record or the agent containment list. You can also deactivate any managed AI agent directly from its asset record, whether or not it has an associated security event. AI agent containment \(kill switch\) is now available directly from an AI asset's Overview tab, not just its Security tab, for security events of any severity.
 
 -   **[Configuring security connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configuring-security-connections.md)**
 
@@ -4751,7 +4778,7 @@ The GCP Vertex AI security connector is renamed to Gemini Enterprise Agent Platf
 
 The Kill Switch Protocol Log is renamed the Agent containment list, and the **View details** option on the containment banner is renamed **View containment options**. The list now includes Domain and Actions columns. Containment details now show how the containment was initiated \(Manual or Automated\) and identity and enforcement details. The list can be filtered using the All, In progress, or Contained options, which replace the previous Show all link.
 
--   **[AI Gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gateway.md)**
+-   **[AI Gateway settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gateway.md)**
 
 Starting in the September 2026 release, AI Gateway is available in AI Control Tower.
 
@@ -4759,6 +4786,22 @@ Starting in the September 2026 release, AI Gateway is available in AI Control To
     -   The GCP Vertex AI connector is renamed to Gemini Enterprise Agent Platform.
     -   The application AI Service Graph Connector for GCP is renamed to AI Service Graph Connector for Google.
     -   The Salesforce connector is renamed to AI Connector for Salesforce.
+-   **[Veza connector authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-create-ai-connection-veza.md)**
+
+The Veza connector now authenticates using OAuth 2.0. Configure an OAuth profile and alias on the platform, then select it from **Settings** &gt; **Integrations** &gt; **Connectors**. Depending on which OAuth credential is active, tokens are either issued per user and tied to user identity, or shared at the system level, replacing the previous API key method.
+
+-   **[Create Asset Task action renamed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-use-events.md)**
+
+The **Create AI Task** action, available on AI asset security events, privileged AI agents, and dormant AI agents, is renamed to **Create Asset Task**.
+
+-   **[Security dates and times shown in UTC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
+
+Date and time values in the Security tab — including the agent containment list, the Overview tab's Dormant AI agents and Privileged AI agents details, and the Post-runtime tab's security events — are now shown in Coordinated Universal Time \(UTC\) rather than your local timezone.
+
+-   **[Updated default Sampling rate and Max skill calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
+
+In **Settings** &gt; **Rules and templates** &gt; **Security**, the default values for Sampling rate and Max skill calls have changed to help ensure efficient, predictable analysis. If you're upgrading, your Sampling rate and Max skill calls are updated to the new defaults. Your Detection enabled setting for each metric is not affected. After upgrading, check your Sampling rate and Max skill calls settings under **Settings** &gt; **Rules and templates** &gt; **Security** and adjust if needed.
+
 
 -   **[New Control Tower experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-ai-portfolio-overview.md)**
 
@@ -5302,5 +5345,5 @@ Workflow Data Fabric Hub is now Zero Copy Connector Hub.
     -   [MySQL \(Preview\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/mysql-zcc.md) and [PostgreSQL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/postgresql-zcc.md) connectors moved from Community connectors to Primary connectors.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

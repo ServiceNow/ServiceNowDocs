@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Kubernetes spoke v1.4.0 is the latest version. For version history of the spoke, see [Kubernetes spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-kubernetes.html).
+Kubernetes spoke v1.4.1 is the latest version. For version history of the spoke, see [Kubernetes spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-kubernetes.html).
 
 ## Spoke dependencies
 

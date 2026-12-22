@@ -62,7 +62,7 @@ Right panel
 </td><td>
 
 The right panel contains the [contextual side panel component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/centered-chat-side-panel-component.md), which includes the following tabs:-   Recommended Actions search
--   Related Items
+-   Related Lists
 -   Attachments
 -   Templates
 -   Collaborate

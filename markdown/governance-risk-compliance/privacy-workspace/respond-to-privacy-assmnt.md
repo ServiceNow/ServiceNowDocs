@@ -32,15 +32,15 @@ While responding to an assessment, you can reassign the assessment to another us
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_o5d_vrr_xxb"><thead><tr><th align="left" id="d262230e99">
+<table id="choicetable_o5d_vrr_xxb"><thead><tr><th align="left" id="d264682e99">
 
 Choice
 
-</th><th align="left" id="d262230e102">
+</th><th align="left" id="d264682e102">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d262230e108">
+</th></tr></thead><tbody><tr><td id="d264682e108">
 
 **To take the assessment**
 
@@ -60,7 +60,7 @@ Action
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d262230e158">
+</td></tr><tr><td id="d264682e158">
 
 **To reassign the assessment**
 

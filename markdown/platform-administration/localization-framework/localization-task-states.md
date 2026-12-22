@@ -38,5 +38,5 @@ In Localization Framework, the state of a localization project or of a task defi
 **Related topics**  
 
 
-[Localization Workspace Home and translation job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-status-synchronization.md)
+[Language Governance Center Home and translation job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-status-synchronization.md)
 

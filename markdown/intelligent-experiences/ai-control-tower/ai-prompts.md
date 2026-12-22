@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Definitions of AI asset inventory, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Definitions of AI asset inventory, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Prompts

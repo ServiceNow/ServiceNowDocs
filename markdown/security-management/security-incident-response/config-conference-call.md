@@ -28,7 +28,7 @@ Role required: sn\_si.admin
 
 3.  From the Call Configurations page, select **Conference Call Config**.
 
-    The configuration page displays to configure predefined list of users and groups.
+    The configuration page displays to configure a predefined list of users and groups.
 
 4.  On the Details form, fill the fields.
 

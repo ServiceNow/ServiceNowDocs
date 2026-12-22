@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/agentic-desktop-landing-page.html
 release: australia
 topic_type: reference
-last_updated: "2025-10-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [explore, AI agent, AI agent studio, desktop automations, adaptive desktop action, defined desktop action, adaptive path desktop action, defined path desktop action, deterministic desktop action, probabilistic desktop action]
 breadcrumb: [Enable AI experiences]
@@ -58,7 +58,7 @@ For more information, see [When to use adaptive vs. defined path desktop actions
 
 </td><td>
 
-[Use \[Omitted image "icon-use-docintel.png"\] Alt text: Use the AI Desktop Actions application to execute automations using AI agents.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use-agentic-desktop.md)
+[Use \[Omitted image "image.icon-user"\] Alt text: Use the AI Desktop Actions application to execute automations using AI agents.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use-agentic-desktop.md)
 
 </td><td>
 

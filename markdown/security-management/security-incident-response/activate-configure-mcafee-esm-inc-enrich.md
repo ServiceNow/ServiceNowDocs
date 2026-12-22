@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [McAfee ESM, installation, configuration, McAfee ESM - Incident Enrichment]
 breadcrumb: [McAfee ESM - Incident Enrichment Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -18,7 +19,7 @@ McAfee ESM protects endpoints against viruses, spyware, Trojan horses, and other
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 

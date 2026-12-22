@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -79,7 +79,7 @@ Discovery populates the data in the CMDB when running the Next-Generation Palo A
 |Name \[name\]|Domain Name System \(DNS\) name of the Palo Alto firewall device.|
 |IP Address \[ip\_address\]|Host IP address.|
 
-## CI relationships
+## CI relationships and references
 
 The Next-Generation Palo Alto Firewall pattern creates the following relationships and references to support Palo Alto Networks firewall discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -90,8 +90,8 @@ The Next-Generation Palo Alto Firewall pattern creates the following relationshi
 |Palo Alto Firewall Device \[cmdb\_ci\_firewall\_device\_palo\_alto\]|Uses::Used by|Router Interface \[dscy\_router\_interface\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
 |Serial Number \[cmdb\_serial\_number\]|Configuration item \[configuration\_item\]|Palo Alto Firewall Device \[cmdb\_ci\_firewall\_device\_palo\_alto\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Palo Alto Firewall Device \[cmdb\_ci\_firewall\_device\_palo\_alto\]|
 |Router Interface \[dscy\_router\_interface\]|Configuration Item \[cmdb\_ci\]|Palo Alto Firewall Device \[cmdb\_ci\_firewall\_device\_palo\_alto\]|

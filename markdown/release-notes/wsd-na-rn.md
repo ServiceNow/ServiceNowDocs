@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2025-04-16"
 reading_time_minutes: 2
-breadcrumb: [Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Employee Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Workplace Service Delivery \(WSD\) release notes

@@ -1,6 +1,6 @@
 ---
 title: ReleaseOps release notes
-description: The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.
+description: The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.ReleaseOps was updated in the December 2026 release to address issues and defects.The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.The ServiceNow ReleaseOps application enables you to deploy and validate code from development to production in your ServiceNow environments. ReleaseOps was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/releaseops-rn.html
 release: australia
@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-07-23"
 reading_time_minutes: 2
 keywords: [ReleaseOps release notes, Learn about ReleaseOps, ReleaseOps Australia release, ReleaseOps release notes, Learn about ReleaseOps, ReleaseOps Australia release, ReleaseOps release notes, Learn about ReleaseOps, ReleaseOps Australia release]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # ReleaseOps release notes
@@ -42,6 +42,21 @@ See [ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/aus
 
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/build-automate-rn-landing.md)
+
+## December 2026
+
+ReleaseOps was updated in the December 2026 release to address issues and defects.
+
+### What's changed
+
+-   **[Reconcile a deployment task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/reconcile-deployment-task.md)**
+
+    Work notes for preview problems display correctly. This issue is related to PRB2082193.
+
+-   **[Configure multi-instance management for instances using ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/configure-mif.md)**
+
+    Trust profiles are maintained for deployment instances after upgrades. This issue is related to PRB2141883.
+
 
 ## April 2026
 

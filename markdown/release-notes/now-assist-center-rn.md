@@ -1,14 +1,14 @@
 ---
 title: AI Admin Center release notes
-description: The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.
+description: The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.The ServiceNow AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/now-assist-center-rn.html
 release: australia
 topic_type: topic
-last_updated: "2026-10-06"
-reading_time_minutes: 10
-keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup]
-breadcrumb: [ServiceNow Otto and agentic AI release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-12-11"
+reading_time_minutes: 13
+keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup, AI Admin Center, Now Assist Center, AI, AI setup]
+breadcrumb: [ServiceNow Otto and agentic AI release notes, Product release notes]
 ---
 
 # AI Admin Center release notes
@@ -16,6 +16,13 @@ breadcrumb: [ServiceNow Otto and agentic AI release notes, Features and changes 
 The ServiceNow® AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.
 
 ## About AI Admin Center
+
+[Australia Patch 10](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-10.md)
+
+-   Discover uninstalled AI tools that can help support your automation opportunities.
+-   View performance analytics for the intents detected in chat conversations.
+-   Monitor your assist usage across all your instances in the updated Assist usage page.
+-   Use improvements to the Lux experience in AI Admin Center to view and manage AI adoption.
 
 [Australia Patch 7](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-7.md)
 
@@ -72,6 +79,86 @@ See [AI Admin Center \(formerly Now Assist Center\)](https://raw.githubuserconte
 
 
 **Parent Topic:**[ServiceNow Otto and agentic AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-rn-landing.md)
+
+## December 2026
+
+The ServiceNow® AI Admin Center application is a single control hub that brings together other AI capabilities and configuration functions, helping administrators to set up and manage AI solutions from a unified experience. AI Admin Center is a new application in the Australia release.
+
+### What's new
+
+-   **[Discover uninstalled AI tools that support your automation opportunities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-implement-automation-opportunity.md)**
+
+    Select the **Include tools not available on instance** option in the opportunity details to match resolution steps with AI tools from plugins that aren’t installed on the instance.
+
+-   **[Automation opportunity preflight check](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-set-up-data-source.md)**
+
+    Create or update a data source analysis configuration to automatically run a preflight check for it separate from the analysis run. Use the remediation steps to make the necessary updates to the configuration.
+
+-   **[Intent analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-performance-explorer-dashboard.md)**
+
+    View the intents detected in chat conversations on the **Intent** tab of an assistant’s analytics page under the **Performance** tab.
+
+-   **[Assist usage analytics across instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-assist-consumption.md)**
+
+    View account-level assist usage across all your instances.
+
+
+### What's changed
+
+-   **[AI readiness enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-ai-readiness.md)**
+
+    Several changes are added in the Lux interface to improve the AI readiness experience.
+
+    -   **Readiness** is renamed to **AI readiness** on the home page, side navigation panel, and AI readiness page.
+    -   **Instance health** is renamed to **Adoption health** on the home page and AI readiness page.
+    -   The **Blocking** rating is renamed to **Critical** for an AI readiness check.
+-   **[Automation opportunities enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-automation-opportunities.md)**
+
+    Several changes are added in the Lux interface to improve the automation opportunities experience.
+
+    -   Automation opportunity discovery is turned off by default. A data source analysis must be set up and run successfully before automation opportunities display.
+    -   The **Create new** button is renamed to **Create analysis** on the Automation opportunities settings page.
+    -   The automation opportunities section of the home page and the automation opportunities page display separate tabs for opportunities.
+
+        The **Top recurring issues** tab shows the recurring issues in your instance that can be helped by building a custom AI agent. The **Recommended AI agents** tab shows the prebuilt agents that you can activate to address multiple issues.
+
+    -   The automation opportunity cards on the automation opportunities section of the home page are selectable in place of the **Review** button. The **Edit advisor settings** link is renamed to **Edit settings**.
+    -   The statuses of automation opportunities are changed to **New**, **In progress**, and **Done** for top recurring issues. The statuses are **Active** and **Inactive** for recommended AI agents.
+    -   The **Personalize columns** box is renamed to **Personalize fields** and it is divided into **Selected** and **Available** tabs.
+-   **[Asset library enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-ai-assets.md)**
+
+    Several changes are added in the Lux interface to improve the asset library experience.
+
+    -   The **Create asset** button is moved under the individual asset tabs and renamed with the specific asset type. For example, **Create data asset** under the **Data assets** tab.
+    -   Selecting the button to create an asset links directly to the related application, no longer opening an asset selection box.
+-   **[Assist usage page enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-assist-consumption.md)**
+
+    Several changes are added in the Lux interface to improve the assist management experience.
+
+    -   **Assist consumption** is renamed to **Assist usage** on the Assist usage page and the side navigation panel.
+    -   The **Overview** tab is divided into two views, **Current instance** and **All instances**, with separate widgets for each view.
+-   **[Analytics enhancements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-performance-explorer-dashboard.md)**
+
+    Several changes are added in the Lux interface to improve the AI analytics experience.
+
+    -   The **Performance Explorer** tab is renamed to **Performance** on the Analytics page.
+    -   The **Agents** tab is renamed to **AI Agents &amp; Workflows** under the **Performance** tab.
+    -   The **Performance** dashboard is updated to provide improved reports and labels on all three asset tabs.
+
+### What's deprecated or removed
+
+-   **[AI Admin Center Next Experience workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-center-workspace.md)**
+
+    The Next Experience AI Admin Center workspace is planned for deprecation in a future release and will no longer be supported. Lux is the new experience for AI Admin Center.
+
+-   **[Asset library tabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-ai-assets.md)**
+
+    The tabs and lists for topics, subflows, actions, and catalog items are removed from the asset library.
+
+-   **[Automation opportunity cost savings on the home page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-admin-center-lux-view-automation-opportunities.md)**
+
+    Cost savings estimates are removed from the automation opportunity cards on the home page.
+
 
 ## October 2026
 

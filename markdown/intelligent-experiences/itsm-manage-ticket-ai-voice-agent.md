@@ -16,6 +16,8 @@ This AI voice agent assists users with managing their active incidents and reque
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent is capable of fetching ticket details, adding a comment to a ticket, or escalating a ticket's urgency level.
 
 1.  Begin by asking the user to describe the ticket they would like to manage.

@@ -134,14 +134,6 @@ Classification Name, Description, Classification Type, Parent Classification \(f
 
 </td></tr><tr><td>
 
-Vault Data Classification Assignment​
-
-</td><td>
-
-Created, Created by
-
-</td></tr><tr><td>
-
 Dashboard
 
 </td><td>

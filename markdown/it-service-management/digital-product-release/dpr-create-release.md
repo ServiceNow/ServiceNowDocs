@@ -39,15 +39,15 @@ For creating a release for multiple products using the wizard, see [Create a rel
 
 2.  Create a release for a product version from the Release planning page or the Releases list view.
 
-<table id="choicetable_mxj_fsr_lyb"><thead><tr><th align="left" id="d157176e166">
+<table id="choicetable_mxj_fsr_lyb"><thead><tr><th align="left" id="d101747e166">
 
 Option
 
-</th><th align="left" id="d157176e169">
+</th><th align="left" id="d101747e169">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d157176e175">
+</th></tr></thead><tbody><tr><td id="d101747e175">
 
 **From the Release planning page of a product**
 
@@ -59,7 +59,7 @@ Steps
 4.  Select the sub menu icon \(\[Omitted image "dpr-icon-menu.png"\] Alt text: Sub menu icon.\) on a version lane and select the **Create release** menu option.
 
 
-</td></tr><tr><td id="d157176e226">
+</td></tr><tr><td id="d101747e226">
 
 **From the Releases list view**
 

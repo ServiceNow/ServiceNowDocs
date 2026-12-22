@@ -9,7 +9,7 @@ classification: operational-technology-manager
 topic_type: task
 last_updated: "2026-09-09"
 reading_time_minutes: 3
-breadcrumb: [Add a custom column to the staging table, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+breadcrumb: [Customizing the device import process, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
 ---
 
 # Configure the RTE mapping for ETL
@@ -19,7 +19,7 @@ Configure the Robust Transform Engine \(RTE\) mapping for the Extract Transform 
 ## Before you begin
 
 -   Complete the update for the column mapping script. The custom column must be included in the JSON file exported to the import set before the RTE can map it. For more information, see [Update the column mapping script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/update-column-mapping-script-sgc-excel.md).
--   Role required: admin
+-   Role required: cmdb\_inst\_admin
 
 ## About this task
 
@@ -135,5 +135,5 @@ For more information about triggering the CMDB import process, see [Trigger a CM
 
 After you configure these mappings, the custom column data populates correctly in the CMDB when you select the **Trigger CMDB Import** UI action.
 
-**Parent Topic:**[Add a custom column to the staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-custom-column-staging-table.md)
+**Parent Topic:**[Customizing the device import process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/customizing-device-import-proces-sgc-excels.md)
 

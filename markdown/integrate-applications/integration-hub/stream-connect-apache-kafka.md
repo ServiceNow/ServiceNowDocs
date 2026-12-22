@@ -83,12 +83,6 @@ The following diagram shows some of the key components of Stream Connect.
 
 \[Omitted image "stream-connect.png"\] Alt text: Diagram showing an overview of Stream Connect components.
 
-## Using Guided Setup for Stream Connect
-
-Guided Setup provides a sequence of tasks that can help you configure Stream Connect. To open Guided Setup, navigate to **All** &gt; **IntegrationHub** &gt; **Stream Connect** &gt; **Guided Setup**.
-
-For more information about using the guided setup interface, see [Using guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/guided-setup.md).
-
 ## Stream Connect and Workflow Studio
 
 Build flows that produce and consume Kafka events with Stream Connect and Workflow Studio. Stream Connect has a flow trigger for consuming Kafka events and an action step for producing them.
@@ -185,6 +179,16 @@ The following diagram shows key components of Stream Connect, how they relate to
 ## Plugin
 
 Stream Connect requires the ServiceNow Stream Connect Installer \[com.glide.hub.stream\_connect.installer\] plugin. This plugin enables the licensed components for working with message-based streaming data in Stream Connect.
+
+This plugin must be activated by ServiceNow personnel. For details, see [Plugin activation request process for Stream Connect for Apache Kafka \[KB1634697\].](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1634697)
+
+## Using Guided Setup for Stream Connect
+
+Guided Setup provides a sequence of tasks that can help you configure Stream Connect. To open Guided Setup, navigate to **All** &gt; **IntegrationHub** &gt; **Stream Connect** &gt; **Guided Setup**.
+
+**Note:** Guided Setup requires the Stream Connect Designer \[sn\_ih\_sc\_designer\] app. Stream Connect Designer is available from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website to view all the available apps and for information about submitting requests to the store.
+
+For more information about using the guided setup interface, see [Using guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/guided-setup.md).
 
 ## Example use case
 

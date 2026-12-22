@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [filters, interactive filters, filter library, dashboard filters]
 breadcrumb: [Platform Analytics experience, Platform Analytics]
 ---
 

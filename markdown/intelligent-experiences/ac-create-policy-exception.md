@@ -9,6 +9,7 @@ last_updated: "2026-07-16"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Policy exceptions, Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Create a policy exception
@@ -17,7 +18,7 @@ Request an approved, time-bound deviation from a policy or control objective tha
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward or sn\_ai\_asset\_mgmt.ai\_asset\_owner
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -25,7 +26,7 @@ A policy exception documents why an AI asset can't currently meet a control obje
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Policy exceptions** sub-tab.
 

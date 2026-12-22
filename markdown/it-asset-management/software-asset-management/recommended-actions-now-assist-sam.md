@@ -93,15 +93,15 @@ When you run reconciliation with grouping, product summarization and recommended
 
 7.  You can perform the following actions on the generated recommended actions.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d302817e288">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d307400e288">
 
 Action
 
-</th><th align="left" id="d302817e291">
+</th><th align="left" id="d307400e291">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d302817e297">
+</th></tr></thead><tbody><tr><td id="d307400e297">
 
 **Regenerate icon**
 
@@ -111,7 +111,7 @@ Regenerates the list of recommended actions.
 
  You can find this icon in the top right corner of the Recommended actions box.
 
-</td></tr><tr><td id="d302817e312">
+</td></tr><tr><td id="d307400e312">
 
 **Feedback**
 

@@ -9,6 +9,7 @@ last_updated: "2026-06-28"
 reading_time_minutes: 2
 keywords: [retail case types, case type, retail implementation]
 breadcrumb: [Explore, Retail]
+category: translation-type:source
 ---
 
 # Retail case types

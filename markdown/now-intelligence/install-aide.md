@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-07-24"
 reading_time_minutes: 1
+keywords: [AI Data Explorer, installation, plugin, plugin installation]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 

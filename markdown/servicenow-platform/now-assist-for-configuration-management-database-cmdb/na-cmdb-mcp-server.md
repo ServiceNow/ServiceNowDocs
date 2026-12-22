@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [MCP Server, Model Context Protocol, CMDB MCP]
-breadcrumb: [Configure, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [MCP Server, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # Activate the CMDB MCP Server
@@ -24,7 +24,7 @@ Before activating the CMDB MCP Server, confirm the following requirements are me
 -   You have MCP Platform Manager version 1.4 or later installed. Version 1.3 prevents MCP Server tools from being discoverable by AI clients.
 -   The com.snc.cmdb.gen.ai plugin is active. CMDB Search, Create CI, Get Similar CI Classes, Explain CMDB Data Model, and Get CI Topology depend on it.
 
-**Important:** If you also plan to use the Service Mapping tools bundled with this server, activate the com.sn.itom.sm.gen.ai plugin before installing the CMDB MCP Server application. The Service Mapping tool records are added only at install time; if the plugin is activated afterward, reinstall the CMDB MCP Server application to pick them up. For details, see .
+**Important:** If you also plan to use the Service Mapping tools bundled with this server, activate the com.sn.itom.sm.gen.ai plugin before installing the CMDB MCP Server application. The Service Mapping tool records are added only at install time; if the plugin is activated afterward, reinstall the CMDB MCP Server application to pick them up. For details, see [Service Mapping MCP tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/service-mapping-mcp-server.md).
 
 Role required:
 
@@ -53,8 +53,6 @@ For an overview of the MCP Server and its supported clients and tools, see [CMDB
 
     For instructions on connecting an MCP client to the server, see [Connecting to an MCP server from an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/connect-mcp-server-client.md).
 
-
-**Parent Topic:**[Configuring ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-configuring.md)
 
 **Related topics**  
 

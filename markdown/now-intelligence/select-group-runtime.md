@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [group-by selection, group-by values, alternative group by]
 breadcrumb: [View, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

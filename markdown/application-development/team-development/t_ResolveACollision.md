@@ -1,20 +1,20 @@
 ---
 title: Resolve a collision in Team Development
-description: A collision is detected when the pulled version and the current local version are modifications of a different version, indicating that someone else has modified the same record that you have modified. The team dashboard displays the number of collisions between the local and the parent instance.
+description: Resolve collisions in Team Development when the same record has been modified in both the local and parent instance. You must resolve all collisions before you can pull or push.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/team-development/t\_ResolveACollision.html
 release: australia
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # Resolve a collision in Team Development
 
-A collision is detected when the pulled version and the current local version are modifications of a different version, indicating that someone else has modified the same record that you have modified. The team dashboard displays the number of collisions between the local and the parent instance.
+Resolve collisions in Team Development when the same record has been modified in both the local and parent instance. You must resolve all collisions before you can pull or push.
 
 ## Before you begin
 
@@ -22,19 +22,19 @@ Role required: none
 
 ## About this task
 
-To ensure that your changes do not conflict with other development efforts, you should resolve collisions as soon as they are identified. You must resolve all collisions before you can pull or push.
+To help ensure that your changes don't conflict with other development efforts, resolve collisions as soon as they are identified.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Team Development** &gt; **Team Dashboard**.
 
-2.  In the control panel, click **Collisions** or click the count of collisions.
+2.  In the control panel, select **Collisions** or select the count of collisions.
 
     A list of collisions opens.
 
-3.  Right-click a row and select **Resolve Collision**.
+3.  Select and hold \(or right-click\) a row and select **Resolve Collision**.
 
-    Alternatively, open the record and click the **Resolve Collision** related link.
+    Alternatively, open the record and select the **Resolve Collision** related link.
 
     The Resolve Collision page displays a comparison between the version that was pulled from the parent and your local record. The page highlights the differences.
 
@@ -42,13 +42,13 @@ To ensure that your changes do not conflict with other development efforts, you 
 
     |Option|Action|
     |------|------|
-    |**To maintain the local record as the current version**|Click **Use Local Version**. The pulled version is added to the version history for the record.|
-    |**To load the version pulled from the parent as the current version**|Click **Use Pulled Version**.|
+    |**To maintain the local record as the current version**|Select **Use Local Version**. The pulled version is added to the version history for the record.|
+    |**To load the version pulled from the parent as the current version**|Select **Use Pulled Version**.|
     |**To move a setting from the selected version to update the current version__Note:__ Some types of record do not support this method. See [Limitations on updating records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/team-development/r_LimitationsOnResolvingCollisions.md) for more information.
 
-**|To move a change, click the **&gt;** \(Move Right\) button for the field. To work with scripts and text fields, click in the field and modify the text as needed. When the records meet your needs, click **Save Merge and Resolve Collision**.|
+**|To move a change, select the **&gt;** \(Move Right\) button for the field. To work with scripts and text fields, select in the field and modify the text as needed. When the records meet your needs, select **Save Merge and Resolve Collision**.|
 
-    The system performs that action and also clears the collision for future push/pulls.
+    The system performs that action and also clears the collision for future pushes or pulls.
 
 5.  Repeat the process for every remaining collision.
 

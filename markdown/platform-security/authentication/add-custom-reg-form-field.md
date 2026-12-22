@@ -18,7 +18,7 @@ You can add custom fields in the user self-registration form.
 
 ## Before you begin
 
-Role required: external\_user\_self\_registration\_admin
+Role required: user\_registration\_admin
 
 ## Procedure
 
@@ -97,6 +97,8 @@ Validation only field
 Option to use a field only for validation purposes. For example, registration code. When set to true, this field is not saved in the User Table \(sys\_user\).
 
 </td></tr></tbody>
-</table>5.  Save or Update the changes.
+</table>    **Warning:** Don't use a registration form field to collect credentials, such as passwords, PINs, or API keys.
+
+5.  Save or Update the changes.
 
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-25"
 reading_time_minutes: 2
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View and update products using the line items tab

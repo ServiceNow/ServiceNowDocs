@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Configuring Industrial Guided Tasks

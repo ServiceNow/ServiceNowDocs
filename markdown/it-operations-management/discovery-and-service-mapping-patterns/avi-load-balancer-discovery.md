@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -332,9 +332,9 @@ The following image shows the results of top-down discovery using the Avi Load B
 
 \[Omitted image "avi-lb-top-down-discovery.png"\] Alt text: This image shows top-down discovery using the Avi Load Balancer VIP pattern.
 
-## CI relationships
+## CI relationships and references
 
-These relationships are created to support Avi Load Balancer discovery:
+These relationships and references are created to support Avi Load Balancer discovery: References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -348,7 +348,10 @@ These relationships are created to support Avi Load Balancer discovery:
 |Avi Controller \[cmdb\_ci\_avi\_controller\]|Contains::Contained by|Avi Service Engine \[cmdb\_ci\_avi\_service\_engine\]|
 |Load Balancer Service \[cmdb\_ci\_lb\_service\]|Used by::Uses|Avi Service Engine \[cmdb\_ci\_avi\_service\_engine\]|
 |Runs on::Runs|Avi Controller Cluster \[cmdb\_ci\_avi\_controller\_cluster\]|
-|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Reference only|Avi Controller Cluster \[cmdb\_ci\_avi\_controller\_cluster\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Load balancer \[load\_balancer\]|Avi Controller Cluster \[cmdb\_ci\_avi\_controller\_cluster\]|
 
 ## Troubleshooting
 

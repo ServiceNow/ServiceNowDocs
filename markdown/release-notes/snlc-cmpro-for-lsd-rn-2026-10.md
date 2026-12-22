@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-09-22"
 reading_time_minutes: 1
-breadcrumb: [Contract Management Pro for Legal Service Delivery, Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Contract Management Pro for Legal Service Delivery, Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # October 2026

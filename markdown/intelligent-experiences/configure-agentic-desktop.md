@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/configure-agentic-desktop.html
 release: australia
 topic_type: task
-last_updated: "2025-11-02"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [AI Desktop Actions, Enable AI experiences]
 ---
@@ -18,7 +18,7 @@ You can enable the AI Desktop Actions application if you have the admin role.
 
 To get started with AI Desktop Actions, you must have:
 
--   A ServiceNow Pro Plus or Enterprise Plus license.
+-   Any AI native SKU's.
 -   An instance on Australia Patch 2 or later.
 -   A .NET 9.0 runtime v9.0.10 and .NET 9 Desktop Runtime v9.0.10 is installed.
 
@@ -42,6 +42,14 @@ For more information about the components installed, see [Components installed w
 
 3.  Select **Install**.
 
+
+## Result
+
+After the generative AI application is successfully installed, the AI Desktop Actions application appears in the Filter navigator.
+
+• Verify that plugin status shows as active.
+
+• Verify that dependent plugins are installed.
 
 ## What to do next
 

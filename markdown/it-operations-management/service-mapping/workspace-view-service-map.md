@@ -1,6 +1,6 @@
 ---
-title: View maps for application services in legacy Agent Workspace
-description: Use maps to see the details of application services. Maps show configuration items \(CIs\) making up application services, connections between these CIs and other service-related details.
+title: View maps for service instances in legacy Agent Workspace
+description: Use maps to see the details of service instances. Maps show configuration items \(CIs\) making up service instances, connections between these CIs and other service-related details.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/workspace-view-service-map.html
 release: australia
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Application service analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# View maps for application services in legacy Agent Workspace
+# View maps for service instances in legacy Agent Workspace
 
-Use maps to see the details of application services. Maps show configuration items \(CIs\) making up application services, connections between these CIs and other service-related details.
+Use maps to see the details of service instances. Maps show configuration items \(CIs\) making up service instances, connections between these CIs and other service-related details.
 
 ## Before you begin
 
@@ -38,20 +38,20 @@ The service instance map in the Event Management view reflects the severity stat
 
 4.  Click **Service Map**.
 
-    The Service Map tab opens displaying the map of this application service.
+    The Service Map tab opens displaying the map of this service instance.
 
-    \[Omitted image "ws-service-map-tab.png"\] Alt text: View application service map
+    \[Omitted image "ws-service-map-tab.png"\] Alt text: View service map
 
 5.  Click on CIs or their connections to display their details in the Service properties pane on the right.
 
-6.  Display additional information for a CI or application service itself by displaying related records such as alerts, outages, incidents, and problems.
+6.  Display additional information for a CI or service instance itself by displaying related records such as alerts, outages, incidents, and problems.
 
-    For more information, see [Modify view for an application service map in legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/workspace-modify-map-view.md).
+    For more information, see [Modify the map view in legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/workspace-modify-map-view.md).
 
 7.  To access the service map in the standard Event Management UI that provides full map-related functionality, click **Full map**.
 
 
-**Parent Topic:**[Application service analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
+**Parent Topic:**[Service instance analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
 
 **Related topics**  
 

@@ -1,20 +1,21 @@
 ---
 title: View an Operational Technology Unified Map
-description: View an Operational Technology \(OT\) Unified Map in the Industrial Workspace that displays the relationships between devices and other CIs.
+description: Open an Operational Technology \(OT\) Unified Map in the Industrial Workspace to view the relationships between devices and other CIs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/industrial-workspace/view-ot-unified-map.html
 release: australia
 product: Industrial Workspace
 classification: industrial-workspace
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
+keywords: [Unified Map, view Unified Map]
 breadcrumb: [Use, Industrial Workspace, Operational Technology]
 ---
 
 # View an Operational Technology Unified Map
 
-View an Operational Technology \(OT\) Unified Map in the Industrial Workspace that displays the relationships between devices and other CIs.
+Open an Operational Technology \(OT\) Unified Map in the Industrial Workspace to view the relationships between devices and other CIs.
 
 ## Before you begin
 
@@ -22,7 +23,7 @@ Role required: admin
 
 ## About this task
 
-You can access the OT Unified Map in the following locations in the Industrial Workspace.
+You can access the OT Unified Map in the following locations in the Industrial Workspace:
 
 -   ISA record in the Equipment Model Manager
 -   OT incident record
@@ -32,30 +33,22 @@ You can access the OT Unified Map in the following locations in the Industrial W
 
 1.  Navigate to **All** &gt; **Industrial Workspace**.
 
-2.  To access the OT Unified Map in an equipment model entity record, complete the following actions.
+2.  Open the record whose Unified Map you're viewing.
 
-    1.  Open the Equipment Model Manager by selecting the Equipment Model \(\[Omitted image "equip-model-manager-button.png"\] Alt text: Equipment model entity icon\) icon.
+    -   To open an equipment model entity record, complete the following actions.
+        1.  Open the Equipment Model Manager by selecting the Equipment Model \[Omitted image "equip-model-manager-button.png"\] Alt text: icon.
+        2.  Open the equipment model entity record.
+    -   To open a related record, such as an OT incident record or change record, complete the following actions.
+        1.  Open the Industrial Workspace list view by selecting the List \[Omitted image "icon-list.png"\] Alt text: icon.
+        2.  Select the record. For example, to view the Unified Map for an OT incident record, select one of the available lists under the **OT Incidents** module and open the record.
+3.  Open the OT Unified Map.
 
-    2.  Open the equipment model entity record that you want to view the Unified Map for.
-
-    3.  Select the **View OT Unified Map** button.
-
-3.  To access the OT Unified Map in a related record, such as an OT incident record, or change record, complete the following actions.
-
-    1.  Open the Industrial Workspace list view by selecting the List \(\[Omitted image "icon-list.png"\] Alt text: List icon in the Industrial Workspace\) icon.
-
-    2.  Select the record that you want to view the Unified Map for.
-
-        For example, if you want to view the Unified Map for an OT incident record, select one of the available lists under the **OT Incidents** module and open the record.
-
-    3.  To open the map in a new window, select the **View OT Unified Map** button.
-
-    4.  To open the map in the side panel of the record, select the **OT Health** \( \[Omitted image "industrial-process-health-icon.png"\] Alt text: OT Health icon in the side panel\) icon.
-
+    -   To open the map in a new window, select the **View OT Unified Map** button.
+    -   To open the map in the side panel of an OT incident record or change record, select the **OT Health** \[Omitted image "industrial-process-health-icon.png"\] Alt text: icon.
 
 ## What to do next
 
-You can now view the OT Unified Map. On the Unified Map, you can also see the highlighted nodes of the following related items.
+You can view the OT Unified Map. On the Unified Map, you can also see the highlighted nodes of the following related items:
 
 -   Past OT Changes
 -   Current OT Changes

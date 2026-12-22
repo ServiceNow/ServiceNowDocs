@@ -32,15 +32,15 @@ Roles control which actions are available to users and grant access to remote re
 
 3.  To assign roles and personas to a group, do the following steps.
 
-<table id="choicetable_rh3_h3m_mjc"><thead><tr><th align="left" id="d37017e102">
+<table id="choicetable_rh3_h3m_mjc"><thead><tr><th align="left" id="d36864e102">
 
 Option
 
-</th><th align="left" id="d37017e105">
+</th><th align="left" id="d36864e105">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d37017e111">
+</th></tr></thead><tbody><tr><td id="d36864e111">
 
 **To assign roles**
 
@@ -51,7 +51,7 @@ Action
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d37017e138">
+</td></tr><tr><td id="d36864e138">
 
 **To assign personas**
 

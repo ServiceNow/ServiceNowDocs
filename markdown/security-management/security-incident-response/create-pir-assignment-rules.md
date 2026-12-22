@@ -18,7 +18,7 @@ In addition to manually adding users to a Post Incident Review \(PIR\) assessmen
 
 ## Before you begin
 
-Role required: sn\_si.admin, sn\_si.manager, sn\_si.analyst
+Role required: sn\_si.admin
 
 ## Procedure
 

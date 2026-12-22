@@ -8,8 +8,8 @@ product: Workplace Space Management
 classification: workplace-space-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 3
-breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+reading_time_minutes: 1
+breadcrumb: [KPI configuration for Space Planning, Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
 ---
 
 # Create a view-by configuration
@@ -33,40 +33,5 @@ Role required: sn\_wsd\_spcmgmt.admin
 4.  Select **Submit**.
 
 
-**Parent Topic:**[Managing workplace locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-space-management/Creating-workplace-location-records-using-spce-mgmt.md)
-
-**Related topics**  
-
-
-[Add a campus]()
-
-[Add a building using Workplace Space Management]()
-
-[Add a floor using Workplace Space Management]()
-
-[Add an area using Workplace Space Management]()
-
-[Add a room using Workplace Space Management]()
-
-[Add a space using Workplace Space Management]()
-
-[Allocate a cost center, department, or workplace entity]()
-
-[Configure a workspace or desk as flexible or permanent]()
-
-[Update the measurement details of a workplace location]()
-
-[Change the status of a workplace location]()
-
-[Configure a BOMA type]()
-
-[Map a space type with BOMA type]()
-
-[Create a Space Recommender rule]()
-
-[Raise a space assistance request]()
-
-[Create a KPI Configuration]()
-
-[Reviewing allocation changes]()
+**Parent Topic:**[KPI configuration for Space Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-space-management/configurable-kpis-space-planning.md)
 

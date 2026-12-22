@@ -9,7 +9,7 @@ classification: service-reliability-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Working with incidents in SRM, Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with incidents in SRM, Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Reassign an SRM incident
@@ -30,13 +30,13 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  From the primary navigation, select **Reliability tasks** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability tasks icon\).
+2.  From the primary navigation, select **Reliability activity** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability activity icon\).
 
 3.  Select the **Incidents** tab.
 
 4.  You have two options.
 
-<table id="choicetable_llb_1fq_vyb"><tbody><tr><td id="d446330e110">
+<table id="choicetable_llb_1fq_vyb"><tbody><tr><td id="d458784e110">
 
 **Option**
 
@@ -44,7 +44,7 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
 Description
 
-</td></tr><tr><td id="d446330e119">
+</td></tr><tr><td id="d458784e119">
 
 **In the incident list view**
 
@@ -52,7 +52,7 @@ Description
 
 Double-click the **Assigned to** field for the incident and replace the team member from the list menu.
 
-</td></tr><tr><td id="d446330e131">
+</td></tr><tr><td id="d458784e131">
 
 **In the __Details__ tab of incident form**
 

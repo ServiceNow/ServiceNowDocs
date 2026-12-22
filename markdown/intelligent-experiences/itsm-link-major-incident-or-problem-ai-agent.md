@@ -16,6 +16,8 @@ This AI agent automatically identifies and links the most relevant major inciden
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent analyzes short descriptions, verifies contextual relevance, and updates the linkage while clearly presenting all tool responses to the fulfiller.
 
 1.  Use the Get Incident and relevant Problems tool to fetch incident details and relevant problems and major incidents.

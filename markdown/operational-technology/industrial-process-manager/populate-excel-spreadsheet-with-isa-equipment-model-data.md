@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Importing equipment model data, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Importing equipment model data, Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Populating your Microsoft Excel spreadsheet with equipment model data

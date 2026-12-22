@@ -38,7 +38,7 @@ So Security Incident Response workflows and workflow templates are essentially t
 
     Any new workflows that you have created in the Security Operations application suite are also included in the list.
 
-3.  Click the name of the workflow or workflow template you want to view.
+3.  Select the name of the workflow or workflow template you want to view.
 
     **Note:** Workflows can be triggered in several different ways. Be aware that associating a workflow with a workflow trigger does not necessarily mean the workflow is active.
 

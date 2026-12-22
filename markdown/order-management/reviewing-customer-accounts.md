@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reviewing customer or partner accounts
@@ -21,7 +23,7 @@ As an order agent, manager, or fulfiller, you can use your customer's or partner
 -   How many active requests or customer service cases the account has, and what are their current states.
 -   What products and equipment the customer has ordered or has installed at their sites. By using this information, your order agents can gain insights into what additional products or services they can sell to the customer.
 
-**Note:** To learn how to create new customer accounts, see [Configure accounts and contacts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/configure-csm-accounts-contacts.md) in Customer Service Management \(CSM\).
+**Note:** To learn how to create new customer accounts, see Configure accounts and contacts in Customer Service Management \(CSM\).
 
 -   **[Review an account using the 360 View](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/review-customer-account-360-view.md)**  
 Review a customer or partner's account by using the 360 View in the Order Management application. You can track the service contracts of your customers or partners. You can also view customer and service orders, cases, products, and equipment to see how you can improve your customer service.

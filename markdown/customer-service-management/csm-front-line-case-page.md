@@ -74,7 +74,7 @@ For more information, see [Learn about audiences](https://raw.githubusercontent.
 
 1.  Navigate to **All** &gt; **Now Experience Framework** &gt; **UI Builder**.
 2.  Select the **CSM/FSM Configurable Workspace** experience.
-3.  In the Record section of the Pages and variants list, select **Front-line case page**.
+3.  In the Record section of the Pages and variants list, select **Front-line Case page**.
 4.  Select **Settings** at the top of the page.
 
 ## Roles
@@ -198,13 +198,14 @@ Contextual side panel
 
 </td><td>
 
-The contextual side panel component includes different tools that agents can use to research and resolve customer issues. The contextual side panel in the Front-line case page includes the following tabs.-   Record information, including SLA details
--   Recommended Actions search
+The contextual side panel component includes different tools that agents can use to research and resolve customer issues. The contextual side panel in the Front-line case page includes the following tabs.-   Recommended Actions search
+-   Record information, including SLA details
 -   Attachments
 -   Form Templates
 -   Response Templates
 -   Email Templates
 -   Related Lists
+-   Customer History
 -   Collaborate
 
 For more information, see the following sections:
@@ -215,15 +216,15 @@ For more information, see the following sections:
 </td></tr></tbody>
 </table>## Action bar component
 
-The Front-line case page supports actions from the following Customer Service Management and CSM Configurable workspace plugins:
+The Front-line case page supports actions from the following Customer Service Management and CSM Configurable Workspace plugins:
 
 -   Customer Service \(com.sn\_customerservice\)
--   CSM/FSM Configurable WS Foundation \(com.snc.uib.cwf\_workspace\)
--   CSM Configurable Workspace \(com.snc.uib.csm\_agent\_workspace\)
+-   CRM Workspace Foundation \(com.snc.uib.cwf\_workspace\)
+-   CRM Workspace \(com.snc.uib.csm\_agent\_workspace\)
 -   CSM Workspace \(com.snc.agent\_workspace.csm\)
 -   Major Issue Management \(com.sn\_majorissue\_mgt\)
 -   Customer Service with Service Management \(com.sn\_cs\_sm\)
--   Customer Service with Request Management plugin \(com.sn\_cs\_sm\_request\)
+-   Customer Service with Request Management \(com.sn\_cs\_sm\_request\)
 -   Time Recording for Customer Service \(com.snc.csm\_time\_recording\)
 -   Omni-Experience Standard Feature Set
 
@@ -371,7 +372,7 @@ Suggested Actions tab: This tab displays relevant actions to agents based on the
 
 For more information, see [Use AI search in Recommended Actions to resolve cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba-use-ai-search.md).
 
-**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba.md) application \(sn\_cs\_nb\_action\) which is included with the CSM Configurable Workspace application.
+**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/nba.md) for Service application \(sn\_cs\_nb\_action\) which is included with the CSM Configurable Workspace application.
 
 </td></tr><tr><td>
 
@@ -489,7 +490,7 @@ The system sets the case **State** field to Awaiting Info and displays the follo
 
 Agents can share articles with customers by using the **Attach and share article** knowledge guidance. This guidance recommends relevant knowledge articles to customer service agents and enables them to share the selected articles with customers in comments, work notes, or emails.
 
-From the Recommendations tab in the contextual side panel, agents can use [modeless dialogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-front-line-case-page-modeless-dialogs.md) to do the following:
+From the Recommended Actions tab in the contextual side panel, agents can use [modeless dialogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-front-line-case-page-modeless-dialogs.md) to do the following:
 
 -   Attach and add a link to a comment.
 -   Attach and add a link to an email.
@@ -505,7 +506,7 @@ To display the knowledge article links that are added to the modeless dialogs wi
 
 When the **glide.ui.journal.use\_html** is set to true, the Rich Text Editor is enabled by default for comments and work notes in the Activity Stream. A **Rich Text Editor** toggle appears in the upper-right corner of the message box, allowing users to switch between rich text and plain text as needed.
 
-The editor provides options such as bold, italics, lists, hyperlinks, and text alignment to help create structured, readable content. This setting does not affect email composition, which is managed  separately via **sys\_email\_client\_confguration**. The rich text editor and formatting options are available by default in email messages, but the toggle does not appear.
+The editor provides options such as bold, italics, lists, hyperlinks, and text alignment to help create structured, readable content. This setting does not affect email composition, which is managed  separately via **sys\_email\_client\_configuration**. The rich text editor and formatting options are available by default in email messages, but the toggle does not appear.
 
 For more information about the knowledge guidance, see [Attach and share article guidance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/ra-csm-guidances-attach-share-article.md).
 

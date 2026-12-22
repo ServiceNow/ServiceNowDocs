@@ -7,10 +7,10 @@ release: australia
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [pre-import table, custom column, dictionary entry]
-breadcrumb: [Add a custom column to the staging table, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+breadcrumb: [Customizing the device import process, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
 ---
 
 # Add a matching column to the pre-import table
@@ -21,7 +21,7 @@ Add a column to the SG-OT Excel Pre Import table that matches the custom column 
 
 A custom column must be added to the staging table before completing this task. For more information, see [Add a custom column to the staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-custom-column-staging-table.md).
 
-Role required: ot\_excel\_import\_user
+Role required: itil, personalize\_dictionary, and ot\_staging\_user
 
 ## Procedure
 
@@ -29,13 +29,13 @@ Role required: ot\_excel\_import\_user
 
 2.  Find and select the **SG-OT Excel Pre Import** table record.
 
-    **Note:** Use the filter conditions to help you locate the SG-OT Excel Pre Import table record. For example, you can set a filter of **\[Label\] \[contains\] \[SG-OT Excel\]**.
+    **Note:** Use the filter conditions to help you locate the SG-OT Excel Pre Import \[sn\_otsm\_sgc\_sg\_ot\_excel\_pre\_import\] table record. For example, you can set a filter of **\[Label\] \[contains\] \[SG-OT Excel\]**.
 
 3.  On the **Columns** tab, select **New**.
 
 4.  In the **Type** field, select **String**.
 
-5.  In the **Column label** and **Max length** fields, enter the same label for the column you added in the SG OT Excel Staging table.
+5.  In the **Column label** and **Max length** fields, enter the same label for the column you added in the SG OT Excel Staging \[sg\_ot\_excel\_staging\] table.
 
     The **Column name** field value is generated from the column label.
 
@@ -46,5 +46,5 @@ Role required: ot\_excel\_import\_user
 
 Map the source field on the pre-import table to the target field on the staging table in the table transform map. For more information, see [Map the custom field in the transform map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/map-custom-field-transform.md).
 
-**Parent Topic:**[Add a custom column to the staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-custom-column-staging-table.md)
+**Parent Topic:**[Customizing the device import process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/customizing-device-import-proces-sgc-excels.md)
 

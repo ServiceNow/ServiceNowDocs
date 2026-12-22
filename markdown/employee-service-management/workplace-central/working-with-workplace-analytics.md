@@ -20,6 +20,8 @@ Ensure that you have the required set of permissions to view the dashboards.
 
 -   **[View Space Optimization metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/view-space-opt-analytics.md)**  
 Use the Space Optimization dashboard Workplace Analytics to analyze space capacity and utilization trends to achieve optimal use of workspaces.
+-   **[Analyze space utilization by workplace entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/analyze-space-utilization-by-workplace-entity.md)**  
+Use the Space Optimization dashboard in Workplace Central to measure the capacity and utilization of a workplace entity without building custom reports.
 -   **[View Occupancy Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/view-badging-tables.md)**  
 Workplace administrators and managers can view the workspace occupancy metrics to plan and optimize the workplace space utilization.
 -   **[View Lease Administration metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/view-lease-admin-analytics.md)**  
@@ -37,6 +39,8 @@ Manage Workplace Dashboards in Workplace Central to get insights and metrics of 
 [Creating custom lists on Workplace Central]()
 
 [Working with Space Planning]()
+
+[Working with Workplace Entity]()
 
 [Working with Space Optimization]()
 

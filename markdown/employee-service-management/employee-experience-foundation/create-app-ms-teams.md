@@ -18,7 +18,7 @@ Create an app to make outbound calls from Microsoft Teams.
 
 ## Before you begin
 
-Ensure you have installed Notify connector and other required plugins on your ServiceNow® instance. For more information, see [Install Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams.md).
+The Notify connector and other required plugins must be installed on your ServiceNow® instance. For more information, see [Install Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams.md).
 
 Role required: Microsoft Teams admin, Microsoft Azure admin
 
@@ -143,9 +143,9 @@ Link to the terms and conditions for your app.
 
     4.  Select **New Bot**.
 
-    5.  Enter a valid name for bot in the Add bot pop-up page and select **Add**.
+    5.  Enter a valid name for the bot in the Add bot pop-up page and select **Add**.
 
-    6.  Copy to a notepad the Bot ID value of the new Notify connector using one of the following options and this will be your app Client ID.
+    6.  Copy the Bot ID value of the new Notify connector to a notepad using one of the following options. This value is your app Client ID.
 
         -   Copy the ID from the browser URL.
         -   Navigate back to **Bots** &gt; **Tools**, and copy the Bot ID.
@@ -153,9 +153,9 @@ Link to the terms and conditions for your app.
 
     8.  Select **Client secrets** and enter a client secret for your bot.
 
-        A Client secret is generated.
+        A client secret is generated.
 
-        **Note:** Ensure you copy the generated Client secret to a notepad because it will not appear again.
+        **Note:** Ensure you copy the generated client secret to a notepad because it doesn't appear again.
 
 4.  Copy the Client ID/Bot ID of Notify Connector to the Application \(client ID\).
 

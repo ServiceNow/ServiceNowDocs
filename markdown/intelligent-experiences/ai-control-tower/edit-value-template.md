@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Using value templates, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Using value templates, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Edit a value template
@@ -22,7 +22,7 @@ Role required: \[sn\_ai\_governance\_ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  Select the **AI asset inventory** tab and navigate to the asset that you want to edit the value template for.
 

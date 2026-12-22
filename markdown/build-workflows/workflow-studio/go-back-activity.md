@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-04-30"
 reading_time_minutes: 2
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Go back activity
@@ -45,5 +45,5 @@ Workflow Studio enforces the following rules when you add a Go back activity. Th
 -   **[Add a Go back activity to a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/add-go-back-activity.md)**  
 Add a Go back activity to a decision branch in your playbook and configure where the playbook returns to when the activity runs.
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
 

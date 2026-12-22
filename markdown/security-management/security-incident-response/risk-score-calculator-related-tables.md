@@ -42,7 +42,7 @@ Role required: sn\_si.admin.
 
 7.  Navigate to **All** &gt; **System Definition** &gt; **Business Rules**.
 
-    You can use the following two business rules as reference to create your own business rules:
+    You can use the following two business rules as a reference to create your own business rules:
 
     -   Add Security Incidents \(SIs\) to Score Calculator Queue
     -   Add Relation to Score Calculator Queue \(This is applicable for m2m tables\)

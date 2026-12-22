@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Plan sprints, Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Create a sprint in CWM
@@ -32,15 +32,15 @@ Role required: sn\_cwm.cwm\_user
 
 5.  If there are existing sprints, choose an option to create a new sprint.
 
-<table id="choicetable_pfn_qym_zfc"><thead><tr><th align="left" id="d294285e99">
+<table id="choicetable_pfn_qym_zfc"><thead><tr><th align="left" id="d300692e99">
 
 Choice
 
-</th><th align="left" id="d294285e102">
+</th><th align="left" id="d300692e102">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d294285e108">
+</th></tr></thead><tbody><tr><td id="d300692e108">
 
 **Create a sprint with the same duration and story points capacity as the existing sprint**
 
@@ -48,7 +48,7 @@ Steps
 
 Select **Add another Sprint**.
 
-</td></tr><tr><td id="d294285e120">
+</td></tr><tr><td id="d300692e120">
 
 **Create a sprint with different duration or story point capacity**
 

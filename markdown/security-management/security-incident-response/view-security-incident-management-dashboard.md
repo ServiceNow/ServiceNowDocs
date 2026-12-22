@@ -24,7 +24,7 @@ Role required: sn\_si.analyst
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click **SIR Dashboards** icon, displayed on the left side of the workspace home page.
+2.  Select **SIR Dashboards** icon, displayed on the left side of the workspace home page.
 
 3.  Select **Security Incident Management** from the drop down list.
 

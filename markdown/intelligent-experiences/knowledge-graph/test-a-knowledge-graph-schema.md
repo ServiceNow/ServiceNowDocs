@@ -38,15 +38,24 @@ Role required: kg\_admin
 
     -   **NowLLM**
     -   **Claude**
+    -   **NowLLM-LTS**
     -   **Gemini**
     -   **GPT**
 6.  Select **Include conversation history** check box to add the any previous chats.
 
-7.  Select **Group response by table** to sort the results.
+7.  Select **Show encoded query in response** check box to review the encoded query.
 
-8.  Select **Show column properties in response** to view the associated properties.
+8.  Select **Show explanation in response** check box to see the explanation along with the response.
 
-9.  Select **Run Query**.
+9.  Select **Group response by table** to sort the results.
+
+10. Select **Show column properties in response** to view the associated properties.
+
+11. Select **Include field lables in response** check box to view the column lables. This field is enabled only if one or both **Show column properties** or **Group by table** fields are selected.
+
+12. Add the desired number of results in **Result limit** field.
+
+13. Select **Run Query**.
 
     \[Omitted image "test-kg-schema.png"\] Alt text: Test Knowledge Graph schema window.
 

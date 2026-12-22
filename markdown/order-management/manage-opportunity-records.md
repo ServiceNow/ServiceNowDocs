@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage opportunity records using an AI interface
@@ -26,7 +28,7 @@ All changes go through the same server-side business rules, validation scripts, 
 
 1.  Use ServiceNow Otto or connect through your MCP client.
 
-    For information on how to connect to an MCP server from an MCP client, refer [Connecting to an MCP server from an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/connect-mcp-server-client.md)
+    For information on how to connect to an MCP server from an MCP client, refer 
 
 2.  Type a natural language prompt for the operation you want to perform.
 

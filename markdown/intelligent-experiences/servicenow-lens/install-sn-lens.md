@@ -50,22 +50,18 @@ For more information, see [Components installed with ServiceNow AI Lens](https:/
 
 1.  Navigate to **All** &gt; **System Definition** &gt; **Plugins**.
 
-2.  In the search field, under the heading **Search your licensed applications and plugins**, enter the name of the ServiceNow Otto application that you want to install.
+2.  Search for and select a generative AI application, such as ServiceNow Otto for IT Service Management \(ITSM\) or ServiceNow Otto for Platform.
 
-    For example, you can enter ServiceNow Otto for IT Service Management \(ITSM\).
-
-3.  Press **Enter**.
-
-    The ServiceNow Otto application listing appears.
-
-4.  Select the ServiceNow Otto application card.
-
-5.  Select **Install**.
+3.  Select **Install**.
 
 
 ## Result
 
-The ServiceNow AI Lens and ServiceNow AI Lens Core applications are installed.
+After the generative AI application is successfully installed, the ServiceNow AI Lens application appears in the Filter navigator.
+
+• Verify that plugin status shows as active.
+
+• Verify that dependent plugins are installed.
 
 ## What to do next
 

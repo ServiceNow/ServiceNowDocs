@@ -11,6 +11,8 @@ last_updated: "2026-08-18"
 reading_time_minutes: 1
 keywords: [Contract negotiation, MCP server, Model Context Protocol, Contract analysis playbook, AI contract negotiation, External AI tools for contract management pro]
 breadcrumb: [AI capabilities in Contract Management Pro, Explore, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract Management Pro MCP Server

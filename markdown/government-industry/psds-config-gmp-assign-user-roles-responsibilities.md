@@ -76,6 +76,8 @@ The following is a list of all internal program team responsibilities that are p
 Understand the key personas involved in Grants Management and their responsibilities in supporting grants.
 -   **[Configure read/write access roles for the Grants Management internal program team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/psds-config-gmp-internal-team-default-roles.md)**  
 In a Grant Program, certain access is granted to each Internal Program Team user on a case-by-case basis. As an admin, you can delegate read/write access to users within internal teams by mapping specific roles to read/write access.
+-   **[Configure a external \(merit\) review group in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/psds-config-gmp-merit-review-group.md)**  
+Configure a merit review group that can then be assigned to a single proposal during the intake/screening phase.
 
 **Parent Topic:**[Configure Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/government-industry/psds-config-gmp-foundation.md)
 

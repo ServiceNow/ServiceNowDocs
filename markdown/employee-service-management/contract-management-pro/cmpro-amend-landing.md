@@ -12,6 +12,8 @@ reading_time_minutes: 3
 keywords: [Amendment request, Amend contract, Amendment workflow]
 audience: sn\_cm\_core.contract\_fulfiller
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract amendments

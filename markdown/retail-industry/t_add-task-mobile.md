@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [add task, create task, mobile, Retail Mobile, assign work]
 breadcrumb: [Quick case and task creation for in-store issues, Retail]
+category: translation-type:source
 ---
 
 # Add a task to a case on Retail Mobile

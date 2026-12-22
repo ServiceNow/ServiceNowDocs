@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Legal Conflict of Interest, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure Legal Conflict of Interest
@@ -29,8 +31,8 @@ You can install the Legal Conflict of Interest application \(sn\_lg\_coi\) if yo
 Configure the risk assessment to automatically evaluate conflict of interest disclosures and assign risk levels that determine approval routing.
 -   **[Configure flows for Legal Conflict of Interest](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-conflict-of-interest/configure-coi-flow-designer-flows.md)**  
 Review the flows installed with the Legal Conflict of Interest application and configure them to align with your business needs.
--   **[Configure conversational intake for COI request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-conflict-of-interest/lsd-config-converse-intake.md)**  
-Confirm required applications are installed to enable legal users to submit a Conflict of Interest \(COI\) request using conversational interface of ServiceNow Otto panel in Virtual Agent.
+-   **[Configure AI skill for conversational intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-conflict-of-interest/lsd-config-converse-intake.md)**  
+Confirm required applications are installed and activate the Legal Risk Evaluator skill to enable legal users to submit a Conflict of Interest \(COI\) request using the conversational interface of ServiceNow Otto panel in Virtual Agent.
 
 **Parent Topic:**[Legal Conflict of Interest](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/legal-conflict-of-interest/legal-conflict-of-interest-landing-page.md)
 

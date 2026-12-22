@@ -1,89 +1,17 @@
 ---
-title: Features and changes by product
-description: Review the new features and changes in this release by product.
+title: Product release notes
+description: The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/new-features-changes.html
 release: australia
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 9
-breadcrumb: [Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-11-10"
+reading_time_minutes: 4
 ---
 
-# Features and changes by product
+# Product release notes
 
-Review the new features and changes in this release by product.
-
-## New products in Australia
-
-The Australia release includes new products.
-
--   **Employee Service Management**
-
-    [Now Assist for Employee Center Pro release notes]()
-
--   **Healthcare and Life Sciences**
-
-    [Care Team Work Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/hco-ctwm-rn.md)
-
-    [ServiceNow Otto for Care Team Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-for-healthcare-operations-rn.md)
-
--   **HR Service Delivery**
-
-    [Recommended Actions for HRSD release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/recommended-actions-hrsd-rn.md)
-
--   **Industrial Connected Workforce**
-
-    [Industrial Connected Workforce Core release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/icw-core-rn.md)
-
-    [Industrial Connected Workforce Mobile Experience release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/icw-mobile-experience-rn.md)
-
-    [Industrial Guided Tasks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/industrial-guided-tasks-rn.md)
-
-    [Industrial Standards release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/icw-industrial-standards-rn.md)
-
--   **IT Asset Management**
-
-
-
--   **IT Operations Management**
-
-    [ITOM Visibility release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/itom-visibility-rn.md)
-
--   **Operational Technology**
-
-    [ServiceNow Otto for Operational Technology \(OT\) Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-for-operational-technology-service-management-otsm-rn.md)
-
-
-
--   **Sales Customer Relationship Management**
-
-    [Activity Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/activity-management-rn.md)
-
-    [Advanced Approval Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/advanced-approval-management-for-sales-rn.md)
-
-    [Buying Group release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/buying-group-rn.md)
-
-    [Quote Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/quote-management-rn.md)
-
--   **ServiceNow AI Platform Capabilities**
-
-    [Knowledge Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/knowledge-center-rn.md)
-
--   **Source-to-Pay Operations**
-
-    [ServiceNow Otto for Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/now-assist-source-to-pay-operations-rn.md)
-
--   **Telecommunications, Media, and Technology**
-
-    [Service Exchange \(formerly Service Bridge\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/service-bridge-rn.md)
-
-    [Telecommunications Customer 360 release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/telecom-customer-360-rn.md)
-
-
-## Updated features and products
-
-Other products were changed and updated in the Australia release. For more information, refer to the release notes topics, which are organized by product area.
+The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 
 -   **[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/intelligent-experiences-rn-landing.md)**  
 AI Experiences has new and updated features in the Australia release.
@@ -157,6 +85,4 @@ Source-to-Pay Operations has new and updated features in the Australia release.
 Strategic Portfolio Management has new and updated features in the Australia release.
 -   **[Telecommunications, Media, and Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/technology-industry-rn-landing.md)**  
 ServiceNow® Telecommunications, Media, and Technology has new and updated applications and features in the Australia release.
-
-**Parent Topic:**[Release notes for upgrading from Zurich](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/rn-n-1-landing-page.md)
 

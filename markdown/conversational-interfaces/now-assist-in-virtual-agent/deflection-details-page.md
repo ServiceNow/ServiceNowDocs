@@ -10,17 +10,18 @@ topic_type: concept
 last_updated: "2026-03-04"
 reading_time_minutes: 3
 breadcrumb: [Self-Solve Performance page, Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Deflection details page in Assistant analytics
 
 View detailed insights into how your assistants resolve user queries, including deflection outcomes and the types of deflection methods used.
 
-The Deflection Details page provides a granular view of how your assistants handle user queries and the methods used to resolve them. Access this page by navigating to **Assistant Designer** &gt; **Analytics** &gt; **Self Solved Performance** &gt; **Deflection Details**.
+The Deflection Details page provides a granular view of how your assistants handle user queries and the methods used to resolve them. To open this page, navigate to **Assistant Designer** &gt; **Analytics** &gt; **Self Solved Performance** &gt; **Deflection Details**.
 
 \[Omitted image "NAinVA-assistant-designer-analytics-self-solved-performance-deflection-details.png"\] Alt text: Deflection details page in Assistant analytics
 
-The visualizations on the Deflection Details page help you with the following.
+The visualizations on the Deflection Details page help you in the following ways:
 
 -   Understand the distribution of deflection outcomes to assess how effectively your assistants resolve user queries.
 -   Identify the deflection methods that contribute most to successful resolutions.
@@ -30,30 +31,30 @@ You can filter the dashboard data using the following options:
 
 -   **Date**: View metrics for a specific date range.
 -   **Assistants**: View metrics for specific assistants.
--   **Channels**: View metrics by communication channel, for example, Teams, Slack.
+-   **Channels**: View metrics by communication channel, for example, Teams or Slack.
 
-## Deflection Outcome Distribution
+## Deflection outcome distribution
 
-This area of the dashboard shows the distribution of outcomes for deflection attempts. The chart displays breakdown of Resolved, Not Resolved, Response Provided, No Response Provided outcomes across conversations, helping you understand how often deflection attempts lead to successful resolution.
+This area of the dashboard shows the distribution of outcomes for deflection attempts. The chart displays a breakdown of Resolved, Not Resolved, Response Provided, No Response Provided outcomes across conversations, helping you understand how often deflection attempts lead to successful resolution.
 
-\[Omitted image "NAinVA-assistant-designer-analytics-self-solve-performance-self-solved-outcome-distribution.png"\] Alt text: A pie chart showing the proportion of self-solve outcomes. Each segment represents a different outcome category with its percentage of the total.
+\[Omitted image "NAinVA-assistant-designer-analytics-self-solve-performance-self-solved-outcome-distribution.png"\] Alt text: Pie chart showing the proportion of self-solve outcomes. Each segment represents a different outcome category with its percentage of the total.
 
-The following are the deflection outcomes:
+The following list describes the deflection outcomes:
 
--   Resolved: conversations where at least one AI asset, for example, AI agent, skill, topic was executed or a positive feedback was provided by the user
+-   Resolved: conversations where at least one AI asset \(for example, an AI agent, a skill, or a topic\) was executed or the user provided positive feedback
 -   Response Provided: conversations involving small talk or where the assistant provided a synthesized response with no further action from the user
 -   No Response Provided: conversations where no response was provided by the assistant
 -   Not Resolved: conversations where negative feedback was provided by the user or the query was escalated to a live agent
 
 For more information on how deflection events are logged and deflection outcomes are attributed, see [KB2822316](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2822316).
 
-## Deflection Types Offered
+## Deflection types offered
 
-This area of the dashboard shows the distribution of AI assets offered as deflection methods to users. For example, catalog item, synthesized response, knowledge article, and so on. Use this chart to help you understand which deflection methods are being employed and evaluate their relative usage.
+This area of the dashboard shows the distribution of AI assets offered as deflection methods to users. Examples include catalog items, synthesized responses, and knowledge articles. Use this chart to help you understand which deflection methods are being employed and evaluate their relative usage.
 
-\[Omitted image "NAinVA-assistant-designer-analytics-self-solve-performance-deflection-types-offered.png"\] Alt text: A pie chart showing the distribution of deflection methods offered to users. Each segment represents a deflection type with its percentage of the total.
+\[Omitted image "NAinVA-assistant-designer-analytics-self-solve-performance-deflection-types-offered.png"\] Alt text: Pie chart showing the distribution of deflection methods offered to users. Each segment represents a deflection type with its percentage of the total.
 
-The following are the deflection types offered by the assistant:
+The following list describes the deflection types that the assistant offers:
 
 -   **Agentic**: Resolutions handled by AI agents.
 -   **Synthesized**: Responses generated by synthesizing information from multiple sources.

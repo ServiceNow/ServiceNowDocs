@@ -7,10 +7,12 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 5
 keywords: [Recurring obligation task, Recurring schedule]
 breadcrumb: [Reference, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Obligation form
@@ -99,7 +101,7 @@ Task assigned to
 
 </td><td>
 
-User to whom the obligation tasks will be assigned by default. This value can be overridden by assigning a user once the obligation task is created. A notification email is sent to the assigned user.
+User to whom the obligation tasks will be assigned by default. This value can be overridden by assigning a user after the obligation task is created. A notification email is sent to the assigned user.
 
 </td></tr><tr><td>
 
@@ -107,7 +109,7 @@ Start date
 
 </td><td>
 
-Date from which the obligation will be in effect.
+Date from which the obligation is in effect.
 
 </td></tr><tr><td>
 
@@ -141,7 +143,7 @@ Schedule type
 
 Schedule type of the obligation tasks.-   **Adhoc**
 
-Obligation must be fulfilled once or at irregular intervals. You must create obligation tasks manually.
+Obligation must be fulfilled one time or at irregular intervals. You must create obligation tasks manually.
 
 -   **Recurring**
 
@@ -162,10 +164,10 @@ This field appears only when **Recurring** is selected from the **Schedule** fie
 
 -   **Daily** - Obligation tasks are created daily and are due every day between the start date and end date of the obligation record.
 -   **Weekly** - Obligation tasks are created every week. The value in the **Repeats** field that appears when this value is selected determines the days of the week when the obligation tasks should be fulfilled.
--   **Monthly** - Obligation tasks are created once a month and are due on the day of the month specified in the **Due date** field that appears when this value is selected.
+-   **Monthly** - Obligation tasks are created one time a month and are due on the day of the month specified in the **Due date** field that appears when this value is selected.
 -   **Every three months** - Obligation tasks are created every three months and are due on the day of the month specified in the **Due date** field that appears when this value is selected.
--   **Every six months** - Obligation tasks are created once a month and are due on the day of the month specified in the **Due date** field that appears when this value is selected.
--   **Yearly** - Obligation tasks are created once a year, with the first obligation task being due on the selected date and recurring obligation tasks due on the same date every year.
+-   **Every six months** - Obligation tasks are created one time every six months and are due on the day of the month specified in the **Due date** field that appears when this value is selected.
+-   **Yearly** - Obligation tasks are created one time a year, with the first obligation task due on the selected date and recurring obligation tasks due on the same date every year.
 
 </td></tr><tr><td>
 

@@ -1,6 +1,6 @@
 ---
-title: Create ad hoc crews in Dispatcher Workspace
-description: Create ad hoc crews for a task if no existing crews are available to work on the task or the task requires specific skills to complete the job.
+title: Create task-specific crews in Dispatcher Workspace
+description: Create task-specific crews \(ad hoc crews\) for a task if no existing crews are available to work on the task or the task requires specific skills to complete the job.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/field-service-scheduling/create-adhoc-crews-disp-wrkspc.html
 release: australia
@@ -8,13 +8,13 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Crew operations, Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
 ---
 
-# Create ad hoc crews in Dispatcher Workspace
+# Create task-specific crews in Dispatcher Workspace
 
-Create ad hoc crews for a task if no existing crews are available to work on the task or the task requires specific skills to complete the job.
+Create task-specific crews \(ad hoc crews\) for a task if no existing crews are available to work on the task or the task requires specific skills to complete the job.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: wm\_dispatcher
 
 ## About this task
 
-The Create Crew option is available in the work order task form if the following conditions are met:
+The **Create Crew** option is available in the work order task form if the following conditions are met:
 
 -   The task is in the Pending Dispatch state.
 -   **Dispatch Group** is selected.
@@ -59,7 +59,7 @@ Name
 
 </td><td>
 
-Name of the crew. This field is auto-populated based on the work order task for which an ad hoc crew is created. For example, WOT9001007 Crew.
+Name of the crew. This field is auto-populated based on the work order task for which a task-specific crew is created. For example, WOT9001007 Crew.
 
 </td></tr><tr><td>
 
@@ -91,7 +91,7 @@ Initiated From
 
 </td><td>
 
-The work order task number for which you’re creating a crew. This field is auto-populated with the work order task number for which an ad hoc crew is created. For example, WOT9001007.
+The work order task number for which you’re creating a crew. This field is auto-populated with the work order task number for which a task-specific crew is created. For example, WOT9001007.
 
 </td></tr><tr><td>
 
@@ -139,5 +139,5 @@ Option to indicate whether the crew is available for selection when assigning a 
 
 ## Result
 
-An ad hoc task-specific crew is created along with the related list records, such as Details, Groups, Skills, and Task Assignees.
+A task-specific \(ad-hoc\) crew is created along with the related list records, such as Details, Groups, Skills, and Task Assignees.
 

@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-06-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [spend category prediction, similarity solution, retrieval-augmented generation, machine learning solution, Spend Category by PRL, Spend Category by POL]
-breadcrumb: [Activate the Spend categorization agent, Configure ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Activate the Spend categorization agent, Configure AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm spend category similarity solutions
@@ -36,23 +37,19 @@ The following similarity solutions support spend category prediction:
 
 1.  Navigate to **All** &gt; **Predictive Intelligence** &gt; **Similarity** &gt; **Solution Definitions**.
 
-2.  Locate **Spend Category by PRL**.
+2.  Locate **Spend Category by PRL**or **Spend Category by POL**.
 
-    This solution finds spend categories from similar purchase request lines and taxonomy mappings rather than from a fixed set of classes.
+    **Spend Category by PRL** solution finds spend categories from similar purchase request lines and taxonomy mappings rather than from a fixed set of classes. **Spend Category by POL** solution performs the same spend category prediction for purchase order lines.
 
 3.  Confirm that the solution status indicates a completed, trained version.
 
     A trained solution is available to generate predictions. If no trained version exists, train the solution before you continue.
 
-4.  Locate **Spend Category by POL** and confirm it is trained and active.
-
-    This solution performs the same spend category prediction for purchase order lines.
-
-5.  Confirm that the AI Search configuration for spend category prediction is published.
+4.  Confirm that the AI Search configuration for spend category prediction is published.
 
     The AI Search configuration provides the semantic retrieval that supports spend category prediction.
 
-6.  Review the prediction results or test output for each solution to confirm they are ready.
+5.  Review the prediction results or test output for each solution to confirm they are ready.
 
     The solutions return spend category predictions with confidence scores, which confirms they are ready for use by the agent.
 

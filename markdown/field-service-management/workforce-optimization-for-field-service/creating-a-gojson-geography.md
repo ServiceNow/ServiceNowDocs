@@ -67,9 +67,11 @@ Draw boundaries on the map to define your geographic areas and create GeoJSON ge
 
 Role required: sn\_fsm\_tp.fsm\_territory\_planner
 
+[Activate Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/Activate-fsm-territory-planning.md)
+
 ### About this task
 
-Allows you to interactively draw shapes such as polygons or circles directly on the map, streamlining the process of creating territories for effective task assignment. If necessary, you can create a multi polygon based geography by drawing multiple polygons on the map. For example, if the geographic area for a territory comprises water and land, you can select multiple land areas spread across the water body to define a territory geography.
+Allows you to interactively draw shapes such as polygons or circles directly on the map, streamlining the process of creating territories for effective task assignment. If necessary, you can create a multi-polygon based geography by drawing multiple polygons on the map. For example, if the geographic area for a territory comprises water and land, you can select multiple land areas spread across the water body to define a territory geography.
 
 **Note:** For effective task assignments using Schedule Optimization, it is recommended to use consistent shapes \(like polygons or circles\) and avoid overlapping or intersecting geographies to ensure accurate results.
 

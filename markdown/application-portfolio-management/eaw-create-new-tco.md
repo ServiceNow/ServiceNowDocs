@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Working with application Total Cost of Ownership \(TCO\), Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with application Total Cost of Ownership \(TCO\), Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Add or edit a total cost of ownership record
@@ -40,8 +40,6 @@ Role required: admin
 
 8.  Select **Save**.
 
-
-**Parent Topic:**[Working with application Total Cost of Ownership \(TCO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-tco.md)
 
 **Related topics**  
 

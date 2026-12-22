@@ -72,7 +72,7 @@ To install Supplier Payment Optimization, the following plugins have to be insta
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 

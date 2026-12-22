@@ -7,7 +7,7 @@ release: australia
 product: Reporting
 classification: reporting
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-27"
 reading_time_minutes: 2
 breadcrumb: [Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
 ---
@@ -52,6 +52,6 @@ Core UI Reporting functionality is in maintenance mode and is no longer being au
 </table>## Troubleshoot and get help
 
 -   [Ask or answer questions in the Performance Analytics and Reporting community](https://www.servicenow.com/community/)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
+-   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=known_error_portal)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now?draw=case)
 

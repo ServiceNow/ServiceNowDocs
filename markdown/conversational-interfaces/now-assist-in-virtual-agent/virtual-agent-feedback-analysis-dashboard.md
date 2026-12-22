@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-11-16"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent feedback data tables
@@ -37,5 +38,5 @@ The `sn_nowassist_va.analytics.persistence_strategy` system property determines 
 
 ## Related information
 
-For more information about configuring the feedback options that users see, see [Configure response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/nava-configure-response-feedback-manually.md). For more information about accessing the stored feedback data, see [Granular Feedback and Analytics in ServiceNow Otto for Virtual Agent \(KB3060968\)](https://support.servicenow.com/kb_view.do?sysparm_article=KB3060968).
+For more information about configuring the feedback options that users see, see [Manage response feedback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/manage-sentiment-survey.md).
 

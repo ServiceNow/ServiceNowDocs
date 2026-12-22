@@ -7,8 +7,8 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-03"
-reading_time_minutes: 10
+last_updated: "2026-09-10"
+reading_time_minutes: 11
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
 
@@ -326,9 +326,9 @@ The graphic illustrates the Server and Nutanix VM Instance relationship.
 
 \[Omitted image "nutanix-vmi-server-relationship.png"\] Alt text: Server and Nutanix VM Instance relationship
 
-## CI relationships
+## CI relationships and references
 
-These relationships are created to support all Nutanix discovery, regardless of hypervisor.
+These relationships and references are created to support all Nutanix discovery, regardless of hypervisor. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -359,6 +359,10 @@ These relationships are created to support Nutanix discovery for components host
 |---|------------|---|
 |Nutanix Controller VM \[cmdb\_ci\_nutanix\_controller\_vm\]|Hosted on::Hosts|Nutanix Prism Central \[cmdb\_ci\_nutanix\_prism\_central\]|
 |Nutanix Storage Pool \[cmdb\_ci\_nutanix\_storage\_pool\]|Hosted on::Hosts|Nutanix Prism Central \[cmdb\_ci\_nutanix\_prism\_central\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Nutanix Host \[cmdb\_ci\_nutanix\_host\]|
 
 ## Tag discovery
 

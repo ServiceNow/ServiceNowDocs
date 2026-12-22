@@ -9,7 +9,7 @@ classification: team-development
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # When to use Team Development

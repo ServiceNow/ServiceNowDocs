@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/configure-activity-groups-ca.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Configure the Customer History view, Configure Customer Central, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -22,11 +22,9 @@ Role required: admin
 
 An activity group is a logical grouping of activity types. An activity group is displayed in the activity feed based on the facet selected.
 
-Activity groups are displayed in the Customer History view in Agent Workspace.
+Activity groups are displayed in the Customer History view in CSM Configurable Workspace.
 
 \[Omitted image "static-facet.png"\] Alt text: Activity groups view in Agent Workspace displaying Chat and Phone as the activity group types.
-
-Learn more about configuring activity groups from the following video tutorial.
 
 ## Procedure
 
@@ -54,7 +52,7 @@ Name
 
 </td><td>
 
-Select a name for the activity group.
+Enter a name for the activity group.
 
 </td></tr><tr><td>
 

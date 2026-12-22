@@ -121,9 +121,27 @@ sn\_ac.auto\_onboarding\_catalog\_items
 </td><td>
 
 Controls how catalog items are onboarded as automations. Users with sn\_ac.automation\_admin can edit the system property.-   Type: **True \| False**
--   Default value: **True**
-    -   **True**: New catalog items are onboarded automatically and appear on the automation dashboard immediately. However, the time and cost savings aren't displayed.
-    -   **False \(default\)**: New catalog items are onboarded manually using the Automation Explorer feature. Generating this data takes longer, but the dashboard shows an expanded summary with time and cost savings for each catalog item.
+-   Default value: **False**
+    -   **True**: The Summary Configuration for Catalog item flow onboards catalog items automatically, and they appear on the automation dashboard. The dashboard doesn’t display time and cost savings for these items.
+    -   **False \(default\)**: Catalog items aren’t onboarded automatically. Onboard them manually by using Automation Explorer, which provides time and cost savings for each item. When you change the value from true to false, the next flow run removes automatically onboarded records that have no savings. Records with savings and records onboarded in Automation Explorer are kept.
+
+</td></tr><tr><td>
+
+sn\_ac.onboarding\_cleanup.batch\_size
+
+</td><td>
+
+Specifies the number of auto-onboarded automations that cleanup reads and processes in each batch. The value must be a positive integer. If the value isn't valid, cleanup uses 500 \(default value\).-   Type: **Integer**
+-   Default value: **500**
+
+</td></tr><tr><td>
+
+sn\_ac.onboarding\_cleanup.max\_batches
+
+</td><td>
+
+Specifies the maximum number of batches of auto-onboarded automations that cleanup runs in a single execution. The value must be a positive integer. If the value isn't valid, cleanup uses 50 \(default value\).-   Type: **Integer**
+-   Default value: **50**
 
 </td></tr></tbody>
 </table><table id="table_ajs_lyf_q3c"><thead><tr><th>

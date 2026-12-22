@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-28"
 reading_time_minutes: 2
 keywords: [centerline, setting definition, setting plan, setting specification, centerline standard]
-breadcrumb: [Industrial Connected Workforce release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Industrial Connected Workforce release notes, Product release notes]
 ---
 
 # Industrial Centerlines release notes

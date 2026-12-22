@@ -9,6 +9,7 @@ last_updated: "2026-08-05"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring integrations, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configuring connectors
@@ -24,6 +25,8 @@ Discover AI assets running on external platforms and hyperscaler environments to
 ## Available connectors
 
 For the complete list of supported service graph connectors, their prerequisites, and connector-specific configuration fields, see the [Super Intelligence Control Tower- AI Discovery Connectors \[KB2986990\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2986990) article in the Now Support Knowledge Base.
+
+The Veza access intelligence connector enriches AI agents already in your inventory with access risk scores and severity levels. For more information, see [Create an AI connection for Veza access intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-create-ai-connection-veza.md).
 
 ## How connectors discover AI assets
 
@@ -48,10 +51,12 @@ Each connector runs two scheduled jobs:
 Discovery connectors and trace connectors both discover AI assets and feed the same AI asset inventory, but they serve different primary purposes.
 
 -   A discovery connector authenticates directly to the external platform and queries it for AI assets. It's the more direct path for platforms it supports, and it also collects usage volume, such as run counts by agent, date, and session, which appears in the asset's **Value &amp; engagement** tab and in the portfolio-wide value dashboard under Insights.
--   A trace connector observes agent executions at runtime, primarily to generate evaluation and security metrics. Discovering the AI systems behind those executions is a secondary result, useful for catching assets a discovery connector can't reach. See [Discovering AI assets through trace connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/disc-discovering-trace-connectors.md).
+-   A trace connector observes agent executions at runtime, primarily to generate evaluation and security metrics. Discovering the AI systems behind those executions is a secondary result, useful for catching assets a discovery connector can't reach. See [Discovering AI assets through indirect discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/disc-discovering-trace-connectors.md).
 
 -   **[Create an AI connection for discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-create-ai-connection-discovery.md)**  
 Bring AI assets from an external platform into your AI asset inventory by creating an AI connection. Super Intelligence Control Tower authenticates to the platform using your credentials and imports assets on a schedule, so they're governed and monitored alongside AI systems built natively on ServiceNow.
+-   **[Create an AI connection for Veza access intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-create-ai-connection-veza.md)**  
+Connect Super Intelligence Control Tower to Veza using OAuth 2.0 so that agent risk scores and severity levels from Veza access intelligence appear in the agent map. Since Veza is an enrichment connector, it doesn't import new assets.
 
 **Parent Topic:**[Configuring integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-configuring-integrations.md)
 

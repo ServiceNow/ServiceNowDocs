@@ -31,15 +31,15 @@ Role required: Supplier
 
 2.  On the **Exception task** form, you can view the following details.
 
-<table id="choicetable_evl_lvy_zxb"><thead><tr><th align="left" id="d198056e121">
+<table id="choicetable_evl_lvy_zxb"><thead><tr><th align="left" id="d202675e120">
 
 Option
 
-</th><th align="left" id="d198056e124">
+</th><th align="left" id="d202675e123">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d198056e130">
+</th></tr></thead><tbody><tr><td id="d202675e129">
 
 **Number**
 
@@ -47,7 +47,7 @@ Description
 
 An auto-generated number that uniquely identifies the task.
 
-</td></tr><tr><td id="d198056e139">
+</td></tr><tr><td id="d202675e138">
 
 **Due Date**
 
@@ -55,7 +55,7 @@ An auto-generated number that uniquely identifies the task.
 
 The assigned date by which the task must be completed.
 
-</td></tr><tr><td id="d198056e148">
+</td></tr><tr><td id="d202675e147">
 
 **State**
 
@@ -68,7 +68,7 @@ The current state of the task. The states are: -   New
 -   Closed incomplete
 
 
-</td></tr><tr><td id="d198056e174">
+</td></tr><tr><td id="d202675e173">
 
 **Supplier**
 
@@ -76,7 +76,7 @@ The current state of the task. The states are: -   New
 
 Name of the supplier
 
-</td></tr><tr><td id="d198056e184">
+</td></tr><tr><td id="d202675e183">
 
 **Supplier invoice number**
 
@@ -84,7 +84,7 @@ Name of the supplier
 
 The invoice number of the supplier invoice.
 
-</td></tr><tr><td id="d198056e193">
+</td></tr><tr><td id="d202675e192">
 
 **Purchase order**
 
@@ -92,7 +92,7 @@ The invoice number of the supplier invoice.
 
 Purchase order number related to the invoice.
 
-</td></tr><tr><td id="d198056e202">
+</td></tr><tr><td id="d202675e201">
 
 **Amount invoiced \(Transaction currency\)**
 
@@ -100,7 +100,7 @@ Purchase order number related to the invoice.
 
 Charges applied on the invoice.
 
-</td></tr><tr><td id="d198056e211">
+</td></tr><tr><td id="d202675e210">
 
 **Description**
 
@@ -108,7 +108,7 @@ Charges applied on the invoice.
 
 Detailed description about the task.
 
-</td></tr><tr><td id="d198056e220">
+</td></tr><tr><td id="d202675e219">
 
 **Activity**
 
@@ -116,7 +116,7 @@ Detailed description about the task.
 
 Lists the activity postings between Accounts Payable Specialist and supplier.
 
-</td></tr><tr><td id="d198056e229">
+</td></tr><tr><td id="d202675e228">
 
 **Attachments**
 
@@ -127,15 +127,15 @@ Supplier uses attachments in the form of PDF, JPEG, PNG formats.
 </td></tr></tbody>
 </table>3.  On the **Invoice case** task form, you can view the following.
 
-<table id="choicetable_fcx_cxy_zxb"><thead><tr><th align="left" id="d198056e250">
+<table id="choicetable_fcx_cxy_zxb"><thead><tr><th align="left" id="d202675e249">
 
 Option
 
-</th><th align="left" id="d198056e253">
+</th><th align="left" id="d202675e252">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d198056e259">
+</th></tr></thead><tbody><tr><td id="d202675e258">
 
 **Number**
 
@@ -143,7 +143,7 @@ Description
 
 Auto-generated number that uniquely identifies the invoice case.
 
-</td></tr><tr><td id="d198056e268">
+</td></tr><tr><td id="d202675e267">
 
 **Due Date**
 
@@ -151,7 +151,7 @@ Auto-generated number that uniquely identifies the invoice case.
 
 The assigned date by which the task must to be completed.
 
-</td></tr><tr><td id="d198056e277">
+</td></tr><tr><td id="d202675e276">
 
 **State**
 
@@ -164,7 +164,7 @@ The current state of the task. The states are:-   New
 -   Closed incomplete
 
 
-</td></tr><tr><td id="d198056e303">
+</td></tr><tr><td id="d202675e302">
 
 **Supplier invoice number**
 
@@ -172,7 +172,7 @@ The current state of the task. The states are:-   New
 
 The invoice number of the supplier invoice.
 
-</td></tr><tr><td id="d198056e313">
+</td></tr><tr><td id="d202675e312">
 
 **Purchase order**
 
@@ -180,7 +180,7 @@ The invoice number of the supplier invoice.
 
 Purchase order number related to the invoice.
 
-</td></tr><tr><td id="d198056e322">
+</td></tr><tr><td id="d202675e321">
 
 **Parent case**
 
@@ -188,7 +188,7 @@ Purchase order number related to the invoice.
 
 Name of the parent case assigned to.
 
-</td></tr><tr><td id="d198056e331">
+</td></tr><tr><td id="d202675e330">
 
 **Description**
 
@@ -196,7 +196,7 @@ Name of the parent case assigned to.
 
 Detailed description about the task.
 
-</td></tr><tr><td id="d198056e340">
+</td></tr><tr><td id="d202675e339">
 
 **Activity**
 
@@ -204,7 +204,7 @@ Detailed description about the task.
 
 Lists the activity postings between Accounts Payable Specialist and supplier.
 
-</td></tr><tr><td id="d198056e349">
+</td></tr><tr><td id="d202675e348">
 
 **Attachments**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Use, Advanced work assignment for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Accept incoming legal request
@@ -30,15 +32,15 @@ Role required: sn\_lg\_ops.legal\_fulfiller
 
 4.  When a legal request assignment comes through the chat queue, accept or reject the **Accept**.
 
-<table id="choicetable_ytq_1bt_xbc"><thead><tr><th align="left" id="d150057e100">
+<table id="choicetable_ytq_1bt_xbc"><thead><tr><th align="left" id="d156548e104">
 
 Action
 
-</th><th align="left" id="d150057e103">
+</th><th align="left" id="d156548e107">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d150057e109">
+</th></tr></thead><tbody><tr><td id="d156548e113">
 
 **Accept assignment**
 
@@ -46,7 +48,7 @@ Steps
 
 Select **Accept**.**Note:** The legal request will be assigned to you.
 
-</td></tr><tr><td id="d150057e123">
+</td></tr><tr><td id="d156548e127">
 
 **Reject assignment**
 

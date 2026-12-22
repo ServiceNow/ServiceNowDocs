@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/conf
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
+keywords: [Usage Insights pivot table data options, Usage Insights data source, data configuration]
 breadcrumb: [Pivot table visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

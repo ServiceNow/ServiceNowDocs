@@ -8,7 +8,7 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 4
 breadcrumb: [License exclusions, Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -20,7 +20,28 @@ You can keep certain low-value and high-volume user subscriptions from being cha
 
 **Important:** Identifier-based exclusions are specific to individual subscription profile types, whereas User-based exclusions apply across all SaaS integration profiles.
 
+## How exclusion rules affect license calculations
+
+Subscriptions that match an exclusion rule aren't included in your license calculations. The Software Asset Management application calculates licenses from the subscriptions that are pulled for each integration profile. An exclusion rule is applied when those subscriptions are pulled, so a new rule doesn't change your license calculations until the next pull and reconciliation.
+
+To see the effect of an exclusion rule on your licensing costs, complete these steps:
+
+1.  Create the user-based or identifier-based exclusion rule.
+2.  Pull the subscriptions for the integration profile that the rule applies to.
+3.  Run the **SAM - Software License Reconciliation** scheduled job.
+
+The pull and reconciliation jobs run on their schedules. To see the results sooner, run them on demand. The name of the job that pulls subscriptions varies by integration, so run the job for your integration.
+
 **Parent Topic:**[License exclusions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/software-asset-management-license-exclusions.md)
+
+**Related topics**  
+
+
+[Integrate with SaaS applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/saas-license-management/create-integration-profile.md)
+
+[Integrate with SSO providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/saas-license-management/saas-sso-integration.md)
+
+[Software reconciliation for compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/c_SAMReconciliation.md)
 
 ## Define identifier-based exclusions for SaaS and SSO applications
 
@@ -65,7 +86,7 @@ Subscription identifiers help you track your software subscriptions and understa
 
 ### Result
 
-The identifier-based exclusion rule is created for the subscription identifier. The specified subscription identifier remains excluded when the scheduled job is executed for license calculations.
+The identifier-based exclusion rule is created for the subscription identifier. To apply the rule to your license calculations, pull the subscriptions for the integration profile, and then run the **SAM - Software License Reconciliation** scheduled job. For more information, see [Subscription exclusions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/subscription-exclusions.md).
 
 ## Define user-based exclusions for SaaS and SSO applications
 
@@ -142,5 +163,5 @@ The option when the exclusion rule is active.
 
 ### Result
 
-The user-based exclusion rule is created for the subscription identifier. The specified subscription identifier remains excluded when the scheduled job is executed for license calculations.
+The user-based exclusion rule is created for the user. To apply the rule to your license calculations, pull the subscriptions for the integration profile, and then run the **SAM - Software License Reconciliation** scheduled job. For more information, see [Subscription exclusions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/subscription-exclusions.md).
 

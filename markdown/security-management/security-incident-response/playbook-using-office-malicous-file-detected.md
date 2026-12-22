@@ -63,5 +63,5 @@ Role required:
 **Related topics**  
 
 
-[Set up the Office Malicous File Detected playbook]()
+[Set up the Office Malicious File Detected playbook]()
 

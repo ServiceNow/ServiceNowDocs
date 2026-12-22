@@ -26,8 +26,6 @@ To configure fulfillment steps while creating a catalog item, associate it with 
 
 Fulfillment process can contain multiple steps. These steps can run sequentially or can be grouped to run in parallel.
 
-The following video demonstrates how business owners can define the fulfillment process of catalog items using service fulfillment steps.
-
 \[Omitted video\] Description: Demonstrates how business owners can define the fulfillment process of catalog items using service fulfillment steps.
 
 ## Procedure

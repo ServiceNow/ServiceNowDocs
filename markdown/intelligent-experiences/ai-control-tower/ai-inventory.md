@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI asset inventory

@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Zurich to Australia
+title: Upgrade from Zurich
 description: To help you upgrade from Zurich to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/australia-zurich-combined-release-notes.html
@@ -7,10 +7,10 @@ release: australia
 topic_type: reference
 last_updated: "2020-06-26"
 reading_time_minutes: 8
-breadcrumb: [Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Zurich to Australia
+# Upgrade from Zurich
 
 To help you upgrade from Zurich to Australia, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -180,11 +180,11 @@ AI Agent Studio
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -241,14 +241,6 @@ API
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -345,6 +337,14 @@ Build Agent
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-buildagent-release-notes.html)
+
+</td></tr><tr><td>
+
+Build Agent and Autonomous Engineer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-buildagentandautonomousengineer-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -596,6 +596,14 @@ Contract Management Pro for Legal Service Delivery
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -617,14 +625,6 @@ Core Business Suite
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-corebusinesssuite-release-notes.html)
-
-</td></tr><tr><td>
-
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-cpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -748,6 +748,14 @@ Data Separation
 
 </td></tr><tr><td>
 
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-decisiontables-release-notes.html)
+
+</td></tr><tr><td>
+
 Developer Sandboxes
 
 </td><td>
@@ -777,6 +785,14 @@ Digital Portfolio Management \(DPM\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-digitalportfoliomanagementdpm-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -865,6 +881,14 @@ Employee Slate
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-employeeslate-release-notes.html)
+
+</td></tr><tr><td>
+
+Employee Slate for ITSM
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-employeeslateforitsm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1164,6 +1188,22 @@ Incident Management
 
 </td></tr><tr><td>
 
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-industrialcenterlines-release-notes.html)
+
+</td></tr><tr><td>
+
 Industrial Connected Workforce Core
 
 </td><td>
@@ -1265,14 +1305,6 @@ ITOM Visibility
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-itomvisibility-release-notes.html)
-
-</td></tr><tr><td>
-
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-itsmemployeeslateformoveworks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1404,6 +1436,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Lifecycle Events
 
 </td><td>
@@ -1433,6 +1473,22 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1588,6 +1644,14 @@ Now Assist in Virtual Agent
 
 </td></tr><tr><td>
 
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-oncallonboarding-release-notes.html)
+
+</td></tr><tr><td>
+
 On-Call Scheduling
 
 </td><td>
@@ -1684,6 +1748,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -1769,6 +1841,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2084,11 +2164,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2129,6 +2225,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2556,6 +2660,14 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
@@ -2569,6 +2681,14 @@ Synthetic monitoring
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-syntheticmonitoring-release-notes.html)
+
+</td></tr><tr><td>
+
+System Localization
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-systemlocalization-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2763,4 +2883,5 @@ Zero Copy Connectors
 [Link](https://www.servicenow.com/docs/r/australia/delta-zurich-australia/australia-zurich-zerocopyconnectors-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/combined-rn-landing-page.md)
+

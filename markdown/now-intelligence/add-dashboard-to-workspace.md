@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [dashboard page template, dashboard component, Dashboards page]
 breadcrumb: [Creating Platform Analytics pages, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -34,7 +35,7 @@ To add a dashboard to a page in UI Builder, create the page from the Dashboards 
 
 3.  Create a page in the workspace using the Dashboards page template, or open an existing page created from the template.
 
-    For more information, see [Create a page from a template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/reuse-page-definitions.md) and [Create Platform Analytics pages in UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/add-analytics-center-to-experience.md).
+    For more information, see  and [Create Platform Analytics pages in UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/add-analytics-center-to-experience.md).
 
     **Note:** You cannot add a Dashboard component to a page. You can only create a page from the Dashboards template. This page will include a Dashboard component.
 

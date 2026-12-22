@@ -20,6 +20,8 @@ Override the default capacity assignment rules to accommodate changes in the pla
 
 Role required: sn\_fsm\_tp.fsm\_territory\_manager, wm\_manager, sn\_fsm\_capacity\_mg.wm\_capacity\_write, sn\_fsm\_tp.fsm\_territory\_planner, wm\_admin, wm\_contractor\_manager\_int
 
+Ensure you have created a reservation rule. For more information, see [Capacity reservation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md).
+
 ## About this task
 
 Consider the following points:
@@ -36,7 +38,7 @@ Consider the following points:
 
 3.  Open the capacity assignment.
 
-4.  In the Capacity Assignment Overrides related list, click **New**.
+4.  In the Capacity Assignment Overrides related list, select **New**.
 
 5.  On the form, fill the fields.
 
@@ -97,7 +99,7 @@ Capacity Reservation
 
 </td><td>
 
-Name of the capacity reservation to be overridden.
+Name of the capacity reservation to be overridden. For more information, see [Capacity reservation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md).
 
 </td></tr><tr><td>
 
@@ -132,10 +134,19 @@ Rank
 Determines the sequence to pick. The highest ranked override record of the given day is preferred.
 
 </td></tr></tbody>
-</table>6.  Click **Submit**.
+</table>6.  Select **Submit**.
 
 
 ## Result
 
 The capacity assignment override record is created and applied to the selected capacity definition or buckets of selected capacity definition.
+
+**Related topics**  
+
+
+[Create a capacity assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/assign-work-based-on-the-defined-capacity-.md)
+
+[Create a capacity definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/create-capacity-definitions.md)
+
+[Create capacity buckets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/create-capacity-buckets.md)
 

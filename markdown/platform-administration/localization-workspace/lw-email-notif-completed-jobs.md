@@ -1,6 +1,6 @@
 ---
 title: Create email notifications for completed translation jobs
-description: Configure email notifications so you can be informed when Localization Workspace translation jobs are completed.
+description: Configure email notifications so you can be informed when Language Governance Center translation jobs are completed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/localization-workspace/lw-email-notif-completed-jobs.html
 release: australia
@@ -9,24 +9,24 @@ classification: localization-workspace
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Creating email notifications for Localization Workspace, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
+breadcrumb: [Creating email notifications for Language Governance Center, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
 # Create email notifications for completed translation jobs
 
-Configure email notifications so you can be informed when Localization Workspace translation jobs are completed.
+Configure email notifications so you can be informed when Language Governance Center translation jobs are completed.
 
 ## Before you begin
 
-Create your own notification category to identify and group your notifications related to Localization Workspace translation projects. For instructions see [Create notification categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/create-notification-categories.md).
+Create your own notification category to identify and group your notifications related to Language Governance Center translation projects. For instructions see [Create notification categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/create-notification-categories.md).
 
 Role required: admin.
 
 ## About this task
 
-From Zurich Patch 1, along with tracking the progress of translation jobs in Localization Workspace, you can set up email notifications to be alerted upon completion of translation jobs.
+From Zurich Patch 1, along with tracking the progress of translation jobs in Language Governance Center, you can set up email notifications to be alerted upon completion of translation jobs.
 
-For detailed information about configuring email notifications, see [Create an email notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/t_CreateANotification.md). The following procedure is specific to notifications for Localization Workspace jobs.
+For detailed information about configuring email notifications, see [Create an email notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/t_CreateANotification.md). The following procedure is specific to notifications for Language Governance Center jobs.
 
 ## Procedure
 
@@ -55,15 +55,15 @@ For detailed information about configuring email notifications, see [Create an e
 
 5.  On the **Who will receive** tab, fill in the fields according to your organizational requirements.
 
-<table id="choicetable_xvd_hzb_lgc"><thead><tr><th align="left" id="d64085e255">
+<table id="choicetable_xvd_hzb_lgc"><thead><tr><th align="left" id="d66512e255">
 
 Field
 
-</th><th align="left" id="d64085e258">
+</th><th align="left" id="d66512e258">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d64085e264">
+</th></tr></thead><tbody><tr><td id="d66512e264">
 
 **Users**
 
@@ -71,7 +71,7 @@ Description
 
 Select the lock icon \[Omitted image "LockIconNE.png"\] to add an individual user from the User \[sys\_user\] table.
 
-</td></tr><tr><td id="d64085e275">
+</td></tr><tr><td id="d66512e275">
 
 **Users/Groups in Fields**
 
@@ -79,7 +79,7 @@ Select the lock icon \[Omitted image "LockIconNE.png"\] to add an individual use
 
 Select the lock icon to add recipients from fields in the Translation Request \[sn\_lw\_trans\_request\] table.
 
-</td></tr><tr><td id="d64085e284">
+</td></tr><tr><td id="d66512e284">
 
 **Groups**
 
@@ -87,7 +87,7 @@ Select the lock icon to add recipients from fields in the Translation Request \[
 
 Select the lock icon to add a group of users, such as Localization Requestor, from the Group \[sys\_user\_group\] table.
 
-</td></tr><tr><td id="d64085e293">
+</td></tr><tr><td id="d66512e293">
 
 **Subscribable**
 
@@ -100,15 +100,15 @@ Option to enable all users to subscribe to the notification.**Note:** Recipients
 
 6.  On the **What it will contain** tab, fill in the fields according to your organizational requirements.
 
-<table id="choicetable_l2h_f1c_lgc"><thead><tr><th align="left" id="d64085e327">
+<table id="choicetable_l2h_f1c_lgc"><thead><tr><th align="left" id="d66512e327">
 
 Field
 
-</th><th align="left" id="d64085e330">
+</th><th align="left" id="d66512e330">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d64085e336">
+</th></tr></thead><tbody><tr><td id="d66512e336">
 
 **Email template**
 
@@ -116,7 +116,7 @@ Description
 
 You can search for an existing template.
 
-</td></tr><tr><td id="d64085e345">
+</td></tr><tr><td id="d66512e345">
 
 **Subject**
 
@@ -124,7 +124,7 @@ You can search for an existing template.
 
 You can use variables from the Translation Request \[sn\_lw\_trans\_request\] table, available under **Select variables**.
 
-</td></tr><tr><td id="d64085e357">
+</td></tr><tr><td id="d66512e357">
 
 **Message HTML**
 
@@ -146,5 +146,5 @@ After creating a new notification, you can review its record in the Notification
 
 For more information, see [Preview email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/t_PreviewingNotifications.md).
 
-**Parent Topic:**[Creating email notifications for Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-email-notifications.md)
+**Parent Topic:**[Creating email notifications for Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-email-notifications.md)
 

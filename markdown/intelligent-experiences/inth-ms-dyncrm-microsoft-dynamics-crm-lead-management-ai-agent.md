@@ -114,7 +114,5 @@ Not applicable.
 **Related topics**  
 
 
-[Microsoft Dynamics CRM Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/microsoft-dynamics-crm-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.microsoft-dynamics-crm-spoke]
 

@@ -19,7 +19,7 @@ Choose the products that you want your ServiceNow product documentation external
 
 ## Before you begin
 
-A connector administrator must have already created the ServiceNow® product documentation external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow product documentation external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/create-ext-cont-connector-snowdoc.md).
+A connector administrator must have already created the ServiceNow product documentation external content connector that you want to configure crawl settings for. To learn about this procedure, see [Create a ServiceNow product documentation external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/create-ext-cont-connector-snowdoc.md).
 
 Role required: sn\_ext\_conn.xcc\_admin
 

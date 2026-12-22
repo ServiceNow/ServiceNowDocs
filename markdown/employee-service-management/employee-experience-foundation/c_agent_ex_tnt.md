@@ -16,7 +16,7 @@ breadcrumb: [Setup for integrating pre-published apps, Setup the Servicenow inst
 
 Allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Microsoft Teams pre-published app environment.
 
--   **[Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)**  
+-   **[Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)**  
 Set up Notify connector for Microsoft Teams using the pre-published app, so you don't need to create a separate Microsoft Azure app.
 -   **[Integrate Meeting Extensions pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-multi-tenant.md)**  
 Configure the Meeting Extensions for Microsoft Teams using the pre-published app.

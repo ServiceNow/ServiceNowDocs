@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [SAP publisher pack, Software Asset Management Professional for SAP, SAP tables, SAP license metric, SAP engine usage, SAP named user type, SAP system user, SAP user activity, SAP USMM rules, SAP Digital Access, SAP ABAP program, SAP staging tables]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -199,7 +200,7 @@ SAP Digital Access\[samp\_sap\_digital\_access\]
 **Related topics**  
 
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -224,8 +225,6 @@ SAP Digital Access\[samp\_sap\_digital\_access\]
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

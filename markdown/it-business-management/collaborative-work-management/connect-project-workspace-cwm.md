@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-07-23"
 reading_time_minutes: 7
 keywords: [Project Workspace, project task, connected work, PWS integration]
-breadcrumb: [Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # CWM integration with Project Workspace

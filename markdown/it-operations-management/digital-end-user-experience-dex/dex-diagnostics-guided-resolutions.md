@@ -22,7 +22,7 @@ Incident investigation with DEX provides a comprehensive view of device and appl
 
 ## Accessing DEX incident diagnostics and suggested resolutions
 
-You can access incident diagnostics and suggested resolutions for DEX monitored devices from the **Investigation** tab of an incident record page. Navigate to the Service Operations Workspace and open the incident record from the Incidents list. For more information, see [Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/incident-sow.md) and .
+You can access incident diagnostics and suggested resolutions for DEX monitored devices from the **Investigation** tab of an incident record page. Navigate to the Service Operations Workspace and open the incident record from the Incidents list. For more information, see [Incident Management in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/incident-sow.md) and [Features of the Investigation tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/features-of-investigation-tab.md).
 
 **Important:** The configuration item \(CI\) associated with the incident record must be a DEX monitored device.
 
@@ -30,13 +30,13 @@ You can access incident diagnostics and suggested resolutions for DEX monitored 
 
 ## Device health and metric checklist
 
-Review the overall health and performance of the device associated with the incident record in the Device health section. The Device health checklist shows details of device and application metrics for a specified duration. For more information, see [Review device health metrics during incident investigation with DEX](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/device-health-metrics.md).
+Review the overall health and performance of the device associated with the incident record in the Device health section. The Device health checklist shows details of device and application metrics for a specified duration. For more information, see [Device health metrics for incident investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/device-health-metrics.md).
 
 Selecting the Refresh icon \[Omitted image "icon-dex-refresh.png"\] Alt text: displays the latest available data for device and application metrics.
 
 ## Top processes by CPU and memory usage
 
-Monitor the top processes by CPU and memory usage on DEX monitored devices. Automated snapshots capture data across different time range options and display the top processes by CPU and memory usage on a device, including the combined average usage percentages. For more information about viewing and interpreting snapshot data, see [Reviewing top processes by resource usage for DEX incident investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/process-snapshot.md).
+Monitor the top processes by CPU and memory usage on DEX monitored devices. Automated snapshots capture data across different time range options and display the top processes by CPU and memory usage on a device, including the combined average usage percentages. For more information about viewing and interpreting snapshot data, see [Top processes by resource usage in DEX incident investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/process-snapshot.md).
 
 ## Work notes for configuration item updates
 

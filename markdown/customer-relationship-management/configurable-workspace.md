@@ -9,6 +9,7 @@ last_updated: "2026-07-07"
 reading_time_minutes: 2
 keywords: [Playbooks on Configurable Workspace]
 breadcrumb: [Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Playbooks on Configurable Workspace

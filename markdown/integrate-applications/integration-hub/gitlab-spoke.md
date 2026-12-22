@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-GitLab spoke v2.5.3 is the latest version. For version history of the spoke, see [GitLab spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-gitlab.html).
+GitLab spoke v2.5.4 is the latest version. For version history of the spoke, see [GitLab spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-gitlab.html).
 
 ## Compatible versions
 

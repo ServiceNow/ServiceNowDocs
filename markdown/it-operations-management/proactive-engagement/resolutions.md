@@ -21,7 +21,7 @@ The resolution information is provided to the end user through the following met
 |Resolution Type|Description|
 |---------------|-----------|
 |Remedial Action|[Remedial action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/proactive-engagement/remedial-action.md) triggers an action on the end user device.|
-|Create Incident|Create incident to resolve the issue where ServiceNow Digital End-User Experience will detect the issue based on the metric rule and create an incident with details so the agent can resolve the issue.|
+|Create Incident|Incident that Digital End-User Experience creates with issue details when it detects the issue based on the metric rule, so that an agent can resolve the issue.|
 |Self-help instructions|Set of instructions for the user to follow and resolve the issue.|
 |URL|Link to any page \(including KB articles\) with details on how to resolve the issue.|
 

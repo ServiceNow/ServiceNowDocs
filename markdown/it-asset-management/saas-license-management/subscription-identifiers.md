@@ -27,8 +27,6 @@ Subscription identifiers uniquely identify your SaaS and SSO applications. Each 
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

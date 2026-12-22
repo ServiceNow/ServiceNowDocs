@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/amazon-redshift-zcc.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
@@ -37,25 +37,23 @@ The connector has been enhanced to improve the performance of the following Glid
 
 The following table lists supported Amazon Redshift data types and the default matching data types in a data fabric table.
 
-**Important:** Amazon Redshift data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
+**Note:** Amazon Redshift data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Amazon Redshift|Data fabric table|
-|---------------|-----------------|
-|smallint|Integer|
-|integer|Integer|
-|bigint|Long Integer String|
-|decimal|Decimal|
-|numeric|Decimal|
-|double|Floating Point Number|
-|float4|Floating Point Number|
-|float8|Floating Point Number|
-|char|String|
-|varchar|String|
-|text|String|
-|date|Date|
-|timestamp|Basic Date/Time|
-|timestamptz|Date/Time|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
 |boolean|True/False|
+|date|Date|
+|decimal|Decimal|
+|double|Floating Point Number|
+|integer|Integer|
+|real|Floating Point Number|
+|smallint|Integer|
+|time|Basic Time|
+|timestamp|Basic Date/Time|
+|timestamp with time zone|Date/Time|
+|varbinary|String|
+|varchar|String|
 
 **Related topics**  
 

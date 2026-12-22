@@ -25,28 +25,28 @@ Role required:
 
 Detection rule mapping enables your organization to see which detection rules are available to identify specific techniques.
 
-The primary purpose of the mapping is to provide visibility if your organization has the necessary detection rules to identify when an alert or event is triggered as a result of an attack by an adversary using a specific technique.
+The primary purpose of the mapping is to provide visibility. If your organization has the necessary detection rules to identify when an alert or event is triggered as a result of an attack by an adversary using a specific technique.
 
-If you do not intend to use the base system SIEM auto-extraction rules, then enable the automatic rollup of MITRE-ATT&amp;CK TTPs based on the detection rule mapping. You can populate the alert or event rule that triggers the security incident in the Alert Rule name field. You can also populate the Alert Rule name field by using SIEM integration, email parsing, manual creation, etc. For more information, see [Rollup MITRE-ATT&amp;CK information from detection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/rollup-mitre-attack-information-detection-rules.md).
+If you don't intend to use the base system SIEM auto-extraction rules, then enable the automatic rollup of MITRE-ATT&amp;CK TTPs based on the detection rule mapping. You can populate the alert or event rule that triggers the security incident in the Alert Rule name field. You can also populate the Alert Rule name field by using SIEM integration, email parsing, manual creation, etc. For more information, see [Rollup MITRE-ATT&amp;CK information from detection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/rollup-mitre-attack-information-detection-rules.md).
 
 **Note:**
 
-The detection rules feature has been updated to include mapping a single tactic to multiple techniques. Previously, you could map a single tactic with a single technique. If you are upgrading the Threat Intelligence plugin from version 12.0.4 to a higher version, then review the following points before using the detection rules in MITRE-ATT&amp;CK module.
+The detection rules feature has been updated to include mapping a single tactic to multiple techniques. Previously, you could map a single tactic with a single technique. If you're upgrading the Threat Intelligence plugin from version 12.0.4 to a higher version, then review the following points before using the detection rules in MITRE-ATT&amp;CK module.
 
 -   You find multiple records merged into a single record if the fields - rule name, alert sensor, source, category, subcategory, and MITRE-ATT&amp;CK tactic are common.
 -   The old records are marked as true in the deprecated column and false in the active column.
 -   The new merged records are available for use and are marked as false in the deprecated column and true in the active column.
--   After you verify the upgrade, and view that all your detection rules are successfully migrated, you can delete the old records that are marked as true in the deprecated column.
+-   After you verify the upgrade, and all your detection rules are successfully migrated, you can delete the old records that are marked as true in the deprecated column.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Detection Rules - MITRE ATT&amp;CK Mappings**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Alert Rules - MITRE ATT&amp;CK mapping**.
 
 2.  Use one of the following methods to create your detection rule:
 
     Method 1: Manually create detection rules.
 
-    1.  Click **New** and on the form, fill in the fields.
+    1.  Select **New** and on the form, fill in the fields.
 
         |Field|Description|
         |-----|-----------|
@@ -65,7 +65,7 @@ The detection rules feature has been updated to include mapping a single tactic 
     2.  Select **Submit**.
     Method 2: Import and create detection rules.
 
-    1.  Right-click the Rule Name column header.
+    1.  Select and hold \(or Right-click\) the Rule Name column header.
     2.  From the list, select **Import**.
     3.  Select **Create Excel template**.
     4.  Select **Download** after the export completes. An excel template with the filename sn\_ti\_alert\_rules\_mitre\_attack\_technique\_mapping is downloaded to your computer.

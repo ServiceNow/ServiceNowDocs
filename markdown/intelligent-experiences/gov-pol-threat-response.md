@@ -5,10 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/gov-pol-threat-response.html
 release: australia
 topic_type: concept
-last_updated: "2026-08-27"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, Policies, Threat Response, containment]
 breadcrumb: [Explore, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Threat Response policies
@@ -34,11 +35,10 @@ The following connectors are supported:
 -   Gemini Enterprise Agent Platform \(agents with unique identities only\)
 -   Azure AI Foundry
 -   ServiceNow Agents
--   Agent Client Collector \(ACC\)
 
 A connection between Control Tower and an identity provider is optional. Okta is supported.
 
-A policy can also be changed without leaving stale enforcement behind: editing one reverses what it previously enforced and reapplies enforcement for the updated conditions, so a refined rule doesn't leave an old block sitting in place alongside a new one.
+Editing a Threat Response policy doesn't undo anything that the earlier version already did. An agent that was already contained stays offline, and the edited conditions apply from the next detection.
 
 ## Use cases
 

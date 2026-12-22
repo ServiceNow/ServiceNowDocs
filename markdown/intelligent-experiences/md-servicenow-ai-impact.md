@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-08-04"
 reading_time_minutes: 2
 breadcrumb: [Evaluation dashboard, ServiceNow AI dashboard, Dashboards, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # ServiceNow AI Impact

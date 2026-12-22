@@ -30,8 +30,6 @@ The offline mode setup options walk you through the key decisions involved in pl
 
 Offline mode works by creating a cache of records on your mobile device that your users can view and update while offline. This cache is a limited set of data based on the applications your users can access. By default, this cache expires 48 hours after it is downloaded to a mobile device. Any changes your users make to the cache that aren't synchronized within 48 hours are moved to the outbox, where they can be synced to your instance at the user’s next log out.
 
-**Note:** There is a difference in how operating systems display cache expiry time. iOS displays cache expiry time via the **Expires** field. Android displays the cache size and last cached time with no expiry indication.
-
 </td><td>
 
 \[Omitted image "enable-offline.png"\] Alt text: Example screens of downloading data in Offline mode and the Download Complete success message.

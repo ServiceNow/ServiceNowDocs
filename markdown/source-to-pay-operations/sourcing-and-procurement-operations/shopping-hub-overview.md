@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-04-23"
+last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Shopping Hub
@@ -77,7 +78,7 @@ Shoppers can purchase Level 1 \(L1\) and Level 2 \(L2\) punchout items on behalf
 -   **[Decimal quantity support for service-based purchases in Shopping Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/decimal-support-services.md)**  
 As a shopper, you can now specify decimal quantity values for service-based products when you create or edit a purchase requisition \(PR\) or purchase order \(PO\) in Shopping Hub.
 -   **[Managing saved delivery addresses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/address-deletion-overview.md)**  
-Shopping Hub enables end users to save multiple delivery addresses for convenient checkout and purchasing workflows. Over time, users may need to remove addresses they no longer use, such as former work locations, temporary addresses, or duplicate entries.
+You can save multiple delivery addresses in Shopping Hub for convenient checkout and purchasing workflows. Over time, you may need to remove addresses you no longer use, such as former work locations, temporary addresses, or duplicate entries.
 
 **Parent Topic:**[Exploring Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/exploring-spo.md)
 

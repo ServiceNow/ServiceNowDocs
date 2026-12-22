@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Sensitive Data Handler, Agent Chat, Virtual Agent]
 breadcrumb: [Explore, Agent Chat, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Sensitive Data Handler

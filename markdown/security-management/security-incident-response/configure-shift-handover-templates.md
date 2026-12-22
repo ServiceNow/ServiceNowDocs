@@ -25,7 +25,7 @@ Role required:
 
 ## About this task
 
-To configure a Shift Handover template, the Admin either creates a new Shift Handover template or opens an existing template in the base system with the name **Sample Shift Template** and modifies the details and sections according to your requirements.
+To configure a Shift Handover template, the admin either creates a new Shift Handover template. Else, opens an existing template in the base system with the name **Sample Shift Template** and modifies the details and sections according to its requirements.
 
 The Shift Owner can use the configured template to create Shift Handover log records, and then the Shift Handover report is shared with the next active Shift Owner and team.
 
@@ -39,7 +39,7 @@ The Shift Owner can use the configured template to create Shift Handover log rec
 
     The Template Configurations page is displayed.
 
-    **Note:** As a part of the base system, you’re provided with one predefined Shift Handover template configuration to view, edit, or modify the shift handover template. However, you can’t create or delete the predefined Shift Handover template configuration.
+    **Note:** As a part of the base system, you’re provided with one predefined Shift Handover template configuration to view, edit, modify or delete the shift handover template.
 
     \[Omitted image "shift-handover-landing.png"\] Alt text: Shift Handover Template Configurations
 
@@ -97,7 +97,7 @@ Use this field to configure the Rich Text Editor's \(RTE\) record mention detail
 -   `label`: Name of the label to be displayed.
 -   `filterCondition`: Encoded query for filtering.
 
-You can add multiple queries for the same table to retrieve the values dynamically. These value are updated when the shift handover record is published or based on the shift's start date or/and end date. For example, count of security incident records by priority, count of security incident records by state.
+You can add multiple queries for the same table to retrieve the values dynamically. These values are updated when the shift handover record is published or based on the shift's start date or/and end date. For example, count of security incident records by priority, count of security incident records by state.
 
 You can use the \{start\_date\} and \{end\_date\} arguments in the query for specifying a date range. For example, `"filterCondition": "active=true^sys_created_on>=${start_date}^sys_created_on<=${end_date}"`
 
@@ -113,8 +113,8 @@ Sample configuration that you can copy and paste in the Record mention configura
         "fields": [
             "number"
         ]
-    }
-{
+    },
+    {
         "sourceTable": "incident",
         "label": "Active incidents created after selected date",
         "filterCondition": "active=true^sys_created_on>=${start_date}",
@@ -154,7 +154,7 @@ ${section:References}
 </td></tr></tbody>
 </table>5.  To use and modify an existing Shift Handover template, select **Sample Shift Template**.
 
-    \[Omitted image "shift-handover-template.png"\] Alt text: Create a new Shift Handover template
+    \[Omitted image "shift-handover-template.png"\] Alt text: create a Shift Handover template
 
 6.  Update the Shift Handover template according to your requirements.
 

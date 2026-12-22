@@ -8,7 +8,7 @@ product: Security Incident Response
 classification: security-incident-response
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -51,6 +51,14 @@ Verify that you have required access to install Microsoft SharePoint Spoke and M
 Before you install Microsoft SharePoint Spoke and Microsoft Teams Graph Spoke, make sure you have required access to the ServiceNow Integration Hub applications.**Note:** Microsoft SharePoint Spoke and Microsoft Teams Graph spoke are dependent applications to ServiceNow® Integration Hub applications.
 
 Microsoft SharePoint Spoke version 1.1.2 is required for Graph and REST connections.
+
+</td></tr><tr><td>
+
+Activate the WebKit HTML to PDF plugin for PDF status report generation.
+
+</td><td>
+
+To generate and export status reports in PDF format from the Major Security Incident Management workspace, activate the WebKit HTML to PDF plugin \(com.snc.whtp\). Navigate to **System Definition** &gt; **Plugins** and activate **WebKit HTML to PDF**.**Note:** This plugin is also automatically installed as a dependency of Security Incident Response \(com.snc.si\_dep\).
 
 </td></tr></tbody>
 </table>**Important:** After you install the Major Security Incident Management application, import the update set to integrate Microsoft SharePoint and Microsoft Teams with ServiceNow using certificate credentials. For more information, see [KB1289784](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1289784).

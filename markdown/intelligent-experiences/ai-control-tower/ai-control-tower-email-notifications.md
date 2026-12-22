@@ -1,6 +1,6 @@
 ---
-title: Control Tower email notifications
-description: Email notifications are sent automatically when specific events occur across Control Tower workflows.
+title: Email notifications
+description: Email notifications are sent automatically when specific events occur across Super Intelligence Control Tower workflows.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/ai-control-tower-email-notifications.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-04-28"
 reading_time_minutes: 1
-breadcrumb: [Reference \(legacy\), Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Control Tower email notifications
+# Email notifications
 
-Email notifications are sent automatically when specific events occur across Control Tower workflows.
+Email notifications are sent automatically when specific events occur across Super Intelligence Control Tower workflows.
 
 Email notifications are sent automatically when specific events occur across Control Tower workflows. These notifications help ensure timely awareness, review, and action activities in Control Tower.
 
@@ -43,5 +43,5 @@ The following notification is sent when an AI asset is retired or cancelled.
 
 ## Related information
 
-See [Email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/airc_email_notifications.md) for email notifications for AI governance workflows, including AI Risk and Compliance, and inherited Risk Management processes.
+See  for email notifications for AI governance workflows, including AI Risk and Compliance, and inherited Risk Management processes.
 

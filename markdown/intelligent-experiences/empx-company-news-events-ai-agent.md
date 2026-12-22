@@ -113,7 +113,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>Learn more about Employee Experience at [EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/ec-and-ecpro-landing-page.md).
+</table>Learn more about Employee Experience at .
 
 **Parent Topic:**[Employee Experience AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/employee-experience-ai-agents-overview.md)
 

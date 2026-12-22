@@ -224,10 +224,12 @@ Captures the following VLAN information associated with the OT device.-   VLAN I
 </td></tr></tbody>
 </table>-   **[Operational Technology device form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/ot-assets-form.md)**  
 Use the Operational Technology \(OT\) device form to edit the detailed information for the OT devices in your enterprise.
+-   **[Create an Operational Technology device in the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/create-ot-ci-industrial-workspace.md)**  
+Create an Operational Technology \(OT\) device in the Industrial Workspace.
 -   **[Convert an IT hardware device to an OT device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/convert-it-asset-into-ot-asset.md)**  
 If you've identified IT hardware devices that belong to the OT network, you can convert these IT Configuration Items \(CI\) into OT devices.
--   **[Convert IT hardware to OT devices in a bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/bulk-edit-to-convert-it-records-into-ot-records.md)**  
-Choose multiple IT hardware devices and convert them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
+-   **[Contextualize IT hardware to OT devices in a bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/bulk-edit-to-convert-it-records-into-ot-records.md)**  
+Choose multiple IT hardware devices and contextualize them to OT devices in a bulk edit so that you can edit your records more quickly and efficiently.
 -   **[Convert your OT devices to IT hardware devices in a bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/bulk-edit-ot-records.md)**  
 Bulk edit your Operational Technology \(OT\) devices to remove the OT device details. Then convert your OT devices to IT hardware devices.
 -   **[Map IP addresses to OT devices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/map-ip-addresses-to-ot-devices.md)**  

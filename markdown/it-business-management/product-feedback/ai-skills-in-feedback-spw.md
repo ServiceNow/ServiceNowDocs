@@ -18,7 +18,7 @@ Use AI skills and agents to transform Strategic Portfolio Management into a cont
 
 Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
 
-Admin users can modify the skill configuration, turn it off, or reactivate it from **AI Admin Hub**. For more information, see [Configure the feedback AI skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/product-feedback/configure-feedback-summarization-skill.md).
+Admin users can activate the skill, modify its configuration, turn it off, or reactivate it from **AI Admin Hub**. For more information, see [Configure the feedback AI skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/product-feedback/configure-feedback-summarization-skill.md).
 
 ## Multi feedback or Feedback summarization
 

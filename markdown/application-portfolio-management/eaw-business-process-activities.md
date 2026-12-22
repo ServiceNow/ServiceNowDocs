@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-08-03"
 reading_time_minutes: 1
 keywords: [business process activity, business process, business actor]
-breadcrumb: [Exploring the business architecture, Exploring Portfolio list view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring the business architecture, Exploring Portfolio list view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring business process activities

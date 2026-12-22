@@ -30,14 +30,6 @@ This AI agent ranks AI insight outcomes by relevance to each user persona based 
 This AI agent handles all queries related to approval records for the current user.
 -   **[Decomposition AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-decomposition-agent-ai-agent.md)**  
 This AI agent takes resolution steps as input, and then analyzes and breaks down each resolution step into a clear, structured set of smaller, actionable substeps. It then creates records based on user preference. This enables precise execution, improves task clarity, and supports automation and auditability of resolution workflows.
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-edit-model-provider-agent-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-edit-model-provider-agent-ai-agent.md)**  
-
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-action-and-information-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-action-and-information-ai-agent.md)**  
-
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-on-existing-parent-lead-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-on-existing-parent-lead-ai-agent.md)**  
-
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-to-new-task-creation-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-email-to-new-task-creation-ai-agent.md)**  
-
 -   **[Error analysis and remediation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-err-error-analysis-and-remediation-agent-ai-agent.md)**  
 This AI agent is helps admins and operators investigate Error Framework error codes, analyze root causes, and execute preconfigured remediation actions.
 -   **[Explain SLA AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-explain-sla-ai-agent.md)**  
@@ -62,8 +54,6 @@ This AI agent can predict fields for an incoming record.
 This AI agent can fetch, update, create a record, link a knowledge base \(KB\) article, and copy an attachment to a record with details provided by the user.
 -   **[Request status AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-request-status-agent-ai-agent.md)**  
 This AI agent answers inquiries about existing tickets that were created by or are currently opened by the logged-in user. It should be triggered only when the user explicitly references an existing ticket \(for example, by asking for ticket status, updates, comments, or history\).
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-va-search-qa-agent-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-va-search-qa-agent-ai-agent.md)**  
-
 -   **[ServiceNow record navigator AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-ai-servicenow-record-navigator-ai-agent.md)**  
 This AI agent surfaces ServiceNow records as clickable navigation views. It handles retrieval-style queries \("show me open P1 incidents"\) and navigation-style commands \("take me to changes assigned to David"\).
 -   **[Smart documents AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/plat-docmgmt-smart-documents-agent-ai-agent.md)**  

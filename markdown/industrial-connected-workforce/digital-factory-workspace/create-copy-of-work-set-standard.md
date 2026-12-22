@@ -11,6 +11,7 @@ last_updated: "2026-09-03"
 reading_time_minutes: 1
 keywords: [copy work set standard]
 breadcrumb: [Create a work set standard, Standard and task life cycles, Industrial Standards, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Create a copy of a work set standard

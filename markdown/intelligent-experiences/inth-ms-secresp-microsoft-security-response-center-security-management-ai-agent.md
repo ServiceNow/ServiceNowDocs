@@ -115,7 +115,5 @@ Not applicable.
 **Related topics**  
 
 
-[Microsoft Security Response Center Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/msrc-spoke-dec.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.msrc-spoke-dec]
 

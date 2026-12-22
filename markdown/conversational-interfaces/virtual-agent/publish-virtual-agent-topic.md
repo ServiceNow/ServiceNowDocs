@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Publish a Virtual Agent topic
@@ -54,7 +55,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 5.  Verify that your topics work as expected by opening them in a test conversation window in one of the following ways.
 
-<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d96037e226">
+<table id="choicetable_uyk_3w1_scc"><tbody><tr><td id="d97772e226">
 
 **Topic properties tab**
 
@@ -64,7 +65,7 @@ You can also publish topic blocks and custom controls to make them available for
 -   For LLM topics, select **Test** or open the drop-down menu and select **Preview in ServiceNow Otto panel**.
 
 
-</td></tr><tr><td id="d96037e256">
+</td></tr><tr><td id="d97772e256">
 
 **LLM home page**
 
@@ -72,7 +73,7 @@ You can also publish topic blocks and custom controls to make them available for
 
 Under the **Select assistant** drop-down menu, choose the assistant associated with your topic, then select **Test assistant**.
 
-</td></tr><tr><td id="d96037e271">
+</td></tr><tr><td id="d97772e271">
 
 **NLU/keyword home page**
 

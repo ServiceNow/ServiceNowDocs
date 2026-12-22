@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-08-03"
 reading_time_minutes: 3
 breadcrumb: [Evaluation dashboard, ServiceNow AI dashboard, Dashboards, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # ServiceNow AI Conversation evaluation
@@ -18,7 +19,7 @@ The ServiceNow AI Conversation evaluation dashboard displays AI response quality
 
 The ServiceNow AI Conversation evaluation dashboard displays key performance indicators \(KPIs\), trend analysis, volume metrics, and detailed evaluation records. These metrics collectively provide visibility into AI response quality and user satisfaction levels.
 
-To view the ServiceNow AI Conversation evaluation dashboard on Control Tower, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Evaluation** &gt; **Conversation evaluation**. \[Omitted image "aict-snow-ai-evaluation-dashboard.png"\] Alt text: The ServiceNow AI Conversation evaluation dashboard with different widgets displaying the insights.
+To view the ServiceNow AI Conversation evaluation dashboard on Super Intelligence Control Tower, navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **ServiceNow AI** &gt; **Evaluation** &gt; **Conversation evaluation**. \[Omitted image "aict-snow-ai-evaluation-dashboard.png"\] Alt text: The ServiceNow AI Conversation evaluation dashboard with different widgets displaying the insights.
 
 **Note:** You can filter the Evaluation dashboard view by:
 
@@ -60,5 +61,5 @@ You can view the number of evaluations on the Y-axis and the weekly periods on t
 
 The Evaluations table provides a detailed record-by-record view of all AI response evaluations within your selected date range. You can see the evaluations listed by State, Human user satisfaction score, Auto evaluation user satisfaction score, and Gap \(Human - Auto evaluation user satisfaction score\).
 
-**Note:** For a single evaluation record, you can select to view the evaluations by **View human scores** and **Label auto evaluated scores**, where as **Label random scores** is the default view.
+**Note:** For a single evaluation record, you can select to view the evaluations by **View human scores** and **Label auto evaluated scores**, whereas **Label random scores** is the default view.
 

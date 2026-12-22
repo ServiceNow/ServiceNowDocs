@@ -1,6 +1,6 @@
 ---
-title: View the change history of application services in classic Service Mapping
-description: You can view the changes made to an application service as a whole and to the individual configuration items \(CIs\) comprising the service. Change history is useful for maintenance, planning, or troubleshooting procedures.
+title: View service instance change history in classic Service Mapping
+description: You can view the changes made to a service instance as a whole and to the individual configuration items \(CIs\) comprising the service. Change history is useful for maintenance, planning, or troubleshooting procedures.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/configuration-management-database-cmdb/t\_ViewCIChanges.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 5
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# View the change history of application services in classic Service Mapping
+# View service instance change history in classic Service Mapping
 
-You can view the changes made to an application service as a whole and to the individual configuration items \(CIs\) comprising the service. Change history is useful for maintenance, planning, or troubleshooting procedures.
+You can view the changes made to a service instance as a whole and to the individual configuration items \(CIs\) comprising the service. Change history is useful for maintenance, planning, or troubleshooting procedures.
 
 ## Before you begin
 
@@ -26,7 +26,7 @@ Details about changes to a service instance and to its CIs are stored in the CMD
 
 Changes to configuration files are associated with CIs to which these files belong. Maps show configuration file changes as changes to related CIs.
 
-You can view change records for a specific CI in the context of application services. You can also view detailed CI history separate from its service instance. For details, see [History Timeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/c_HistoryTimeline.md).
+You can view change records for a specific CI in the context of service instances. You can also view detailed CI history separate from its service instance. For details, see [History Timeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/c_HistoryTimeline.md).
 
 If the ServiceNow AI Platform is configured to validate changes, all changes are evaluated and rendered as valid or not. If a change is valid, its change record on the service instance map is marked as approved. For more information about configuring the platform for change validation, see [Managing proposed changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/c_ProposedChanges.md).
 
@@ -71,15 +71,15 @@ You can mark times on the history scale by creating baselines to quickly return 
 
 3.  On the history timeline, set the time range of changes that you want to view.
 
-<table id="choicetable_dnx_mtk_51b"><thead><tr><th align="left" id="d465503e301">
+<table id="choicetable_dnx_mtk_51b"><thead><tr><th align="left" id="d474014e310">
 
 Option
 
-</th><th align="left" id="d465503e304">
+</th><th align="left" id="d474014e313">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d465503e310">
+</th></tr></thead><tbody><tr><td id="d474014e319">
 
 **To set the time range of the history timeline**
 
@@ -87,7 +87,7 @@ Action
 
 Click the hour, day, week, or month icons.\[Omitted image "MapHistoryTimeRangeIcons.png"\] Alt text: Click Hours, Days, Weeks, or Months to set the time range of the history scale.
 
-</td></tr><tr><td id="d465503e325">
+</td></tr><tr><td id="d474014e334">
 
 **To increase or decrease the time range**
 
@@ -95,7 +95,7 @@ Click the hour, day, week, or month icons.\[Omitted image "MapHistoryTimeRangeIc
 
 Click the zoom in and zoom out icons.\[Omitted image "MapHistoryPlusMinusIcons.png"\] Alt text: Click Zoom in and Zoom out to change the time range.
 
-</td></tr><tr><td id="d465503e340">
+</td></tr><tr><td id="d474014e349">
 
 **To change the upper limit on your history range**
 
@@ -136,15 +136,15 @@ You cannot set the lower limit on your history range to a time before this servi
 
 5.  View the change history.
 
-<table id="choicetable_ky8_b2k_s5"><thead><tr><th align="left" id="d465503e477">
+<table id="choicetable_ky8_b2k_s5"><thead><tr><th align="left" id="d474014e486">
 
 Option
 
-</th><th align="left" id="d465503e480">
+</th><th align="left" id="d474014e489">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d465503e486">
+</th></tr></thead><tbody><tr><td id="d474014e495">
 
 **To see the CI responsible for a change record**
 
@@ -154,7 +154,7 @@ Select a change record on the **Changes** tab.The related CI is marked yellow in
 
  \[Omitted image "MapChangesTabSelectRecord.png"\] Alt text: View the CI responsible for a change record.
 
-</td></tr><tr><td id="d465503e508">
+</td></tr><tr><td id="d474014e517">
 
 **To see only change records related to a CI**
 
@@ -164,7 +164,7 @@ Select the required CI or the connection on the map.The **Changes** tab displays
 
  \[Omitted image "MapChangesTabSelectCI.png"\] Alt text: View only change records related to a CI.
 
-</td></tr><tr><td id="d465503e530">
+</td></tr><tr><td id="d474014e539">
 
 **To see the configuration file at the selected moment in the past**
 
@@ -175,7 +175,7 @@ Select the required CI or the connection on the map.The **Changes** tab displays
 
 The new tab opens displaying the content of the tracked configuration file at the selected time.
 
-</td></tr><tr><td id="d465503e556">
+</td></tr><tr><td id="d474014e565">
 
 **To see the network at the selected moment in the past**
 
@@ -199,7 +199,7 @@ The new tab opens displaying the network or storage path map for the time you se
 
 [View an application service map in base system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/app-service-map-base-system.md)
 
-[Compare two versions of an application service in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/t_CompareBS.md)
+[Compare service instance versions in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/t_CompareBS.md)
 
 [Modify tracking changes in configuration files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/track-configuration-files.md)
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-04-29"
 reading_time_minutes: 1
 breadcrumb: [Explore, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Recommended Actions in the Industrial Connected Workforce Mobile Experience

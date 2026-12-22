@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-plans.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-09"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 keywords: [Autonomous Engineer, plans, Build Agent, plan dashboard, plan view, work items]
 audience: programmer
 breadcrumb: [Use, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Plans in Autonomous Engineer
@@ -21,6 +22,8 @@ Access all Autonomous Engineer plans from the **Plans** view in the Build Agent 
 To open the **Plans** view, select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel, and then select the Plans icon in the Build Agent panel that appears.
 
 \[Omitted image "ae-plans-panel.png"\] Alt text: Plans panel with the Plans view highlighted in the navigation.
+
+You can also open the **Plans** view by pressing Control+Option+Command+P on macOS and Control+Alt+Windows key for Windows.
 
 The **Plans** view lists all Autonomous Engineer plans in the current application scope, and has two tabs.
 
@@ -35,7 +38,7 @@ The **Plans** view lists all Autonomous Engineer plans in the current applicatio
 
 ## Start a plan
 
-To create a plan, select **Create a new plan** from the **Plans** view. This opens a new conversation in the chat panel where you can provide your requirements. To create and manage plans using Autonomous Engineer, see [Use Autonomous Engineer to implement an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/use-autonomous-engineer.md).
+To create a plan, select **Create a new plan** from the **Plans** view. This opens a new chat in the chat panel where you can provide your requirements. To create and manage plans using Autonomous Engineer, see [Use Autonomous Engineer to implement an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/use-autonomous-engineer.md).
 
 ## Manage plans
 
@@ -44,6 +47,10 @@ From the **Plans** view, you can take the following actions on an existing plan:
 -   **Open a plan**
 
     Select a plan from the list to open the plan dashboard and review work item status, artifacts, and execution progress.
+
+-   **Search for a plan**
+
+    Search by plan number to find a specific plan.
 
 
 ## Application scope and plans

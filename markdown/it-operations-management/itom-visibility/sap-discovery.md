@@ -223,7 +223,7 @@ The SAP HANA DB Catalog pattern can only run on UNIX.
 
 **Parent Topic:**[Software discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/c_Software.md)
 
-## Map application services containing SAP applications
+## Map service instances containing SAP applications
 
 Map a service instance containing an SAP application and verify that Service Mapping discovered all SAP components correctly.
 
@@ -243,7 +243,7 @@ Role required: service\_mapping\_admin
 
     3.  In the **Name** field, enter a descriptive name for the service instance.
 
-2.  Define the entry point for this application service:
+2.  Define the entry point for this service instance:
 
     1.  Select the **SAP application** tile.
 
@@ -273,22 +273,22 @@ Role required: service\_mapping\_admin
 
         It may take a few minutes.
 
-    2.  Review the application service map and make sure that the service layout is as in the following examples.
+    2.  Review the service map and make sure that the service layout is as in the following examples.
 
-        \[Omitted image "SAP-top-down-map.png"\] Alt text: Check the result of mapping an application service containing SAP components.
+        \[Omitted image "SAP-top-down-map.png"\] Alt text: Check the result of mapping a service instance containing SAP components.
 
     If the SAP environment integrates SAP components with Tibco services, you can expect this mapping result:
 
-    \[Omitted image "SAP-with-Tibco-top-down-map.png"\] Alt text: Check the result of mapping an application service containing SAP components integrated with Tibco services.
+    \[Omitted image "SAP-with-Tibco-top-down-map.png"\] Alt text: Check the result of mapping a service instance containing SAP components integrated with Tibco services.
 
 
-## Troubleshoot application services containing SAP applications
+## Troubleshoot service instances containing SAP applications
 
 Fix basic discovery issues based on the symptoms and discovery messages.
 
 ### Symptom
 
-The application service map in Service Mapping displays the following message `Failed to discover <SAP component name>.`
+The service map in Service Mapping displays the following message `Failed to discover <SAP component name>.`
 
 ### Cause
 
@@ -350,7 +350,7 @@ The pattern fails at the EVAL function for identifying the web service.
 
     \[Omitted image "EvalScriptEditorHttpInvokerUtil.png"\] Alt text: Checking the EVAL for the pattern step.
 
-8.  Try to map the application service again and check the result.
+8.  Try to map the service instance again and check the result.
 
 ### Cause 2
 
@@ -362,7 +362,7 @@ The pattern fails at the EVAL function for identifying the web service, because 
 2.  Verify that you configured the necessary applicative credentials as described in the mapping procedure.
 3.  Check that the discovery log contains the following message: "Debug run railed: Test step failed. GROOVE\_CODE\_FAILURE: All command implementations \(HTTP\) failed on host 10.x.x.x. Host must be down or unreachable. \(\)"
 4.  Recreate the web service as described in [https://blogs.sap.com/2012/10/24/how-to-create-web-services-abap-based/](https://blogs.sap.com/2012/10/24/how-to-create-web-services-abap-based/).
-5.  Try to map the application service again and check the result.
+5.  Try to map the service instance again and check the result.
 
 ### Cause 3
 
@@ -427,5 +427,5 @@ MID Server cannot access this URL configured in the entry point of the service i
 
 1.  Verify that the format of the entry point is the URL to the web service as described in the mapping procedure.
 2.  Check that the discovery log contains the following message: "Debug run railed: Test step failed. GROOVE\_CODE\_FAILURE: Missing applicative credentials for CI type &lt;name of the CI type&gt;".
-3.  Verify that you defined applicative credentials for the relevant CI according as described in [Map application services containing SAP applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/sap-discovery.md).
+3.  Verify that you defined applicative credentials for the relevant CI according as described in [Map service instances containing SAP applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/sap-discovery.md).
 

@@ -20,9 +20,9 @@ Role required: sn\_ti.admin
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Object-Object-Relationships**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **IoC Repository** &gt; **Object-Object Relationships**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Complete the fields in the form as appropriate.
 
@@ -36,7 +36,7 @@ Role required: sn\_ti.admin
     |**Source**|Specifies the threat source from which this record is created.|
     |**Source ID**|Uniquely identifies the source object.|
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 **Parent Topic:**[Relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/stix-relationships.md)

@@ -9,12 +9,13 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
+keywords: [import custom SAP named user types, SAP named user types, SAP custom named user types, imp\_samp\_sap\_custom\_nut, Excel spreadsheet template, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Import custom SAP named user types
 
-Import custom SAP named user types into your ServiceNow® instance so that you can track and manage SAP licenses based on the named user types that are specific to your SAP system.
+Import custom SAP named user types into your ServiceNow instance so that you can track and manage SAP licenses based on the named user types that are specific to your SAP system.
 
 ## Before you begin
 
@@ -22,7 +23,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Go to [KB1299127](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1299127) to download the Microsoft Excel spreadsheet template \(imp\_samp\_sap\_custom\_nut.xlsx\) that you can use to import custom SAP named user types into your ServiceNow instance.
+1.  Go to [SAM - SAP - download import template for Custom Price List and Named user Type \[KB3153802\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3153802) to download the Microsoft Excel spreadsheet template \(`imp_samp_sap_custom_nut.xlsx`\) that you can use to import custom SAP named user types into your ServiceNow instance.
 
 2.  Fill in the spreadsheet with all the custom SAP named user types that you want to import.
 
@@ -32,13 +33,13 @@ Role required: admin
 
     **Note:** The Application Scope of your ServiceNow instance must be set to **Software Asset Management Professional for SAP**.
 
-    1.  On the page header of your ServiceNow® instance, select **All**.
+    1.  On the page header of your ServiceNow instance, select **All**.
 
     2.  In the menu navigation filter, enter `imp_samp_sap_custom_nut_list.do`.
 
         The SAP Custom Named User Types \[imp\_samp\_sap\_custom\_nut\] table opens.
 
-4.  Right-click the table header and then select **Import**.
+4.  Select and hold \(or right-click\) the table header and then select **Import**.
 
 5.  On the form, fill in the fields.
 
@@ -64,7 +65,7 @@ Do you want to create an Excel template to enter data?
 
 </td><td>
 
-Option to generate the Microsoft Excel spreadsheet template that you can use to insert or update data in the SAP Custom Named User Types \[imp\_samp\_sap\_custom\_nut\] table. Enable this option only if didn’t already download the spreadsheet template in [step 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/import-custom-sap-named-user-type.md).
+Option to generate the Microsoft Excel spreadsheet template that you can use to insert or update data in the SAP Custom Named User Types \[imp\_samp\_sap\_custom\_nut\] table. Enable this option only if you didn’t already download the spreadsheet template in [step 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/import-custom-sap-named-user-type.md).
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -105,9 +106,9 @@ Microsoft Excel spreadsheet that contains the named user types that you want to 
 
     The Imp Tmpl Samp Sap Custom Nuts page opens.
 
-8.  Verify that the correct number of custom SAP named user types were uploaded and then select **Complete Import**.
+8.  Verify that the correct number of custom SAP named user types was uploaded and then select **Complete Import**.
 
-    The custom SAP named user types are imported into your ServiceNow® instance. The named user types are then added to the Named User Types \[samp\_named\_user\_type\] table.
+    The custom SAP named user types are imported into your ServiceNow instance. The named user types are then added to the Named User Types \[samp\_named\_user\_type\] table.
 
 
 **Parent Topic:**[Software Asset Management publisher pack for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sap-publisher-pack.md)
@@ -117,7 +118,7 @@ Microsoft Excel spreadsheet that contains the named user types that you want to 
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -140,8 +141,6 @@ Microsoft Excel spreadsheet that contains the named user types that you want to 
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

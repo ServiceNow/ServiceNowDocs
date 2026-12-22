@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-06-09"
-reading_time_minutes: 7
+reading_time_minutes: 8
 keywords: [Amazon Connect, voice assistant, voice integration, CCaaS, telephony provider, AI voice agent, PSTN, Lambda]
 breadcrumb: [Integrating voice assistant with CCaaS provider, Deploy AI voice agents, AI Agent Studio \(legacy\), Enable AI experiences]
 ---
@@ -223,6 +223,10 @@ Client Secret from the ServiceNow voice service configuration.
 
         Associating a phone number with the contact flow enables incoming calls to be routed through the voice assistant.
 
+13. Configure context passing to send the caller's language, call reason, and other details from Amazon Connect to the voice assistant.
+
+    See [Configure context passing for Amazon Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-amazon-connect.md).
+
 
 ## Result
 
@@ -231,6 +235,9 @@ Amazon Connect is connected to your ServiceNow voice assistant. Incoming calls r
 ## What to do next
 
 Test the integration by placing a call through your Amazon Connect phone number and verifying that the voice assistant responds correctly. Review the CloudWatch logs for the Lambda function to troubleshoot any connection issues.
+
+-   **[Configure context passing for Amazon Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-amazon-connect.md)**  
+Send the caller's language, call reason, and custom variables from Amazon Connect to a ServiceNow voice assistant, so callers don't have to repeat information.
 
 **Parent Topic:**[Integrating voice assistant with CCaaS provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md)
 

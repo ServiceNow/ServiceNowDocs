@@ -20,6 +20,8 @@ Create subcategories for a category for a deeper classification of a security in
 
 Role required: sn\_si.admin
 
+**Note:** Users who hold only the sn\_si.admin role might not see the **New** or edit options in **Category Management**. For a workaround, see [KB3237852](https://support.servicenow.com/kb_view.do?sysparm_article=KB3237852).
+
 ## Procedure
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response Workspaces** &gt; **Administration**.

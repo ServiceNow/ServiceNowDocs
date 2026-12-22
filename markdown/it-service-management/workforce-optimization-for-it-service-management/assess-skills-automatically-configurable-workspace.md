@@ -40,15 +40,15 @@ The Coaching Overview screen displays the average quality of the tasks that were
 
 2.  Perform adhoc assessments or the ones triggered by coaching opportunities.
 
-<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d168069e125">
+<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d311160e125">
 
 To
 
-</th><th align="left" id="d168069e128">
+</th><th align="left" id="d311160e128">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d168069e134">
+</th></tr></thead><tbody><tr><td id="d311160e134">
 
 **Perform adhoc assessments**
 
@@ -60,7 +60,7 @@ Do this
 4.  Click the plus \(+\) icon.
 
 
-</td></tr><tr><td id="d168069e164">
+</td></tr><tr><td id="d311160e164">
 
 **Use assessments triggered by coaching opportunities**
 

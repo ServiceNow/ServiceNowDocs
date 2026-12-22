@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Defender for Endpoint, security incident response, SecOps integration]
 breadcrumb: [Microsoft Defender for Endpoint integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -128,6 +129,7 @@ Severity
 Severity of the Indicator. The possible values are as follows:-   **Low**
 -   **Medium**
 -   **High**
+-   **Informational**
 
 
 </td></tr><tr><td>

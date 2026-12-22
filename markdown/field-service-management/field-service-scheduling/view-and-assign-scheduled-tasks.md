@@ -35,15 +35,15 @@ Role required: wm\_dispatcher, wm\_admin, and wm\_agent
 
 1.  You can view tasks in the Scheduled state in one of the following roles​.
 
-<table id="choicetable_upk_mcy_3sb"><thead><tr><th align="left" id="d162667e113">
+<table id="choicetable_upk_mcy_3sb"><thead><tr><th align="left" id="d166322e113">
 
 role
 
-</th><th align="left" id="d162667e116">
+</th><th align="left" id="d166322e116">
 
 steps
 
-</th></tr></thead><tbody><tr><td id="d162667e122">
+</th></tr></thead><tbody><tr><td id="d166322e122">
 
 **wm\_dispatcher**
 
@@ -53,7 +53,7 @@ steps
 2.  View the list of scheduled tasks in the dispatcher group.
 
 
-</td></tr><tr><td id="d162667e152">
+</td></tr><tr><td id="d166322e152">
 
 **wm\_admin**
 
@@ -63,7 +63,7 @@ steps
 2.  View the list of all scheduled tasks.
 
 
-</td></tr><tr><td id="d162667e182">
+</td></tr><tr><td id="d166322e182">
 
 **wm\_agent**
 

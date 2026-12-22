@@ -26,7 +26,7 @@ Role required: security\_admin
 
 1.  Create an encryption module for the article template field to be encrypted.
 
-    See [Create a cryptographic module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/create-cryptographic-module.md) for details.
+    See Create a cryptographic module for details.
 
 2.  Associate the article template field with the encryption module.
 

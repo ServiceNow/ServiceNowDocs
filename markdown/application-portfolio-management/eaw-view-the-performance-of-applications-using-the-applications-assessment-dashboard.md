@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Working with Dashboards, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Dashboards, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # View application performance in Application Assessments dashboard

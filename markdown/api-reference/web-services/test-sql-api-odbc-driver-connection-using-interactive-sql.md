@@ -7,7 +7,7 @@ release: australia
 product: Web Services
 classification: web-services
 topic_type: task
-last_updated: "2026-03-07"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ODBC driver, Interactive SQL, iSQL, test connection, Live Connect]
 breadcrumb: [Configure, Access your ServiceNow data using Live Connect, Additional integration resources, Web services, API implementation, API implementation and reference]
@@ -25,7 +25,7 @@ Role required: admin
 
 ## Procedure
 
-1.  From the Start menu, select and hold \(or right-click\) Interactive SQL \(ODBC\), then select **Run as administrator**.
+1.  From the Start menu, select and hold \(or right-click\) **ServiceNow Live Connect - ODBC Manager** &gt; **Interactive SQL \(ODBC\)**, then select **Run as administrator**.
 
 2.  Connect to your ServiceNow instance by entering the following command:
 

@@ -7,8 +7,8 @@ release: australia
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-29"
+reading_time_minutes: 3
 keywords: [Patterns, Azure, Cloud, Discovery, Visibility, CMDB, Service Graph Connector, Configuration item]
 breadcrumb: [Reference, Microsoft Azure, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -81,6 +81,22 @@ CI Class
 
 </th></tr></thead><tbody><tr><td>
 
+Microsoft.CognitiveServices/locations/models
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_ai\_model\_deployment
+
+</td></tr><tr><td>
+
 microsoft.compute/availabilitysets
 
 </td><td>
@@ -110,6 +126,38 @@ Yes
 </td><td>
 
 cmdb\_ci\_availability\_zone
+
+</td></tr><tr><td>
+
+Microsoft.CognitiveServices/accounts
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_azure\_ai\_foundry
+
+</td></tr><tr><td>
+
+Microsoft.CognitiveServices/accounts/projects
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_azure\_ai\_project
 
 </td></tr><tr><td>
 
@@ -277,6 +325,22 @@ cmdb\_ci\_cloud\_host
 
 </td></tr><tr><td>
 
+Load balancer IP address
+
+</td><td>
+
+Yes
+
+</td><td>
+
+Yes
+
+</td><td>
+
+cmdb\_ci\_cloud\_lb\_ipaddress
+
+</td></tr><tr><td>
+
 microsoft.network/applicationgateways
 
 </td><td>
@@ -389,7 +453,7 @@ cmdb\_ci\_cloud\_service\_account
 
 </td></tr><tr><td>
 
-Microsoft.Management/managementGroup
+Microsoft.Management/managementGroups/subscriptions
 
 </td><td>
 
@@ -485,6 +549,73 @@ cmdb\_ci\_compute\_security\_group
 
 </td></tr><tr><td>
 
+VM Size
+
+</td><td>
+
+Yes
+
+</td><td>
+
+Yes
+
+</td><td>
+
+cmdb\_ci\_compute\_template
+
+</td></tr><tr><td>
+
+-   microsoft.compute/virtualmachines \(VM created from a Marketplace image\)
+-   microsoft.solutions/applications \(kind is MarketPlace\)
+-   microsoft.saas/resources
+-   microsoft.saas/applications
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_deployed\_marketplace\_product
+
+</td></tr><tr><td>
+
+Microsoft.Network/dnszones/A
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_dns\_name
+
+</td></tr><tr><td>
+
+Microsoft.Network/dnszones/CNAME
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_dns\_name
+
+</td></tr><tr><td>
+
 microsoft.network/privatednszones
 
 </td><td>
@@ -498,6 +629,70 @@ No
 </td><td>
 
 cmdb\_ci\_dns\_zone
+
+</td></tr><tr><td>
+
+Microsoft.Network/dnsZones
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_dns\_zone
+
+</td></tr><tr><td>
+
+Microsoft.CognitiveServices/accounts/projects/assistants
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_function\_ai
+
+</td></tr><tr><td>
+
+Microsoft.CognitiveServices/accounts/projects/agents
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_function\_ai
+
+</td></tr><tr><td>
+
+Microsoft.MachineLearningServices/workspaces/assistants
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_ci\_function\_ai
 
 </td></tr><tr><td>
 
@@ -657,7 +852,7 @@ No
 
 </td><td>
 
-cmdb\_ci\_route\_table
+cmdb\_ci\_route
 
 </td></tr><tr><td>
 
@@ -873,7 +1068,7 @@ Microsoft.Compute/virtualmachinescalesets
 
 </td><td>
 
-No
+Yes
 
 </td><td>
 
@@ -1266,6 +1461,150 @@ No
 </td><td>
 
 cmdb\_azure\_service\_endpoint\_policy\_service\_endpoint\_policy
+
+</td></tr><tr><td>
+
+microsoft.keyvault/vaults
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_key\_vault\_key\_vault
+
+</td></tr><tr><td>
+
+microsoft.keyvault/vaults/keys
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_key\_vault\_key
+
+</td></tr><tr><td>
+
+microsoft.web/serverfarms
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_app\_service\_app\_service\_plan
+
+</td></tr><tr><td>
+
+microsoft.logic/workflows
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_logic\_app\_logic\_app
+
+</td></tr><tr><td>
+
+microsoft.network/ipgroups
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_networks\_ip\_group
+
+</td></tr><tr><td>
+
+microsoft.network/applicationsecuritygroups
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_application\_security\_group\_application\_security\_group
+
+</td></tr><tr><td>
+
+microsoft.managedidentity/userassignedidentities
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_managed\_identity\_user\_assigned\_identity
+
+</td></tr><tr><td>
+
+microsoft.network/privateendpoints
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_private\_link\_private\_endpoint
+
+</td></tr><tr><td>
+
+microsoft.servicebus/namespaces
+
+</td><td>
+
+Yes
+
+</td><td>
+
+No
+
+</td><td>
+
+cmdb\_azure\_service\_bus\_namespace
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Service Graph Connector for Microsoft Azure reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/sgc-azure-reference.md)

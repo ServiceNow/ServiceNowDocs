@@ -18,7 +18,7 @@ Transform maps are provided with base configurations and are sufficient usually.
 
 ## Before you begin
 
-Role required: sn\_vul\_qualys.admin + import\_admin
+Roles required: sn\_vul\_qualys.admin and import\_transformer \(import\_admin is also permitted\)
 
 ## Procedure
 

@@ -8,7 +8,7 @@ product: Now Assist Skill Kit
 classification: now-assist-skill-kit
 topic_type: task
 last_updated: "2026-09-23"
-reading_time_minutes: 3
+reading_time_minutes: 2
 breadcrumb: [Using AI Skill Kit, AI Skill Kit, Enable AI experiences]
 ---
 
@@ -47,7 +47,7 @@ Role required: sn\_skill\_builder.admin
 
 6.  If the skill is deployed as a flow, turn off the **com.glide.oneapi.fdih.async.quick.mode** system property, and then turn on flow reporting.
 
-    This property controls whether flow execution details are generated when running flows, subflows, and actions from a custom skill. You can use flow execution details to test and troubleshoot your flow, subflow, or action. For more information about the system property, see [Workflow Studio flow system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/flow-designer-system-properties.md).
+    This property controls whether flow execution details are generated when running flows, subflows, and actions from a custom skill. You can use flow execution details to test and troubleshoot your flow, subflow, or action. For more information about the system property, see .
 
 7.  Refine the prompt and repeat testing as needed.
 

@@ -1,18 +1,19 @@
 ---
-title: Select channels and processing messages for an AI agent
-description: In the guided setup for an AI agent, select whether to use it in the ServiceNow Otto panel or an Otto assistant.
+title: Select channels for an AI agent
+description: In the guided setup for an AI agent, select whether users can discover it in the ServiceNow Otto panel or in Otto chat assistants.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/channels-access-aia-new.html
 release: australia
 topic_type: task
-last_updated: "2026-07-21"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
+keywords: [ai agent otto panel]
 breadcrumb: [Create an AI agent, AI Agent Studio, Enable AI experiences]
 ---
 
-# Select channels and processing messages for an AI agent
+# Select channels for an AI agent
 
-In the guided setup for an AI agent, select whether to use it in the ServiceNow Otto panel or an Otto assistant.
+In the guided setup for an AI agent, select whether users can discover it in the ServiceNow Otto panel or in Otto chat assistants.
 
 ## Before you begin
 
@@ -20,27 +21,21 @@ Role required: sn\_aia.admin
 
 ## About this task
 
-In this section of the AI agent guided setup, you configure where the AI agent can be invoked.
+In this section of the AI agent guided setup, you select the channels where your AI agent can be discovered.
 
 ## Procedure
 
-1.  Choose whether to allow users to invoke your AI agent in the ServiceNow Otto panel.
+1.  Choose whether to allow users to discover your AI agent in the ServiceNow Otto panel by turning on the **Otto panel** toggle switch.
 
-2.  Choose whether to make the AI agent available through Otto assistants by turning on the **Otto assistants** toggle.
+    This channel is recommended.
+
+2.  Choose whether to make the AI agent available through Otto chat assistants by turning on the **Otto chat assistants** toggle switch.
 
     If enabled, select which chat assistants can access the AI agent. You can edit assistants in Assistant Designer.
 
-    Assistant Designer is where chat and voice assistants are configured. The list of options is populated from it, so an assistant that does not exist there can't be selected. If the list is empty, or if you are configuring a voice agent and no voice assistant is offered, create the assistant in Assistant Designer first and return to this step.
+    You configure chat and voice assistants in Assistant Designer. It populates the list of options, so an assistant that doesn't exist there can't be selected. If the list is empty, or if you're configuring a voice agent and no voice assistant is offered, create the assistant in Assistant Designer first and return to this step.
 
-3.  If you selected **Otto assistants** as a channel, set the AI agent's in-progress and completion messages.
-
-    You can set an in-progress message, completion message, or both. If you don't want to use a specific type of message, unselect the toggle next to the message field.
-
-    You can also use ServiceNow Otto to generate the messages for you by selecting **Generate messages**. You can change the messages after they're generated.
-
-    This feature is only available for AI agents with the **Chat** modality.
-
-4.  Select **Save**.
+3.  Select **Save**.
 
 
 ## Result

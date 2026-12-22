@@ -9,7 +9,7 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Application service analysis and maintenance using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # View the network or storage path in classic Service Mapping
@@ -45,7 +45,7 @@ Service Mapping can show devices for storage paths using the following protocols
 
 Between a host CI and a storage CI there may be two separate storage paths using different protocols: Fiber Channel and IP Ethernet. If so, the service instance map displays one connection line for both protocols.
 
-You can see the change history for network and storage paths for application services. Checking path history for manual or technical services is not supported.
+You can see the change history for network and storage paths for service instances. Checking path history for manual or technical services is not supported.
 
 ## Procedure
 
@@ -69,19 +69,21 @@ You can see the change history for network and storage paths for application ser
 
     If Service Mapping cannot discover all objects in a connection, the connector line on the network or storage path appears dotted as shown above.
 
-5.  For storage paths, use the Storage Mapping tab at the bottom of the screen. It shows the correlation between file systems on the host and the storage volume or shared folder on the storage device.
+5.  For storage paths, use the Storage Mapping tab at the bottom of the screen.
 
-6.  To view the change history for network paths, perform steps in [View the change history of application services in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/t_ViewCIChanges.md).
+    The Storage Mapping tab shows the correlation between file systems on the host and the storage volume or shared folder on the storage device.
 
-7.  If you access the network or storage path map from Event Management, the list of alerts related to this path appears at the bottom of the screen.
+6.  To view the change history for network paths, perform steps in [View service instance change history in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/t_ViewCIChanges.md).
+
+7.  If you access the network or storage path map from Event Management, review the messages related to the path at the bottom of the screen.
 
 
-**Parent Topic:**[Application service analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
+**Parent Topic:**[Service instance analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
 
 **Related topics**  
 
 
-[Application service maps in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_UndestandMaps.md)
+[Service maps in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_UndestandMaps.md)
 
 [SNMP-based queries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/snmp-based-queries.md)
 

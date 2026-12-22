@@ -9,6 +9,7 @@ last_updated: "2026-07-24"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # General guidelines for Build Agent
@@ -56,7 +57,7 @@ Use the following guidelines to get better results from Build Agent.
 
 -   **Use specific ServiceNow terminology**
 
-    Say `reference to sys_user` instead of `add a field for who ordered`. Naming the table, field, scope, role, or artifact reduces interview cycles and produces more accurate output on the first attempt. Conversational prompts work well for early exploration, while precision works better as the build progresses.
+    Say `reference to sys_user` instead of `add a field for who ordered`. Naming the table, field, scope, role, or artifact reduces interview cycles and produces more accurate output on the first attempt. Chat prompts work well for early exploration, while precision works better as the build progresses.
 
 -   **Draft offline**
 
@@ -64,7 +65,7 @@ Use the following guidelines to get better results from Build Agent.
 
 -   **Develop incrementally**
 
-    Develop each page or feature in separate chats. Implement and test, then start a new conversation for the next feature.
+    Develop each page or feature in separate chats. Implement and test, then start a new chat for the next feature.
 
 -   **Use markdown**
 

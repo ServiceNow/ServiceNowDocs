@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/csm-config-workspace-record-pages.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
 breadcrumb: [Record pages and page templates, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -19,6 +19,8 @@ A record page provides the base structure for how a record is displayed in CSM C
 Record pages include elements such as layouts, containers, and components to display record information. Some record pages leverage additional logic using presets, controllers, and extension points. Pages with preset and controller logic benefit from reusability because they automatically inherit styling, events, and data binding. This reusability makes simplifies configuration and makes the pages upgrade friendly.
 
 Several record pages are included with CSM Configurable Workspace. You can use these record pages as is or you can customize them to suit your needs. For more information about customizing record pages, see [Manage UI Builder pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/work-pages.md).
+
+**Note:** When selecting a record page to use in CSM Configurable Workspace, make sure that the page structure and components support the desired functionality.
 
 ## Record pages available with CSM Configurable Workspace
 

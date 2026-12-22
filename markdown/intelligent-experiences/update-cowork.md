@@ -23,6 +23,10 @@ Role required: sn\_app\_arc.user
 
 Arc checks for updates at startup. When it finds a required update, it shows the **Update and Restart** screen. When it finds an update in the background, it shows a notification that you can dismiss.
 
+If Arc is installed for all users of a Mac, or installed by your organization on a Windows computer, updating requires administrator rights, and the update screen asks for an administrator password.
+
+If your organization manages updates through MDM, Arc doesn't check for updates or show update notifications, and **About** shows **Managed by your organization** for **Updates**. Your organization delivers new versions. For more information, see [Deploying Arc to managed computers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/deploy-arc-mdm.md).
+
 ## Procedure
 
 1.  In the ServiceNow Arc application, open **Settings**.

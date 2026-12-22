@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [supplier lifecycle management integrations, ERP integration, third-party integrations]
 breadcrumb: [Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -35,7 +35,7 @@ Supplier Lifecycle Operations \(SLO\) supports the following integrations:
 
 -   **News Integration for Supplier Lifecycle Operations**
 
-    This integration retrieves supplier news and activities using the Microsoft Bing News Search API and displays this information in the Supplier News and Activity section on the About tab of the Source-to-Pay Workspace.
+    This integration retrieves supplier news and activities using the Microsoft Bing News Search API and displays this information in the Supplier News and Activity section on the **About** tab of the Source-to-Pay Workspace.
 
     For more information, see [News Integration for Supplier Lifecycle Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-news-integration.md).
 
@@ -54,11 +54,11 @@ Supplier Lifecycle Operations \(SLO\) supports the following integrations:
 
 ## Third-party application integrations
 
-Supplier Lifecycle Operations integrates integrates with the following third-party ERP applications.
+Supplier Lifecycle Operations integrates with the following third-party ERP applications.
 
 -   **ERP Integration Framework**
 
-    The Source-to-Pay Operations ERP Integration Framework connects ServiceNow® with third-party ERP systems, enabling data exchange for purchase orders, receipts, invoices, fixed assets, and tax information across multiple ERP instances.
+    Connect ServiceNow® with third-party ERP systems to exchange purchase orders, receipts, invoices, fixed assets, and tax information across multiple ERP instances.
 
     For more information, see [ERP Integration Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/erp-integration-framework.md).
 

@@ -22,7 +22,7 @@ Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
 Ensure that the Advanced Appointment Booking plugin is active. For more information, see [Activate Advanced Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/activate-adv-appt-booking.md).
 
-Ensure you have already created an **Appointment Window** and a **Service configuration mapping**.
+Ensure you have already created an **Appointment Window** and a **Service configuration mapping**. For more information, see [Create an Appointment window configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-window-config.md) and [Create an Appointment service configuration mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-svc-config-mapping.md).
 
 ## Procedure
 
@@ -43,7 +43,7 @@ Ensure you have already created an **Appointment Window** and a **Service config
 |Appointment slot|The appointment slot that will be overridden.|
 |Number of appointments|The number of appointments that will be made available at the override date and slot.|
 
-7.  Click **Submit**.
+7.  Select **Submit**.
 
 
 ## Result

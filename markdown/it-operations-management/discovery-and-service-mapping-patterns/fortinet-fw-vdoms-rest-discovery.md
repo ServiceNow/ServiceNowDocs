@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -166,7 +166,7 @@ Virtual LAN \(VLAN\) ID associated with the interface, if applicable.
 |Destination address \[destination\_address\]|Destination address or address group to which traffic is directed.|
 |Internet Service \[internet\_service\]|Service or application being managed by the policy, often represented by a service group or name.|
 
-## CI relationships
+## CI relationships and references
 
 The Next Generation Fortinet Network Firewall - REST pattern creates the following relationships and references to support Fortinet firewall discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -178,8 +178,8 @@ The Next Generation Fortinet Network Firewall - REST pattern creates the followi
 |Fortinet Firewall Device \[cmdb\_ci\_firewall\_device\_fortinet\]|Uses::Used by|Router Interface \[dscy\_router\_interface\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Owns::Owned by|IP Address \[cmdb\_ci\_ip\_address\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
 |Serial Number \[cmdb\_serial\_number\]|Configuration item \[configuration\_item\]|Fortinet Firewall Device \[cmdb\_ci\_firewall\_device\_fortinet\]|
 |Network Adapter \[cmdb\_ci\_network\_adapter\]|Configuration Item \[cmdb\_ci\]|Fortinet Firewall Device \[cmdb\_ci\_firewall\_device\_fortinet\]|
 |Router Interface \[dscy\_router\_interface\]|Configuration Item \[cmdb\_ci\]|Fortinet Firewall Device \[cmdb\_ci\_firewall\_device\_fortinet\]|

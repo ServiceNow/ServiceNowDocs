@@ -16,7 +16,7 @@ breadcrumb: [Configure, ServiceNow for Microsoft Teams and Microsoft 365, Employ
 
 Allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Microsoft Teams.
 
--   **[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)**  
+-   **[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)**  
 Configure your ServiceNow instance with Notify connector for Microsoft Teams application to enable making calls using Microsoft Teams.
 
 **Parent Topic:**[Configuring ServiceNow for Microsoft Teams and Microsoft 365 integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/integrate-sn-teams.md)

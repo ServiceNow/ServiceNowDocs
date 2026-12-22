@@ -1,16 +1,16 @@
 ---
-title: Additional requirements for all Australia features and products
+title: Additional requirements
 description: Cumulative release notes summary on additional requirements for Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-addtl-reqs.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 7
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Additional requirements for all Australia features and products
+# Additional requirements
 
 Cumulative release notes summary on additional requirements for Australia features and products.
 
@@ -95,6 +95,16 @@ Autonomous Workforce
 
 Your instance must be on Australia Patch 3.
 
+
+</td></tr><tr><td>
+
+Build Agent and Autonomous Engineer
+
+</td><td>
+
+-   ****
+    -   Build Agent is dependent on ServiceNow Otto for Creator.
+    -   Autonomous Engineer is dependent on Build Agent.
 
 </td></tr><tr><td>
 
@@ -236,7 +246,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade.
 
 </td></tr></tbody>
 </table>
@@ -432,7 +442,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>
@@ -471,5 +481,5 @@ Zero Copy Connector for ERP
 SAP ECC, SAP S/4 HANA, and Oracle E-Business Suite \(12.2 and later\) are the available systems that integrate with Zero Copy Connector for ERP.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Copy locations for quote line items
@@ -32,15 +34,15 @@ Role required: sales\_agent
 
 6.  In the **Copy line items** dialog box, choose one of the options.
 
-<table id="choicetable_ij4_ykn_zcc"><thead><tr><th align="left" id="d124137e143">
+<table id="choicetable_ij4_ykn_zcc"><thead><tr><th align="left" id="d127033e147">
 
 Option
 
-</th><th align="left" id="d124137e148">
+</th><th align="left" id="d127033e152">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d124137e156">
+</th></tr></thead><tbody><tr><td id="d127033e160">
 
 **Keep original location**
 
@@ -48,7 +50,7 @@ Description
 
 Line items for the selected quote are created and the source location is retained.
 
-</td></tr><tr><td id="d124137e165">
+</td></tr><tr><td id="d127033e169">
 
 **Choose new location**
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-22"
 reading_time_minutes: 4
-breadcrumb: [Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [Core Business Suite]
 ---
 
 # ServiceNow Otto for Core Business Suite \(CBS\)
@@ -16,7 +16,11 @@ ServiceNow Otto for Core Business Suite \(CBS\) supports administrators during C
 
 ## ServiceNow Otto for Core Business Suite \(CBS\) overview
 
-ServiceNow Otto for Core Business Suite \(CBS\) overview describes how the conversational setup experience is implemented using Now Assist panel, AI agents, skills, and tools. Now Assist maintains context across setup steps and reflects the current system state to help guide configuration activities through a structured conversational flow.
+ServiceNow Otto for Core Business Suite provides a conversational interface using Virtual Agent to support the Core Business Suite simplified setup process. Administrators can use ServiceNow Otto to initiate setup actions, review configuration progress, and access setup‑related information.
+
+ServiceNow Otto maintains context across setup steps and reflects the current system state. It uses AI agents, skills, and tools to guide configuration activities through a structured conversational flow.
+
+**Note:** Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default.
 
 ## ServiceNow Otto for Core Business Suite \(CBS\) conversational flow
 
@@ -28,6 +32,7 @@ The flow adapts based on completed steps and current configuration status, helpi
 
 The following AI skills are available in ServiceNow Otto for Core Business Suite \(CBS\):
 
+-   Setup Progress Summary: Provides visibility into the current state of Core Business Suite installation and configuration by summarizing completed steps and pending tasks. This helps administrators track setup progress without reviewing individual configuration areas.
 -   Next Best Action: Identifies the next setup task based on the current configuration state. Recommendations update as the setup progresses and additional configuration steps are available.
 -   Error Resolution: Provides contextual guidance when a configuration step doesn’t complete successfully. The skill displays possible actions that might help address common setup issues and continue the setup process.
 
@@ -52,26 +57,11 @@ This application requires data to be transferred from ServiceNow customers' indi
 
 ServiceNow collects and uses the inputs, outputs, and edits to outputs of this application to develop and improve ServiceNow technologies including ServiceNow models and AI products. In addition, this application will collect data about workplace requests \(e.g. reservations\). Customers can opt out of future data collection at any time, as described in the [Now Assist Opt-Out page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/opt-out-of-data-sharing-for-now-assist.md).
 
-For more information, see the Now Assist documentation.
+For more information, see the [Now Assist documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/platform-now-assist-landing.md).
 
 ## Troubleshoot and get help
 
 -   [ServiceNow Community on AI and Intelligence](https://www.servicenow.com/community/ai-intelligence-articles/tkb-p/ai-platform-kb)
 -   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
 -   [Contact Customer Service and Support.](https://support.servicenow.com/now?draw=case)
-
--   **[Agentic Workflow in ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/using-ai-agent-workflows-na-cbs.md)**  
-Agentic workflow in ServiceNow Otto for Core Business Suite \(CBS\) supports the Core Business Suite setup process through a conversational interface.
--   **[Configure groups and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/config-groups.md)**  
-Configure groups and roles for Core Business Suite business units through the Now Assist conversational experience.
--   **[Create a notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/create-notification-using-na.md)**  
-Create notifications for Core Business Suite business units through the Now Assist conversational experience.
--   **[Edit a notification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/edit-existing-notification-using-na.md)**  
-Edit notifications for Core Business Suite business units through the Now Assist conversational experience.
--   **[Bulk upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/manage-bulk-upload-using-na.md)**  
-Upload records in bulk for Core Business Suite business units through the Now Assist conversational experience.
--   **[Bulk edit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/manage-bulk-edit-using-na.md)**  
-Edit records in bulk for Core Business Suite business units through the Now Assist conversational experience.
-
-**Parent Topic:**[Configure Core Business Suite using Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/configure-cbs-using-now-assist.md)
 

@@ -8,7 +8,7 @@ product: Scenario Planning in SPW
 classification: scenario-planning-in-spw
 topic_type: reference
 last_updated: "2026-09-30"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Form field information for Strategic Planning, Reference, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -16,7 +16,7 @@ breadcrumb: [Form field information for Strategic Planning, Reference, Portfolio
 
 Use the Target form to track and measure the progress of the goals.
 
-**Note:** For Operational Sustainability Workspace and Strategic Planning users, to view the other fields that aren't added to the default view or your custom form view on the form in the workspace, configure the default or custom form layout. For information on how to configure the form layout, see [Configuring the form layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/configure-form-layout.md).
+**Note:** For Operational Sustainability Workspace and Strategic Planning users, to view the other fields that aren't added to the default view or your custom form view on the form in the workspace, configure the default or custom form layout. For information on how to configure the form layout, see Configuring the form layout.
 
 <table id="table_rlc_24d_gyb"><thead><tr><th>
 
@@ -165,7 +165,11 @@ Unit of measure
 
 </td><td>
 
-Measure type for the specified value. Usage of the measure such as cost, time, and rate. The available measure types are stored in the Units \[sn\_gf\_units\] table. Unit of measure defines the type of the target as qualitative or quantitative. The available unit of measures for the quantitative target are **\#**, **$**, **%**, and **Days**. The available unit of measure for the qualitative target is **Yes/No**.
+Measure type for the specified value. Usage of the measure such as cost, time, and rate. The available measure types are stored in the Units \[sn\_gf\_units\] table. Unit of measure defines the type of the target as qualitative or quantitative. The available unit of measures for the quantitative target are **\#**, **$**, **%**, and **Days**. The available unit of measure for the qualitative target is **Yes/No**. **Note:**
+
+When you change the **Type** field to **Milestone**, the unit of measure changes to **Yes/No**. When you change the type back to a quantitative type, the unit of measure is restored as follows: for a new target, it's the last quantitative unit that you selected on the form, or **Count \(\#\)** if you didn't select one; for an existing target, it's the unit of measure saved on the record.
+
+The last quantitative unit that you selected is remembered only while the target form is open. It isn't saved as a user preference and doesn't carry over to other targets or sessions. For an existing target, select the unit of measure that you want before you save the target.
 
 </td></tr><tr><td>
 
@@ -184,7 +188,9 @@ The **Type** field becomes read-only with the value populated as **Milestone** f
 
 For more information on how progress is calculated for each target type, see [Automatic status calculation for targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/scenario-planning-in-spw/automatic-status-calculation-targets-spw.md).
 
-You can change the type of a saved target even when actuals exist. The value in the **Unit of measure** field doesn't change when you change the type. For details, see [Change the type of a target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/scenario-planning-in-spw/change-target-type-spw.md).
+You can change the type of a target that already has actual values. A confirmation message appears before the change is applied. When you change between two Maintain types, the actual value is kept. When you change between **Maximize**, **Minimize**, and a Maintain type, the actual value and progress of the target are cleared, and any target breakdowns are regenerated. When you change to **Milestone**, any target breakdowns are deleted.
+
+The **Type** and **Unit of measure** fields stay in sync. When you select **Milestone**, the **Unit of measure** field is set to **Yes/No**. When you change the type back to a quantitative type, the **Unit of measure** field is restored as follows. For a new target, it's set to the last quantitative unit that you selected on the form, or **Count \(\#\)** if you didn't select one. For an existing target, it's set to the unit of measure saved on the record. The last quantitative unit that you selected is remembered only while the target form is open. For details, see [Change the type of a target](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/scenario-planning-in-spw/change-target-type-spw.md).
 
 </td></tr><tr><td>
 

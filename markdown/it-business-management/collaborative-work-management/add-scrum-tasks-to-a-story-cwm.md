@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [scrum tasks, story, agile, CWM, sprint, add scrum task]
-breadcrumb: [Scrum tasks for stories, Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Scrum tasks for stories, Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Add scrum tasks to a story in CWM

@@ -9,6 +9,7 @@ last_updated: "2026-07-17"
 reading_time_minutes: 1
 keywords: [risk assessment, inherent risk, residual risk]
 breadcrumb: [Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Risk assessments
@@ -31,7 +32,7 @@ A risk assessment moves from new to in progress as you work through it, to await
 
 -   **Activity Center**
 
-    Risk assessments appear on the **Risk assessments** sub-tab of the **Team** and **Assigned to you** tabs, depending on assignment.
+    Risk assessments appear on the **Risk assessments** sub-tab of the **Team**, **Assigned to you**, and **Unassigned** tabs, depending on assignment.
 
 -   **The asset record**
 

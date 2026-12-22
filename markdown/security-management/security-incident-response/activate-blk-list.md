@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Check Point NGTP, installation, response actions]
 breadcrumb: [Working with block lists, Check Point Next Generation Threat Prevention integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -34,7 +35,7 @@ After the Block List is configured, as the security incident administrator, you 
 
     Also note that the Active check box is cleared.
 
-    \[Omitted image "malware-outbound-ip.png"\] Alt text: Malware Outboind IP
+    \[Omitted image "malware-outbound-ip.png"\] Alt text: Malware Outbound IP
 
     **Note:** With Tabbed forms cleared in your system settings, the Block List Retrieval URL appears in Retrieval URL section.
 

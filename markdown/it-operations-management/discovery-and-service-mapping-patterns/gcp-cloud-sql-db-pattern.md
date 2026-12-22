@@ -7,8 +7,8 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 3
+last_updated: "2026-09-10"
+reading_time_minutes: 4
 keywords: [Google Cloud Platform \(GCP\) - Cloud SQL DB, Cloud SQL, GCP discovery, GCP patterns]
 breadcrumb: [GCP discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -160,9 +160,9 @@ Provider \[provider\]
 The cloud provider, which is GCP. This field is only populated in Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\] table.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Google Cloud Platform \(GCP\) - Cloud SQL DB pattern creates these relationships to support GCP Cloud SQL DB discovery.
+The Google Cloud Platform \(GCP\) - Cloud SQL DB pattern creates these relationships and references to support GCP Cloud SQL DB discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -173,7 +173,10 @@ The Google Cloud Platform \(GCP\) - Cloud SQL DB pattern creates these relations
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Provisioned From::Provisioned|Hardware Type \[cmdb\_ci\_compute\_template\] or Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\]|
 |Cloud DataBase \[cmdb\_ci\_cloud\_database\]|Replicates to::Replicated by|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 |Hardware Type \[cmdb\_ci\_compute\_template\] or Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\]|Hosted on::Hosts|Google Datacenter \[cmdb\_ci\_google\_datacenter\]|
-|Key Value \[cmdb\_key\_value\]|References|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud DataBase \[cmdb\_ci\_cloud\_database\]|
 
 ## GCP Tag discovery
 

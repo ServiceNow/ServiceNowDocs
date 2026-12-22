@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [chart palette, target lines, palette settings]
 breadcrumb: [Properties, Reference, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

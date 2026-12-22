@@ -39,7 +39,7 @@ Role required: sn\_si.admin
 
 ## Result
 
-The contents of the selected template are duplicated and copy of the selected template is available in the list of templates. The duplicate template is in the Draft state. You can customize the contents, and then rename the template as required.
+The contents of the selected template are duplicated and a copy of the selected template is available in the list of templates. The duplicate template is in the Draft state. You can customize the contents, and then rename the template as required.
 
 ## What to do next
 

@@ -1,6 +1,6 @@
 ---
 title: Install Invoice Case Management
-description: You can install the Invoice Case Management \(com.sn\_ap\_cm\) application if you have the admin role. The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
+description: You can install the Invoice Case Management \(sn\_ap\_cm\) application if you have the admin role. The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/accounts-payable-operations/install-invoice-case-mgmt.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Configure, Accounts Payable Operations, Finance and Supply Chain]
 
 # Install Invoice Case Management
 
-You can install the Invoice Case Management \(com.sn\_ap\_cm\) application if you have the admin role. The application includes demo data and installs related ServiceNow® Store applications and plugins if they are not already installed.
+You can install the Invoice Case Management \(sn\_ap\_cm\) application if you have the admin role. The application includes demo data and installs related ServiceNow® Store applications and plugins if they are not already installed.
 
 ## Before you begin
 
@@ -42,7 +42,7 @@ For more information, see [Components installed with Invoice Case Management](ht
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Invoice Case Management application \(com.sn\_ap\_cm\) using the filter criteria and search bar.
+2.  Find the Invoice Case Management application \(sn\_ap\_cm\) using the filter criteria and search bar.
 
     You can search for the application by its name or ID. If you cannot find the application, you might have to request it from the ServiceNow Store.
 

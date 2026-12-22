@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Shopper to-dos on your mobile, Using Shopping Hub Mobile, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm receipt of your order from your mobile device
@@ -34,15 +35,15 @@ Role required: sn\_shop.shopper
 
 5.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d33247e95">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d34841e97">
 
 Action
 
-</th><th align="left" id="d33247e98">
+</th><th align="left" id="d34841e100">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d33247e104">
+</th></tr></thead><tbody><tr><td id="d34841e106">
 
 **Received**
 
@@ -54,7 +55,7 @@ Swipe left on the line item, and select **Received** to confirm receipt of the s
 -   **Date received**: Date when you received the items.
 
 
-</td></tr><tr><td id="d33247e135">
+</td></tr><tr><td id="d34841e137">
 
 **Received \(Details screen\)**
 

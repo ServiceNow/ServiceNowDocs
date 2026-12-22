@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/ap6m-re
 release: australia
 topic_type: reference
 last_updated: "2026-09-25"
-reading_time_minutes: 418
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 417
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia Patch 6m
@@ -46,9 +46,6 @@ Australia Patch 6 includes fixes for security-related problems that affected cer
 
 -   **[Assign roles and create service accounts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/create-service-account.md)**
 -   **[Configure ServiceNow Live Connect JDBC driver on a client machine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/configure-jdbc-driver.md)**
-
-    Configure the JDBC driver to connect to your ServiceNow instance and query your data.
-
 -   **[Configuring Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/configuring-sql-api.md)**
 -   **[Connect a private relay to the Reverse Tunnel gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/connect-customer-relay.md)**
 
@@ -62,9 +59,6 @@ Australia Patch 6 includes fixes for security-related problems that affected cer
 -   **[Getting started with ServiceNow Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/getting-started-with-servicenow-sql-api.md)**
 -   **[Install Live Connect on your ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/install-sql-api-plugin.md)**
 -   **[Install the ServiceNow Live Connect ODBC driver on a client machine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/install-odbc-driver.md)**
-
-    Use the installation wizard to install the ODBC driver and configure the connection between your Business Intelligence tools and ServiceNow data.
-
 -   **[Integrate Live Connect Drivers with third-party BI tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/configure-drivers-bi-tools.md)**
 
     Configure ServiceNow Live Connect drivers to connect with third-party business intelligence and database tools for direct data access and analysis.
@@ -77,20 +71,13 @@ Australia Patch 6 includes fixes for security-related problems that affected cer
 
     Live Connect supports business intelligence \(BI\) reporting, ad-hoc data analysis, and custom report development.
 
--   **[Live Connect configuration on your ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/configure-sql-api-overview.md)**
 -   **[Test Live Connect ODBC driver connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/test-sql-api-odbc-driver-connection-using-interactive-sql.md)**
-
-    Use Interactive SQL to verify that the ODBC driver connects to your ServiceNow instance and returns query results.
-
 -   **[Route Live Connect calls to Read Replica](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/routing-sql-api-calls-to-read-replica.md)**
 -   **[Live Connect reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/troubleshooting.md)**
 
     This section provides details about Live Connect reference information like minimum requirements and usage limitations.
 
 -   **[Minimum requirements and supported software for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/minimum-requirements-and-supported-softwares.md)**
-
-    This section lists the minimum supported versions for ServiceNow server releases, client drivers \(ODBC and JDBC\), and Java Development Kit required for Live Connect.
-
 -   **[Usage limitations for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/usage-limitations.md)**
 -   **[Supported SQL functions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/supported-sql-functions.md)**
 
@@ -12383,5 +12370,5 @@ These prior versions contain PRB fixes that are also included with Australia Pat
 |Zoom extension for Omnichannel Callback|1.3.6|2025-07-31|
 |Zoom Spoke|4.6.2|2026-01-20|
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

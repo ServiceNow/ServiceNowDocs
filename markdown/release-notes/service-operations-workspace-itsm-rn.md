@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [Service Operations Workspace, ITSM, Australia release, Service Operations Workspace, ITSM, Australia release, Service Operations Workspace, ITSM, Australia release]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Service Operations Workspace for ITSM release notes

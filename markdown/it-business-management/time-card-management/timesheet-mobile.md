@@ -51,9 +51,9 @@ Create time cards to log time from your mobile application for the work you have
 -   **[Manage your time cards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/manage-timecard.md)**  
 View, edit, or delete your time cards from your mobile device.
 -   **[Submit a time card from your mobile device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/submit-timecard-mobile.md)**  
-Once a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
+When a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
 -   **[Submit a time sheet from your mobile device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/submit-timesheet-mobile.md)**  
-Once you have updated the time sheet with the time you worked, you can submit it for the week. This submits all the time cards for the week together from your mobile application.
+When you have updated the time sheet with the time you worked, you can submit it for the week. This submits all the time cards for the week together from your mobile application.
 -   **[Approve or reject a time sheet or time card from your mobile device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/approve-reject-timesheet-mobile.md)**  
 As a user manager, you can approve or reject from your mobile device all time cards for a user in a given week. Do this in a single step by approving or rejecting a time sheet.
 -   **[Recall a processed time sheet or time card from your mobile device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/recall-timesheet-mobile.md)**  

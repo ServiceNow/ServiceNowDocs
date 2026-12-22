@@ -1,6 +1,6 @@
 ---
 title: Checklist for MSIM setup
-description: Before using the ServiceNow Major Security Incident Management \(MSIM\) application, download the application from the ServiceNow Store.
+description: Use this checklist to track setup, installation, and configuration of the ServiceNow Major Security Incident Management \(MSIM\) application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/msim-checklist.html
 release: australia
@@ -14,11 +14,11 @@ breadcrumb: [Explore, Major Security Incident Management, Security Incident Resp
 
 # Checklist for MSIM setup
 
-Before using the ServiceNow® Major Security Incident Management \(MSIM\) application, download the application from the ServiceNow® Store.
+Use this checklist to track setup, installation, and configuration of the ServiceNow® Major Security Incident Management \(MSIM\) application.
 
 Track your progress with the setup, installation, and configuration from the following table.
 
-**Note:** The roles assigned for Major Security Incident Management application are listed in the further following sections, for more information, see [Major Security Incident Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msi-roles.md).
+**Note:** The roles assigned for Major Security Incident Management application are listed in the following sections. For more information, see [Major Security Incident Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msi-roles.md).
 
 Use the following checklist to guide you through the end-to-end steps to install and configure Major Security Incident Management application.
 
@@ -46,14 +46,16 @@ Verify that the following applications are installed in the given order.
 
 </td><td>
 
-The following applications will be installed by default after you install Major Security Incident Management application in the current application release version:-   File Explorer Core for Security Operations v1.1.1
+The following applications are required by the Major Security Incident Management application in the current application release version:-   File Explorer Core for Security Operations v1.1.1
 -   Microsoft SharePoint File Explorer Connector for Security Operations v1.1.1
 -   File Explorer Component for Security Operations v1.0.0
 -   Microsoft Teams Chat Connector for Security Operations v1.0.0
 -   Chat core for Security Operations v1.0.0
 -   Major Security Incident Response v1.1.1
--   Collab Chat EVAM card for MSIM workspace v1.0.0 \(This application is set up only for the UI visualizations in the application background for Major Security Incident Management workspace\)
--   Task Organizer UI Component for Major Security Incident Management workspace 1.0.0
+-   Collaboration UI Component for MSIM workspace v1.2.1 \(This application is set up only for the UI visualizations in the application background for Major Security Incident Management workspace\)
+-   Task Organizer UI Component for Major Security Incident Management workspace 1.2.2
+-   Status Report UI Component for MSIM v1.0.6
+-   MSIM VTB Task Card v1.0.3
 -   Security Incident Response v12.8.1
 
 </td></tr><tr><td>
@@ -66,7 +68,7 @@ The following roles are involved throughout the incident life-cycle of Major Sec
 -   MSI Manager \[sn\_msi.workspace\_manager\]
 -   MSI Responder \[sn\_msi.workspace\_responder\]
 
-For more detailed information on each role, see [Major Security Incident Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msi-roles.md).
+For more information on each role, see [Major Security Incident Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msi-roles.md).
 
 </td></tr><tr><td>
 
@@ -76,7 +78,7 @@ Verify that you have successfully setup Microsoft SharePoint v1.0.0 configuratio
 
 Microsoft SharePoint manages sites, folders, files, groups, and users in Microsoft SharePoint.
 
- Add Microsoft SharePoint data to your ServiceNow® instance. To do this you must setup Graph and Rest connections.
+ Add Microsoft SharePoint data to your ServiceNow® instance. To do this you must set up Graph and Rest connections.
 
  For information, see [Microsoft SharePoint spoke v1.1.2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/sharepoint-online-spoke.md) documentation on how to setup REST and Graph connections Configuration.
 
@@ -100,7 +102,7 @@ Create a dedicated document library under a new or existing Microsoft SharePoint
 
 </td></tr><tr><td>
 
-Verify that required permissions are provided to the users and assigned to the required user groups in the Microsoft SharePoint.
+Verify that the users are assigned to the required user groups in the Microsoft SharePoint have the necessary permissions.
 
 </td><td>
 
@@ -124,7 +126,7 @@ Verify that you have successfully established a connection to Microsoft Teams Ch
 
 </td><td>
 
-To establish Microsoft Teams Chat Connector application connection with ServiceNow® instance, follow the procedure explained here: [Establish MS Teams Graph connection on ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msim-micorsoft-team-requirements.md).
+To establish Microsoft Teams Chat Connector application connection with ServiceNow® instance, see: [Establish MS Teams Graph connection on ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msim-micorsoft-team-requirements.md).
 
 </td></tr><tr><td>
 
@@ -132,7 +134,7 @@ Verify that you have configured Microsoft teams with ServiceNow AI Platform® in
 
 </td><td>
 
-To verify Microsoft Teams configuration with ServiceNow® instance, follow the procedure as explained here:
+To verify Microsoft Teams configuration with ServiceNow® instance, see:
 
 -   [Establish MS Teams Graph connection on ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/msim-micorsoft-team-requirements.md)
 -   [Create a chat channel template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/create-chat-channel-template-for-msim.md)
@@ -147,7 +149,7 @@ As an MSI Administrator, you must be able to:
 
 -   Determine whether security analysts can propose and promote the incident and link other security incidents.
 -   Enable or disable the notifications when an incident is proposed or promoted. Ability to edit default template messages.
--   Configure security tags that appear on the security analyst interface to differentiate the incidents that have been proposed as a major security incident candidate or promoted to a major security incident.
+-   Configure security tags that appear on the security analyst interface. These are required to differentiate the incidents that have been proposed as a major security incident candidate or promoted to a major security incident.
 
 </td></tr><tr><td>
 

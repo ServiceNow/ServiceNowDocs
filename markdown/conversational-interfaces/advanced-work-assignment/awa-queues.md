@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Work items, Explore, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Work item queues

@@ -26,8 +26,6 @@ Module access policies \(MAPs\) are the access controls you apply to your field 
 
 MAPs are separate from access control lists \(ACL\), but can be used in combination with them. See [Exploring Field Encryption](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/exploring-fe.md) for more information about the purpose behind MAPs.
 
-For Field Encryption Enterprise, review to plan for which users, scripts, or system processes need a MAP.
-
 ## Procedure
 
 1.  Navigate to **All** &gt; **System Security** &gt; **Field Encryption** &gt; **Field Encryption Experience**.

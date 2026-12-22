@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-27"
 reading_time_minutes: 3
-breadcrumb: [Plugin installation support, Administer, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Plugin installation support, Administer, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
 # Install an individual plugin from Product Hub

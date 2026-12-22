@@ -7,10 +7,10 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
-last_updated: "2026-06-08"
-reading_time_minutes: 10
+last_updated: "2026-09-10"
+reading_time_minutes: 11
 keywords: [explore]
-breadcrumb: [Explore, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Explore, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # AI skills for Collaborative Work Management \(CWM\)
@@ -28,6 +28,8 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 -   Some AI products/features are currently available only for customers in some regions. Be sure to check for availability updates in future releases.
 -   Some AI products and skills are not available in Regulated Markets. For more information, see [KB2593939: Regulated Markets AI Products/Skills Not Available](https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e8d7cc82475aba90b7832920326d4362). Be sure to check for availability updates in future releases.
 
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 ## Skills
 
 -   **[Generate scrum tasks for stories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/generate-scrum-tasks-for-stories-cwm.md)**
@@ -37,6 +39,8 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
     Generate scrum tasks from the story form or create them inline from the List or Sprint planning views. ServiceNow Otto analyzes the user story description and acceptance criteria to propose tasks that align with the required work. For stories that already have scrum tasks, ServiceNow Otto considers existing tasks when generating new ones to avoid duplication and maintain continuity.
 
     You can review and edit AI-generated tasks before adding them to your story. There is no limit on the number of tasks generated, giving you flexibility to capture all necessary work breakdown items. This capability reduces the time spent on repetitive task creation and helps teams establish a consistent starting point for sprint execution.
+
+    \[Omitted image "na-cwm-scrum-tasks-generated.png"\] Alt text: Generate scrum tasks for a user story displayed in ServiceNow Otto for CWM.
 
 -   **[Create child tasks from CWM task types in List view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/generate-subtasks-for-cwm-tasks.md)**
 
@@ -56,6 +60,14 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
     \[Omitted image "cwm-generate-contextual-tasks-review.png"\] Alt text: Review the generated tasks and select the ones you want to add to your board.
 
+-   **[Import tasks or stories into CWM Boards from files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/importing-tasks-cwm-boards.md)**
+
+    Bring existing work from a spreadsheet, document, or image into a Board, instead of recreating each row manually. Upload a file and choose whether to import the rows as CWM tasks or stories. The file is analyzed by AI, and a target Board column is proposed for each source column.
+
+    Review the proposed mapping, adjust it or add custom columns where needed, and preview the tasks before you confirm. The import runs in the background, and a workspace notification reports the number of records added to your Board.
+
+    \[Omitted image "cwm-import-ai-column-mapping.png"\] Alt text: Field mapping step showing the AI-proposed Board column for each source column.
+
 -   **[Generate formulas from natural language](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/generate-formula-cwm-board-now-assist.md)**
 
     Create formula columns faster by describing your calculation in natural language and letting ServiceNow Otto generate the formula for you.
@@ -72,7 +84,7 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
     You can review and refine the suggested options to ensure they meet your story requirements without slowing down planning. By helping you streamline generating acceptance criteria as a process, this skill helps save time, improve quality, and speed up delivery with cleaner backlogs and better collaboration.
 
-    \[Omitted image "na-cwm-acc-criteria.png"\] Alt text: Sprint planning view in CWM showing a story detail panel with the Acceptance criteria field open and the ServiceNow Otto menu displaying the Generate acceptance criteria option.
+    \[Omitted image "na-cwm-acc-criteria.png"\] Alt text: Sprint planning view in CWM showing a story detail panel with the Acceptance criteria field open and the Generate acceptance criteria option.
 
 -   **[CWM Doc generation and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/generate-summarize-and-refine-content-of-docs-with-now-assist.md)**
 
@@ -127,12 +139,14 @@ ServiceNow Otto introduced AI on the platform. As that experience has evolved, t
 
     Creating tasks with detailed descriptions for your CWM Board requires significant time and manual effort. If the tasks aren’t detailed enough, it can lead to confusion and misalignment within the team, affecting their understanding of the expected outcomes. To avoid this manual effort and improve time to value, ServiceNow Otto can generate tasks for your Board using the information in your Docs. This way, you can ensure clear and comprehensive task descriptions, allowing you to focus more on execution and less on the administrative work.
 
-    Based on the recommendations, you can ask ServiceNow Otto to perform one of the following:
+    Based on the recommendations, you can:
 
-    -   Generate task according to its original recommendations.
+    -   Regenerate the recommendations.
     -   Split a task recommendation into multiple tasks.
     -   Combine multiple task recommendations into one task.
-    -   Remove any task recommendation.
+    -   Rephrase a task recommendation.
+    -   Remove a task recommendation.
+    -   Add the recommendations to a Board.
     \[Omitted image "cwm-task-generation-now-assist.png"\] Alt text: CWM planning Doc page with the ServiceNow Otto panel showing generated tasks for a hackathon, including logistics, cross-functional meetings, and project management.
 
     Thus, by using the Task generation skill within CWM, you can:
@@ -146,11 +160,11 @@ You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as 
 
 ## ServiceNow Otto console
 
-An administrator can activate and manage ServiceNow Otto features and skills for the CWM workspace using the ServiceNow Otto console. For more information, see [Overview tab in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configuring-now-assist.md).
+An administrator can activate and manage ServiceNow Otto features and skills for the CWM workspace using the ServiceNow Otto console. For more information, see .
 
 ## ServiceNow Otto panel in CWM workspace
 
-A knowledge worker can use the ServiceNow Otto panel in CWM workspace. This conversational interface enables the user to generate CWM tasks from the context of a Doc page. For more information about the ServiceNow Otto panel, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-panel-overview.md).
+A knowledge worker can use the ServiceNow Otto panel in CWM workspace. This conversational interface enables the user to generate CWM tasks from the context of a Doc page. For more information about the ServiceNow Otto panel, see .
 
 ## What to explore next
 

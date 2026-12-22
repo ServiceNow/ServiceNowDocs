@@ -7,9 +7,9 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Duplicate a Doc in CWM
@@ -34,7 +34,7 @@ Role required: sn\_cwm.cwm\_user
 
 4.  Provide a name for the new Doc in the **Doc name** field.
 
-    The default name given is in the format of **\(Copy\) &lt;Original Doc name&gt;**.
+    The default name is **\(_Original Doc name_\) copy**. For example, a copy of a Doc named Plan is named Plan copy by default.
 
 5.  Select **Duplicate**.
 

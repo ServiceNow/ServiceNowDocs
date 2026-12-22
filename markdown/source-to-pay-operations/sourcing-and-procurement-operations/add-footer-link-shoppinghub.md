@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-08-31"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Add a footer link in Shopping Hub
@@ -64,7 +65,7 @@ The `chrome_footer` page property is part of the Now Experience Framework page c
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -78,11 +79,11 @@ The `chrome_footer` page property is part of the Now Experience Framework page c
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

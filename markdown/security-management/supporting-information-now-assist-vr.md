@@ -1,137 +1,20 @@
 ---
-title: Supporting information for Unified Security Exposure Management AI skills and agents
+title: Supporting information for ServiceNow Otto for Unified Security Exposure Management AI skills and agents
 description: Get an overview of the important information that is related to the USEM application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/supporting-information-now-assist-vr.html
 release: australia
 topic_type: concept
-last_updated: "2026-07-29"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Otto for Unified Security Exposure Management, Security Operations]
 ---
 
-# Supporting information for Unified Security Exposure Management AI skills and agents
+# Supporting information for ServiceNow Otto for Unified Security Exposure Management AI skills and agents
 
 Get an overview of the important information that is related to the USEM application.
 
-## Supported versions and required applications
-
-The following applications are required:
-
-<table id="table_snt_nh5_w2c"><thead><tr><th>
-
-Application
-
-</th><th>
-
-Version
-
-</th></tr></thead><tbody><tr><td>
-
-ServiceNow Otto for Unified Security Exposure Management
-
-</td><td>
-
-5.2.3
-
-</td></tr><tr><td>
-
-ServiceNow Otto® for platform \[sn\_genai\_platform\]
-
-</td><td>
-
-12.2.0
-
-</td></tr><tr><td>
-
-Vulnerability Response Integration with CISA \[sn\_vul\_cisa\]
-
-</td><td>
-
-1.5.1
-
-</td></tr><tr><td>
-
-Vulnerability Response \[sn\_vul\] non USEM. **Note:** Application Vulnerability Response is included as a part of Vulnerability Response.
-
-</td><td>
-
-26.5.3
-
-</td></tr><tr><td>
-
-Vulnerability Response for USEM and Security Exposure Management workspace.**Note:** Application Vulnerability Response is included as a part of Vulnerability Response.
-
-</td><td>
-
-30.7.6
-
-</td></tr><tr><td>
-
-Vulnerability Response licensing and usage \[sn\_vul\_licensing\] \(installed with \[sn\_vul\]\)
-
-</td><td>
-
-2.7.1
-
-</td></tr><tr><td>
-
-Vulnerability Response Common Workspace \[sn\_vul\_cmn\_ws\] \(installed with \[sn\_vul\]\)
-
-</td><td>
-
-1.10.0
-
-</td></tr><tr><td>
-
-Vulnerability Response Integration Framework \[sn\_vul\_int\_fw\]
-
-</td><td>
-
-1.5.0
-
-</td></tr><tr><td>
-
-AI Security Exposure Management \(sn\_sec\_ai\).
-
-</td><td>
-
-2.1.2
-
-</td></tr><tr><td>
-
-Vulnerability Solution Management \[sn\_vul\_solution\]
-
-</td><td>
-
-10.4.3
-
-</td></tr><tr><td>
-
-Security Posture Control API Connectors \[sn\_spc\_cxf\] for the API Connector skill.
-
-</td><td>
-
-2.1.1
-
-</td></tr><tr><td>
-
-Mitigation Controls Monitoring \[sn\_sec\_mit\_ctrl\] for the API Connector skill.
-
-</td><td>
-
-4.2.2
-
-</td></tr><tr><td>
-
-Security Posture Control \[sn\_sec\_spc\_core\] for the API Connector skill.
-
-</td><td>
-
-7.2.1
-
-</td></tr></tbody>
-</table>## Supported user interfaces
+## Supported user interfaces
 
 ServiceNow Otto for Unified Security Exposure Management includes the generative AI skills listed in the following table.
 
@@ -191,4 +74,8 @@ UI6
 Links in the responses in the ServiceNow Otto® panel open new tabs in your browser.
 
 </td></tr></tbody>
-</table>
+</table>**Related topics**  
+
+
+[Install ServiceNow Otto for Unified Security Exposure Management for USEM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/install-otto-for-usem.md)
+

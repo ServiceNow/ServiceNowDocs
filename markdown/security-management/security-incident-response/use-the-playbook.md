@@ -111,7 +111,7 @@ As you work through the tasks:
 
 ### Containing the security incident
 
-When the security incident is in the **Contain** state, you are given tasks to review the details of the email. To ensure that threats cannot enter your organization, update your network defenses, in the form of Intrusion Defense System \(IDS\) and Intrusion Prevention System \(IPS\) signatures and rules.
+When the security incident is in the **Contain** state, you are given tasks to review the details of the email. To ensure that threats cannot enter your organization, update your network defenses, in the form of Intrusion Detection System \(IDS\) and Intrusion Prevention System \(IPS\) signatures and rules.
 
 As you work through the tasks:
 
@@ -127,7 +127,7 @@ As you work through the tasks:
 
 After you deploy updated signatures and rules to your antivirus solution, use the tasks in the **Eradicate** state to determine if malware is present and handle it accordingly.
 
-As you are work through the tasks:
+As you work through the tasks:
 
 -   Scan the endpoints of affected devices for the presence of malware.
 -   Remove any malware found.
@@ -155,11 +155,11 @@ As you analyze security threats using the Security Incident Response playbook, y
 
 As you use the playbook in Security Incident Response, take note of the text associated with each task. For example, the first task in the Phishing category is **Was Alert Employee-Submitted?** This is the short description of the task and you need this text \(exactly as it appears in the playbook\) to associate a knowledge article with the task.
 
-Role required: sn\_sir.knowledge\_admin, and either sn\_si.admin or admin
+Role required: sn\_si.knowledge\_admin
 
 ### Procedure
 
-1.  Navigate to **All** &gt; **Security Incident** &gt; **Catalog &amp; Knowledge** &gt; **Knowledge**.
+1.  Navigate to **All** &gt; **Security Incident** &gt; **Knowledge**.
 
 2.  Create and publish a knowledge article for a specific playbook task.
 
@@ -203,7 +203,7 @@ Set the condition builder to:-   **Option:** Select **Short description**.
 
 
 </td></tr></tbody>
-</table>5.  Click **Submit**.
+</table>5.  Select **Submit**.
 
     The next time you run the playbook and select this task, the associated knowledge article is displayed.
 
@@ -299,7 +299,7 @@ Outcome type
 
 </td><td>
 
-If you have the sn\_si.basic role, select **Yes/No** as the outcome type. If you have the security\_admin role, you can create a custom outcome type with multiple custom output values. For example, you can define a task with dependant values based on the threat category. For more information, see [Choice lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_ViewChoiceListDefinitions.md).
+If you have the sn\_si.basic role, select **Yes/No** as the outcome type. If you have the security\_admin role, you can create a custom outcome type with multiple custom output values. For example, you can define a task with dependent values based on the threat category. For more information, see [Choice lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_ViewChoiceListDefinitions.md).
 
 </td></tr><tr><td>
 

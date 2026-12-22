@@ -9,6 +9,7 @@ last_updated: "2026-09-30"
 reading_time_minutes: 6
 keywords: [date validation, grants management, funding program, grant program, timeline]
 breadcrumb: [Grants Management reference, Reference, Public Sector Digital Services \(PSDS\)]
+category: Grants Management
 ---
 
 # Grants Management date validations

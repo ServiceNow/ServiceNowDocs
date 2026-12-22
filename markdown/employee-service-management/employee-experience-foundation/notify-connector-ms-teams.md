@@ -16,12 +16,12 @@ breadcrumb: [Integration for Agent Experience, Explore, ServiceNow for Microsoft
 
 Notify connector for Microsoft Teams enables you to manage and initiate a Microsoft Teams meeting directly from any record such as an incident, or a task.
 
-## Key Features
+## Key features
 
 -   Start and end Microsoft Teams meetings directly from any record such as an incident or a task or from the major incident workbench.
 -   Manage a Microsoft Teams meeting by adding or removing participants.
 
-## System Requirements
+## System requirements
 
 Install the ServiceNow IntegrationHub Installer \(com.glide.hub.integrations\) plugin to design the integration flows in the Flow Designer application. For more information, see [Request IntegrationHub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/request-ih-overview.md).
 
@@ -31,10 +31,10 @@ You must perform the following activities to integrate Notify connector for Micr
 
 1.  [Install Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams.md)
 2.  [Setting up the ServiceNow instance for Microsoft Teams integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-tenants.md)
-    -   [Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
+    -   [Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
     -   [Integrating Notify connector self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-single-tenant.md)
 
-To allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Microsoft Teams, see [Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md).
+To allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Microsoft Teams, see [Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md).
 
 To use Notify connector for Microsoft Teams in ServiceNow instance, see [Use Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/c-agent-ex-use-nc.md).
 

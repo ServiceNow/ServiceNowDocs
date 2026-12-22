@@ -1,5 +1,5 @@
 ---
-title: Map multiple application services from a CSV file using classic Service Mapping
+title: Map multiple service instances from a CSV file using classic Service Mapping
 description: This method suits you if your organization has performed cross-organization mapping and analysis and collected some information about planned service instances. If so, you can organize the collected information in a specific order and save it as a CSV file. Service Mapping extracts information from this file and creates potential service instances referred to as service candidates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/import-business-services-csv.html
@@ -9,10 +9,10 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Map multiple application services from a CSV file using classic Service Mapping
+# Map multiple service instances from a CSV file using classic Service Mapping
 
 This method suits you if your organization has performed cross-organization mapping and analysis and collected some information about planned service instances. If so, you can organize the collected information in a specific order and save it as a CSV file. Service Mapping extracts information from this file and creates potential service instances referred to as service candidates.
 
@@ -54,38 +54,38 @@ After Service Mapping discovers configuration items \(CIs\) belonging to your se
 
 7.  Check that the overall number of service candidates on the **Map** tile increased by the expected number.
 
-8.  On the **Map** tile, select **Map Your Services** to create application services from the candidates you imported from the CSV file.
+8.  On the **Map** tile, select **Map Your Services** to create service instances from the candidates you imported from the CSV file.
 
 
 ## What to do next
 
--   Review the list of created application services. If Service Mapping did not create some application services during bulk mapping as you expected, create them manually as described in [Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
--   Fix application services discovered with errors. For more information, see [Fix application service errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md).
--   Send application services discovered without errors to their respective owners for approval. For more information, see [Send application service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/send-business-service-for-review.md).
+-   Review the list of created service instances. If Service Mapping did not create some service instances during bulk mapping as you expected, create them manually as described in [Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
+-   Fix service instances discovered with errors. For more information, see [Fix service instance errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md).
+-   Send service instances discovered without errors to their respective owners for approval. For more information, see [Send service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/send-business-service-for-review.md).
 
 -   **[Prepare a CSV file for mapping your candidates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/prepare-csv-file.md)**  
-Organize information about potential application services \(candidates\) in your organization and save it in a CSV file.
+Organize information about potential service instances \(candidates\) in your organization and save it in a CSV file.
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 

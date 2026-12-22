@@ -33,10 +33,6 @@ The count is protocol-specific:
 |REST|Uses the default fallback.|
 |Default fallback|Counts the items actually returned in the response, which is equivalent to counting the rows that would land in a remote table.|
 
-## Related methods
-
-The same count behavior is available at two lower levels. The query engine exposes a row count method alongside its execute method. The API handler provides count methods that accept either an encoded query or a JSON filter, parallel to its existing query and filter methods.
-
 ## Limitations
 
 For REST services, designating a specific response field as the count is not supported.

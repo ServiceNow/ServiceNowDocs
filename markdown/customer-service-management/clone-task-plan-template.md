@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/clone-task-plan-template.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-20"
 reading_time_minutes: 1
 breadcrumb: [Task Plan Templates, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -27,6 +27,7 @@ The cloned template includes the following:
 -   The template items, including the item hierarchy.
 -   Template item attachments.
 -   Template item conditions.
+-   Task dependencies between template items, including the dependency type and the minimum and maximum lag times.
 -   Child Template Items related list.
 
 **Note:** The Clone button is disabled if more than one task plan template is selected.

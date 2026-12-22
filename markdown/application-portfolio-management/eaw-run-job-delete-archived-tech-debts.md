@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-25"
 reading_time_minutes: 1
-breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Reference Model \(TRM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Run the Delete Archived Tech Debts job

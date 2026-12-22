@@ -38,15 +38,15 @@ Role required: none
 
 6.  Perform one of the following actions.
 
-<table id="choicetable_mky_ybb_xhc"><thead><tr><th align="left" id="d429330e124">
+<table id="choicetable_mky_ybb_xhc"><thead><tr><th align="left" id="d237295e124">
 
 Choice
 
-</th><th align="left" id="d429330e127">
+</th><th align="left" id="d237295e127">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d429330e133">
+</th></tr></thead><tbody><tr><td id="d237295e133">
 
 **If the related content is relevant**
 
@@ -54,7 +54,7 @@ Description
 
 Select **Solution found**.
 
-</td></tr><tr><td id="d429330e145">
+</td></tr><tr><td id="d237295e145">
 
 **If the related content is not relevant**
 

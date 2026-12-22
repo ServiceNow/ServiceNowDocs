@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [formula column, Now Assist, ServiceNow Otto, CWM, formula builder, List view, generate formula, formula syntax]
-breadcrumb: [Add a formula column, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Add a formula column, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Generate a formula using ServiceNow Otto

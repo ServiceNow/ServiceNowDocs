@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Conversational Integration with Google Chat, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Conversational Integration with Google Chat
@@ -20,7 +21,7 @@ Use the Conversational Integration with Google Chat application to connect your 
 
 Enable requesters to chat with Google Chat or live agents using the Google Chat application. Use the Conversational Integration with Google Chat app, available from the ServiceNow Store, to associate your instance with Google Chat
 
-You must have ServiceNow Otto in Virtual Agent for Google Chat activated. For more information, see 
+You must have ServiceNow Otto in Virtual Agent for Google Chat activated. For more information, see [Activate ServiceNow Otto for Virtual Agent for Google Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/activate-na-va-google-chat.md)
 
 You have two options for integrating Virtual Agent with Google Chat: the Now Virtual Agent bot and a self-configured bot.
 

@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Sourcing and Procurement Operations and Asset Management integration, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create Sourcing Request or Purchase Requisition in SPO via Asset Management Workspace
@@ -42,11 +43,11 @@ To ensure a seamless integration between Asset Management and SPO, the following
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Open Records** &gt; **Requests**.
+1.  Navigate to **All** &gt; **Service Catalog** &gt; **Open Records** &gt; **Requests**.
 
 2.  Open the request.
 
-3.  On the **Catalog tasks** tab, select and open the sourcing task for the request.
+3.  On the **Catalog Tasks** tab, select and open the sourcing task for the request.
 
     \[Omitted image "itam-spo-catalog-tasks.png"\] Alt text: Catalog tasks tab showing the sourcing task.
 

@@ -42,7 +42,7 @@ The SIR Conference Call integration with third-party communication channels such
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

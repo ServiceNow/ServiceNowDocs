@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/major-candidate-child-case-types.html
 release: australia
 topic_type: concept
-last_updated: "2026-10-28"
-reading_time_minutes: 4
+last_updated: "2026-12-11"
+reading_time_minutes: 5
 breadcrumb: [Major issue management overview, Manage cases, Use, Customer Service Management]
 ---
 
@@ -20,7 +20,7 @@ A major case contains information about a specific issue that affects multiple c
 
 The recipients list associated with the major case identifies customers impacted by the issue. Select a list in the **Affected Customers** field in the Major Case Information form section of the Major Case form. After adding the list, you can automatically create child cases for all customers on the list. These cases are added to the **Child Cases** related list on the Major Case form.
 
-With [synchronization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/major-candidate-child-case-types.md) enabled, updates to the parent major case are automatically synchronized to the associated child cases. When the major case is closed, the system also closes associated child cases in the following states: New, Open, Awaiting Customer Info.
+With [synchronization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/major-candidate-child-case-types.md) enabled, field values from the major case are copied to each child case when the child case is created. Later updates to the major case are synchronized when you save the major case and confirm the update. When the major case is closed, the system also closes associated child cases in the following states: New, Open, Awaiting Customer Info.
 
 When the `enable_case_type_for_major_case` property is set to `true`, the system uses the `sys_class_name` of the candidate case to determine the case type of the resulting major case and its child cases, rather than defaulting to the base Case table.
 
@@ -53,7 +53,7 @@ Child cases are linked to a major case. The system creates one child case for ea
 
 When the system creates child cases, it copies the short description from the major case to each child case. The system does not create duplicate child cases. If a child case already exists for an account, consumer, or business organization, the system does not create another one.
 
-When you create child cases, you can enter text in a pop-up window. This text is added to the **Work notes** field on the child case form. These comments are added only to the newly created child cases. The major case and any existing child cases are not updated.
+When you create child cases, you can enter text in a pop-up window. This text is added to the **Work notes** field on the child case form. These comments are added only to the newly created child cases. The major case and any existing child cases aren't updated.
 
 The primary contact for an account is automatically added to the child case as a contact and is included on the child case watchlist.
 
@@ -77,7 +77,7 @@ When a major case moves to the **Accepted** state, all of the suggested child ca
 
 The system administrator can set system properties to enable or disable synchronization between the major case and child cases, and to specify which fields to synchronize. Synchronization is one-directional: it occurs from the major case to the child cases. If a child case is in Resolved, Closed, or Canceled state, synchronization does not occur.
 
-A major case and its child cases maintain synchronization on fields that are identified by the **sn\_customerservice.case\_fields\_to\_sync** property. This property specifies which fields are synchronized from the major case to the child cases. By default, these fields include:
+The **sn\_customerservice.case\_fields\_to\_sync** property specifies which fields are synchronized from the major case to the child cases. These fields are copied when a child case is created, and again each time you save changes to the major case and confirm the update. By default, these fields include:
 
 -   Priority
 -   State
@@ -90,7 +90,7 @@ If the **State** field is synchronized from the major case to the child cases, t
 
 **Note:** Child cases added to a major case manually can be added at any time. Newly added child cases do not receive synchronization retroactively.
 
-When synchronization is enabled, the system displays a pop-up window when you save changes to a major case. Verify the update by clicking **OK**.
+When synchronization is enabled, the system displays a pop-up window when you save changes to a major case. Click **OK** to synchronize the changes to the child cases.
 
 **Note:** In the base system, parent-child case synchronization is available only for the Case table \(`sn_customerservice_case`\). You must configure this feature for tables that extend the Case table.
 

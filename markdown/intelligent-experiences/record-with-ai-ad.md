@@ -29,7 +29,10 @@ Confirm that the following system requirements are met:
 -   A .NET 9.0 runtime v9.0.10 and .NET 9 Desktop Runtime v9.0.10 is installed.
 -   No extended monitors are connected.
 -   Theme must match between the systems used for recording and execution.
--   The ServiceNow AI Lens skill must be active on your instance. Contact your ServiceNow administrator if you're unsure whether this condition is met.
+-   The ServiceNow AI Lens and AI Desktop Actions skills must be active on your instance. Contact your ServiceNow administrator if you're unsure whether this condition is met.
+
+    **Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 
 Role required: sn\_desktop\_core.desktop\_action\_user
 
@@ -317,7 +320,7 @@ Recognize text from images and return it in the standard text format.
 
 [Extend a desktop action by manually capturing steps in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/manual-create-desktop-action-ad.md)
 
-[add-desktop-action-ai-agent-1]
+[Add a desktop action tool to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/add-desktop-action-new.md)
 
 [Examples of creating desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/examples-of-agentic-desktop-automation.md)
 

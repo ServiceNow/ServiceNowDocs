@@ -181,9 +181,7 @@ You can assign the allocation to the child locations such as areas, rooms, and s
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

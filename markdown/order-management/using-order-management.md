@@ -9,6 +9,8 @@ last_updated: "2025-09-02"
 reading_time_minutes: 6
 keywords: [use]
 breadcrumb: [Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Order Management

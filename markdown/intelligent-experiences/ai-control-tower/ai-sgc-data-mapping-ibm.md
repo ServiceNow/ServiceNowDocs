@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2026-07-06"
 reading_time_minutes: 1
-breadcrumb: [IBM, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [IBM, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Data mapping for AI Service Graph Connector for IBM

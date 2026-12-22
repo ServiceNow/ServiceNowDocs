@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-mcp-connections.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-09"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
 keywords: [Autonomous Engineer, MCP, Model Context Protocol, external tools, connections]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # MCP connections and Autonomous Engineer
@@ -28,14 +29,14 @@ Autonomous Engineer can use MCP connections at any stage of the workflow. For ex
 
 ## Approve and activate MCP servers
 
-Before you can enable an MCP server in Build Agent, a user with the sn\_ai\_governance.ai\_steward role must approve it as an AI asset in Super Intelligence Control Tower. An administrator without this role can't approve the server. Each MCP server requires this approval, regardless of whether the server is enabled by default. For the approval steps, see [Onboard MCP server approval playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-onboard-mcp-server-approval-playbook.md).
+Before you can enable an MCP server in Build Agent and Autonomous Engineer, a user with the sn\_ai\_governance.ai\_steward role must approve it as an AI asset in Super Intelligence Control Tower. An administrator without this role can't approve the server. Each MCP server requires this approval, regardless of whether the server is enabled by default. For the approval steps, see [Onboard MCP server approval playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-onboard-mcp-server-approval-playbook.md).
 
 The end-to-end flow for making an MCP server available is:
 
 1.  The administrator adds the MCP server as a Workflow Data Fabric \(WDF\) connection.
 2.  A user with the sn\_ai\_governance.ai\_steward role approves the server as an AI asset in Super Intelligence Control Tower.
 3.  You authenticate the connection in Personal Integrations.For details, see [Using the Personal Authentication dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/personal-auth-dashboard.md).
-4.  You enable the MCP server in Build Agent settings.
+4.  You enable the MCP server in Build Agent/Autonomous Engineer settings.
 
 For details on adding the MCP server connection, see the following topics:
 
@@ -74,7 +75,9 @@ You can view the tools available for each connected MCP server in the **MCP serv
 
 ## How to configure MCP connections
 
-For details on configuring MCP connections, see [Connect Build Agent to a supported MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-connct-mcp-server.md). Because Autonomous Engineer shares the Build Agent settings panel, the configuration steps are the same for both products. For more information on MCP connections on the platform, see [Additional connector configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/additional-configs-mcr.md).
+For details on configuring MCP connections, see [Connect Autonomous Engineer to a supported MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-connect-mcp-server.md).
+
+For more information on MCP connections on the platform, see [Additional connector configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/additional-configs-mcr.md).
 
 **Parent Topic:**[Exploring Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/exploring-autonomous-engineer.md)
 

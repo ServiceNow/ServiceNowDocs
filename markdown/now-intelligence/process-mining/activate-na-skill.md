@@ -20,6 +20,8 @@ Activate the Work Notes Analysis skill to be able to use ServiceNow Otto for Pro
 
 Role required: admin
 
+**Important:** This generative AI skill is turned OFF by default.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.

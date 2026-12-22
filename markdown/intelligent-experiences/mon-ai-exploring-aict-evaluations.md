@@ -9,6 +9,7 @@ last_updated: "2026-06-30"
 reading_time_minutes: 6
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, explore]
 breadcrumb: [Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Exploring AI system monitoring
@@ -51,7 +52,7 @@ Activates evaluation scoring, configures metric templates and weights, and manag
 
 </td></tr><tr><td>
 
-AI asset owner
+AI product owner / AI asset owner
 
 </td><td>
 
@@ -79,14 +80,14 @@ In this workflow:
 
 1.  The system administrator installs Control Tower, which includes the Evaluations plugin. The Evaluations plugin enables the evaluation framework, scoring engine, and monitoring components.
 2.  The AI steward activates evaluation scoring for ServiceNow AI systems. For external AI systems, the AI steward generates an API key and configures the external system to send trace data or configures trace connectors to send trace data from a supported cloud platform.
-3.  The AI steward and AI asset owner enable evaluations for individual assets by updating asset records in the Control Tower inventory.
+3.  The AI steward moves the AI systems that they want to evaluate to managed, and then the AI steward and AI asset owner enable evaluation for individual assets in the Control Tower inventory.
 4.  The AI steward configures evaluation metric templates by selecting quality and safety metrics and assigning weights to create a scoring formula.
 5.  The evaluation scoring engine automatically scores a sample of live AI interactions. For ServiceNow AI, the AI Skill Kit Auto Eval engine scores sessions. For external AI, sessions are scored by ServiceNow evaluation models.
 6.  The AI steward and AI asset owner review aggregated quality and safety scores, identify underperforming AI systems, and track trends over time.
-7.  The AI steward and AI Asset owner investigate low-scoring sessions by drilling into session detail, reviewing per-metric scores and judge reasoning, and tracing root causes through individual traces and spans.
+7.  The AI steward and AI asset owner investigate low-scoring sessions by drilling into session detail, reviewing per-metric scores and judge reasoning, and tracing root causes through individual traces and spans.
 8.  The AI steward coordinates with the AI system owner to adjust the agent's configuration, prompts, or tool access based on investigation findings.
 9.  The AI system owner makes adjustments to agents as necessary.
-10. The AI steward and AI Asset owner verify improvements externally at build time and continue verification in Control Tower at run time.
+10. The AI steward and AI asset owner verify improvements externally at build time and continue verification in Control Tower at run time.
 
 ## ServiceNow AI vs. external AI
 
@@ -94,9 +95,9 @@ Both categories use the same evaluation framework, but they differ in data colle
 
 | |ServiceNow AI|External AI|
 |---|-------------|-----------|
-|Data collection|Automatic|Via API key \(ai\_observe.ai\_data\_sender role\) or trace connector|
+|Data collection|Automatic|Via API key \(sn\_ai\_observe.ai\_data\_sender role\) or trace connector|
 |Scoring engine|AI Skill Kit Auto Eval|ServiceNow evaluation models|
-|Default quality metrics|Overall task completeness, Tool calling correctness|Task completion, Answer relevancy|
+|Default quality metrics|Overall task completeness, Tool calling correctness|Agent efficiency, Answer relevancy|
 |Safety metrics|Not available with ServiceNow AI systems|Secrets detection \(additional safety metrics available\)|
 
 ## Where monitoring fits in Control Tower
@@ -115,9 +116,9 @@ Insights depends on inventory, since only managed assets are evaluated. The rela
 |-------|-------|-----|
 |Automatically score live AI interactions without manual review using automated evaluators.|[How evaluation scoring works](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-how-evaluation-scoring-works.md)|AI steward|
 |Define what quality and safety mean for your organization by selecting metrics and assigning weights to create a custom scoring formula.|[Configure an evaluation metric template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-configure-metric-templates.md)|AI steward|
-|Track quality and safety trends over time to catch gradual regressions, not just one-off failures.|[Reviewing quality and safety scores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-reviewing-ai-system-scores.md)|AI steward, AI asset owner|
-|Drill from portfolio-level scores down to a specific span in a trace to pinpoint exactly where an AI system's behavior broke down.|[Investigating low-scoring sessions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-investigating-low-scoring-sessions.md)|AI steward, AI asset owner|
-|Assess the quality and safety performance of a specific AI system by reviewing its scores, metric breakdowns, trends, and evaluated sessions.|[Monitoring an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-asset-monitor.md)|AI steward, AI asset owner|
+|Track quality and safety trends over time to catch gradual regressions, not just one-off failures.|[Reviewing quality and safety scores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-reviewing-ai-system-scores.md)|AI steward, AI product owner|
+|Drill from portfolio-level scores down to a specific span in a trace to pinpoint exactly where an AI system's behavior broke down.|[Investigating low-scoring sessions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-investigating-low-scoring-sessions.md)|AI steward, AI product owner|
+|Assess the quality and safety performance of a specific AI system by reviewing its scores, metric breakdowns, trends, and evaluated sessions.|[Monitoring an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/mon-ai-asset-monitor.md)|AI steward, AI product owner|
 
 ## What to explore next
 

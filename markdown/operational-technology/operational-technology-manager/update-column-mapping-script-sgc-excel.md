@@ -9,7 +9,7 @@ classification: operational-technology-manager
 topic_type: task
 last_updated: "2026-09-09"
 reading_time_minutes: 1
-breadcrumb: [Add a custom column to the staging table, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+breadcrumb: [Customizing the device import process, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
 ---
 
 # Update the column mapping script
@@ -18,7 +18,7 @@ To transfer the custom column data to the Configuration Management Database \(CM
 
 ## Before you begin
 
-Role required: ot\_excel\_import\_user
+Role required: cmdb\_ot\_admin and script\_include\_admin
 
 ## About this task
 
@@ -53,5 +53,5 @@ When you create a key and value, they're typically identical. For example, a cus
 
 Configure the Robust Transform Engine \(RTE\) mapping for the Extract Transform Load \(ETL\). For more information, see [Configure the RTE mapping for ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/complete-rte-mapping-etl-sgc-excel.md).
 
-**Parent Topic:**[Add a custom column to the staging table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/add-custom-column-staging-table.md)
+**Parent Topic:**[Customizing the device import process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/customizing-device-import-proces-sgc-excels.md)
 

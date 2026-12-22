@@ -293,7 +293,7 @@ Conditions
 
 </td><td>
 
-Conditions that, if fulfilled, cause the filter to be applied. For more information about building conditions, see Using the condition builder.To add another condition, select **New Criteria**.
+Conditions that, if fulfilled, cause the filter to be applied. For more information about building conditions, see [Using the condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/create-cond-state-using-cond-build.md).To add another condition, select **New Criteria**.
 
 **Note:** The **Created on** condition is not invoked when running the **Event Management - Evaluate Alert Management Rules** job. Instead, use the **Updated on** condition, because the job detects alerts based on the time they were updated and not on the time they were created.
 

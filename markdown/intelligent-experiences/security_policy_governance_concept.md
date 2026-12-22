@@ -185,13 +185,6 @@ The system collects all active policies where the current user matches the user 
     Use a default-deny approach: create explicit Allow rules for resources you want AI agents to access, rather than relying on implicit allow for unspecified resources.
 
 
--   **[Create a desktop action policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-da-policy.md)**  
-Desktop action policies control which users are subject to resource access rules. Configure a policy to define the user criteria and link the rules that govern automated resource access.
--   **[Create a desktop action access rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-da-access-rule.md)**  
-Configure rules to enforce security boundaries for AI agents in your organization. Resource access rules define which files, folders, websites, and applications AI Desktop Actions can access.
-
-**Parent Topic:**[Configuring AI Desktop Actions for adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ad-adaptive-path-desktop-da.md)
-
 **Related topics**  
 
 

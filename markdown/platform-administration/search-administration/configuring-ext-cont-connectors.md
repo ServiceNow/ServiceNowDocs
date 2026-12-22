@@ -203,6 +203,8 @@ The Custom Connector Gateway external content connector makes a source system's 
 The Docusign external content connector retrieves agreements from envelopes in your Docusign source system and makes their content and metadata searchable in AI Search applications.
 -   **[Dropbox external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/dropbox-external-content-connector.md)**  
 The Dropbox external content connector retrieves files from user folders and team folders in your Dropbox source system and makes their content and metadata searchable in AI Search applications.
+-   **[Drupal on-premise external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/drupal-onprem-external-content-connector.md)**  
+The Drupal on-premise external content connector retrieves basic pages and articles from  in your Drupal on-premise source system and makes their content and metadata searchable in AI Search applications.
 -   **[Fluid Topics external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/fluid-topics-external-content-connector.md)**  
 The Fluid Topics external content connector retrieves Topics, Articles, Publications, and associated content pages delivered through portals in your Fluid Topics source system and makes their content and metadata searchable in AI Search applications.
 -   **[GitHub Enterprise Cloud external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/github-enterprise-cloud-external-content-connector.md)**  
@@ -238,7 +240,7 @@ The SAP SuccessFactors external content connector parses trainings exported from
 -   **[ServiceNow instance external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/servicenow-instance-external-content-connector.md)**  
 The ServiceNow instance external content connector retrieves KB article, Service Catalog item, and incident records \(and their attachments\) from an ServiceNow AI Platform source instance and makes their content and metadata searchable in AI Search applications in your ServiceNow AI Platform destination instance.
 -   **[ServiceNow product documentation external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/servicenow-product-documentation-external-content-connector.md)**  
-The ServiceNow® product documentation external content connector retrieves topics from the ServiceNow product documentation and makes their content and metadata searchable in AI Search applications.
+The ServiceNow product documentation external content connector retrieves topics from the ServiceNow product documentation and makes their content and metadata searchable in AI Search applications.
 -   **[Slack external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/slack-external-content-connector.md)**  
 The Slack external content connector retrieves attachments from public channels in your Slack source system and makes their content and metadata searchable in AI Search applications.
 -   **[Smartsheet external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/smartsheet-external-content-connector.md)**  
@@ -273,6 +275,8 @@ Include searchable content retrieved by an external content connector in your Se
 Check that connection settings and source system permissions are correctly specified for your external content connector. Perform this task to verify whether permission changes or revocations affect the connector's ongoing or scheduled crawls.
 -   **[Resolve health issues for an external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/resolve-health-issues-external-content-connector.md)**  
 View and resolve connector health issues using the connector health dashboard in the external content connector editor.
+-   **[Cloning considerations for External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/cloning-considerations-external-content-connectors.md)**  
+After you clone an instance, external content connectors that require authentication need their credentials reconfigured on the target instance before they can work again.
 
 **Parent Topic:**[External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/search-administration/ext-cont-connectors-landing-page.md)
 

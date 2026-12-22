@@ -57,8 +57,10 @@ A ServiceNow administrator assigns owners, co-owners, and approvers.
 
     The changes are visible after an approval by one approver. The template can't be edited until after an approver either approves or rejects the approval request.
 
-    **Note:** Comments are visible as comments in the **Activity** tab.
+    **Note:**
 
+    -   When the template is published for the first time, an approval request is not sent to the approver. For subsequent changes made after the initial publish, publishing those changes triggers an approval request to the approver.
+    -   Comments are visible as comments in the **Activity** tab.
 -   **Cancel approval request**
 
     The owner or any of the co-owners can cancel the approval request.

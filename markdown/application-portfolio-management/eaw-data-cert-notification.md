@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-05-15"
 reading_time_minutes: 2
-breadcrumb: [Working with data certification, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with data certification, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Data certification task notifications
@@ -46,6 +46,4 @@ After a certification task is created and notifications are enabled, the system 
 When you receive a due date notification, use the task number in the email subject to locate the certification task. For information about reviewing and completing certification tasks, see [Review and certify data certification tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-approve-data-cert-tasks.md).
 
 After the task is closed, no further notifications are sent for that task.
-
-**Parent Topic:**[Working with data certification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-work-with-data-cert.md)
 

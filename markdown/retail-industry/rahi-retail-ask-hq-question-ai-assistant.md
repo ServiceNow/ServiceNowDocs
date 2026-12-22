@@ -9,6 +9,7 @@ last_updated: "2026-09-23"
 reading_time_minutes: 1
 keywords: [store inquiry, AI assistant, Retail MCP Server, HQ question]
 breadcrumb: [Retail MCP Server, Configure, Retail]
+category: translation-type:source
 ---
 
 # Ask HQ a question from your AI assistant
@@ -53,5 +54,5 @@ To see HQ's answer or reply to a question from HQ, see [Track and update your ca
 
 [Retail MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-mcp-server-overview.md)
 
-[Manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md)
+[Create and manage store inquiries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-inquiries.md)
 

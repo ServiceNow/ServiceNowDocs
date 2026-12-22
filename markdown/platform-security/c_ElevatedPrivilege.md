@@ -36,6 +36,12 @@ To grant the admin role to a user, the granting user must also have the admin ro
 
 **Warning:** The use of elevated privilege on an admin role is not supported. Instead, require admins to manually elevate, see [Force administrators to manually elevate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/t_ForceAdmManElev.md)
 
+The admin role overrides role checks for global roles. A script that checks a role with `gs.hasRole()` returns true for a user with the admin role. The admin role doesn't grant scoped application roles, such as `sn_hr_core.admin`, so a check for a scoped role returns false unless the user has that role.
+
+## Internal integration users
+
+Select the **Internal Integration User** check box on a user record to designate the user as a service account. Accounts with this field set to `true` don't populate data in the Machine Identity Console.
+
 ## The security\_admin role
 
 In the base system, the security\_admin role is the only role that has elevated privileges. This role is automatically assigned to the user who is the default System Administrator \(admin\) user. It provides access to [ACLs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/access-control/access-control-rules.md) and [High Security Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/c_HighSecuritySettings.md).

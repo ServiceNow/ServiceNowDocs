@@ -9,6 +9,7 @@ last_updated: "2026-07-08"
 reading_time_minutes: 1
 keywords: [Field Service for Audit, fsm audit data model, wm\_audit\_task, data model]
 breadcrumb: [Reference, Retail]
+category: translation-type:source
 ---
 
 # Field Service for Audit data model

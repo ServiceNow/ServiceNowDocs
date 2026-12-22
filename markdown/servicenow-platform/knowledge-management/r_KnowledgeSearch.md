@@ -28,7 +28,7 @@ Search results include only articles and questions you are authorized to read. T
 
 Sort knowledge content by relevancy, most recent update, or number of views.
 
-Filter results using the check boxes that appear. Filtering options appear depending on the search text.
+Filter results using the check boxes that appear. Filtering options appear depending on the search text.\[Omitted video\]
 
 <table id="table_p1c_md5_1r"><thead><tr><th>
 

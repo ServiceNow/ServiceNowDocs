@@ -18,7 +18,7 @@ Enable the JWT Bearer Grant token authentication by attaching a valid Java Key S
 
 ## Before you begin
 
-Login to your ServiceNow instance to perform the following procedure.
+Log in to your ServiceNow instance to perform the following procedure.
 
 -   Valid Java Key Store certificate
 -   Role required: admin
@@ -37,9 +37,9 @@ Login to your ServiceNow instance to perform the following procedure.
 
     For more information, see [Configure OAuth application in Microsoft Azure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/configure-oauth-application-in-microsoft-azure.md).
 
-5.  Click **Validate Stores/Certificates**.
+5.  Select **Validate Stores/Certificates**.
 
-6.  Click **Update**.
+6.  Select **Update**.
 
 
 **Parent Topic:**[Using Certificates for authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/using-certificates-for-authentication.md)

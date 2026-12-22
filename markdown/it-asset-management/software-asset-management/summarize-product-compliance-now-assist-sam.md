@@ -84,15 +84,15 @@ When you run reconciliation with grouping, product summarization and recommended
 
 6.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d276842e269">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d281555e269">
 
 Action
 
-</th><th align="left" id="d276842e272">
+</th><th align="left" id="d281555e272">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d276842e278">
+</th></tr></thead><tbody><tr><td id="d281555e278">
 
 **Copy to clipboard icon**
 
@@ -100,7 +100,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d276842e287">
+</td></tr><tr><td id="d281555e287">
 
 **Refresh icon**
 
@@ -108,7 +108,7 @@ Copies the summary to a clipboard.
 
 Regenerates the product summary and recommended actions.
 
-</td></tr><tr><td id="d276842e296">
+</td></tr><tr><td id="d281555e296">
 
 **Feedback**
 

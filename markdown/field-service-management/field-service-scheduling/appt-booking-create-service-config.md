@@ -8,7 +8,7 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
 ---
 
@@ -20,11 +20,11 @@ Service-level appointment booking enables customers to easily schedule specific 
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
-Verify you have an active application configuration \(**Field Service Order Configuration or Field Service Task Configuration**\) set up. You can create multiple service-level configuration within an application-level configuration.
+Verify you have an active application configuration \(**Field Service Order Configuration or Field Service Task Configuration**\) set up. For more information, see [Create or modify an application configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appt-booking-create-app-config.md).
 
 ## About this task
 
-To use the appointment booking feature, administrators must create a configuration for each service that is available to customers. In the service configuration, administrators can select a schedule from the **Schedules** list and set it as **Excluded** to exclude it from appointment availability.
+To use the appointment booking feature, administrators must create a configuration for each service that is available to customers. In the service configuration, administrators can select a schedule from the **Schedules** list and set it as **Excluded** to exclude it from appointment availability. You can create multiple service-level configuration within an application-level configuration.
 
 **Note:**
 
@@ -32,10 +32,10 @@ Appointment Booking determines work and travel duration for appointment booking 
 
 1.  **Appointment schedule override**: This takes the highest priority.
 
-    The appointment schedule override lets you define work and travel duration for a specific territory, specific days, or specific date ranges.
+    The appointment schedule override lets you define work and travel duration for a specific territory, specific days, or specific date ranges. For more information, see [Create an Appointment Schedule Override](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-sched-override.md).
 
-2.  **Appointment schedule**: If no schedule override exists, the system uses the duration defined in Appointment schedule at a territory level.
-3.  **Work order task**: If the **Use task duration** option is enabled and no appointment schedule defined, Appointment Booking uses the durations from the work order task.
+2.  **Appointment schedule**: If no schedule override exists, the system uses the duration defined in Appointment schedule at a territory level. For more information, see [Create an Appointment schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-appt-sched.md).
+3.  **Work order task**: If the **Use task duration** option is enabled in the service configuration and no appointment schedule defined, Appointment Booking uses the durations from the work order task.
 4.  **Appointment service configuration**: If none of the above are defined, Appointment Booking uses the work duration and travel duration configured in the appointment service configuration.
 
 ## Procedure
@@ -124,7 +124,7 @@ Allow overbooking
 
 Option to allow overbooking of appointments for the configured slots.**Note:**
 
--   This option is available when Use appointment schedule is selected.
+-   This option is available when **Use appointment schedule** is selected.
 -   Only users with the roles defined in the roles\_allowed\_to\_overbook system property can enable overbooking of appointments.
 
 
@@ -302,11 +302,11 @@ Estimated time needed to complete all tasks created by the record producer. This
 
 </td></tr><tr><td>
 
-Use duration from template or task
+Use task duration
 
 </td><td>
 
-Ignore the work duration configured in the service configuration and use the duration from the template or task.-   FALSE \(default\): Use the duration as set in the Work duration field.The sum of work and travel durations must be less than or equal to the appointment window to show available slots.
+Ignore the work duration configured in the service configuration and use the duration from the template or task.-   FALSE \(default\): Use the duration as set in the Work duration field. The sum of work and travel durations must be less than or equal to the appointment window to show available slots.
 -   TRUE: Ignore manually configured work and travel durations. Instead, use values from templates or tasks.
 
 

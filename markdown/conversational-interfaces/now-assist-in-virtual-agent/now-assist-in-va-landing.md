@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Conversational Interfaces]
+category: translation-type:source
 ---
 
 # ServiceNow Otto for Virtual Agent
@@ -36,7 +37,7 @@ For an introduction to building a Virtual Agent with ServiceNow Otto, watch this
 
 </td></tr><tr><td>
 
-Analyze\[Omitted image "bus-performance-forecasting-2.svg"\] Alt text:Monitor the performance of ServiceNow Otto for Virtual Agent.
+[Analyze\[Omitted image "bus-performance-forecasting-2.svg"\] Alt text:Monitor the performance of ServiceNow Otto for Virtual Agent.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/ai-engagement-analytics.md)
 
 </td><td>
 

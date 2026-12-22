@@ -1,20 +1,21 @@
 ---
 title: Microsoft Exchange Online integration
-description: For the Microsoft Exchange Online integration application by ServiceNow, the ServiceNow AI Platform Security Incident Response \(SIR\) product is integrated with the Microsoft Exchange Online service, one of the cloud-based services in the Microsoft Office 365 suite of products. Your Security Operation Center \(SOC\) analyst can search your corporate email environment for security-related threats and remove and remediate phishing emails with email search and delete capabilities.
+description: For the Microsoft Exchange Online integration application by ServiceNow, the ServiceNow AI Platform Security Incident Response \(SIR\) product is integrated with the Microsoft Exchange Online service, one of the cloud-based services in the Microsoft Office 365 suite of products. Your Security Operations Center \(SOC\) analyst can search your corporate email environment for security-related threats and remove and remediate phishing emails with email search and delete capabilities.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/ms-exchange-online-lookups.html
 release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Microsoft Exchange Online, observable enrichment, email security]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Microsoft Exchange Online integration
 
-For the Microsoft Exchange Online integration application by ServiceNow, the ServiceNow AI Platform® Security Incident Response \(SIR\) product is integrated with the Microsoft Exchange Online service, one of the cloud-based services in the Microsoft Office 365 suite of products. Your Security Operation Center \(SOC\) analyst can search your corporate email environment for security-related threats and remove and remediate phishing emails with email search and delete capabilities.
+For the Microsoft Exchange Online integration application by ServiceNow, the ServiceNow AI Platform® Security Incident Response \(SIR\) product is integrated with the Microsoft Exchange Online service, one of the cloud-based services in the Microsoft Office 365 suite of products. Your Security Operations Center \(SOC\) analyst can search your corporate email environment for security-related threats and remove and remediate phishing emails with email search and delete capabilities.
 
 ## Overview of Microsoft Exchange Online integration
 

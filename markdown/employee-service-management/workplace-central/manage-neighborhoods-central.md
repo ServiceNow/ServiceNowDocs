@@ -36,15 +36,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 4.  Manage the neighborhoods based on your requirement.
 
-<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d734051e101">
+<table id="choicetable_zfx_yfn_g3c"><thead><tr><th align="left" id="d745232e101">
 
 Action
 
-</th><th align="left" id="d734051e104">
+</th><th align="left" id="d745232e104">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d734051e110">
+</th></tr></thead><tbody><tr><td id="d745232e110">
 
 **Filter neighborhoods**
 
@@ -52,7 +52,7 @@ Steps
 
 You can filter, sort, and group the neighborhoods in the list using filters. For more information about filters, see [Filters and breadcrumbs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/c_UsingFiltersAndBreadcrumbs.md).
 
-</td></tr><tr><td id="d734051e123">
+</td></tr><tr><td id="d745232e123">
 
 **Create a neighborhood**
 
@@ -66,7 +66,7 @@ For a description of the field values, see the Neighborhood Form table in [Creat
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d734051e159">
+</td></tr><tr><td id="d745232e159">
 
 **Edit neighborhood details**
 
@@ -84,6 +84,8 @@ For a description of the field values, see the Neighborhood Form table in [Creat
 </table>
 -   **[Manage a single neighborhood](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/manage-single-neighborhood.md)**  
 Edit the details of a neighborhood like the spaces, workplace profiles, space assignment tasks, and user assignment rules.
+-   **[Restrict a neighborhood to its assigned users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/restrict-a-neighborhood.md)**  
+Restrict a neighborhood so that only the users assigned to it can use its spaces, for example to reserve a business group's spaces for that group.
 
 **Parent Topic:**[Working with Space Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/workplace-central/working-with-space-planning.md)
 

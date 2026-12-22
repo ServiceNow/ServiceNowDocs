@@ -1,14 +1,14 @@
 ---
 title: ITSM MCP Server release notes
-description: The ServiceNow ITSM MCP Server application connects an AI-enabled Model Context Protocol \(MCP\) client application to your ServiceNow environment using the ITSM MCP Server. This connection enables incident and change management for service desk agents and IT managers, and enables requesters to check and manage their own tickets.Some of the ITSM MCP tools have been renamed and have also been made available to fulfillers and requesters in ITSM MCP Server in this release. Manage incidents, change requests, request items, and on-call schedules with the ITSM MCP Server. Empower requesters to handle their own tickets and access shared tools for approvals and ITSM data queries.
+description: The ServiceNow ITSM MCP Server application connects an AI-enabled Model Context Protocol \(MCP\) client application to your ServiceNow environment using the ITSM MCP Server. This connection enables incident and change management for service desk agents and IT managers, and enables requesters to check and manage their own tickets.An additional role has been added to some of the ITSM MCP Server change management tools. The requester.escalate tool has been removed in the ITSM MCP Server in this release. Use the incident.create\_incident to create incidents directly.Some of the ITSM MCP tools have been renamed and have also been made available to fulfillers and requesters in ITSM MCP Server in this release. Manage incidents, change requests, request items, and on-call schedules with the ITSM MCP Server. Empower requesters to handle their own tickets and access shared tools for approvals and ITSM data queries.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/itsm-mcp-server-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-08-25"
 reading_time_minutes: 4
-keywords: [ITSM MCP Server, Model Context Protocol, incident management, change management, ITSM MCP Server, ITSM MCP Server, change management, service catalog, change.query, change.relation, change.analyze]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+keywords: [ITSM MCP Server, Model Context Protocol, incident management, change management, ITSM MCP Server, ITSM MCP Server, ITSM MCP Server, change management, service catalog, change.query, change.relation, change.analyze]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # ITSM MCP Server release notes
@@ -43,6 +43,31 @@ See [ITSM MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDoc
 
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/it-service-management-rn-landing.md)
+
+## Australia Patch 10 and App version 3.5
+
+An additional role has been added to some of the ITSM MCP Server change management tools. The requester.escalate tool has been removed in the ITSM MCP Server in this release. Use the incident.create\_incident to create incidents directly.
+
+### What's new
+
+-   **[ITSM MCP Server tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/itsm-mcp-server-tools-reference.md)**
+
+    Use the **incident.create\_incident** tool to create incidents using the REST API without invoking any additional checks or agents.
+
+
+### What's changed
+
+-   **[Changes to the ITSM MCP Server tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/itsm-mcp-server-tools-reference.md)**
+
+    The itil role has been added to the change.query and change.relation ITSM MCP Server change management tools.
+
+
+### What's deprecated or removed
+
+-   **[Removed sn\_itsm\_mcp\_server.request.escalate tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/manage-employee-experience-itsm-mcp-server.md)**
+
+    The **sn\_itsm\_mcp\_server.request.escalate** tool has been removed.
+
 
 ## Australia Patch 7 and Version 3.3
 
@@ -99,7 +124,7 @@ Manage incidents, change requests, request items, and on-call schedules with the
 
     For example:
 
-    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.create_incident`.
+    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.incident.create`.
     -   Escalate an incident's urgency with a mandatory reason using `requester.escalate`.
     -   Add customer-visible comments to your open incidents or requested items using `requester.add_comment`.
 -   **[Managing on-call schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/manage-on-call-schedule-itsm-mcp-server.md)**

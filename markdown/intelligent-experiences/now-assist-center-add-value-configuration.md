@@ -29,6 +29,8 @@ Role required: sn\_na\_center.nac\_admin
 
 Value configurations define the data used to calculate business value metrics for each AI asset on the Business Value dashboard. Each configuration specifies the asset, average time saved per execution, and average hourly rate, which are used to calculate the total time saved and total cost saved displayed on the dashboard.
 
+**Note:** A domain can have up to 30 value configurations. If you try to add a 31st, the message `Cannot add more than 30 benchmarks` appears and the configuration isn't saved.
+
 **Note:** This topic describes the AI Admin Center feature based on the Next Experience UI. If you're using the Lux user experience for AI Admin Center, see the Lux UI version of this topic.
 
 ## Procedure

@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configure scoring profiles, Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure scoring profiles, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Add or edit a scoring profile
@@ -34,15 +34,10 @@ Role required: sn\_apm.apm\_admin
     -   To update details of an existing scoring profile, select the scoring profile.
 6.  On the form, fill in the fields.
 
-    For field information, see [Create scoring profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/create-new-scoring-profile-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/create-new-scoring-profile-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/create-new-scoring-profile-form.md).
 
 7.  Select **Save**.
 
-
--   **[Attach a profile indicator to a scoring profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-attach-profile-indicators-with-application-scoring-profiles.md)**  
-You must associate scoring profiles with profile indicators.
-
-**Parent Topic:**[Configure scoring profiles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-setup-scroring-prof.md)
 
 **Related topics**  
 

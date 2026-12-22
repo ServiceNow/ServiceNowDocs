@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/mobile/configure-lens-launcher-button.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 breadcrumb: [Configuring Otto, ServiceNow Otto for Mobile, Mobile Platform]
 ---
@@ -18,11 +18,13 @@ Add a ServiceNow AI Lens button to input form screens to enable users to quickly
 
 Role required: admin
 
-**Note:**
+**Note:** ServiceNow AI Lens is currently not supported in ALP / Quick Actions. This means:
 
-ServiceNow AI Lens is currently not supported in ALP / Quick Actions and is only supported on input form screens that use the screen presentation style.
+-   A Lens launcher function can't be added to an applet launcher's Quick Actions menu.
+-   The Lens launcher button will not display on an input form screen that is opened from a quick action, even if the screen has a Lens launcher button configured.
+-   To make the Lens launcher button available, open the input form screen from a supported location, such as a button on a record screen.
 
-If any Inputs in an input form screen have the **DisableAILensAutoFill** attribute set to true, the input won’t be updated.
+**Note:** If any Inputs in an input form screen have the **DisableAILensAutoFill** attribute set to true, the input won’t be updated.
 
 ## Procedure
 
@@ -42,15 +44,15 @@ If any Inputs in an input form screen have the **DisableAILensAutoFill** attribu
 
 5.  Select **New** under the function instance option that corresponds to where you want the button to appear, then complete the fields in the **Function instance** form.
 
-<table><thead><tr><th align="left" id="d111946e144">
+<table><thead><tr><th align="left" id="d112949e152">
 
 Option
 
-</th><th align="left" id="d111946e147">
+</th><th align="left" id="d112949e155">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d111946e153">
+</th></tr></thead><tbody><tr><td id="d112949e161">
 
 **__Top icon function instances__**
 
@@ -62,7 +64,7 @@ Creates a button in the top header. -   **Name** — Enter a name for the functi
 -   **Function** — Select **New** to display the function form.
 
 
-</td></tr><tr><td id="d111946e189">
+</td></tr><tr><td id="d112949e197">
 
 **__Top menu function instances__**
 

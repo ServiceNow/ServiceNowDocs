@@ -37,12 +37,12 @@ Business users can define how a business process should be handled by using a ta
 
 Task plan templates enable you to define the repeatable tasks that are routinely performed for specific business processes. When you apply the template, either to an existing case or to a new case, the system automatically creates the tasks defined in the template.
 
-For example, a bank can use a task plan template to onboard new customers. An onboarding task plan template can include tasks similar to the following:
+For example, an auditor can use a task plan template to check that pay changes were authorized and processed correctly. A payroll change audit task plan template can include tasks similar to the following:
 
--   Gather customer information
--   Scan customer documents
--   Check customer credit score
--   Send welcome packet
+-   Select a sample of pay rate changes from the period
+-   Match each change to its signed change request and HR approval
+-   Verify that payroll shows the approved rate and effective date
+-   Report unapproved or inaccurate changes
 
 ## Task Plan Templates plugin
 
@@ -189,7 +189,7 @@ A reusable framework that you can use to define and generate a sequence of tasks
 
 </td><td>
 
-A bank that is onboarding a new client can use a task plan template to define tasks such as identity verification, AML checks, document collection, and account setup. Those tasks can then be automatically created for onboarding cases.
+In a payroll change audit, an auditor checks that pay changes were authorized and processed correctly. The template defines four tasks: Select, Match, Verify, and Report.
 
 </td></tr><tr><td>
 
@@ -203,8 +203,10 @@ A template item can include conditions and predefined data that is used during t
 
 </td><td>
 
-An onboarding task plan template can include template items such as the following:-   Perform anti-money laundering \(AML\) task
--   Send welcome packet
+A payroll change audit task plan template can include the following template items:-   Select: Picks a sample of pay rate changes from the period.
+-   Match: Finds the signed change request and HR approval for each change.
+-   Verify: Confirms that payroll shows the approved rate and effective date.
+-   Report: Flags unapproved or inaccurate changes and recommends a fix.
 
 </td></tr><tr><td>
 
@@ -216,7 +218,7 @@ Conditions that determine if a task should be created when the task plan templat
 
 </td><td>
 
-A template item to "Send welcome packet" can include a condition such as "If applicant address is not empty."Based on this condition, if the applicant has provided an address, a 'Send welcome packet" task would be created.
+The Report template item can include a condition such as "Change isn't approved or rate is inaccurate."Based on this condition, if the audit finds a problem, a Report task is created to flag it.
 
 </td></tr></tbody>
 </table>

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Sales Agreement Management
@@ -16,7 +18,7 @@ Use the Sales Agreement Management application to create sales agreements betwee
 
 ## Activate Sales Agreement Management
 
-As an admin, you can activate the following plugins to enable users to create and manage sales agreements. For more information, see [Activate a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_ActivateAPlugin.md).
+As an admin, you can activate the following plugins to enable users to create and manage sales agreements. For more information, see .
 
 <table id="table_dz4_d2c_wbc"><thead><tr><th>
 

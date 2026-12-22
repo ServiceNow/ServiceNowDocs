@@ -12,6 +12,8 @@ reading_time_minutes: 2
 keywords: [Contract review, AI contract analysis, Expert review, Manual review, Contract compliance, Otto Contract Management]
 audience: [sn\_cm\_core.contract\_fulfiller, sn\_cm\_core.contract\_reviewer]
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review contract document

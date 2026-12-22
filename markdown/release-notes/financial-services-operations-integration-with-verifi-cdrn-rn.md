@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-04-03"
 reading_time_minutes: 2
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Financial Services Operations Integration with Verifi release notes

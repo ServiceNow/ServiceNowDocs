@@ -9,6 +9,7 @@ last_updated: "2026-08-18"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Configure trace data retention and access
@@ -25,21 +26,21 @@ By default, session, trace, and span data is retained for 30 days. If your organ
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  Select the **Trace data retention and access** sub-tab.
 
 3.  Choose a trace retention option.
 
-<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d203085e109">
+<table id="choicetable_xh1_qdf_hkc"><thead><tr><th align="left" id="d220519e111">
 
 Option
 
-</th><th align="left" id="d203085e112">
+</th><th align="left" id="d220519e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d203085e118">
+</th></tr></thead><tbody><tr><td id="d220519e120">
 
 **Don't keep traces**
 
@@ -51,7 +52,7 @@ Permanently delete session, trace, and span data after approximately 1 day, once
 -   Actionable insights from AI Skill Kit are turned off.
 
 
-</td></tr><tr><td id="d203085e149">
+</td></tr><tr><td id="d220519e151">
 
 **Keep traces for scoring**
 

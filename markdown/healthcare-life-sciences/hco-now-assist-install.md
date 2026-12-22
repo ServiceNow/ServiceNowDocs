@@ -35,5 +35,5 @@ Role required: admin
 
 ## What to do next
 
-Enable the “Request care team assistance” agentic workflow to create care team cases using Virtual Agent in Care Team Mobile or Care Team Portal.
+[Configuring ServiceNow Otto for Care Team Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/healthcare-life-sciences/configuring-now-assist-hcls.md)
 

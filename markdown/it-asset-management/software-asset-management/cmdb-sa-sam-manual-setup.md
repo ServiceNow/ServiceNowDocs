@@ -1,13 +1,13 @@
 ---
 title: Set up the SAM advisor dashboard manually
-description: If the SAM advisor dashboard was not configured automatically, set it up manually by selecting the software products that define the SAM advisor scope.
+description: Configure the dashboard by selecting the software products that define its scope.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/cmdb-sa-sam-manual-setup.html
 release: australia
 product: Software Asset Management
 classification: software-asset-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-10"
 reading_time_minutes: 2
 keywords: [manual dashboard setup, select software products, SAM advisor scope, Select software products dialog box, software product selection]
 breadcrumb: [Get started with dashboard setup, Set up advisor, Use SAM advisor, Software Asset Management, IT Asset Management, Asset Management]
@@ -15,7 +15,7 @@ breadcrumb: [Get started with dashboard setup, Set up advisor, Use SAM advisor, 
 
 # Set up the SAM advisor dashboard manually
 
-If the SAM advisor dashboard was not configured automatically, set it up manually by selecting the software products that define the SAM advisor scope.
+Configure the dashboard by selecting the software products that define its scope.
 
 ## Before you begin
 

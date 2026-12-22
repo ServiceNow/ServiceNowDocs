@@ -21,7 +21,7 @@ To perform billing download for Google Cloud, you need specific roles and permis
 Roles required:
 
 -   On the Google Cloud Console: Google Cloud administrator.
--   Cloud Cost Management: insights\_admin \[sn\_clin\_core.insights\_admin\] or admin.
+-   Cloud Cost Management: Insights admin \(sn\_clin\_core.insights\_admin\) or admin.
 
 ## About this task
 

@@ -16,7 +16,7 @@ breadcrumb: [ServiceNow Otto for Process Mining, Use, Process Mining, Platform A
 
 Configure ServiceNow Otto for Process Mining to use the feature.
 
-## ServiceNow Otto for Process Mining plugin
+Verify that you’re entitled to the AI features that you plan to use for Process Mining.
 
 -   **[Working with work notes using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/process-mining/worknotes.md)**  
 To work effectively with work notes analysis using AI, you must activate the Work Notes Analysis skill and configure work notes analysis for the process table.

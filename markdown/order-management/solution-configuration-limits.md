@@ -9,6 +9,8 @@ last_updated: "2026-03-26"
 reading_time_minutes: 1
 keywords: [solution configuration limits, hierarchy depth, maximum configurations, field mapping constraints]
 breadcrumb: [ServiceNow CPQ, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Solution configuration limits

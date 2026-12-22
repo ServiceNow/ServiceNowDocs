@@ -34,7 +34,7 @@ Role required: sn\_si.analyst
 
 5.  Select **Delete**.
 
-    A confirmation messages appears.
+    A confirmation message appears.
 
 6.  Select **Delete** to delete the report.
 

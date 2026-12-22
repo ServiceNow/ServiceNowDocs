@@ -9,6 +9,7 @@ classification: proactive-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [Process Mining projects, proactive analytics suggestions, Process Mining suggestions, Process Mining project creation, suggestion cards, insights panel]
 breadcrumb: [Insights on dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

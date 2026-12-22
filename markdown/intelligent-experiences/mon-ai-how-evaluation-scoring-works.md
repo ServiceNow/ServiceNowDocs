@@ -9,6 +9,7 @@ last_updated: "2026-06-30"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # How evaluation scoring works
@@ -75,7 +76,7 @@ You don't have to include every evaluated metric in your metric template. Metric
 
 Control Tower also evaluates a set of security metrics that assess risks specific to AI system inputs and outputs, such as prompt injection attempts and exposed personal data. Security metrics serve a different purpose than quality and safety metrics: they identify risks rather than measure performance.
 
-Security metrics aren't available in monitoring metric templates and don't contribute to composite quality or safety scores. For details on security metrics, see [Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-sec-configuring.md).
+Security metrics aren't available in monitoring metric templates and don't contribute to composite quality or safety scores. For details on security metrics, see [Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-sec-configuring.md).
 
 ## When a metric in your template isn't evaluated
 

@@ -46,15 +46,15 @@ For ADO pipelines, pull requests can be managed for ADO coding source.
 
 2.  Perform the following steps based on your orchestration tool.
 
-<table id="choicetable_khj_xzd_vyb"><thead><tr><th align="left" id="d296469e222">
+<table id="choicetable_khj_xzd_vyb"><thead><tr><th align="left" id="d380999e222">
 
 Orchestration tool
 
-</th><th align="left" id="d296469e225">
+</th><th align="left" id="d380999e225">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d296469e231">
+</th></tr></thead><tbody><tr><td id="d380999e231">
 
 **Jenkins**
 
@@ -64,7 +64,7 @@ Steps
 2.  Select the **Pull Request Pipeline Tracking Check** option.
 
 
-</td></tr><tr><td id="d296469e258">
+</td></tr><tr><td id="d380999e258">
 
 **GitHub Actions**
 
@@ -75,7 +75,7 @@ Steps
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d296469e291">
+</td></tr><tr><td id="d380999e291">
 
 **ADO**
 

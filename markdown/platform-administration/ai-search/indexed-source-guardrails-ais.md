@@ -7,8 +7,8 @@ release: australia
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-11-10"
-reading_time_minutes: 4
+last_updated: "2026-11-17"
+reading_time_minutes: 5
 breadcrumb: [Indexed sources, Configure, AI Search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
@@ -40,7 +40,7 @@ AI Search indexes the most recently modified records from the indexed source tab
 
 ## Modifying guardrail settings
 
-A ServiceNow® employee can modify guardrail settings for your instance as follows:
+A ServiceNow employee can modify guardrail settings for your instance as follows:
 
 -   Override the base system record-count limits for the Task and Alert table guardrails
 -   Create custom guardrails to limit the maximum number of records indexed from other source tables
@@ -70,7 +70,7 @@ Search performance for AI Search is affected by several customer-controlled fact
 
 -   **Indexing frequency**
 
-    The more often your indexed content is synchronized and updated, the more often search will compete with indexing for compute resources, increasing search response time. This is especially pertinent for indexed sources with frequently modified fields.
+    The more often your indexed content is synchronized and updated, the more often search will compete with indexing for compute resources, increasing search response time. This is especially pertinent for indexed sources with frequently modified fields. To reduce index events from frequently modified fields that aren't searched, define **no\_text\_index** field settings for them. For details on this field setting, see [List of AI Search indexed source field settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/field-settings-list-ais.md).
 
 
 ## Indexed source retention policies and filter conditions

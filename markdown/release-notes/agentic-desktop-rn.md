@@ -1,13 +1,13 @@
 ---
 title: AI Desktop Actions release notes
-description: The ServiceNow AI Desktop Actions application enables you to automate repetitive tasks on your desktop and web. These desktop actions are executed by AI agents created in AI Agent Studio.Adaptive desktop actions now automatically record your steps and convert them into reusable action blocks, powered by Claude Sonnet 4.6. AI-powered search instantly suggests matching actions for similar tasks, eliminating repetitive work and accelerating automation.Adaptive path AI Desktop Actions now gather stored credentials and dynamic parameters automatically, attach and track files during a task, and start faster with fewer stray browser tabs.Long-running sessions now preserve context by automatically summarizing older step history. Three new system properties are added to manage the compaction feature.A streamlined automation creation journey now enables users to request automations from Task Mining for desktop activities, generate them in Automation Center, automatically create AI agents configured with these desktop action tools, and deploy them directly from AI Agent Studio.Record on-screen task desktop actions, validate anchor positions, and generate screen contexts using AI. Provide dynamic values, such as credentials and user-specific inputs to on-screen task desktop actions by creating Desktop action parameter records.Agentic Desktop is rebranded as AI Desktop Actions, get a quick overview of the application by using the onboarding wizard, and use the ServiceNow Web Automation chrome extension for AI agent to interact with web applications.Enhanced error and informational messaging provides better guidance during desktop action testing and troubleshooting. A new Delete button enables quick screen removal from the image canvas, and a Test button in the Design tab allows direct screen testing while designing desktop actions.The Application field in the Details tab is now optional and descriptions for Excel, Word, PDF, and System Actions connectors are enhanced.
+description: The ServiceNow AI Desktop Actions application enables you to automate repetitive tasks on your desktop and web. These desktop actions are executed by AI agents created in AI Agent Studio.This release adds reusable skills for adaptive desktop actions for web, controlled by a new system property. Many AI assets are also turned off by default.Adaptive desktop actions now automatically record your steps and convert them into reusable action blocks, powered by Claude Sonnet 4.6. AI-powered search instantly suggests matching actions for similar tasks, eliminating repetitive work and accelerating automation.Adaptive path AI Desktop Actions now gather stored credentials and dynamic parameters automatically, attach and track files during a task, and start faster with fewer stray browser tabs.Long-running sessions now preserve context by automatically summarizing older step history. Three new system properties are added to manage the compaction feature.A streamlined automation creation journey now enables users to request automations from Task Mining for desktop activities, generate them in Automation Center, automatically create AI agents configured with these desktop action tools, and deploy them directly from AI Agent Studio.Record on-screen task desktop actions, validate anchor positions, and generate screen contexts using AI. Provide dynamic values, such as credentials and user-specific inputs to on-screen task desktop actions by creating Desktop action parameter records.Agentic Desktop is rebranded as AI Desktop Actions, get a quick overview of the application by using the onboarding wizard, and use the ServiceNow Web Automation chrome extension for AI agent to interact with web applications.Enhanced error and informational messaging provides better guidance during desktop action testing and troubleshooting. A new Delete button enables quick screen removal from the image canvas, and a Test button in the Design tab allows direct screen testing while designing desktop actions.The Application field in the Details tab is now optional and descriptions for Excel, Word, PDF, and System Actions connectors are enhanced.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/agentic-desktop-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 11
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 12
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # AI Desktop Actions release notes
@@ -52,6 +52,30 @@ See [AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 
 **Parent Topic:**[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/intelligent-experiences-rn-landing.md)
+
+## December 2026
+
+This release adds reusable skills for adaptive desktop actions for web, controlled by a new system property. Many AI assets are also turned off by default.
+
+### What's new
+
+-   **[New system property added](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/components-installed-with-agentic-desktop.md)**
+
+    The sn\_naa.adaptive\_learning.enabled system property controls recording and replay of reusable skills for adaptive desktop actions. The default value is `false`. With the property set to `false`, steps aren't recorded or replayed.
+
+
+### What's changed
+
+-   **AI assets default OFF**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, and agentic workflows\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents and agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+-   **[Reuse recorded steps in adaptive desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/wa-reusable-skills.md)**
+
+    Adaptive desktop actions for web can now learn from their own successful runs and replay what they learned. Set the system property sn\_naa.adaptive\_learning.enabled to `true` to turn on this feature.
+
+    -   When a run succeeds, the steps are recorded as reusable skills for that website.
+    -   When a goal targets a website that has recorded skills, the steps the goal needs are replayed directly.
 
 ## October 2026
 

@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 2
 breadcrumb: [Track and monitor store plans, Retail]
+category: translation-type:source
 ---
 
 # Track a store plan on the workspace

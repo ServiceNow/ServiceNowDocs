@@ -7,7 +7,7 @@ release: australia
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing cloud accounts, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
 ---
@@ -18,22 +18,26 @@ Suspend an account when thereâ€™s a budget constraint or the account owner isnâ€
 
 ## Before you begin
 
-An account requires a suspend profile to be suspended. For more information, see [Set up suspension of an AWS account using service control policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/cloud-account-management/configure-suspension-policy.md).
+To suspend an account, it must have a suspend profile and be managed by Cloud Account Management \(CAM\). For more information, see [Set up suspension of an AWS account using service control policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/cloud-account-management/configure-suspension-policy.md).
 
-Role required: sn\_itom\_cam.cw\_admin or sn\_itom\_cam.cw\_requestor
+Role required: sn\_itom\_cam.cw\_admin or sn\_itom\_cam.cw\_requester
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Home**.
+1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts**.
 
-2.  Select **Subscription Accounts**.
+2.  Select the account name.
 
-3.  Under the **Managed Accounts** section, select **Active**.
+    If the account is unmanaged, you must onboard it before you can suspend it. For more information, see [Add an unmanaged cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/cloud-account-management/add-unmanaged-account-cam.md)
 
-4.  Select an account check box and select **Suspend**.
+3.  Select **Suspend**.
 
-5.  In the confirmation dialog box, enter the reason for suspension and select **Yes**.
+4.  In the confirmation dialog box, enter the reason for suspension and select **Yes**.
 
-    -   Once you have created a suspension request, the request is sent to the admin for approval.
-    -   Suspended accounts are listed under the **Managed Accounts** &gt; **Suspended** section.
+    -   After you submit a suspension request, it is sent to the admin for approval.
+    -   The Suspend Request Notify email notification is sent to the requester and approvers of the request.
+5.  To view suspended accounts, go to **Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts** and set the **Account status** filter to **Suspended**.
+
+
+**Parent Topic:**[Managing cloud accounts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/cloud-account-management/managing-an-account.md)
 

@@ -8,7 +8,7 @@ product: Service Exchange
 classification: service-exchange
 topic_type: concept
 last_updated: "2026-09-25"
-reading_time_minutes: 8
+reading_time_minutes: 9
 breadcrumb: [Service Exchange Center, Explore, Service Exchange]
 ---
 
@@ -54,7 +54,7 @@ The **Resolution center** tab is the default tab of the dashboard. It shows the 
     The Connection status donut chart shows how your connections are distributed by status, based on the heartbeat response time and the state of the RPS connection. The center shows the total number of connections, and the legend shows the count for each status.
 
     -   **Up**: Payloads are exchanged and the ping-pong response time is within the expected limit. The connection is working normally.
-    -   **Slow**: Payloads are exchanged, but the ping-pong response time exceeds the slow threshold, which is 15 minutes by default. The connection still works, but data takes longer to reach the connected instance.
+    -   **Slow**: Payloads are exchanged, but the ping-pong response time exceeds the slow threshold, which is 15 minutes by default. The connection still works, but data takes longer to reach the connected instance. An info message also appears on the connection record: the consumer connection record on the provider instance, and the provider connection record on the consumer instance.
     -   **Down**: The RPS connection is down or in an error state. Payloads aren't exchanged.
 -   **Issue distribution**
 

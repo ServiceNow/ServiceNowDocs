@@ -19,5 +19,7 @@ Planned work records enable the scheduler to create future, everyday \(on regula
 **Related topics**  
 
 
+[Configuring Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configuring-planned-work-management.md)
+
 [Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/planned-work-management.md)
 

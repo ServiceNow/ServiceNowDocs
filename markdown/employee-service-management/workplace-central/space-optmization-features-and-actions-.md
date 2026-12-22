@@ -109,5 +109,9 @@ When you select a building, the building is opened in a stack plan view where yo
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

@@ -47,15 +47,15 @@ For more information on AI Guardian, see .
 
     AI Guardian provides three guardrails. Each guardrail has a different scope.
 
-<table id="choicetable_lux_guard"><thead><tr><th align="left" id="d188103e235">
+<table id="choicetable_lux_guard"><thead><tr><th align="left" id="d200433e235">
 
 Guardrail
 
-</th><th align="left" id="d188103e238">
+</th><th align="left" id="d200433e238">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d188103e244">
+</th></tr></thead><tbody><tr><td id="d200433e244">
 
 **Prompt injection detection**
 
@@ -67,7 +67,7 @@ This guardrail detects attempts to override LLM instructions or expose restricte
 
  For more information on how to configure this guardrail, see .
 
-</td></tr><tr><td id="d188103e268">
+</td></tr><tr><td id="d200433e268">
 
 **Offensiveness detection**
 
@@ -79,7 +79,7 @@ This guardrail detects offensive or harmful content in AI inputs and outputs. It
 
  For more information on how to configure this guardrail, see [Activate offensiveness protection for generative AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/activate-offensiveness-protection-for-generative-ai.md).
 
-</td></tr><tr><td id="d188103e293">
+</td></tr><tr><td id="d200433e293">
 
 **Sensitive topic filters**
 

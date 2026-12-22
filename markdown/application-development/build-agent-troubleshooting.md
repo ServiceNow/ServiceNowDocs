@@ -9,6 +9,8 @@ last_updated: "2026-11-12"
 reading_time_minutes: 5
 keywords: [troubleshooting, build failures, empty UI pages, context limits, rate limit errors, deployment issues, debugging, error messages, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
+category: troubleshooting
 ---
 
 # Issues and solutions in Build Agent
@@ -19,7 +21,7 @@ Identify and resolve common issues in Build Agent.
 
 Copy the error message and paste it into the Build Agent chat. Build Agent can often diagnose and fix the issue directly. If not, the error message is your starting point for debugging.
 
-If several fixes in the same conversation don't resolve the issue, use a structured approach before starting a new chat.
+If several fixes in the same chat don't resolve the issue, use a structured approach before starting a new chat.
 
 **Tip:**
 
@@ -34,7 +36,7 @@ Test hypotheses from simplest to most complex:
 -   Is this a naming convention mismatch?
 -   Is this a logic edge case?
 
-If structured investigation doesn't resolve the issue within a few attempts, start a fresh conversation with a more specific prompt.
+If structured investigation doesn't resolve the issue within a few attempts, start a fresh chat with a more specific prompt.
 
 Save any debugging information to convey if you need to contact Now Support.
 
@@ -85,7 +87,7 @@ Stuck in error loop
 </td><td>
 
 -   Quick check: How many fixes Build Agent has attempted on the same symptom.
--   Try: Use Git checkpoints or update set rollback to revert, then start a fresh conversation that names the specific error.
+-   Try: Use Git checkpoints or update set rollback to revert, then start a fresh chat that names the specific error.
 -   If still failing, capture: The exact error text, recent commits, and a brief description of what you were trying to accomplish.
 
 </td></tr><tr><td>

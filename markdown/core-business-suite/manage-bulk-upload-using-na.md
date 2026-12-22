@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/core-business-suite/m
 release: australia
 topic_type: task
 last_updated: "2026-03-26"
-reading_time_minutes: 2
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+reading_time_minutes: 1
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Bulk upload
@@ -78,6 +78,4 @@ Role required: admin, sn\_cbs.admin
 
 16. Refresh the Core Business Suite Configuration Console to verify that the records are created successfully.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/now-assist-cbs.md)
 

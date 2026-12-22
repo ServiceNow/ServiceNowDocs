@@ -21,6 +21,8 @@ Use the Microsoft 365 group membership AI agent to manage users in the Microsoft
 
 Using the Manage Microsoft 365 group members agentic workflow, add or remove names and their email address from the Microsoft 365 email distribution list.
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 **Important:**
 
 -   To enable the Manage Microsoft 365 group members agentic workflow, you must install the Microsoft Entra ID spoke. For more information, see [Microsoft Entra ID Spoke \(formerly Microsoft Azure Active Directory spoke\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/microsoft-azure-ad-spoke.md).

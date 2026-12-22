@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Discovery, Patterns, AWS, Azure, GCP, Cloud, Machine, Image]
 breadcrumb: [Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -36,15 +36,17 @@ Each cloud service provider offers OS images to launch a Compute/VM instance. Cl
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** field, search for `sn_cmdb_ci_class.use_single_cloud_os_image`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_cmdb\_ci\_class.use\_single\_cloud\_os\_image** property.
+3.  In the **Name** field, search for `sn_cmdb_ci_class.use_single_cloud_os_image`.
 
-4.  In the **Value** field, enter `true`.
+4.  Select the **sn\_cmdb\_ci\_class.use\_single\_cloud\_os\_image** property.
 
-5.  Select **Update**.
+5.  In the **Value** field, enter `true`.
+
+6.  Select **Update**.
 
 
 ## What to do next

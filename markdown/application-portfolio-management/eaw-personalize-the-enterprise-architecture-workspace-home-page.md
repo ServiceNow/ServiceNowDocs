@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Personalize the Enterprise Architecture Workspace home page
@@ -30,6 +30,4 @@ Role required: sn\_apm.apm\_analyst
 
 4.  Select **Apply**.
 
-
-**Parent Topic:**[Configuring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/configure-eaw.md)
 

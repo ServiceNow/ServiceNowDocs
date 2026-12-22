@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-06-09"
 reading_time_minutes: 4
-breadcrumb: [Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Create playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Create a playbook
@@ -116,7 +116,7 @@ When selected, runtime users can restart the entire playbook during a run.
 
 10. Add activities, stages, decision nodes, and parallel branches as required to automate your process.
 
-    Continue adding stages and activities until your playbook reflects the full business process. For more information, see [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    Continue adding stages and activities until your playbook reflects the full business process. For more information, see [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 11. Preview activities to confirm the activity's appearance to end users and adjust their configuration.
 
@@ -141,5 +141,5 @@ When the trigger conditions of the playbook are met, the system creates a Proces
 
 Set up the Playbook Experience for your agents and fulfillers.
 
-**Parent Topic:**[Creating and managing Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/creating-managing-playbooks.md)
+**Parent Topic:**[Creating playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/creating-playbooks.md)
 

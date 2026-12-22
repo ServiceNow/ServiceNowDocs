@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Working with the Setup page
@@ -33,5 +33,5 @@ View the list of all certification policies and manage them in the Enterprise Ar
 -   **[Working with the document templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/document-templates-for-ea.md)**  
 Document Templates define how architectural documents are generated from diagrams and architectural artifacts in Enterprise Architecture Workspace.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 

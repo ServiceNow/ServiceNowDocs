@@ -18,8 +18,8 @@ This playbook provides systematic remediation steps for investigating malicious 
 
 When malicious files are detected in Office 365, you can use the 365 - Malicious File Detected playbook in the Flow Designer for guidance and help optimize the investigation of these malicious files.
 
--   **[Set up the Office Malicous File Detected playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-setup-office-malicous-file-detected.md)**  
-Use the following steps to set up the Office Malicous File Detected playbook.
+-   **[Set up the Office Malicious File Detected playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-setup-office-malicous-file-detected.md)**  
+Use the following steps to set up the Office Malicious File Detected playbook.
 -   **[Use the Office 365 Malicious File Detected playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-using-office-malicous-file-detected.md)**  
 Use this playbook to investigate malicious files detected in Office 365. The following steps give you a walkthrough of the actions, tasks, and subflows that are available in the Office 365 Malicious File Detected playbook.
 

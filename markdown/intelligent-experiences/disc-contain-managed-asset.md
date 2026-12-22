@@ -8,7 +8,8 @@ topic_type: task
 last_updated: "2026-09-01"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
-breadcrumb: [Reviewing AI asset status, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+breadcrumb: [AI asset overview, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Deactivate a managed AI agent
@@ -23,7 +24,7 @@ This action is available only for managed AI agents in the Agentic AI category. 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
 2.  Open the AI asset record for the managed AI agent that you want to deactivate.
 
@@ -38,5 +39,5 @@ This action is available only for managed AI agents in the Agentic AI category. 
 
 The AI agent is deactivated using kill switch protocol.
 
-**Parent Topic:**[Reviewing AI asset status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/reviewing-ai-asset-status.md)
+**Parent Topic:**[AI asset overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/reviewing-ai-asset-status.md)
 

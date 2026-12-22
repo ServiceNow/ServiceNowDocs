@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring dashboards in Enterprise Architecture Workspace
@@ -29,7 +29,7 @@ The Application Assessments dashboard is a responsive dashboard that provides a 
 -   **[Explore the Application 360 dashboard in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-working-with-application-360-dashboard-in-enterprise-architecture-workspace.md)**  
 The Application 360 dashboard performs as a reporting tool and uses Performance Analytics to provide a decision-making approach by identifying which business application requires focus and attention.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/explore-eaw.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

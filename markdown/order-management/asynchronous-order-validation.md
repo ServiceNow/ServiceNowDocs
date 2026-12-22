@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-23"
 reading_time_minutes: 2
 breadcrumb: [Asynchronous order processing, Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Validating your orders through asynchronous order processing

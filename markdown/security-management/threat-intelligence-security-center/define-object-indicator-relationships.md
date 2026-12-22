@@ -32,15 +32,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d398225e98">
+<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d408367e98">
 
 Field
 
-</th><th align="left" id="d398225e101">
+</th><th align="left" id="d408367e101">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d398225e107">
+</th></tr></thead><tbody><tr><td id="d408367e107">
 
 **Indicator**
 
@@ -48,7 +48,7 @@ Description
 
 Select and define the indicator.
 
-</td></tr><tr><td id="d398225e116">
+</td></tr><tr><td id="d408367e116">
 
 **Object**
 
@@ -56,7 +56,7 @@ Select and define the indicator.
 
 Select and define the object.
 
-</td></tr><tr><td id="d398225e125">
+</td></tr><tr><td id="d408367e125">
 
 **Relationship Type**
 
@@ -68,7 +68,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d398225e144">
+</td></tr><tr><td id="d408367e144">
 
 **Start Time**
 
@@ -76,7 +76,7 @@ A description that provides more details and context about the relationship type
 
 Specifies the time when the relationship is created.
 
-</td></tr><tr><td id="d398225e154">
+</td></tr><tr><td id="d408367e154">
 
 **Stop Time**
 
@@ -84,7 +84,7 @@ Specifies the time when the relationship is created.
 
 Specifies the time when the relationship is stopped or removed.
 
-</td></tr><tr><td id="d398225e163">
+</td></tr><tr><td id="d408367e163">
 
 **Description**
 

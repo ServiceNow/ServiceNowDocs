@@ -20,33 +20,26 @@ If you determine that a security incident requires a higher level of analysis, a
 
 The Threat Intelligence plugin must be activated to use Security Case Management.
 
-Role required: sn\_si.admin, sn\_ti.case\_user\_write
+Role required: sn\_ti.case\_user\_write
 
 ## Procedure
 
-1.  Navigate to the security incident that requires escalation by clicking **Security Incident** &gt; **Incidents** &gt; **Assigned to Me**, and open the security incident.
+1.  Navigate to the security incident that requires escalation by selecting **Security Incident** &gt; **Incidents** &gt; **Assigned to Me**, and open the security incident.
 
 2.  Select the more actions icon \(\[Omitted image "more-actions-icon.png"\] Alt text: and select **Add to Security Case**.
 
-    The **Add Security Incident\(s\) to Security Case** dialog box opens.
+    The **Add to Security Case** dialog box opens.
 
-3.  If you have a case assigned to you that you want to add this security incident to, fill in the fields as appropriate, then select **Submit**.
+3.  If you have a case assigned to you that you want to add this security incident to, select the case in the list, then select **Add**.
 
-    |Field|Description|
-    |-----|-----------|
-    |Security Case|Select the security case.|
-    |Optional notes|As needed, enter additional notes that would be of value to the case analyst.|
+4.  If you have one or more cases assigned to you, but want to create a case and assign the security incident to it, select **Create New Case**.
 
-4.  If you have one or more cases assigned to you, but want to create a case and assign the security incident to it, select **Create New Case** to show additional fields.
-
-5.  Fill in the fields as appropriate.
+5.  Fill in the fields in the Add to Security Case form.
 
     |Field|Description|
     |-----|-----------|
-    |Security Case Name|Enter the name of the new security case.|
+    |Case Name|Enter the name of the new security case.|
     |Description|Enter a description for the case.|
-    |Case Type|Select the type of case being investigated.|
-    |Optional notes|As needed, enter additional notes that would be of value to the case analyst.|
 
 6.  Select **Create**.
 

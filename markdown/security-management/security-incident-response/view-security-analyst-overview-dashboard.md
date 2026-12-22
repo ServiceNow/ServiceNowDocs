@@ -26,7 +26,7 @@ Role required: sn\_si.analyst \(Read\), sn\_si.manager or sn\_si.admin \(Write\)
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click **SIR Dashboards** icon, displayed on the left side of the workspace home page.
+2.  Select **SIR Dashboards** icon, displayed on the left side of the workspace home page.
 
 3.  Select **Security Analyst Overview** from the drop down list.
 

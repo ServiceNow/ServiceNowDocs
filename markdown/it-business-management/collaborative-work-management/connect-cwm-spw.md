@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Configure, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Configure, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Connecting CWM with Strategic Planning or Portfolio Planning

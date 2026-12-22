@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Shopper to-dos, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm receipt of your order from Shopping Hub Home
@@ -34,15 +35,15 @@ Role required: sn\_shop.shopper
 
 5.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d235778e116">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d241074e118">
 
 Action
 
-</th><th align="left" id="d235778e119">
+</th><th align="left" id="d241074e121">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d235778e125">
+</th></tr></thead><tbody><tr><td id="d241074e127">
 
 **Received selected**
 
@@ -54,7 +55,7 @@ Confirms receipt of the selected orders. On the **Confirm receipt** window, fill
 -   **Date received**: Date when you received the items.
 
 
-</td></tr><tr><td id="d235778e152">
+</td></tr><tr><td id="d241074e154">
 
 **Received all**
 

@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-04-01"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [configure purchase requisition priority, priority defaulting for purchase requisitions, decision table, line total amount, purchase line, financial threshold, procurement administrator, demo rules, business rules, work prioritization, SPO]
 breadcrumb: [Configuring work prioritization, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure work prioritization for purchase requisitions
@@ -37,7 +38,7 @@ Any field on the purchase requisition or purchase line record can be used as a c
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Sourcing and Purchasing Automation** &gt; **Decision Tables**.
+1.  Navigate to **All** &gt; **Sourcing and Purchasing Automation** &gt; **Administration** &gt; **Decision Tables**.
 
 2.  In the decision tables list, select **Priority defaulting for purchase requisitions**.
 

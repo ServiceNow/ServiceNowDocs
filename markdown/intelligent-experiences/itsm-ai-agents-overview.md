@@ -72,8 +72,8 @@ This AI agent automatically identifies and links the most relevant major inciden
 This AI voice agent assists users with managing their active incidents and requested items.
 -   **[Microsoft 365 group membership AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-microsoft-365-group-membership-ai-agent.md)**  
 The agent helps users add or remove members of Microsoft 365 distribution list groups. It finds the group, validates the people to add or remove, confirms the action with the user, and records the request in an incident.
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-on-call-retrieval-ai-agent.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-on-call-retrieval-ai-agent.md)**  
-
+-   **[On Call Retrieval AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-on-call-retrieval-ai-agent.md)**  
+This AI agent looks up who is on call for a group, shift, or rota at a given date and time, and returns the on-call roster without changing any record.
 -   **[Password reset AI voice agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-password-reset-with-voice-ai-voice-agent.md)**  
 This AI voice agent helps users reset their password during phone-based interactions.
 -   **[Post incident review AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itsm-post-incident-review-ai-agent.md)**  

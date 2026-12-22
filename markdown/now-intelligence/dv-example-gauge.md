@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-24"
 reading_time_minutes: 5
+keywords: [gauge visualization, target, benchmark, example]
 breadcrumb: [Gauge visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

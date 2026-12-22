@@ -179,6 +179,8 @@ As an admin, run the scheduled job **Workplace Maintenance Case Historical Data 
 
 [View Space Optimization metrics]()
 
+[Analyze space utilization by workplace entity]()
+
 [View Occupancy Dashboard]()
 
 [View Lease Administration metrics]()

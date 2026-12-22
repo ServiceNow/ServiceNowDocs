@@ -9,6 +9,7 @@ classification: project-workspace
 topic_type: concept
 last_updated: "2026-09-29"
 reading_time_minutes: 14
+keywords: [Project Workspace homepage, planning page, Lists view, data grid, Gantt view, critical path, resource assignment pane, parent-child rollup]
 breadcrumb: [Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -20,7 +21,9 @@ Use the features of Project Workspace to plan and manage your project.
 
 \[Omitted image "project-workspace-listview.png"\] Alt text: project-workspace-list-view
 
-Project managers can now edit the project details directly from the list view using the inline edit feature. The homepage contains the following UI components to help you navigate through the workspace.
+Project managers can edit project details directly from the **List** view.
+
+The homepage contains the following UI components to help you navigate through the workspace.
 
 <table id="table_t11_fpz_hsb"><thead><tr><th>
 
@@ -32,19 +35,21 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Grid view of projects \(\[Omitted image "grid-view-homepage-icon.png"\] Alt text: grid view of projects.\)
+Select a layout
 
 </td><td>
 
-Opens the project in grid view or card view.
+Option to switch the homepage between the **List** and **Gallery** views.
 
 </td></tr><tr><td>
 
-List view of projects \(\[Omitted image "list-view-homepage-icon.png"\] Alt text: list view of projects.\)
+Personalize fields
 
 </td><td>
 
-Opens the project in list view.
+Option to select and reorder the columns.
+
+ This option is available only in the **List** view.
 
 </td></tr><tr><td>
 
@@ -66,29 +71,17 @@ This section displays all projects in the system.
 
 </td></tr><tr><td>
 
-Projects
-
-</td><td>
-
-This section displays only projects.
-
-</td></tr><tr><td>
-
-Subprojects
-
-</td><td>
-
-This section displays only subprojects.
-
-</td></tr><tr><td>
-
 Project cards
 
 </td><td>
 
-Each project is represented by a project card.
+In the **Gallery** view, each project is represented by a project card.
 
- These cards display high-level details, such as the project name, status, planned dates, and the manager that the project is assigned to.
+ These cards display high-level details, such as the project name, status, state, planned dates, and project manager. Select a card to open the project.
+
+ Fields on project cards appear only if they're columns in the Project Workspace view of the Project table.
+
+ If you remove one of these columns by using **Personalize fields** in the **List** view, it's also removed from the cards.
 
 </td></tr><tr><td>
 

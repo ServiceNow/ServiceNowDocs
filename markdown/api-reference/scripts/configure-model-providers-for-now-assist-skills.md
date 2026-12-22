@@ -7,7 +7,7 @@ release: australia
 product: Scripts
 classification: scripts
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Configure, ServiceNow Otto for Code, Scripting, API implementation, API implementation and reference]
 ---
@@ -44,15 +44,15 @@ Set the default AI model providers for generative AI skills in your instance thr
 
 4.  Select a model provider for either all skill groups or just a specific skill group.
 
-<table id="choicetable_nkr_m3k_zfc"><thead><tr><th align="left" id="d732559e190">
+<table id="choicetable_nkr_m3k_zfc"><thead><tr><th align="left" id="d747375e190">
 
 Choice
 
-</th><th align="left" id="d732559e193">
+</th><th align="left" id="d747375e193">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d732559e199">
+</th></tr></thead><tbody><tr><td id="d747375e199">
 
 **Select a model provider for all the skill groups and skills in the instance.**
 
@@ -63,7 +63,7 @@ Description
 3.  Select **Save and activate**.
  \[Omitted image "soc-instance-edit-model-provider.png"\] Alt text: Select a model provider for all the skill groups and skills in the instance.
 
-</td></tr><tr><td id="d732559e246">
+</td></tr><tr><td id="d747375e246">
 
 **Select a model provider for a specific skill group.**
 
@@ -77,7 +77,7 @@ Description
 
 \[Omitted image "soc-customize-group-edit-model-provider.png"\] Alt text: Select a model provider for a specific skill group.
 
-</td></tr><tr><td id="d732559e289">
+</td></tr><tr><td id="d747375e289">
 
 **Select a model provider for a specific skill.**
 

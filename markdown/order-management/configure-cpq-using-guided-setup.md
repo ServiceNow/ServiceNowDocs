@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-05-14"
 reading_time_minutes: 2
 breadcrumb: [With guided setup, Set up ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up ServiceNow CPQ using guided setup

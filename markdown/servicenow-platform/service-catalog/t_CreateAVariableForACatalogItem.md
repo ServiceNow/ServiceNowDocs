@@ -18,7 +18,11 @@ Create service catalogs variables to gather information from users ordering a ca
 
 ## Before you begin
 
-Role required: admin
+Role required: admin, catalog\_admin, catalog\_manager, or catalog\_editor
+
+**Note:**
+
+Users with the catalog\_editor or catalog\_manager role can create variables only on catalog items that they can edit.
 
 ## Procedure
 
@@ -26,7 +30,7 @@ Role required: admin
 
 2.  Select the catalog item that you want to create a variable for.
 
-3.  In the **Variables** related list, click **New**.
+3.  In the **Variables** related list, select **New**.
 
 4.  Select the variable type.
 
@@ -511,7 +515,7 @@ Recurring price if checked
 
 </td><td>
 
-Price that increments for the item, when the user requests more than one order of the item.This field appears for check box variables. For more information about prices and recurring prices, see [Using variables for price setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/c_ServiceCatalogVariablePricing.md).
+Amount added to the item's recurring price when the user selects the check box. The amount is added at the item's recurring price frequency, for example monthly. This field appears for check box variables.For more information about prices and recurring prices, see [Using variables for price setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/c_ServiceCatalogVariablePricing.md).
 
 </td></tr><tr><td>
 
@@ -717,7 +721,7 @@ Remove from Conversational Interfaces
 If the catalog item has a variable that's making the item non-conversational, for example, a variable about pricing, then select the check box so that the catalog item becomes conversational.**Note:** This option doesn't apply to the a multi-row variable set \(MRVS\).
 
 </td></tr></tbody>
-</table>6.  Click **Submit**.
+</table>6.  Select **Submit**.
 
 
 -   **[Define help information for a service catalog variable](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/t_DefineHelpInformation.md)**  

@@ -1,18 +1,18 @@
 ---
 title: Add or edit an entity
-description: Add an entity or edit an existing entity details that are included in the Enterprise Modeling and Visualization diagram.
+description: Add or edit entities in the Enterprise Modeling and Visualization diagram.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio-management/eaw-add-edit-entity.html
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
-breadcrumb: [Configure Enterprise Modeling and Visualization, Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Configure Enterprise Modeling and Visualization, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Add or edit an entity
 
-Add an entity or edit an existing entity details that are included in the Enterprise Modeling and Visualization diagram.
+Add or edit entities in the Enterprise Modeling and Visualization diagram.
 
 ## Before you begin
 

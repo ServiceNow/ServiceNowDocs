@@ -28,15 +28,15 @@ Role required: compliance manager
 
 3.  Perform one of the following actions.
 
-<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d356422e83">
+<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d358771e83">
 
 Option
 
-</th><th align="left" id="d356422e86">
+</th><th align="left" id="d358771e86">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d356422e92">
+</th></tr></thead><tbody><tr><td id="d358771e92">
 
 **To view or add impacted controls to the policy exception**
 
@@ -50,7 +50,7 @@ Action
 3.  Choose the controls to associate to the policy exception.
 
 
-</td></tr><tr><td id="d356422e143">
+</td></tr><tr><td id="d358771e143">
 
 **To view mitigating controls on the policy exception**
 
@@ -58,7 +58,7 @@ Action
 
 Click the Mitigating Controls tab.
 
-</td></tr><tr><td id="d356422e155">
+</td></tr><tr><td id="d358771e155">
 
 **To view or add risks to the policy exception**
 
@@ -68,7 +68,7 @@ Click the Risks tab.
 
  **Note:** This option is available when Risk Management plugin is also activated.
 
-</td></tr><tr><td id="d356422e170">
+</td></tr><tr><td id="d358771e170">
 
 **To view or add approvers to the policy exception**
 
@@ -76,7 +76,7 @@ Click the Risks tab.
 
 Click the Approvers tab.
 
-</td></tr><tr><td id="d356422e186">
+</td></tr><tr><td id="d358771e186">
 
 **To request extension**
 
@@ -92,15 +92,15 @@ Click the Approvers tab.
 </td></tr></tbody>
 </table>4.  Perform one of the following actions.
 
-<table><thead><tr><th align="left" id="d356422e246">
+<table><thead><tr><th align="left" id="d358771e246">
 
 Option
 
-</th><th align="left" id="d356422e249">
+</th><th align="left" id="d358771e249">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d356422e255">
+</th></tr></thead><tbody><tr><td id="d358771e255">
 
 **To approve the policy exception**
 
@@ -110,7 +110,7 @@ Click **Approve**.
 
  An email notification is sent to the requester that the PER was approved and goes into effect.
 
-</td></tr><tr><td id="d356422e273">
+</td></tr><tr><td id="d358771e273">
 
 **To reject the policy exception**
 
@@ -120,7 +120,7 @@ Click **Reject**.
 
  An email notification is sent to the requester that the PER was rejected and the request is closed.
 
-</td></tr><tr><td id="d356422e291">
+</td></tr><tr><td id="d358771e291">
 
 **To approve the policy extension**
 
@@ -130,7 +130,7 @@ Click **Approve Extension**.
 
  An email notification is sent to the requester that the extension request was approved and goes into effect.
 
-</td></tr><tr><td id="d356422e309">
+</td></tr><tr><td id="d358771e309">
 
 **To reject the policy extension**
 
@@ -140,7 +140,7 @@ Click **Reject Extension**.
 
  An email notification is sent to the requester that the extension request was rejected and the request is closed.
 
-</td></tr><tr><td id="d356422e328">
+</td></tr><tr><td id="d358771e328">
 
 **To request a risk assessment on the policy exception**
 
@@ -152,7 +152,7 @@ Click **Request Risk Assessment**.
 
  **Note:** This option is available when Risk Management is also activated.
 
-</td></tr><tr><td id="d356422e352">
+</td></tr><tr><td id="d358771e352">
 
 **To request business owner approval**
 

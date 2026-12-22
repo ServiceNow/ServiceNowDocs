@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-08-07"
-reading_time_minutes: 3
+last_updated: "2026-11-20"
+reading_time_minutes: 5
 breadcrumb: [Shopping Hub, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase on behalf of another user in Shopping Hub
@@ -86,6 +87,19 @@ If a user is selected from the **Shopping for** list \(for example, Warren Summe
 \[Omitted image "sh-purchase-behalf-list.png"\] Alt text: Shopping Hub interface showing "Shopping as" drop-down with Warren Summers selected
 
 \[Omitted image "sh-purchase-behalf-disabled.png"\] Alt text: Shopping Hub product page with inactive "Purchase on behalf of" check box showing Warren Summers selected.
+
+## Purchase on behalf of and Shopping as
+
+Shopping Hub provides two ways to purchase for another user.
+
+|Aspect|Shopping as|Purchase on behalf of|
+|------|-----------|---------------------|
+|How access is granted|A delegate record with **Shopping as** selected. For more information, see [Configure delegate for a shopper](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/configure-delegate-for-a-shopper.md).|A ShoppingHub Configuration record of type **Purchase on behalf of**. For more information, see [Enable a shopper to purchase on behalf of another user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/config-shoppinghub-purchase-behalf.md).|
+|How the shopper uses it|The shopper selects the user from the **Shopping as** list on the Shopping Hub homepage. The shopping session then switches to that user.|The shopper selects the **Purchase on behalf of** check box and the user on a product, for each purchase.|
+|What applies to the purchase|The selected user's shopping controls, available categories and suppliers, punchout suppliers, default delivery location, and currency.|The selected user's default delivery location.|
+|Business owner and submitted by|The selected user is the business owner, and the shopper is listed in **Submitted by**.|The selected user is the business owner, and the shopper is listed in **Submitted by**.|
+
+You can use both options in your organization. A shopper can create purchases for another user who is either a **Shopping as** delegate or a user that the shopper is authorized to purchase on behalf of.
 
 **Parent Topic:**[Shopping Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shopping-hub-overview.md)
 

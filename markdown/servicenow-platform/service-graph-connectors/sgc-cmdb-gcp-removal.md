@@ -7,7 +7,7 @@ release: australia
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
 breadcrumb: [Reference, GCP, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -61,8 +61,9 @@ Soft deletion is enabled for the following data sources in Service Graph Connect
 -   SG-GCP Kubernetes Cluster Roles
 -   SG-GCP Kubernetes Cluster Role Binding
 -   SG-GCP Kubernetes Node Pool
+-   SG-GCP Get Patch Job
 
-From Service Graph Connector for GCP version 1.10.0, the SG-GCP Generic Resource data source uses the post-script method for soft deletion, which relies on the Source \[sys\_object\_source\] table. For more information about the post-script method, see [Post-script method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/cmdb-integration-commons/cmdb-integ-record-removal.md).
+The SG-GCP Generic Resource data source uses the post-script method for soft deletion, which relies on the Source \[sys\_object\_source\] table. For more information about the post-script method, see [Post-script method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/cmdb-integration-commons/cmdb-integ-record-removal.md).
 
 ## Hard deletion
 

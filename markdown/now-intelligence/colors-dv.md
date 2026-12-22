@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 7
+keywords: [coloring rules, value display rules, numerical value highlighting]
 breadcrumb: [Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

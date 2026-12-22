@@ -1,20 +1,20 @@
 ---
 title: Create a user criteria record for Change Management
-description: Create a user criteria record and add it to a change model to control which users can view and use that change model.
+description: Create a user criteria record to control user access to widgets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/change-management/create-user-criteria.html
 release: australia
 product: Change Management
 classification: change-management
 topic_type: task
-last_updated: "2025-01-30"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Change model management, Explore, Change Management, IT Service Management]
 ---
 
 # Create a user criteria record for Change Management
 
-Create a user criteria record and add it to a change model to control which users can view and use that change model.
+Create a user criteria record to control user access to widgets.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: admin
 
 ## About this task
 
-The criteria is evaluated only when the record is active and added to one of these tabs on the change model.
+A user criteria record on a change model controls access to the model's widgets. The criteria is evaluated only when the record is active and linked to the change model through the **Available For** related list. If either condition is not met, the criteria is not invoked.
 
 ## Procedure
 
@@ -30,7 +30,7 @@ The criteria is evaluated only when the record is active and added to one of the
 
 2.  Select **New** to open the record.
 
-3.  Fill the fields.
+3.  On the form, fill the fields.
 
 <table id="table_ryj_1mj_bwb"><thead><tr><th>
 
@@ -130,6 +130,8 @@ Defines any additional criteria, and returns true or false. This field is availa
 
 </td></tr></tbody>
 </table>4.  Select **Submit**.
+
+    Add an existing user criteria record to the change model by selecting the **Available For** or **Not Available For** tab and then selecting **Edit**.
 
 
 **Parent Topic:**[Change model management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/manage-change-models.md)

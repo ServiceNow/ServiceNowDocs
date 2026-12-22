@@ -1,6 +1,6 @@
 ---
 title: Assign tasks to ServiceNow Arc
-description: Use ServiceNow Arc to complete multi-step work, such as investigating incidents, creating reports, or coordinating updates across platforms. Combine skills, sub-agents, and connectors in a single request so Arc can complete the whole piece of work from start to finish.
+description: Use ServiceNow Arc to complete multi-step work, such as investigating incidents, creating reports, or coordinating updates across platforms. Combine skills, sub-agents, and connectors in a single request so Arc can complete the work from start to finish.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/assign-tasks-cowork.html
 release: australia
@@ -8,18 +8,18 @@ topic_type: task
 last_updated: "2026-09-27"
 reading_time_minutes: 2
 keywords: [complex tasks, multistep tasks, skills, subagents]
-breadcrumb: [Use, ServiceNow Arc, Enable AI experiences]
+breadcrumb: [Chats in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Assign tasks to ServiceNow Arc
 
-Use ServiceNow Arc to complete multi-step work, such as investigating incidents, creating reports, or coordinating updates across platforms. Combine skills, sub-agents, and connectors in a single request so Arc can complete the whole piece of work from start to finish.
+Use ServiceNow Arc to complete multi-step work, such as investigating incidents, creating reports, or coordinating updates across platforms. Combine skills, sub-agents, and connectors in a single request so Arc can complete the work from start to finish.
 
 ## Before you begin
 
-Role required: sn\_app\_arc.user
+The platforms the task uses, such as your ServiceNow instance, Microsoft 365, or GitHub, must be connected. For more information, see [Connectors in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md).
 
-The platforms the task uses, such as ServiceNow instance, Microsoft 365, or GitHub, must be connected. For more information, see [Connectors in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md).
+Role required: sn\_app\_arc.user
 
 ## Procedure
 
@@ -29,25 +29,25 @@ The platforms the task uses, such as ServiceNow instance, Microsoft 365, or GitH
 
     Arc determines the steps automatically, so describe the result, not the steps.
 
-2.  Enter a slash followed by the skill name, such as /plan-my-time, to run a skill as part of the task.
+2.  To run a skill as part of the task, enter a slash followed by the skill name, such as `/plan-my-time`.
 
     Arc also uses skills automatically when your request matches a skill's description.
 
-3.  Name a sub-agent in your request to hand part of the work to a specialist.
+3.  To hand part of the work to a sub-agent, name the sub-agent in your request.
 
-    For example: Use the researcher sub-agent to find the API documentation, and then use the build-fixer sub-agent to fix the failing test. Arc automatically routes work to sub-agents when a task requires focused expertise.
+    For example: Use the researcher sub-agent to find the API documentation, and then use the build-fixer sub-agent to fix the failing test. Arc automatically routes work to a sub-agent when part of a task matches the sub-agent's purpose.
 
-4.  Include when the task should run, such as every Monday at 9 a.m., to run it on a schedule.
+4.  To run the task on a schedule, include when it runs, such as every Monday at 9 a.m.
 
-5.  Select a model from the model list in the message box to use a different model for this task.
+5.  To use a different model for this task, select one from the model list in the message box.
 
 6.  Select the send icon.
 
-7.  Select **Kanban** in the sidebar to follow the task.
+7.  To follow the task, select **Kanban** in the sidebar.
 
 8.  If Arc asks for approval or input, respond in the chat so the task can continue.
 
-    **Example request**: Every Monday, summarize last week's P1 incidents, create a PowerPoint presentation with a slide per incident, and post the summary to my team's Teams channel.
+    Example request: Every Monday, summarize last week's P1 incidents, create a PowerPoint presentation with a slide per incident, and post the summary to my team's Teams channel.
 
     Arc processes this request in stages:
 
@@ -59,7 +59,7 @@ The platforms the task uses, such as ServiceNow instance, Microsoft 365, or GitH
 
 ## Result
 
-Arc executes each step of the task, using the required skills, sub-agents, and connectors. When the task is done, it moves to **Completed** on the **Kanban** board, and the results appear in the chat.
+Arc runs each step of the task, using the required skills, sub-agents, and connectors. When the task is done, it moves to **Completed** on the **Kanban** board, and the results appear in the chat.
 
 ## What to do next
 
@@ -69,5 +69,5 @@ For better results with complex tasks:
 -   State the output format, such as an email draft, a spreadsheet, or a slide per item.
 -   For work you repeat, turn it into a custom skill.
 
-**Parent Topic:**[Using ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-cowork-using.md)
+**Parent Topic:**[Chats in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/chats-arc.md)
 

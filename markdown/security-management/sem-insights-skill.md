@@ -1,18 +1,18 @@
 ---
 title: Generate vulnerability insights with generative AI
-description: Use the Security Exposure Management \(SEM\) Insights generative AI skill to provide contextual summaries and actionable recommendations in the Security Exposure Management \(SEM\) Workspace. Use insights based on exposure data, threat intelligence, remediation status, and asset context to surface dynamic insights for findings views. Help admins, analysts, and vulnerability managers prioritize critical risks and take immediate remediation actions.
+description: Use the Security Exposure Management \(SEM\) Insights generative AI skill to provide contextual summaries and actionable recommendations in the Security Exposure Management \(SEM\) Workspace. Use insights based on exposure data, threat intelligence, remediation status, and asset context to surface dynamic insights for findings views.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/sem-insights-skill.html
 release: australia
 topic_type: task
-last_updated: "2026-07-29"
-reading_time_minutes: 2
+last_updated: "2026-11-13"
+reading_time_minutes: 1
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
 ---
 
 # Generate vulnerability insights with generative AI
 
-Use the Security Exposure Management \(SEM\) Insights generative AI skill to provide contextual summaries and actionable recommendations in the Security Exposure Management \(SEM\) Workspace. Use insights based on exposure data, threat intelligence, remediation status, and asset context to surface dynamic insights for findings views. Help admins, analysts, and vulnerability managers prioritize critical risks and take immediate remediation actions.
+Use the Security Exposure Management \(SEM\) Insights generative AI skill to provide contextual summaries and actionable recommendations in the Security Exposure Management \(SEM\) Workspace. Use insights based on exposure data, threat intelligence, remediation status, and asset context to surface dynamic insights for findings views.
 
 ## Before you begin
 
@@ -20,9 +20,7 @@ Use the Security Exposure Management \(SEM\) Insights generative AI skill to pro
 
 The ServiceNow Otto® panel must be activated. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activate-now-assist-panel.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
-For more information about configuring this skill, see [Configure a generative AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/activate-skills-now-assist-vulnerability-response.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Role required: sn\_vul\_ai.run\_sem\_insights
 
@@ -46,7 +44,7 @@ To generate insights in the SEM workspace, you must have the sn\_vul\_ai.run\_se
 
     -   Address 331 Critical findings with no remediation target set.
     -   Investigate 379 Critical findings with no target and no assignment group.
-    Select the links on the insight cards to open filtered records and take actions directly from the workspace. For example, you can create remediation tasks or re-evaluate data.
+    The top section shows AI-surfaced insights \(SEM Insights\) and the bottom section holds the Prompt Book and search. It also adds a deep-dive \(KB\) link from an insight into Security Exposure 360.
 
 
 ## What to do next

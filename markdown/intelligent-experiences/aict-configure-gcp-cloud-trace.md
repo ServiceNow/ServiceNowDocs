@@ -5,10 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-configure-gcp-cloud-trace.html
 release: australia
 topic_type: task
-last_updated: "2026-06-30"
+last_updated: "2026-12-11"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring trace connections, Configuring integrations, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Add a GCP Cloud Trace connection
@@ -27,9 +28,9 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
 
-2.  On the **Available** sub-tab, select **GCP Cloud Trace**.
+2.  On the **Available connectors** sub-tab, select **GCP Cloud Trace**.
 
 3.  On the form, fill in the fields.
 
@@ -37,16 +38,16 @@ Role required: sn\_ai\_governance.ai\_steward
     |-----|-----------|
     |**Name**|Descriptive name for this trace connection. Use a name that distinguishes this connection from others you create, such as one that identifies the account, project, or environment.|
     |**Collection frequency \(minutes\)**|Interval, in minutes, at which the MID Server polls for new trace data. The default is 30. Set a lower value to return results sooner or set a higher value to reduce overhead for lower-volume systems.|
-    |**Credential**|Google Cloud OAuth 2.0 credential that authenticates Control Tower to GCP Cloud Trace. The credential must have permission to read trace data.|
+    |**Credential Alias**|Google Cloud OAuth 2.0 credential that authenticates Control Tower to GCP Cloud Trace. The credential must have permission to read trace data.|
     |**MID server**|MID Server that runs trace collection. The MID Server must be active and validated. Select **Go to Mid server installation** to install or configure one.|
-    |**Active**|Option to begin collecting traces when you save the connection. Clear it to save the connection without starting collection. You can activate the connection later from its record.|
+    |**Activate connection**|Option to begin collecting traces when you save the connection. Clear it to save the connection without starting collection. You can activate the connection later from its record.|
 
 4.  Select **Save**.
 
 
 ## Result
 
-The trace connection appears on the **Established** sub-tab. If the connection is active, Control Tower begins collecting trace data after the first polling interval.
+The trace connection appears on the **Established connections** sub-tab. If the connection is active, Control Tower begins collecting trace data after the first polling interval.
 
 ## What to do next
 

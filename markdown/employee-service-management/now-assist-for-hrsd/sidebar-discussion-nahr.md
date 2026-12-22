@@ -7,7 +7,7 @@ release: australia
 product: Now Assist for HRSD
 classification: now-assist-for-hrsd
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
 ---
@@ -17,8 +17,6 @@ breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \
 Generate a summary of the Sidebar discussions between agents, requesters, and subject matter experts by using the chat summarization skill in the ServiceNow Otto for HR Service Delivery \(HRSD\) application.
 
 ## Before you begin
-
-[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md).
 
 Role required: sn\_hr\_core.case\_writer
 
@@ -32,7 +30,7 @@ You can do these actions by using Sidebar discussion summarization:
 
 **Note:** The Sidebar discussion summarization skill can be found in the **HRSD** tab under the **Employee** group in AI Admin Hub.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 You can make a copy of this skill to configure it to meet your business needs. For more information, see [Make a copy of an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md).
 
@@ -50,19 +48,21 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
     3.  Select **Start Discussion**.
 
-3.  Generate a summary of the Sidebar discussion during the conversation either by using the Summarize quick action \(enter `/Summarize` in the Active sidebar discussion window\), or by selecting the quick action icon \[Omitted image "now-assist-sidebar-lightning-bolt-icon.png"\] Alt text: Quick action icon..
+3.  Generate a summary of the Sidebar discussion during the conversation.
+
+    You can either use the Summarize quick action \(enter `/Summarize` in the Active sidebar discussion window\), or select the quick action icon \[Omitted image "now-assist-sidebar-lightning-bolt-icon.png"\] Alt text: Quick action icon..
 
 4.  After summarizing the Sidebar discussion, you can add it to the case work notes, and provide feedback about it.
 
-<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d598805e233">
+<table id="choicetable_vzl_myv_bcc"><thead><tr><th align="left" id="d607951e214">
 
 Option
 
-</th><th align="left" id="d598805e236">
+</th><th align="left" id="d607951e217">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d598805e242">
+</th></tr></thead><tbody><tr><td id="d607951e223">
 
 **Save the summary information by adding it to the case work notes**
 
@@ -73,7 +73,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d598805e269">
+</td></tr><tr><td id="d607951e250">
 
 **Provide feedback for the summary**
 

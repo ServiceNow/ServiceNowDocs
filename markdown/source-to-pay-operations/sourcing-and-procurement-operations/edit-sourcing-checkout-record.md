@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Sourcing checkout, Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Edit sourcing checkout record
@@ -18,7 +19,7 @@ Edit the default sourcing checkout used for all sourcing requests or create a cu
 
 ## Before you begin
 
-Role required: sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## About this task
 

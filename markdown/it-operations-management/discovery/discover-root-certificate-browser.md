@@ -77,5 +77,5 @@ Your Discovery collects information on your root certificate located outside a s
 
 ## What to do next
 
-[Connect intermediate certificates to root certificates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/connect-intermediate-certificate-to-root.md) to complete your certificate chain.
+[Connect an intermediate certificate to its root certificate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/connect-intermediate-certificate-to-root.md) to complete your certificate chain.
 

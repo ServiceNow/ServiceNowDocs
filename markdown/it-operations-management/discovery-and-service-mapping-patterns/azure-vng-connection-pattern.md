@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Azure - Virtual Network Gateway Connection \(LP\), Azure Virtual Network Gateway Connections, Azure VPN Connections, Azure discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -90,16 +90,19 @@ Install Status \[install\_status\]
 Install status of the resource. Default value is Installed.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
-The Azure - Virtual Network Gateway Connection \(LP\) pattern creates these relationships to support Azure Virtual Network Gateway Connection discovery.
+The Azure - Virtual Network Gateway Connection \(LP\) pattern creates these relationships and references to support Azure Virtual Network Gateway Connection discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|
 |Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
 |Virtual Private Gateway \[cmdb\_ci\_virtual\_pvt\_gateway\]|Connected by::Connects|Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|
-|Key Value \[cmdb\_key\_value\]|References|Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Virtual Network Gateway Connection \[cmdb\_ci\_vpc\_gateway\_connection\]|
 
 ## Azure Tag discovery
 

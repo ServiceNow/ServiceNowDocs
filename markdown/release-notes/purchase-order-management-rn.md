@@ -1,13 +1,13 @@
 ---
 title: Purchase Order Management release notes
-description: The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.
+description: The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.Purchase Order Management AI skills and agents are no longer active by default. The Define PO exception mitigation strategy agentic workflow and the Purchase order plan creation AI agent must be activated before users can use them.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.The ServiceNow Purchase Order Management application helps you identify, track, and resolve anomalies or irregularities in the purchase order \(PO\) execution process. Purchase Order Management was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/purchase-order-management-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 4
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 5
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Purchase Order Management release notes
@@ -50,6 +50,26 @@ See [Purchase Order Management](https://raw.githubusercontent.com/ServiceNow/Ser
 
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/source-to-pay-operations-rn-landing.md)
+
+## December 2026
+
+Purchase Order Management AI skills and agents are no longer active by default. The Define PO exception mitigation strategy agentic workflow and the Purchase order plan creation AI agent must be activated before users can use them.
+
+### What's new
+
+-   **[Multiple confirmations and supersession for purchase order lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/po-confirmation-supersession.md)**
+
+    Purchase Order Management accepts multiple purchase order confirmations and confirmation lines for the same purchase order \(PO\) or PO line, and records each one with an accurate timestamp and sequence. Supersession ensures that only the most recent confirmation lines for a PO line are used to calculate its confirmation status.
+
+
+### What's changed
+
+-   **[Purchase Order Management AI skills and agents are no longer active by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/configure-now-assist-purch-order-mgmt.md)**
+
+    Starting with the December 2026 release, AI assets \(AI agents and agentic workflows\) will be OFF by default. To turn on generative AI skills, use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+    This change applies to the Define PO exception mitigation strategy agentic workflow and the Purchase order plan creation AI agent.
+
 
 ## June 2026
 

@@ -1,6 +1,6 @@
 ---
 title: Propose, promote, and link incident records
-description: Propose or promote security incidents as major security incidents when incidents are identified as critical threat to the organization.
+description: Propose or promote security incidents as major security incidents when incidents are identified as a critical threat to the organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/promoting-sir-to-msim.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Use, Major Security Incident Management, Security Incident Response
 
 # Propose, promote, and link incident records
 
-Propose or promote security incidents as major security incidents when incidents are identified as critical threat to the organization.
+Propose or promote security incidents as major security incidents when incidents are identified as a critical threat to the organization.
 
 Once Major Security Incident Management is installed on your ServiceNow instance, you can handle the transition of security incidents to major incidents as follows:
 

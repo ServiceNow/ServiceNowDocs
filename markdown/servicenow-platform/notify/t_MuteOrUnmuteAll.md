@@ -28,34 +28,34 @@ Before starting this procedure, ensure there is an active conference call with o
 
 2.  Select the incident that you are trying to resolve.
 
-3.  On the incident, click **View Workbench**
+3.  On the incident, select **View Workbench**
 
 4.  In the **Conferences** tab, select a conference
 
-<table id="choicetable_hbr_r4f_xfb"><tbody><tr><td id="d408065e95">
+<table id="choicetable_hbr_r4f_xfb"><tbody><tr><td id="d416264e97">
 
 **__Mute All__**
 
 </td><td>
 
-Click this button to mute all the participants in the conference
+Select this button to mute all the participants in the conference
 
-</td></tr><tr><td id="d408065e107">
+</td></tr><tr><td id="d416264e109">
 
 **__Unmute All__**
 
 </td><td>
 
-Click this button to unmute all the participants in the conference
+Select this button to unmute all the participants in the conference
 
 </td></tr></tbody>
 </table>
 
-    \[Omitted image "MuteAll.png"\] Alt text: Screenshot for mute All
+    \[Omitted image "MuteAll.png"\] Alt text: Conferences tab showing the Mute All button
 
 
 
-    \[Omitted image "UnmuteAll.png"\] Alt text: Screenshot for Unmute All
+    \[Omitted image "UnmuteAll.png"\] Alt text: Conferences tab showing the Unmute All button
 
 
 **Parent Topic:**[Using Notify for making conference calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/c_NotifyConferenceCalls.md)

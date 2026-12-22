@@ -1,5 +1,5 @@
 ---
-title: Submit a renewal request
+title: Submit a standalone renewal request
 description: Submit a renewal request from Employee Center to renew an existing contract.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/contract-management-pro/cncore-sa-renewal.html
@@ -11,9 +11,11 @@ last_updated: "2026-10-04"
 reading_time_minutes: 4
 keywords: [standalone renewal request, record producer, contract renewal]
 breadcrumb: [Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
-# Submit a renewal request
+# Submit a standalone renewal request
 
 Submit a renewal request from Employee Center to renew an existing contract.
 
@@ -25,15 +27,15 @@ Role required: sn\_cm\_core.contract\_user or sn\_cm\_core.contract\_fulfiller
 
 1.  Navigate to the contract request form.
 
-<table><thead><tr><th align="left" id="d96302e75">
+<table><thead><tr><th align="left" id="d102035e79">
 
 Entry point
 
-</th><th align="left" id="d96302e78">
+</th><th align="left" id="d102035e82">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d96302e84">
+</th></tr></thead><tbody><tr><td id="d102035e88">
 
 **Employee Center \(sn\_cm\_core.contract\_user\)**
 
@@ -44,7 +46,7 @@ Navigation
 3.  Select **Contract Amendment and Renewal request**.
 
 
-</td></tr><tr><td id="d96302e126">
+</td></tr><tr><td id="d102035e130">
 
 **Contract Workspace \(sn\_cm\_core.contract\_fulfiller\)**
 
@@ -59,15 +61,15 @@ Navigation
 
 3.  Enter the contract details.
 
-<table><thead><tr><th align="left" id="d96302e168">
+<table><thead><tr><th align="left" id="d102035e172">
 
 Option
 
-</th><th align="left" id="d96302e171">
+</th><th align="left" id="d102035e175">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d96302e177">
+</th></tr></thead><tbody><tr><td id="d102035e181">
 
 **Select an existing contract**
 
@@ -85,14 +87,14 @@ Steps
 3.  Select **Select** to choose the contract.
 
 
-</td></tr><tr><td id="d96302e221">
+</td></tr><tr><td id="d102035e225">
 
 **Enter contract details manually**
 
 </td><td>
 
 1.  Select **Enter contract details manually**.
-2.  \(Optional\) Select **Upload** to attach the contract document.
+2.  Select **Upload** to attach the contract document.
 
 **Note:** You can only upload one document of PDF type.
 
@@ -107,15 +109,15 @@ Steps
 
     -   For own paper renewals: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper renewals: Attaching at least one contract document is required. Attaching a supporting document is optional. You must classify each attached document.
-<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d96302e301">
+<table id="choicetable_eks_mwq_qkc"><thead><tr><th align="left" id="d102035e305">
 
 Method
 
-</th><th align="left" id="d96302e304">
+</th><th align="left" id="d102035e308">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d96302e310">
+</th></tr></thead><tbody><tr><td id="d102035e314">
 
 **Choose a file**
 
@@ -125,7 +127,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d96302e334">
+</td></tr><tr><td id="d102035e338">
 
 **Drag and drop**
 

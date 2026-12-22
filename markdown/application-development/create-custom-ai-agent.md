@@ -5,11 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/create-custom-ai-agent.html
 release: australia
 topic_type: task
-last_updated: "2026-08-19"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 keywords: [agentic workflow, AI agent, custom skill, Build Agent, ServiceNow Studio, create AI agent, create agentic workflow, AI Skill Kit, AI Agent Studio, access control list, ACL, automated generation, app development, prompt, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: administrator
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
+category: Agentic AI development
 ---
 
 # Create agentic workflows, agents, and skills
@@ -34,7 +36,7 @@ For details on creating agentic workflows, agents, and skills, see [Agentic work
 
     You can also open Build Agent in the ServiceNow IDE if you prefer a more code-centric experience.
 
-    ServiceNow Studio opens. Use the central chat area on the ServiceNow Studio home page to start a new Build Agent conversation. You can access an existing conversation by selecting the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
+    ServiceNow Studio opens. Use the central chat area on the ServiceNow Studio home page to start a new Build Agent chat. You can access an existing chat by selecting the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
 
     \[Omitted image "ba-sns-full-page-chat.png"\] Alt text: ServiceNow Studio home screen with a Build Agent prompt input area, Recents panel, Recent chats panel, and Plans panel listing example plans with statuses.
 
@@ -55,7 +57,7 @@ For details on creating agentic workflows, agents, and skills, see [Agentic work
 
     \[Omitted image "ba-add-skill-1.png"\] Alt text: Five-step plan for creating a swag management application
 
-    Build Agent starts creating the agentic workflow, agent, or skill, along with its instructions, tools, access control lists \(ACLs\), and supporting scripts.
+    Build Agent starts creating the agentic workflow, agent, or skill, along with its instructions, tools, access control lists \(ACLs\), and supporting scripts.When Build Agent creates a ServiceNow Otto skill, it can suggest roles based on the type of skill, such as the itil role for an incident skill. Suggestions depend on the skill, so they don't appear for every skill.
 
 5.  When the build is complete, confirm the installation.
 

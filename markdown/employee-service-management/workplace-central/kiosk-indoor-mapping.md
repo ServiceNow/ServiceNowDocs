@@ -81,3 +81,5 @@ To access the Kiosk Indoor Mapping module, navigate to **All** &gt; **Workplace 
 
 [Case management]()
 
+[Workplace entities in Workplace Central]()
+

@@ -20,6 +20,8 @@ Activate the skills available for ServiceNow Otto for Automation Center to work 
 
 Role required: sn\_generative\_ai.nsa\_admin
 
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.

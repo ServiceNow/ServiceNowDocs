@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-09-02"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, ServiceNow Otto for SLO, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
@@ -18,8 +18,11 @@ Generate a draft knowledge article from multiple closed supplier cases using Ser
 
 ## Before you begin
 
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
 -   The supplier cases must be in the **Closed Completed** state with no existing knowledge article linked to them.
 -   Source-to-Pay Workspace must be configured with knowledge article generation enabled.
+-   The knowledge article generation skill for supplier cases must be active.
 
 **Note:** AI-generated content may contain inaccuracies. Review and verify all generated articles before publishing.
 
@@ -33,7 +36,7 @@ Generate a knowledge article from multiple related closed supplier cases to crea
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Supplier Knowledge** &gt; **Create new article**.
 
-    The **Use AI to draft article?** modal opens.
+    The **Use AI to draft this article** modal opens.
 
 2.  Select **Draft with AI**.
 

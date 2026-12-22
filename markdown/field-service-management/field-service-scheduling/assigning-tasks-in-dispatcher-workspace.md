@@ -1,5 +1,5 @@
 ---
-title: Assigning work order tasks to agents from Dispatcher Workspace
+title: Assigning work order tasks from Dispatcher Workspace
 description: Assigning work order tasks to agents from Dispatcher Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/field-service-scheduling/assigning-tasks-in-dispatcher-workspace.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Scheduling and dispatching, Use, Field Service Management]
 ---
 
-# Assigning work order tasks to agents from Dispatcher Workspace
+# Assigning work order tasks from Dispatcher Workspace
 
 Assigning work order tasks to agents from Dispatcher Workspace.
 

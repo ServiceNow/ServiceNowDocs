@@ -9,6 +9,8 @@ last_updated: "2026-07-23"
 reading_time_minutes: 1
 keywords: [deal registration, deal tasks, create task]
 breadcrumb: [Deal registration tasks, Deal Registration, Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a deal registration task

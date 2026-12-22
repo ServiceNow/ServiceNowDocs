@@ -1,6 +1,6 @@
 ---
 title: Getting started with ServiceNow Live Connect
-description: The ServiceNow Live Connect provides data access to your ServiceNow instances through industry-standard ODBC and JDBC drivers, enabling direct connections from Business Intelligence \(BI\) tools and data analysis platforms.
+description: The ServiceNow Live Connect provides data access to your ServiceNow instances through industry-standard ODBC and JDBC drivers, enabling direct connections from BI \(Business Intelligence\) tools and data analysis platforms.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/api-reference/web-services/getting-started-with-servicenow-sql-api.html
 release: australia
@@ -8,13 +8,13 @@ product: Web Services
 classification: web-services
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Access your ServiceNow data using Live Connect, Additional integration resources, Web services, API implementation, API implementation and reference]
 ---
 
 # Getting started with ServiceNow Live Connect
 
-The ServiceNow Live Connect provides data access to your ServiceNow instances through industry-standard ODBC and JDBC drivers, enabling direct connections from Business Intelligence \(BI\) tools and data analysis platforms.
+The ServiceNow Live Connect provides data access to your ServiceNow instances through industry-standard ODBC and JDBC drivers, enabling direct connections from BI \(Business Intelligence\) tools and data analysis platforms.
 
 The ServiceNow Live Connect plugin uses ServiceNow web services support for a query-only interface. By default, the plugin supports only SELECT statements, allowing external applications to query authorized tables. It permits a limited set of additional SQL commands and enables you to compose more complex queries to retrieve only relevant data.
 
@@ -23,7 +23,7 @@ The ServiceNow Live Connect plugin uses ServiceNow web services support for a qu
 With the Live Connect, you can:
 
 -   Optimize data transfer: Write targeted SQL queries to retrieve only the data you need, reducing network overhead for data pipeline and data transformation, and improving performance.
--   Connect your BI tools: Integrate standard BI platforms such as Pyramid Analytics, Power BI, Tableau, DBeaver, DBvisualizer, and other ODBC/JDBC-compatible tools directly with your ServiceNow data.
+-   Connect your BI tools: Integrate standard BI platforms such as Pyramid Analytics, Power BI, Tableau, DBeaver, DBvisualizer, and other ODBC and JDBC-compatible tools directly with your ServiceNow data.
 -   Query data securely: Access data through read-only operations that help avoid unintended modifications to your ServiceNow records. Allow access only to the desired tables.
 -   Eliminate data duplication: Query your ServiceNow data directly without replicating it to external repositories or data warehouses.
 -   Combine data sources: Merge your ServiceNow data with third-party datasets in your analytical platforms for comprehensive analysis.
@@ -39,7 +39,7 @@ The API processes your queries and returns results in standard tabular format, w
 Live Connect supports pass-through queries, meaning you can write SQL statements that run directly on your ServiceNow data. This enables you to:
 
 -   Apply WHERE clauses to filter data at the source.
--   Perform aggregations \(COUNT, SUM, AVG, etc.\) on the ServiceNow side.
+-   Perform aggregations \(COUNT, SUM, AVG, and so on\) on the ServiceNow side.
 -   Join multiple ServiceNow tables in a single query. The query engine supports INNER and LEFT OUTER joins.
 -   Limit result sets to reduce data transfer.
 
@@ -59,10 +59,10 @@ Your current ServiceNow security model still applies when you access data using 
 
 -   You can only access data that your ServiceNow role and permissions allow.
 -   All identity and access management protocols are enforced at the API level.
--   Your queries follow table-level, row level, field level, and query level rules.
+-   Your queries follow table-level, row-level, field-level, and query-level rules.
 -   Live Connect validates ACLs at the table, row, and field level for every query. Record-by-record validation may result in longer response times.
 
-    To disable row and field-level checks, assign the **sn\_live\_connect\_privileged\_mode** role to the user account. Only users with the security\_admin role can assign this role. Table-level ACL checks remain in effect.
+    To disable row and field-level checks, assign the sn\_live\_connect\_privileged\_mode role to the user account. Only users with the security\_admin role can assign this role. Table-level ACL checks remain in effect.
 
 -   Authentication is required for all connections.
 
@@ -70,15 +70,14 @@ Your current ServiceNow security model still applies when you access data using 
 
 Live Connect supports multiple authentication methods to meet various security requirements and conformance standards.
 
-**Note:** OAuth 2.0 support is available starting with Zurich Patch13 and Australia Patch6.
+**Note:** OAuth 2.0 support is available starting with Zurich Patch 13 and Australia Patch 6.
 
 |Authentication Encryption Method|Recommended use case|
 |--------------------------------|--------------------|
 |Basic Authentication|SSL/TLS \(traffic only\)|Legacy systems; non-regulated environments.|
-|OAuth 2.0|TLS 1.2+|Client credentials and authorization code flows. Provides token-based access without exposing credentials directly.|
-|Client Certificate \(mTLS\)|TLS 1.2+ with mutual authentication|Recommended for service-to-service integration and highest security requirements. Requires certificate management infrastructure.|
+|OAuth 2.0|TLS 1.2+|JWT bearer grant. The driver signs a short-lived assertion with a private key that stays on the client machine. No password is transmitted. Use for unattended and scheduled workloads. Drivers earlier than v4.2.0 use the resource owner password credentials \(ROPC\) grant instead. See [JWT bearer OAuth for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/jwt-bearer-oauth-for-live-connect.md).|
 
-**Note:** Personal user accounts connecting via basic authentication also require the **snc\_basic\_auth\_api\_access** role, in addition to **sn\_odbc\_rest\_access** \(ODBC\) or **sn\_jdbc\_rest\_access** \(JDBC\).
+**Note:** Starting with Australia Patch 6, personal user accounts can connect using basic authentication. Personal user accounts connecting via basic authentication also require the snc\_basic\_auth\_api\_access role, in addition to sn\_odbc\_rest\_access \(ODBC\) or sn\_jdbc\_rest\_access \(JDBC\).
 
 ## Third-party client authentication requirements
 
@@ -86,10 +85,8 @@ Any third-party BI tool, database client, or application connecting to ServiceNo
 
 Before integrating a third-party tool, verify the following:
 
--   Your selected authentication method \(OAuth 2.0 or Client Certificates for FedRAMP conformance\)
+-   Your selected authentication method \(basic authentication or OAuth 2.0\)
 -   TLS 1.2 or higher encryption
--   Certificate validation \(if using mTLS\)
--   Token refresh mechanisms \(if using OAuth\)
 
 Consult your BI tool's documentation or contact your vendor to confirm compatibility before configuring Live Connect connections.
 

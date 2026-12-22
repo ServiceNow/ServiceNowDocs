@@ -46,11 +46,11 @@ Review [Unified Map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs
 
 5.  Select the Mapped application services widget.
 
-6.  Select the check box next to the desired application service.
+6.  Select the check box next to the desired service instance.
 
 7.  Select the **View map** button.
 
-    A new tab opens displaying the Unified Map for the application service in the CMDB Workspace.
+    A new tab opens displaying the Unified Map for the service instance in the CMDB Workspace.
 
 
 **Parent Topic:**[Using Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/using-service-mapping.md)

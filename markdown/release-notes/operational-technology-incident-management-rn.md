@@ -1,45 +1,25 @@
 ---
 title: Operational Technology Incident Management release notes
-description: The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.
+description: The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. See the following sections for release notes by version.The available AI skills, agents, and workflows are for ServiceNow Otto for OT Service Management are off by default.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.The ServiceNow Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/operational-technology-incident-management-rn.html
 release: australia
 topic_type: topic
-last_updated: "2026-07-20"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Operational Technology release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Operational Technology release notes, Product release notes]
 ---
 
 # Operational Technology Incident Management release notes
 
-The ServiceNow® Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. Operational Technology Incident Management was enhanced and updated in the Australia release.
+The ServiceNow® Operational Technology Incident Management application enables engineers to resolve Operational Technology \(OT\) device and production process issues. See the following sections for release notes by version.
 
 ## About Operational Technology Incident Management
 
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
-
-[Australia Patch 6](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-6.md)
-
--   The Now LLM Service is being prepared for future deprecation.
-
-[Australia Patch 5](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-5.md)
-
--   Now Assist for Operational Technology Service Management \(OTSM\) has been changed to ServiceNow Otto for OT Service Management.
-
-[Australia Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-4.md)
-
--   The Now LLM Service is no longer the default model provider for new or inactive AI assets.
-
-[Australia Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-1.md)
-
--   The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available.
-
-Australia Early Availability
-
--   Quickly understand the OT incident context and respond to user inquiries by using the OT incident summarization skill.
--   Help save time by automatically updating the resolution notes for an OT incident.
--   Generate a KB article when an OT incident is resolved by using an agentic workflow.
--   Report an OT incident without an OT incident role using the Employee Center for OT.
+-   Create OT incidents and drive workflows to quickly restore production processes impacted by OT devices.
+-   Understand context and impact of OT incidents on production processes.
+-   Monitor and manage OT incidents separately from IT incidents.
+-   Access AI-powered features, such as summarizing an OT incident, with ServiceNow Otto for Operational Technology \(OT\) Service Management.
 
 See [Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/operational-technology/operational-technology-incident-management-landing-page.md) for more information.
 
@@ -47,14 +27,23 @@ See [Operational Technology Incident Management](https://raw.githubusercontent.c
 
 ## Activation and other requirements
 
-**Important:** Operational Technology Incident Management is available in the ServiceNow Store. For details, see the "Activation information" section of these release notes.
-
 -   **Activation information**
 
     Install Operational Technology Incident Management by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 
 **Parent Topic:**[Operational Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/operational-technology-rn-landing.md)
+
+## December 2026
+
+The available AI skills, agents, and workflows are for ServiceNow Otto for OT Service Management are off by default.
+
+### What's changed
+
+-   **Agents and skills no longer active by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## September 2026
 

@@ -11,13 +11,17 @@ last_updated: "2026-08-14"
 reading_time_minutes: 3
 keywords: [ServiceNow Contract Management Pro, Contract Management Pro, Contract Management Pro ServiceNow, CMP ServiceNow, Contract Pro ServiceNow, ServiceNow Contract Management, ServiceNow Contracting, Contract Lifecycle Management ServiceNow, CLM ServiceNow, ServiceNow CLM, Contract Management ServiceNow, ServiceNow Contract Module, servicenow contract management, contract management suite, Obligation Management, Contract renewal reminder, Contract repository management, contract metadata extraction, contract amendment request, amendment workflow, amendments]
 breadcrumb: [Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract Management Pro
 
 The ServiceNow® Contract Management Pro solution enables you to set up contract document templates, clauses, and clause variations, and to initiate contract, amendment and renewal requests. Contract requests can be submitted in two ways: linked to a business unit entity such as a purchase requisition or sourcing event, or as standalone requests without a parent record.
 
-The solution uses AI to analyze non-standard and missing clauses in contracts, extract obligations and metadata, and provide AI-assisted search. It also supports e-signatures, wet signatures, and external storage systems.
+The solution uses AI to enhance contract life cycle workflow by analyzing non-standard and missing clauses in contracts, extracting obligations and metadata, and providing AI-assisted search.
+
+Contract Management Pro supports e-signatures, wet signatures, and external storage systems.
 
 ## Contract Workspace and Dashboard
 
@@ -49,11 +53,11 @@ The following video provides an overview of Contract Management Pro.\[Omitted vi
 
 </td><td>
 
-[Reference \[Omitted image "bus-learn.svg"\] Alt text: Get details about components, such as roles, tables, plugins, and store applications, that are installed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-ref.md)
+[Analytics and Reporting \[Omitted image "bus-performance-forecasting-2.svg"\] Alt text: Coordinate work and improve processes with preconfigured dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-analytics-pa.md)
 
 </td><td>
 
-[Analytics and Reporting \[Omitted image "bus-performance-forecasting-2.svg"\] Alt text: Coordinate work and improve processes with preconfigured dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-analytics-pa.md)
+[ServiceNow Otto for Contract Management\[Omitted image "bus-ai-otto.svg"\] Alt text:Use ServiceNow Otto for Contract Management Pro to enhance user productivity using generative AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-exp-now-assist-land.md)
 
 </td></tr><tr><td>
 
@@ -61,7 +65,7 @@ The following video provides an overview of Contract Management Pro.\[Omitted vi
 
 </td><td>
 
-[ServiceNow Otto for Contract Management\[Omitted image "bus-ai-otto.svg"\] Alt text:Use ServiceNow Otto for Contract Management Pro to enhance user productivity using generative AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-exp-now-assist-land.md)
+[Reference \[Omitted image "bus-learn.svg"\] Alt text: Get details about components, such as roles, tables, plugins, and store applications, that are installed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-ref.md)
 
 </td><td>
 
@@ -74,7 +78,7 @@ Some ServiceNow resources that can provide you with helpful information are:
 
 -   **\[Omitted image "dcx-icon-docs.svg"\] Release Notes**
 
-    Learn more about what's new and changed. See the [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/cmpro-rn.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/cmpro-rn.md).
+    Learn more about what's new and changed. See the [Contract Management Pro release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/cmpro-landing-page.md).
 
 -   **\[Omitted image "dcx-icon-community.svg"\]ServiceNow Community**
 

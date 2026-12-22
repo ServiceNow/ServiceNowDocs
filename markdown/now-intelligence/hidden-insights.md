@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 8
+keywords: [extended analysis, hidden insights, standard analysis]
 breadcrumb: [Questions and responses in an exploration, Use, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 
@@ -14,13 +15,13 @@ breadcrumb: [Questions and responses in an exploration, Use, AI Data Explorer, S
 
 Generate a deeper level of analysis that can reveal new insights, enabling you to make more informed decisions.
 
-Extended analysis requires the analytics hidden insight skill from Query Generation to be active. For more information, see [Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-query-generation.md).
-
 For extended analysis to apply to Workflow Data Fabric tables, the system property **sn\_query\_gen.hidden.insights.wdf.enabled** must be created and set to `true`.
 
 To turn on extended analysis for an exploration, select it in the **Ask a question about data** field. You have the same choice when you launch AI Data Explorer in a data visualization or list.
 
 \[Omitted image "nowass-expl-extended-vs-standard-analysis.png"\] Alt text: Selecting extended or standard analysis.
+
+**Note:** This selection is automated in agentic mode, which also includes even deeper analysis than extended analysis. For more information, see [Agentic mode in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/agentic-mode-overview.md).
 
 While the results of extended analysis usually enrich the responses in an exploration, the analysis takes more time and uses more system resources than a standard analysis. You have to use your judgment on when to employ it.
 

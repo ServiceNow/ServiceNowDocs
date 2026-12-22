@@ -85,6 +85,18 @@ Script to use to consume the messages received from the Kafka topic.
 
 </td></tr><tr><td>
 
+Turn on ECMAScript 2021 \(ES12\) mode
+
+</td><td>
+
+The ECMAScript 2021 \(ES12\) mode enables you to use the latest supported JavaScript features in the script.
+
+ If this option is turned off, you can use only the features supported by the application’s JavaScript mode.
+
+ The ECMAScript 2021 \(ES12\) mode is turned on by default.
+
+</td></tr><tr><td>
+
 Application
 
 </td><td>

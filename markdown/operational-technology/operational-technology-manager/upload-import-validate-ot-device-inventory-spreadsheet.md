@@ -40,7 +40,7 @@ Role required: ot\_excel\_import\_user and now\_assist\_panel\_user
 
 5.  After you fill out the spreadsheet with your OT device inventory, upload it in the Attachment panel.
 
-    For more information about how to fill out the spreadsheet, see [Prepare your Pre-import OT Worksheet Entry Review tool for Service Graph Connector import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/preparing-your-pre-import-ot-worksheet-entry-review-tool-for-sgc-import.md).
+    For more information about how to fill out the spreadsheet, see [Preparing OT worksheet entries for Service Graph Connector import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/preparing-your-pre-import-ot-worksheet-entry-review-tool-for-sgc-import.md).
 
 6.  In the ServiceNow Otto panel, enter a prompt such as `Done` to alert the agent that you have uploaded the spreadsheet.
 
@@ -52,7 +52,7 @@ Role required: ot\_excel\_import\_user and now\_assist\_panel\_user
 
 8.  If you want to create a remediation task for the invalid records, enter `Yes`.
 
-    The agent creates a remediation task for all invalid records so you can resolve them as needed. For more information about possible validation errors, see [Managing Validations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/managing-validations.md).
+    The agent creates a remediation task for all invalid records so you can resolve them as needed. For more information about possible validation errors, see [Managing validations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/managing-validations.md).
 
     The agent then asks whether to proceed importing the valid or partially invalid staging records.
 

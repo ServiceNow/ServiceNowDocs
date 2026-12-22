@@ -1,6 +1,6 @@
 ---
 title: Manage Microsoft 365 action permissions
-description: For each Microsoft 365 action, such as reading Microsoft Teams messages or sending email, select whether Arc takes the action without asking, asks you every time, or never takes it.
+description: For each Microsoft 365 action, such as reading Microsoft Teams messages or sending email, select whether Arc takes the action without asking, asks you every time, or doesn't take it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/set-m365-permissions.html
 release: australia
@@ -8,12 +8,12 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 1
 keywords: [Microsoft 365 permissions, Microsoft 365 action permissions, Ask me first, needs approval, connector permissions, Set by your organization]
-breadcrumb: [Connectors in ServiceNow Arc, Use, ServiceNow Arc, Enable AI experiences]
+breadcrumb: [Connectors in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Manage Microsoft 365 action permissions
 
-For each Microsoft 365 action, such as reading Microsoft Teams messages or sending email, select whether Arc takes the action without asking, asks you every time, or never takes it.
+For each Microsoft 365 action, such as reading Microsoft Teams messages or sending email, select whether Arc takes the action without asking, asks you every time, or doesn't take it.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ Role required: sn\_app\_arc.user
 
 Each Microsoft 365 action has three choices. With **Allow**, Arc takes the action without asking. With **Ask me first**, Arc shows an approval card every time it takes the action, and continues only if you allow it. With **Deny**, Arc doesn't take the action.
 
-Your administrator can limit any action. A limited action shows **Set by your organization**, and you can choose only within that limit. For example, if your administrator requires approval, you can choose **Ask me first** or **Deny**, but not **Allow**. Actions your administrator turned off also appear in the list, but you can't turn them on.
+Your administrator can limit any action. A limited action shows **Set by your organization**, and you can select only within that limit. For example, if your administrator requires approval, you can select **Ask me first** or **Deny**, but not **Allow**. Actions your administrator turned off also appear in the list, but you can't turn them on.
 
 ## Procedure
 
@@ -33,7 +33,7 @@ Your administrator can limit any action. A limited action shows **Set by your or
 
 2.  Select **Connectors**.
 
-3.  Select the edit button for Microsoft 365.
+3.  Select the edit icon for Microsoft 365.
 
 4.  Scroll to **Permissions**.
 
@@ -45,5 +45,5 @@ Your administrator can limit any action. A limited action shows **Set by your or
     -   To have Arc ask you every time, select the hand icon \[Omitted image "arc-m365-permission-ask.png"\] Alt text: Ask me first.
     -   To stop Arc from taking the action, select the block icon \[Omitted image "arc-m365-permission-deny.png"\] Alt text: Deny.
 
-**Parent Topic:**[Connectors in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md)
+**Parent Topic:**[Connectors in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md)
 

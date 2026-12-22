@@ -27,7 +27,9 @@ The Identify escalation signals agentic workflow identifies high-risk tasks that
 -   SLA proximity
 -   Similar record history
 
-By default, you can enable the agentic workflow so it is accessible in the ServiceNow Otto panel. Optionally, you can add triggers or UI actions to allow users to invoke the agentic workflow in other ways. See [Select channels and access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/channels-access-aw-new.md) and [Add a trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/add-trigger-aw-new.md) for more information.
+The agentic workflow is intended to be used in the ServiceNow Otto panel. See [Select channels for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/channels-access-aw-new.md) for instructions on enabling the workflow.
+
+Optionally, you can add triggers or UI actions to allow users to invoke the agentic workflow in other ways. See [Select channels and access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/channels-access-aw-new.md) and [Add a trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/add-trigger-aw-new.md) for more information.
 
 The agents and tools that are associated with the agentic workflow are provided by AI applications. If you want to change this agentic workflow, you must [duplicate it](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/clone-ai-asset-new.md), make adjustments, and activate the duplicated version instead.
 
@@ -37,6 +39,8 @@ The agents and tools that are associated with the agentic workflow are provided 
 
 After activating the workflow in AI Agent Studio, enter "Identify my tickets that might escalate" or similar phrases in the ServiceNow Otto panel to trigger the workflow. You must have the sn.now\_assist\_panel\_user role to run the workflow. You can also run this workflow on the Testing page of AI Agent Studio with the same utterance in the Task field if you have the sn.aia\_admin role.
 
+When the agentic workflow is activated for the ServiceNow Otto panel, users don't require an utterance. They can invoke the agentic workflow by selecting the option in the panel.
+
 ## Prerequisites and setup
 
 To access this workflow, you must have ServiceNow Otto for Platform installed on your instance. You can get this by installing any other AI application.
@@ -45,7 +49,7 @@ For this agentic workflow to behave as expected, configure Group Action Framewor
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.platform\_ai\_proactive\_escalation.
+Role required: sn\_uxc\_gen\_ai.platform\_ai\_proactive\_escalation
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/implement-aias-security-new.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -53,10 +57,12 @@ In the data access settings, add the necessary roles to enable reading of the ta
 
 ## Additional configuration
 
-Change different settings related to the agentic workflow by changing values for the Now Assist Skill Config Var Set. To access the variable set and make changes, do the following while in the Platform AI Agents and Skills scope:
+The Now Assist Skill Config \[sn\_nowassist\_skill\_config\] record for **Proactive Escalation Skill Config Skill Config** contains Now Assist Skill Config Var Sets \[sn\_nowassist\_skill\_config\_var\_set\] that use the Proactive Escalation Config Type. Each Var Set contains the settings for a specific input table, such as which fields indicate escalation risk and how similar records are found. You must create a Var Set for each table that you want the agentic workflow to evaluate.
+
+To change the settings in an existing Var Set or create a Var Set for a new table, do the following while in the Platform AI Agents and Skills scope:
 
 -   Go to the Now Assist Skill Config \[sn\_nowassist\_skill\_config\] table.
--   Open the record named **Proactive Escalation Skill Config Skill Config**.
+-   Open the record named **Proactive Escalation**.
 -   In the Now Assist Skill Config Var Set related list, select the configuration variable set you want to edit or create a Var Set with the Proactive Escalation Config Type for a new table.
 -   Set the variables for the configuration type.
 -   Save the Var Set.
@@ -154,6 +160,7 @@ The following table lists the agents that are used in the Identify escalation si
 |AI agent name|AI agent description|Role required|
 |-------------|--------------------|-------------|
 |Proactive Escalation AI agent|Assesses open task records to determine if they require escalation. The agent will fetch open tasks, process the escalation reasoning, and display the results to the user.|sn\_uxc\_gen\_ai.platform\_ai\_proactive\_escalation|
+|Suggested Actions AI Agent|Recommends next steps and executes a user's chosen action on a task record.|sn\_uxc\_gen\_ai.platform\_ai\_suggested\_actions|
 
 ## Other Platform agentic workflows
 

@@ -124,7 +124,7 @@ Used in agentic workflows
 Help manage hardware asset requests
 
 </td></tr></tbody>
-</table>Learn more about Hardware Asset Management at [Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/ham-landing-page.md).
+</table>Learn more about Hardware Asset Management at .
 
 **Parent Topic:**[Hardware Asset Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ham-ai-agents-overview.md)
 

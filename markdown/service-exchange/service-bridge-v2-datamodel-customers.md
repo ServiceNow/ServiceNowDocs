@@ -491,4 +491,5 @@ admin
  sn\_sb.admin
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Service Exchange data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-data-model.md)
+

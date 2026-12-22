@@ -23,9 +23,9 @@ Role required: sn\_slm.contact
 
 Plugins required:
 
--   Universal Request for Source-to-Pay Operations Plugin \[sn\_fsc\_ur\_common\] plugin \(contains dependent plugin Universal Request Plugin \[com.snc.universal\_request\]\)
--   Supplier Common Architecture \[com.snc.sn\_slm\]
--   Invoice Case Management \[com.sn\_ap\_cm\].
+-   Universal Request for Source-to-Pay Operations Plugin \[sn\_fsc\_ur\_common\] plugin \(contains dependent plugin Universal Request Plugin \[snc.universal\_request\]\)
+-   Supplier Common Architecture \[snc.sn\_slm\]
+-   Invoice Case Management \[sn\_ap\_cm\].
 
 This video shows you how to create a Universal Request.\[Omitted video\] Description: The video shows you how to create a Universal Request from the Supplier Portal.
 

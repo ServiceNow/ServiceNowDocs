@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-14"
 reading_time_minutes: 6
 breadcrumb: [Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Responsibility-based access to Sales CRM entities

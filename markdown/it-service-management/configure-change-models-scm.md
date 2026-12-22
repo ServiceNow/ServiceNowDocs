@@ -5,10 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/configure-change-models-scm.html
 release: australia
 topic_type: task
-last_updated: "2026-05-18"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [change models, configure change model, simplified change management]
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
 ---
 
 # Configure change models for Simplified Change Management
@@ -73,13 +73,13 @@ When you activate the ITSM Change Management Admin Experience plugin \(sn\_itsm\
 -   **[Configure the Normal change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-normal-change-model-scm.md)**  
 Configure the Normal change model to define availability, approval requirements, templates, and change task behaviors.
 -   **[Configure the Standard change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-standard-change-model-scm.md)**  
- Configure the Standard change model to manage the pre-defined templates that requesters use to create Standard changes.
+Configure the Standard change model to manage the pre-defined templates that requesters use to create Standard changes.
 -   **[Configure the Emergency change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-emergency-change-model-scm.md)**  
-Configure the Emergency change model to define who can submit emergency changes, set up stakeholder notifications, configure approvals, and control automatic change task creation.
+Configure the Emergency change model to define who can submit emergency changes, notifications, approvals, and automatic change task creation.
 -   **[Configure the Change Registration change model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-change-registration-model-scm.md)**  
 Configure the Change Registration change model to define who can register external changes and configure stakeholder notifications.
 -   **[Change model defaults for Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-model-defaults-for-simplified-change-management.md)**  
-When you activate the ITSM Change Management Admin Experience plugin \(sn\_itsm\_chg\_admin\), the simplified change models become the active defaults and the classic global models are deactivated.
+Activating the Admin Experience plugin \(sn\_itsm\_chg\_admin\) makes the simplified change models the defaults and deactivates the classic global models.
 
 **Parent Topic:**[Configuring Simplified Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configuring-change-management-experience-in-it-service-management.md)
 

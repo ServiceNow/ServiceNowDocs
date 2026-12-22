@@ -20,6 +20,8 @@ Map process steps to stakeholder responsibilities using AI, enabling advanced Pr
 
 Role required: admin
 
+**Note:** This skill is turned on by default if the subscription is available.
+
 ## About this task
 
 AI recommends the mapping of states to stakeholder responsibilities in the Process details step. You can update it as required.

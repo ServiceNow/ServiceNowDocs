@@ -7,11 +7,13 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Obligation Management]
 audience: [sn\_cm\_obligation.obligation\_fulfiller, sn\_cm\_obligation.obligation\_user]
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Obligation Management
@@ -39,7 +41,7 @@ You can create obligations using one of the following methods:
 
 -   **Create obligations manually**
 
-    Create obligation records for signed contracts in Obligation Management to fulfill the responsibilities specified in the contract through obligation tasks. Recurring obligation tasks are automatically created from the record. You can also add ad hoc obligation tasks that are performed only once or at irregular intervals.
+    Contract manager manually reviews the contract and creates obligation records for key obligations.
 
 
 ## AI-powered obligation extraction workflow
@@ -74,7 +76,7 @@ The manual Obligation Management workflow starts after the signed contract is ad
 1.  A contract manager reviews the contract in the contract repository and creates obligation records for key obligations.
 2.  The contract manager provides the obligation details, including an obligation task schedule, in the obligation record.
 
-    For more information, see [Create obligation records manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-create-obligations.md).
+    For more information, see [Create obligation records manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-create-obligations-landing.md).
 
 3.  Obligation tasks are created.
     -   For an ad hoc schedule, the contract manager creates an obligation task from the **Obligation tasks** tab.
@@ -88,11 +90,9 @@ The manual Obligation Management workflow starts after the signed contract is ad
     -   If the obligation task is rejected, the state of the task changes to Open, and the assigned user continues to work on it.
     -   If the obligation task is approved, the state of the task changes to Completed.
 
--   **[Create obligation tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-create-obligations-landing.md)**  
-Create obligation records for signed contracts to fulfill the responsibilities specified in the contract. You can create obligations by using AI to automatically extract obligations from contract or manually create them.
--   **[Create obligation records manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-create-obligations.md)**  
-Create obligation records for signed contracts in Obligation Management to fulfill the responsibilities specified in the contract through obligation tasks. Recurring obligation tasks are automatically created from the record. You can also add ad hoc obligation tasks that are performed only once or at irregular intervals.
--   **[Work on obligation tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-work-on-ob-tasks.md)**  
+-   **[Create obligations using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-create-obligations-landing.md)**  
+Create obligation records for signed contracts to fulfill the responsibilities specified in the contract. You can create obligations manually or use AI to automatically extract obligations from contract documents.
+-   **[Create obligations manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-work-on-ob-tasks.md)**  
 As an obligation user, work on obligation tasks to fulfill the obligation specified in the contract, and submit them for review.
 -   **[Cancel an obligation task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-cancel-ob-task.md)**  
 Cancel an open obligation task in Obligation Management that is no longer required.

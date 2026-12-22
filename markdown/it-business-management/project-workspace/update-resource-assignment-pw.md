@@ -8,7 +8,7 @@ product: Project Workspace
 classification: project-workspace
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Resource assignments in Project Workspace, Manage resources, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -32,6 +32,19 @@ Before updating a resource assignment, verify the following for accurate and eff
 -   Group vs. individual: If updating a group resource assignment, note that status changes roll down to all child \(individual\) resource assignments. Similarly, individual status changes roll up to the group assignment.
 -   Effort changes: If you change the effort on a group resource assignment, the effort is redistributed across all child resource assignments. The same distribution rules that were applied when the assignment was created are used.
 -   Assignment status: Verify the assignment is in the correct state \(Requested, Assigned, or Approved\) before making changes.
+
+When you update a resource assignment, the system checks the employment dates of the resource against the assignment dates. The result depends on the resource and on how the dates overlap.
+
+For a user-based resource assignment, the following use cases apply:
+
+-   No employee profile: If the resource has no employee profile, the system does not save the assignment. Generate an employee profile for the resource, and try again.
+-   Resource unavailable for the whole assignment: For example, the employment end date is before the assignment start date. The system does not save the assignment. Select another resource or change the dates.
+-   Resource leaves during the assignment: The employment end date falls between the assignment start and end dates. The system saves the assignment and informs you that the resource is not allocated for the complete duration.
+-   Resource joins during the assignment: The employment start date falls after the assignment start date and on or before the assignment end date. The system saves the assignment and gives you the same information.
+
+The system informs you about a partial allocation only when the assignment has effort.
+
+For a group resource assignment, the system checks each member of the group separately. If the employment start or end date of a member falls within the assignment dates, the system informs you about that member. If several members are affected, the system informs you about each one. If the employment of a member ended before the assignment start date, the system does not inform you about that member.
 
 ## Procedure
 

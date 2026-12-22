@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 7
 breadcrumb: [Activate Virtual Agent, Activate and get started, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Installed with Virtual Agent

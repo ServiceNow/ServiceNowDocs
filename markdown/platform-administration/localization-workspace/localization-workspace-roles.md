@@ -1,24 +1,24 @@
 ---
-title: Localization Workspace Roles
-description: Localization Workspace is installed with these roles.Upload, review, and manage glossaries in the Language Asset Management area of Localization Workspace.Assign this role to any user working in Localization Workspace.
+title: Language Governance Center Roles
+description: Language Governance Center is installed with these roles.Upload, review, and manage glossaries in the Language Asset Management area of Localization Workspace.Assign this role to any user working in Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/localization-workspace/localization-workspace-roles.html
 release: australia
 product: Localization Workspace
 classification: localization-workspace
 topic_type: reference
-last_updated: "2026-06-03"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Localization Workspace reference, Localization Workspace, Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
+breadcrumb: [Language Governance Center reference, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
-# Localization Workspace Roles
+# Language Governance Center Roles
 
-Localization Workspace is installed with these roles.
+Language Governance Center is installed with these roles.
 
-## Localization Framework roles used in Localization Workspace
+## Localization Framework roles used in Language Governance Center
 
-Many roles used in Localization Workspace are inherited from Localization Framework. For detailed information about the following, see [Localization Framework Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-framework/roles-localization-framework.md).
+Many roles used in Language Governance Center are inherited from Localization Framework. For detailed information about the following, see [Localization Framework Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-framework/roles-localization-framework.md).
 
 |User|Name|
 |----|----|
@@ -28,7 +28,7 @@ Many roles used in Localization Workspace are inherited from Localization Framew
 |Localization manager|localization\_manager|
 |Localization requester|localization\_requestor|
 
-**Parent Topic:**[Localization Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace-reference.md)
+**Parent Topic:**[Language Governance Center reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace-reference.md)
 
 ## Terminology Manager \(sn\_lw.terminology\_manager\)
 
@@ -50,13 +50,13 @@ None.
 
 ### Special considerations
 
-The sn\_lw.terminology\_manager role is available from version 3.1.0 of Localization Workspace. With version 3.1.0, the following roles that had previously been contained in sn\_lw.user are transferred to sn\_lw.terminology\_manager: import\_transformer, content\_admin, import\_set\_loader.
+The sn\_lw.terminology\_manager role is available from version 3.1.0 of Language Governance Center. With version 3.1.0, the following roles that had previously been contained in sn\_lw.user are transferred to sn\_lw.terminology\_manager: import\_transformer, content\_admin, import\_set\_loader.
 
-This role does not contain the sn\_lw.user role. Be sure to also assign sn\_lw.user to any user working in Localization Workspace.
+This role does not contain the sn\_lw.user role. Be sure to also assign sn\_lw.user to any user working in Language Governance Center.
 
 ## Localization Workspace user \(sn\_lw.user\)
 
-Assign this role to any user working in Localization Workspace.
+Assign this role to any user working in Language Governance Center.
 
 ### Contains Roles
 
@@ -81,5 +81,5 @@ None.
 
 **Note:** From version 3.1.0, the following contained roles are transferred from sn\_lw.user to sn\_lw.terminology\_manager: import\_transformer, content\_admin, import\_set\_loader.
 
-The sn\_cd.content\_admin role is required to see Content Publishing items from Localization Workspace. The sn\_cd.content\_admin role is different from the content\_admin role. For more information about sn\_cd.content\_admin, see [Types of Localizable content in Localization Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-localizable-content.md).
+The sn\_cd.content\_admin role is required to see Content Publishing items from Language Governance Center. The sn\_cd.content\_admin role is different from the content\_admin role. For more information about sn\_cd.content\_admin, see [Types of Localizable content in Language Governance Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/lw-localizable-content.md).
 

@@ -36,7 +36,7 @@ Role required: admin
 
 7.  Enter the details in Action Inputs based on the Notify action chosen.
 
-    For example, if you select **Say**, you must enter the details as shown below:
+    For example, if you select **Say**, you must enter the details as follows:
 
     -   **Text to say**: Provide the text in this field that must be read.
     -   **Language**: Select the language.
@@ -52,7 +52,7 @@ Role required: admin
 
 ## What to do next
 
-In order to use your workflow, you can test and map the subflow to a Notify number group. To map the subflow, you must navigate to **All** &gt; **Notify** &gt; **Number Groups**. Select a Notify group, and then map the created subflow.
+To use your workflow, you can test and map the subflow to a Notify number group. To map the subflow, you must navigate to **All** &gt; **Notify** &gt; **Number Groups**. Select a Notify group, and then map the created subflow.
 
 **Parent Topic:**[Notify flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/notify-flow-designer.md)
 

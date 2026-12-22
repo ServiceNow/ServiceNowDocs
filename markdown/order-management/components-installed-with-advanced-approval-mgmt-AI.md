@@ -1,6 +1,6 @@
 ---
-title: Components installed with Advanced Approval Management AI
-description: MCP tools are installed with activation of the Advanced Approval Management AI plugin.
+title: Components installed with ServiceNow Otto for Advanced Approval Management
+description: MCP tools are installed with activation of the ServiceNow Otto for Advanced Approval Management plugin.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/components-installed-with-advanced-approval-mgmt-AI.html
 release: australia
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-06-29"
 reading_time_minutes: 1
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Components installed with Advanced Approval Management AI
+# Components installed with ServiceNow Otto for Advanced Approval Management
 
-MCP tools are installed with activation of the Advanced Approval Management AI plugin.
+MCP tools are installed with activation of the ServiceNow Otto for Advanced Approval Management plugin.
 
 ## Tools installed
 

@@ -42,7 +42,7 @@ Role required: none
 **Related topics**  
 
 
-[Create a document record]()
+[Create document records]()
 
 [Document versions]()
 

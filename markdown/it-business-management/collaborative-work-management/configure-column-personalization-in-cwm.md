@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-06-18"
 reading_time_minutes: 1
-breadcrumb: [Configure, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Configure, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Configure columns available for personalization in CWM

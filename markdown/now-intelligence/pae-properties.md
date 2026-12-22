@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/pae-
 release: australia
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-keywords: [report, responsive dashboards, data visualizations]
+reading_time_minutes: 3
+keywords: [Core UI artifacts, responsive dashboards, data visualizations]
 breadcrumb: [Reference, Platform Analytics experience, Platform Analytics]
 ---
 

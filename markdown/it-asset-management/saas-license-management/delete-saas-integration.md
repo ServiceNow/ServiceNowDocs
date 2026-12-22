@@ -37,8 +37,6 @@ An SSO integration is created using a directory integration. When you delete an 
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

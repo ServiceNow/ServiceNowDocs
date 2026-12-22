@@ -26,7 +26,7 @@ Role required: notify\_admin
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Provider Selector**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -35,20 +35,20 @@ Role required: notify\_admin
     |Name|Name of the provider you are adding.|
     |Order|Order in which the provider appears when multiple providers are configured.|
     |Source table|The table to which this provider needs to be added.|
-    |Condition|Conditions on the source table based on which provider selectors is applied.|
-    |Active|Indicates whether the provider is active.|
-    |Catch-all|Selects this provider if no other Provider Selector matches.|
-    |Manual selection|Disables the automatic selection of this provider, for example, if in a communication plan you want to use this provider only as a forced communication channel.|
+    |Condition|Conditions on the source table based on which provider selector is applied.|
+    |Active|Indicator of whether the provider is active.|
+    |Catch-all|Provider that is used if no other Provider Selector matches.|
+    |Manual selection|Option to disable the automatic selection of this provider, for example, if in a communication plan you want to use this provider only as a forced communication channel.|
 
-4.  Click **Submit.**
+4.  Select **Submit**.
 
-5.  In the Provider Selector Choices section, click **New.**
+5.  In the Provider Selector Choices section, select **New**.
 
 6.  Search for the conference provider or the Notify group that contains the phone numbers for initiating a conference.
 
     For sending SMS, search for the Notify group that contains the phone numbers.
 
-7.  Click **Submit.**
+7.  Select **Submit**.
 
 
 **Parent Topic:**[Configuring Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/configuring-notify.md)

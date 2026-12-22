@@ -6,9 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-10-22"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, tool gate, gate mode, safe pipe targets, transparent prefixes, auto approval, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Create a tool gate for an Arc policy
@@ -27,7 +28,7 @@ The **Safe Pipe Targets** and **Transparent Prefixes** fields matter only for a 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Govern** &gt; **Policies** &gt; **Arc policies**.
 
 2.  Select the policy you want to update.
 
@@ -58,6 +59,10 @@ Tool the gate controls. Enter the tool's ID exactly as Arc names it, for example
  To control every tool on one MCP server with a single gate, enter the server name followed by /\*, for example, `github/*`. A gate for a specific tool takes precedence over a wildcard gate.
 
  The default Arc policy gates the `bash`, `send_message`, and `remove_path` tools. A gate in your policy for the same tool name replaces the default gate for the users your policy covers.
+
+ You can also gate built-in tools and enterprise actions, such as creating documents. These tools are allowed by default.
+
+ Tools that Arc uses to run approvals, such as TOTP verification, are never gated, so a catch-all `*` gate can't block approvals.
 
 </td></tr><tr><td>
 

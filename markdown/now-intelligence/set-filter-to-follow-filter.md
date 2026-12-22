@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [many-to-many filters, connecting table, filter following, Collection table]
 breadcrumb: [Select or cascading filters, Filters, Platform Analytics experience, Platform Analytics]
 ---
 

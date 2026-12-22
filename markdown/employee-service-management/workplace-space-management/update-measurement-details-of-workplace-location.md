@@ -106,9 +106,7 @@ The size of the workplace location is updated.
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

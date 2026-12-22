@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-03-24"
 reading_time_minutes: 3
 breadcrumb: [Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent

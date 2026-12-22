@@ -24,9 +24,9 @@ Role required: admin
 
 1.  Navigate to **App registrations** in Azure AD portal.
 
-2.  Click **Certificates &amp; secrets** from the **Manage** section.
+2.  Select **Certificates &amp; secrets** from the **Manage** section.
 
-3.  Click **New client secret**.
+3.  Select **New client secret**.
 
 4.  Copy and make a note of the created client secret from the **Value** field.
 

@@ -28,15 +28,15 @@ Role required: sn\_grc\_appr.approver
 
 2.  Select the approval type that you want to request.
 
-<table><thead><tr><th align="left" id="d83218e66">
+<table><thead><tr><th align="left" id="d85693e66">
 
 Approval type
 
-</th><th align="left" id="d83218e69">
+</th><th align="left" id="d85693e69">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d83218e75">
+</th></tr></thead><tbody><tr><td id="d85693e75">
 
 **__State Change__**
 
@@ -44,7 +44,7 @@ Action
 
 Attempt to move the record past the state that requires approval. The approval request is created automatically.
 
-</td></tr><tr><td id="d83218e86">
+</td></tr><tr><td id="d85693e86">
 
 **__Due Date Extension__**
 

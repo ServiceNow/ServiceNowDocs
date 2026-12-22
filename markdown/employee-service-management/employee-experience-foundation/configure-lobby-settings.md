@@ -1,5 +1,5 @@
 ---
-title: Configure Lobby Settings
+title: Configure lobby settings
 description: Override the lobby settings in your instance so participants can join the conference call without waiting in the lobby.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/employee-experience-foundation/configure-lobby-settings.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configure Notify connector, Microsoft Teams integration for Agent Experience, Configure, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
 ---
 
-# Configure Lobby Settings
+# Configure lobby settings
 
 Override the lobby settings in your instance so participants can join the conference call without waiting in the lobby.
 
@@ -36,11 +36,11 @@ Role required: sn\_notify\_msteams.admin
 
     \[Omitted image "override-lobby-settings-tab.png"\] Alt text: Override Lobby settings tab
 
-    The **Lobby Bypass Settings** tab appears once you select the **Override Lobby settings** option.
+    The **Lobby Bypass Settings** tab appears after you select the **Override Lobby settings** option.
 
-3.  Select **Audio Conferencing** tab, and then select **Enable Audio Conferencing**option.
+3.  Select **Audio Conferencing** tab, and then select **Enable Audio Conferencing** option.
 
-    **Note:** If you have an Microsoft Azure audio conferencing subscription, you must enable this option to enable the users to join the conference call via phone numbers.
+    **Note:** If you have a Microsoft Azure audio conferencing subscription, you must enable this option to enable the users to join the conference call by using phone numbers.
 
     \[Omitted image "enable-audio-conf-01.png"\] Alt text: Enable audio conferencing option
 
@@ -53,5 +53,5 @@ Role required: sn\_notify\_msteams.admin
 5.  Select **Update**.
 
 
-**Parent Topic:**[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
+**Parent Topic:**[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
 

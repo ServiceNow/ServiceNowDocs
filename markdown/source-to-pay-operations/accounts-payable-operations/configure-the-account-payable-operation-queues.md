@@ -39,7 +39,7 @@ Role required: admin
     6.  Fill in the remaining fields, as appropriate.
     7.  Select **Submit**.
     8.  Select the lock icon \(\[Omitted image "lock-icon.png"\] Alt text: Lock icon\) to lock the **Groups** field.
-    9.  Right-select and select **Save**.
+    9.  Select and hold \(or right-click\), and select **Save**.
 4.  Next to the **Groups** field, select the link to the group, which opens the group record.
 
     1.  In the Group Members related list, select **Edit** to add members to the group.

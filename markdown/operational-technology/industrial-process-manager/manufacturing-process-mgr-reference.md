@@ -20,6 +20,10 @@ Reference topics provide additional information about the Industrial Process Man
 Several types of components may be installed with activation of the Industrial Process Manager application, including user roles.
 -   **[ISA Equipment Model system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/isa-equipment-model-system-properties.md)**  
 Enable the system properties for the ISA Equipment Model as needed.
+-   **[OT subnet to equipment model entity mapping form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/ot-subnet-to-equipment-model-entity-mapping-form.md)**  
+The OT Subnet to Equipment Model Entity Mapping form defines how an Operational Technology \(OT\) subnet maps to an equipment model entity.
+-   **[Source data mappings for OT device network records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/source-data-mappings-for-ot-device-network-records.md)**  
+Field mappings between the source data and the IP Address and OT Discovered Subnet records, required to map OT devices to equipment model entities.
 -   **[System properties used by the OT subnet mapping feature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/system-properties-used-by-automated-mapping-feature.md)**  
 An Amazing Admin can view and configure the system properties that support the OT subnet mapping feature.
 -   **[Automated mapping components installed with Industrial Process Manager and Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/components-installed-with-manufacturing-process-manager-integration-with-operational-technology.md)**  

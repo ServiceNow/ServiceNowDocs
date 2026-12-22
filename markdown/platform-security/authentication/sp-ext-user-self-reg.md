@@ -30,6 +30,8 @@ Role required: admin
 
     Select a user registration configuration.
 
+    \[Omitted image "image.sp-ext-user-self-reg-config"\] Alt text: Service Portal form with the External user registration configuration field set to a user registration configuration
+
 4.  Click **Update**.
 
 

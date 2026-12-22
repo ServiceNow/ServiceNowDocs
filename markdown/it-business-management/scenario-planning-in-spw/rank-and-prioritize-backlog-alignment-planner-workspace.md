@@ -42,15 +42,15 @@ The Rank column helps you quickly identify the rank of an item relative to the o
 
 3.  From the Prioritization tab, rank the planning items according to your priority by rearranging their order.
 
-<table id="choicetable_pfl_vwb_zsb"><thead><tr><th align="left" id="d312730e149">
+<table id="choicetable_pfl_vwb_zsb"><thead><tr><th align="left" id="d319334e149">
 
 Choice
 
-</th><th align="left" id="d312730e152">
+</th><th align="left" id="d319334e152">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d312730e158">
+</th></tr></thead><tbody><tr><td id="d319334e158">
 
 **Reorder a single planning item**
 
@@ -60,7 +60,7 @@ Use the Rearrange rows icon \(\[Omitted image "icon-rearrange.png"\] Alt text: R
 
  \[Omitted image "backlog-v2-single-reorder.gif"\] Alt text: Prioritization page single row reorder
 
-</td></tr><tr><td id="d312730e183">
+</td></tr><tr><td id="d319334e183">
 
 **Reorder multiple planning items at once**
 
@@ -70,7 +70,7 @@ Use the Rearrange rows icon \(\[Omitted image "icon-rearrange.png"\] Alt text: R
 2.  Use the Rearrange rows icon \(\[Omitted image "icon-rearrange.png"\] Alt text: Rearrange rows icon.\) to drag and drop the rows to the required position.
  \[Omitted image "backlog-v2-multi-row-reorder.gif"\] Alt text: Prioritization page multi-row reorder
 
-</td></tr><tr><td id="d312730e223">
+</td></tr><tr><td id="d319334e223">
 
 **Reorder multiple planning items using the Rank items option**
 

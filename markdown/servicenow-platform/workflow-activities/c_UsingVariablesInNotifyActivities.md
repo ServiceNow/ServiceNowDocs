@@ -20,8 +20,8 @@ Certain Notify workflow activities allow you to use variables, such as those fro
 
 |Activity|Notes|
 |--------|-----|
-|Say|Supports variable substition in the **Text** field only.|
-|Input|Supports variable substition in the **Text** field only.|
+|Say|Supports variable substitution in the **Text** field only.|
+|Input|Supports variable substitution in the **Text** field only.|
 |Play|Supports variable substitution in the **URL** field only.|
 |Forward call|Supports variable substitution in the **Phone number** field only.|
 

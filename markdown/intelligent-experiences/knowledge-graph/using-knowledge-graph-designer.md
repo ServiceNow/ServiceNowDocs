@@ -34,6 +34,6 @@ There’s an option to test a Knowledge Graph schema by generating and running a
 
 By default, ServiceNow published Knowledge Graph schema is available with the product. View the prebuilt schema provided by ServiceNow, or the schema created by your organization admin. There are currently two prebuilt schema available that are read-only but can be cloned and edited:
 
-1.  User profile schema
-2.  Employee schema
+1.  User profile schema \(User graph\)
+2.  Employee schema \(NLQ user graph\)
 

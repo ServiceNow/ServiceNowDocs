@@ -43,7 +43,7 @@ Review your chat log by selecting its title. Use the following procedure if you 
 
 3.  Select the delete icon \[Omitted image "Form\_DeleteIcon.png"\] Alt text: that appears when you hover your cursor over the chat title.
 
-    \[Omitted image "delete-chat-log.png"\] Alt text: In theServiceNow Otto panel, the delete icon is highlighted.
+    \[Omitted image "delete-chat-log.png"\] Alt text: In the ServiceNow Otto panel, the delete icon is highlighted.
 
     A dialog box appears with the question **Delete this chat?**
 

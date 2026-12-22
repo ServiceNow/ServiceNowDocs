@@ -1,34 +1,34 @@
 ---
 title: View Overall supplier dashboard
-description: You can view the Overall supplier dashboard to get the enterprise-wide insights for the entire suppliers base.
+description: View the Overall supplier dashboard to get enterprise-wide insights for your entire supplier base.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/view-overall-supp-db.html
 release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Overall supplier dashboard, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # View Overall supplier dashboard
 
-You can view the Overall supplier dashboard to get the enterprise-wide insights for the entire suppliers base.
+View the Overall supplier dashboard to get enterprise-wide insights for your entire supplier base.
 
 ## Before you begin
 
-Role required: sn\_slm.admin, sn\_slm.supplier\_manager
+Role required: sn\_slm.admin, sn\_slm.manager
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Source-to-Pay Workspace**.
 
-2.  Select the Overall supplier dashboard \(\[Omitted image "supp-db.png"\] Alt text: db icon\) icon.
+2.  Select the Overall supplier dashboard icon \[Omitted image "supp-db.png"\] Alt text:.
 
     The Overall supplier dashboard with the Overview and Action plan sections is displayed.
 
-    \[Omitted image "supp-db-overview.png"\] Alt text: Overall supplier dashboard - Overview tab
+    \[Omitted image "supp-db-overview.png"\] Alt text: Overview tab of the Overall supplier dashboard with performance metrics and supplier insights
 
     **Overview - Performance metrics** \(displays information based on filters\)
 
@@ -38,12 +38,12 @@ Role required: sn\_slm.admin, sn\_slm.supplier\_manager
     -   Overall supplier risk: Average of the risk ratings of all the suppliers
     **Overview - Supplier insights**
 
-    -   Supplier turnover year-to-date: Count of on-boarded and off-boarded suppliers in the current year
+    -   Supplier turnover year-to-date: Count of onboarded and offboarded suppliers in the current year
     -   KPI performance by status: Pie chart based on the choice of performance from the KPI table
     -   Five most common supplier KPIs: List of the most used KPIs by the suppliers
     -   Top five performing suppliers: List of the suppliers with the highest KPIs scores
     -   Top five industries by number of suppliers: Chart of the industries with the highest number of suppliers
-    \[Omitted image "supp-db-actionplan.png"\] Alt text: Overall supplier dashboard - Action plan tab
+    \[Omitted image "supp-db-actionplan.png"\] Alt text: Action plans tab of the Overall supplier dashboard with action plan charts and lowest performing suppliers
 
     **Action plans**
 

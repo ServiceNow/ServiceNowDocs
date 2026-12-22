@@ -18,7 +18,7 @@ Securely store your Microsoft Azure credentials in the ServiceNow AI Platform cr
 
 ## Before you begin
 
-Role required: sn\_clin\_core.insights\_admin or admin
+Role required: discovery\_admin
 
 ## Procedure
 

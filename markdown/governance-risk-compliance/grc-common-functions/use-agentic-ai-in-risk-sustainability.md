@@ -21,7 +21,7 @@ Use agents within an agentic workflow or as standalone agents to achieve specifi
 
 Find information such as the large language models \(LLM\) supported in Now Assist and security controls that are important considerations for using agentic AI.
 
-For more information on language support, see [Multilingual service for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/translation-for-now-assist.md) and [Multilingual support for ServiceNow generative AI products](https://www.servicenow.com/community/now-assist-articles/multilingual-support-for-servicenow-generative-ai-products/ta-p/3099258).
+For more information on language support, see [Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/translation-for-now-assist.md) and [Multilingual support for ServiceNow generative AI products](https://www.servicenow.com/community/now-assist-articles/multilingual-support-for-servicenow-generative-ai-products/ta-p/3099258).
 
 ## Supported large language models \(LLM\)
 

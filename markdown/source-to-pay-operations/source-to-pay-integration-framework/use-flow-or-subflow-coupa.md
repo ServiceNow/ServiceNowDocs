@@ -1,5 +1,5 @@
 ---
-title: Use a flow or subflow in Coupa \(outbound\)
+title: Use a flow or subflow in Coupa \(Outbound\)
 description: A flow or subflow can be executed in Coupa using the Workflow Studio.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/source-to-pay-integration-framework/use-flow-or-subflow-coupa.html
@@ -7,12 +7,12 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Source-to-Pay integration with Coupa, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
-# Use a flow or subflow in Coupa \(outbound\)
+# Use a flow or subflow in Coupa \(Outbound\)
 
 A flow or subflow can be executed in Coupa using the Workflow Studio.
 

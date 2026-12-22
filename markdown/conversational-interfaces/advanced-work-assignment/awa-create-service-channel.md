@@ -7,9 +7,10 @@ release: australia
 product: Advanced Work Assignment
 classification: advanced-work-assignment
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 7
+last_updated: "2026-12-13"
+reading_time_minutes: 9
 breadcrumb: [Configure, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create or configure a service channel
@@ -22,7 +23,12 @@ Role required: awa\_admin or admin
 
 ## About this task
 
-You can specify additional conditions to filter the work items that are handled in the channel and change the agent capacity \(workload\) for the channel. You can also set the inbox layouts that your agents use in Workspace and view associated work item queues.
+You can specify additional conditions to perform these actions:
+
+-   Filter the work items that are handled in the channel.
+-   Change the agent capacity \(workload\) for the channel.
+-   Set the inbox layouts that your agents use in Workspace.
+-   View associated work item queues.
 
 If you activate the corresponding plugins or install the corresponding store applications, AWA provides base system channels for these services:
 
@@ -35,7 +41,11 @@ If you activate the corresponding plugins or install the corresponding store app
 -   Walk-up interactions plugin \(com.snc.walkup\)
 -   Conversational Integration with WhatsApp \(powered by Twilio\) application \(sn\_va\_whatsapp\_twi\)
 
-For each channel, you can change certain default settings, such as the default capacity \(workload\) for agents. Use the related lists to review associated queues, define the associated inbox layouts \(work item cards\) that are displayed in Workspace, and override the agent capacity value.
+For each channel, you can change certain default settings, such as the default capacity \(workload\) for agents. You can also use the related lists to perform these actions:
+
+-   Review associated queues.
+-   Define the associated inbox layouts \(work item cards\) that are displayed in Workspace.
+-   Override the agent capacity value.
 
 You can also create a service channel record from the Service Channel module, but you must [create a queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-create-queue.md), [assignment rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-create-assignment-rule.md), and [eligible assignment pool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-specify-assignment-eligibility.md) to route work through the service channel. For more information, see [Set up a custom service channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/setup-custom-channel.md).
 
@@ -156,7 +166,17 @@ Additional conditions that filter the work items handled in the channel, when th
 -   Line: **\[Subtype\] \[is\] \[Line\]**
 -   Walk-up: **\[Type\] \[is\] \[Walk-up\]**
 -   WhatsApp: **\[Subtype\] \[is\] \[WhatsApp\]**
+ Follow these guidelines when you define service channel conditions so that AWA routes work items and calculates capacity as you expect.
 
+ Build conditions from fields on the work item table. Conditions on interaction context variables, such as context.&lt;variable&gt;, don't match any records because AWA can't query the remote table that stores them. To filter on a context variable, add a custom field to the Interaction table, populate it from the variable with a business rule, and use that field in the condition.
+
+ Dot-walked conditions, such as the language of the Opened for user, work only when the referenced record is a real table. AWA doesn't re-evaluate routing or capacity for work items already in the channel when a dot-walked value changes. Use dot-walked fields only for values that won't change while the interaction or task is open.
+
+ Don't use the **Assigned to** field in either condition. AWA routes work only when the field is empty and sets it when work is accepted, so a condition on it is redundant or contradictory.
+
+ For more details, see [KB article KB1577738](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1577738).
+
+ If you create multiple service channels for the same table, make their conditions mutually exclusive so that each work item qualifies for only one channel. Otherwise, when AWA re-evaluates a work item that matches more than one channel, it can disqualify the item from one channel and cancel it with the **Disqualified from service channel** reason. The item might not be reassigned. For example, if a base Case channel and a Priority channel both match priority cases, exclude priority cases from the base channel's condition.
 
 </td></tr><tr><td>
 
@@ -264,6 +284,10 @@ Condition that determines what constitutes an active item that counts toward age
 -   For Walk-up: The state is not On Hold, Closed Complete, or Closed Abandoned
 -   For WhatsApp: The state is New or Work in Progress
  For non-task and non-interaction tables, define a utilization condition appropriate for the record states used by that table.
+
+ Follow these guidelines when you define service channel conditions so that AWA routes work items and calculates capacity as you expect.
+
+ Build conditions from fields on the work item table. Conditions on interaction context variables, such as context.&lt;variable&gt;, don't match any records because AWA can't query the remote table that stores them. To filter on a context variable, add a custom field to the Interaction table, populate it from the variable with a business rule, and use that field in the condition.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 

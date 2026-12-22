@@ -9,6 +9,7 @@ last_updated: "2026-10-28"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use, Arc, fleet]
 breadcrumb: [Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Working with ServiceNow Arc agent records
@@ -39,6 +40,4 @@ The Fleet tab appears on asset records in the Agentic client model category, inc
 ## Blocking and unblocking instances
 
 Blocking lets you stop Arc on specific machines from the Fleet tab. A blocked instance can't start, so the user on that device can't launch Arc until you unblock it. Blocking affects only the instances that you select. Other installations and the asset record itself are unchanged.
-
-Only AI stewards can block and unblock instances.
 

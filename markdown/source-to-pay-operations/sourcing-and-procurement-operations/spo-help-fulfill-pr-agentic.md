@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 5
 keywords: [AI agents, agentic AI]
 breadcrumb: [Use agentic workflows in ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Conversational intake for sourcing and procurement agentic workflow
@@ -20,6 +21,8 @@ The Conversational intake for sourcing and procurement agentic workflow addresse
 ## Conversational intake for sourcing and procurement agentic workflow overview
 
 The Conversational intake for sourcing and procurement agentic workflow handles and resolves procurement inquiries, including product information, purchase requests, new item sourcing, and purchase tracking.
+
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 ## Accessing the Conversational intake for sourcing and procurement agentic workflow
 

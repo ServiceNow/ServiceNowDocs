@@ -24,7 +24,7 @@ The analyst will be able to:
 
 \[Omitted image "response-task.png"\] Alt text: Security Incident Response Tasks highlighted
 
-**Note:** To make any quick edits to the response tasks. Select the response task and a list of response tasks are displayed, select the record and make changes and save the response task.
+**Note:** To make any quick edits to the response tasks. Select the response task and a list of response tasks is displayed, select the record and make changes and save the response task.
 
 -   **[Create a Response Task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/create_response_task.md)**  
 Create response tasks to track separate actions to be performed to respond to the security issue.

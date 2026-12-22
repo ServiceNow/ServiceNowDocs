@@ -55,7 +55,7 @@ Add observables to the security incident
 
 </td><td>
 
-Use this action to add observables to a selected security incident. -   By default, the list of observables are separated by the comma \(,\) delimiter but this can be modified. You can specify another single special character as a delimiter. While adding observables, the type \(URL, IP address, hash\) is automatically set.
+Use this action to add observables to a selected security incident. -   By default, the list of observables is separated by the comma \(,\) delimiter but this can be modified. You can specify another single special character as a delimiter. While adding observables, the type \(URL, IP address, hash\) is automatically set.
 -   When the observables are added to the security incident, the type \(URL, IP address, hash\) is automatically set.
 -   When the observables are being added, the Filter Allowed list Observables option identifies allowed list observables and does not add them to the security incident's observables related list. An automated system activity \(response\) is added to indicate that these observables have been removed.
 
@@ -252,7 +252,7 @@ Use this action to allow list observables from a given set of observables.
 
 </td><td>
 
-You can identify certain observables that can be ignored from a set of observables. These observables will not taken into account while resolving the security incident.
+You can identify certain observables that can be ignored from a set of observables. These observables will not be taken into account while resolving the security incident.
 
 </td><td>
 

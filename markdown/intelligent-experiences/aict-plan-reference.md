@@ -1,26 +1,27 @@
 ---
-title: Control Tower plan reference
-description: Field descriptions for the Strategize, Prioritize, and Execute forms in the Control Tower.
+title: Plan reference
+description: Field descriptions for the Strategize, Prioritize, and Execute forms in the Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-plan-reference.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [PLACEHOLDER: Add keywords for search]
 breadcrumb: [Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Control Tower plan reference
+# Plan reference
 
-Field descriptions for the Strategize, Prioritize, and Execute forms in the Control Tower.
+Field descriptions for the Strategize, Prioritize, and Execute forms in the Super Intelligence Control Tower.
 
 **Related topics**  
 
 
-[Exploring Control Tower Plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-exploring.md)
+[Exploring Plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-exploring.md)
 
 [AI Plan configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-configuring.md)
 
-[Planning and tracking AI work in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
+[Planning and tracking AI work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-plan-using.md)
 

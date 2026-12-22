@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Manage, Gifts and Entertainment Compliance, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Approve or reject a gifts and entertainment disclosure request
@@ -30,15 +32,15 @@ The **Gifts Approval** flow available in the base system, automatically routes y
 
 1.  Open the approval request
 
-<table id="choicetable_jkn_bmj_fdc"><thead><tr><th align="left" id="d569315e81">
+<table id="choicetable_jkn_bmj_fdc"><thead><tr><th align="left" id="d578474e85">
 
 Method
 
-</th><th align="left" id="d569315e84">
+</th><th align="left" id="d578474e88">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d569315e90">
+</th></tr></thead><tbody><tr><td id="d578474e94">
 
 **From Legal Counsel Center list**
 
@@ -50,7 +52,7 @@ Steps
 4.  In the Items Pending Approval list, open a request by clicking the request number in the **Approving** column.
 
 
-</td></tr><tr><td id="d569315e144">
+</td></tr><tr><td id="d578474e148">
 
 **From Legal Counsel Center landing page**
 
@@ -61,7 +63,7 @@ Steps
 3.  Select the request for approval.
 
 
-</td></tr><tr><td id="d569315e180">
+</td></tr><tr><td id="d578474e184">
 
 **From Employee Center**
 

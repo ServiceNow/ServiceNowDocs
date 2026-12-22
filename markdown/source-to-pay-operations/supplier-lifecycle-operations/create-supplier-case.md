@@ -59,13 +59,13 @@ The supplier case number appears in the **Primary Ticket** field of the Universa
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

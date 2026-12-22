@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-07-23"
 reading_time_minutes: 3
 breadcrumb: [Automated testing for Virtual Agent topics that use NLU topic discovery, Testing NLU/Keyword topics, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage and run automated test cases in Assistant Designer Asset library

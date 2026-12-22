@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operati
 release: australia
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [resolve purchase order exceptions, Resolve PO exceptions, PO exceptions resolution]
 breadcrumb: [Use, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -48,6 +48,8 @@ Cancel a purchase order exception that is incorrectly filled or no longer requir
 [Create purchase order exception from Universal Request]()
 
 [Managing purchase order confirmations]()
+
+[Multiple confirmations and supersession for purchase order lines]()
 
 [Explore Purchase Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/explore-purch-order-mgmt.md)
 

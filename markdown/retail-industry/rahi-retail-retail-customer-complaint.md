@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Prebuilt Retail case types, Retail case types, Explore, Retail]
+category: translation-type:source
 ---
 
 # Customer complaint case

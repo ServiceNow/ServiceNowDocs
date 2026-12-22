@@ -24,15 +24,15 @@ Role required: none
 
 1.  Open Device health check from Employee Center using one of the following options.
 
-<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d813854e75">
+<table id="choicetable_lhy_ttn_z2c"><thead><tr><th align="left" id="d836368e75">
 
 Option
 
-</th><th align="left" id="d813854e78">
+</th><th align="left" id="d836368e78">
 
 Steps to open Device heath check
 
-</th></tr></thead><tbody><tr><td id="d813854e84">
+</th></tr></thead><tbody><tr><td id="d836368e84">
 
 **Hardware or Software pages**
 
@@ -48,7 +48,7 @@ The Device heath check widget appears, displaying device health categories with 
 5.  Select a category to see more details in the Device health check page.
 
 
-</td></tr><tr><td id="d813854e161">
+</td></tr><tr><td id="d836368e161">
 
 **Quick links**
 
@@ -59,7 +59,7 @@ Navigate to **Technology Services** &gt; **Quick links** &gt; **Device health ch
 </td></tr></tbody>
 </table>    **Note:** When AI search is off, searching for Device health check returns a single result under **Catalog** &gt; **Hardware**. When AI search is enabled, multiple results appear under both **Catalog** &gt; **Hardware** and **Catalog** &gt; **Software**.
 
-2.  On the Device health check page, select the Favorite icon \(\[Omitted image "DHC\_favorite\_icon.png"\] Alt text:\) to add it to your **My Favorites** section.
+2.  On the Device health check page, select the Favorite icon \(\[Omitted image "DHC\_favorite\_icon.png"\]\) to add it to your **My Favorites** section.
 
 3.  In the **Diagnose** tab, review the performance category and required actions for the device, applications, and network.
 

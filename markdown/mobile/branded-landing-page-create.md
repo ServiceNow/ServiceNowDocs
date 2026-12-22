@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/mobile/branded-landing-page-create.html
 release: australia
 topic_type: task
-last_updated: "2026-03-25"
-reading_time_minutes: 4
+last_updated: "2026-12-14"
+reading_time_minutes: 5
 breadcrumb: [Branded landing page, Mobile instances, Configuring the Mobile Platform, Mobile Platform]
 ---
 
@@ -46,7 +46,7 @@ The **sys\_extension\_point** with the API name global.CustomPreAuthProperties s
 
     Enter the following script, `{“url”:”<URL>”}`
 
-    For example, the script would look as follows when using the ServiceNow home page: `{“url”:”https://www.servicenow.com/”}`
+    For example, the script would look as follows when using the ServiceNow home page: `{"url": "https://www.servicenow.com/"}`
 
     **Note:** The URL must be a publicly accessible web page. These URLs include both ServiceNow and non-ServiceNow domains.
 
@@ -68,16 +68,16 @@ The **sys\_extension\_point** with the API name global.CustomPreAuthProperties s
     |`get_started_label_txt`|Get started|
     |`proceed_label_txt`|Proceed|
 
-    For example, the script would look as follows when using the ServiceNow home page with a button labeled Access account:`{“url”:” https://www.servicenow.com/”,“loginLabelTranslationKey”:”access_account_label_txt”}`
+    For example, the script would look as follows when using the ServiceNow home page with a button labeled Access account:`{ "url": "https://www.servicenow.com/", "loginLabelTranslationKey": "access_account_label_txt" }`
 
 7.  To override the option to display the login button in the header enter the following text `“hideHeaderLoginButton”:true`, as shown in the example.
 
     ```
-    { 
-    "url": "https://url.com”,
-    "loginLabelTranslationKey": 
-    "login_label_txt", "hideHeaderLoginButton": "true"
-     }
+    {
+    "url": "https://url.com",
+    "loginLabelTranslationKey": "login_label_txt",
+    "hideHeaderLoginButton": true
+    }
     ```
 
     **Note:** As the login button is not displayed in the header, you must create a login button to be an integral part of your webpage. For more information, see [Deep linking for mobile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/deep-link-mobile.md).

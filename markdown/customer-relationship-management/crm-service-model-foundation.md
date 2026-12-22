@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-04-30"
 reading_time_minutes: 3
 breadcrumb: [Data management, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Service Model Foundation

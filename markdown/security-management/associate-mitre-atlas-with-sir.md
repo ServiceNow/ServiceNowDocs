@@ -31,8 +31,9 @@ Role required: sn\_si.analyst
 
 4.  Select **Source**.
 
-    **Note:** If the MITRE ATLAS collection is activated, it appears in the source list alongside MITRE-ATT&amp;CK sources.
+    **Note:**
 
+    -   If the MITRE ATLAS collection is activated, it appears in the source list alongside MITRE-ATT&amp;CK sources.
 5.  Select the **Tactic** and **Techniques**.
 
 6.  Review the information based on relevance and remove sources, tactics, or techniques as needed.

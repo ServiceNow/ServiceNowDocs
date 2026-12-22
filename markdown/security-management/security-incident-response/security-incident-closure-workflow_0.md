@@ -34,7 +34,7 @@ Role required: sn\_si.analyst
 
 6.  Perform the closing activities.
 
-    -   This is a mandatory step to review any task before closing a security incident. Any response tasks must be reviewed by the analyst and closed or canceled before closing as security incident. When the Analyst selects on **Review active tasks**, it takes the user to the **Response Tasks** tab. A session message is displayed prompting that you're in the process of closing a security incident. Select **continue**.
+    -   This is a mandatory step to review any task before closing a security incident. Any response tasks must be reviewed by the analyst and closed or canceled before closing the security incident. When the Analyst selects on **Review active tasks**, it takes the user to the **Response Tasks** tab. A session message is displayed prompting that you're in the process of closing a security incident. Select **continue**.
 
     -   Select **Continue**. The first step – review active tasks in closing the security incident is complete.
 
@@ -46,7 +46,7 @@ Role required: sn\_si.analyst
 
         \[Omitted image "review-playbook-close.png"\] Alt text: Close the security incident pop-up window: Reviewing active playbooks.
 
-        \[Omitted image "review-playbook-to-close.png"\] Alt text: Using the Phishing Manual Playbook to analyse a user reported phishing incident.
+        \[Omitted image "review-playbook-to-close.png"\] Alt text: Using the Phishing Manual Playbook to analyze a user reported phishing incident.
 
     -   Post-incident review report: You will now be moved to review the post-incident activities to proceed further with the closure. If the assessment is optional then skip the step or if the assessment is mandatory then take the assessment and complete it.
 

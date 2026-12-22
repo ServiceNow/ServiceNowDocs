@@ -8,7 +8,7 @@ product: Incident Management
 classification: incident-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Managing incidents, Incident Management, IT Service Management]
 ---
 
@@ -18,6 +18,7 @@ Once an incident is created, you can use the incident record form to perform var
 
 On the incident form, you can perform actions to manage and resolve the incident:
 
+-   To summarize the incident record information, select **Summarize** in the Summarize this incident banner. This option is available only if ServiceNow Otto for IT Service Management \(ITSM\) incident summarization skill is activated on your instance. For more information, see [Summarize an incident by using ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/summarize-incident-now-assist.md).
 -   If you want to mail the incident record, click the more options icon \(\[Omitted image "more-options.png"\] Alt text: More options icon\) in the title bar and select **Email**.
 
     The user who requested the incident and the user who is assigned to the incident are automatically populated in the list of recipients.
@@ -35,6 +36,6 @@ On the incident form, you can perform actions to manage and resolve the incident
     -   DEX requires a separate entitlement.
     -   This link is available to the agent only if the following conditions are met:
         -   The selected CI is of type Device, which is also known as Endpoint.
-        -   The DEX plugin is installed on the instance. For more information on DEX, see .
+        -   The DEX plugin is installed on the instance. For more information on DEX, see [Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/dex-landing.md).
         -   The DEX agent is installed on the selected CI.
 

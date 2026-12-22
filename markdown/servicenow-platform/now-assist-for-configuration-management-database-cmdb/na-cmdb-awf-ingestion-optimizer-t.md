@@ -8,9 +8,9 @@ product: Now Assist for Configuration Management Database \(CMDB\)
 classification: now-assist-for-configuration-management-database-cmdb
 topic_type: task
 last_updated: "2026-09-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [CMDB ingestion optimizer, ingestion source recommendations, software data gaps, CI attribute gaps]
-breadcrumb: [Software data gap remediation, Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [Software data gap remediation, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # Remediate software data and attribute gaps using AI agents
@@ -20,6 +20,12 @@ Use the CMDB ingestion optimizer agent from the Software Asset Management adviso
 ## Before you begin
 
 Role required: sam\_admin or sn\_cmdb\_admin, plus now\_assist\_panel\_user, to start an agent conversation with **Ask Otto**. A user with only the CMDB success advisor scope-user role can still select **Ask Otto** on the same card; see the following steps.
+
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
+You must activate the agent in AI Agent Studio. For instructions, see [Activate an AI agent or agentic workflow in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-agent-workflow.md).
+
+After you upgrade, the skills, agents, and workflows that you haven't modified are inactive. Assets that you modified keep their current state.
 
 ## About this task
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Industrial Centerlines, Configure, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Industrial Centerlines standards and equipment settings

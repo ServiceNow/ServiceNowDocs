@@ -133,3 +133,7 @@ As part of a recent WSD release, ServiceNow standardized WSD record page routing
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+

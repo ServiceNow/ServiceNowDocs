@@ -19,7 +19,7 @@ Field descriptions for the \[sn\_fin\_supplier\] table used to manage supplier r
 
 ## sn\_fin\_supplier table
 
-You can add suppliers and their products to populate your primary data. For more information on supplier. see [Manage supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md).
+You can add suppliers and their products to populate your primary data. For more information on supplier. see [Managing supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md).
 
 |Field|Data type|Description|
 |-----|---------|-----------|

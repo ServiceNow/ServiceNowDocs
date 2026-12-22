@@ -30,15 +30,15 @@ You can revert normalization of hardware and consumable models with the status *
 
 1.  Navigate to a normalized hardware or consumable record.
 
-<table id="choicetable_dsq_fhg_ywb"><thead><tr><th align="left" id="d304063e120">
+<table id="choicetable_dsq_fhg_ywb"><thead><tr><th align="left" id="d308641e120">
 
 Interface
 
-</th><th align="left" id="d304063e123">
+</th><th align="left" id="d308641e123">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d304063e131">
+</th></tr></thead><tbody><tr><td id="d308641e131">
 
 **Hardware Asset Workspace**
 
@@ -48,7 +48,7 @@ Action
 -   For consumable models, navigate to **Workspaces** &gt; **Hardware Asset Workspace** &gt; **Model management** &gt; **Consumable models**.
 
 
-</td></tr><tr><td id="d304063e186">
+</td></tr><tr><td id="d308641e186">
 
 **Core UI**
 

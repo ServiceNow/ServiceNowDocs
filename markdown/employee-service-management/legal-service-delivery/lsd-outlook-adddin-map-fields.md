@@ -7,9 +7,11 @@ release: australia
 product: Legal Service Delivery
 classification: legal-service-delivery
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Microsoft Outlook Add-In for Legal Service Delivery, Microsoft Outlook Add-In for Legal Service Delivery, Integration with Third-party applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Auto populate information from email to legal request or matter
@@ -48,15 +50,15 @@ The script include **OutlookMappingConfig** available in the base system support
 
 4.  In the copied mapping object, specify the key-value pairs using the variables from the intake form.
 
-<table id="choicetable_mdk_wvs_xcc"><thead><tr><th align="left" id="d237287e172">
+<table id="choicetable_mdk_wvs_xcc"><thead><tr><th align="left" id="d243740e176">
 
 Variables from email
 
-</th><th align="left" id="d237287e175">
+</th><th align="left" id="d243740e179">
 
 Variables from legal request
 
-</th></tr></thead><tbody><tr><td id="d237287e181">
+</th></tr></thead><tbody><tr><td id="d243740e185">
 
 **subject**
 
@@ -68,7 +70,7 @@ Example: If you want to copy the subject of email into the short description of 
 short_description: "subject"
 ```
 
-</td></tr><tr><td id="d237287e201">
+</td></tr><tr><td id="d243740e205">
 
 **fromEmail**
 
@@ -80,7 +82,7 @@ Example: If you want to copy the sender's email address into the requested for o
 requested_for: "fromEmail"
 ```
 
-</td></tr><tr><td id="d237287e221">
+</td></tr><tr><td id="d243740e225">
 
 **body**
 

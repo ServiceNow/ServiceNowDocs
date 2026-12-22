@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Lead Management, Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Lead Management
@@ -49,15 +51,15 @@ For more information on viewing components that are installed with an applicatio
 
 4.  If you want to install demo data, do one of the following depending on your entitlements.
 
-<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d109427e199">
+<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d112140e203">
 
 Demo data install task
 
-</th><th align="left" id="d109427e202">
+</th><th align="left" id="d112140e206">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d109427e208">
+</th></tr></thead><tbody><tr><td id="d112140e212">
 
 **If demo data is available and you want to install it**
 
@@ -67,7 +69,7 @@ Description
 2.  Select **Install**.
  **Important:** If you don't load the demo data during installation, it's unavailable to load later.
 
-</td></tr><tr><td id="d109427e238">
+</td></tr><tr><td id="d112140e242">
 
 **If the Load Demo Data option isn’t available but you want demo data**
 

@@ -9,7 +9,7 @@ classification: project-workspace
 topic_type: task
 last_updated: "2026-04-15"
 reading_time_minutes: 1
-breadcrumb: [Activate a AI skill, Use AI Admin Hub, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+breadcrumb: [Use AI Admin Hub, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
 # Configure project insights generation skill in the AI Admin Hub console
@@ -20,11 +20,11 @@ Define the triggers, inputs, and display location for project insights generatio
 
 Role required: admin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 
-1.  Navigate to **Admin** &gt; **AI Admin Hubn**.
+1.  Navigate to **Admin** &gt; **AI Admin Hub**.
 
     If you’re already in the AI Admin Hub console, select the **AI Skills** tab.
 
@@ -46,6 +46,12 @@ Role required: admin
     -   Task dependency: Evaluates task relationships to highlight dependency risks and impacts.
     -   Budget fluctuations: Monitors budget changes and highlights significant variances for review.
     -   Scope creep: Detects insights of unplanned growth in a project by comparing the current project state against its first baseline. The insight flags deviations in task count, budget, and the existence of open change requests to help project managers identify potential scope expansion.
+6.  To choose which projects receive scheduled project insights emails, select **Edit Configuration** on the Project insights generation feature card.
+
+    On the Choose input page, select **Switch scope** and then select **Edit conditions** to set the email condition.
+
+    Scheduled emails are sent only for projects that meet the condition. Send preview works for any project, whether or not it meets the condition. Project managers can change the cadence or opt out of their own project.
+
 
 ## Result
 
@@ -53,9 +59,9 @@ The skill is active on the instance.
 
 ## What to do next
 
-Analyze your skill performance and usage on the AI Admin Hub console to help determine the success of the skill. Learn more about tracking your AI usage at [Monitor AI usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/monitoring-now-assist-usage.md).
+Analyze your skill performance and usage on the AI Admin Hub console to help determine the success of the skill. Learn more about tracking your AI usage at Monitor AI usage.
 
-**Parent Topic:**[Activate a AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/configure-now-assist-skill-spm.md)
+**Parent Topic:**[Use AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/using-na-admin-spm.md)
 
 **Related topics**  
 

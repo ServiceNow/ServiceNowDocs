@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 keywords: [AI agents, Agentic AI, AI agents, Agentic AI, AI agents, Agentic AI]
-breadcrumb: [ServiceNow Otto and agentic AI release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow Otto and agentic AI release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Source-to-Pay Operations release notes

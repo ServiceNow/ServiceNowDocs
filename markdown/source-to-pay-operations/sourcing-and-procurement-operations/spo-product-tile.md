@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-08-22"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing and Procurement Operations product tile
@@ -30,7 +31,7 @@ The tile shows the product name, icon, and short description defined in the SPO 
 
 ## Prerequisite application
 
-The ServiceNow Otto for Setup application \(sn\_ia\) must be installed on your instance before the SPO tile can display. If this application is not yet installed, Admin Home shows an installation banner instead, and the SPO tile remains hidden until installation completes. See [Set up ServiceNow Otto with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-now-assist.md).
+The Setup Agent application \(sn\_ia\) must be installed on your instance before the SPO tile can display. If this application is not yet installed, Admin Home shows an installation banner instead, and the SPO tile remains hidden until installation completes. See [Set up ServiceNow Otto with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-now-assist.md).
 
 For the procedure to install SPO after locating the tile, see [Install Sourcing and Procurement Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/install-spo-ai.md).
 
@@ -39,7 +40,7 @@ For the procedure to install SPO after locating the tile, see [Install Sourcing 
 **Related topics**  
 
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -53,13 +54,13 @@ For the procedure to install SPO after locating the tile, see [Install Sourcing 
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

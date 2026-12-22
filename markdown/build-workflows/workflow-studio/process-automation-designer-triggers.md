@@ -1,5 +1,5 @@
 ---
-title: Triggers
+title: Defining triggers
 description: Triggers specify when to start running your playbook.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/build-workflows/workflow-studio/process-automation-designer-triggers.html
@@ -7,12 +7,12 @@ release: australia
 product: Workflow Studio
 classification: workflow-studio
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
-# Triggers
+# Defining triggers
 
 Triggers specify when to start running your playbook.
 
@@ -109,6 +109,8 @@ Define the type of trigger that determines when to start running your playbook.
 Begin building your playbook by adding and configuring the trigger.
 -   **[Create a scheduled trigger for Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/create-scheduled-trigger-definition.md)**  
 Create a scheduled trigger that starts your playbook at the required time and interval. You can schedule a trigger in any time zone, with or without an end date for the schedule.
+-   **[Configure an on-demand trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/configure-on-demand-trigger.md)**  
+Configure an on-demand launcher so that users can start a playbook when they decide the work begins, instead of waiting for a record change or a schedule.
 
-**Parent Topic:**[Understanding the playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/playbook-building-blocks.md)
+**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/building-a-process.md)
 

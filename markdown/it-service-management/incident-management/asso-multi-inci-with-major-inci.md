@@ -36,6 +36,8 @@ When a major incident occurs, there are usually multiple incidents created for t
 
     \[Omitted image "link-inci-to-major-inci.png"\] Alt text: Associate multiple incidents with a major incident
 
+    **Note:** An incident that is already accepted as major incident can't be added to another major incident and is excluded from the incident list.
+
 4.  In the Choose a Major Incident dialog box, select the major incident with which you want to associate the incidents.
 
 5.  Click **OK**.

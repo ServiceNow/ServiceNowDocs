@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture and CSDM framework, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Enterprise Architecture and CSDM framework, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Enterprise Architecture considerations
@@ -37,6 +37,4 @@ Consider these points while implementing the CSDM framework.
         -   Represents the specific version of software in use on a server \(often populated by Discovery or System Center Configuration Manager \(SCCM\)\).
 
 For additional information about Enterprise Architecture, see [APM: Application Inventory - Most common questions.](https://www.servicenow.com/community/apm-forum/apm-application-inventory-most-common-questions/m-p/1034443#M202)
-
-**Parent Topic:**[Enterprise Architecture \(EA\) and the CSDM framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/apm-use-case-product-view.md)
 

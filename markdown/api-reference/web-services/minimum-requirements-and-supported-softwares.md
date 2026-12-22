@@ -7,7 +7,7 @@ release: australia
 product: Web Services
 classification: web-services
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Access your ServiceNow data using Live Connect, Additional integration resources, Web services, API implementation, API implementation and reference]
 ---
@@ -44,11 +44,11 @@ Client driver
 
 </td><td>
 
-ODBC v4.0.0
+ODBC v4.0.0 for basic authentication. OAuth \(JWT bearer grant\) and JDK 21 require ODBC v4.2.0 or later. In the ServiceNow Store, driver v4.2.0 is listed as Live Connect app version 3.0.
 
 </td></tr><tr><td>
 
-JDBC v4.0.0
+JDBC v4.0.0 for basic authentication. OAuth \(JWT bearer grant\) and JDK 21 require JDBC v4.2.0 or later. In the ServiceNow Store, driver v4.2.0 is listed as Live Connect app version 3.0.
 
 </td></tr><tr><td>
 
@@ -56,7 +56,15 @@ Java Development Kit \(JDK\)
 
 </td><td>
 
-JDK 17
+JDK 21 \(recommended\). Driver versions earlier than v4.2.0 support only JDK 17.
+
+</td></tr><tr><td>
+
+OAuth 2.0 authentication
+
+</td><td>
+
+Zurich patch13, Australia patch6
 
 </td></tr><tr><td>
 
@@ -79,6 +87,20 @@ The ServiceNow ODBC driver supports installation on the following operating syst
 -   Windows 10
 -   Windows 11
 
+</td></tr><tr><td>
+
+JDBC driver operating system
+
+</td><td>
+
+The JDBC driver runs on Windows, macOS, and Linux.
+
 </td></tr></tbody>
-</table>**Parent Topic:**[Live Connect reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/troubleshooting.md)
+</table>## Supported environments
+
+You can install Live Connect and connect the ODBC and JDBC drivers in GCC, GCC \(IL4\), SPP-AU, SPP-SG, and hyperscaler environments.
+
+In GCC DoD and NSC environments, Live Connect installs correctly, but client connectivity hasn't been tested because these environments don't allow network connectivity. You can request an exception for client connectivity through your environment's approval process.
+
+**Parent Topic:**[Live Connect reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/web-services/troubleshooting.md)
 

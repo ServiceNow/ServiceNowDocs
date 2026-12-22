@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Test what you built with Build Agent
@@ -17,7 +18,7 @@ Test Agent generates test coverage for code created by Build Agent or Autonomous
 
 Test Agent extends Build Agent or Autonomous Engineer by making every build safe before release. After Build Agent or Autonomous Engineer produces code changes in a development instance, Test Agent consumes the same prompt and code context. It uses those to author functional Automated Test Framework \(ATF\) tests, execute those tests, and triage any failures automatically.
 
--   For details on configuring tests in Build Agent, see [Configure auto test prompting and UI tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-config-testing.md).
+-   For details on configuring tests in Build Agent and Autonomous Engineer, see [Configure auto test prompting and UI tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-config-testing.md).
 -   For more information ATF test generation, see [ATF test generation in Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/test-agent-atf-test-gen-ba.md).
 -   For complete documentation on using Test Agent, see [Test Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/test-agent-landing-page.md).
 
@@ -71,6 +72,10 @@ The end-to-end workflow is:
 -   **List and related list step generation**
 
     Test Agent can generate ATF tests that use list and related list test steps, including validate related list visibility and apply filter to list tests. List step support extends test coverage beyond form-based interactions to include list view interactions on the ServiceNow AI Platform. For more information on list and related list test steps, see [List and Related List](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/automated-test-framework-atf/test-steps-list-related-list.md).
+
+-   **Reusable tests**
+
+    Prompt Test Agent to create reusable tests for steps that several tests share. Other tests call a reusable test, which avoids repeating the same steps. For more information, see [Create a reusable test](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/automated-test-framework-atf/atf-create-reusable-tests.md).
 
 -   **Test suite authoring and execution**
 

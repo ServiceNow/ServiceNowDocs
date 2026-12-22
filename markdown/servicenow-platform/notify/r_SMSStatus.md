@@ -1,6 +1,6 @@
 ---
-title: SMS Statuses
-description: Every Twilio SMS message request has a status value which describes the current state of the message. Use this information for troubleshooting SMS related incidents/ issues. Here are few descriptions of possible statuses of SMS sent from Notify through Twilio REST API.
+title: SMS statuses
+description: Use Twilio SMS statuses to troubleshoot issues with messages sent from Notify through the Twilio REST API.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_SMSStatus.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 1
 breadcrumb: [Using Notify with SMS, Using Notify, Notify, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# SMS Statuses
+# SMS statuses
 
-Every Twilio SMS message request has a status value which describes the current state of the message. Use this information for troubleshooting SMS related incidents/ issues. Here are few descriptions of possible statuses of SMS sent from Notify through Twilio REST API.
+Use Twilio SMS statuses to troubleshoot issues with messages sent from Notify through the Twilio REST API.
 
 <table id="table_yv2_51g_xfb"><thead><tr><th align="left">
 

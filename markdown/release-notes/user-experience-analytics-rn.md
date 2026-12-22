@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # Usage Insights release notes

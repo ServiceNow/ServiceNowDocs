@@ -8,7 +8,7 @@ product: Now Assist for CSM
 classification: now-assist-for-csm
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 9
+reading_time_minutes: 8
 keywords: [Agentic AI, Agentic AI for Customer Service Management, Live interaction recommendations AI Agents for customer service agents]
 breadcrumb: [Use agentic AI in CSM, ServiceNow Otto for CSM, Customer Service Management]
 ---
@@ -131,7 +131,7 @@ Before you begin:
 
 -   ServiceNow and CCaaS provider integration must exist.
 -   Real-time transcription feature with CCaaS provider must be enabled.
--   The Live interaction recommendations AI agent - Interaction trigger in the Live interaction recommendations AI agent must be activated. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+-   The Live interaction recommendations AI agent - Interaction trigger in the Live interaction recommendations AI agent must be activated. For more information, see .
 -   Role required: sn\_customerservice.consumer\_agent
 
 Procedure:

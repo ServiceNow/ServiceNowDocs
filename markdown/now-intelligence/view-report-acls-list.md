@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 1
+keywords: [report\_view ACLs, ACL list, access control]
 breadcrumb: [ACL Assessment for Data Visualizations, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

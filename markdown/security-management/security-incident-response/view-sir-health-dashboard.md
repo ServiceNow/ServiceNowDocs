@@ -18,7 +18,7 @@ Security Incident Response Health dashboard feature provides a centralized view 
 
 ## Before you begin
 
-Role required: sn\_si.admin, or sn\_si.analyst, or sn\_si.analytics\_read - View dashboard.
+Role required: sn\_si.analytics\_read - View dashboard.
 
 ## About this task
 
@@ -26,7 +26,7 @@ You can monitor the health of the security incidents using the widgets and trend
 
 -   **Process**: The tab displays a summary of all the incidents from various alert sensors grouped on a weekly basis.
 -   **Implementation**: This tab displays the customizations that the customers perform in their instances covering script includes, business rules, flows, and upgrades.
--   **Issues/Errors**: The tab displays widgets highlighting errors in integration processes, discrepancies during the ingestion of raw incident data, outbound HTTP errors in SIR applications, and any issues arising during the execution of playbooks.
+-   **Issues/Errors**: The tab displays widgets highlighting errors in integration processes, discrepancies during the ingestion of raw incident data, outbound HTTP errors in SIR applications. Additionally, it also displays any issues arising during the execution of playbooks.
 -   **Performance**: This tab displays the performance issues in the SIR applications, including slowness in performance queries, business rules, and scripts.
 
 ## Procedure
@@ -43,7 +43,7 @@ You can monitor the health of the security incidents using the widgets and trend
 
     You can perform the following tasks:
 
-    1.  Select an alert sensor on the chart to view the KPI details of the number of security incidents that triggered by alert sensors in a week.
+    1.  Select an alert sensor on the chart to view the KPI details of the number of security incidents that were triggered by alert sensors in a week.
 
     2.  To get the KPI details for a particular week, use the **Calendar** option.
 
@@ -86,7 +86,7 @@ You can monitor the health of the security incidents using the widgets and trend
     You can view the aggregated dashboard for performance issues in the Security Incident Response applications.
 
     -   **Slow Performance Queries**: This widget displays the number of performance queries in the SIR applications whose average execution time is greater than 10 ms and averaged on 1000 or more executions.
-    -   **Slow business rules and scripts**: This widget displays the number of business rules and scripts in the SIR applications whose average execution time is greater than 10 ms and averaged on 1000 or more executions.
+    -   **Slow business rules and scripts**: This widget displays the number of business rules and scripts in the SIR applications. This is displayed for applications whose average execution time is greater than 10 ms and averaged on 1000 or more executions.
 8.  You can use the **Refresh** icon to refresh the data in the Security Incident Response Health dashboard.
 
 9.  You can use the **View dashboard details** icon to view the details of the Security Incident Response Health dashboard.

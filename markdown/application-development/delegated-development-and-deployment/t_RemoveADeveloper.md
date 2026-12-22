@@ -1,20 +1,20 @@
 ---
 title: Remove a developer
-description: Removing a user as a developer prevents the user from developing, changing, or deploying the application in the current instance.
+description: Remove a user as a developer to prevent that user from developing, changing, or deploying the application in the current instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/delegated-development-and-deployment/t\_RemoveADeveloper.html
 release: australia
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Delegate permissions, Administer, Delegated Development, Planning your application, Building applications]
+breadcrumb: [Delegate permissions, Administer, Delegated Development, Application planning, Building applications]
 ---
 
 # Remove a developer
 
-Removing a user as a developer prevents the user from developing, changing, or deploying the application in the current instance.
+Remove a user as a developer to prevent that user from developing, changing, or deploying the application in the current instance.
 
 ## Before you begin
 
@@ -26,7 +26,7 @@ If [Application administration](https://raw.githubusercontent.com/ServiceNow/Ser
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **Applications**.
 
-2.  Select the application name of the application from which you are removing developers.
+2.  Select the application from which you are removing developers.
 
     The system opens the application record.
 
@@ -36,11 +36,11 @@ If [Application administration](https://raw.githubusercontent.com/ServiceNow/Ser
 
     The system displays the Developer Permissions window.
 
-4.  Point to the developer you want to remove.
+4.  Move the cursor to the developer to remove.
 
     The system displays a minus icon next to the developer name.
 
-    \[Omitted image "RemoveDeveloper.png"\] Alt text: Manage developers
+    \[Omitted image "RemoveDeveloper.png"\] Alt text: Developer list with an option to remove a developer.
 
 5.  Select the minus icon next to the developer name.
 

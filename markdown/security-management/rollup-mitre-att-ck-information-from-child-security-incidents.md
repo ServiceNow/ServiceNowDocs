@@ -60,5 +60,5 @@ If you have enabled [automatic roll up of MITRE-ATT&amp;CK information from chil
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 

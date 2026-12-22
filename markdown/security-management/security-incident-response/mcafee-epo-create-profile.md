@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [McAfee ePO, integration profile, security incident response]
 breadcrumb: [Capability profiles, McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -36,15 +37,15 @@ The following table lists the capabilities that you're required to add to a prof
 
 3.  On the form, fill the fields.
 
-<table id="choicetable_kn1_ffj_fyb"><thead><tr><th align="left" id="d169034e102">
+<table id="choicetable_kn1_ffj_fyb"><thead><tr><th align="left" id="d173065e108">
 
 Field
 
-</th><th align="left" id="d169034e105">
+</th><th align="left" id="d173065e111">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d169034e111">
+</th></tr></thead><tbody><tr><td id="d173065e117">
 
 **Name**
 
@@ -52,7 +53,7 @@ Description
 
 Name for the McAfee ePO capability profile. This name helps you identify the profile type and describe it. An example for a profile that runs queries is, Host and Threat Details. This name is also the name for the security tag for this profile by default.
 
-</td></tr><tr><td id="d169034e123">
+</td></tr><tr><td id="d173065e129">
 
 **Description**
 
@@ -60,7 +61,7 @@ Name for the McAfee ePO capability profile. This name helps you identify the pro
 
 Additional information about the profile that further describes the activities of the profile. An example description for a profile that runs queries is, Threat enrichment for system details and a list of threat events. An example description for a profile that runs actions is, Isolate host machine.
 
-</td></tr><tr><td id="d169034e132">
+</td></tr><tr><td id="d173065e138">
 
 **Source**
 
@@ -68,7 +69,7 @@ Additional information about the profile that further describes the activities o
 
 Name of the McAfee ePO server. Only configured servers are available from the choice list.
 
-</td></tr><tr><td id="d169034e144">
+</td></tr><tr><td id="d173065e150">
 
 **McAfee ePO Capability**
 
@@ -83,7 +84,7 @@ Select the capabilities you want for this profile from the **Available** column 
 
 You can't add Get Host Details, Initiate Malware Scan and List Threat Events in the same profile, and you can't add Remove Isolation and Isolate Host on the same profile.
 
-</td></tr><tr><td id="d169034e184">
+</td></tr><tr><td id="d173065e190">
 
 **Order**
 
@@ -93,7 +94,7 @@ Workflow priority. Default is 100. The value of this field indicates the order t
 
 To set the order of operation, enter a value. For example, 100, 200, 300, 400.
 
-</td></tr><tr><td id="d169034e196">
+</td></tr><tr><td id="d173065e202">
 
 **Active**
 

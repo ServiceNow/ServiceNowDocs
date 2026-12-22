@@ -8,7 +8,7 @@ product: Project Management
 classification: project-management
 topic_type: task
 last_updated: "2026-09-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Project import from Microsoft Project, Importing and exporting projects, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
 ---
 
@@ -63,9 +63,11 @@ Before importing a Microsoft Project file into the ServiceNow instance, consider
 
 6.  Select one of the following options to specify the method for calculating schedule:
 
-    -   **Automatic**: Select this option to apply the scheduling engine while importing the project tasks. The supported constraint types are imported with same constraints applied to them while other constraint types are converted to **Start on specific date**.
+    -   **Automatic**: Select this option to apply the scheduling engine to the imported project tasks. By default, task dates aren't recalculated during the import. The scheduling engine recalculates them the first time you save a change to the imported project. The supported constraint types are imported with same constraints applied to them while other constraint types are converted to **Start on specific date**.
     -   **Manual**: Select this option to import all project tasks with **Start on specific date** constraint type irrespective of their constraint type in Microsoft Project.
     For more information about supported constraint types, see [Project import from Microsoft Project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-management/project-import-msp.md).
+
+    **Note:** To recalculate task dates during the import, set the `runCalculationEngineAfterImport` method of the ProjectMSPImportCustomHook script include to return `true`. By default, it returns `false`. To open the script include, navigate to **All** &gt; **System Definition** &gt; **Script Includes**.
 
 7.  Select **Import**.
 
@@ -73,7 +75,7 @@ Before importing a Microsoft Project file into the ServiceNow instance, consider
 ## Result
 
 -   A project task that was imported earlier and has associated time cards, resource plans, cost plan, benefit plan, or expense lines is retained on reimport. The task is retained even if it is deleted from Microsoft Project.
--   Dates in the ServiceNow project remain same as the dates in the Microsoft Project file.
+-   Dates in the ServiceNow project remain same as the dates in the Microsoft Project file. If you selected **Automatic**, the scheduling engine recalculates these dates the first time you save a change to the project.
 -   In a ServiceNow project with subprojects, the following details change:
     -   The WBS order of imported tasks is regenerated after import.
     -   The **Planned Start Date** and **Planned End Date** of the parent project are rolled up.

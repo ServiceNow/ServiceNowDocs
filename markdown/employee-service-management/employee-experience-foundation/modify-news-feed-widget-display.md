@@ -28,7 +28,7 @@ Learn more about the news widgets: [News articles](https://raw.githubusercontent
 
     The Employee Center home page is displayed.
 
-2.  Press and hold the control key, right-select the News feed widget, and then select **Instance Options**.
+2.  Press and hold the control key, and right-click the News feed widget, and then select **Instance Options**.
 
 3.  Configure the widget:
 

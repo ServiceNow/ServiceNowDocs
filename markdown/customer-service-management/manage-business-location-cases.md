@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-10-04"
 reading_time_minutes: 3
-breadcrumb: [Business Organizations, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Business Organizations, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Create and manage cases for a business organization

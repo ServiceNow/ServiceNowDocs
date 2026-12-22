@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Manage equipment model site access for non-administrators
@@ -22,7 +22,7 @@ Role required: admin
 
 ## About this task
 
-**Note:** User criteria configurations aren't available with the ISA Equipment Model version 4.2.0. For more information see, .
+
 
 Use the user criteria to determine whether certain users can read or edit equipment model entities for specific sites. After you create a user criteria record, you can assign it to a site to control who can read and edit the equipment model entities. You can further assign the OT roles to users or groups to enable them access to OT devices that are assigned to those same sites. For more information, see [Assign Operational Technology Manager roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/assign-operational-technology-manager-roles.md).
 
@@ -48,5 +48,5 @@ Assign the user criteria to a site to define which users can read or view the eq
 -   **[Assign user criteria for Can Edit access to a site](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/assign-user-criteria-for-can-edit-access.md)**  
 Assign the user criteria to a site to define which users can edit the equipment model entities that belong to the selected site.
 
-**Parent Topic:**[Configure the Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
+**Parent Topic:**[Industrial Process Manager configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
 

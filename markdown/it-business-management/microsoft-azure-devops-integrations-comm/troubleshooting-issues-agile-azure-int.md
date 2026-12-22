@@ -7,8 +7,8 @@ release: australia
 product: Microsoft Azure DevOps Integrations Comm
 classification: microsoft-azure-devops-integrations-comm
 topic_type: reference
-last_updated: "2026-10-28"
-reading_time_minutes: 6
+last_updated: "2026-12-11"
+reading_time_minutes: 7
 breadcrumb: [Microsoft Azure DevOps Integration for Agile Development, Strategic Portfolio Management]
 ---
 
@@ -34,7 +34,9 @@ The export action is not working.
 
 If your custom map configuration is invalid or if the required fields are not mapped for that work item, export does not work.
 
--   Ensure that the **Enable Export** check box is selected for the project.
+-   Ensure that the assignment group of the work item has a Team Integration Settings record. Without it, the integration doesn't export new records and shows no error. For more information, see [Associate Azure DevOps projects with assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/microsoft-azure-devops-integrations-comm/set-up-import-export-azure-agile.md).
+
+-   Ensure that the **Enable export from ServiceNow to Azure DevOps** check box is selected for the project.
 -   Check to see if your Azure DevOps password has expired.
 
 </td></tr><tr><td>

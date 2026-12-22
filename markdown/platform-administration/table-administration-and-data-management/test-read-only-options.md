@@ -46,15 +46,15 @@ When a field's **Read only option** is set to Instance Configured, read-only beh
 
     The option that you enter determines how strict the system treats the security of read-only values once they've been entered. Each option displays the field as read-only in the UI.
 
-<table id="choicetable_ic3_bwk_tgc"><thead><tr><th align="left" id="d330992e139">
+<table id="choicetable_ic3_bwk_tgc"><thead><tr><th align="left" id="d337605e139">
 
 Option
 
-</th><th align="left" id="d330992e142">
+</th><th align="left" id="d337605e142">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d330992e148">
+</th></tr></thead><tbody><tr><td id="d337605e148">
 
 **`display_read_only`**
 
@@ -62,7 +62,7 @@ Description
 
 Allows changes to the read-only field through client scripts and server-side operations such as **TableAPI**, **GraphQL**, and **GlideRecordSecure\(\)**.
 
-</td></tr><tr><td id="d330992e170">
+</td></tr><tr><td id="d337605e170">
 
 **`client_script_modifiable`**
 
@@ -70,7 +70,7 @@ Allows changes to the read-only field through client scripts and server-side ope
 
 Allows changes to the read-only field through client scripts but not through background scripts or server-side APIs like **TableAPI**, **GraphQL**, and **GlideRecordSecure\(\)**.
 
-</td></tr><tr><td id="d330992e192">
+</td></tr><tr><td id="d337605e192">
 
 **`strict_read_only`**
 

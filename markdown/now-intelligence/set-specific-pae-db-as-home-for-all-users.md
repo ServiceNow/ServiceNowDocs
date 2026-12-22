@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-07-29"
 reading_time_minutes: 1
+keywords: [home dashboard, all users, sys\_id, system property]
 breadcrumb: [Set dashboards as home for all users, Configure, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

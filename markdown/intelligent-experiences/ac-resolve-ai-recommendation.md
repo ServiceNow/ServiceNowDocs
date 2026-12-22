@@ -9,6 +9,7 @@ last_updated: "2026-04-23"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Resolving AI recommendations, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Resolve an AI recommendation
@@ -21,7 +22,7 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Recommendations**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Recommendations**.
 
 2.  Identify the recommendation that you want to resolve.
 
@@ -33,15 +34,15 @@ Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_st
 
 4.  Resolve the recommendation using AI automation, AI review, or resolve the issue yourself.
 
-<table><thead><tr><th align="left" id="d70436e114">
+<table><thead><tr><th align="left" id="d75917e116">
 
 Option
 
-</th><th align="left" id="d70436e117">
+</th><th align="left" id="d75917e119">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d70436e123">
+</th></tr></thead><tbody><tr><td id="d75917e125">
 
 **Automate using AI**
 
@@ -52,7 +53,7 @@ Description
 3.  Monitor progress in the side panel. The **Focused** view shows the steps the agent is taking and the estimated time to complete. The recommendation status moves to **In progress** while the agent runs and to **Complete** when the agent is finished.
 
 
-</td></tr><tr><td id="d70436e159">
+</td></tr><tr><td id="d75917e161">
 
 **Review with AI**
 
@@ -62,7 +63,7 @@ Description
 2.  Close the conversation when the agent reports that the recommendation is resolved. The recommendation status moves to **Complete**.
 
 
-</td></tr><tr><td id="d70436e180">
+</td></tr><tr><td id="d75917e182">
 
 **Open**
 

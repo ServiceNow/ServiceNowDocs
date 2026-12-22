@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-22"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Configure groups and roles
@@ -69,6 +69,4 @@ Role required: admin
 
     Now Assist completes the action and displays a success message.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/now-assist-cbs.md)
 

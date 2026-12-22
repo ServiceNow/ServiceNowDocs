@@ -98,6 +98,27 @@ Retrieves details for a single published KB article using number or sys\_id, tha
 
 Links a knowledge base article to an incident as a related reference.
 
+</td></tr><tr><td>
+
+**sn\_itsm\_mcp\_server.incident.create**
+
+</td><td>
+
+Creates an incident through a guided workflow that checks for self-service solutions such as knowledge base deflection, relevant KB articles, matching catalog items, and duplicates before creating the incident.The workflow includes knowledge base deflection \(searches for self-service articles\), catalog item redirection \(searches for matching service catalog items\), duplicate detection \(identifies similar open incidents by the requester\), and incident creation with field review. Returns an incident number with portal link .**Note:**
+
+-   This tool is turned on by default and uses the [Create incident AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/itsm-create-incident-ai-agent.md) as an MCP tool. To configure, see [Configure the Create incident AI agent as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-ai-agent-as-mcp-tool.md).
+-   Make sure the incident.create\_incident tool that creates incidents using REST API is turned off when you use the incident.create tool.
+
+</td></tr><tr><td>
+
+**sn\_itsm\_mcp\_server.incident.create\_incident**
+
+</td><td>
+
+Creates an incident through the REST API without invoking any additional checks or agents.**Note:**
+
+**Important:** This tool is turned off by default. Before you use this tool, turn off the Create Incident or Request \(incident.create\) tool that uses the Create incident AI agent as an MCP Tool to create incidents.
+
 </td></tr></tbody>
 </table>## Change management tools
 
@@ -164,7 +185,7 @@ itil
 
 </td><td>
 
-sn\_change\_read
+sn\_change\_read and itil
 
 </td></tr><tr><td>
 
@@ -182,47 +203,19 @@ sn\_change\_read
 
 </td><td>
 
-sn\_change\_read
+sn\_change\_read and itil
 
 </td></tr></tbody>
 </table>## Employee experience tools
 
 The following tools are available for employees and requesters to manage their own tickets in the ITSM MCP Server. These tools apply only to tickets where the authenticated user is the caller or requester.
 
-<table id="table_b3f_3gc_sjc"><thead><tr><th>
+|Tool name|Description|
+|---------|-----------|
+|**sn\_itsm\_mcp\_server.requester.check\_status**|Returns the status and details of an incident or requested item \(RITM\) owned by the authenticated user. Accepts a ticket number or a natural language reference such as `my VPN ticket` or `my latest request`. For incidents, returns ticket number, short description, description, priority, urgency, impact, state, created by, and created on. For RITMs, returns the ticket number, approval status, state of the requested item, stage, estimated delivery, and whether the authenticated user is the requested-for user.|
+|**sn\_itsm\_mcp\_server.request.modify**|Adds a customer-visible comment to a requested item \(RITM\) owned by the authenticated user. The comment is attributed to the authenticated requester. Incident numbers are rejected; use **sn\_itsm\_mcp\_server.incident.modify** to comment on an incident. Closed or canceled requested items cannot be commented on.|
 
-Tool name
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-**sn\_itsm\_mcp\_server.requester.create\_incident**
-
-</td><td>
-
-Guides a requester through a multi-step workflow to create a new incident or request a catalog item. The workflow includes knowledge base deflection \(searches for self-service articles\), catalog item redirection \(searches for matching service catalog items\), duplicate detection \(identifies similar open incidents by the requester\), and incident creation with field review. Returns an incident number with portal link or a request item number depending on the path taken.**Note:** This tool uses the [Create incident AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/itsm-create-incident-ai-agent.md) as an MCP tool. To configure, see [Configure the Create incident AI agent as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/configure-ai-agent-as-mcp-tool.md).
-
-</td></tr><tr><td>
-
-**sn\_itsm\_mcp\_server.requester.check\_status**
-
-</td><td>
-
-Returns the status and details of an incident or requested item \(RITM\) owned by the authenticated user. Accepts a ticket number or a natural language reference such as `my VPN ticket` or `my latest request`. For incidents, returns ticket number, short description, description, priority, urgency, impact, state, created by, and created on. For RITMs, returns the ticket number, approval status, state of the requested item, stage, estimated delivery, and whether the authenticated user is the requested-for user.
-
-</td></tr><tr><td>
-
-**sn\_itsm\_mcp\_server.request.modify**
-
-</td><td>
-
-Adds a customer-visible comment to a requested item \(RITM\) owned by the authenticated user. The comment is attributed to the authenticated requester. Incident numbers are rejected; use **sn\_itsm\_mcp\_server.incident.modify** to comment on an incident. Closed or canceled requested items cannot be commented on.
-
-</td></tr></tbody>
-</table>## On-call management tools
+## On-call management tools
 
 The following tools are available to look up on-call coverage and manage your own on-call schedule in the ITSM MCP Server.
 

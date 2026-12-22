@@ -1,5 +1,5 @@
 ---
-title: Creating and executing a PowerShell script-based remedial action
+title: Creating PowerShell script-based remedial actions
 description: A custom remedial action can be created using a PowerShell script packaged in an Agent Client Collector \(ACC\) plugin and executed on endpoint devices through a check definition.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/digital-end-user-experience-dex/remedial-actions-ps.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
 ---
 
-# Creating and executing a PowerShell script-based remedial action
+# Creating PowerShell script-based remedial actions
 
 A custom remedial action can be created using a PowerShell script packaged in an Agent Client Collector \(ACC\) plugin and executed on endpoint devices through a check definition.
 

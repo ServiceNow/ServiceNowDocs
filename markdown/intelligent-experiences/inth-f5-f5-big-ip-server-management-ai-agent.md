@@ -120,7 +120,5 @@ Not applicable.
 **Related topics**  
 
 
-[F5 BIG-IP Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/f5-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.f5-spoke]
 

@@ -54,7 +54,7 @@ Make sure you have installed Security Operations Spoke \(`sn_sec_spoke`\).
     -   Notice the User Agent and URIs from the F5 logs in the step above, and see if the IOCs are related to the Red Condor alerts. If they match, then it’s a true positive event.
 8.  In Action 10, based on the investigation done so far, you need to check whether this is a case of Possible Password Spray attack or not.
 
-9.  In Action 11, if this is case of Possible Password Spray attack, perform the following actions:
+9.  In Action 11, if this is a case of Possible Password Spray attack, perform the following actions:
 
     1.  In Action 12, you need to coordinate with appropriate teams to lock out any necessary accounts and investigate malicious activity.
 

@@ -16,6 +16,8 @@ This AI agent can resolve incidents by finding existing similar knowledge articl
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Use the Resolve and fetch similar knowledge articles tool to retrieve similar knowledge articles.
 2.  If approved by the user, attach articles to the incident or create a new one.
 3.  If creating new, use the Generate knowledge article tool to generate a draft knowledge article.

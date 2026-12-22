@@ -18,6 +18,8 @@ Instance Scan offers table cleanup policies to erase previous scan results.
 
 The cleanup policies are based on the time that the scans are created. The timer starts when you run a scan. **Table Cleanup** is run against the Auto Flushes \[sys\_auto\_flush\] table and cleans up the previous scan results.
 
+**Note:** By default, the table cleanup policies are disabled. To delete records according to the specified retention period, enable the applicable table cleanup policy. You can also customize the retention period for the policy.
+
 -   If the result records are older than 90 days \(**7,776,000** seconds\), the first policy clears all scan result records and related records.
 -   If the following conditions are true, the second policy deletes all scan result records and related records.
     -   The **Scan type** is **Test Scan**.

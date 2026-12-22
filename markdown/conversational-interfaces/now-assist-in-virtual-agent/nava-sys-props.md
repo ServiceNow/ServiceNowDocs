@@ -7,9 +7,10 @@ release: australia
 product: Now Assist in Virtual Agent
 classification: now-assist-in-virtual-agent
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # ServiceNow Otto for Virtual Agent system properties
@@ -63,6 +64,18 @@ Open an interactive side panel view next to the chat window. The default value i
 </td><td>
 
 Legacy
+
+</td></tr><tr><td>
+
+enable\_nsc\_premium\_chat
+
+</td><td>
+
+Use premium chat on National Security Cloud \(NSC\) instances by setting the system property value to `true`.
+
+</td><td>
+
+Premium
 
 </td></tr><tr><td>
 

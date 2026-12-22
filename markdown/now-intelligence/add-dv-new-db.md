@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-keywords: [Add a visualization to a dashboard]
+keywords: [visualization dashboard addition, dashboard visualizations]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -29,15 +29,15 @@ Role required: You must have a role that allows access to the data in the visual
 
     \[Omitted image "dv-add-viz-to-db.png"\] Alt text: The Add to Dashboard menu on a data visualization.
 
-<table id="choicetable_u1x_qwv_c1c"><thead><tr><th align="left" id="d76735e102">
+<table id="choicetable_u1x_qwv_c1c"><thead><tr><th align="left" id="d78688e104">
 
 Option
 
-</th><th align="left" id="d76735e105">
+</th><th align="left" id="d78688e107">
 
 Result
 
-</th></tr></thead><tbody><tr><td id="d76735e111">
+</th></tr></thead><tbody><tr><td id="d78688e113">
 
 **Add to new dashboard**
 
@@ -45,7 +45,7 @@ Result
 
 A new, untitled dashboard opens in the inline dashboard editor. The data visualization is already on this dashboard. Complete the dashboard, adding any more desired elements and naming it. For more information, see [Create a dashboard with the in-line editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/create-db-in-ac.md).
 
-</td></tr><tr><td id="d76735e130">
+</td></tr><tr><td id="d78688e132">
 
 **Add to existing dashboard**
 

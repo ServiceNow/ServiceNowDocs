@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-05-20"
 reading_time_minutes: 6
-breadcrumb: [Rationalization of business applications, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Technology lifecycle risk score in Enterprise Architecture Workspace
@@ -161,9 +161,7 @@ Application 360 Dashboard
 The lifecycle risk score for the selected application appears alongside other indicator scores. **Note:** The Application 360 dashboard requires the Load Application Indicators and compute Application Scores scheduled job to have run for the current fiscal period. If the job has not run, lifecycle risk scores don't appear.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Rationalization of business applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-rationalize-business-applications.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Tech debt indicator score for application rationalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/trm-tech-debt-indicator-for-app-rat.md)

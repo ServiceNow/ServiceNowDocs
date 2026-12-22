@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Sourcing and Procurement Operations and Employee Center integration, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm meeting a milestone for your service from Employee Center
@@ -38,15 +39,15 @@ This confirm milestone completion task is automatically created by the system on
 
 4.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d75568e112">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d77920e114">
 
 Action
 
-</th><th align="left" id="d75568e115">
+</th><th align="left" id="d77920e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d75568e121">
+</th></tr></thead><tbody><tr><td id="d77920e123">
 
 **Comments**
 
@@ -54,7 +55,7 @@ Description
 
 Provide your response, if any, and select **Confirm**.
 
-</td></tr><tr><td id="d75568e133">
+</td></tr><tr><td id="d77920e135">
 
 **Request to cancel**
 
@@ -62,7 +63,7 @@ Provide your response, if any, and select **Confirm**.
 
 Request to cancel the milestone altogether.On the **Request to cancel milestone** window, provide your reason for canceling the milestone, and select **Submit**.
 
-</td></tr><tr><td id="d75568e150">
+</td></tr><tr><td id="d77920e152">
 
 **Propose new completion date**
 

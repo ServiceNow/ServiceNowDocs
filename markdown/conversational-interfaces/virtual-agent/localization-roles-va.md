@@ -10,6 +10,11 @@ topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Localizing Virtual Agent conversations, Localization options for Virtual Agent, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Localization roles for Virtual Agent

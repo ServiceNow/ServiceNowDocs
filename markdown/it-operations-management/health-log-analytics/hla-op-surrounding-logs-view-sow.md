@@ -1,6 +1,6 @@
 ---
 title: Analyze log lines that surround an anomaly in Health Log Analytics
-description: Review the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
+description: Inspect the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/health-log-analytics/hla-op-surrounding-logs-view-sow.html
 release: australia
@@ -15,9 +15,11 @@ breadcrumb: [Review logs that surround the anomaly, Analyzing and resolving aler
 
 # Analyze log lines that surround an anomaly in Health Log Analytics
 
-Review the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
+Inspect the log lines around an anomaly to help you identify the root cause of a Log Analytics alert.
 
 ## Before you begin
+
+\[Omitted video\] Description: Inspecting logs around an anomaly.
 
 For background information, see [Analyze log lines to identify an alert root cause](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/health-log-analytics/hla-op-surrounding-logs-view-concept-sow.md).
 

@@ -58,13 +58,13 @@ Tenable Vulnerability Integration
 
 </td><td>
 
-The scheduled job Tenable.io Compliance Results Integration imports policies. If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
+The scheduled job Tenable Vulnerability Management Compliance Results Integration imports policies. If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
 
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Integration
--   Tenable.io Compliance Results Backfill Integration
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
 
  To view the policy record, navigate to **All** &gt; **Configuration Compliance** &gt; **Test Groups**.
 
@@ -101,13 +101,13 @@ Tenable Vulnerability Integration
 
 </td><td>
 
-The scheduled job Tenable.io Compliance Results Integration imports configuration tests \(Tests\). If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
+The scheduled job Tenable Vulnerability Management Compliance Results Integration imports configuration tests \(Tests\). If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
 
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Integration
--   Tenable.io Compliance Results Backfill Integration
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
 
  To view the Configuration Test record, navigate to **Configuration Compliance** &gt; **Tests**. On the record, imported data is displayed in the **Short description** field and Remediation Status, Description, and Remediation tabs. Data is also displayed on the **Citations**, **Policies**, and **Test Results** Related Links.
 
@@ -152,13 +152,13 @@ Tenable Vulnerability Integration
 
 </td><td>
 
-The scheduled job Tenable.io Compliance Results Integration imports authoritative sources as part of Citations data.If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
+The scheduled job Tenable Vulnerability Management Compliance Results Integration imports authoritative sources as part of Citations data.If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
 
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Integration
--   Tenable.io Compliance Results Backfill Integration
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
 
  Data is displayed on the **Citations** related link on configuration test records.
 
@@ -212,13 +212,13 @@ Tenable Vulnerability Integration
 
 </td><td>
 
-The scheduled job Tenable.io Compliance Results Integration imports Test Results. If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
+The scheduled job Tenable Vulnerability Management Compliance Results Integration imports Test Results. If you choose to run the integrations manually, run the integrations in the following order until you reconcile any ignored assets with assessment data:
 
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Integration
--   Tenable.io Compliance Results Backfill Integration
--   Tenable.io Assets Integration
--   Tenable.io Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
+-   Tenable Vulnerability Management Assets Integration
+-   Tenable Vulnerability Management Compliance Results Backfill Integration
 
  To view the Configuration Test record, navigate to **Configuration Compliance** &gt; **Tests Results**. On the record, imported data is displayed in the**Test**, and **Configuration Item** fields. Data is also displayed on the **Expected Values**, **Actual Values**, and **Remediation** tabs. The **Remediation Tasks** and **Test Result History** Related Links are populated.
 

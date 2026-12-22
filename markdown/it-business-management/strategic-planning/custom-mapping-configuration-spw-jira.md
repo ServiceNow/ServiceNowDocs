@@ -8,7 +8,7 @@ product: Strategic Planning
 classification: strategic-planning
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Configure Jira project settings, Configure, SPW Jira Integrations, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -38,7 +38,11 @@ Role required: sn\_jira\_int.user
 
 Choose one table from Jira and one from SPW to create a mapping between them.
 
+**Note:** You can map a SPW table to only one Jira issue type.
+
 For example, if your team uses an issue type like Feature that isn’t mapped by default. You can create a new mapping between the Feature issue type in Jira and the Feature \[sn\_align\_core\_feature\] table in SPW.
+
+Records of a custom table export to Jira only when a business rule runs on that table. The Synch Epic with Jira business rule does this for Epic \[sn\_align\_core\_scrum\_epic\]. Import from Jira doesn't need a rule.
 
 ### Procedure
 
@@ -59,6 +63,13 @@ For example, if your team uses an issue type like Feature that isn’t mapped by
 
 1.  Validate your new table map configuration by clicking **Validate and fix mapping** from the Jira project form.
 2.  For this table map, create field mappings. See [Create custom field mapping for SPW Jira integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/strategic-planning/custom-mapping-configuration-spw-jira.md).
+3.  To export records of the custom table to Jira, create a business rule for the table.
+    1.  Navigate to **All** &gt; **System Definition** &gt; **Business Rules**.
+    2.  Open the Synch Epic with Jira rule. From the context menu, perform an **Insert and Stay**.
+    3.  In the **Name** field, enter a unique name. For example, Synch Feature with Jira.
+    4.  In the **Table** field, select your custom table. For example, Feature \[sn\_align\_core\_feature\].
+    5.  Leave the other settings unchanged. The rule runs after insert, update, and delete, and only for interactive sessions.
+    6.  Select **Update**.
 
 ## Create custom field mapping for SPW Jira integrations
 

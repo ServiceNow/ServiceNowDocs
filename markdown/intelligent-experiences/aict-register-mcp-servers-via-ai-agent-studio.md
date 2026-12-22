@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-09-02"
 reading_time_minutes: 1
 breadcrumb: [Configure agents to use MCP servers, Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Register via AI Agent Studio

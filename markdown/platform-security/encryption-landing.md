@@ -15,9 +15,9 @@ Protect your sensitive data and stay compliant with regulatory  requirements a
 
 <table id="table_vcy_yrq_dsb" class="nav-card"><tbody><tr><td>
 
-[Key Management Framework\[Omitted image "bus-security.svg"\] Alt text: Key Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/understanding-kmf.md)
+Key Management Framework\[Omitted image "bus-security.svg"\] Alt text: Key Management
 
- [Use the Key Management Framework \(KMF\) to fully customize and manage how cryptographic operations are performed on your ServiceNow instance.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/understanding-kmf.md)
+ Use the Key Management Framework \(KMF\) to fully customize and manage how cryptographic operations are performed on your ServiceNow instance.
 
 </td><td>
 
@@ -39,9 +39,9 @@ Protect your sensitive data and stay compliant with regulatory  requirements a
 
 </td><td>
 
-[Platform Encryption entitlement bundle\[Omitted image "ind-shopping-cart.svg"\] Alt text: Platform Encryption Entitlement Bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/encryption-sku.md)
+Platform Encryption entitlement bundle\[Omitted image "ind-shopping-cart.svg"\] Alt text: Platform Encryption Entitlement Bundle
 
- [Upgrade to unlimited-use Field Encryption Enterprise, Cloud Encryption, and Database Encryption.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/encryption-sku.md)
+ Upgrade to unlimited-use Field Encryption Enterprise, Cloud Encryption, and Database Encryption.
 
 </td><td>
 

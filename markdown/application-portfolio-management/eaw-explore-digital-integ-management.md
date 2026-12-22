@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring digital integration management in Enterprise Architecture Workspace
@@ -26,6 +26,4 @@ The digital integration represents the integration between two business applicat
     -   Outlines a business application model for interacting with another application \(frequently an API\).
 
 \[Omitted video\] Description: An overview video on Digital integration management in Enterprise Architecture Workspace
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/explore-eaw.md)
 

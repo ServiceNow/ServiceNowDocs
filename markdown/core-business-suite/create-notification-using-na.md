@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-27"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Create a notification
@@ -69,6 +69,4 @@ Role required: admin, sn\_cbs.admin
 
     Now Assist creates the notification and displays a success message.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/now-assist-cbs.md)
 

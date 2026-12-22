@@ -19,7 +19,7 @@ Create a tool from an Action to expose it to Model Context Protocol \(MCP\) clie
 
 Perform these steps before creating a tool from an Action:
 
-1.  Create an Action in Workflow Studio using supported input and output data types. See [Create an action in Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/create-action.md) to learn more.
+1.  Create an Action in Workflow Studio using supported input and output data types. See  to learn more.
 
     **Note:** Only synchronous actions are supported. Actions with wait steps, asynchronous execution, or human intervention steps can't be used as tools.
 
@@ -98,7 +98,7 @@ Required roles
 
 </td><td>
 
-The MCP Tools admin selects one or more roles from the User Role \[sys\_user\_role\] table to specify which roles can access and use the tool.
+The MCP Tools administrator selects one or more roles from the User Role \[sys\_user\_role\] table to determine which roles are allowed to access and use the tool. This control operates in conjunction with the existing controls.
 
 </td></tr><tr><td>
 

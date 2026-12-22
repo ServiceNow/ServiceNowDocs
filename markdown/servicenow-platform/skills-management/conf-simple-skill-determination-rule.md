@@ -80,15 +80,15 @@ Adds skills to work items using a script.
 
 7.  Create the rule.
 
-<table id="choicetable_vx5_gc1_wgb"><thead><tr><th align="left" id="d191956e204">
+<table id="choicetable_vx5_gc1_wgb"><thead><tr><th align="left" id="d197364e204">
 
 Rule type
 
-</th><th align="left" id="d191956e207">
+</th><th align="left" id="d197364e207">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d191956e213">
+</th></tr></thead><tbody><tr><td id="d197364e213">
 
 **Create a simple rule**
 
@@ -101,7 +101,7 @@ Steps
 
 For information about defining skill levels, see [Define a skill level type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/skills-management/define-skill-level-type.md).
 
-</td></tr><tr><td id="d191956e265">
+</td></tr><tr><td id="d197364e265">
 
 **Create a lookup rule**
 
@@ -120,7 +120,7 @@ The **Skills Field** that connects the source and reference tables is automatica
 8.  From the **Lookup table field** drop-down menu, select an attribute to map to the source table.
 
 
-</td></tr><tr><td id="d191956e337">
+</td></tr><tr><td id="d197364e337">
 
 **Create an advanced rule**
 

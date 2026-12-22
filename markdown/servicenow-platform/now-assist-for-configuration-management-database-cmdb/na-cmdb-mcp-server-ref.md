@@ -1,6 +1,6 @@
 ---
 title: CMDB MCP Server tools reference
-description: The CMDB Model Context Protocol \(MCP\) Server tools let an AI agent search for and create CIs, and ask questions about the CMDB data model, with example utterances for each tool.
+description: The CMDB Model Context Protocol \(MCP\) Server tools let an AI agent search for and create CIs and ask questions about the CMDB data model.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-ref.html
 release: australia
@@ -8,14 +8,14 @@ product: Now Assist for Configuration Management Database \(CMDB\)
 classification: now-assist-for-configuration-management-database-cmdb
 topic_type: reference
 last_updated: "2026-08-25"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [MCP Server, MCP tools, CMDB MCP]
-breadcrumb: [Reference, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [MCP Server, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # CMDB MCP Server tools reference
 
-The CMDB Model Context Protocol \(MCP\) Server tools let an AI agent search for and create CIs, and ask questions about the CMDB data model, with example utterances for each tool.
+The CMDB Model Context Protocol \(MCP\) Server tools let an AI agent search for and create CIs and ask questions about the CMDB data model.
 
 ## MCP Server tools
 
@@ -76,24 +76,24 @@ Example utterances:
 
 ## Get Impacted Items
 
-Returns the CIs, services, and teams impacted by a given change request, using the Impact Analysis Skill capability.
+Lists the CIs and services that a task record, such as a change request, impacts. Each item shows how severe the impact is, what kind of impact it is, and how confident the assessment is. Use this tool to answer "What is affected, and how badly?" It doesn't show how the items connect. For that, use [Get CI Topology](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-ref.md).
 
 |Parameter|Required|Description|
 |---------|--------|-----------|
 |**change\_request\_number**|Required|The change request number to analyze for impact, for example **CHG0001234**.|
 
-On success, the tool returns the impacted-items list produced by the Impact Analysis Skill capability. See [CMDB impact analysis agentic workflow details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-impact-analysis-ref.md) for the full output schema, including impact level, impact type, and confidence for each impacted CI. If **change\_request\_number** is missing, or the Impact Analysis Skill capability doesn't complete successfully, the tool returns an error describing the problem.
+On success, the tool returns the impacted-items list produced by the Impact Analysis Skill capability. See [Impact Analysis AI Agent reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-impact-analysis-reference.md) for the full output schema, including impact level, impact type, and confidence for each impacted CI. If **change\_request\_number** is missing, or the Impact Analysis Skill capability doesn't complete successfully, the tool returns an error describing the problem.
 
 The response includes **chunks\_analysed** and **total\_chunks**, which show how many of the topology chunks the analysis assessed. The **partial** field is `true` when the analysis assessed only some chunks, so the impacted items can be incomplete. In that case, the response also includes a **warning** message.
 
 Example utterances:
 
--   "What CIs are impacted by change CHG0001234?"
+-   "Which services are impacted by change CHG0001234?"
 -   "Use the CMDB MCP Server tool, Get Impacted Items, to check the blast radius of change CHG0005678."
 
 ## Get CI Topology
 
-Returns the topology impacted by a change request or incident as nodes and edges, including upstream and downstream relationships. If the task has no impact analysis yet, the tool runs one first.
+Returns a map of how the CIs that a task record, such as a change request or incident, impacts connect to each other. The map shows nodes \(CIs\) and edges \(relationships\), including the CIs that depend on them and the CIs they depend on. Use this tool to answer "What depends on what?" It doesn't rate the severity of the impact. For that, use [Get Impacted Items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server-ref.md). If the task has no impact analysis yet, the tool runs one first.
 
 |Parameter|Required|Description|
 |---------|--------|-----------|
@@ -103,8 +103,57 @@ On success, the tool returns the topology's nodes, edges, and root CI. If the an
 
 Example utterances:
 
--   "Show me the topology impacted by change CHG0001234, including everything upstream and downstream."
+-   "Show me how the CIs impacted by change CHG0001234 connect, including everything upstream and downstream."
 -   "Use the CMDB MCP Server tool, Get CI Topology, to map the dependencies affected by incident INC0001234."
+
+## Get Impacted Items and Get CI Topology compared
+
+Get Impacted Items and Get CI Topology return the same impact analysis in two formats. Get Impacted Items returns a list that shows what is affected and how severely. Get CI Topology returns a map that shows what depends on what.
+
+|Question|Tool|Output|
+|--------|----|------|
+|Which CIs and services does a change request impact, and how severely?|Get Impacted Items|List of impacted items with impact level, impact type, and confidence|
+|How are the CIs that a task impacts connected, and what depends on what?|Get CI Topology|Nodes, edges, and root CI|
+
+Get Impacted Items response, shortened to two items:
+
+```
+{
+  "impacted_items": [
+    {
+      "sysId": "a1b2c3d4e5f6g7h8",
+      "ciName": "payment-gateway-prod",
+      "ciClass": "cmdb_ci_app_server",
+      "impactLevel": "high",
+      "impactType": "availability",
+      "confidence": "high"
+    },
+    {
+      "sysId": "i9j0k1l2m3n4o5p6",
+      "ciName": "payments-db-01",
+      "ciClass": "cmdb_ci_db_instance",
+      "impactLevel": "medium",
+      "impactType": "performance",
+      "confidence": "medium"
+    }
+  ]
+}
+```
+
+Get CI Topology response, shortened to two nodes:
+
+```
+{
+  "nodes": [
+    { "sysId": "a1b2c3d4e5f6g7h8", "name": "payment-gateway-prod", "className": "cmdb_ci_app_server" },
+    { "sysId": "i9j0k1l2m3n4o5p6", "name": "payments-db-01", "className": "cmdb_ci_db_instance" }
+  ],
+  "edges": [
+    { "parentSysId": "i9j0k1l2m3n4o5p6", "childSysId": "a1b2c3d4e5f6g7h8" }
+  ],
+  "root_ci": { "sysId": "a1b2c3d4e5f6g7h8", "name": "payment-gateway-prod", "className": "cmdb_ci_app_server" }
+}
+```
 
 ## Explain CMDB Data Model
 
@@ -132,8 +181,6 @@ Example utterances:
 
 Access to each tool is controlled by the role specified in the prerequisites of [Activate the CMDB MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server.md).
 
-**Parent Topic:**[ServiceNow Otto for CMDB reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-reference.md)
-
 **Related topics**  
 
 
@@ -141,7 +188,7 @@ Access to each tool is controlled by the role specified in the prerequisites of 
 
 [Activate the CMDB MCP Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-mcp-server.md)
 
-[Analyzing the impact of a change or incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-impact-analysis-using.md)
+[Assess CMDB Impact agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-impact-analysis.md)
 
-[CMDB impact analysis agentic workflow details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-awf-impact-analysis-ref.md)
+[Impact Analysis AI Agent reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-agt-impact-analysis-reference.md)
 

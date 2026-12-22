@@ -7,8 +7,8 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-09-10"
+reading_time_minutes: 3
 breadcrumb: [Advanced Work Assignment for SIR, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -19,13 +19,14 @@ Improve security incident routing for the security analysts by configuring the A
 ## Before you begin
 
 -   The AWA \[com.glide.awa\] feature must be installed.
--   Other security incident assignment methods should be disabled.
+-   Other security incident assignment methods should be turned off. Set incident and task assignment in SIR to Manual on the Assignment tab of the Configuration module.
 -   Certain roles are required to work with AWA that aren’t included with the SIR application:
 
     -   Administrators who will be configuring AWA must be assigned the AWA admin \(awa\_admin\) role.
-    -   Security analysts who are using AWA to manage security incidents must be assigned the awa\_agent role.
+    -   Administrators must assign the awa\_agent role to the security analysts who are using AWA to manage security incidents.
     For more information, see [Components installed with Security Incident Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/installed-with-sir.md).
 
+-   To edit the service channel, queue, and assignment rule, switch to the SIR Workspace application scope.
 -   Role required: awa\_admin
 
 
@@ -49,7 +50,7 @@ Improve security incident routing for the security analysts by configuring the A
 
     3.  Enable auto-assignment of analysts by selecting **Enable auto-assign work items**.
 
-    4.  Enable security analysts to reject a security incident by navigating to the **Rejection handling** tab and selecting **Allow agent to reject**.
+    4.  Enable security analysts to reject a security incident by navigating to the **Rejection handling** tab and selecting **Allow agents to reject**.
 
 3.  Determine which incidents to route to a particular security analyst through a given service channel by configuring queues.
 
@@ -62,6 +63,10 @@ Improve security incident routing for the security analysts by configuring the A
         Create additional queues if you need. For each new queue, define **Work Item Routing Conditions** to ensure that security incidents are directed to the appropriate queue. For more information, see [Create a work item queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/awa-create-queue.md).
 
     3.  In the Assignment Eligibility section, select **New**.
+
+        No eligibility pool is available in the base system. Create a group of security analysts, and add them here. Without a pool, incidents wait in the queue.
+
+        Each incident needs an assignment group that is in the pool.
 
     4.  On the form, fill in the fields.
 
@@ -110,8 +115,10 @@ Option to enable security analyst groups to be assigned.
 
 5.  Configure reject reasons for an analyst to select when rejecting a security incident.
 
-    **Note:** If you don’t enable rejection handling, security incidents are auto-assigned to analysts based on the configured service channel, queues, assignment rules, and analyst's availability.
+    **Note:**
 
+    -   If you don’t enable rejection handling, security incidents are auto-assigned to analysts based on the configured service channel, queues, assignment rules, and analyst's availability.
+    -   The incident activity shows only the final assignment. Rejected and timed-out offers, with reasons, are recorded in the Work Item Rejection list, which users with awa\_manager or awa\_admin can view.
     1.  Navigate to **All** &gt; **Advanced Work Assignment** &gt; **Settings** &gt; **Reject Reasons**.
 
     2.  Add or update rejection reasons available to a security analyst.

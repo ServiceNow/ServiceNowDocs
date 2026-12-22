@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
 breadcrumb: [Configuring Service Exchange Order Management for Providers, Order Management for providers with Service Exchange, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a product offering for a remote catalog item
@@ -275,15 +277,15 @@ Name of the previous version of the product offering, For example:-   When you c
 
 7.  When you finish creating the product offering version, select one of the following actions.
 
-<table id="choicetable_dt3_z1p_ccc"><thead><tr><th align="left" id="d48330e536">
+<table id="choicetable_dt3_z1p_ccc"><thead><tr><th align="left" id="d49896e540">
 
 Action
 
-</th><th align="left" id="d48330e539">
+</th><th align="left" id="d49896e543">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d48330e545">
+</th></tr></thead><tbody><tr><td id="d49896e549">
 
 **Publish**
 
@@ -293,7 +295,7 @@ Publish the draft product offering so that you can use it in a product catalog:-
 -   After you publish a product offering, you can't change or delete it, unless you create a version for it.
 
 
-</td></tr><tr><td id="d48330e563">
+</td></tr><tr><td id="d49896e567">
 
 **Update**
 
@@ -301,7 +303,7 @@ Publish the draft product offering so that you can use it in a product catalog:-
 
 Update the product offering with the new data that you added, but don't publish it for use in a product catalog.
 
-</td></tr><tr><td id="d48330e572">
+</td></tr><tr><td id="d49896e576">
 
 **Copy**
 

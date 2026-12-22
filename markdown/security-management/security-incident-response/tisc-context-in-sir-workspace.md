@@ -60,7 +60,7 @@ Enable the `sn_ti.automatic_push_observable_to_tisc` system property to automati
 
         ```
         Following observables are successfully pushed to TISC. 
-        It may take sometime to reflect in TISC context tab. 
+        It may take some time to reflect in TISC context tab. 
         0.0.0.0
         ```
 

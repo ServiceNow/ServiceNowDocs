@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Collaborate with Spaces, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Spaces, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Share a Space in CWM and manage sharing permissions
@@ -85,7 +85,9 @@ Viewer
 They can view the data in the Space but can’t update or delete it.
 
 </td></tr></tbody>
-</table>    3.  Select **Share**.
+</table>        **Important:** If the Space contains a Board that is connected to an EAP team, users with Owner or Editor access can manage that team's sprints from the Board, even if they aren't members of the EAP team.
+
+    3.  Select **Share**.
 
 5.  From the **People with Access** tab, manage permissions for existing users by changing their access level or removing a user from the Space.
 

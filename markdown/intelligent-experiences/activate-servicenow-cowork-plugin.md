@@ -1,6 +1,6 @@
 ---
 title: Activate the ServiceNow Arc plugin
-description: You can activate the ServiceNow Arc plugin \(sn\_app\_cowork\) for ServiceNow Arc if you have the admin role. If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application includes demo data and installs related ServiceNow Store applications and plugins if they aren't already installed.
+description: You can activate the ServiceNow Arc plugin \(sn\_app\_cowork\) for ServiceNow Arc if you have the admin role. The application includes demo data and installs related ServiceNow Store applications and plugins if they aren't already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/activate-servicenow-cowork-plugin.html
 release: australia
@@ -40,6 +40,10 @@ Role required: admin
 
     You will see a message after installation is completed. For information about the components installed with a plugin, see [Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/find-components.md).
 
+
+## What to do next
+
+After you activate the plugin, turn on the ServiceNow Arc skill in the AI Admin Center. The skill is turned off by default.
 
 **Parent Topic:**[Configuring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/servicenow-cowork-configuring.md)
 

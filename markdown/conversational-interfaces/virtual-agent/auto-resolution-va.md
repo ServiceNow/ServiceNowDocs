@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-11-18"
 reading_time_minutes: 2
 breadcrumb: [Case and incident deflection, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Using Issue Auto Resolution

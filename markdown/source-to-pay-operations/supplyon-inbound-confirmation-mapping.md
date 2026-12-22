@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplyon-inbound-confirmation-mapping.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 breadcrumb: [Reference, Purchase Order Management integration with SupplyOn, Integrate with Purchase Order Management, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
@@ -61,6 +61,13 @@ The SupplyOn model is line-item, with no confirmation header. The integration sy
 |6, 84, 111, 112, 113 \(changed, price, date, quantity, surcharge, or rebate\)|Changes requested|
 
 **Note:** Confirmation writes stop at staging \(\[sn\_fcms\_intg\_imp\_po\_confirmation\] and \[sn\_fcms\_intg\_imp\_po\_confirmation\_line\]\). The transform into the core `sn_poem_po_confirmation` and `_line` tables is a customer or framework concern and is not part of this application.
+
+## Data populated from the purchase order
+
+SupplyOn omits confirmation data that is implied by the purchase order. The integration automatically populates this data from the referenced purchase order line:
+
+-   **Unit of measure**: SupplyOn confirmations and confirmation lines use the same unit of measure as the purchase order line, so the unit is copied from the purchase order line.
+-   **Quantity on rejected lines**: A confirmation line with a Rejected status implies rejection of the entire purchase order line quantity, so the quantity is set to the purchase order line quantity.
 
 ## Query and sample payloads
 

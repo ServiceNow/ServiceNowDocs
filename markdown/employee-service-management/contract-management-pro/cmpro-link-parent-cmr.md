@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Linking parent-child contracts, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Link parent contract requests
@@ -38,15 +40,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 1.  Open the contract request from workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d372285e88">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d379583e92">
 
 Method
 
-</th><th align="left" id="d372285e91">
+</th><th align="left" id="d379583e95">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d372285e97">
+</th></tr></thead><tbody><tr><td id="d379583e101">
 
 **Contract Workspace listing**
 
@@ -58,7 +60,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d372285e144">
+</td></tr><tr><td id="d379583e148">
 
 **Workspace used by your application**
 

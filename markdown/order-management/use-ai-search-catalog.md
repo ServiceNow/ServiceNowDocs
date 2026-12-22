@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Product catalogs, Lead-to-cash foundation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use AI Search in product catalogs
@@ -95,5 +97,5 @@ Use wildcard operators to find records that contain indexed terms matching a wil
 **Related topics**  
 
 
-[AI Search query language](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/query-language-ais.md)
+[bundle-platadm.query-language-ais]
 

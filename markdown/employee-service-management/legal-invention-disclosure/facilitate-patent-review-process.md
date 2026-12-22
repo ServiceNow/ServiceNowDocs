@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Use, Legal Invention Disclosure, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Facilitate the patent review process
@@ -28,15 +30,15 @@ Role required: sn\_lg\_ip.patent\_fulfiller
 
 2.  Based on the resolution of the patent application review by the outside counsel, either close the request or indicate that the patent was filed.
 
-<table id="choicetable_nvq_xwj_lzb"><thead><tr><th align="left" id="d111953e69">
+<table id="choicetable_nvq_xwj_lzb"><thead><tr><th align="left" id="d117708e73">
 
 Outside counsel decision
 
-</th><th align="left" id="d111953e72">
+</th><th align="left" id="d117708e76">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d111953e78">
+</th></tr></thead><tbody><tr><td id="d117708e82">
 
 **Accepted**
 
@@ -54,7 +56,7 @@ Actions
     -   If an optional reward for the inventor at the Patent filed stage has been set up, it is processed and sent to the inventor.
 
 
-</td></tr><tr><td id="d111953e153">
+</td></tr><tr><td id="d117708e157">
 
 **Rejected**
 
@@ -72,15 +74,15 @@ Actions
 </td></tr></tbody>
 </table>3.  Once the outside counsel notifies the patent fulfiller about the resolution of the patent application to the patent authorities, either close the request if the patent was rejected or indicate that the patent was granted.
 
-<table id="choicetable_z5n_zlr_lzb"><thead><tr><th align="left" id="d111953e226">
+<table id="choicetable_z5n_zlr_lzb"><thead><tr><th align="left" id="d117708e230">
 
 Outside counsel decision
 
-</th><th align="left" id="d111953e229">
+</th><th align="left" id="d117708e233">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d111953e235">
+</th></tr></thead><tbody><tr><td id="d117708e239">
 
 **Accepted**
 
@@ -99,7 +101,7 @@ Actions
     -   If an optional reward for the inventor at the Patent granted stage has been set up, it is processed and sent to the inventor.
 
 
-</td></tr><tr><td id="d111953e312">
+</td></tr><tr><td id="d117708e316">
 
 **Rejected**
 

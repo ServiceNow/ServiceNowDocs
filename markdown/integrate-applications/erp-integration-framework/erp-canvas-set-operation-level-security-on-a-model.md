@@ -19,7 +19,7 @@ Control access to model operations with user roles and groups.
 
 ## Model operation security
 
-You must have the sn\_erp\_integration.erp\_admin role to create and edit models.
+Users with the sn\_erp\_integration.erp\_user role can read every model operation record, whatever roles and groups the operation specifies.
 
 In Zero Copy Connector for ERP, new permission rules for model operations require you to have a specified role or be part of a specified user group to execute model operations. Each model operation must have at least one user role or one user group specified. You can add multiple user roles and groups as needed.
 

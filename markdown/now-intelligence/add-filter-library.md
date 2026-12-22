@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-11-02"
 reading_time_minutes: 2
+keywords: [filter library, Filter Designer, reusable filter, Platform Analytics]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
 ---
 

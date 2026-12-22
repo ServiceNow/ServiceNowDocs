@@ -185,15 +185,15 @@ Determine where or how the action handles the generated data.**Note:** Unless ot
 
 12. Do the following for input actions that you want to include to the input field area.
 
-<table id="choicetable_p4n_gxy_42c"><thead><tr><th align="left" id="d71374e487">
+<table id="choicetable_p4n_gxy_42c"><thead><tr><th align="left" id="d72131e487">
 
 Input action type
 
-</th><th align="left" id="d71374e490">
+</th><th align="left" id="d72131e490">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d71374e496">
+</th></tr></thead><tbody><tr><td id="d72131e496">
 
 **Attachment**
 
@@ -204,7 +204,7 @@ Procedure
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d71374e532">
+</td></tr><tr><td id="d72131e532">
 
 **Comment**
 
@@ -215,7 +215,7 @@ Procedure
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d71374e568">
+</td></tr><tr><td id="d72131e568">
 
 **Navigation button**
 

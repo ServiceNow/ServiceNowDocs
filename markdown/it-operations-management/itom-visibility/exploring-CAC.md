@@ -7,7 +7,7 @@ release: australia
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2026-08-11"
+last_updated: "2026-11-30"
 reading_time_minutes: 3
 keywords: [explore, cryptographic asset discovery, cryptographic assets, post-quantum cryptography]
 breadcrumb: [Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
@@ -25,10 +25,10 @@ As quantum computing advances are anticipated to threaten traditional cryptograp
 
 The typical workflow when implementing Cryptographic Asset Compliance includes the following activities:
 
-1.  Set up discovery: Set up certificate discovery in ServiceNow [Certificate Inventory and Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cert-inventory-mgmt.md) and cloud discovery in ServiceNow [Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/r-discovery.md) \(for AWS and Azure\) so cryptographic assets can be found. A scheduled job then syncs the discovered assets into Cryptographic Asset Compliance.
+1.  Set up discovery: Set up certificate discovery in ServiceNow [Certificate Inventory and Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/cert-inventory-mgmt.md) and cloud discovery in ServiceNow [Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/r-discovery.md) \(for AWS and Azure\) so cryptographic assets can be found.
 2.  Review inventory: Analyze discovered cryptographic assets in the inventory, including certificates and keys across all connected sources.
-3.  Assess risks: Review the risk indicators identified for your assets, such as weak or quantum-vulnerable algorithms and certificate authority trust or ownership gaps. Use the AI-generated summary and recommendations to understand each asset's risk.
-4.  Monitor and maintain: Use dashboards to track cryptographic asset health, PQC compliance status, and quantum vulnerable algorithms.
+3.  Assess risks: Review the risk indicators identified for your assets, such as weak or quantum-vulnerable algorithms and certificate authority trust or ownership gaps. Use the AI-generated summary and recommendations, which are available when the Cryptographic Asset Details Summarizer skill is turned on, to understand each asset's risk.
+4.  Monitor and maintain: Use dashboards to track cryptographic asset health, PQC compliance status, and quantum-vulnerable algorithms.
 
 ## Cryptographic Asset Compliance users
 

@@ -1,6 +1,6 @@
 ---
 title: Policy stacking and precedence in ServiceNow Arc
-description: When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority in a fixed order, specificity, and restrictiveness.
+description: When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority, then specificity, then restrictiveness.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/policy-stacking-precedence-cowork.html
 release: australia
@@ -13,13 +13,13 @@ breadcrumb: [Policy management and governance in ServiceNow Arc, Explore, Servic
 
 # Policy stacking and precedence in ServiceNow Arc
 
-When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority in a fixed order, specificity, and restrictiveness.
+When more than one policy applies to a user, ServiceNow Arc merges them and resolves conflicts by priority, then specificity, then restrictiveness.
 
-More than one policy can apply to the same user, for example the **Default Policy** and a policy for a support team. The **User Criteria** field on each policy record decides which users the policy applies to. The instance merges every policy whose user criteria match the user, then resolves conflicts in the following order:
+More than one policy can apply to the same user, for example the **Default Policy** and a policy for a support team. The **User Criteria** field on each policy record determines which users the policy applies to. The instance merges every policy whose user criteria match the user, then resolves conflicts in the following order:
 
 1.  Priority: Each policy has a priority number, and a lower number means a higher priority. The rule from the policy with the lowest priority number wins. For example, if the Default Policy has priority 999 and a support team policy has priority 100, the support team policy's rules override the Default Policy for users in that team.
 2.  Specificity: If two conflicting approval patterns come from policies with the same priority, the pattern that matches more of the command wins. For example, when a user runs git push --force, a pattern for git push --force takes precedence over a pattern for git push.
-3.  Restrictiveness: If rules still tie, the more restrictive rule applies, so an ambiguous configuration always resolves toward the safer outcome.
+3.  Restrictiveness: If rules still tie, the more restrictive rule applies, so an ambiguous configuration resolves toward the more restrictive outcome.
 
 ## Restrictiveness by component
 
@@ -37,7 +37,7 @@ More than one policy can apply to the same user, for example the **Default Polic
 To change a default, create a policy instead of editing the **Default Policy**:
 
 1.  Create a policy and set its user criteria to the users or groups it applies to.
-2.  Set a priority number lower than the policy you want to override. The **Default Policy** has priority 999. New policies have priority 1,000 by default, so change the priority, or the new policy doesn't override the **Default Policy**.
+2.  Set a priority number lower than the priority of the policy you want to override. The **Default Policy** has priority 999. New policies have priority 1,000 by default, so change the priority, or the new policy doesn't override the **Default Policy**.
 3.  Add only the rules you want to change. Anything you don't add keeps coming from the **Default Policy**.
 
 To undo the change, delete your policy. The previous behavior returns.
@@ -50,7 +50,7 @@ This approach has the following advantages:
 
 -   **Explainable policy**
 
-    The override and the rule it overrides both exist as records, so you can explain the effective policy.
+    The override and the rule it overrides both exist as records, so you can trace how the effective policy is built.
 
 -   **Reversible changes**
 

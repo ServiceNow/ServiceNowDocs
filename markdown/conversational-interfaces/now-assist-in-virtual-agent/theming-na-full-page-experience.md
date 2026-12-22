@@ -7,9 +7,10 @@ release: australia
 product: Now Assist in Virtual Agent
 classification: now-assist-in-virtual-agent
 topic_type: reference
-last_updated: "2026-08-31"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
 breadcrumb: [Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Theming for ServiceNow Otto for Virtual Agent enhanced and premium chat
@@ -577,4 +578,6 @@ $state-info-bg
 |$now-sp-nass-FAB-icon-color|Color of icon imagery that appears on the floating action button.|$now-actionable\_icon--primary-ai--color which is RGB \(0, 79, 101\)|
 |$now-sp-nass-FAB-focus-ring-color|Focus ring color around the chat floating action button in focus state.|$now-color\_focus-ring which is RGB \(36, 138, 19\)|
 |$now-sp-nass-FAB-icon-size-factor|Handles size of Image within the chat icon.|1|
+|$sn-window-aiex-background-color|Window background color|$now-sp-color--background-primary|
+|$sn-window-aiex-header-label-color|Window header's label text color|$now-sp-color--text-primary|
 

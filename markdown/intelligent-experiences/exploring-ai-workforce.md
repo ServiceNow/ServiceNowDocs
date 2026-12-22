@@ -90,3 +90,5 @@ To learn more about configuring and using Autonomous Workforce, see:
 
 For more information about the AI specialist for ServiceNow Otto for IT Service Management \(ITSM\), see [L1 IT Service Desk AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/l1-service-desk-ai-specialist.md).
 
+For more information about the AI specialist for ServiceNow Otto for IT Operations Management \(ITOM\), see [AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/now-assist-itom-specialists.md).
+

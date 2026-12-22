@@ -7,8 +7,8 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-03-24"
-reading_time_minutes: 4
+last_updated: "2026-11-19"
+reading_time_minutes: 5
 breadcrumb: [File-based Discovery, Running discoveries in your network, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
 ---
 
@@ -44,7 +44,7 @@ Descriptions of the tables provided by the File-based Discovery \[com.snc.discov
     -   **Publisher**: Name of the publisher of the file, such as Oracle or Microsoft. This is a reference to the Company \[core\_company\] table. This field is populated when SAMP is activated and a match exists.
     -   **Size**: Size of the file.
     -   **Software installation**: Name of the installed software associated with this file, from the Software Installation \[cmdb\_sam\_sw\_install\] table. This field is populated when SAMP is activated and a match exists.
-    -   **Version**: Version of the file. Currently, for Windows only.
+    -   **Version**: Version of the file. Populated for Windows files only. The Unix - File Discovery probe does not return version metadata for Linux and UNIX files by design, so this field is empty for those devices. To obtain version information for Linux and UNIX software that installs SWID tag files, enable SWID tag scanning. SWID tag versions are stored in the Swid Tags \[cmdb\_swid\_tag\] table, not in this field. For more information, see [File-based Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/file-based-discovery.md).
 -   **Unidentified File Set \[cmdb\_unidentified\_file\_set\]**
 
     This table stores all the files returned by Discovery that cannot be matched to a software product, with or without SAMP. Discovery populates the name, size, and version of each unmatched file in the record. These optional fields can be used to further identify the file and make it available for future file matching:

@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 10
+last_updated: "2026-12-04"
+reading_time_minutes: 11
+keywords: [Splunk Enterprise, field mapping, event ingestion]
 breadcrumb: [Set up a profile for scheduled notable event ingestion, Create an event profile, Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -68,7 +69,11 @@ Create custom mappings by adding or removing the fields on the mapping grid on t
 
         \[Omitted image "splunk\_es\_map\_4\_security.png"\] Alt text: Category field mapping
 
-        **Note:** So that multiple observables can be displayed on the same security incident, the Observable field can be mapped multiple times with different values. Similarly, the Configuration Item and Work notes fields support multiple values. If you try to map two values to a field that cannot support multiple values, when you preview the incident, an error message is displayed that there is no value for the field. Similarly, if a field on a security incident has a list from which you can choose multiple options, and you try to map an option to that field that is not displayed on the list, the field is not populated on the security incident.
+        **Note:**
+
+        So that multiple observables can be displayed on the same security incident, the Observable field can be mapped multiple times with different values. Similarly, the Configuration Item and Work notes fields support multiple values. If you try to map two values to a field that cannot support multiple values, when you preview the incident, an error message is displayed that there is no value for the field. Similarly, if a field on a security incident has a list from which you can choose multiple options, and you try to map an option to that field that is not displayed on the list, the field is not populated on the security incident.
+
+        When a value is mapped to the Configuration Item field, the integration looks up the matching CI in the CMDB. By default, decommissioned CIs are not attached to the security incident. A CI is considered decommissioned when its Install Status is Retired, its Life Cycle Stage Status is Retired, or its Operational Status is Retired. If both an operational CI and a decommissioned CI match, the operational CI is attached. If only decommissioned CIs match, no CI is attached and an unmatched CI is not created. To attach decommissioned CIs when no operational CI matches, set the `sn_sec_cmn.filterRetiredCIForSIEM` system property to false. The default value is true.
 
     3.  Alternatively, type a value in the Search field for the new row.
 
@@ -140,15 +145,15 @@ Create custom mappings by adding or removing the fields on the mapping grid on t
 
 10. Choose one to continue with the profile configuration.
 
-<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d523332e472">
+<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d535790e490">
 
 Option
 
-</th><th align="left" id="d523332e475">
+</th><th align="left" id="d535790e493">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d523332e481">
+</th></tr></thead><tbody><tr><td id="d535790e499">
 
 ** **
 
@@ -156,7 +161,7 @@ Description
 
  
 
-</td></tr><tr><td id="d523332e488">
+</td></tr><tr><td id="d535790e506">
 
 **Continue**
 
@@ -164,7 +169,7 @@ Description
 
 The Mapping form is displayed. **Preview** is selected on the progress bar. The next step is to preview the fields you mapped on a SIR security incident.
 
-</td></tr><tr><td id="d523332e505">
+</td></tr><tr><td id="d535790e523">
 
 **Update**
 
@@ -172,7 +177,7 @@ The Mapping form is displayed. **Preview** is selected on the progress bar. The 
 
 Your data is saved and the Splunk Event Profiles list is displayed.
 
-</td></tr><tr><td id="d523332e514">
+</td></tr><tr><td id="d535790e532">
 
 **Previous**
 
@@ -180,7 +185,7 @@ Your data is saved and the Splunk Event Profiles list is displayed.
 
 The Notable Event Selection form is displayed.
 
-</td></tr><tr><td id="d523332e524">
+</td></tr><tr><td id="d535790e542">
 
 **Delete**
 

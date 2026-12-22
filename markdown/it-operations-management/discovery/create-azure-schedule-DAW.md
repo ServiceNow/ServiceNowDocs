@@ -53,15 +53,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d608888e324">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d627310e324">
 
 Option
 
-</th><th align="left" id="d608888e327">
+</th><th align="left" id="d627310e327">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d608888e333">
+</th></tr></thead><tbody><tr><td id="d627310e333">
 
 **Existing cloud account**
 
@@ -69,7 +69,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name**, **Subscription ID / Management Group ID**, **Discover GovCloud regions**, and **URL** fields auto-populate.
 
-</td></tr><tr><td id="d608888e354">
+</td></tr><tr><td id="d627310e354">
 
 **New cloud account**
 

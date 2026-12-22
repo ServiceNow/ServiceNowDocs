@@ -9,6 +9,7 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [self-declare SAP engine usage, SAP engine license usage, SAP software model, SAP software entitlement, SAP engine usage record, Software Asset Workspace, SAP self-declaration products]
 breadcrumb: [Self-declaring SAP engine license usage, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -104,7 +105,7 @@ Usage
 
 License usage of the SAP engine.
 
- This value is based on the license metric that is associated with the engine. For example, the license metric for the SAP E-Recruiting engine is **Employees**. If 200 employees are using an SAP E-Recruiting license, you must enter a license usage value of `200` in the **Usage** field. Refer to [Engine &amp; Self-Declaration Product Measurement](https://support.sap.com/en/my-support/systems-installations/system-measurement/engine-self-declaration-product-measurement.html) for more information on the license metrics that are associated with each SAP engine.
+ This value is based on the license metric that is associated with the engine. For example, the license metric for the SAP E-Recruiting engine is **Employees**. If 200 employees are using an SAP E-Recruiting license, you must enter a license usage value of `200` in the **Usage** field. Refer to [Engine &amp; Self-Declaration Product Measurement](https://support.sap.com/en/my-support/systems-installations/system-measurement/engine-self-declaration-product-measurement.html) for more information about the license metrics that are associated with each SAP engine.
 
 </td></tr></tbody>
 </table>    4.  Select **Save**.
@@ -112,7 +113,7 @@ License usage of the SAP engine.
 
 ## Result
 
-After you self-declare the license usage for the SAP engine, it is automatically included in the next SAP reconciliation that runs on your ServiceNow instance. Reconciliation runs weekly or on-demand.
+After you self-declare the license usage for the SAP engine, it is automatically included in the next SAP reconciliation that runs on your ServiceNow instance. Reconciliation runs weekly or on demand.
 
 **Parent Topic:**[Self-declaring SAP engine license usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/self-declaring-sap-engine-usage.md)
 

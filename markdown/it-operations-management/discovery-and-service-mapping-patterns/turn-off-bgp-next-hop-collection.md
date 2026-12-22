@@ -19,7 +19,7 @@ You can turn off Next Hop Routing Rule \[dscy\_route\_next\_hop\] table collecti
 
 ## Before you begin
 
--   Verify that you have at least version 1.35.1 of Discovery and Service Mapping Patterns.
+-   Verify that you have at least version 1.35.2 of Discovery and Service Mapping Patterns.
 -   Navigate to `sys_properties.list` and verify that the **glide.discovery.bgp\_router\_disable** property is set to false.
 
 Role required: discovery\_admin
@@ -32,17 +32,19 @@ The **glide.discovery.disable\_next\_hop\_data** property controls route-table c
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `glide.discovery.disable_next_hop_data`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **glide.discovery.disable\_next\_hop\_data** system property.
+3.  In the **Name** column, search for `glide.discovery.disable_next_hop_data`.
 
-4.  In the **Value** field, enter `true`.
+4.  Select the **glide.discovery.disable\_next\_hop\_data** system property.
+
+5.  In the **Value** field, enter `true`.
 
     To also collect next-hop route table data, set the value to `false`.
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## What to do next

@@ -56,14 +56,6 @@ Parent risk statement.
 
 </td></tr><tr><td>
 
-Framework
-
-</td><td>
-
-Framework this risk statement is associated with.
-
-</td></tr><tr><td>
-
 Category
 
 </td><td>
@@ -77,14 +69,6 @@ Choose a category. -   Legal
 -   Market
 -   IT
 
-
-</td></tr><tr><td>
-
-Assessment
-
-</td><td>
-
-Risk assessment template to be assigned to this risk statement. An assessment template is a questionnaire that is used for assessing a risk.
 
 </td></tr><tr><td>
 
@@ -107,16 +91,20 @@ Additional information for this risk statement.
 
 4.  To fill in the fields for the risk appetite section, see [Define the risk appetite for a risk statement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-risk-management-workspace/define-risk-appetite-on-risk-statement.md).
 
-5.  Click the **Default Scores** related list and fill in the fields on the form, as appropriate.
+5.  In the Default Scores section, enter the inherent and residual ARO and SLE values, as appropriate. This section appears only when the legacy risk lifecycle is not hidden in your instance.
 
     |Field|Description|
     |-----|-----------|
     |Inherent SLE|Impact that the event has on the organization if there are no controls to check the event.|
     |Residual SLE|Impact that the event has on the organization if there are controls to check the event.|
     |Inherent ARO|Likelihood of the event occurring if there are no controls to check the event.|
+    |Inherent likelihood|The likelihood rating of the event if there are no controls to check the event.|
+    |Inherent impact|The impact rating of the event if there are no controls to check the event.|
+    |Residual likelihood|The likelihood rating of the event if there are controls to check the event.|
+    |Residual impact|The impact rating of the event if there are controls to check the event.|
     |Residual ARO|Likelihood of the event occurring if there are controls to check the event.|
 
-6.  Click the **Risk Rollup and Tolerance** related list and on the form, fill in the fields.
+6.  In the Risk Rollup And Tolerance section, review the calculated ALE values and the tolerance status. This section appears only when your instance is not migrated to advanced risk.
 
 <table id="table_kyp_gs3_f3b"><thead><tr><th>
 
@@ -176,6 +164,14 @@ This calculation is based on the minimum of calculated ALE of all the underlying
 
 </td></tr><tr><td>
 
+Tolerance Status
+
+</td><td>
+
+The tolerance status of the risk statement. It depends on the Maximum acceptable ALE.
+
+</td></tr><tr><td>
+
 Calculated Score
 
 </td><td>
@@ -186,7 +182,7 @@ The corresponding score for the calculated ALE:-   Low
 
 
 </td></tr></tbody>
-</table>7.  Click the **Basel Categorization** related list and select the Basel Categories Hierarchy.
+</table>7.  In the Basel Categorization section, select the Basel category from the hierarchy. This section appears only when Basel attributes and reports are enabled and the Basel license is active.
 
     The Basel categories are as follows:
 

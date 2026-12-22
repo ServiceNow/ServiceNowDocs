@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-07-28"
-reading_time_minutes: 1
+last_updated: "2026-11-26"
+reading_time_minutes: 2
 keywords: [Now Assist skills, Product category predictor, Spend category predictor, AI Admin]
-breadcrumb: [Activate the Spend categorization agent, Configure ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Activate the Spend categorization agent, Configure AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Activate Product and Spend category predictor skills
@@ -23,9 +24,11 @@ Verify that the classification and similarity solutions for product and spend ca
 
 Role required: admin.
 
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 ## About this task
 
-The Spend categorization agent uses two AI skills in the Category Prediction skill family. Each skill suggests a category for a fulfiller when the primary machine learning \(ML\) prediction doesn't meet the confidence threshold. Both skills are inactive by default.
+The Spend categorization agent uses two AI skills in the Category Prediction skill family. Each skill suggests a category for a fulfiller when the primary machine learning \(ML\) prediction doesn't meet the confidence threshold. The agent runs both skills as tools, so activate both of them for the agent to suggest a category when ML classification and RAG semantic search return no result. The Spend categorization agent must also be on. For more information, see [Activate the Spend categorization agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/activate-spend-categorization-agent.md).
 
 |Skill|Description|
 |-----|-----------|

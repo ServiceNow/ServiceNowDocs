@@ -1,6 +1,6 @@
 ---
 title: Submit a time card from your mobile device
-description: Once a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
+description: When a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-business-management/time-card-management/submit-timecard-mobile.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Mobile Time Sheets, Time Card management, Project Portfolio Managem
 
 # Submit a time card from your mobile device
 
-Once a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
+When a time card for the week is updated with the time worked, you can submit the time card from your mobile application.
 
 ## Before you begin
 

@@ -8,7 +8,7 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
 ---
 
@@ -20,7 +20,7 @@ Define criteria to group similar work orders for a work plan.
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin
 
-Ensure that you have selected **Enable grouping** for a work plan.
+Ensure that you have selected **Enable grouping** for a work plan. For more information, see [Create a work plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/create-work-plan.md).
 
 ## About this task
 
@@ -46,4 +46,13 @@ When grouping is enabled, one work order is generated for all the assets that me
     |Plan|Specifies the name of the plan for which the grouping condition applies. The value is auto-populated with the name of the work plan.|
     |Group by|Select the field by which you want to group the work orders.|
 
+
+## What to do next
+
+[Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md)
+
+**Related topics**  
+
+
+[Configure work order grouping for a work plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/Group-work-orders.md)
 

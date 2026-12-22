@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using Now Assist for Contract Management, Source-to-Pay Operations and Contract Management Pro integration, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Analyze a contract document from Source-to-Pay Workspace
@@ -48,15 +49,15 @@ For more information, see [Contract review using ServiceNow Otto for Contract Ma
 
     The latest versions of the documents are automatically selected for analysis.
 
-<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d164792e159">
+<table id="choicetable_p3s_2gn_zcc"><thead><tr><th align="left" id="d168686e161">
 
 Method
 
-</th><th align="left" id="d164792e162">
+</th><th align="left" id="d168686e164">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d164792e168">
+</th></tr></thead><tbody><tr><td id="d168686e170">
 
 **Run Now Assist analysis on a single contract document**
 
@@ -66,7 +67,7 @@ Steps
 2.  From the contextual side panel, select **Analyze with Now Assist**.
 
 
-</td></tr><tr><td id="d164792e195">
+</td></tr><tr><td id="d168686e197">
 
 **Run Now Assist analysis on multiple contract documents**
 

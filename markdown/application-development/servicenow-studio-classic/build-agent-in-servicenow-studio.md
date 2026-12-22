@@ -27,7 +27,7 @@ Use Build Agent in ServiceNow Studio by following these steps.
 3.  Refine the application through conversational interaction, providing feedback and requesting changes.
 4.  Roll back changes at any point using checkpoints created by Build Agent.
 5.  Deploy the app through update sets, pipelines, or the Application Repository.
-6.  Reopen the conversation at any time to make further updates.
+6.  Reopen the chat at any time to make further updates.
 
 For more information, see [Agentic ServiceNow AI Platform development with Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/vc-build-agent-landing.md).
 
@@ -38,9 +38,9 @@ Use Build Agent in ServiceNow Studio to complete the following tasks.
 -   Create an app or app file.
 -   Update an app or app file.
 -   Summarize the contents of an app.
--   Track conversation updates with the conversation change log.
--   Roll back conversations and changes to a checkpoint.
--   Roll back an entire conversation.
+-   Track chat updates with the chat change log.
+-   Roll back chats and changes to a checkpoint.
+-   Roll back an entire chat.
 
 Deploy apps created using Build Agent using update sets, pipelines, or the Application Repository — the same process as any other app.
 
@@ -52,15 +52,15 @@ Use the Build Agent or Autonomous Engineer chat panel to create or update an app
 
 \[Omitted image "ba-new-chat.png"\] Alt text: OTTO New Chat screen showing five quick-action buttons: Create an app, Update an app, Create a file, Update a file, and Add AI to an app.
 
-Continue your conversation in the chat panel until you're happy with the results.
+Continue your conversation in the chat panel until you're happy with the results.If you refresh the page, your chat remains available. When a chat reaches a threshold of the context window that the model supports, Build Agent and Autonomous Engineer compact and summarize the chat so that you can continue.
 
 For more information, see the following topics:
 
 -   [Create an application using Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/create-a-new-application-using-build-agent.md)
--   [Edit an existing application using Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/edit-an-existing-application-using-build-agent.md)
--   [Creating or updating an app file with Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/creating-or-updating-an-app-file.md)
+-   [Edit an existing application using Build Agent default mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/edit-an-existing-application-using-build-agent.md)
+-   [Creating or updating an app file with Build Agent default mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/creating-or-updating-an-app-file.md)
 -   [Revert app changes with Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/revert-app-changes-using-build-agent.md)
--   [Checkpoints and conversation change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-conversational-change-log.md)
+-   [Checkpoints and chat change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ba-conversational-change-log.md)
 -   [Example prompts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/build-agent-example-prompts.md)
 
 <table id="table_x2g_4c2_m3c"><thead><tr><th>

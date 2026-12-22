@@ -1,6 +1,6 @@
 ---
 title: Post upgrade tasks for APO
-description: Review and complete required post-upgrade tasks after upgrading Accounts Payable Operations.Complete post-upgrade tasks after upgrading Accounts Payable Operations, including upgrading copied use cases to the latest Document Intelligence model.The invoice and invoice line tables are restructured in the Xanadu release.When you upgrade the instance from Washington DC to Australia release, you must manually run the glide fix to update the invoice and invoice line tables to their respective base tables.Run the fix script after upgrading to the Australia to recalculate amounts and quantities for in-process invoices with Insufficient Goods Receipt and amount line and header variance conditions.Run a scheduled job to copy cost allocations from invoice line to purchase order line when upgrading Accounts Payable Operations from lower to higher version.
+description: Review and complete required post-upgrade tasks after upgrading Accounts Payable Operations.Complete post-upgrade tasks after upgrading Accounts Payable Operations, including upgrading copied use cases to the latest Document Intelligence model.The invoice and invoice line tables are restructured in the Xanadu release.After upgrading the instance from Washington DC to Australia release, manually run the glide fix script. This updates the invoice and invoice line tables to their respective base tables.Run the fix script after upgrading to the Australia to recalculate amounts and quantities for in-process invoices with Insufficient Goods Receipt and amount line and header variance conditions.Run a scheduled job to copy cost allocations from invoice line to purchase order line when upgrading Accounts Payable Operations from lower to higher version.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/accounts-payable-operations/post-upgrade-tasks-for-apo.html
 release: australia
@@ -9,7 +9,7 @@ classification: accounts-payable-operations
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
-keywords: [APO, Accounts Payable Operations, post-upgrade tasks, Accounts Payable management, upgrade checklist, APO, Accounts Payable Operations, DocIntel, Document Intelligence, AP case, Document Data Extraction, APO, Accounts Payable Operations, data migration, invoice line, invoice table, AP automation, Now Support Portal, APO, Accounts Payable Operations, invoice exception, invoice processing, upgrade, migration, APO, Accounts Payable Operations, invoice management, purchase order, PO, cost allocation, admin]
+keywords: [APO, Accounts Payable Operations, post-upgrade tasks, Accounts Payable management, upgrade checklist, APO, Accounts Payable Operations, DocIntel, Document Intelligence, AP case, Document Data Extraction, APO, Accounts Payable Operations, data migration, invoice line, invoice table, AP automation, Now Support Portal, re-parenting invoice tables, APO, Accounts Payable Operations, invoice exception, invoice processing, upgrade, migration, APO, Accounts Payable Operations, invoice management, purchase order, PO, cost allocation, admin]
 breadcrumb: [Upgrade Accounts Payable Operations, Components installed with Accounts Payable Invoice Processing, Install Accounts Payable Invoice Processing, Configure, Accounts Payable Operations, Finance and Supply Chain]
 ---
 
@@ -63,7 +63,7 @@ After you upgrade from Washington DC to Australia release, verify that your exis
 
 ## Run glide fix script to migrate existing data
 
-When you upgrade the instance from Washington DC to Australia release, you must manually run the glide fix to update the invoice and invoice line tables to their respective base tables.
+After upgrading the instance from Washington DC to Australia release, manually run the glide fix script. This updates the invoice and invoice line tables to their respective base tables.
 
 ### Before you begin
 
@@ -145,7 +145,11 @@ The base invoice and base invoice line tables were introduced in Xanadu. This on
 
 10. Select **Run Fix Script**.
 
-11. Verify that the re-parenting succeeded. Navigate to **All** &gt; **System Definition** &gt; **Tables**, open `sn_shop_invoice`, and confirm that **Extends table** shows `sn_fin_base_invoice`. Repeat for `sn_shop_invoice_line`, which must extend `sn_fin_base_invoice_line`.
+11. Navigate to **All** &gt; **System Definition** &gt; **Tables** and verify that the re-parenting succeeded.
+
+    1.  Open `sn_shop_invoice` table and confirm that **Extends table** shows `sn_fin_base_invoice`.
+
+    2.  Repeat for `sn_shop_invoice_line`, which must extend `sn_fin_base_invoice_line`.
 
     If either table still shows no parent table, check the system log for warnings from this fix script. For guidance on unmigrated invoice data, see [Restructured Invoice table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/post-upgrade-tasks-for-apo.md).
 

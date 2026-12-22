@@ -7,7 +7,7 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -19,6 +19,8 @@ Handle security incidents assigned to you in SIR Workspace using Advanced Work A
 ## Before you begin
 
 Role required: sn\_si.analyst and awa\_agent
+
+The sn\_si.analyst role doesn’t include awa\_agent. Ask your admin to assign it to you.
 
 ## Procedure
 

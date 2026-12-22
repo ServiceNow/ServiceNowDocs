@@ -7,7 +7,8 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Fulfill In-store operations cases and tasks in Retail Mobile, Manage store plans, Retail]
+breadcrumb: [Fulfill In-store operations cases and tasks in Retail Mobile, Create and manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Work on an In-store operations case

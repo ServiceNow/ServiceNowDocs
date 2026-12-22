@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Defining equipment model templates, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Defining equipment model templates, Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Create equipment model level types
@@ -51,5 +51,5 @@ You can create types that represent the different types of locations, areas, or 
 6.  Select **Submit**.
 
 
-**Parent Topic:**[Defining equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)
+**Parent Topic:**[Equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)
 

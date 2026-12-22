@@ -9,7 +9,8 @@ classification: virtual-agent
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Integrate VA with MS Teams using self-configured bot, Specialized VA integrations for Teams, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+breadcrumb: [Integrate VA with MS Teams using self-configured bot, Integrate, Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Upload the manifest package file to publish your bot
@@ -58,7 +59,7 @@ The self-configured bot that you created will not be available in the Microsoft 
 
         \[Omitted image "msteams-acnt-link-snow.png"\] Alt text: ServiceNow account linked with Microsoft Teams tenant.
 
-        If your users do not link their ServiceNow accounts, they can access and run only the public topics.
+        If your users don't link their ServiceNow accounts, they can access and run only the public topics.
 
     2.  Configure the bot on your ServiceNow instance.
 

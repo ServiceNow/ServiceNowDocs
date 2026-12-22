@@ -70,7 +70,7 @@ Each folder within the `markdown` directory is a separate publication. The index
 - [Finance and Supply Chain](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/index.md)
 - [Secure your instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/index.md)
 - [Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/retail-industry/index.md)
-- [Australia release notesPreliminary release notes for Australia Release Testing Preview (RTP)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/index.md)
+- [Australia release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/release-notes/index.md)
 - [Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/service-exchange/index.md)
 - [Security Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/index.md)
 - [Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/service-management-for-the-enterprise/index.md)

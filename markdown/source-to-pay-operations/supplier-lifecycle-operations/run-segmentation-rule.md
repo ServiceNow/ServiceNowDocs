@@ -19,13 +19,13 @@ Run a segmentation rule to create and activate KPIs corresponding to the KPI tem
 
 ## Before you begin
 
-Role required: sn\_kpi.admin or sn\_slm.manager or sn\_slm.admin
+Role required: sn\_slm.manager or sn\_slm.admin
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Source-to-Pay Workspace**.
 
-2.  Select the list icon \(\[Omitted image "cases-list-icon.png"\] Alt text: List icon.\) and navigate to **Lists** &gt; **Relationship management** &gt; **Segmentation rules**.
+2.  Select the list icon \[Omitted image "cases-list-icon.png"\] Alt text: and navigate to **Lists** &gt; **Relationship management** &gt; **Segmentation rules**.
 
 3.  In the Name column, select the segmentation rule.
 
@@ -37,7 +37,7 @@ Role required: sn\_kpi.admin or sn\_slm.manager or sn\_slm.admin
 Running the segmentation rule does the following:
 
 -   Generates KPIs and KPI collection tasks from the KPI templates in the segment if they were never generated before for the newly added suppliers.
--   Sets the KPIs linked to this segment's KPI templates to active and creates new collection tasks for these KPIs.
+-   Sets the KPIs linked to the KPI templates of this segment to active and creates new collection tasks for these KPIs.
 -   Assigns the new collection tasks to suppliers in this segment.
 -   KPI scores doesn't appear in the performance dashboard until those collection tasks are completed.
 

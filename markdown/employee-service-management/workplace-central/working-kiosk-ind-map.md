@@ -32,6 +32,8 @@ Create a module for the kiosk to decide the flow for the kiosk.
 
 [Working with Space Planning]()
 
+[Working with Workplace Entity]()
+
 [Working with Space Optimization]()
 
 [Working with Schedule Planning]()

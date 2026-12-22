@@ -1,6 +1,6 @@
 ---
 title: Insights view in CMDB Workspace
-description: Use the Insights view in CMDB Workspace to see and increase the level of adoption of key CMDB features and application services to improve the overall health of the CMDB. Explore how tools and features can maximize the health and efficiency of your CMDB and use direct links to install and start using features immediately.
+description: Use the Insights view in CMDB Workspace to increase adoption of key CMDB features and application services. Access direct links to install features and improve CMDB health and efficiency.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-insights-view.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Explore, CMDB Workspace, Configuration Management Database \(CMDB\)
 
 # Insights view in CMDB Workspace
 
-Use the Insights view in CMDB Workspace to see and increase the level of adoption of key CMDB features and application services to improve the overall health of the CMDB. Explore how tools and features can maximize the health and efficiency of your CMDB and use direct links to install and start using features immediately.
+Use the Insights view in CMDB Workspace to increase adoption of key CMDB features and application services. Access direct links to install features and improve CMDB health and efficiency.
 
 ## Access
 
@@ -28,6 +28,7 @@ The Insights view includes the following tiles:
 -   CMDB performance insights
 -   Application services
 -   Cloud vs Non-cloud resources
+-   Exposure Snapshot
 
 ## CMDB feature adoption
 
@@ -35,7 +36,7 @@ Shows dial charts for the overall adoption levels of all three categories of CMD
 
 -   **Data ingestion**
 
-    Tools and features that support and ensure ingestion of high-quality data into the CMDB.
+    Tools and features that support and verify ingestion of high-quality data into the CMDB.
 
 -   **Data governance**
 
@@ -63,9 +64,9 @@ Depending on adoption level, a card might contain any of the following resource 
 Cards use different methods to examine the instance and determine if the card's feature is installed, activated, and being used. For example, some cards check for the installation status of plugins and some cards rely on data in the specific feature tables. Many counts and aggregation data that appear on cards is based on [Performance Analytics indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-intelligence/c_Indicators.md) built on top of the Base Aggregate Data \[sn\_cmdb\_ws\_base\_aggregate\_data\] table.
 
 -   If the result is that the card's feature is installed or being used, then the card shows charts and counts about the level of usage. In which case, the card's label might slightly adjust.
--   If the result is that the card's feature isn't installed or isn't in use, then links are provided to resources where you can explore, install, and start using the feature.
+-   If the result is that the card's feature isn't installed or isn't in use, then links are provided to resources. Use these resources to explore, install, and start using the feature.
 
-Most of the cards scheduled jobs run every 24 hours, therefore, depending on the type of data, some card data is based on recent but not current data. The Last updated timestamp in the cards reflects the collection time for the data that was used for the card. Also, immediately after getting started with a feature, a card won't reflect on the latest status or usage of the feature, until up to 24 hours when the card's scheduled job runs \(for the CIs processed by IRE based on source card, the associated scheduled job, CMDB Workspace - Populate aggregates Monthly, runs monthly\).
+For most of the cards, scheduled jobs run every 24 hours. Depending on the type of data, some card data is based on recent but not current data. The Last updated timestamp in the cards reflects the collection time for the data that was used for the card. After getting started with a feature, a card may take up to 24 hours to reflect the latest status or usage, when the card's scheduled job runs. For CIs processed by IRE based on source card, the associated scheduled job, CMDB Workspace - Populate aggregates Monthly, runs monthly.
 
 The following sections provide details for each card, including the calculation script used for the card.
 
@@ -83,7 +84,7 @@ Data ingestion contains the following features and aggregations:
 
     Determines the percentage of CIs that are processed by [IRE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/c_CMDBIdentifyandReconcile.md), by checking the Source \[sys\_object\_source\] table. CIs that aren't processed by IRE introduce a data integrity risk.
 
-    The percentage of CIs that are being processed by IRE determines both, the level of adoption for this feature card and the overall adoption level for the entire data ingestion category.
+    Determines both the level of adoption for this feature card and the overall adoption level for the entire data ingestion category.
 
 -   **Service Graph Connectors**
 
@@ -224,7 +225,7 @@ Search &amp; analytics contains the following features and aggregations:
 
 ## CMDB performance insights
 
-CMDB performance insights is available starting with CMDB Workspace v3.6 and only appears for users with the sn\_cmdb\_admin \(CMDB Admin\) role.
+CMDB performance insights is available starting with CMDB Workspace v3.6 and only appears for users with the sn\_cmdb\_admin \(CMDB admin\) role.
 
 CMDB performance insights helps you understand the ways in which your configurations impact the performance of your CMDB. You can use the charts and tools within CMDB performance insights to troubleshoot, debug, or diagnose performance issues. CMDB performance insights also analyzes your CMDB and Service Graph Connectors on your instance to generate recommendations on how you can improve the performance of your CMDB. The CMDB performance insights tile itself can show up to two of those recommendations.
 
@@ -256,7 +257,7 @@ The Payloads &amp; CIs tab contains the following tiles:
 
     -   Related records missing reference:
 
-        Shows the total number of records that do not reference a CI in the **Referenced** field in the Related table. You can see a full list of the Related tables and the associated **Referenced** fields in the Related Entries \[cmdb\_related\_entry\] table.
+        Shows the total number of records that don't reference a CI in the **Referenced** field in the Related table. You can see a full list of the Related tables and the associated **Referenced** fields in the Related Entries \[cmdb\_related\_entry\] table.
 
         For more information about Related tables, see [Overview of CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cnfig-mgmt-and-cmdb.md).
 
@@ -266,7 +267,7 @@ The Payloads &amp; CIs tab contains the following tiles:
 
         Before you can drill down on a slice of this pie chart, you must have any user roles required to view the table.
 
-        You can also select **New** from the list view to create a new related entry table record. For more information about creating or editing a related entry table record, see [Edit a related table from CMDB performance insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/insights-update-record-rltd-table.md).
+        You can also select **New** from the list view to create related entry table record. For more information about creating or editing a related entry table record, see [Edit a related table from CMDB performance insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/insights-update-record-rltd-table.md).
 
 -   **Duplicate and stale CIs**
 
@@ -332,7 +333,7 @@ The Service Graph connectors tab contains the following tiles:
 
         Shows the percentage of scheduled data imports of Service Graph Connector data sources in the Scheduled Data Imports \[scheduled\_import\_set\] table that use a non-custom size partition method. It also lists the total number of scheduled data imports, and the number of scheduled data imports that use a non-custom size partition method.
 
-        To use a custom size partition method, access the record of a specific scheduled data import from the list view. Ensure that **Concurrent Import** is selected. From the **Partition Method** drop-down menu that appears, select **Custom size**. For more information about partition methods, see [Schedule a data import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/t_ScheduleADataImport.md).
+        To use a custom size partition method, access the record of a specific scheduled data import from the list view. Verify that **Concurrent Import** is selected. From the **Partition Method** drop-down menu that appears, select **Custom size**. For more information about partition methods, see [Schedule a data import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/t_ScheduleADataImport.md).
 
         You can also select **Edit** to update a new scheduled data import from the list view. For more information about editing a scheduled data import, see [Edit a scheduled data import from CMDB performance insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/insights-schedule-data-import.md).
 
@@ -350,7 +351,7 @@ The Service Graph connectors tab contains the following tiles:
 
     You can drill down the cards in the Connectors execution trends tile to access the Service Graph connector execution trends window. In that windows, a Service Graph Connector is available in the connectors drop-down menu only if it has an execution record.
 
-    Click the tabs on the Service Graph connector execution trends window to view the following charts and the Connector Execution list view of executed connector import sets:
+    Select the tabs on the Service Graph connector execution trends window to view the following charts and the Connector Execution list view of executed connector import sets:
 
     -   Processing rate:
 
@@ -380,6 +381,16 @@ For details about the charts, see 'Cloud vs Non-cloud resources' in the [Home vi
 Shows a count of [application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/application-services.md) in your organization, based on records in the Service Instance \[cmdb\_ci\_service\_auto\] table. The chart shows the trend of total number of application services per day, for the past seven days.
 
 Select the tile to access the Application Services dashboard where you can monitor the adoption level and health of application services. For details about the Application Services dashboard, see [Use Service instance \(Application Services\) dashboard to monitor health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/app-service-dashboard.md).
+
+## Exposure snapshot
+
+Exposure snapshot summarizes potential security exposure in your environment: gaps in endpoint agent coverage, how many versions of the same software are installed, and installed software and operating system versions that match known exploited vulnerabilities. Every figure comes from data already in your CMDB. Nothing is scanned, and nothing leaves your instance unless you choose to share it.
+
+Exposure snapshot is available starting with CMDB Workspace v 9.8. This tile appears for users with the sn\_cmdb\_admin \(CMDB admin\) role and only when your instance meets [Exposure Snapshot requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-prereqs-exp-snapshot.md).
+
+The Exposure Snapshot tile shows the time of the last complete snapshot and until you [complete a snapshot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-review-exposure-snapshot.md), it is partially locked.
+
+Select **View snapshot** on the tile to open the [Exposure Snapshot dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-workspace-prereqs-exp-snapshot.md).
 
 **Parent Topic:**[Exploring CMDB Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/exploring-cmdb-workspace.md)
 

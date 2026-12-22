@@ -1,6 +1,6 @@
 ---
-title: Add Interactive View Experience in the Core UI
-description: Add the Interactive View Experience component to a page variant to display agentic AI processes on a record.
+title: Add AI Activity Interactive View Experience in the Core UI
+description: Add the AI Activity Interactive View Experience component to a page variant to display agentic AI processes on a record in the Core UI.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/add-interactive-view-coreui.html
 release: australia
@@ -10,13 +10,13 @@ reading_time_minutes: 1
 breadcrumb: [In-product agentic AI, Agentic workflows, AI assets, Enable AI experiences]
 ---
 
-# Add Interactive View Experience in the Core UI
+# Add AI Activity Interactive View Experience in the Core UI
 
-Add the Interactive View Experience component to a page variant to display agentic AI processes on a record.
+Add the AI Activity Interactive View Experience component to a page variant to display agentic AI processes on a record in the Core UI.
 
 ## Before you begin
 
-Ensure that the **com.glide.agentic\_processes\_view.enabled** property is enabled. See [Enable the in-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-inproduct-aia.md) for instructions.
+Ensure that the **com.glide.agentic\_processes\_view.enabled** property is enabled. See [Enable the in-product experience for agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-inproduct-aia.md) for instructions.
 
 Role required: personalize\_form
 

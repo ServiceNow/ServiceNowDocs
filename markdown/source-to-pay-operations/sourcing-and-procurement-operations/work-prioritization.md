@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-04-01"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [work prioritization, priority levels, decision table, procurement specialist, work queue, automatic priority assignment, priority scale, line item evaluation, Planning priority, purchase requisition, sourcing request, procurement case, sourcing and procurement operations, SPO]
 breadcrumb: [Procurement Case Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Work prioritization

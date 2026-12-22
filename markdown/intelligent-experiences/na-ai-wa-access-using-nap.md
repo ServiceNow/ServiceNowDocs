@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2025-09-06"
-reading_time_minutes: 7
+reading_time_minutes: 10
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Execute desktop actions, AI Desktop Actions, Enable AI experiences]
 ---
@@ -17,9 +17,21 @@ Trigger an AI agent that uses adaptive desktop actions from the ServiceNow Otto 
 
 ## Before you begin
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default. To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aias-landing.md).
+
 -   Confirm that the **ServiceNow Web Automation** Google Chrome extension is installed and connected to your ServiceNow® instance. For more information, see [Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-install-browser-extension.md).
 -   Confirm that you're logged in to your ServiceNow instance and it is in the active state in the browser window.
--   Verify that enhanced chat is available in ServiceNow Otto panel. The Web view pane is available only when enhanced chat is enabled. For more information see [Enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-panel-enhanced.md).
+-   At least one AI agent that uses one or more adaptive desktop actions must exist in the ServiceNow® instance you plan to connect to.
+
+    **Note:** Verify that you open only one tab with active ServiceNow® instance.
+
+-   Make sure the ServiceNow Otto experience is turned on in AI Admin Hub.
+
+    You can use standard chat or enhanced chat. The Web view pane is available only when enhanced chat is enabled.
+
+    For information on activating the standard chat, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/activate-now-assist-panel.md). For information on activating enhanced chat, see [Activate ServiceNow Otto panel enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-panel-enhanced-activate.md).
+
+-   Make sure the AI Search is activated and its status is ready. For more information, see [Enable and configure AI Search in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/enable-ais-sp.md).
 -   Adaptive desktop actions can handle a broader range of user interactions beyond custom UI, such as triple-click, double-click, right-click, native prompts, dialogues, and alerts.
 
 Role required: now\_assist\_panel\_user for the user and sn\_naa.web\_agent\_runtime for the service account the agent runs as
@@ -52,6 +64,8 @@ Here are tips for writing successful requests for the LLM:
 
     Use the same instance that the **ServiceNow Web Automation** extension is connected to and has at least one AI agent that uses adaptive desktop actions.
 
+    **Note:** If you want to create reusable skills from this task and reuse them for a new task, you must use the reusable skills feature. For more information, see [Reusable skills for adaptive desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/wa-reusable-skills.md).
+
 2.  Type your request.
 
     ServiceNow Otto panel asks for details about your request.
@@ -59,6 +73,12 @@ Here are tips for writing successful requests for the LLM:
     \[Omitted image "chat-panel.png"\] Alt text: ServiceNow Otto panel
 
 3.  Enter details about the task you want the AI agent to execute for you.
+
+    **Note:** When you log out of the instance, the message `Disconnected` appears in the browser extension. This message also appears when any browser window to your instance is inactive. The extension must be connected for AI agents to interact with the web applications.
+
+    Check the status before you run a goal after a long period of inactivity, such as several hours, or after you log out of your instance.
+
+    After you log out of the instance, the extension reconnects when you log in to the instance, refresh the browser window, and open the extension panel. You don't need to save the instance URL again.
 
     Examples of tasks you can request:
 
@@ -112,6 +132,10 @@ Here are tips for writing successful requests for the LLM:
 
     If the AI agent doesn't take the expected steps, you can take over and complete them manually.
 
+    **Troubleshooting**
+
+    -   If a task fails to continue, clear the **ServiceNow Web Automation** Google Chrome extension data, then connect the extension to the instance URL again, and then reload the instance. For information on clearing the extension data, see [Clear Chrome extension data for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-clear-browser-extension-data.md). For information on connecting the extension to the instance URL, see Step 9 of [Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/na-ai-wa-install-browser-extension.md).
+    -   If the extension loses its connection while a goal is running, then the goal doesn't complete. Log in to the instance again, and then start the goal again.
 
 ## Result
 

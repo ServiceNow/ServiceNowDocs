@@ -1,5 +1,5 @@
 ---
-title: Tagging in Knowledge Graph Designer
+title: Tags in Knowledge Graph Designer
 description: Use Knowledge graph tags to mark the key tables, that are important for answering natural language questions for specific use cases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/knowledge-graph/tagging-in-knowledge-graph.html
@@ -12,7 +12,7 @@ reading_time_minutes: 3
 breadcrumb: [Using Enterprise graph schema, Knowledge Graph, Enable AI experiences]
 ---
 
-# Tagging in Knowledge Graph Designer
+# Tags in Knowledge Graph Designer
 
 Use Knowledge graph tags to mark the key tables, that are important for answering natural language questions for specific use cases.
 
@@ -57,8 +57,8 @@ Link Knowledge Graph schema for your use case in Virtual Agent, ServiceNow Otto 
 
 Knowledge Graph ships the following prebuilt tags:
 
-1.  Virtual Agent DEFAULT TAG: A prebuilt tag listing common to core, ITSM, and HR tables for integrating Enterprise Graph with the Virtual Agent on the employee portal. Admins can edit this tag to include additional tables relevant for answering Virtual Agent queries.
-2.  ServiceNow OttoPANEL DEFAULT TAG: A prebuilt tag listing common to core, ITSM and HR tables which can be leveraged as general tag on ServiceNow Otto panel. Admins can edit this tag to add additional important table for answering questions on ServiceNow Otto panel.
+1.  Now Assist Virtual Agent DEFAULT TAG: A prebuilt tag listing common to core, ITSM, and HR tables for integrating Enterprise Graph with the Virtual Agent on the employee portal. Admins can edit this tag to include additional tables relevant for answering Virtual Agent queries.
+2.  Now Assist PANEL DEFAULT TAG: A prebuilt tag listing common to core, ITSM and HR tables which can be leveraged as general tag on ServiceNow Otto panel. Admins can edit this tag to add additional important table for answering questions on ServiceNow Otto panel.
 
 Follow these steps to create or edit tags:
 
@@ -76,7 +76,7 @@ Follow these steps to create or edit tags:
 -   ServiceNow Otto panel: ServiceNow Otto panel operates as a unified assistant across multiple workspaces, hence it is essential to tag tables as follows:
     -   An individual tag for each workspace that encompasses key tables relevant to that workspace. This ensures the ServiceNow Otto panel can deliver responses specific to queries related to the workspace tables when accessed within each workspace.
     -   Create a general tag that includes the most important tables required to answer users questions on ServiceNow Otto panel, allowing the panel to provide answers when used outside of any workspace.
-    -   For more information on adding workspace tags in ServiceNow Otto panel, see [Add a Knowledge Graph schema to a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/add-kg-schema-assistant.md).
+    -   For more information on adding workspace tags in ServiceNow Otto panel, see .
 -   AI agent: For an AI agent use case, include key tables relevant to the agent's purpose. For example, for asset manager agents User, Asset, and other crucial tables should be included in the tag. For more information, see [Add a Knowledge Graph to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/add-knowledge-graph.md).
 
 

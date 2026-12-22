@@ -1,25 +1,27 @@
 ---
-title: Advanced Approval Management AI
-description: The ServiceNow Advanced Approval Management AI application brings quote approval capabilities to Model Context Protocol \(MCP\)-compatible clients. Advanced approval users can manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
+title: ServiceNow Otto for Advanced Approval Management
+description: The ServiceNow ServiceNow Otto for Advanced Approval Management application brings quote approval capabilities to Model Context Protocol \(MCP\)-compatible clients. Advanced approval users can manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/explore-advanced-approval-mgmt-ai.html
 release: australia
 topic_type: concept
 last_updated: "2026-08-07"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Advanced Approval Management AI, MCP tools, Model Context Protocol, quote approvals, Sales CRM MCP server, explore]
 breadcrumb: [Configure, price, quote apps, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Advanced Approval Management AI
+# ServiceNow Otto for Advanced Approval Management
 
-The ServiceNow® Advanced Approval Management AI application brings quote approval capabilities to Model Context Protocol \(MCP\)-compatible clients. Advanced approval users can manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
+The ServiceNow® ServiceNow Otto for Advanced Approval Management application brings quote approval capabilities to Model Context Protocol \(MCP\)-compatible clients. Advanced approval users can manage quote approvals using natural language requests in an MCP client, without opening a ServiceNow instance.
 
-## Advanced Approval Management AI overview
+## ServiceNow Otto for Advanced Approval Management overview
 
-Advanced Approval Management AI provides MCP tools that enable approval users to engage in approval activities using the chat feature of an MCP client such as Claude. The MCP tools retrieve quote and approval information from the Sales CRM server, which connects the MCP client to a ServiceNow instance.
+ServiceNow Otto for Advanced Approval Management provides MCP tools that enable approval users to engage in approval activities using the chat feature of an MCP client such as Claude. The MCP tools retrieve quote and approval information from the Sales CRM server, which connects the MCP client to a ServiceNow instance.
 
-Approval requesters and approvers enter prompts and queries in the chat interface of the MCP client, without navigating through application menus and forms in the ServiceNow instance. For example requesters or approvers can ask for the approval history for a quote or get quote details. The MCP client runs the appropriate Advanced Approval Management AI MCP tool functionality, then returns the result.
+Approval requesters and approvers enter prompts and queries in the chat interface of the MCP client, without navigating through application menus and forms in the ServiceNow instance. For example requesters or approvers can ask for the approval history for a quote or get quote details. The MCP client runs the appropriate ServiceNow Otto for Advanced Approval Management MCP tool functionality, then returns the result.
 
 Your requesters \(sales reps\) and approvers can do the following advanced approval tasks by entering natural language prompts in the MCP client interface.
 
@@ -112,7 +114,7 @@ Approver
 `Approve this step`
 
 </td></tr></tbody>
-</table>## Advanced Approval Management AI users
+</table>## ServiceNow Otto for Advanced Approval Management users
 
 |User|Description|
 |----|-----------|
@@ -120,7 +122,7 @@ Approver
 |Approver|Reviews and approves or rejects requests for quote approval. Accesses quote details and approval history to track approval request status.|
 |Admin|Installs the required plugins and assigns the MCP server roles to requesters and approvers.|
 
-## Advanced Approval Management AI workflow
+## ServiceNow Otto for Advanced Approval Management workflow
 
 Requesters and approvers manage the quote approval process by entering a series of queries or prompts in the chat interface of an MCP client. For example, approval activities can include getting quote information or performing a task, such as submitting a quote for approval. The client returns requested information and performs requested actions, then provides a summary of information requested or confirmation that the task was completed.
 
@@ -135,15 +137,15 @@ The following describes a typical end-to-end workflow.
 7.  The approver retrieves the quote header and line details and optionally reviews the approval history for the quote.
 8.  The approver approves or rejects the request. If the quote is rejected, the approver must supply a comment that explains the reason for rejection.
 
-## Advanced Approval Management AI benefits
+## ServiceNow Otto for Advanced Approval Management benefits
 
-With Advanced Approval Management AI, your approval users can perform approval tasks with improved efficiency by using the conversational interface of an MCP client, instead of navigating between multiple options and forms to complete tasks or switch between tools during the sales cycle.
+With ServiceNow Otto for Advanced Approval Management, your approval users can perform approval tasks with improved efficiency by using the conversational interface of an MCP client, instead of navigating between multiple options and forms to complete tasks or switch between tools during the sales cycle.
 
 ## What to explore next
 
-To learn more about configuring and using Advanced Approval Management AI, see:
+To learn more about configuring and using ServiceNow Otto for Advanced Approval Management, see:
 
--   [Configuring Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)
--   [Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
--   [Components installed with Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/components-installed-with-advanced-approval-mgmt-AI.md)
+-   [Configuring ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/configuring-advanced-approval-mgmt-ai.md)
+-   [Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
+-   [Components installed with ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/components-installed-with-advanced-approval-mgmt-AI.md)
 

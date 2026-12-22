@@ -9,6 +9,7 @@ last_updated: "2026-10-23"
 reading_time_minutes: 7
 keywords: [action approval, tool gates, approval patterns, auto approval, hard gate, soft gate, arc policies]
 breadcrumb: [Working with Arc policy rules, Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Action approval flow in ServiceNow Arc

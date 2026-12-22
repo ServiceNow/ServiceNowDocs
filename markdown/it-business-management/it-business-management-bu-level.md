@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/it-business-managemen
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Strategic Portfolio Management]
 ---
 
@@ -37,3 +37,120 @@ Strategic Portfolio Management offerings help you better manage demand, balance 
 |Read only roles for Test Management 1.0 \(com.snc.tm1\_read\_roles\) plugin|The plugin provides a Read only role for Test Management 1.0. A user with this role can read and retrieve data from these applications and generate reports and dashboards. For information on plugin availability and data access, see [Business stakeholder role for Test Management 1.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/test-management/business-stakeholder-role-tm-1.md).|
 |Read only roles for Test Management 2.0 \(com.snc.tm2\_read\_roles\) plugin|The plugin provides a Read only role for Test Management 2.0. A user with this role can read and retrieve data from these applications and generate reports and dashboards. For information on plugin availability and data access, see [Business stakeholder role for Test Management 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/test-management/business-stakeholder-role-test-mgmt2.md).|
 
+<table id="table_jrk_krf_njc"><thead><tr><th>
+
+Application name
+
+</th><th>
+
+Business stakeholder role
+
+</th><th>
+
+Contains roles
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+Strategic Planning Workspace-   Product Feedback
+-   Next Experience for Demand Management
+-   Portfolio Planning
+-   Enterprise Agile Planning
+
+</td><td>
+
+Business stakeholder\[business\_stakeholder\]
+
+</td><td>
+
+-   sn\_align\_core.ap\_read\_only
+-   sn\_align\_core.eap\_read\_only
+-   sn\_align\_ws.spw\_capacity\_read
+-   sn\_apw\_advanced.spw\_goal\_user\_read
+
+</td><td>
+
+-   Can create and update portfolio plans and free-form roadmaps.
+-   Can add notes, comments, or attachments to portfolio plans and roadmaps that are shared with them.
+-   Can personalize the roadmaps.
+-   Can view generated resource capacity for planning items in the Capacity Planning screen.
+-   Can fill out the assessments for scoring and reviews demands before they are approved.
+-   Can view goals defined for the portfolio plan.
+-   In Enterprise Agile Planning, view EAP planning items and stories across teams and iterations in the Backlog, planning board, hierarchy tabs, dashboard widgets on the Home tab, and team-level Docs.
+
+ **Note:** Users with this role do not have access to create or edit any roadmap items.
+
+</td></tr><tr><td>
+
+Portfolio Planning Workspace-   Next Experience for Demand Management
+-   Portfolio Planning
+
+</td><td>
+
+Business stakeholder\[business\_stakeholder\]
+
+</td><td>
+
+-   sn\_align\_core.ap\_read\_only
+-   sn\_align\_ws.spw\_capacity\_read
+-   sn\_gf.goal\_user\_read
+
+</td><td>
+
+-   Can create and update portfolio plans and free-form roadmaps.
+-   Can add notes, comments, or attachments to portfolio plans and roadmaps that are shared with them.
+-   Can fill out the assessments for scoring and reviews demands before they are approved.
+-   Can personalize the roadmaps.
+-   Can view generated resource capacity for planning items in the Capacity Planning screen.
+-   Can view goals and related records using the platform view.
+
+ **Note:** Users with this role do not have access to create or edit any roadmap items.
+
+</td></tr><tr><td>
+
+Project Workspace
+
+</td><td>
+
+sn\_ppm\_read
+
+</td><td>
+
+-   demand\_approver
+-   timecard\_approver
+
+</td><td>
+
+-   Can view projects, project tasks, risks, issues, actions, decisions, and status reports.
+-   Can approve demands and timecards.
+-   Can comment on demands when added as a collaborator.
+
+ **Note:** Users with this role have read-only access and can't create or edit project records.
+
+</td></tr><tr><td>
+
+Resource Management Workspace
+
+</td><td>
+
+sn\_ppm\_read
+
+</td><td>
+
+-   sn\_spm\_ewd.ewd\_read
+-   timecard\_approver
+-   pa\_viewer
+-   sn\_gf.goal\_user\_read
+-   planning\_console\_user
+-   demand\_approver
+-   canvas\_user
+
+</td><td>
+
+Only users with the PPS Resource role are considered for resource planning, and only users or groups with the PPS resource role appear in resource plans.
+
+</td></tr></tbody>
+</table>

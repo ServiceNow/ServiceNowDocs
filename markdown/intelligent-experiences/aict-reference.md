@@ -9,6 +9,7 @@ last_updated: "2026-08-14"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, reference]
 breadcrumb: [Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Super Intelligence Control Tower reference

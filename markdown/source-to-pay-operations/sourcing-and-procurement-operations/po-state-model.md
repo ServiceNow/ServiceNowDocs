@@ -11,6 +11,7 @@ last_updated: "2026-10-15"
 reading_time_minutes: 5
 keywords: [purchase order, state model, progress tracker, PO states]
 breadcrumb: [Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase order state model

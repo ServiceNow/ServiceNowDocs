@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [Query Generation, semantic layer, configuration, tables]
 breadcrumb: [Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 
@@ -18,8 +19,8 @@ Select the tables that are subject to Query Generation.
 
 You must activate the Query Generation skills for it to be used. You may also change which tables are included and have semantic generation enabled.
 
--   **[Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-query-generation.md)**  
- Query Generation skills enable users to ask questions in ServiceNow Otto for Platform Analytics applications and receive answers.
+**Note:** Query Generation skills are activated by default. The skills are not available in the AI Admin Hub. As a consequence, Query Generation uses the model provider that is set for the instance. You cannot set a provider for the skill group or for individual Query Generation skills.
+
 -   **[Add a table to the semantic data layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/add-table-semantic-layer.md)**  
 Add more tables to the Query Generation semantic layer so that users can use ServiceNow Otto for Platform Analytics applications to ask questions about the data in those tables.
 -   **[Enable semantic generation for tables in the semantic layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-semantics-generation.md)**  

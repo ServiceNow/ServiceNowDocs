@@ -36,7 +36,7 @@ Role required: notify\_admin
 
 3.  Enter your **Auth Token**.
 
-4.  Click **Connect**.
+4.  Select **Connect**.
 
     If the account is not associated with an instance and the connection is successful, a read-only list of E.164 and short code phone numbers associated with this Twilio account appears. This list displays the phone number, supported capabilities such as voice or SMS, the country for each Twilio number, and the Notify number group to which the number belongs.
 
@@ -49,13 +49,13 @@ Role required: notify\_admin
 
 ## What to do next
 
-Phone numbers and short codes are provided by Twilio once the account is successfully connected and are stored on the Notify Phone Numbers \[notify\_number\] table. Assign each number to a number group. Number groups allow you to control which workflows run when using the phone numbers in each number group.
+Phone numbers and short codes are provided by Twilio after the account is successfully connected and are stored on the Notify Phone Numbers \[notify\_number\] table. Assign each number to a number group. Number groups enable you to control which workflows run when using the phone numbers in each number group.
 
--   **[Twilio-Direct callback testing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/callback-testing.md)**  
+-   **[Test Twilio Direct callbacks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/callback-testing.md)**  
 Make an outgoing call or send an SMS using Twilio to test whether Twilio can reach your instance. View the status and logs of the last callback test.
--   **[Advanced configuration for SMS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_ConfigureNotifyforVoiceandSMS.md)**  
+-   **[Configure advanced SMS settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_ConfigureNotifyforVoiceandSMS.md)**  
 Use Twilio co-pilot features to improve SMS delivery, such as sending high volumes from multiple numbers or reaching large user lists in one API request.
--   **[Advanced configuration for voice](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/advanced-configure-voice.md)**  
+-   **[Configure advanced voice features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/advanced-configure-voice.md)**  
 Configure Answering Machine Detection \(AMD\) to determine if a human has picked up the call or not.
 -   **[Disconnect from a Twilio account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_disconnect-from-Twilio-account.md)**  
 If a Twilio account is already associated with a different system, disconnect the account from the other system before connecting to the current instance.

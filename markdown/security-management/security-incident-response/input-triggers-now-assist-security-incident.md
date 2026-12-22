@@ -10,7 +10,7 @@ topic_type: reference
 last_updated: "2026-07-30"
 reading_time_minutes: 2
 keywords: [Now Assist Security Operations]
-breadcrumb: [Configure ServiceNow Otto for Security Incident Response \(SIR\), Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+breadcrumb: [ServiceNow Otto for Security Incident Response \(SIR\) configuration, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Inputs and triggers
@@ -183,5 +183,5 @@ Security Incident \[sn\_si\_incident\] table.
  Playbook Activities: sys\_pd\_activity\_context
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Configuring ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-now-assist-for-security-operations.md)
+</table>**Parent Topic:**[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-now-assist-for-security-operations.md)
 

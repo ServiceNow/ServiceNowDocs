@@ -1,6 +1,6 @@
 ---
-title: Add or delete edges to a Knowledge Graph schema
-description: Add, edit, or delete edges that connect the nodes to customize a Knowledge Graph schema.
+title: Add or delete edges from a Knowledge Graph schema
+description: Add, edit, or delete edges that connect the nodes to manage a Knowledge Graph schema.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/knowledge-graph/add-or-delete-edges.html
 release: australia
@@ -12,9 +12,9 @@ reading_time_minutes: 1
 breadcrumb: [Using Knowledge Graph Designer, Knowledge Graph, Enable AI experiences]
 ---
 
-# Add or delete edges to a Knowledge Graph schema
+# Add or delete edges from a Knowledge Graph schema
 
-Add, edit, or delete edges that connect the nodes to customize a Knowledge Graph schema.
+Add, edit, or delete edges that connect the nodes to manage a Knowledge Graph schema.
 
 ## Before you begin
 

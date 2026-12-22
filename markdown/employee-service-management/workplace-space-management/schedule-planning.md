@@ -71,11 +71,11 @@ A schedule plan can be in one of the following states:
 **Related topics**  
 
 
+[Workplace Space Management]()
+
 [Space Optimization]()
 
 [Scenario Planning]()
-
-[Allocation - types, setting, and impact]()
 
 [Lists module]()
 
@@ -92,4 +92,6 @@ A schedule plan can be in one of the following states:
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

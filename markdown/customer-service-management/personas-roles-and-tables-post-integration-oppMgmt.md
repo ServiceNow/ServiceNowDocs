@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Opportunity Management for business location, Integration with Sales Customer Relationship Management, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Opportunity Management for business location, Integration with Sales Customer Relationship Management, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Roles

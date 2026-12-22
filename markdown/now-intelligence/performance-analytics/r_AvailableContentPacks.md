@@ -67,7 +67,7 @@ Activate the following Solutions when you have the Performance Analytics for Cus
 
     **Note:** To use Performance Analytics with Self-Service Analytics for applications other than Customer Service Management, see [Self-Service Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/self-service-analytics.md).
 
--   Virtual Agent content pack: This Platform Analytics Solution has been deprecated starting in the Quebec release. Use the [Conversational Analytics Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/VA-dashboard-landing-page-pae.md) instead.
+-   Virtual Agent content pack: This Platform Analytics Solution has been deprecated starting in the Quebec release. Use the Conversational Analytics Dashboard instead.
 
 ## Performance Analytics for Governance, Risk, and Compliance Solutions
 
@@ -81,13 +81,13 @@ When you have the Performance Analytics for GRC entitlement, first activate the 
 
 Activate the following Solutions when you have the Performance Analytics for Human Resource Management entitlement:
 
--   [Content Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/ecpro-content-automation-analytics.md)
--   [Human Resources Employee Document Management Scoped App \(com.sn\_hr\_employee\_files\_pa\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/edm-dashboard.md)
--   [Human Resources Scoped App \(com.sn\_hr\_pa\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/human-resources-content-pack.md)
+-   
+-   Human Resources Employee Document Management Scoped App \(com.sn\_hr\_employee\_files\_pa\)
+-   Human Resources Scoped App \(com.sn\_hr\_pa\)
 
     **Note:** The solution for the unscoped version of Human Resources, com.snc.pa.hr\_core, is deprecated. If you are using the unscoped version of Human Resources and want to activate its solution plugin, contact Customer Service and Support.
 
--   [Human Resources Lifecycles Events Scoped App \(com.sn\_hr\_lifecycle\_pa\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/human-resources-content-pack.md)
+-   Human Resources Lifecycles Events Scoped App \(com.sn\_hr\_lifecycle\_pa\)
 
 ## Performance Analytics for Business Management, Financial Management, and Service Strategy Solutions
 
@@ -134,10 +134,6 @@ Activate the following Solutions when you have the Performance Analytics for Ser
 -   [ITSM Dashboards \(com.snc.pa.itsm\_dashboards\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/itsm-dashboards-content-pack.md)
 -   [Major Incident Management \(com.snc.pa.incident.mim\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/major-incident-overview.md)
 -   [Problem Management \(com.snc.pa.problem\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/problem-content-pack.md)
-
-## Performance Analytics for Software Asset Management Solutions
-
-Activate the following Solutions when you have the Performance Analytics for Service Management entitlement, [Software Asset Management Professional \(com.snc.pa.samp\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-asset-management/software-asset-mgmt-content-pack.md).
 
 ## Adding Self-Service Analytics widgets to a dashboard or Service Portal
 

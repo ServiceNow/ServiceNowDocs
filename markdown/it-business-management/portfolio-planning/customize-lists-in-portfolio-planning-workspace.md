@@ -7,7 +7,7 @@ release: australia
 product: Portfolio Planning
 classification: portfolio-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-24"
 reading_time_minutes: 1
 breadcrumb: [Customizing Lists in Portfolio Planning Workspace, Configure, Portfolio Planning, Strategic Portfolio Management]
 ---
@@ -20,14 +20,16 @@ Add custom tables to the Lists menu in Portfolio Planning Workspace.
 
 Role required: admin
 
--   Ensure that your application scope is set to **Portfolio Planning**.
+-   Ensure that your application scope is set to **Portfolio Planning**. Each list category and list must use this scope, or it doesn't appear in the workspace.
 -   [Enable adding custom tables to the Lists menu](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/portfolio-planning/enable-adding-custom-tables-to-the-lists-menu.md).
 
 ## About this task
 
 Lists menu in the Workspace homepage helps planning managers quickly find a record that they need. By default, this view shows the list of entities of all the planning items and lens available for this ServiceNow instance. If your planning managers need more categories or lists, you can add them.
 
-For more information of configuring lists in a workspace, see [Lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/migration-lists.md).
+For more information of configuring lists in a workspace, see Lists.
+
+**Important:** Set the audience for each new category and list so the users who need it can see it.
 
 ## Procedure
 
@@ -51,5 +53,9 @@ For more information of configuring lists in a workspace, see [Lists](https://ra
 5.  Select **Submit**.
 
     Repeat this procedure until you've created all the custom categories and lists.
+
+6.  Set the audience for each new category and list.
+
+    See [Define audience for lists in Portfolio Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/portfolio-planning/define-audience-for-new-lists-portfolio-planning.md). \[SME: confirm keyref name.\]
 
 

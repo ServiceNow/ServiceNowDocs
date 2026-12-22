@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 2
 breadcrumb: [Create SR or PR from Asset Management Workspace, Sourcing and Procurement Operations and Asset Management integration, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Create purchase requisition from the Asset Management Workspace

@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration settings on Source-to-Pay side, Source-to-Pay integration framework, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -38,7 +38,7 @@ If the application needs to support multiple ERP instances, create separate web 
 
 2.  Open the ERP source for which you need to configure service maps.
 
-3.  In the Service Mappings related list, click **New**.
+3.  In the Service Mappings related list, select **New**.
 
 4.  On the form, fill in the fields.
 
@@ -149,6 +149,6 @@ Resource Path
 Path of the resource provided by ERP.This field appears when REST is selected in the **Type** field.
 
 </td></tr></tbody>
-</table>5.  Click **Submit**.
+</table>5.  Select **Submit**.
 
 

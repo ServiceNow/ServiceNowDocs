@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/setup-bus-loc-serviced-by-bus-loc.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-29"
 reading_time_minutes: 2
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Setting up inter-organization support

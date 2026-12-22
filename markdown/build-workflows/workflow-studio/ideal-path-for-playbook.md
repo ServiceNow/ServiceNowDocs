@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-08-21"
 reading_time_minutes: 3
 keywords: [ideal path, golden path]
-breadcrumb: [Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Ideal path for a playbook
@@ -69,5 +69,5 @@ Mark one or more decision branches as the ideal path in Workflow Studio for a pl
 -   **[Configure Playbook Experience to display ideal path](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/configure-playbook-experience-ideal-path.md)**  
 Configure Playbook Experience to show the stages and activities in an ideal path before they are executed during a playbook run.
 
-**Parent Topic:**[Creating and managing Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/creating-managing-playbooks.md)
+**Parent Topic:**[Designing playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/building-a-process.md)
 

@@ -1,6 +1,6 @@
 ---
 title: Manage Post Incident Review Report
-description: Manage post incident review report includes the information that was configured and applied by the Security Admin, and the security analysts can modify the timeline filters at run-time and download it.
+description: Manage post incident review report includes the information are configured and applied by the Security admin. The security analysts can modify the timeline filters at run-time and download it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/new-manage-post-incident-review-report.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Post incident review report, Manage post incident activities, Manag
 
 # Manage Post Incident Review Report
 
-Manage post incident review report includes the information that was configured and applied by the Security Admin, and the security analysts can modify the timeline filters at run-time and download it.
+Manage post incident review report includes the information are configured and applied by the Security admin. The security analysts can modify the timeline filters at run-time and download it.
 
 ## Before you begin
 
@@ -30,7 +30,7 @@ The Security Analyst can access the reports using the Post Incident Review tab.
 
 1.  Navigate to the security incident in the Review State.
 
-2.  Click **Post Incident Review** tab.
+2.  Select **Post Incident Review** tab.
 
 3.  If the security incident is in the **Review** state:
 
@@ -44,17 +44,17 @@ The Security Analyst can access the reports using the Post Incident Review tab.
 
     A security analyst can preview and modify the report template configuration. In the current configuration, the security analyst can only modify the timeline filters.
 
-    In case the configuration is modified for the primary report before the security incident is closed, the post incident review report which is attached to the security incident will be updated as per the modifications done by the security analyst. After closure, the analyst will be able to modify the configuration and download the report on the go. However, the attached report would follow the last configuration before closure.
+    In case the configuration is modified for the primary report before the security incident is closed, the post incident review report which is attached to the security incident. This report is updated according to the modifications done by the security analyst. After closure, the analyst will be able to modify the configuration and download the report on the go. However, the attached report would follow the last configuration before closure.
 
     To Configure/Preview the report, perform the following steps:
 
     1.  Select the desired report template from the **Report Template** drop down list on the **Post Incident Review** tab.
-    2.  Click **Configure/Preview** tab.
+    2.  Select **Configure/Preview** tab.
     3.  **Update** or configure the timeline filters as required.
-    4.  Use the **Show Images** checkbox to either include or exclude the images from the timeline. If unchecked, then only the names of the images are included in the timeline section.
+    4.  Use the **Show Images** check box to either include or exclude the images from the timeline. If unchecked, then only the names of the images are included in the timeline section.
     5.  Use the **Show Child Tasks** check box to list all the child tasks associated with the security incident.
-5.  **Save** the configuration and click **Preview** tab to preview and download the report.
+5.  **Save** the configuration and select **Preview** tab to preview and download the report.
 
-6.  Click **Download** to directly download the report.
+6.  Select **Download** to directly download the report.
 
 

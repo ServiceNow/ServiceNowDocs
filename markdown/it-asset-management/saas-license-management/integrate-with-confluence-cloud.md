@@ -187,15 +187,15 @@ If you’re using Software Asset Workspace, the option to create the Confluence 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d114795e703">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d116996e703">
 
 Interface
 
-</th><th align="left" id="d114795e706">
+</th><th align="left" id="d116996e706">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d114795e712">
+</th></tr></thead><tbody><tr><td id="d116996e712">
 
 **Core UI**
 
@@ -206,7 +206,7 @@ Action
 3.  Select **Confluence Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d114795e754">
+</td></tr><tr><td id="d116996e754">
 
 **Software Asset Workspace**
 

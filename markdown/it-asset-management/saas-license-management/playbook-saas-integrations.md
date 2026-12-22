@@ -37,8 +37,6 @@ Integrate your ServiceNow instance with the Salesforce customer relationship man
 
 [SaaS License Management setup for large companies]()
 
-[]()
-
 [Integrate with SaaS applications]()
 
 [Integrate with SSO providers]()

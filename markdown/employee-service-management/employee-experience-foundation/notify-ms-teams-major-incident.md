@@ -36,13 +36,13 @@ Role required: notify\_admin, major\_incident\_manager, or communication\_manage
 
 2.  Open the relevant major incident.
 
-3.  Click **View Workbench**.
+3.  Select **View Workbench**.
 
-4.  Click the **Collaborate** tab.
+4.  Select the **Collaborate** tab.
 
 5.  Select the participants for the conference.
 
-6.  After you finalize the participant list, click **Start Call**.
+6.  After you finalize the participant list, select **Start Call**.
 
 
 ### Result
@@ -65,12 +65,12 @@ Role required: notify\_admin, major\_incident\_manager, or communication\_manage
 
 2.  Open the relevant major incident.
 
-3.  Click the **Collaborate** tab.
+3.  Select the **Collaborate** tab.
 
 4.  Do one of the following.
 
-    -   Join via phone number: Dial in the conference bridge number along with the access code shown in the workbench from your mobile.
-    -   Join Call: Click the **Join Call** to join the ongoing conference call.
+    -   Join by phone number: Dial in the conference bridge number along with the access code shown in the workbench from your mobile.
+    -   Join Call: Select the **Join Call** to join the ongoing conference call.
     \[Omitted image "join-conf-call-2.png"\] Alt text: Join the conference call
 
 
@@ -88,15 +88,15 @@ Role required: notify\_admin, major\_incident\_manager, or communication\_manage
 
 2.  Open the relevant major incident.
 
-3.  Click the **Collaborate** tab.
+3.  Select the **Collaborate** tab.
 
-4.  Click \(+\) Participants under **Active Participants**.
+4.  Select \(+\) Participants under **Active Participants**.
 
     \[Omitted image "add-participant.png"\] Alt text: Add a participant to a conference call.
 
 5.  In the dialog box that appears, select the participants for the conference.
 
-6.  Click **Add Participants**.
+6.  Select **Add Participants**.
 
 
 ### Result
@@ -111,7 +111,7 @@ Mute a participant from the conference call to avoid unnecessary background disr
 
 ### Before you begin
 
-Before starting this procedure, ensure that there is an active conference call with one or more participants.
+There must be an active conference call with one or more participants.
 
 Role required: notify\_admin, major\_incident\_manager, or communications\_manager
 
@@ -121,9 +121,9 @@ Role required: notify\_admin, major\_incident\_manager, or communications\_manag
 
 2.  Open the relevant major incident.
 
-3.  Click the **Collaborate** tab.
+3.  Select the **Collaborate** tab.
 
-4.  Click **Mute** next to the participant name you want to mute.
+4.  Select **Mute** next to the participant to mute.
 
 
 ## End a conference call from a major incident
@@ -140,12 +140,12 @@ Role required: notify\_admin, major\_incident\_manager
 
 2.  Open the relevant major incident.
 
-3.  Click the **Collaborate** tab.
+3.  Select the **Collaborate** tab.
 
-4.  Click **End Call**.
+4.  Select **End Call**.
 
 
 ### Result
 
-When you end a call from ServiceNow, only the host \(bot\) exits the call. The other participants still stay in the call until they manually disconnect. The call details are no longer logged after the host \(bot\) exits the call.
+When you end a call from ServiceNow, only the host \(bot\) exits the call. The other participants stay in the call until they manually disconnect. The call details are no longer logged after the host \(bot\) exits the call.
 

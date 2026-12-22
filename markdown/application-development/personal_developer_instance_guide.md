@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/personal\_developer\_instance\_guide.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-30"
 reading_time_minutes: 2
 breadcrumb: [Learning about developing on the ServiceNow AI Platform, Building applications]
 ---
@@ -17,6 +17,8 @@ ServiceNow® offers free personal developer instances \(PDIs\) to Developer Prog
 ServiceNow® offers free personal developer instances \(PDIs\) to Developer Program members who want to develop applications or improve their skills on the ServiceNow AI Platform®. PDIs provide members with a sandbox environment to experiment with the ServiceNow AI Platform and build greater value for their businesses. The ServiceNow® Developer Program allows each member to have only one instance to maximize this valuable resource for all Developer Program members.
 
 Personal Developer Instances \(PDIs\) can be used to test application ideas without impacting a customer or partner instance. PDIs are intended for you to use to learn, explore, and experiment with the ServiceNow AI Platform®. PDIs are not intended to be used for business or production purposes. Using a PDI for business or production is a violation of the ServiceNow® Developer Program Agreement. With a PDI, you receive admin-level access to all of the features the ServiceNow AI Platform® has to offer. Use your PDI on a continuous basis and it is yours forever.
+
+**Note:** If you're experiencing issues or your PDI is unexpectedly not available, check the [Developer section of the ServiceNow Community](https://www.servicenow.com/community/developer/ct-p/Developer) for current information.
 
 Learn more on the [ServiceNow Developer Site](https://developer.servicenow.com).
 

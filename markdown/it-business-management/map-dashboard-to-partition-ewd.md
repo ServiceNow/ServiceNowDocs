@@ -47,7 +47,7 @@ In Strategic Planning Workspace, users select a partition from the **Current vie
     |Field|Description|
     |-----|-----------|
     |Experience|Experience that the dashboard applies to, such as **Demand Management**.|
-    |Dashboard|Dashboard to map to the partition for the selected experience.|
+    |Dashboard|Dashboard to map to the partition for the selected experience. Only active dashboards that are visible in **Strategic Planning Workspace** for the selected experience are listed.|
 
 6.  Select **Submit**.
 

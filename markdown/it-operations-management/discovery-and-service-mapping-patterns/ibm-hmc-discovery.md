@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -312,9 +312,9 @@ Name of the instance, along with the field that refers to the LPAR instance CI.
 |-----|-----------|
 |Serial number \[serial\_number\]|Serial number of the CI.|
 
-## CI Relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the IBM Virtualization and HMC discovery.
+Discovery creates these relationships and references to support the IBM Virtualization and HMC discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -322,7 +322,10 @@ Discovery creates these relationships to support the IBM Virtualization and HMC 
 |IBM LPAR Instance \[cmdb\_ci\_lpar\_instance\]|Virtualized by::Virtualizes|IBM Frame \[cmdb\_ci\_ibm\_frame\]|
 |IBM Frame \[cmdb\_ci\_ibm\_frame\]|Managed by::Manages|IBM HMC Server \[cmdb\_ci\_hmc\_server\]|
 |IBM HMC Processor Pool \[cmdb\_ci\_processor\_pool\]|Members::Member of|IBM LPAR Instance \[cmdb\_ci\_lpar\_instance\]|
-|IBM LPAR Instance \[cmdb\_ci\_lpar\_instance\]|References|IBM Frame \[cmdb\_ci\_ibm\_frame\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|IBM LPAR Instance \[cmdb\_ci\_lpar\_instance\]|Frame Name \[frame\_parent\]|IBM Frame \[cmdb\_ci\_ibm\_frame\]|
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

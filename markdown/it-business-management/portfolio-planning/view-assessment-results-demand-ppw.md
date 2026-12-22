@@ -28,16 +28,18 @@ Once every assessment instance for the demand is complete, the demand moves auto
 
 ## Procedure
 
-1.  Open a demand from the home page of Next Experience for Demand Management.
+1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace**.
 
-    For more information, see .
+2.  Select the Demands icon \[Omitted image "demands-icon.png"\].
 
-2.  Select **Details** from the L-2 \(level 2\) navigation menu.
+3.  Open a demand from the **List** page.
 
-3.  Select the **Assessment Results** tab.
+4.  Select **Details** from the navigation menu.
+
+5.  Select the **Assessment Results** tab.
 
     **Note:** If the **Assessment Results** tab isn't visible, select **More** &gt; **Assessment Results**.
 
-4.  Open an assessment result record to view the details.
+6.  Open an assessment result record to view the details.
 
 

@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-06-25"
 reading_time_minutes: 2
 keywords: [MCP tools, approval preview, Get Approval Preview, approval routing, quote approval, Advanced Approval Management AI]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Preview approval routing in an MCP client
@@ -19,7 +21,7 @@ View the approval routing to be triggered for a quote that has not been submitte
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input: Quote number of the quote you want to preview.
@@ -28,7 +30,7 @@ Role required:sn\_adv\_appr\_mgmt.approval\_request\_writer
 
 ## About this task
 
-Use the Approval History tool in Advanced Approval Management AI to see the approval routing that will be triggered for a quote approval. You can then determine whether to adjust your quote before submitting it for approval.
+Use the Approval History tool in ServiceNow Otto for Advanced Approval Management to see the approval routing that will be triggered for a quote approval. You can then determine whether to adjust your quote before submitting it for approval.
 
 You don't invoke the tool directly. Instead, enter a conversational request in your MCP client, which calls the tool for you.
 
@@ -60,5 +62,5 @@ You don't invoke the tool directly. Instead, enter a conversational request in y
     -   If you want to make further changes to your quote, enter `Update quote`. The client asks if you like to review quote details. You can review the details. Next, if needed, update the quote, perhaps to make pricing adjustments to the quote in your ServiceNow instance.
 
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
 

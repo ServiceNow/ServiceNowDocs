@@ -121,7 +121,7 @@ Approve restricted caller access \(RCA\) privileges after you create a supplier 
 
 [Enable M2M mapping between supplier contact and suppliers]()
 
-[Configure Supplier Relationship and Performance Management]()
+[Supplier Relationship and Performance Management configuration]()
 
 [Install Universal Request for SLO]()
 

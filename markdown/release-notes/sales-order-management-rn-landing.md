@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/sales-order-management-rn-landing.html
 release: australia
 topic_type: concept
-last_updated: "2026-10-08"
-reading_time_minutes: 5
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+last_updated: "2026-11-25"
+reading_time_minutes: 6
+breadcrumb: [Product release notes]
 ---
 
 # Sales Customer Relationship Management release notes
@@ -48,12 +48,18 @@ Also, agents can use the Case Management for Order Operations and Case Managemen
 
 **Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-llm-model-updates.md).
 
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md). This applies to AI assets and skills, agents, agentic workflows packaged with the following AI plugins in Sales CRM:
+
+-   ServiceNow Otto for Sales Automation
+-   ServiceNow Otto for Configure, Price, Quote \(CPQ\)
+-   ServiceNow Otto for Order Management
+
 -   **[Activity Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/activity-management-rn.md)**  
 ServiceNow® Activity Management helps customer-focused teams to plan, execute, capture, and track customer interactions across multiple channels throughout the customer's association with your business. Activity Management is a new capability in the Australia release.
 -   **[Advanced Approval Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/advanced-approval-management-for-sales-rn.md)**  
 The ServiceNow® Advanced Approval Management application enables you to define workflows for approving Sales Customer Relationship Management entities, such as customer quotes. Advanced Approval Management is a new application in the Australia release.
--   **[Advanced Approval Management AI release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/advanced-approval-management-ai-rn.md)**  
-The ServiceNow® Advanced Approval Management AI application enables advanced approval users to manage quote approvals using natural language requests in Model Context Protocol \(MCP\)-compatible clients, without opening a ServiceNow instance. Advanced Approval Management AI is a new application in the Australia release.
+-   **[ServiceNow Otto for Advanced Approval Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/advanced-approval-management-ai-rn.md)**  
+The ServiceNow® ServiceNow Otto for Advanced Approval Management application enables advanced approval users to manage quote approvals using natural language requests in Model Context Protocol \(MCP\)-compatible clients, without opening a ServiceNow instance. ServiceNow Otto for Advanced Approval Management is a new application in the Australia release.
 -   **[Buying Group release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/buying-group-rn.md)**  
 The ServiceNow® Buying Group application provides information on the key  decision-making stakeholders of a company to whom you are trying to sell a particular product. Buying Group is a new application in the Australia release.
 -   **[ServiceNow CPQ release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/cpq-transaction-manager-rn.md)**  
@@ -83,5 +89,5 @@ The ServiceNow® Sales Territory Management​ application structures and optimi
 -   **[Partner Relationship Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/partner-relationship-management-rn-static1.md)**  
 The ServiceNow® Partner Relationship Management application provides a unified workspace for sales, delivery, marketing, and operations to help you manage the entire partner life cycle. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

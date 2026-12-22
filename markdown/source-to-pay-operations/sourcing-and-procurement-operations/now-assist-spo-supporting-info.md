@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-07-28"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Explore ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Supporting information for ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)
@@ -97,7 +98,7 @@ Activate the ServiceNow Otto for SPO store app \(sn\_spend\_gen\_ai\) to use the
 
 This store app has the following dependencies:
 
--   ServiceNow Otto for Platform \(com.sn.now.platform\)
+-   ServiceNow Otto for Platform \(sn\_genai\_platform\)
 -   Sourcing and Purchasing Automation\(sn\_pr\)
 -   ServiceNow Otto for Finance and Procurement \(sn\_fsc\_genai\)
 

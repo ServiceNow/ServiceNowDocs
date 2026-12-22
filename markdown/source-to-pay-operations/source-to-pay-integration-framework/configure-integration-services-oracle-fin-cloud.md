@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Source-to-Pay integration with Oracle Financial Cloud, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -37,7 +37,7 @@ If the application requires multiple Oracle Financial Cloud ERP instances, creat
 
 1.  Navigate to **All** &gt; **Finance – ERP Integration** &gt; **ERP Source Configuration**.
 
-2.  Open the ERP source for which you need to configure integration services.
+2.  Open the ERP source for which you have to configure integration services.
 
     For example, Oracle Financial Cloud.
 

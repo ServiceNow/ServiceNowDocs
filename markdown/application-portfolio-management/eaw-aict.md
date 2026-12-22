@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-04-14"
 reading_time_minutes: 10
 keywords: [AI governance, business applications, enterprise architecture, AI systems, portfolio management, AI steward, risk classification, lifecycle management, enterprise architecture workspace]
-breadcrumb: [Exploring the application portfolio, Exploring Portfolio list view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring the application portfolio, Exploring Portfolio list view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # AI Control Tower integration with Enterprise Architecture
@@ -133,7 +133,7 @@ To view the **AI systems** tab on a business application record, you must have t
 **Related topics**  
 
 
-[Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-control-tower-home-page.md)
 
 [Exploring the AI Portfolio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-exploring-the-ai-portfolio.md)
 

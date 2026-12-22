@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/order-management/explore-crm-touchpoints.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [explore]
 breadcrumb: [Activity Management, Sales automation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Touchpoints
@@ -17,7 +19,7 @@ CRM Touchpoints helps sales and service teams capture, track, and act on custome
 
 ## CRM Touchpoints overview
 
-CRM Touchpoints provides sales and service teams a single, consistent system to plan, record, track, and act on customer interactions throughout the customer's association with your business. A touchpoint acts as a single container for all activities related to a specific customer engagement such as discovery preparation, stakeholder alignment, or post-meeting follow-ups so that nothing gets lost across disconnected tools or personal to-do lists. Link touchpoints to accounts, contacts, leads, and opportunities to preserve customer context and enable visibility into interaction history. It enables you to capture activities such as discovery calls, demos, and business reviews across channels, enabling leaders to monitor engagement health and verify whether teams are interacting effectively and productively.
+CRM Touchpoints provides sales and service teams a single, consistent system to plan, record, track, and act on customer interactions throughout the customer's association with your business. A touchpoint acts as a single container for all activities related to a specific customer engagement, such as discovery preparation, stakeholder alignment, or post-meeting follow-ups. Keeping these activities together helps avoid losing track of them across disconnected tools or personal to-do lists. You can link touchpoints to accounts, contacts, leads, and opportunities to preserve customer context and provide visibility into interaction history. You can capture activities such as discovery calls, demos, and business reviews across channels, and leaders can monitor engagement health and verify whether teams are interacting effectively.
 
 ## CRM Touchpoints users
 
@@ -35,27 +37,27 @@ Touchpoint admin
 
 </td><td>
 
-Configures and manages the CRM Touchpoints application, and manages data retention policies.
+Configures and manages the CRM Touchpoints application and its data retention policies.
 
 </td></tr><tr><td>
 
-Touchpoint users
+Touchpoint user
 
- For example, sales development representatives \(SDR\), account executives \(AE\), sales representatives, and customer success managers \(CSM\)
+ For example, sales development representatives, account executives, sales representatives, and customer success managers
 
 </td><td>
 
-Create touchpoints and capture activities against those touchpoints for the CRM entities they have access to.
+Creates touchpoints and captures activities on those touchpoints for the CRM entities that the user has access to.
 
 </td></tr><tr><td>
 
 Touchpoint viewer
 
- For example, managers, stakeholders
+ For example, managers and stakeholders
 
 </td><td>
 
-Gains visibility into various customer touchpoints without creating or modifying touchpoints.
+Views customer touchpoints without creating or modifying them.
 
 </td></tr></tbody>
 </table>## CRM Touchpoints workflow
@@ -64,24 +66,24 @@ The following illustration shows a typical workflow for using CRM Touchpoints to
 
 \[Omitted image "crm-touchpoints-landing.svg"\] Alt text: Infographic showing how sales representatives use CRM Touchpoints to plan and track engagement activities with prospects or customers using various channels. For details, refer to the following description.
 
-1.  As an administrator, install and configure the CRM Touchpoints application on your ServiceNow instance.
-2.  Set up communication channels such as emails and calls that your organization uses for interacting with customers.
-3.  If useful, set up custom touchpoint types in addition to the default types of discovery, demo, and customer business review \(CBR\) to match your organization's specific engagement processes.
-4.  As a sales or service representative, create a touchpoint record and associate it with a CRM entity such as a lead, opportunity, or account.
-5.  Set the touchpoint category to Pre-sales, Sales, Post-sales, or Partner, type as Discovery, Demo, CBR, or a custom type, and a primary communication channel.
-6.  As engagement activities occur, schedule meetings and appointments, send emails, log calls, and create tasks directly from the touchpoint record.
-7.  When the engagement is complete, update the touchpoint status and record the outcome. The application automatically captures completion timestamps and calculates duration.
-8.  As a sales or service leader, review touchpoint data to measure engagement health and team productivity.
+1.  An administrator installs and configures the CRM Touchpoints application on the ServiceNow instance.
+2.  The administrator sets up the communication channels, such as email and calls, that the organization uses to interact with customers.
+3.  Optionally, the administrator creates custom touchpoint types to match the organization's engagement processes. The default types are discovery, demo, and customer business review \(CBR\).
+4.  A sales or service representative creates a touchpoint record and associates it with a CRM entity, such as a lead, opportunity, or account.
+5.  The representative sets the touchpoint category as Pre-sales, Sales, Post-sales, or Partner. The type is set as Discovery, Demo, CBR, or a custom type and then sets a primary communication channel.
+6.  As engagement activities occur, the representative schedules meetings and appointments, sends emails, logs calls, and creates tasks directly from the touchpoint record.
+7.  When the engagement is complete, the representative updates the touchpoint status and records the outcome. The application automatically captures the completion timestamp and calculates the duration.
+8.  A sales or service leader reviews touchpoint data to measure engagement health and team productivity.
 
 ## CRM Touchpoints benefits
 
 |Benefit|Feature|Users|
 |-------|-------|-----|
-|Capture and track all engagement activities in a single system, eliminating the need to switch between multiple tools and reducing data silos.|[Create a CRM touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/create-crm-touchpoint.md)|Sales representative|
+|Capture and track engagement activities in a single system to reduce switching between tools and help avoid data silos.|[Create a CRM touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/create-crm-touchpoint.md)|Sales representative|
 |Classify engagements by category and type to match your organization's specific sales and service processes.|[Create custom touchpoint types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/create-custom-touchpoint-types.md)|CRM Touchpoints admin|
-|Schedule meetings with customers and stakeholders directly from the touchpoint record to align teams and avoid scheduling conflicts.|[Schedule a meeting from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/schedule-meeting-touchpoint.md)|Sales representative|
+|Schedule meetings with customers and stakeholders directly from the touchpoint record to help align teams and avoid scheduling conflicts.|[Schedule a meeting from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/schedule-meeting-touchpoint.md)|Sales representative|
 |Track customer follow-ups by scheduling calls directly from the touchpoint record.|[Schedule a call from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/schedule-call-crm-touchpoint.md)|Sales representative|
-|Send emails without having to leave the workspace, ensuring all communications are logged and accessible to the entire account team.|[Send an email from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/compose-send-emails-crm-touchpoint.md)|Sales representative|
+|Send emails from the touchpoint record so that communications are logged and accessible to the account team.|[Send an email from a touchpoint](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/compose-send-emails-crm-touchpoint.md)|Sales representative|
 
 ## What to explore next
 

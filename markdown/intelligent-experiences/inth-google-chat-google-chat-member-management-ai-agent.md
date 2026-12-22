@@ -121,7 +121,5 @@ Not applicable.
 **Related topics**  
 
 
-[Google Chat spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/google-chat-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.google-chat-spoke]
 

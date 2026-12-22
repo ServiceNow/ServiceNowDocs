@@ -98,7 +98,7 @@ What happens next depends on the **Auto-submit catalog requests** setting and wh
 -   If auto-submit is active but a required variable can't be determined, the L1 IT Service Desk AI Specialist asks the requester for it directly on the incident instead of drafting the request. See [Conditional variable exposure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/catalog-variable-collection-slot-fill-l1-sd-ai-spec.md).
 -   If auto-submit is inactive, the L1 IT Service Desk AI Specialist drafts the request regardless of whether the variables are filled. It sends the requester a link to review, complete, and submit it.
 
-The link opens in the portal that you select in the **Requester reference portal** setting. For more information, see [Response formatting fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/config-tasks-l1-sd-ai-spec-sow.md).
+The link opens in the portal that you select in the **Requester reference portal** setting. For more information, see [Advanced fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/config-tasks-l1-sd-ai-spec-sow.md).
 
 With an AIUX portal, the L1 IT Service Desk AI Specialist doesn't create a draft or ask the requester follow-up questions on the incident. It fills the variables once. If auto-submit is active and it filled every required variable, it submits the request. Otherwise, it sends a link to the catalog item, and a request exists only if the requester submits it.
 

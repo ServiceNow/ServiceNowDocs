@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mv-create-and-run-manual-value-jobs.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Create and run manual value jobs
@@ -30,11 +31,11 @@ Some AI systems don't have discovery integration but still need to be managed in
 
 2.  Create the manual indicators with a monthly or quarterly cadence.
 
-    Control Tower derives the run cadence from the indicator type. A monthly indicator runs as a monthly job, and a quarterly indicator runs as a quarterly job to capture productivity gains. For more information, see [Manual indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-intelligence/t_CreateAManualIndicator.md).
+    Control Tower derives the run cadence from the indicator type. A monthly indicator runs as a monthly job, and a quarterly indicator runs as a quarterly job to capture productivity gains. For more information, see .
 
 3.  Rerun a scheduled value job.
 
-    1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+    1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
     2.  Navigate to **Settings** &gt; **Rules and Templates** &gt; **Templates** &gt; **Scheduled value jobs**.
 

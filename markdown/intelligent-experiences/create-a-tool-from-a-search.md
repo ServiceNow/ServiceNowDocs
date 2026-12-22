@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-09-29"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Create tool from search]
 breadcrumb: [Creating tools, Configure, MCP Server Console, Enable AI experiences]
 ---
@@ -84,6 +84,14 @@ Annotations
 Indication of the tool's behavior with MCP clients, including whether it only reads data, is idempotent, makes destructive changes or updates, or can call external links. You can also specifically combine these annotations as needed.
 
  The MCP client uses the selected annotations to categorize tools according to their behavior.
+
+</td></tr><tr><td>
+
+Required roles
+
+</td><td>
+
+The MCP Tools administrator selects one or more roles from the User Role \[sys\_user\_role\] table to determine which roles are allowed to access and use the tool. This control operates in conjunction with the existing controls.
 
 </td></tr><tr><td>
 

@@ -11,6 +11,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 2
 keywords: [deviation, non-compliant, centerline audit, out of specification]
 breadcrumb: [Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Create a deviation from a centerline task

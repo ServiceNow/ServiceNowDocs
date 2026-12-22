@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/reco
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
+keywords: [AI Data Explorer, record-level analysis, record-level security, ACL]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 

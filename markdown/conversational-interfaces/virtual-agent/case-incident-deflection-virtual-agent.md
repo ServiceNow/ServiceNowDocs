@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-07-23"
 reading_time_minutes: 4
 breadcrumb: [Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Case and incident deflection in Virtual Agent

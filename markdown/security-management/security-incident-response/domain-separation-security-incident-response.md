@@ -29,7 +29,7 @@ For more information on support levels, see [Application support for domain sepa
 
 ## Domain separation in SIR overview
 
-In the Security Incident Response application, domain separation enables service providers \(SPs\) to standardize SOC \(Security Operations Center\) and SIR procedures. This is for the entire customer base they serve with lowered operational costs and a higher quality of service. Separate customer workspaces for workflows, dashboards, reports, and so forth, ensures that customer data is separated and never exposed to other customers.
+In the Security Incident Response application, domain separation enables service providers \(SPs\) to standardize SOC \(Security Operations Center\) and SIR procedures. This is for the entire customer base they serve with lowered operational costs and a higher quality of service. Separate customer workspaces for workflows, dashboards, reports, and so forth, ensure that customer data is separated and never exposed to other customers.
 
 Domain separation applies to all SIR application tables and to the shared Security Operations components that SIR is built on. SIR supports whatever domain separation the platform supports, and the standard visibility rules apply: a record in a parent domain can reference artifacts in a child domain, but a record in a child domain can't reference artifacts in a parent domain.
 
@@ -129,7 +129,7 @@ The following tasks must be configured:
     -   Set up incident escalations: [Escalate a security incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/escalate-security-incident.md)
     -   Set up security incident risk score calculators: [Understanding security incident calculators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md)
     -   Set up service level agreements: [Create a Security Incident Response SLA](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md)
-    -   Set up security incident process definitions: [Understanding Security Incident Response process definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md)
+    -   Set up security incident process definitions: [Understand Security Incident Response process definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/setup-assistant-reference.md)
     -   Set up post-incident review processes: [Manage post incident activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/c_PostIncidentReview.md)
 3.  Security incident email settings
     -   Set the email parsing inbox: [Security Operations email parsing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/email-parsing.md)

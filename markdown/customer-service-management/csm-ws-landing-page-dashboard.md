@@ -57,6 +57,7 @@ By default, the Dashboard Overview landing page is available to users with the f
 -   sn\_customerservice\_agent
 -   sn\_customerservice.consumer\_agent
 -   sn\_customerservice\_manager
+-   sn\_mgr\_dashboard.user
 
 **Note:** Users with other roles, such as location agents or relationship agents, continue to see the **CSM Landing Page**.
 

@@ -9,6 +9,8 @@ last_updated: "2026-05-15"
 reading_time_minutes: 2
 keywords: [create quote, channel partner, quote self-service plugin, PRM]
 breadcrumb: [Partner Relationship Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a Quote via Self-Service for Channel Partners

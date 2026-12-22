@@ -16,7 +16,7 @@ breadcrumb: [Skills in the Platform workflow, Skills, AI assets, Enable AI exper
 
 The Requester Approval Checklist skill in the ServiceNow AI Platform® generates a structured checklist by mapping real-time request data against your organization’s knowledge articles.
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-skills/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 This skill is available within AI Agents for Requester v3.1 and provides instant, data-backed decision support across in-product, agentic, and workflow experiences.
 

@@ -44,7 +44,7 @@ To create service commitments, each service needs at least one associated servic
 
 5.  Select the **Type** of commitment from the list.
 
-<table id="choicetable_zjg_yyd_d1b"><tbody><tr><td id="d85280e153">
+<table id="choicetable_zjg_yyd_d1b"><tbody><tr><td id="d266630e153">
 
 **Availability or Maintenance Window**
 
@@ -52,7 +52,7 @@ To create service commitments, each service needs at least one associated servic
 
 Used in system processing. If you select **Maintenance Window**, the **Schedule** field is required. Creates Availability records for the service offering based on the outages for that offering. If an Availability commitment exists, when an Outage is created against a service offering with the Availability commitment, it will begin tracking down time and availability.
 
-</td></tr><tr><td id="d85280e171">
+</td></tr><tr><td id="d266630e171">
 
 **Response Time, Delivery or Other**
 
@@ -60,7 +60,7 @@ Used in system processing. If you select **Maintenance Window**, the **Schedule*
 
 Display additional information in the service catalog. This information details the type of service commitment the user may expect from a given service offering. These service commitment types do not provide additional functionality or a homepage gauge.
 
-</td></tr><tr><td id="d85280e180">
+</td></tr><tr><td id="d266630e180">
 
 **Recovery time objective**
 
@@ -68,7 +68,7 @@ Display additional information in the service catalog. This information details 
 
 Guarantee of how long it takes to recover the system from the recovery point. Set the recovery time in the **Time Amount** field that appears when you select this commitment type. This field is available with vendor ticketing.**Note:** These service commitment types don't provide additional functionality or a homepage gauge.
 
-</td></tr><tr><td id="d85280e195">
+</td></tr><tr><td id="d266630e195">
 
 **Recovery point objective**
 
@@ -76,7 +76,7 @@ Guarantee of how long it takes to recover the system from the recovery point. Se
 
 Guarantee of how often backups are performed. Set the backup interval in the **Time amount** field that appears when you select this commitment type. This field is available with vendor ticketing.**Note:** These service commitment types don't provide additional functionality or a homepage gauge.
 
-</td></tr><tr><td id="d85280e210">
+</td></tr><tr><td id="d266630e210">
 
 **SLA**
 

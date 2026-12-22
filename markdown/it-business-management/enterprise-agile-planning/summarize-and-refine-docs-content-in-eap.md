@@ -19,12 +19,12 @@ Use ServiceNow Otto capabilities to elaborate, shorten, and summarize selected c
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
 -   [Create a Doc in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/create-a-doc-in-eap.md).
--   Activate the EAP doc summarization ServiceNow Otto skill.
+-   Activate the EAP doc generation and insights ServiceNow Otto skill. For more information, see [Activate ServiceNow Otto skills for EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/activate-ai-skills-eap.md).
 
 Role required: sn\_apw\_advanced.eap\_user
 
@@ -36,15 +36,15 @@ If you have custom roles that require access to this skill, update the ACLs for 
 
 2.  Navigate to your Doc.
 
-<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d142349e163">
+<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d145830e187">
 
 Type
 
-</th><th align="left" id="d142349e166">
+</th><th align="left" id="d145830e190">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d142349e172">
+</th></tr></thead><tbody><tr><td id="d145830e196">
 
 **Team Doc**
 
@@ -54,7 +54,7 @@ Actions
 2.  Select the Docs tab and open your Doc.
 
 
-</td></tr><tr><td id="d142349e190">
+</td></tr><tr><td id="d145830e214">
 
 **Planning item Doc**
 

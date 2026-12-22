@@ -1,6 +1,6 @@
 ---
 title: Feature Preview Program
-description: The Feature Preview Program provides access to pre-release capabilities on your instance. You can activate, test, and provide feedback on individual features before they are generally available.
+description: The Feature Preview Program gives you early access to the latest innovations before they are generally available. You can activate, test, and share feedback on pre-release features.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/feature-preview-program.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Basic system configuration, Get started, Administer the ServiceNow 
 
 # Feature Preview Program
 
-The Feature Preview Program provides access to pre-release capabilities on your instance. You can activate, test, and provide feedback on individual features before they are generally available.
+The Feature Preview Program gives you early access to the latest innovations before they are generally available. You can activate, test, and share feedback on pre-release features.
 
 When a pre-release feature is added to your instance, you can access the Feature Preview Program to review feature details, activate the feature for testing, and provide feedback. You're fully in control of the feature preview experience and can turn features on or off at any time.The program displays all available pre-release features with information about what each feature includes and how it works. Your feedback on pre-release features helps identify issues, and refine functionality.
 
@@ -24,7 +24,7 @@ Each feature is made available on a per-feature basis, you must explicitly activ
 
 ## How the program works
 
-Before a feature appears on your Feature Preview Program page, the product team that owns the feature works directly with a targeted set of customers to confirm their participation. Once your organization agrees to participate, the feature is released on your instance and is visible on the Feature Preview Program page.
+Before a feature appears on your Feature Preview Program page, the product team that owns the feature works directly with a targeted set of customers to confirm their participation. When your organization agrees to participate, the feature is released on your instance and is visible on the Feature Preview Program page.
 
 When a new pre-release feature is added to your instance, a toggle notification appears to alert you. Selecting the notification takes you to the Feature Preview Program page, where you can review available features and choose which ones to activate.
 
@@ -34,7 +34,7 @@ Activation is per-feature. When you activate a feature, you provide consent for 
 
 Before you activate a pre-release feature, review the following considerations.
 
--   **Environment:** Features activate directly on your production instance. Review the feature details carefully and confirm that activation is appropriate for your environment before proceeding.
+-   **Environment:** Features activate directly on your production or sub production instance. Review the feature details carefully and confirm that activation is appropriate for your environment before proceeding.
 -   **Support:** If you experience issues with a pre-release feature, you can contact the product team directly through the Feature Preview Program page.
 -   **Access control:** The admin role is required to activate features. Review who in your organization has the authority to accept the consent agreement on behalf of your organization. If you're unsure, consult your platform owner or legal team before proceeding.
 -   **Reversibility:** You can deactivate a feature at any time. However, deactivating a feature disables its functionality but does not remove all artifacts it installed on your instance.

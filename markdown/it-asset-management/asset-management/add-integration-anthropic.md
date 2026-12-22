@@ -8,7 +8,7 @@ product: Asset Management
 classification: asset-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 keywords: [Anthropic, Claude, Integration]
 breadcrumb: [Integrating with AI providers, Configure, AI Cost Management, IT Asset Management, Asset Management]
 ---
@@ -90,20 +90,10 @@ This retrieval happens daily at 02:00 UTC by default and updates the prior 31 da
 
 The Integrations page updates to show the status of importing usage data and user spend limits.
 
-AI Cost Management also sets default spend limits and thresholds for you in the following manner:
-
--   The AI Cost administrator is set as the owner for the account.
--   The app calculates the monthly spend from the previous month for this account and sets that as the monthly spend limit. If there was no spend in the previous month, the spend limit is set to $0.00.
--   The app sets the organization monthly spend limit as the total of the monthly spend for all integrated accounts. When you change the spend limit for an account, the spend limit for the organization reflects that change.
--   User spend limits reflect the spend limits set in Anthropic.
--   The app creates two thresholds for each spend limit it created; one at 75% and one at 95%. Alerts are configured to be shown in the UI and to send an email.
-
-These defaults are set only when you create an integration and don't update to reflect changes in spending. To edit the spend limits or to add spend limits at the cost center or department level, see [Set up an AI spend limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/set-up-spend-limits.md).
-
 ## What to do next
 
--   Edit the default spend limits. See [Set up an AI spend limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/set-up-spend-limits.md) for more information.
--   Track and monitor your spend and usage based on the data that you retrieve through the integration. For more details, see [View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md).
+-   Set spend limits and alert thresholds. See [Set up an AI spend limit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/set-up-spend-limits.md) for more information.
+-   Track and monitor your spend and usage based on the data that you retrieve through the integration. For more details, see [View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/asset-management/view-ai-usage-spend.md).
 
-**Note:** If you later want to modify any details of the existing integration, select the Edit icon \(\[Omitted image "image.icon-edit-pencil"\]\) next to the account name in the list of available integrations. In the Edit Claude for enterprise account window, modify the integration details as needed and then select **Update**.
+**Note:** If you later want to modify any details of the existing integration, select the Edit icon \(\[Omitted image "image.edit-icon-task-settings-page"\]\) next to the account name in the list of available integrations. In the Edit Claude for enterprise account window, modify the integration details as needed and then select **Update**.
 

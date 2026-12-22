@@ -1,22 +1,26 @@
 ---
 title: Aggregate API
-description: The Aggregate API provides endpoints that allow you to compute aggregate statistics about existing table and column data.Retrieves records for the specified table and performs aggregate functions on the returned values.
+description: The Aggregate API provides endpoints for computing aggregate statistics about existing table and column data.Retrieves records for the specified table and performs aggregate functions on the returned values.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/api-reference/rest-apis/c\_AggregateAPI.html
 release: australia
 product: REST APIs
 classification: rest-apis
 topic_type: concept
-last_updated: "2026-04-21"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [REST API reference, API reference, API implementation and reference]
 ---
 
 # Aggregate API
 
-The Aggregate API provides endpoints that allow you to compute aggregate statistics about existing table and column data.
+The Aggregate API provides endpoints for computing aggregate statistics about existing table and column data.
 
 This API uses [GlideAggregate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/server-api-reference/c_GlideAggregateScopedAPI.md) calls and only honors read-only queries if read access is defined for the table being called on based on role ownership.
+
+\[Omitted image "acl\_agg\_api.png"\] Alt text: ACL flow chart
+
+When the system property **glide.rest.service.stats.row.level.acl.enabled** is `true`, table read ACL is checked on the grouped fields of the aggregate operation.
 
 **Parent Topic:**[REST API reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/api-reference/rest-apis/api-rest.md)
 

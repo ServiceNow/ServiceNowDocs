@@ -15,14 +15,14 @@ breadcrumb: [Build Agent overview, Develop, Agentic development, Agentic develop
 
 Compare how Build Agent behaves in ServiceNow Studio \(UI-first, declarative workflows\) versus the ServiceNow IDE \(code-first, autonomous full-stack development\), so you can choose the right environment for your task and audience.
 
-Build Agent is available in both ServiceNow Studio and the ServiceNow IDE, but each environment emphasizes a different development style. ServiceNow Studio provides a guided, UI-first experience that focuses on metadata creation and controlled, iterative changes. The ServiceNow IDE provides a code-first experience with an autonomous agent capable of generating and modifying full-stack applications through conversational prompts.
+Build Agent is available in both ServiceNow Studio and the ServiceNow IDE, but each environment emphasizes a different development style. ServiceNow Studio provides a guided, UI-first experience that focuses on metadata creation and controlled, iterative changes. The ServiceNow IDE provides a code-first experience with an autonomous agent capable of generating and modifying full-stack applications through chat prompts.
 
 ## Audience and intent
 
 Choose the environment based on your skill set and the type of work:
 
 -   ServiceNow Studio: Low-code builders and admins who prefer declarative, metadata-driven workflows with previews, diffs, and guardrails.
--   ServiceNow IDE: Pro-code developers who need conversational, code-centric generation, advanced customization, and end-to-end build and deploy steps.
+-   ServiceNow IDE: Pro-code developers who need chat-based, code-centric generation, advanced customization, and end-to-end build and deploy steps.
 
 ## Key differences between ServiceNow Studio and the ServiceNow IDE
 
@@ -36,14 +36,14 @@ Choose the environment based on your skill set and the type of work:
 |Best fit|Iterative configuration, edits, low-code delivery|Greenfield app creation, deep refactors, debugging, multi-artifact edits|
 |Dependencies|Uses the ServiceNow Studio agentic experience layer and metadata explorers|Relies on the ServiceNow IDE workspace, file and metadata explorers, and build pipeline|
 
-**Note:** You can do conversational checkpoints with Build Agent and roll back to the last conversation checkpoint in both ServiceNow Studio and the ServiceNow IDE.
+**Note:** You can do chat checkpoints with Build Agent and roll back to the last checkpoint in both ServiceNow Studio and the ServiceNow IDE.
 
 ## Typical Build Agent workflow
 
 A general workflow for using Build Agent in either ServiceNow Studio or the ServiceNow IDE is the following:
 
 1.  Make sure that everything you need is properly configured in the settings, such as supported MCP server connections. For more information, see [Build Agent configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/configure-build-agent.md).
-2.  Open ServiceNow Studio.Use the central chat area on the home page to start a new conversation, or select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open an existing conversation.
+2.  Open ServiceNow Studio.Use the central chat area on the home page to start a new chat, or select the Chat icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel to open an existing chat.
 3.  Describe what to create or change in natural language.
 4.  Let Build Agent parse requirements and propose the application and files to create or modify.
 5.  Build Agent edits code or metadata or scaffolds a new application.

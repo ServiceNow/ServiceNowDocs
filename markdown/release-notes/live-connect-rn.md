@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-08-31"
 reading_time_minutes: 4
 keywords: [Live Connect, SQL API, ODBC, JDBC, OAuth, analytics, Live Connect, SQL API, ODBC, JDBC, OAuth, analytics, Live Connect, SQL API, ODBC, JDBC, OAuth, analytics]
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Live Connect release notes
@@ -70,7 +70,7 @@ Live Connect enables RaptorDB Professional users to bring their Business Intelli
 
     The ServiceNow Store Live Connect enables you to access your ServiceNow instance data through ODBC and JDBC drivers. Using Live Connect, you can directly access your instance data from third-party BI tools and other data analysis applications without exporting or replicating your data. The ServiceNow Live Connect plugin uses ServiceNow web services support for a query-only interface.
 
--   **[Enable OAuth for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/enable-oauth-for-live-connect.md)**
+-   **[Configure JWT bearer OAuth for Live Connect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/enable-oauth-for-live-connect.md)**
 
     Connect third-party ODBC and JDBC clients to ServiceNow using OAuth credentials to meet FedRamp compliance requirements and enable secure multi-factor authentication workflows. OAuth provides modern, encrypted authentication aligned with security standards and reduces credential exposure in transit.
 

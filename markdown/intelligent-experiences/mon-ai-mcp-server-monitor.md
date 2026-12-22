@@ -9,6 +9,7 @@ last_updated: "2026-10-14"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Monitoring an MCP server
@@ -17,7 +18,7 @@ Identify tools on an MCP server that fail often or respond slowly by reviewing r
 
 The **Monitor** tab on an MCP server record summarizes how each tool on that server performs when AI agents call it through AI Gateway.
 
-AI Gateway records the calls that agents make to the tools on the server, and the tab summarizes those calls for each tool. Unlike the **Monitor** tab for an AI system, which reports quality and safety scores, the **Monitor** tab for an MCP server reports operational performance. For metrics across all MCP servers, see .
+AI Gateway records the calls that agents make to the tools on the server, and the tab summarizes those calls for each tool. Unlike the **Monitor** tab for an AI system, which reports quality and safety scores, the **Monitor** tab for an MCP server reports operational performance. For metrics across all MCP servers, see [Monitoring AI Gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/monitoring-ai-gateway.md).
 
 ## Key benefits
 

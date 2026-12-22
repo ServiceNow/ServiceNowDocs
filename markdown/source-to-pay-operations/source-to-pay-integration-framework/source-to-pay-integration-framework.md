@@ -1,20 +1,20 @@
 ---
 title: Source-to-Pay integration framework
-description: As part of the Source-to-Pay \(S2P\) integration framework, customers can install an optional third-party ERP integration application that enables primary data, fixed assets, purchase order, receipt, invoice, and tax integration capabilities between S2P and the third-party ERP application.
+description: Within the Source-to-Pay \(S2P\) integration framework, you can install an optional third-party ERP application that supports primary data, fixed assets, purchase order, receipt, invoice, and tax integrations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/source-to-pay-integration-framework/source-to-pay-integration-framework.html
 release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
 # Source-to-Pay integration framework
 
-As part of the Source-to-Pay \(S2P\) integration framework, customers can install an optional third-party ERP integration application that enables primary data, fixed assets, purchase order, receipt, invoice, and tax integration capabilities between S2P and the third-party ERP application.
+Within the Source-to-Pay \(S2P\) integration framework, you can install an optional third-party ERP application that supports primary data, fixed assets, purchase order, receipt, invoice, and tax integrations.
 
 Primary data entities include:
 
@@ -36,7 +36,7 @@ The integration between S2P and the third-party application requires settings on
 
 ## Applications required for third-party integration
 
-The integration requires the Finance – ERP Integration store application.
+The integration requires the ERP Integration Framework store application.
 
 ## Permissions and roles for third-party integration
 

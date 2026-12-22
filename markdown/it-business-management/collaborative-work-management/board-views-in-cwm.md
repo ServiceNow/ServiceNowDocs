@@ -9,7 +9,7 @@ classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-08-20"
 reading_time_minutes: 2
-breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Board views in CWM

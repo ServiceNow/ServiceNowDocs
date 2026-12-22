@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-10-02"
-reading_time_minutes: 3
+reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, intent]
-breadcrumb: [Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
+breadcrumb: [Managing intents in AI Admin Center \(Lux UI\), Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
 ---
 
 # Create an intent in AI Admin Center \(Lux UI\)
@@ -27,9 +27,7 @@ Role required: sn\_na\_center.nac\_admin
 
 ## About this task
 
-An intent is a data record that captures and defines what a user is trying to accomplish in a chat request. Intent records help the system classify, understand, and route user input appropriately.
-
-Intents are discovered and captured by AI Agent Advisor through scheduled analysis of multiple interaction channels. You can also create an intent using the conversational experience. Follow these steps to create an intent record manually.
+An intent is a data record that captures and defines what a user is trying to accomplish in a chat request. Intent records help the system classify, understand, and route user input appropriately.For more information, see [Managing intents in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-managing-intents.md).
 
 **Note:** This topic describes the AI Admin Center feature based on the Lux user experience \(UI\). There is no Next Experience UI version of this topic.
 
@@ -41,13 +39,11 @@ Intents are discovered and captured by AI Agent Advisor through scheduled analys
 
     The Asset library page opens.
 
-3.  Select the **Create asset** button.
+3.  Select the **Intent** tab.
 
-    The Create asset box opens showing options for the asset type.
+4.  Select the **Create intent** button.
 
-4.  Select **Intent**.
-
-    The New intent form opens.
+    The New intent form displays.
 
 5.  Complete the form.
 
@@ -76,20 +72,5 @@ Intents are discovered and captured by AI Agent Advisor through scheduled analys
 
 An intent is created and can be seen in the intents list on the Asset library page.
 
-**Parent Topic:**[Managing AI assets in AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-using-asset-inventory.md)
-
-**Related topics**  
-
-
-[View your AI assets in the asset inventory \(Next Experience UI\)]()
-
-[View your AI assets in the asset library \(Lux UI\)]()
-
-[Create an asset in the AI asset inventory \(Next Experience UI\)]()
-
-[Create an asset in AI Admin Center \(Lux UI\)]()
-
-[Edit an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+**Parent Topic:**[Managing intents in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/ai-admin-center-lux-managing-intents.md)
 

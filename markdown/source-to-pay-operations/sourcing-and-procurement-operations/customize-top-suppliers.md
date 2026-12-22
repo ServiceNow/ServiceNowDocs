@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Customize your top suppliers on Shopping Hub
@@ -44,7 +45,7 @@ Role required: sn\_shop.shopper
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -58,11 +59,11 @@ Role required: sn\_shop.shopper
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

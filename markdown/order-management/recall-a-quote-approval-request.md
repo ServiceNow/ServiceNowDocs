@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-23"
 reading_time_minutes: 1
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Recall a quote approval request

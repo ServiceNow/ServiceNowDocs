@@ -1,6 +1,6 @@
 ---
 title: View CI connection attributes in Service Mapping
-description: You can view attributes of connections between configuration items \(CIs\) in application service maps in classic Service Mapping.
+description: You can view attributes of connections between configuration items \(CIs\) in service maps in classic Service Mapping.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/view-connector-properties.html
 release: australia
@@ -8,13 +8,13 @@ product: Service Mapping
 classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 5
-breadcrumb: [Application service analysis and maintenance using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+reading_time_minutes: 4
+breadcrumb: [Service instance analysis and maintenance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # View CI connection attributes in Service Mapping
 
-You can view attributes of connections between configuration items \(CIs\) in application service maps in classic Service Mapping.
+You can view attributes of connections between configuration items \(CIs\) in service maps in classic Service Mapping.
 
 ## Before you begin
 
@@ -27,7 +27,7 @@ You can view the following information for each connection:
 -   The source and target CIs of this connection displayed in the Context \(right-click\) menu.
 -   A complete list of all attributes collected about the connection in the Properties pane.
 
-By default, Service Mapping merges connection lines for the same CI to declutter an application service map. It helps to make the map more readable.
+By default, Service Mapping merges connection lines for the same CI to declutter a service map. It helps to make the map more readable.
 
 \[Omitted image "MapAddOptionsMergeEdgesExample.png"\] Alt text: Merged connection lines
 
@@ -69,7 +69,7 @@ Right-click the connection.\[Omitted image "ConnectorRightClick.png"\] Alt text:
 
 </td></tr><tr><td>
 
-\(Available for application services discovered with Service Mapping\) The source and target CIs for a merged connection
+\(Available for service instances discovered with Service Mapping\) The source and target CIs for a merged connection
 
 </td><td>
 
@@ -109,7 +109,7 @@ Click the connection line.
 
 </td></tr><tr><td>
 
-\(Available for application services discovered with Service Mapping\) Detailed attributes of a merged connection in the **Properties** pane.
+\(Available for service instances discovered with Service Mapping\) Detailed attributes of a merged connection in the **Properties** pane.
 
 </td><td>
 
@@ -135,7 +135,7 @@ The detailed attributes are displayed in the **Properties** pane.
 
 </td></tr><tr><td>
 
-\(Available for application services discovered with Service Mapping\) Detailed properties of a connection in the **Properties** pane, when the spanning tree view is enabled.The spanning tree view simplifies an service instance map concealing most of the connection lines.
+\(Available for service instances discovered with Service Mapping\) Detailed properties of a connection in the **Properties** pane, when the spanning tree view is enabled.The spanning tree view simplifies an service instance map concealing most of the connection lines.
 
 </td><td>
 
@@ -149,7 +149,7 @@ All concealed connections for this CI appear on the map.
 
 </td></tr><tr><td>
 
-\(Available for application services discovered with Service Mapping\) Traffic-based connections for a CI. **Note:** You can see traffic-based connections for a CI, even if you disabled the traffic-based discovery for an service instance the CI is part of.
+\(Available for service instances discovered with Service Mapping\) Traffic-based connections for a CI. **Note:** You can see traffic-based connections for a CI, even if you disabled the traffic-based discovery for an service instance the CI is part of.
 
 </td><td>
 
@@ -234,5 +234,5 @@ User decision
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Application service analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
+**Parent Topic:**[Service instance analysis and maintenance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_SvcPlanningAndAnalysisUsingMaps.md)
 

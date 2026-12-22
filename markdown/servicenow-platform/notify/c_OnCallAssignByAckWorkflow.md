@@ -16,7 +16,7 @@ breadcrumb: [Controlling the on-call communication channel with Notify, Using No
 
 Use the **On-Call: Assign by Acknowledgement** workflow to notify on-call users by SMS, email, or voice and ask them to accept or reject an assignment.
 
-The workflow uses data from the escalation settings, including overlapping shifts and custom escalation settings, of shifts and rosters. Depending on these escalation settings, the workflow iterates through the defined escalation chain and sends notifications by SMS, email, or voice to users asking them for incident assignment. The workflow respects time-off as specified in the rosters. People who have time-off are not included in the escalation chain and no notifications are sent to them.
+The workflow uses data from the escalation settings, including overlapping shifts and custom escalation settings, of shifts and rosters. Depending on these escalation settings, the workflow iterates through the defined escalation chain and sends notifications by SMS, email, or voice to users asking them for incident assignment. The workflow respects time off as specified in the rosters. People who have time off are not included in the escalation chain and no notifications are sent to them.
 
 When you install both On-Call Scheduling and Notify, the message\_number column is added to the Notify Messages \[notify\_messages\] table to track responses to on-call assignment requests. This column indicates if the contacted user accepted or rejected the assignment. Before you can send notifications, you must define trigger rules. Trigger rules determine the conditions that must be met before a notification is sent and what action must be taken.
 

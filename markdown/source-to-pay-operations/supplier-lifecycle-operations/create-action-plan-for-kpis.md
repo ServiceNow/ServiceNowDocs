@@ -202,7 +202,7 @@ The following color code is followed to represent different tasks in the Gantt c
 -   **[Create milestones for the action plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-milestones-for-the-action-plan.md)**  
 Create milestones for the affected KPIs in the action plan.
 -   **[Create supplier tasks for the action plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-supplier-tasks-for-the-action-plan.md)**  
-Create supplier tasks for the affected KPIs in the action plan.
+Create supplier tasks for the affected KPIs in an action plan so that suppliers can view and complete the tasks in the portal.
 
 **Parent Topic:**[Using Supplier Relationship and Performance Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/using-supplier-relationship-and-performance-management.md)
 

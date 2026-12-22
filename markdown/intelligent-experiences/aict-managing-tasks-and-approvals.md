@@ -9,6 +9,7 @@ last_updated: "2026-07-17"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Managing AI tasks and approvals in Activity Center
@@ -68,7 +69,7 @@ Governance work surfaces in three places in Control Tower:
 
 -   **Activity Center**
 
-    Activity Center is the full workspace for governance work. On the **Work** page, it organizes work by ownership across the **Team**, **Assigned to you**, **Unassigned**, and **Submitted by you** tabs. Use Activity Center to filter, group, and work through items at scale. For more information, see [Activity Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-activity-center.md). AI-generated recommendations appear on a separate **Recommendations** page within Activity Center; see [Resolving AI recommendations in Activity Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-resolving-ai-recommendations.md).
+    Activity Center is the full workspace for governance work. On the **Work** page, it organizes work by ownership across the **Team**, **Assigned to you**, **Unassigned**, and **Submitted by you** tabs. The sn\_ai\_governance.ai\_steward role is required to view the **Team** tab. Use Activity Center to filter, group, and work through items at scale. For more information, see [Activity Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-activity-center.md). AI-generated recommendations appear on a separate **Recommendations** page within Activity Center; see [Resolving AI recommendations in Activity Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/aict-resolving-ai-recommendations.md).
 
 -   **AI asset records**
 

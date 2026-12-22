@@ -114,10 +114,10 @@ Used in agentic workflows
 
 </td><td>
 
-[Conversational contract search and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cmpro-agentic-use-conv-search.md)
+Conversational contract search and insights
 
 </td></tr></tbody>
-</table>For more information, see [Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cncore-cmpro-landing-page.md).
+</table>For more information, see .
 
 **Parent Topic:**[Contract Management Pro AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/cm-ai-agents-overview.md)
 

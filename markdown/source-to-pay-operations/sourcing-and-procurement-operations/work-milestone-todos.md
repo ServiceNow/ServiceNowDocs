@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Shopper to-dos, Using Shopping Hub, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Confirm meeting a milestone for your service from Shopping Hub Home
@@ -38,15 +39,15 @@ You can provide confirmation on whether the supplier has met a milestone for a s
 
 5.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d190957e119">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d195423e121">
 
 Action
 
-</th><th align="left" id="d190957e122">
+</th><th align="left" id="d195423e124">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d190957e128">
+</th></tr></thead><tbody><tr><td id="d195423e130">
 
 **Additional comments**
 
@@ -54,7 +55,7 @@ Description
 
 Provide your response, if any, and select **Complete**.
 
-</td></tr><tr><td id="d190957e140">
+</td></tr><tr><td id="d195423e142">
 
 **Defer completion**
 
@@ -64,7 +65,7 @@ Push the milestone to a later date.On the **Defer completion** window, provide y
 
 **Note:** Milestones can be received in percentage and amount, but can only be deferred if not complete until they’re processed for the full milestone. This is because milestones are parts of the whole, and partials aren’t supported.
 
-</td></tr><tr><td id="d190957e159">
+</td></tr><tr><td id="d195423e161">
 
 **Cancel milestone**
 

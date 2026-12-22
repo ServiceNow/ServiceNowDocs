@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Source-to-Pay integration with Oracle EBS, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -68,7 +68,7 @@ Install the following dependencies of Accounts Payable Operations integration wi
 |Source-to-Pay Integration Framework|sn\_spend\_intg|
 
 -   **[ERP source configuration for Oracle EBS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/erp-source-configuration-oracle.md)**  
-Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration enables you to automatically post purchase order, receipt, invoice, and download primary data from the ERP.
+Configure your Source-to-Pay \(S2P\) instance to support inbound and outbound integration with your ERP system. This integration configuration lets you automatically post purchase order, receipt, invoice, and download primary data from the ERP.
 -   **[Define ERP source configuration for Oracle EBS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/define-erp-source-oracle.md)**  
 ERP source configuration determines the ERP source to which your ERP system connects. Map the integration payload with the Oracle EBS tables.
 -   **[Configure integration services for Oracle EBS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/configure-service-maps-oracle-ebs.md)**  

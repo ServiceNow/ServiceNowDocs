@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [create security incident observable, add observable to security incident, add IP address or URL to incident]
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -20,19 +21,19 @@ You can create and view an observable within a security incident and take approp
 
 Role required:
 
--   sn\_ti\_observable.write \(write\)
--   sn\_ti\_observable.read \(read\)
--   sn\_ti\_observable.admin \(delete\)
+-   sn\_ti.observable.write \(write\)
+-   sn\_ti.observable.read \(read\)
+-   sn\_ti.observable.admin \(delete\)
 
 ## Procedure
 
-1.  Navigate to **Security Incident**.
+1.  In Security Incident Response Workspace, select **Security Incidents**.
 
 2.  Choose an incident.
 
-3.  Select the **Security Incident Observables** related list tab.
+3.  Select the **Investigation** tab, and then select **Associated Observables**.
 
-4.  Select **New**.
+4.  Select the arrow next to **Link**, and then select **New**.
 
 5.  Fill in the fields on the form, as appropriate.
 
@@ -190,7 +191,7 @@ Selected by the user. Choices are:-   IP - Source or Destination
 
 -   URL - Referrer
 
-**Note:** When the user clicks a link in a phishing email, a referrer is the URL of the final jump before the malware URL is accessed.
+**Note:** When the user selects a link in a phishing email, a referrer is the URL of the final jump before the malware URL is accessed.
 
 </td></tr><tr><td>
 
@@ -206,7 +207,7 @@ Updated
 
 </td><td>
 
-Data and time the list was last updated.
+Date and time the list was last updated.
 
 </td></tr></tbody>
 </table>    **Note:** If the Threat Intelligence plugin is installed, you can also view the observable in the **Observables** list in the **IoC Repository**.

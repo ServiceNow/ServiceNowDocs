@@ -12,6 +12,8 @@ reading_time_minutes: 2
 keywords: [Contracts workspace, Fulfiller workspace, Work on contract request, Contract requests, Contract filters, Contracts dashboard, Analytics Center, Contract report viewer, Request type filter]
 audience: sn\_cm\_core.contract\_fulfiller
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Contract Workspace

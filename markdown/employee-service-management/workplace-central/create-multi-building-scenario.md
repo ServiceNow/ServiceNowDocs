@@ -27,8 +27,6 @@ Ensure that the following plugins are installed:
 -   Workplace Case Management
 -   Workplace Space Management
 
-**Important:** You can view spaces based on their workplace entities only for a building. You can’t create or view a scenario based on workplace entities.
-
 Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reader \(read only; to view a scenario\)
 
 ## Procedure
@@ -45,15 +43,15 @@ Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reade
 
 3.  Create a scenario by selecting **Create a scenario** from either of the following options.
 
-<table id="choicetable_fwz_mgg_3vb"><thead><tr><th align="left" id="d585823e157">
+<table id="choicetable_fwz_mgg_3vb"><thead><tr><th align="left" id="d594998e155">
 
 Path
 
-</th><th align="left" id="d585823e160">
+</th><th align="left" id="d594998e158">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d585823e166">
+</th></tr></thead><tbody><tr><td id="d594998e164">
 
 **From the Space Optimization tab**
 
@@ -61,7 +59,7 @@ Action
 
 Select **Create scenario**.
 
-</td></tr><tr><td id="d585823e178">
+</td></tr><tr><td id="d594998e176">
 
 **From a scenarios list section**
 
@@ -69,7 +67,7 @@ Select **Create scenario**.
 
 Select **Create scenario**.
 
-</td></tr><tr><td id="d585823e190">
+</td></tr><tr><td id="d594998e188">
 
 **From the Buildings section**
 

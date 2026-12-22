@@ -9,6 +9,7 @@ last_updated: "2026-07-17"
 reading_time_minutes: 2
 keywords: [use]
 breadcrumb: [Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Resolving AI recommendations in Activity Center

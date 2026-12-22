@@ -26,7 +26,7 @@ The agent helps users complete tasks related to control objective change agent.
 6.  Inquire about the next item. Loop until finished.
 7.  Ending message.
 
-For more information on Governance, Risk, and Compliance, see [Governance, Risk, and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/r_WhatIsGRC.md)
+For more information on Governance, Risk, and Compliance, see 
 
 <table><thead><tr><th>
 
@@ -122,7 +122,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>For more information on Governance, Risk, and Compliance, see [Governance, Risk, and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/r_WhatIsGRC.md)
+</table>For more information on Governance, Risk, and Compliance, see 
 
 **Parent Topic:**[Governance, Risk, and Compliance AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/grc-ai-agents-overview.md)
 

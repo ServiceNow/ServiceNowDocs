@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-10-15"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
-breadcrumb: [ShoppingHub configuration, Set up master data, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [User interface configuration, ShoppingHub configuration, Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Enable user actions
@@ -18,7 +19,7 @@ Configure the edit and cancel options to enable modifications to the purchases.
 
 ## Before you begin
 
-Role required: sn\_spend\_psd.psd\_admin, sn\_shop.procurement\_administrator
+Role required: sn\_shop.shopping\_hub\_admin
 
 ## Procedure
 
@@ -63,5 +64,5 @@ You may add additional configurations to suit your business requirements.
 
 **Note:** The actions on the purchase cards are read from the ShoppingHub Configuration records. Only users with the `sn_shop.shopper` or `sn_shop.shopping_hub_admin` role can read these records. A user without one of these roles does not see the configured actions, such as Cancel purchase order.
 
-**Parent Topic:**[ShoppingHub configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-configurations.md)
+**Parent Topic:**[User interface configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/shoppinghub-user-interface-configuration.md)
 

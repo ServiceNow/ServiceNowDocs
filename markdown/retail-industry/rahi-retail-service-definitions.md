@@ -9,6 +9,7 @@ last_updated: "2026-06-28"
 reading_time_minutes: 1
 keywords: [service definitions, retail service definitions, case type service definition]
 breadcrumb: [Retail case types, Explore, Retail]
+category: translation-type:source
 ---
 
 # Service definitions in Retail

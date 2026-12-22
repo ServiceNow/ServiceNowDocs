@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-05-25"
 reading_time_minutes: 2
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Enable AI experiences]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Enable AI experiences]
 ---
 
 # Configure allowed websites for adaptive desktop actions

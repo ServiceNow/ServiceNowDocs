@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [geomap map sources, map source hierarchy, location table, data visualization map source, custom location table, map source hierarchy]
 breadcrumb: [Geomap visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

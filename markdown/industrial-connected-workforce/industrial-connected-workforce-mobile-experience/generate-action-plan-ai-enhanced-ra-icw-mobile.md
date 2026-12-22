@@ -11,6 +11,7 @@ last_updated: "2026-04-25"
 reading_time_minutes: 2
 keywords: [action plan, AI enhanced recommended actions, Industrial Connected Workspace, Digital Factory Workspace, ICW, Deviation remediation]
 breadcrumb: [Create a deviation, Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Generate an action plan in ICW Mobile

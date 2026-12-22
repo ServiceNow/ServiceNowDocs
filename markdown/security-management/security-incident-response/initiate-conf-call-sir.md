@@ -18,7 +18,7 @@ Using conference call, security analysts can collaborate with other analysts and
 
 ## Before you begin
 
-Make sure you’ve done the installed and activated the following apps and plugins:
+Make sure you’ve installed and activated the following apps and plugins:
 
 -   Notify plugin \(com.snc.notify\).
 -   Notify UI Components for Configurable Workspaces app.

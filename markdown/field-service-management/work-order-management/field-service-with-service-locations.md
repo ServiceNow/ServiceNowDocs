@@ -8,7 +8,7 @@ product: Work Order Management
 classification: work-order-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Prepare work orders, Use, Field Service Management]
 ---
 
@@ -35,11 +35,13 @@ For more information, see [Set the default validation option for service locatio
 
 [Set the default validation option for service locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-default-validation-option-for-service-locations.md)
 
-[Add Service Locations functionality to a work order catalog item in the Customer Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configure-service-location-record-producer.md)
+[Add Service Locations to work order catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configure-service-location-record-producer.md)
 
 [Set the limit of maximum service locations added per day](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-max-locations-limit.md)
 
 [Set the default location on a map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/set-default-location-while-using-map.md)
 
 [Setting ad-hoc locations in work orders and work order tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/service-locations-work-orders.md)
+
+[Assign ad-hoc Service Locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/field-service-with-service-locations.md)
 

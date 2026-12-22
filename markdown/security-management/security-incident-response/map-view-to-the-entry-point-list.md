@@ -1,5 +1,5 @@
 ---
-title: Mapping View of the Associate Info to the entry point list
+title: Mapping view of the Associate Info to the entry point list
 description: Map the associated info view to the newly added entry point list using the Map Associated Info View action.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/map-view-to-the-entry-point-list.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configure SI design time investigation, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
-# Mapping View of the Associate Info to the entry point list
+# Mapping view of the Associate Info to the entry point list
 
 Map the associated info view to the newly added entry point list using the Map Associated Info View action.
 
@@ -24,7 +24,7 @@ Role required: admin
 
 ## Procedure
 
-1.  Click **Map Associated Info View** button on the **Entry Point Configs** page.
+1.  Select **Map Associated Info View** button on the **Entry Point Configs** page.
 
     \[Omitted image "map-associated-info-view.png"\] Alt text: Map associated info view
 
@@ -41,6 +41,8 @@ Role required: admin
 5.  Additionally, if required you can add or remove more associated lists using the **Edit Associated Info View**.
 
     You can also configure the entry point list layout using **Edit Entry Point List Layout** action. Add or remove columns from the slush bucket as desired, and save the form.
+
+    **Note:** Users with the sn\_si.admin role can use Edit Associated Info View and Edit Entry Point List Layout only if they also have the personalize\_list role. This role applies to list layouts on all tables, so assign it only to administrators who manage list layouts across the instance.
 
 
 **Parent Topic:**[Configure SI design time investigation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-investigation-canvas-records.md)

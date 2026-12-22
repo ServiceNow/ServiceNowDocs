@@ -46,6 +46,8 @@ Role required: wm\_admin
 
     For more information, see [Schedule Optimization properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/schedule-optimization-properties.md).
 
+    You can test your Beans.ai connection. For more information, see [Map Provider Integrations for Field Service Management: Configure Third-Party Map Providers \[KB2817991\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2817991).
+
 
 ## What to do next
 

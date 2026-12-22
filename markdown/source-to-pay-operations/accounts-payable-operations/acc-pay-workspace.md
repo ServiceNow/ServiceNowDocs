@@ -29,8 +29,8 @@ The Source-to-Pay Workspace supports global search, which enables you to search 
 
 The Source-to-Pay Workspace is automatically installed if any of the following applications are installed:
 
--   Accounts Payable Invoice Processing \(com.sn\_ap\_apm\)
--   Invoice Case Management \(com.sn\_ap\_cm\)
+-   Accounts Payable Invoice Processing \(sn\_ap\_apm\)
+-   Invoice Case Management \(sn\_ap\_cm\)
 
 ## End user and roles
 

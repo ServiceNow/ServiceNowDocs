@@ -25,7 +25,7 @@ Certain configuration steps are required to use Notify with an incident communic
 
 **Note:** The Conference Call Group number group is configured with conference call workflows by default.
 
--   **[Initiate a conference call from incident communication plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_IALaunchAConferenceCall.md)**  
+-   **[Initiate a conference call from an incident communication plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_IALaunchAConferenceCall.md)**  
 Use Notify to initiate a conference call from an incident communication plan by inviting one or more users.
 -   **[Join and end a conference call from incident communications management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/join-end-conference-call-from-icp.md)**  
 After a conference call is initiated, join the call to participate in the discussion or end the call when the conference is no longer required.

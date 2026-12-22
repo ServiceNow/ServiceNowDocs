@@ -1,6 +1,6 @@
 ---
 title: Connect ServiceNow Arc to MCP servers
-description: Connect MCP servers so Arc can use tools and data from other services, such as GitHub, Sentry, SerpApi, and Postman. Each server you connect adds capabilities to the agent, and you control which servers each sub-agent can use.
+description: Connect Model Context Protocol \(MCP\) servers so that Arc can use tools and data from other services, such as GitHub, Sentry, SerpApi, and Postman. Each server you connect adds capabilities to the agent, and you control which servers each sub-agent can use.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/connect-mcp-servers.html
 release: australia
@@ -13,7 +13,7 @@ breadcrumb: [Extend ServiceNow Arc, Use, ServiceNow Arc, Enable AI experiences]
 
 # Connect ServiceNow Arc to MCP servers
 
-Connect MCP servers so Arc can use tools and data from other services, such as GitHub, Sentry, SerpApi, and Postman. Each server you connect adds capabilities to the agent, and you control which servers each sub-agent can use.
+Connect Model Context Protocol \(MCP\) servers so that Arc can use tools and data from other services, such as GitHub, Sentry, SerpApi, and Postman. Each server you connect adds capabilities to the agent, and you control which servers each sub-agent can use.
 
 ## Before you begin
 
@@ -25,7 +25,7 @@ Role required: sn\_app\_arc.user
 
 Servers that your administrator provides appear first in the **Available** list, ready to connect. You can't edit or delete them, and the card shows the server's status instead of its URL. To see the URL, hover over the info icon on the card.
 
-**Note:** If your administrator deactivates a server, you can't connect to it unless your administrator activates it.
+**Note:** If your administrator deactivates a server, you can't connect to it until your administrator activates it again.
 
 ## Procedure
 
@@ -39,9 +39,9 @@ Servers that your administrator provides appear first in the **Available** list,
 
 4.  In the **Server URL** field, enter the server's URL.
 
-    For servers from the Available list, the name and URL are filled in for you.
+    For servers from the **Available** list, the name and URL are filled in for you.
 
-5.  Expand **Authentication \(optional\)** and enter the credentials if the server requires them.
+5.  If the server requires credentials, expand **Authentication \(optional\)** and enter them.
 
 6.  Select **Add &amp; Connect**.
 
@@ -50,11 +50,11 @@ Servers that your administrator provides appear first in the **Available** list,
 
 The server appears under **Configured**. If the connection succeeds, the agent can use the server's tools, and you can grant access to it when you create a sub-agent.
 
+If a server card shows **Error**, read the message on the card. For example, a message about a missing Authorization header means the server requires credentials. Select the edit icon, add the credentials under **Authentication \(optional\)**, and then select the connect icon.
+
 ## What to do next
 
 To reconnect, edit, or remove a server, select the connect, edit, or delete icon on its card under **Configured**.
-
-If a server card shows **Error**, read the message on the card. For example, a message about a missing Authorization header means the server requires credentials. Select the edit icon, add the credentials under **Authentication \(optional\)**, and then select the connect icon.
 
 **Parent Topic:**[Extend ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/extending-cowork.md)
 

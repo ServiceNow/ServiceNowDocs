@@ -42,13 +42,13 @@ For more information, see [Request Integration Hub](https://raw.githubuserconten
 
 ## Configuration
 
-Perform the following configuration for the communication channels you want use:
+Perform the following configuration for the communication channels you want to use:
 
 -   To configure the Conference Call Cisco Webex integration using the Notify communication channel, see [Configure Notify Cisco Webex Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/setup-cisco-webex-notify.md).
 
 -   To configure the Conference Call Zoom integration using the Notify communication channel, see [Configure Notify Zoom connector in Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/configure-notify-zoom-connector.md).
 
--   To configure the Conference Call Microsoft Teams integration using the pre-configured app, see [Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-multi-tenant.md).
+-   To configure the Conference Call Microsoft Teams integration using the pre-configured app, see [Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-multi-tenant.md).
 
 -   To configure the Conference Call Microsoft Teams integration using the self-configured app, see [Integrating Notify connector self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-single-tenant.md).
 

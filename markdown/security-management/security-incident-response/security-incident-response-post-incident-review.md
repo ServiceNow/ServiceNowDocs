@@ -16,7 +16,7 @@ breadcrumb: [Working with Security Incident Records, Use, Security Incident Resp
 
 Post incident review appears when an incident is moved to a Review state.
 
-For more detailed information on the conducting the post incident activities, see [Post incident review report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/new-post-incident-review-report.md)
+For more detailed information on conducting the post incident activities, see [Post incident review report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/new-post-incident-review-report.md)
 
 The Post incident review consists of the following sections:
 
@@ -39,12 +39,12 @@ Assessments
 
 </td><td>
 
-Assessment displays all the assessments that are associated with the security incident other assessments. The analyst will be able to take assessments and request assessments.-   **Take assessments**: Click on **Take assessments** to take the assessments \(if applicable\) and complete the assessment. Before completing the assessment, the security incident state is Ready to take and Due date of the incident is indicated in Red.
--   Request assessments: Click on **Request assessment** for any additional assessments and you can add the new users whom you want to request.
+Assessment displays all the assessments that are associated with the security incident other assessments. The analyst will be able to take assessments and request assessments.-   **Take assessments**: Select **Take assessments** to take the assessments \(if applicable\) and complete the assessment. Before completing the assessment, the security incident state is Ready to take and Due date of the incident is indicated in Red.
+-   Request assessments: Select **Request assessment** for any additional assessments and you can add the new users whom you want to request.
 
 **Note:** Users who had already requested will not appear in this section.
 
-Any assessment for this incident has been configured based on the conditions set on the Post Incident Review, it be either mandatory or optional.
+Any assessment for this incident has been configured based on the conditions set on the Post Incident Review, it can be either mandatory or optional.
 
 
 </td></tr><tr><td>

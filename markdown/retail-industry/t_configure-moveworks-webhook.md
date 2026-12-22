@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2025-07-01"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto integration overview, Configure, Retail]
+category: translation-type:source
 ---
 
 # Configure the ServiceNow Otto webhook connection

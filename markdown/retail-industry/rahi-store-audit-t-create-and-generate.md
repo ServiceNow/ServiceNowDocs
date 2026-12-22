@@ -9,6 +9,7 @@ last_updated: "2026-07-07"
 reading_time_minutes: 2
 keywords: [create audit plan, publish audit plan, store audit playbook, plan author]
 breadcrumb: [Manage Store Audit, Retail]
+category: translation-type:source
 ---
 
 # Create and publish an audit plan

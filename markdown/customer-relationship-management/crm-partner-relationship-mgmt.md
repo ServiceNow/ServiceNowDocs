@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-04-28"
 reading_time_minutes: 4
 breadcrumb: [Data management, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Partner Relationship Management

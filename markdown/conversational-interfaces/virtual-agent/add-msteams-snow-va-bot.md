@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Integrate, Virtual agent, MSTeams, Microsoft, Teams, sn\_va\_teams]
 breadcrumb: [Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Integrate ServiceNow Virtual Agent with Microsoft Teams
@@ -55,7 +56,7 @@ Any time you create and publish a bot, every user receives all changes you've ma
 
 8.  If the selected tenant has already been assigned to Virtual Agent, you must first uninstall from the previously associated instance.
 
-    **Note:** Starting from Tokyo release, if your Microsoft Teams tenant is already associated with another ServiceNow instance. If you intend to associate it with a new instance, then you're asked to contact the administrator to first uninstall it from the previously associated instance. For more information, see [Override Microsoft Teams integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/override-msteams-install.md).
+    **Note:** If your Microsoft Teams tenant is already associated with another ServiceNow instance. If you intend to associate it with a new instance, then you're asked to contact the administrator to first uninstall it from the previously associated instance. For more information, see [Override Microsoft Teams integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/override-msteams-install.md).
 
     \[Omitted image "msteams-new-proceed-uninstall.png"\] Alt text: Microsoft Teams integration tenant association removal message.
 
@@ -79,6 +80,9 @@ If you would like to integrate your ServiceNow® instance with another Microsoft
 .
 
 For more information, see [Manage the ServiceNow Virtual Agent integration with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-va-teams.md).
+
+-   **[Integrating Virtual Agent with Microsoft Teams using the self-configured bot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/va-integ-teams-self-configured-bot.md)**  
+You can integrate Virtual Agent with Microsoft Teams by configuring your own bots. The self-configured method provides another way for customers to enable the integration without installing the default Now Virtual Agent app that is published on the Microsoft Store. Unlike the pre-published app, the self-configured bot bypasses the collaboration proxy architecture.
 
 **Parent Topic:**[Integrate Virtual Agent with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/va-integ-msteams.md)
 

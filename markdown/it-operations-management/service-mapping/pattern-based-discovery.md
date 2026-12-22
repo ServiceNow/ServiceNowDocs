@@ -1,6 +1,6 @@
 ---
 title: Pattern-based discovery in Service Mapping
-description: Pattern-based discovery is the main method of Service Mapping collecting data about devices and applications used in application services. After Service Mapping collects data, it then creates a map of application services and stores the collected data in the CMDB.
+description: Pattern-based discovery is the main method of Service Mapping collecting data about devices and applications used in service instances. After Service Mapping collects data, it then creates a map of service instances and stores the collected data in the CMDB.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/pattern-based-discovery.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Choose the right method for discovering and mapping services, Explo
 
 # Pattern-based discovery in Service Mapping
 
-Pattern-based discovery is the main method of Service Mapping collecting data about devices and applications used in application services. After Service Mapping collects data, it then creates a map of application services and stores the collected data in the CMDB.
+Pattern-based discovery is the main method of Service Mapping collecting data about devices and applications used in service instances. After Service Mapping collects data, it then creates a map of service instances and stores the collected data in the CMDB.
 
 ServiceNow applications refer to devices and applications that comprise a service instance as configuration items \(CIs\).
 

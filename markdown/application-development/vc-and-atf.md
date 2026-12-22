@@ -10,6 +10,7 @@ reading_time_minutes: 2
 keywords: [vibe coding, AI-assisted development, automated testing, test generation, application development, quality assurance]
 audience: developer
 breadcrumb: [Develop, Agentic development, Agentic development on the ServiceNow AI Platform, Building applications]
+category: testing
 ---
 
 # Testing agentically developed apps

@@ -5,11 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/access-autonomous-engineer.html
 release: australia
 topic_type: concept
-last_updated: "2026-09-23"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
 keywords: [Autonomous Engineer, Build Agent, ServiceNow Studio, access, chat panel, mode selector]
 audience: programmer
 breadcrumb: [Use, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
+category: AI-assisted application development
 ---
 
 # Accessing Autonomous Engineer
@@ -22,8 +23,9 @@ Autonomous Engineer must be installed on your instance before you can access it.
 
 **Note:**
 
--   Currently, only admins have permissions to use Build Agent.
--   Autonomous Engineer is a separate application available in the ServiceNow Store. Installing Autonomous Engineer also installs Build Agent as a dependency. Installing Build Agent alone does not install Autonomous Engineer.
+-   An admin must turn on the Autonomous Engineer skills and the Build Agent skills in AI Admin Hub before you can use Autonomous Engineer. For more information, see [Install Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/install-autonomous-engineer.md).
+-   Currently, only adminsand users with the delegated admin permission have permissions to use Build Agent.
+-   Users who have the delegated admin permission can use Autonomous Engineer only for the application scopes that they administer.
 
 ## Opening Autonomous Engineer
 
@@ -32,6 +34,10 @@ When you open ServiceNow Studio, the Build Agent chat panel runs in Build Agent 
 \[Omitted image "ba-sns-select-plan-mode.png"\] Alt text: Autonomous Engineer option selected from the Build Agent mode selector.
 
 After you select Autonomous Engineer, the chat panel updates to reflect the planning interface. Enter your requirements to begin the planning phase. For information on what to do next, see [Using Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-using-autonomous-engineer.md).
+
+## PDIs and Autonomous Engineer
+
+Autonomous Engineer is not currently supported and should not be used in Personal Developer Instance \(PDI\).
 
 **Parent Topic:**[Using Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ae-using-autonomous-engineer.md)
 

@@ -227,6 +227,8 @@ RU numbering direction
 Numbering sequence of rack units in the Rack view. Select one of the following.-   Top to bottom - Numbering sequence that starts at the top of a list.
 -   Bottom to top - Numbering sequence that starts at the bottom of a list.
 
+A rack or cabinet can override this value with its own **Rack Slot Sequence**. The default is **Bottom to top**.
+
 </td></tr><tr><td>
 
 Slot start number

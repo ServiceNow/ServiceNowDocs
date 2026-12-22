@@ -1,6 +1,6 @@
 ---
 title: Cost updates and calculation schedule
-description: Control Tower preserves recorded cost data and calculates cost and value on a daily schedule. These rules determine when a cost change takes effect and when it appears in your dashboards.
+description: Super Intelligence Control Tower preserves recorded cost data and calculates cost and value on a daily schedule. These rules determine when a cost change takes effect and when it appears in your dashboards.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mc-cost-updates-and-calculation-schedule.html
 release: australia
@@ -9,11 +9,12 @@ last_updated: "2026-09-24"
 reading_time_minutes: 1
 keywords: [cost configuration, historical data, scheduled job, value calculation, Control Tower]
 breadcrumb: [Cost, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Cost updates and calculation schedule
 
-Control Tower preserves recorded cost data and calculates cost and value on a daily schedule. These rules determine when a cost change takes effect and when it appears in your dashboards.
+Super Intelligence Control Tower preserves recorded cost data and calculates cost and value on a daily schedule. These rules determine when a cost change takes effect and when it appears in your dashboards.
 
 You can update a vendor's cost configuration at any time, such as when your vendor contract is renewed at a new rate. Control Tower applies these changes based on two rules: historical cost data is preserved, and cost and value calculations are performed on a daily schedule.
 

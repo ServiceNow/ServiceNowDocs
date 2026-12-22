@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/austral
 release: australia
 topic_type: reference
 last_updated: "2026-06-16"
-reading_time_minutes: 155
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 154
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia Patch 3
@@ -18,15 +18,13 @@ The Australia Patch 3 release contains important problem fixes.
     -   Build date: 06-12-2026\_1106
     -   Build tag: glide-australia-02-11-2026\_\_patch3-05-25-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
 **Note:** This ServiceNow AI Platform® major family release is now available in ServiceNow's Regulated Market environments. For more information about services available in isolated environments, see [KB0743854](https://support.servicenow.com/kb_view.do?sysparm_article=KB0743854).
 
 For a downloadable, sortable version of the fixed problems in this release, click [here](https://downloads.docs.servicenow.com/enus/australia/rn/patches/PRBs-A03.00.xlsx).
-
-## Overview
 
 Australia Patch 3 includes 502 problem fixes in various categories. The chart below shows the top 10 problem categories included in this patch.
 
@@ -53,11 +51,6 @@ Australia Patch 3 includes fixes for security-related problems that affected cer
 
     The ServiceNow® Clone Admin Console application copies data and metadata from one ServiceNow instance to another ServiceNow instance to easily synchronize your instances. Clone Admin Console was enhanced and updated in the Australia release.
 
--   **[Code Signing actions and required roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/cs-actions-roles.md)**
--   **[Create a Universal Request from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/create-universal-request.md)**
-
-
-
 -   **[Data snapshots and multiple breakdowns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-intelligence/multi-level-breakdowns.md)**
 
     If you have Australia Patch 3 or later, the plugin is installed automatically on qualified instances.
@@ -69,10 +62,6 @@ Australia Patch 3 includes fixes for security-related problems that affected cer
 -   **[Deactivate a pre-release feature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/deactivate-prerelease-feature.md)**
 
     Deactivate a pre-release feature if it is not working as expected or if you no longer need the feature.
-
--   **[Feature Preview Program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/feature-preview-program.md)**
-
-    The Feature Preview Program provides access to pre-release capabilities on your instance. You can activate, test, and provide feedback on individual features before they are generally available.
 
 -   **[Hermes background jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/hermes-settings-background-jobs.md)**
 
@@ -98,13 +87,14 @@ Australia Patch 3 includes fixes for security-related problems that affected cer
 
     View, modify, and manage configuration properties that control the behavior of Hermes Messaging Service. You can update property values, manage background job states, or adjust settings where automated detection is unavailable.
 
--   **[Performance Analytics release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/performance-analytics-rn.md)**
 -   **[Reviewing prediction errors with the Observability Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/prediction-errors-observability-dashboard.md)**
 
     View this table's records directly by entering `ml_predictor_error_logs.list` in the navigator.
 
 -   **[ServiceNow AI Platform core feature release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/core-platform-rn.md)**
-    -       -   Use the Feature Preview Program to choose which pre-release capabilities to activate and test on your instance.
+
+    Use the Feature Preview Program to choose which pre-release capabilities to activate and test on your instance.
+
 -   **[Theming for AI Search in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-user-interface/ais-sp-css-vars.md)**
 
     `transparent`
@@ -9397,11 +9387,13 @@ The 'TS Index Stats' job is pulling 45 million records from syslog and caused an
 
 Unless any exceptions are noted, you can safely upgrade to this release version from any of the versions listed below. These prior versions contain PRB fixes that are also included with this release. Be sure to upgrade to the latest listed patch that includes all of the PRB fixes you are interested in.
 
+-   [Australia Patch 2 Hotfix 2a](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3108234)
+-   [Australia Patch 2 Hotfix 1a](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3081896)
 -   [Australia Patch 2 Hotfix 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-2-hf-1.md)
 -   [Australia Patch 2](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-2.md)
 -   [Australia Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-1.md)
 -   [Australia security and notable fixes](https://www.servicenow.com/docs/r/release-notes/australia-security-notables.html)
 -   [All other Australia fixes](https://www.servicenow.com/docs/r/release-notes/australia-all-other-fixes.html)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

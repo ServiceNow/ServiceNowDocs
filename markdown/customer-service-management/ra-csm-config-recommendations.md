@@ -1,18 +1,18 @@
 ---
-title: Creating guidance and field recommendation in Recommended Actions
-description: Create guidances and field recommendations that you can use to configure recommended actions.
+title: Creating guidance in Recommended Actions
+description: Create guidances that you can use to configure recommended actions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/ra-csm-config-recommendations.html
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Configuring the Recommended Actions application, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
 ---
 
-# Creating guidance and field recommendation in Recommended Actions
+# Creating guidance in Recommended Actions
 
-Create guidances and field recommendations that you can use to configure recommended actions.
+Create guidances that you can use to configure recommended actions.
 
 ## Configuring guidances
 
@@ -81,10 +81,4 @@ Options to customize the following items in the UI Builder: -   **Preview experi
 -   **Detail experience**: The detail experience of the guidance includes the drill down actions. It opens in the contextual side panel or in a subtab.
 
 </td></tr></tbody>
-</table>## Configuring field recommendations
-
-Field recommendation suggests a value for a field in the record form. Creating a field recommendation involves two main steps:
-
--   Selecting the inputs for the recommendation.
--   Creating the instructions about how to use those inputs.
-
+</table>

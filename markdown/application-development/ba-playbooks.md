@@ -1,6 +1,6 @@
 ---
 title: Playbook authoring with Build Agent and Autonomous Engineer
-description: Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+description: Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ba-playbooks.html
 release: australia
@@ -10,13 +10,14 @@ reading_time_minutes: 2
 keywords: [playbook, playbook authoring, build agent playbook, playbook designer, fluent playbook, playbook launcher, runtime permissions, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: developer
 breadcrumb: [Explore, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Playbook authoring with Build Agent and Autonomous Engineer
 
-Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+Use Build Agent and Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 
-Build Agent and Autonomous Engineer can generate and configure Playbook Designer artifacts from a conversation. Describe the playbook structure, activity logic, or configuration you need, and Build Agent or Autonomous Engineer produces the corresponding records and settings on your instance.
+Build Agent and Autonomous Engineer can generate and configure Playbook Designer artifacts from a chat. Describe the playbook structure, activity logic, or configuration you need, and Build Agent or Autonomous Engineer produces the corresponding records and settings on your instance.
 
 For more information on playbooks, see [Exploring Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/process-automation-designer.md).
 

@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Playbook activity state mapping, Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Playbook activity state mapping, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Playbook activity state-mapping rules
@@ -52,6 +52,4 @@ The **Experience Status to Activity State** tab controls which activity state is
 Default playbook activity states will always be set.
 
 \[Omitted image "activity-state-mapping-card.png"\] Alt text: Default activity states in a drop-down for the Activity Card Value field
-
-**Parent Topic:**[Playbook activity state mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/playbook-activity-state-mapping.md)
 

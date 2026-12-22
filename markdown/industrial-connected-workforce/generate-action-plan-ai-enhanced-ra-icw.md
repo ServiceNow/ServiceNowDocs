@@ -9,6 +9,7 @@ last_updated: "2026-04-25"
 reading_time_minutes: 1
 keywords: [action plan, AI enhanced recommended actions, Industrial Connected Workspace, Digital Factory Workspace, ICW, Deviation remediation]
 breadcrumb: [Use, AI Enhanced Recommended Actions for ICW, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Generate an action plan to resolve a deviation in the Digital Factory Workspace

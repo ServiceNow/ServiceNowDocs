@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/now-assist-center-automation-discovery-setup.html
 release: australia
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Agent Advisor]
 breadcrumb: [Configure, AI Agent Advisor, AI Admin Center, Enable AI experiences]

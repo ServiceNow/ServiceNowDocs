@@ -9,7 +9,7 @@ classification: service-reliability-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Manually create an SRM change task
@@ -18,7 +18,7 @@ Create a change task to implement a controlled process for modifying approved an
 
 ## Before you begin
 
-For general information on Change requests, see .
+For general information on Change requests, see [Using Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/using-change-management.md).
 
 Role required: srm\_manager, srm\_responder, or srm\_admin
 
@@ -30,7 +30,7 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  Select **Reliability tasks** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability tasks icon\).
+2.  Select **Reliability activity** \(\[Omitted image "icon-sr-reliability-tasks.png"\] Alt text: Reliability activity icon\).
 
 3.  Select the **Changes** tab.
 
@@ -65,5 +65,5 @@ Role required: srm\_manager, srm\_responder, or srm\_admin
     For more information on **State** in Change requests, see, [SRM change request states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-change-request-states.md)
 
 
-**Parent Topic:**[Working with SRM reliability tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
+**Parent Topic:**[Working with SRM reliability activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
 

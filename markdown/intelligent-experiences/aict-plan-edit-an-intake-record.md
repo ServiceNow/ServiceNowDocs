@@ -8,6 +8,7 @@ topic_type: task
 last_updated: "2026-04-23"
 reading_time_minutes: 1
 breadcrumb: [Prioritize AI plan intake, Use, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Manage intake records
@@ -20,7 +21,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home 2.0**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home 2.0**.
 
 2.  Expand the **Plan** menu and select **Prioritize**.
 

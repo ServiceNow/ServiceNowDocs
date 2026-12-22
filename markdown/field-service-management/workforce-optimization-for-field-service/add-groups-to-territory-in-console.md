@@ -28,7 +28,9 @@ You can add qualification or dispatch groups only to an **Assignment Territory**
 
 1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory Planning Console**.
 
-2.  In the Territories panel, select the desired territory.
+    Alternatively, navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
+
+2.  Select the desired assignment territory.
 
     The territory record appears.
 

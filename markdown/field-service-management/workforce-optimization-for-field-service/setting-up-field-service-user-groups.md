@@ -278,7 +278,7 @@ Role required: wm\_admin
 
 5.  Use the following tabs to add additional information to the agent user group.
 
-<table><tbody><tr><td id="d110369e429">
+<table><tbody><tr><td id="d113765e429">
 
 **Roles**
 
@@ -288,7 +288,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AssignRoleToGroup.md).
 
-</td></tr><tr><td id="d110369e458">
+</td></tr><tr><td id="d113765e458">
 
 **Group Members**
 
@@ -298,7 +298,7 @@ Assign one or more agents from the list of available agents to the user group.
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AddAUserToAGroup.md).
 
-</td></tr><tr><td id="d110369e477">
+</td></tr><tr><td id="d113765e477">
 
 **Groups**
 
@@ -306,7 +306,7 @@ Assign one or more agents from the list of available agents to the user group.
 
 Create a child user group.
 
-</td></tr><tr><td id="d110369e486">
+</td></tr><tr><td id="d113765e486">
 
 **Skills**
 
@@ -316,7 +316,7 @@ Assign one or more skills from the list of available skills to the user group.
 
  For more information on assigning skills, see [Manage Field Service and Customer Service skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/field-service-manager-agent-skills.md).
 
-</td></tr><tr><td id="d110369e508">
+</td></tr><tr><td id="d113765e508">
 
 **Locations Covered**
 
@@ -326,7 +326,7 @@ Assign one or more locations from the list of locations to the user group.
 
  For more information on assigning locations to a group, see [Assign a location to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/c_TerritoryManagement.md).
 
-</td></tr><tr><td id="d110369e531">
+</td></tr><tr><td id="d113765e531">
 
 **Covered by Dispatch Groups**
 
@@ -336,7 +336,7 @@ Assign one or more dispatch groups to the agent user group.
 
  **Important:** The agent user group must be covered by a dispatch group that covers the same locations. If this relationship is missing, the system can't create work order tasks for the group and displays the message *The agent or group does not satisfy task qualification criteria. You must enable Allow assignment override to proceed further.*
 
-</td></tr><tr><td id="d110369e548">
+</td></tr><tr><td id="d113765e548">
 
 **Product Models**
 
@@ -368,7 +368,7 @@ Role required: wm\_admin
 
 5.  Use the following tabs to add additional information to the agent user group.
 
-<table id="choicetable_d42_kbh_3xb"><tbody><tr><td id="d110369e671">
+<table id="choicetable_d42_kbh_3xb"><tbody><tr><td id="d113765e671">
 
 **Roles**
 
@@ -378,7 +378,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AssignRoleToGroup.md).
 
-</td></tr><tr><td id="d110369e700">
+</td></tr><tr><td id="d113765e700">
 
 **Group Members**
 
@@ -388,7 +388,7 @@ Assign one or more qualifiers from the list of available qualifiers to the user 
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AddAUserToAGroup.md).
 
-</td></tr><tr><td id="d110369e719">
+</td></tr><tr><td id="d113765e719">
 
 **Groups**
 
@@ -396,7 +396,7 @@ Assign one or more qualifiers from the list of available qualifiers to the user 
 
 Create a child user group.
 
-</td></tr><tr><td id="d110369e728">
+</td></tr><tr><td id="d113765e728">
 
 **Locations Covered**
 
@@ -432,7 +432,7 @@ Role required: admin
 
     For more information about Field Service Roles, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md).
 
-<table id="choicetable_qrz_byd_hxb"><tbody><tr><td id="d110369e875">
+<table id="choicetable_qrz_byd_hxb"><tbody><tr><td id="d113765e875">
 
 **Roles**
 
@@ -442,7 +442,7 @@ Assign one or more roles from the list of available roles to the user group.
 
  For more information on roles and assigning them to user groups, see [Roles installed with Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/r_UserRoleInstallWFieldSrvMgmnt.md) and [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_AssignRoleToGroup.md) .
 
-</td></tr><tr><td id="d110369e904">
+</td></tr><tr><td id="d113765e904">
 
 **Group Members**
 
@@ -452,7 +452,7 @@ Assign one or more dispatchers from the list of available dispatchers to the use
 
  For more information on assigning group members, see [Add a user to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_CreateAGroup.md).
 
-</td></tr><tr><td id="d110369e923">
+</td></tr><tr><td id="d113765e923">
 
 **Groups**
 
@@ -460,7 +460,7 @@ Assign one or more dispatchers from the list of available dispatchers to the use
 
 Create a child user group.
 
-</td></tr><tr><td id="d110369e932">
+</td></tr><tr><td id="d113765e932">
 
 **Locations Covered**
 
@@ -470,7 +470,7 @@ Assign one or more locations from the list of locations to the dispatcher user g
 
  For more information on assigning locations to a group, see [Assign a location to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/c_TerritoryManagement.md).
 
-</td></tr><tr><td id="d110369e951">
+</td></tr><tr><td id="d113765e951">
 
 **Assignment Groups Covered\|**
 

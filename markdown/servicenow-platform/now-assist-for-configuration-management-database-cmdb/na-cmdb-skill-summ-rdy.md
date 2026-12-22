@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Summarize CMDB readiness skill, ServiceNow Otto for CMDB, CMDB success advisor dashboard, summarize dashboard data, remediation actions]
-breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
 # Summarize CMDB readiness with the ServiceNow Otto skill
@@ -63,15 +63,15 @@ The summary also applies the following rules when ranking and presenting issues:
 
 6.  Provide feedback, copy the response text to the clipboard, or refresh the response.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d216297e337">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d222664e337">
 
 Option
 
-</th><th align="left" id="d216297e340">
+</th><th align="left" id="d222664e340">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d216297e346">
+</th></tr></thead><tbody><tr><td id="d222664e346">
 
 **Provide feedback for the summary**
 
@@ -79,7 +79,7 @@ Procedure
 
 If you think that the response was helpful, select thumbs-up \[Omitted image "icon-thumbs-up.png"\]. If you think that it wasn’t helpful, select thumbs-down \[Omitted image "icon-thumbs-down.png"\].This feedback improves the agentic AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated response and stores it in the agentic AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d216297e361">
+</td></tr><tr><td id="d222664e361">
 
 **Copy the summary**
 
@@ -87,7 +87,7 @@ If you think that the response was helpful, select thumbs-up \[Omitted image "ic
 
 Select the copy to clipboard icon \[Omitted image "icon-clipboard.png"\] to use the response information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d216297e372">
+</td></tr><tr><td id="d222664e372">
 
 **Refresh the summary**
 

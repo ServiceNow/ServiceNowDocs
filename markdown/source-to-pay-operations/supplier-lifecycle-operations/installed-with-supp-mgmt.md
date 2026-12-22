@@ -8,7 +8,7 @@ product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Install Supplier Case Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
@@ -16,7 +16,7 @@ breadcrumb: [Install Supplier Case Management, Configure, Supplier Lifecycle Ope
 
 Several types of components are installed with activation of Supplier Case Management, including tables and user roles.
 
-The user roles and tables, even though installed along with Supplier Case Management, reside in the Supplier Common Architecture application. For more information, see [Supplier Common Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supplier-common.md).
+The user roles and tables, even though installed along with Supplier Case Management, reside in the Supplier Common Architecture application. For information about the application where these roles and tables reside, see [Supplier Common Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supplier-common.md).
 
 **Note:** The following roles are installed with Finance Common Architecture \(com.sn\_fin\), which is installed as a dependent plugin:
 
@@ -25,7 +25,7 @@ The user roles and tables, even though installed along with Supplier Case Manage
 
 ## Roles installed
 
-**Note:** The Supplier Collaboration Portal is designed for external supplier users. To access it, users must have the Supplier Contact \[sn\_slm.contact\] or Supplier Administrator \[sn\_slm.admin\] role. Users who have only internal roles, such as Supplier Manager \[sn\_slm.manager\], Supplier Owner \[sn\_slm.owner\], Supplier Fulfiller \[sn\_slm.fulfiller\], or Supplier Agent \[sn\_slm.agent\], can't access the portal. A user can't hold both an internal role and an external role, such as Supplier Manager plus Supplier Contact.
+**Note:** The Supplier Collaboration Portal serves external supplier users. To access it, users must have the Supplier Contact \[sn\_slm.contact\] or Supplier Administrator \[sn\_slm.admin\] role. Users who have only internal roles, such as Supplier Manager \[sn\_slm.manager\], Supplier Owner \[sn\_slm.owner\], Supplier Fulfiller \[sn\_slm.fulfiller\], or Supplier Agent \[sn\_slm.agent\], can't access the portal. A user can't hold both an internal role and an external role, such as Supplier Manager plus Supplier Contact.
 
 <table id="table_u1t_gb1_wdb"><thead><tr><th>
 
@@ -126,7 +126,7 @@ The supplier manager can do everything the supplier owner can do, plus users wit
 
 </td></tr><tr><td>
 
-Supplier Agentsn\_slm.agent
+Supplier Agent\[sn\_slm.agent\]
 
 </td><td>
 
@@ -166,8 +166,34 @@ The KPI admin can define, manage, and analyze KPIs​.
 
 sn\_kpi.user
 
+</td></tr><tr><td>
+
+KPI Data Owner\[sn\_kpi.data\_owner\]
+
+</td><td>
+
+Users with this role can view KPIs and enter data for KPI data collection tasks.**Note:** This role is available only when Supplier Relationship Performance Management \(SRPM\) is installed.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Supplier Case Reader\[sn\_slm.case\_reader\]
+
+</td><td>
+
+Users with this role have read-only access to supplier cases.
+
+</td><td>
+
+None
+
 </td></tr></tbody>
-</table>## Tables installed
+</table>**Note:** Users who can view a supplier case can't always see the **Playbook** tab on that case. For example, users with the Supplier Agent \[sn\_slm.agent\] role can view all supplier cases, but they see the **Playbook** tab only on the cases that are assigned to them or that they opened or requested. Only users with the admin or Supplier Administrator \[sn\_slm.admin\] role see the tab on all supplier cases. For the **Playbook** tab visibility rules for each role, see [Managing supplier cases from the Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/managing-cases.md).
+
+## Tables installed
 
 **Note:** The Supplier Payment Information \[sn\_fin\_supplier\_payment\] table, which stores the bank account records of the suppliers, is installed with the Finance Common Architecture \(com.sn\_fin\) application.
 
@@ -217,7 +243,7 @@ Supplier Contact \[sn\_slm\_supplier\_m2m\_contact\]
 
 </td><td>
 
-Stores the supplier contact and supplier records. It is used for the M2M mapping of one contact with many suppliers.
+Stores the supplier contact and supplier records. It is used for the many-to-many \(M2M\) mapping of one contact with many suppliers.
 
 </td></tr><tr><td>
 
@@ -233,7 +259,7 @@ Supplier Task \[sn\_slm\_task\]
 
 </td><td>
 
-Stores the tasks of the suppliers. Extends the Service Task \(sn\_spend\_sdc\_service\_task\) table.
+Stores the tasks of the suppliers. Extends the Service Task \[sn\_spend\_sdc\_service\_task\] table.
 
 </td></tr><tr><td>
 

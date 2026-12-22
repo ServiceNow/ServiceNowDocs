@@ -1,20 +1,21 @@
 ---
 title: Operational Technology Unified Map experience in the Industrial Workspace
-description: The Operational Technology \(OT\) Unified Map available in the Industrial Workspace provides a unified experience to view the relationships between devices and other configuration items \(CIs\), and view related items, like OT incidents and change requests.
+description: The Operational Technology \(OT\) Unified Map available in the Industrial Workspace shows the relationships between devices and other configuration items \(CIs\) and related items, like OT incidents and change requests.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/industrial-workspace/unified-maps-experience-iw.html
 release: australia
 product: Industrial Workspace
 classification: industrial-workspace
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-12-11"
+reading_time_minutes: 2
+keywords: [Unified Map, Unified Map experience]
 breadcrumb: [Explore, Industrial Workspace, Operational Technology]
 ---
 
 # Operational Technology Unified Map experience in the Industrial Workspace
 
-The Operational Technology \(OT\) Unified Map available in the Industrial Workspace provides a unified experience to view the relationships between devices and other configuration items \(CIs\), and view related items, like OT incidents and change requests.
+The Operational Technology \(OT\) Unified Map available in the Industrial Workspace shows the relationships between devices and other configuration items \(CIs\) and related items, like OT incidents and change requests.
 
 ## Unified Map overview
 
@@ -22,7 +23,7 @@ The OT Unified Map experience shows a hierarchical map of CIs and their relation
 
 \[Omitted image "ot-um-horizontal.png"\] Alt text: Unified map for an equipment model entity in the Industrial Workspace
 
-You can access a Unified Map in the following locations in the Industrial Workspace.
+You can access a Unified Map in the following locations in the Industrial Workspace:
 
 -   ISA record in the Equipment Model Manager
 -   OT incident record
@@ -89,9 +90,13 @@ Changes \[Omitted image "changes-unified-map.png"\] Alt text:
 History of changes made to the Unified Map.
 
 </td></tr></tbody>
-</table>For more information about configuring the OT Unified Maps experience, see [Setting up the Operational Technology Unified Map experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/setting-up-unified-maps-experience.md).
+</table>## What to do next
 
 For more information about viewing an OT Unified Map, see [View an Operational Technology Unified Map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/view-ot-unified-map.md).
+
+For more information about configuring the OT Unified Maps experience, see [Setting up the Operational Technology Unified Map experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/setting-up-unified-maps-experience.md).
+
+For information about Unified Map inclusions, see [Operational Technology Unified Map inclusion rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/unified-maps-inclusion-rules.md).
 
 **Parent Topic:**[Exploring the Industrial Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/exploring-industrial-workspace.md)
 

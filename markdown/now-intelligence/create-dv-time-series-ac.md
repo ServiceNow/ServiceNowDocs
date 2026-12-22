@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 12
+keywords: [time series visualization, area or spline visualization, trend analysis]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

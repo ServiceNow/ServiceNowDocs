@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-04-06"
 reading_time_minutes: 1
 breadcrumb: [Configure assistants overview, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure processing messages

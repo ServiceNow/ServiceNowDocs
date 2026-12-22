@@ -27,7 +27,7 @@ Role required: One of the following roles:
 
 ## About this task
 
-An account can have multiple contacts but a contact can be associated with only one account. A contact can have one or more associated assets and service contracts. A contact can also have a user ID and can log in to the customer portal.
+An account can have multiple contacts and a contact can be associated with multiple accounts within and outside an Account Hierarchy. A contact can have one or more associated assets and service contracts. A contact can also have a user ID and can log in to the customer portal.
 
 **Note:** A contact is a user in the system. If you create a contact, that person is also added to the User table \(sys\_user\).
 

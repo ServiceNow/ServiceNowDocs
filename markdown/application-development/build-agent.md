@@ -5,25 +5,27 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/build-agent.html
 release: australia
 topic_type: reference
-last_updated: "2026-10-28"
-reading_time_minutes: 4
-keywords: [Build Agent, AI agent, autonomous AI, application development, ServiceNow applications, conversational interface, natural language, application lifecycle management, ServiceNow Otto, AI Agents, generative AI, agentic AI]
+last_updated: "2026-12-02"
+reading_time_minutes: 5
+keywords: [Build Agent, AI agent, autonomous AI, application development, ServiceNow applications, conversational interface, chat interface, natural language, application lifecycle management, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 audience: programmer
 breadcrumb: [Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
+category: AI-assisted application development
 ---
 
 # Build Agent
 
 The ServiceNow® Build Agent application is an autonomous AI agent that creates and updates ServiceNow applications from natural language prompts. You can also use Build Agent to get answers to general ServiceNow development questions.
 
-Build Agent is available in ServiceNow Studio and the ServiceNow IDE. It appears as a chat panel with a multi-turn conversation interface. Use Build Agent to do the following:
+Build Agent is available in ServiceNow Studio and the ServiceNow IDE. It appears as a chat panel with a multi-turn chat interface. Use Build Agent to do the following:
 
 -   Create and edit ServiceNow applications from natural language prompts.
 -   Design flows, create catalog items, and create Automated Test Framework \(ATF\) tests.
 -   Refactor tables, explain and document code, fix errors, and run queries.
 -   Get answers to ServiceNow development questions.
 
-**Note:** You can use Build Agent if you have the admin role.
+**Note:** You can use Build Agent if you have the admin role.Users who have the delegated admin permission for an application can also use Build Agent for that application's scope.Users who have the read-only role are limited to Read mode in Build Agent, even if they have the admin role. For more information, see .
 
 ## Get started
 

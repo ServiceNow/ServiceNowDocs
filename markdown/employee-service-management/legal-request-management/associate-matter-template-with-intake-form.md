@@ -7,9 +7,11 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Add an intake form to a practice area, Create or modify a practice area, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Associate a matter template with an intake form
@@ -36,15 +38,15 @@ When [an existing matter template is updated and published](https://raw.githubus
 
 4.  In the Matter Template related list, associate an existing matter template or create and associate a new matter template.
 
-<table id="choicetable_tbn_1k5_t4b"><thead><tr><th align="left" id="d310112e111">
+<table id="choicetable_tbn_1k5_t4b"><thead><tr><th align="left" id="d317027e115">
 
 Option
 
-</th><th align="left" id="d310112e114">
+</th><th align="left" id="d317027e118">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d310112e120">
+</th></tr></thead><tbody><tr><td id="d317027e124">
 
 **Associate an existing matter template**
 
@@ -55,7 +57,7 @@ Steps
 3.  Click **Save**.
 
 
-</td></tr><tr><td id="d310112e153">
+</td></tr><tr><td id="d317027e157">
 
 **Create a template and associate it with the intake form**
 

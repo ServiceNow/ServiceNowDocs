@@ -9,6 +9,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 5
 keywords: [inherent risk, control effectiveness, residual risk, risk aggregation, primary RAM, AI Risk and Compliance]
 breadcrumb: [Reviewing AI risk posture, Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Risk rating calculation
@@ -17,7 +18,7 @@ The inherent, control effectiveness, and residual ratings of an AI system come f
 
 ## How the system calculates risk scores
 
-AI Risk and Compliance calculates the risk scores of an AI system in two stages. First, a risk assessment scores each risk that belongs to the related entities of the AI system. Second, the Advanced Risk rollup engine aggregates the scores of those risks into one inherent rating, one control effectiveness rating for the AI system. For how the rollup works in general, see [Risk score rollup in Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/risk-rollup-ara-concept.md).
+AI Risk and Compliance calculates the risk scores of an AI system in two stages. First, a risk assessment scores each risk that belongs to the related entities of the AI system. Second, the Advanced Risk rollup engine aggregates the scores of those risks into one inherent rating, one control effectiveness rating for the AI system. For how the rollup works in general, see .
 
 For the formulas, rating bands, and rollup settings, see [AI risk score calculation reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-airc-ref-risk-score-calculation.md).
 

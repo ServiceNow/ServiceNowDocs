@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Managing an equipment model entity schedule
@@ -41,5 +41,5 @@ Create one or more maintenance schedules for an equipment model entity, edit an 
 -   **[Add a child schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/create-child-schedules.md)**  
 Add a child schedule to an existing equipment model entity schedule with the Industrial Process Manager application. When you make adjustments to the child schedule, it also applies to the parent schedule. For example, you might want to extend the scheduled time on a particular day or remove the holidays from a schedule.
 
-**Parent Topic:**[Configure the Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
+**Parent Topic:**[Industrial Process Manager configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
 

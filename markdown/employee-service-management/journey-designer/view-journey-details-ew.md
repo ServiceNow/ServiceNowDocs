@@ -19,9 +19,7 @@ Use the **Overview** tab on the Journey Details page in EmployeeWorks Web App to
 
 ## Before you begin
 
-Role required: sn\_jny.manager
-
-You must have permission to access the associated journey or lifecycle event.
+Role required: You must have permission to access the associated journey or lifecycle event.
 
 ## About this task
 

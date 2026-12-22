@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/itom-mcp-server-hla-ingest-setup.html
 release: australia
 topic_type: task
-last_updated: "2026-08-18"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 breadcrumb: [MID-less log ingestion for HLA, Use the ITOM MCP Server Console, AI in ITOM, IT Operations Management]
 ---
@@ -18,7 +18,7 @@ Create, configure, and activate MID-less log ingestion integrations for Health L
 
 Verify that:
 
--   The ITOM Gateway is set up and configured on your ServiceNow instance. For more information, see [MID-less log streaming via ITOM Gateway in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/health-log-analytics/hla-midless-streaming.md).
+-   The ITOM Gateway is deployed on your ServiceNow instance. For more information, see [MID-less log streaming via ITOM Gateway in Health Log Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/health-log-analytics/hla-midless-streaming.md). If ITOM Gateway streaming isn't enabled yet, the MCP Client detects this and prompts for your consent to enable it automatically.
 -   The ITOM MCP Server Console is active on your instance.
 -   Your MCP Client application is connected to the ITOM MCP Server Console with valid OAuth credentials.
 -   The Health Log Analytics plugin is installed on your instance.

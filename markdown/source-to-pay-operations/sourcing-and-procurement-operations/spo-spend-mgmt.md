@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-05-15"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [spend and savings management, category management, savings opportunity, category taxonomy, sn\_spend\_mgmt]
 breadcrumb: [Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Spend and Savings Management

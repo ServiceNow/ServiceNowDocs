@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [age breakdown, age in days, bucket group ranges]
 breadcrumb: [Create a breakdown mapping on a breakdown record, Automated breakdowns, Indicator breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

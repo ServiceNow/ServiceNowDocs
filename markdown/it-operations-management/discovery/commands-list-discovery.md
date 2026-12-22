@@ -7,7 +7,7 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 1
 breadcrumb: [Discovery reference, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -48,7 +48,11 @@ Command
 
 </td><td>
 
-The discovery command.
+The commands for which you want to test credentials. For example, `/api/v1/pods?limit=50` or `sudo dmidecode`.
+
+You can select only commands from the list of available commands.
+
+Starting with Pattern Designer Enhancements version 3.12.1, the maximum length is 4,000 characters.
 
 </td></tr><tr><td>
 

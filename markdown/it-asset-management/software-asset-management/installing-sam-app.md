@@ -45,7 +45,7 @@ ServiceNow Store
 
 </td><td>
 
-You are installing the SAM application without using the guided Product Hub experience, or your instance does not have the [Setup Hub](https://store.servicenow.com/store/app/4f085e4997e9831876b932471153afa8) \(sn\_ia\_base\) or ServiceNow Otto for Setup \(sn\_ia\) application installed.
+You are installing the SAM application without using the guided Product Hub experience, or your instance does not have the [Setup Hub](https://store.servicenow.com/store/app/4f085e4997e9831876b932471153afa8) \(sn\_ia\_base\) or Setup Agent \(sn\_ia\) application installed.
 
 </td></tr></tbody>
 </table>-   **[Product Hub for Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-product-hub.md)**  

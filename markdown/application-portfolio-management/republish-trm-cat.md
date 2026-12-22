@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Republish a TRM catalog after updates
@@ -44,8 +44,6 @@ You must republish a TRM catalog to reflect the changes such as updates to the T
 ## Result
 
 The knowledge base catalog reflects the latest TRM data and publishing configuration.
-
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/working-with-publishing-center.md)
 
 **Related topics**  
 

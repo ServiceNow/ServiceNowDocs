@@ -16,6 +16,8 @@ This AI agent generates a post-incident review report for the user to review and
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 A post-incident review \(PIR\) report is a comprehensive document created after a major incident or disruption has been resolved. Its purpose is to analyze what happened, understand the root causes, and assess the impact of the incident, while also providing actionable recommendations for preventing future occurrences. The report should contain 4 sections: Executive Summary section, Customer / Service Impact section, Detailed Technical Summary section, and Action items &amp; Prevention section.
 
 1.  Collect the details about the major incident, including short description, description, assignment group, assigned to, category, subcategory, service, configuration item, resolution notes, business impact, and activities.

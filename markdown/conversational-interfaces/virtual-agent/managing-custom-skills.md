@@ -11,6 +11,7 @@ last_updated: "2026-03-24"
 reading_time_minutes: 2
 keywords: [Conversational, Action, Virtual Agent, Designer, GenAI]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Managing custom skills in Assistant Designer Asset library

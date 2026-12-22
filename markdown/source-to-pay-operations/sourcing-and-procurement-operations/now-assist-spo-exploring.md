@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-07-28"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Explore Now Assist for Sourcing and Procurement Operations]
 breadcrumb: [ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Explore ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)
@@ -78,13 +79,11 @@ For guidance on using these capabilities in ServiceNow Otto for SPO, see [Use Se
 
 ServiceNow Otto for SPO is also available in Virtual Agent, where it uses large language models \(LLMs\) and generative AI skills to enhance conversational experiences. These capabilities help improve deflection rates and reduce the manual effort required for Natural Language Understanding \(NLU\) topic discovery.
 
-For detailed information about ServiceNow Otto for Virtual Agent and how to use generative AI skills in your conversations, see [ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/now-assist-in-va-landing.md).
-
-To understand how you can interact with the Virtual Agent when ServiceNow Otto capabilities are enabled in your instance, see [Exploring ServiceNow Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/exploring-now-assist-va.md).
+For detailed information about ServiceNow Otto for Virtual Agent, including how to use generative AI skills in your conversations and interact with the Virtual Agent when ServiceNow Otto capabilities are enabled in your instance, see [Using ServiceNow® Otto for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/using-now-assist-in-va.md).
 
 During the Conversational Interfaces Assistants guided setup, a ServiceNow Otto assistant for Virtual Agent is created automatically. For more information about this assistant, see [LLM assistants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/llm-assistants.md).
 
-Domain separation is supported for ServiceNow Otto for Virtual Agent. For more information, see [ServiceNow® Otto for Virtual Agent domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/na-in-va-domain-separation.md).
+Domain separation is supported for ServiceNow Otto for Virtual Agent. For more information, see [Domain separation and Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/domain-separation-virtual-agent.md).
 
 -   **[Supporting information for ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/now-assist-spo-supporting-info.md)**  
 Get a quick overview of the important information that is related to the ServiceNow Otto for Sourcing and Procurement Operations \(SPO\) application.

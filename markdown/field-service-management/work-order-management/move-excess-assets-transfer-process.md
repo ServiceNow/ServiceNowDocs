@@ -34,15 +34,15 @@ Role required: wm\_agent or wm\_dispatcher
 
 5.  Move the part to be returned to the stockroom by doing one of the following actions.
 
-<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d111206e109">
+<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d114597e109">
 
 Option
 
-</th><th align="left" id="d111206e112">
+</th><th align="left" id="d114597e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d111206e118">
+</th></tr></thead><tbody><tr><td id="d114597e118">
 
 **Drop off**
 
@@ -53,7 +53,7 @@ Description
 3.  Select the quantity that you want to return.
 
 
-</td></tr><tr><td id="d111206e142">
+</td></tr><tr><td id="d114597e142">
 
 **View part details and then drop off**
 

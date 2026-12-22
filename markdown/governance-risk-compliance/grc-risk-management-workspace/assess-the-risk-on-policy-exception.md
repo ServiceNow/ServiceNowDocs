@@ -92,15 +92,15 @@ Value calculated after you select a residual likelihood and residual impact rati
 </td></tr></tbody>
 </table>5.  Perform one of the following actions.
 
-<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d333379e239">
+<table id="choicetable_qjq_2vw_x1b"><thead><tr><th align="left" id="d335743e239">
 
 Option
 
-</th><th align="left" id="d333379e242">
+</th><th align="left" id="d335743e242">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d333379e248">
+</th></tr></thead><tbody><tr><td id="d335743e248">
 
 **To view or add impacted controls to the policy exception**
 
@@ -111,7 +111,7 @@ Action
 3.  Choose the controls to associate to the policy exception.
 
 
-</td></tr><tr><td id="d333379e275">
+</td></tr><tr><td id="d335743e275">
 
 **To view mitigating controls on the policy exception**
 
@@ -119,7 +119,7 @@ Action
 
 Click the Mitigating Controls tab.
 
-</td></tr><tr><td id="d333379e287">
+</td></tr><tr><td id="d335743e287">
 
 **To view or add risks to the policy exception**
 
@@ -129,7 +129,7 @@ Click the Risks tab.
 
  **Note:** This option is available when Governance, Risk, and Compliance is also activated.
 
-</td></tr><tr><td id="d333379e305">
+</td></tr><tr><td id="d335743e305">
 
 **To view or add approvers to the policy exception**
 
@@ -137,7 +137,7 @@ Click the Risks tab.
 
 Click the Approvers tab.
 
-</td></tr><tr><td id="d333379e321">
+</td></tr><tr><td id="d335743e321">
 
 **To view or add task service level agreements to the policy exception**
 

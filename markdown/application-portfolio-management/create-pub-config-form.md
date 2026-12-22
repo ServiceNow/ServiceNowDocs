@@ -1,18 +1,18 @@
 ---
 title: Create publishing configuration form
-description: Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge base.
+description: Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio-management/create-pub-config-form.html
 release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Create publishing configuration form
 
-Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge base.
+Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge portal.
 
 <table id="table_edl_5bz_f3c"><thead><tr><th>
 
@@ -44,7 +44,7 @@ Access type
 
 </td><td>
 
-Select the type of access for the catalog. It can be either of the following:-   Internal- For internal users only. Users must sign in to access the published catalog in the Knowledge Base.
+Select the type of access for the catalog. It can be either of the following:-   Internal- For internal users only. Users must sign in to access the published catalog in the knowledge base.
 -   Public- For all users. The catalog can be configured to allow guest access to published content.
 
 </td></tr><tr><td>
@@ -64,12 +64,12 @@ Catalog link
 Link to access the published TRM catalog. This field is auto-populated with a URL after the catalog is published.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-reference.md)
+</table>**Parent Topic:**[Form field information for Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-form-field-information.md)
 
 **Related topics**  
 
 
 [Create a configuration to publish TRM data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/config-trm-data-to-publish.md)
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
 

@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -73,15 +73,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Type \[type\]|Type of resource. The value is set to **microsoft.eventgrid/systemtopics**.|
 
-## CI relationships
+## CI relationships and references
 
-The pattern creates these relationships to support discovery.
+The pattern creates these relationships and references to support discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 |Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Event Grid - System Topic \[cmdb\_azure\_event\_grid\_system\_topic\]|References|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Event Grid - System Topic \[cmdb\_azure\_event\_grid\_system\_topic\]|Configuration Item \[configuration\_item\]|Cloud Messaging Service \[cmdb\_ci\_cloud\_messaging\_service\]|
 
 ## Azure tag discovery
 

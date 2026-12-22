@@ -7,7 +7,7 @@ release: australia
 product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Activate, Schedule Optimization, Setting up a Field Service scheduling method, Configure, Field Service Management]
 ---
@@ -20,8 +20,6 @@ There are two types of crews in Field Service Management:
 
 -   **Planned crews**: Created in advance with assigned members, schedules, and locations. These crews are ideal for predictable work patterns and structured team assignments.
 -   **Dynamic crews**: Created on demand by the system to fulfill specific tasks. These crews are flexible but not compatible with Schedule Optimization.
-
-Schedule Optimization supports task assignment only for **planned crews**, which are pre-created groups of agents with defined schedules and locations. It does **not** support **dynamic crews**, which are formed automatically based on task requirements and agent availability.
 
 To enable Schedule Optimization for planned crews:
 

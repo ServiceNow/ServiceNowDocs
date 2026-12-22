@@ -26,11 +26,17 @@ Role required: admin
 
     -   For information about the plugin dependencies and plugin activation order, see [Supporting information for ServiceNow Otto for Purchase Order Management \(POM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supporting-information-na-pom.md).
     -   For information about the installation process, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
-2.  Review the define PO exception mitigation strategy agentic workflow in AI Agentic Studio.
+2.  Activate the Define PO exception mitigation strategy agentic workflow and the Purchase order plan creation AI agent in the AI Agent Studio.
+
+    Starting from December 2026 release, the workflow and the AI agent are inactive by default and must be activated before users can use them. To activate, set the **Active** field to **true** in the following tables:
+
+    -   sn\_aia\_usecase\_config\_override
+    -   sn\_aia\_agent\_config
+3.  [Review the Define PO exception mitigation strategy workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/activate-poe-mitigation-strategy-workflow.md) in AI Agentic Studio.
 
 
--   **[Review the define PO exception mitigation strategy workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/activate-poe-mitigation-strategy-workflow.md)**  
-Review the define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
+-   **[Review the Define PO exception mitigation strategy workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/activate-poe-mitigation-strategy-workflow.md)**  
+Review the Define PO exception mitigation strategy agentic workflow that uses agentic support to identify and execute mitigation strategies for purchase order exceptions.
 
 **Parent Topic:**[ServiceNow Otto for Purchase Order Management \(POM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/now-assist-for-purch-order-magmt.md)
 

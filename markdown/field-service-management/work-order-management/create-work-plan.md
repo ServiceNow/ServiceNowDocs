@@ -20,6 +20,8 @@ Create a work plan to specify how and when the work should be performed for any 
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin and model\_manager
 
+[Install Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/Activate-planned-work-management.md)
+
 ## About this task
 
 A work plan consists of the effective start and end date that determines the period for which the plan can be scheduled for execution. The plan won't work beyond the specified end date.
@@ -110,8 +112,8 @@ Specifies the template used for this work plan. The available options are:
 **Note:**
 
 -   Activate the Task Plan Templates \(com.sn\_task\_plan\_templates\) plugin from the ServiceNow Store and configure the extension point sn\_fsm\_planned\_wm.TaskPlanTemplateOutputTasks to attach task plan templates to the work plan. For more details about the extension point, see [Extension points in Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/extension-points-field-service.md).
--   You must update the state of the schedule occurrence when the state of the task changes.
--   You must link the output records \(cases or incidents\) with schedule occurrences because they are not linked automatically. You can link the output records by adding new field in the output record.
+-   Update the state of the schedule occurrence when the state of the task changes.
+-   Link the output records \(cases or incidents\) with schedule occurrences because they aren't linked automatically. You can link the output records by adding new field in the output record.
 -   The **Template type** field is not available by default. The administrator can configure the form layout to add the **Template type** field.
 -   You can modify the template type only if there are no templates attached.
 
@@ -190,7 +192,7 @@ Apply to new matching records
 
 </td><td>
 
-Option to ensure that the schedules defined for this work plan are applied to all records that have been added to the specified table since the last time the plan was executed, also meet the conditions specified in the Filter conditions.
+When selected, applies the work plan schedules to all records added to the specified table since the last execution. Records must also meet the Filter conditions.
 
 </td></tr><tr><td>
 
@@ -214,5 +216,7 @@ Specify what to do when a work plan runs based on a schedule occurrence that is 
 
 ## What to do next
 
-After creating a work plan, configure a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md)
+After creating a work plan, configure a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md).
+
+Optionally, you can specify grouping criteria to group work orders. For more information, see [Add grouping criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/add-grouping-criteria.md).
 

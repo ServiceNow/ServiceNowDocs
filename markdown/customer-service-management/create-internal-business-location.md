@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Create a business organization, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Create a business organization, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Create an internal organization

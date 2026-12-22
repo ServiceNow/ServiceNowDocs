@@ -9,7 +9,7 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-28"
 reading_time_minutes: 1
-breadcrumb: [Ideal path for a playbook, Creating and managing Playbooks, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Ideal path for a playbook, Design playbooks, Playbooks, Workflow Studio, Build workflows]
 ---
 
 # Configure Playbook Experience to display ideal path

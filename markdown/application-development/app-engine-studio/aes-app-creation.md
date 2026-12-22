@@ -23,7 +23,7 @@ At a high level, there are seven main steps for building a new application in Ap
 \[Omitted image "aes-app-building-workflow-MMASSET0021977.png"\] Alt text: Flowchart showing the app development workflow process.
 
 1.  [Plan your app development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/app-engine-studio/before-you-begin.md)
-2.  [Submit your idea for app development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/application-intake/submit-intake-request.md)
+2.  [Submit an app development idea](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/application-intake/submit-intake-request.md)
 3.  [Delegate developers using AES](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/app-engine-studio/aes-app-dev-workflow.md)
 4.  [Create your app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/app-engine-studio/create-application.md)
 5.  [Collaborate with other developers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/app-engine-studio/aes-collaboration-feature-overview.md)

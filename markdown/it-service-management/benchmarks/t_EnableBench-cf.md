@@ -1,20 +1,20 @@
 ---
 title: Enable Benchmarks
-description: Enable Benchmarks by opting in to participate in Benchmarks data collection. With Benchmarks you can compare your organization's performance with that of the recognized industry standards.
+description: Enable Benchmarks by opting in to data collection so you can compare your organization's performance with recognized industry standards.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/benchmarks/t\_EnableBench-cf.html
 release: australia
 product: Benchmarks
 classification: benchmarks
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Benchmarks, IT Service Management]
 ---
 
 # Enable Benchmarks
 
-Enable Benchmarks by opting in to participate in Benchmarks data collection. With Benchmarks you can compare your organization's performance with that of the recognized industry standards.
+Enable Benchmarks by opting in to data collection so you can compare your organization's performance with recognized industry standards.
 
 ## Before you begin
 
@@ -38,15 +38,15 @@ Six months of global data is available after opting in. If available, the corres
 
 1.  Opt into Benchmarks using the guided setup or by navigating using the application navigator.
 
-<table id="choicetable_s1g_hly_clb"><thead><tr><th align="left" id="d427264e139">
+<table id="choicetable_s1g_hly_clb"><thead><tr><th align="left" id="d446384e136">
 
 Using
 
-</th><th align="left" id="d427264e142">
+</th><th align="left" id="d446384e139">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d427264e148">
+</th></tr></thead><tbody><tr><td id="d446384e145">
 
 **Guided setup**
 
@@ -56,7 +56,7 @@ Do this
 2.  Go to the **Enable Benchmarks** section and click **Configure**.
 
 
-</td></tr><tr><td id="d427264e184">
+</td></tr><tr><td id="d446384e181">
 
 **Application navigator**
 

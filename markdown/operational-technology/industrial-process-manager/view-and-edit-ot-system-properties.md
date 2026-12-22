@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # View and edit OT system properties
@@ -44,5 +44,5 @@ You can modify the system properties for the following OT applications from **Al
 4.  Select **Update**.
 
 
-**Parent Topic:**[Configure the Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
+**Parent Topic:**[Industrial Process Manager configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.md)
 

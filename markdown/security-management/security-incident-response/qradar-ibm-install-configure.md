@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [IBM QRadar, installation, configuration]
 breadcrumb: [IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -32,15 +33,15 @@ Role required: sn\_si.admin
 
 5.  In the **Offense Ingestions Configuration** dialog that is displayed, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d228199e154">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d233183e160">
 
 Field
 
-</th><th align="left" id="d228199e157">
+</th><th align="left" id="d233183e163">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d228199e163">
+</th></tr></thead><tbody><tr><td id="d233183e169">
 
 **Name**
 
@@ -48,7 +49,7 @@ Description
 
 Name of the IBM QRadar console or the IBM QRadar instance used for the integration.Spaces are supported for names, but parentheses are not supported.
 
-</td></tr><tr><td id="d228199e181">
+</td></tr><tr><td id="d233183e187">
 
 **IBM QRadar API Base URL**
 
@@ -56,7 +57,7 @@ Name of the IBM QRadar console or the IBM QRadar instance used for the integrati
 
 Host URL for your IBM QRadar instance.**Note:** You need to enter only the URL and the port number here. For example, https://ibm-qradar.com:8443. If the port number is 443, it need not be explicitly entered.
 
-</td></tr><tr><td id="d228199e196">
+</td></tr><tr><td id="d233183e202">
 
 **IBM QRadar Dashboard URL**
 
@@ -66,7 +67,7 @@ The URL for the IBM QRadar dashboard or the console. This URL is used to auto co
 
  **Note:** If the dashboard URL is not available, enter the IBM QRadar API Base URL here.
 
-</td></tr><tr><td id="d228199e220">
+</td></tr><tr><td id="d233183e226">
 
 **IBM QRadar API Version**
 
@@ -74,7 +75,7 @@ The URL for the IBM QRadar dashboard or the console. This URL is used to auto co
 
 Version 10 and above are supported.
 
-</td></tr><tr><td id="d228199e233">
+</td></tr><tr><td id="d233183e239">
 
 **IBM QRadar API Authorized Service Token \(on premises\)**
 
@@ -90,7 +91,7 @@ The IBM QRadar authorized service token is used for authentication. The authoriz
 -   Click **Add Authorized Service** and create a token with the user role and security profile. Ensure that you specify an expiry date for a long validity period.
 
 
-</td></tr><tr><td id="d228199e301">
+</td></tr><tr><td id="d233183e307">
 
 **IBM QRadar API Authorized Service Token \(for QRoC\)**
 
@@ -98,7 +99,7 @@ The IBM QRadar authorized service token is used for authentication. The authoriz
 
 If you are using IBM QRadar on Cloud \(QRoC\), use the self service application to generate the authorized service token with admin user role and admin security profile for authentication.
 
-</td></tr><tr><td id="d228199e313">
+</td></tr><tr><td id="d233183e319">
 
 **On Premises Deployment**
 
@@ -108,7 +109,7 @@ Default is disabled. If this option is enabled, you must specify a MID Applicati
 
  If you are using IBM QRadar on Cloud \(QRoC\), verify that the check box is cleared.
 
-</td></tr><tr><td id="d228199e331">
+</td></tr><tr><td id="d233183e337">
 
 **MID Application Name**
 

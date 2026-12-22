@@ -26,7 +26,7 @@ Role required: notify\_admin or notify\_setup\_admin
 
 2.  Select **Do not set password**.
 
-3.  Click **Update**.
+3.  Select **Update**.
 
 
 **Parent Topic:**[Configure Notify Zoom connector in Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/configure-notify-zoom-connector.md)

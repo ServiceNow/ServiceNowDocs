@@ -20,7 +20,9 @@ Using the AI Agent Studio, you can review and edit the configuration of the Crea
 
 Ensure that the Application scope of your ServiceNow instance is set to ServiceNow Otto for Strategic Portfolio Management.
 
-Role required: admin
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
+Role required: sn\_aia.admin
 
 ## Procedure
 
@@ -28,17 +30,15 @@ Role required: admin
 
 2.  From the list of Agentic workflows, select **Create stories**.
 
-    Each AI agent included in this workflow is active by default.
-
     **Note:** Only users with the Now Assist panel \(NAP\) role can access agents, even if the current agentic workflow doesn’t require that role.
 
 3.  Review and modify the Create stories AI workflow using the following sections:
 
     1.  From the Define key requirements section, review the workflow description, steps involved, and AI agents added.
-    2.  From the Define user access section, select which user roles can access this agentic workflow
-    3.  From the Define data access section, select the type of user who can access this agentic workflow.
-    4.  From the Add triggers section, add triggers if you like this agentic workflow to be launched according to predefined triggers.
-    5.  From the Select channels and status section, choose the ways in which your users can access this agentic workflow. The default selection for Create stories workflow is the Now Assist panel.
+    2.  From the Define user access section under Define security controls, select which users can access this agentic workflow. An access control list \(ACL\) is generated when you save your choices.
+    3.  From the Define data access section under Define security controls, choose the user identity that this agentic workflow runs as and its approved roles.
+    4.  From the Add triggers section, add triggers if you want this agentic workflow to launch based on conditions or schedules that you set. Triggers are optional.
+    5.  From the Select channels and status section, choose the channels where your users can access this agentic workflow. Use the **Display** toggle on a channel to make the workflow available there. By default, the toggle is on for the **Engage via the Otto panel** channel.
 4.  Select **Save and test**.
 
     The Create stories agentic workflow can only be tested in the Enterprise Agile Planning \(EAP\) workspace, from an epic or a feature record. To access EAP, navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Enterprise Agile Planning**. For more information on how to use this agentic workflow in EAP, see [Generate multiple stories at once in EAP using ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/generate-stories-from-epics-now-assist-eap.md).
@@ -49,9 +49,7 @@ Role required: admin
 **Related topics**  
 
 
-[Configure AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configuring-ai-agents.md)
-
-[Install ServiceNow Otto AI Agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/install-ai-agents-plugins.md)
+[bundle-platai.configuring-ai-agents]
 
 [Use AI agent or agentic workflows in ServiceNow Otto for Strategic Portfolio Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/using-na-spm-ai-agents.md)
 

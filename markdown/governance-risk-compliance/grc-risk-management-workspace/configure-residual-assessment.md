@@ -40,6 +40,8 @@ Use a residual assessment to identify and assess the risks that exist after any 
 
 6.  If the **Calculate based on** field has **Inherent risk and control effectiveness** and if the **Qualitative scoring logic** field has **Lookup matrix between inherent assessment and control effectiveness**, then do the following actions:
 
+    When the residual score comes from the matrix, it is the score in the matrix row that matches the inherent rating and the control effectiveness rating. The residual rating is the rating whose lower interval the score falls in.
+
     1.  Select the Matrix related list.
 
     2.  In the respective columns, enter the score, risk rating, risk color style, and overridden score.

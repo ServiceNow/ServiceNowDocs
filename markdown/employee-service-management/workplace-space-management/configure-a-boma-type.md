@@ -74,9 +74,7 @@ The BOMA type is configured. To map the BOMA type with a Space type, refer to [M
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

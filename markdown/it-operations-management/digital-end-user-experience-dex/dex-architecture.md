@@ -7,7 +7,7 @@ release: australia
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 5
 keywords: [dex architecture, cloud-native services, endpoint agents, agent client collector \(acc\), browser extension, dex desktop assistant, shared services architecture, mtls authentication, grpc connection, data security, data isolation, data retention, role-based access, agent registration, certificate signing, hermes messaging service, stream connect]
 breadcrumb: [Explore, Digital End-User Experience, IT Operations Management]
@@ -57,7 +57,7 @@ Various security measures help verify that scripts run securely.
 
 -   Role-based access: All actions are available to only specific roles and user criteria within ServiceNow. For example, advanced actions can be assigned to the DEX engineer role and basic actions to the Service Desk.
 
-    For more information, see Configure the Remedial Actions Framework.
+    For more information, see [Configure the Remedial Actions Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/config-remedial-action-fw.md).
 
 -   Audit: All action runs are audited in the Remedial Action Executions table \(ssn\_reacf\_remedial\_action\_execution\).
 

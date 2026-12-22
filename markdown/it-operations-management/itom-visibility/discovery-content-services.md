@@ -7,7 +7,7 @@ release: australia
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-22"
 reading_time_minutes: 5
 breadcrumb: [ITOM Visibility, IT Operations Management]
 ---
@@ -30,6 +30,8 @@ ITOM Content Service provides the following benefits:
 -   Based on AI, it helps you identify running processes fingerprints and SNMP System OIDs and create the CIs you need for monitoring your infrastructure.
 -   Identifies irrelevant processes that aren’t suitable candidates for CIs.
 -   Discovers a higher number of products by using AI capabilities that cluster and classify running application processes.
+
+Classifiers delivered by ITOM Content Service are inactive by default so that discovery doesn't identify products you didn't intend to discover. Activate a classifier only for products that you want to discover, because activating it can add or change CI records in the CMDB and application mappings in Service Mapping. For more information, see [Enable discovery with ITOM Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/itom-visibility/ics-activate-classifiers.md).
 
 ## Benefits of Software Asset Management integration with ITOM Content Service
 
@@ -124,7 +126,7 @@ Service's publisher.
 **Service Fingerprints** tab in Service Mapping workspace
 
 </td></tr></tbody>
-</table>For more information about using Service Fingerprints in Service Mapping, see [Map application services based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/map-application-suggestion.md).
+</table>For more information about using Service Fingerprints in Service Mapping, see [Map service instances based on Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/map-application-suggestion.md).
 
 For more information about Service Fingerprints candidates, see [KB1706310](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1706310).
 

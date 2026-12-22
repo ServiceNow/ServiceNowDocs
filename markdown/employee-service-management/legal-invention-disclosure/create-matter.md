@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Use, Legal Invention Disclosure, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a matter or add a Legal Invention Disclosure request to an existing matter
@@ -46,15 +48,15 @@ Role required: sn\_lg\_ops.legal\_fulfiller
 
 7.  Create a matter from the request or add the request to an existing matter.
 
-<table id="choicetable_vlq_pts_lzb"><thead><tr><th align="left" id="d249773e167">
+<table id="choicetable_vlq_pts_lzb"><thead><tr><th align="left" id="d256456e171">
 
 Request search result
 
-</th><th align="left" id="d249773e170">
+</th><th align="left" id="d256456e174">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d249773e176">
+</th></tr></thead><tbody><tr><td id="d256456e180">
 
 **Request is original**
 
@@ -65,7 +67,7 @@ Actions
 3.  Select **OK**.
  **Note:** If the request contains multiple ideas in the **Describe the invention** field, consider creating a separate matter for each idea with a unique name and modify the field so that only one idea is in the field for each matter.
 
-</td></tr><tr><td id="d249773e209">
+</td></tr><tr><td id="d256456e213">
 
 **Similar request exists**
 

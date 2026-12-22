@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-28"
 reading_time_minutes: 7
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase requisition
@@ -189,7 +190,7 @@ Discount percentage
 
 </td><td>
 
-Discount provided if the minimum spend requirement is met. The value is copied to the purchase order when it is created, and the application does not recalculate it.This field isn’t displayed for a blanket order type.
+Discount percentage associated with the minimum spend requirement. The value is copied to the purchase order when it is created, and the application does not recalculate it. The application does not use this value to calculate the total amount or apply a discount.This field isn’t displayed for a blanket order type.
 
 </td></tr><tr><td>
 
@@ -197,7 +198,7 @@ Minimum spend
 
 </td><td>
 
-Minimum amount that must be spent to avail a discount. The value is copied to the purchase order when it is created, and the application does not recalculate it.This field isn’t displayed for a blanket order type.
+Minimum spend amount associated with a discount. The value is copied to the purchase order when it is created, and the application does not recalculate it. The application does not use this value to calculate the total amount or apply a discount.This field isn’t displayed for a blanket order type.
 
 </td></tr><tr><td>
 

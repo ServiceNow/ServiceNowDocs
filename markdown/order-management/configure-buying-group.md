@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring Buying Group
@@ -16,7 +18,7 @@ Learn how to configure Buying Group to organize multiple contacts within Sales C
 
 ## Activate Buying Group
 
-As an admin, activate the plugin \(sn\_buying\_group\) to enable users to access Buying Group. For more information, see [Activate a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_ActivateAPlugin.md).
+As an admin, activate the plugin \(sn\_buying\_group\) to enable users to access Buying Group. For more information, see .
 
 <table id="table_r1w_lm2_g3c"><thead><tr><th>
 

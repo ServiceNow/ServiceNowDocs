@@ -24,15 +24,15 @@ Role required: notify\_setup\_admin, notify\_admin
 
 According to regulations in the CTIA Short Code Monitoring Handbook, recipients must be allowed to opt out of receiving text messages. The opt-out functionality is applicable only to Notify. When the user sends an SMS message with an opt-out keyword to any Notify number, the user is opted out of receiving messages from only the Notify number to which the message has been sent, not from all Notify numbers on that instance.
 
-**Important:** The Advanced opt-out feature is automatically enabled for short code and long code numbers associated with a Messaging Service. For more information, refer [Getting Started with Advanced Opt-Out for Messaging Services](https://support.twilio.com/hc/en-us/articles/360034798533-Getting-Started-with-Advanced-Opt-Out-for-Messaging-Services). As this feature is a duplicate of the Twilio's new Advanced Opt-out feature, you should not activate the feature for numbers that are part of Messaging Service. For long code numbers that are not part of a Messaging service, Twilio handles the opt-out for default stop keywords listed at [Twilio support for opt-out keywords](https://support.twilio.com/hc/en-us/articles/223134027-Twilio-support-for-opt-out-keywords-SMS-STOP-filtering-).
+**Important:** The Advanced opt-out feature is automatically enabled for short code and long code numbers associated with a Messaging Service. For more information, see [Getting Started with Advanced Opt-Out for Messaging Services](https://support.twilio.com/hc/en-us/articles/360034798533-Getting-Started-with-Advanced-Opt-Out-for-Messaging-Services). As this feature is a duplicate of Twilio's Advanced Opt-out feature, you should not activate the feature for numbers that are part of Messaging Service. For long code numbers that are not part of a Messaging service, Twilio handles the opt-out for default stop keywords listed at [Twilio support for opt-out keywords](https://support.twilio.com/hc/en-us/articles/223134027-Twilio-support-for-opt-out-keywords-SMS-STOP-filtering-).
 
-This feature is disabled by default and holds significance for short-code and long codes that are not part of Messaging Service. To enable this feature, the Notify admin.
+This feature is turned off by default and is relevant for short-code and long codes that are not part of Messaging Service. To enable this feature, the Notify admin.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Administration** &gt; **SMS Preference Configuration**.
 
-2.  Click **New** in the SMS Preference Configuration window.
+2.  Select **New** in the SMS Preference Configuration window.
 
 3.  Fill in the form fields.
 
@@ -50,7 +50,7 @@ Provider
 
 </td><td>
 
-Select the provider for which you are configuring the SMS preferences.
+Provider for which you are configuring the SMS preferences.
 
 </td></tr><tr><td>
 
@@ -74,8 +74,8 @@ Default preference
 
 </td><td>
 
-The default preference for the configuration. The two options are: -   **Opt-in**: Users by default will receive SMS messages.
--   **Opt-out**: Users by default will not receive SMS messages. They can start receiving SMS messages from a specific Notify number after sending a message with an opt-in keyword like START or BEGIN.
+The default preference for the configuration. The two options are: -   **Opt-in**: Users by default receive SMS messages.
+-   **Opt-out**: Users by default do not receive SMS messages. They can start receiving SMS messages from a specific Notify number after sending a message with an opt-in keyword like START or BEGIN.
 
 
 </td></tr><tr><td>
@@ -100,7 +100,7 @@ Opt-out keywords
 
 </td><td>
 
-Keyword replies that prevent a customer from receiving new messages from the phone number they're responding to. You can configure standard keywords such as STOP, STOPALL, END, CANCEL, QUIT, and UNSUBSCRIBE.
+Keyword replies that help prevent a customer from receiving new messages from the phone number they're responding to. You can configure standard keywords such as STOP, STOPALL, END, CANCEL, QUIT, and UNSUBSCRIBE.
 
 </td></tr><tr><td>
 
@@ -127,7 +127,7 @@ Opt-in confirmation message
 A customized confirmation message to send to customers when they opt in to receiving SMS messages.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 **Parent Topic:**[Configuring Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/configuring-notify.md)

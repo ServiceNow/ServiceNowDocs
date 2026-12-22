@@ -1,5 +1,5 @@
 ---
-title: Twilio-Direct callback testing
+title: Test Twilio Direct callbacks
 description: Make an outgoing call or send an SMS using Twilio to test whether Twilio can reach your instance. View the status and logs of the last callback test.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/callback-testing.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configure Notify with Twilio, Configuring Notify, Notify, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Twilio-Direct callback testing
+# Test Twilio Direct callbacks
 
 Make an outgoing call or send an SMS using Twilio to test whether Twilio can reach your instance. View the status and logs of the last callback test.
 
@@ -24,11 +24,11 @@ Role required: notify\_setup\_admin, notify\_admin
 
 1.  Navigate to **All** &gt; **Notify** &gt; **Administration** &gt; **Twilio Direct Configuration**.
 
-2.  Click **Test Callbacks**.
+2.  Select **Test Callbacks**.
 
-3.  Select the SMS option and click **Initiate SMS**.
+3.  Select the SMS option and select **Initiate SMS**.
 
-4.  Select the call option and click **Initiate Test Call**.
+4.  Select the call option and select **Initiate Test Call**.
 
     **Note:** The callbacks can be tested only after a connection is established with Twilio.
 

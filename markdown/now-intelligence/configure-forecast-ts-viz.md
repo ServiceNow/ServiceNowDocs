@@ -6,7 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/conf
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 6
+keywords: [time series forecasting, forecast configuration, forecasting, forecast methods, forecasting, statistical methods, forecast method selection, automatic forecasting, manual forecasting, forecast period lengths, default periods, data source frequency]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -91,7 +92,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 </td></tr></tbody>
 </table>5.  Select which data to base the forecast on.
 
-<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d58668e223">
+<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d60468e229">
 
 **Visualization date range**
 
@@ -99,7 +100,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 
 All data within the date range of the visualization
 
-</td></tr><tr><td id="d58668e232">
+</td></tr><tr><td id="d60468e238">
 
 **Previous periods**
 
@@ -107,7 +108,7 @@ All data within the date range of the visualization
 
 The number of data periods before the present to base forecasts on. These data periods are the same length as the ones in **Period length**.If you select Previous periods, also specify the number of periods in the **Number of periods to consider** field.
 
-</td></tr><tr><td id="d58668e249">
+</td></tr><tr><td id="d60468e255">
 
 **Specific starting date**
 

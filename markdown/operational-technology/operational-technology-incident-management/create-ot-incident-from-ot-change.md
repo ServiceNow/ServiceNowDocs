@@ -8,8 +8,8 @@ product: Operational Technology Incident Management
 classification: operational-technology-incident-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
-breadcrumb: [Use, Operational Technology Incident Management, Operational Technology]
+reading_time_minutes: 1
+breadcrumb: [Managing OT incidents, Use, Operational Technology Incident Management, Operational Technology]
 ---
 
 # Create an Operational Technology incident from an Operational Technology change request
@@ -75,5 +75,5 @@ The following related lists are available in an OT change record in the Industri
 
 After you create the incident from the change request, you can view the incident record in the related list or by navigating back to the Industrial Workspace list view. Then select one of the available lists under the **OT Incidents** list module.
 
-**Parent Topic:**[Using Operational Technology Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-incident-management/using-operational-technology-incident-mgt.md)
+**Parent Topic:**[Managing OT incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-incident-management/managing-ot-incidents.md)
 

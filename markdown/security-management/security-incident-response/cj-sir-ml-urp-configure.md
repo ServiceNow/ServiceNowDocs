@@ -47,7 +47,7 @@ Role required: ml\_admin
 
     You can then either import more training data or continue with the next step.
 
-5.  In Step 3, verify if the number of records available for training meet the minimum threshold requirements.
+5.  In Step 3, verify if the number of records available for training meets the minimum threshold requirements.
 
     **Note:** The default values for maximum and minimum number of training records are displayed. These thresholds can be modified in the Platform Machine Learning Properties page. Contact Customer Support for assistance.
 

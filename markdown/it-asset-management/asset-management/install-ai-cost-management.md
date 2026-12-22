@@ -19,8 +19,7 @@ You can install the AI Cost Management application \(sn\_itam\_aicm\) if you hav
 ## Before you begin
 
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do#!/store/help?article=KB0030186).
--   Review the [application listing](https://store.servicenow.com/store/app/afe169b9c3b74b106a2eb043e40131ea) in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
--   Verify that the Software Asset Management Professional plugins is already activated on your ServiceNow instance.
+-   Review the [store listing](https://store.servicenow.com/store/app/49297dfe93901fd4a0f2fc1d6cba10e1) in the ServiceNow Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 
 Role required: admin
 

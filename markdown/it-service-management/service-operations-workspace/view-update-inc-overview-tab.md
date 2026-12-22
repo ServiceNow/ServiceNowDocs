@@ -7,7 +7,7 @@ release: australia
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
-last_updated: "2025-01-30"
+last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
 ---
@@ -34,8 +34,10 @@ Review the incident information on the **Overview** tab. If necessary, you can e
 
     The card displays a summary of the incident and a suggested resolution plan, helping you investigate and resolve incidents faster.
 
-    **Note:** If the **Overview** tab is hidden for L1 service desk agents, the card appears on the **Details** tab.
+    **Note:**
 
+    -   This option is available only if both the Incident Summarization skill, and summarize and generate NACM configuration is active. For more information on configuring and activating the skill and configuration, see [Customize a ServiceNow Otto for IT Service Management \(ITSM\) Incident Summarization skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/cust-now-assist-itsm-record-summ-skill.md) and [Customize the summarize and generate plan in NACM configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/now-assist-for-it-service-management-itsm/cus-now-assist-itsm-summ-gen-plan-nacm.md).
+    -   If the **Overview** tab is hidden for L1 service desk agents, the card appears on the **Details** tab.
 3.  On the Summary section, add or edit the information as needed.
 
     1.  Select the **Edit summary** \(\[Omitted image "mim-edit-icon.png"\] Alt text: Edit summary icon\) icon to edit the fields.
@@ -147,8 +149,6 @@ User who reported the incident.
 
 </td></tr></tbody>
 </table>    3.  Select the **Save Summary** \(\[Omitted image "mim-save-icon.png"\] Alt text: Save icon\) icon.
-
-    **Note:** The static Summary card section is not available. Instead, you can use the AI summary and suggestion card to view the incident summary and resolution information.
 
 4.  On the Impact Summary section, edit the information as needed.
 

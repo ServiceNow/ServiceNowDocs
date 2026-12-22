@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-04-13"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [procurement case types, base system case types, procurement case management, PCM, sourcing and procurement operations, SPO, case type reference]
 breadcrumb: [Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Base system procurement case type reference

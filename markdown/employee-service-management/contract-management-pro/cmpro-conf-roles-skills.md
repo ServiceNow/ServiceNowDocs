@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-09-10"
+reading_time_minutes: 1
 breadcrumb: [Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure data permissions for AI skills
@@ -22,7 +24,7 @@ Role required: admin
 
 ## About this task
 
-AI skills use role filtering to determine the data that the roles can access. For more information, see [Define security controls for an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/define-sec-controls-aia.md).
+AI skills use role masking to determine the data that the roles can access.
 
 In Contract Management Pro - Prime, the following roles are configured with the base system to provide necessary data access to the AI skills.
 
@@ -60,15 +62,11 @@ You must configure the necessary roles for your workspace to ensure that skills 
 **Related topics**  
 
 
-[Select large language models for use cases in ServiceNow Otto for Contract Management Pro]()
+[Install the Contract Management Pro - Prime plugin]()
 
-[Configuring contract metadata extraction]()
+[Select large language models for use cases in ServiceNow Otto for Contract Management Pro]()
 
 [Configuring contract analysis]()
 
-[Configuring contract obligation extraction]()
-
 [Configuring agentic workflows in ServiceNow Otto for Contract Management Pro]()
-
-[Post-upgrade steps for ServiceNow Otto for Contract Management Pro]()
 

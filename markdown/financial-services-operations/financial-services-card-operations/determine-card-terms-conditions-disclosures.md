@@ -34,15 +34,15 @@ This credit card task is automatically created for a new credit card case when t
 
 3.  Open the task from a credit card service case or from the Credit Card Task list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d91092e127">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d91726e127">
 
 Option
 
-</th><th align="left" id="d91092e130">
+</th><th align="left" id="d91726e130">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d91092e136">
+</th></tr></thead><tbody><tr><td id="d91726e136">
 
 **From a credit card service case**
 
@@ -53,7 +53,7 @@ Steps
 3.  In the case, click the **Tasks** tab and select the credit card task.
 
 
-</td></tr><tr><td id="d91092e169">
+</td></tr><tr><td id="d91726e169">
 
 **From the Credit Card Task list**
 

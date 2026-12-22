@@ -20,6 +20,13 @@ This plugin provides all roles and features needed for the healthcare facilities
 
 For information on fulfilling work orders, see [Manage work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/field-service-management/c_ManageWorkOrders.md).
 
+When a work order created from a Care Team Operations for Facilities case is updated, the case is updated to match:
+
+-   **State**: The case state is set according to a predefined state mapping. To change which work order state maps to which case state, see [Modify state decision tables in Care Team Operations for Facilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/healthcare-life-sciences/cto-facilities-modify-state-tables.md).
+-   **Comments**: Work order comments are added to the case as work notes.
+
+Changes to work order tasks aren't copied to the case.
+
 **If the Field Service Management \[com.snc.work\_management\] plugin isn’t installed:**
 
 Work orders aren't created from healthcare facilities cases. Instead, agents work on fulfilling those cases directly from their portals.

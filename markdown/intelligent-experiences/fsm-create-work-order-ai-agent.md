@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/fsm-create-work-order-ai-agent.html
 release: australia
 topic_type: reference
-last_updated: "2026-08-14"
+last_updated: "2026-11-25"
 reading_time_minutes: 2
 breadcrumb: [Field Service Management AI agents, Field Service Management, AI agents library, AI assets, Enable AI experiences]
 ---
@@ -13,6 +13,8 @@ breadcrumb: [Field Service Management AI agents, Field Service Management, AI ag
 # Create work order AI agent
 
 This AI agent creates work orders using text descriptions and image.
+
+**Important:** Starting with the December 2026 release, this AI agent is inactive after a first install. To activate it, navigate to **All** &gt; **AI Agent Studio**. Select **Field Service Management AI agent collection** in the application picker, then select **Agentic solutions**. Select the **AI Agents** tab, select **Create work order**, then select **Activate**. This agent has no skill prerequisite. Activating it does not turn on the Create a work order agentic workflow. Upgrading doesn't change whether these items are active or inactive.
 
 ## Workflow
 
@@ -107,7 +109,9 @@ Channels
 
 </td><td>
 
-Configure an assistant for Virtual Agent or ServiceNow Otto panel using [Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md).
+In AI Agent Studio, under **Channels**, turn on **Otto chat assistants** and select **ServiceNow Otto Virtual Agent for FSM** \(the ServiceNow Otto® Virtual Agent for FSM assistant must be active first\). In the ServiceNow Otto® panel, users reach the agent through the Create a work order agentic workflow, so the agent does not need the Otto panel channel switch.
+
+ Configure an assistant for Virtual Agent or ServiceNow Otto panel using [Assistant Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/configure-now-assist-va.md).
 
 </td></tr><tr><td>
 

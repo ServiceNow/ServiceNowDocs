@@ -7,8 +7,8 @@ release: australia
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 breadcrumb: [Reference, Telecommunications Service Operations Management]
 ---
 
@@ -28,6 +28,8 @@ API response
 
 Organizations API response`URL:/organizations`
 
+The connector stores the organization licensing model \(`licensing.model`\) as the `licensing_model` key-value pair for the organization.
+
 </td><td>
 
 ```json
@@ -45,7 +47,11 @@ Organizations API response`URL:/organizations`
 ```
 
 </td></tr></tbody>
-</table><table><thead><tr><th>
+</table>|Description|API response|
+|-----------|------------|
+|Licenses overview API response`URL: /organizations/{orgId}/licenses/overview`|Called for organizations with a CO-TERM licensing model \(`org.licensing.model === "co-term"`\) to collect the license expiration date, which is not available on a per-device basis for these organizations.|
+
+<table><thead><tr><th>
 
 Description
 
@@ -67,6 +73,31 @@ Networks API response`URL:/organizations/{orgId}/networks`
 │    "notes": "Network description"                                     │
 │  } 
 ```
+
+</td></tr></tbody>
+</table><table><thead><tr><th>
+
+Description
+
+</th><th>
+
+Details
+
+</th></tr></thead><tbody><tr><td>
+
+Uplink selection endpoint`URL: /networks/{networkId}/appliance/trafficShaping/uplinkSelection`
+
+</td><td>
+
+Called once per network during discovery. Controlled by the `sn_sgc_meraki.api.uplinkSelection.enabled` system property. Default value: `true`. Set the property to `false` to skip this call, for example in large organizations that need to stay under the Meraki per-organization API rate limit. Any value other than `false` keeps the call enabled.
+
+</td></tr><tr><td>
+
+Uplink bandwidth endpoint`URL: /networks/{networkId}/appliance/trafficShaping/uplinkBandwidth`
+
+</td><td>
+
+Called once per network during discovery. Controlled by the `sn_sgc_meraki.api.uplinkBandwidth.enabled` system property. Default value: `true`. Set the property to `false` to skip this call, for example in large organizations that need to stay under the Meraki per-organization API rate limit. Any value other than `false` keeps the call enabled.
 
 </td></tr></tbody>
 </table><table><thead><tr><th>

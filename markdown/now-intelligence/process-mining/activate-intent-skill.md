@@ -20,6 +20,8 @@ Activate the skill to use AI to understand the intent of the requester and gain 
 
 Role required: admin
 
+**Important:** This generative AI skill is turned OFF by default.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.

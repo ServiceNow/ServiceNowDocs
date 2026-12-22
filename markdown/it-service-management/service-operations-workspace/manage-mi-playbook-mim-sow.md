@@ -107,7 +107,7 @@ The MI playbook in Service Operations Workspace provides a guided approach to th
 
 9.  Select **Create Problem**.
 
-    **Note:** This section is visible in the playbook only if:
+    **Note:** This section is visible and works in the playbook only if:
 
     -   The incident doesn’t have a problem record associated with it.
     -   The Problem Management Best Practice - Madrid - State Model \(com.snc.best\_practice.problem.madrid.state\_model\) plugin is activated on the instance.

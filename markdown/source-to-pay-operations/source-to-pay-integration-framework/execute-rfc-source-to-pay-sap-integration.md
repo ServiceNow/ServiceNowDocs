@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Source-to-Pay integration with SAP, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -28,7 +28,7 @@ Step 4 - Create ERP Source is an ERP source configuration table.
 
 Step 5 - Create a Service, add flow and give the necessary inputs in the fields.
 
-\[Omitted image "rfc-execution.svg"\] Alt text: Flowchart of 4 SAP setup steps in ServiceNow: Create Credential Alias, Connection Alias, Connection, and ERP Source Configuration.
+\[Omitted image "rfc-execution.svg"\] Alt text: Figure 0-1: Flow chart illustrating RFC Execution.
 
 **Name**: ZSN\_BAPI\_GET\_DATA
 
@@ -125,14 +125,14 @@ Error Message
 Reason for error. Populated only when an error occurs. Error returned from SAP in the RETURN parameter.No or empty response received from SAP
 
 </td></tr></tbody>
-</table>-   \[Omitted image "function-builder-initial-screen.png"\] Alt text: SAP Function Builder initial screen for the ZSN\_BAPI\_GET\_DATA function module.
+</table>-   \[Omitted image "function-builder-initial-screen.png"\] Alt text: Function Builder Initial Screen
 
--   \[Omitted image "test-function-module.png"\] Alt text: Function module test screen for entering the IMPORT, CHANGING, and TABLES parameters.
+-   \[Omitted image "test-function-module.png"\] Alt text: IMPORT, CHANGING, and TABLES parameters
 
--   \[Omitted image "test-function-module-result-screen.png"\] Alt text: Results data returned after executing the test function module.
+-   \[Omitted image "test-function-module-result-screen.png"\] Alt text: Results data
 
--   \[Omitted image "structure-editor.png"\] Alt text: Structure editor showing the results data structure.
+-   \[Omitted image "structure-editor.png"\] Alt text: Results data
 
-    \[Omitted image "structure-editor-display-it.png"\] Alt text: Structure editor displaying the results data output.
+    \[Omitted image "structure-editor-display-it.png"\] Alt text: Results Data
 
 

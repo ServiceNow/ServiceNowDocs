@@ -25,7 +25,7 @@ Release admins can create approval definitions to get approvals of phase tasks f
 -   **[Email notifications in Digital Product Release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/digital-product-release/dpr-email-notification.md)**  
 List of automated email notifications that are installed with Digital Product Release.
 -   **[Policy status aggregation in a multi-product release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/digital-product-release/dpr-policy-status-aggregation.md)**  
-In a multi-product release, the policy run status of releases for all primary and included products are rolled up to the policy status of the main release.
+In a multi-product release, the policy run statuses of releases for all primary and included products are rolled up to the policy status of the main release.
 -   **[Release readiness target form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/digital-product-release/create-release-readiness-target-form.md)**  
 Release admins can create release readiness targets on a release calendar to define the dates by which the releases must be ready for deployment.
 -   **[Request new product or service form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/digital-product-release/request-product-service-form.md)**  

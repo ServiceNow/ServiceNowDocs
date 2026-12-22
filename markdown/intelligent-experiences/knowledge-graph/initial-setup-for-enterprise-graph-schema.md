@@ -71,11 +71,11 @@ Role required: admin
 
 9.  Navigate to **System Import Sets** &gt; **Advanced** &gt; **Import Sets**, once the data is loaded.
 
-    For detailed information, see import set documentation [Import sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/import-sets-landing-page.md)\[Omitted image "import-set-kg.png"\] Alt text: Import set
+    For detailed information, see import set documentation \[Omitted image "import-set-kg.png"\] Alt text: Import set
 
 10. Open the import set and select **Transform** from the Related links section.
 
-    For detailed information, see Transform map documentation [Transform maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/c_CreatingNewTransformMaps.md)
+    For detailed information, see Transform map documentation 
 
 11. Select **Transform** to complete the transformation.
 

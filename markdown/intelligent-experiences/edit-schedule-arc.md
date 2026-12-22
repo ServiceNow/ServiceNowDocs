@@ -17,7 +17,7 @@ Change a schedule's name, instruction, or timing without creating it again from 
 
 ## Before you begin
 
-You have at least one schedule. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-scheduled-tasks.md).
+At least one schedule must exist. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/create-scheduled-tasks.md).
 
 Role required: sn\_app\_arc.user
 
@@ -33,7 +33,11 @@ Editing changes the existing schedule. To keep the original and create a variati
 
 2.  On the schedule's card, select the edit icon.
 
-3.  Change the **Name**, **Message**, or the settings under **What time?**, and turn **Reminder only** on or off as needed.
+3.  As needed, change the values in the **Name** and **Message** fields or the settings under **What time?**, and turn **Reminder only** on or off.
+
+    You can also change **Model**, and **Instance**. If the schedule's instance isn't connected, reconnect it or choose another instance.
+
+    Some schedules that Arc creates from a chat include steps on websites, which Arc completes with Web Automation. Arc marks these schedules itself, and runs them only when the browser can be used, so that it doesn't skip website steps without telling you. To run such a schedule when the browser can't be used, for example while the Arc desktop app is closed or your administrator has turned off Web Automation, turn on **Run without the in-app browser**. Arc then skips the steps on websites, and the run says which ones it skipped. For more information, see [Web Automation in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/in-app-browser-arc.md).
 
 4.  Select **Save changes**.
 

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Trello spoke v1.5.1 is the latest version. For version history of the spoke, see [Trello spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-trello.html).
+Trello spoke v1.5.2 is the latest version. For version history of the spoke, see [Trello spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-trello.html).
 
 ## Spoke requirements
 
@@ -61,7 +61,7 @@ The Trello spoke provides actions to automate Trello tasks when events occur in 
 |Retrieve Actions|Look up Action by ID|Retrieves details of the required action.|
 |Look up Actions by Board ID|Retrieves details of actions from the specified board.|
 |Look up Actions by Card ID|Retrieves details of the actions from the specified card.|
-|Look up Actions by List ID|Retrieves details of the actions from the specified card.|
+|Look up Actions by List ID|Retrieves details of the actions from the specified list.|
 |Look up Actions by Organization ID|Retrieves details of actions from the specified organization.|
 |Update Action|Updates content of a comment for an action.|
 |Attachment Management|Create Attachment on Card|Attaches a file to the required card.|
@@ -96,6 +96,8 @@ The Trello spoke provides actions to automate Trello tasks when events occur in 
 |Update License Status of Enterprise Member|Updates whether the provided member should use one of the enterprise's available licenses or not.|
 |Webhook Management|Create Webhook|Creates a webhook with the provided details.|
 |Delete Webhook by ID|Deletes the specified webhook.|
+|Look up Webhook by ID|Retrieves the details of the specified webhook.|
+|Update Webhook|Updates the specified webhook with the provided details.|
 
 **Note:** This spoke has a Look up User action and Software Asset Management related actions only.
 

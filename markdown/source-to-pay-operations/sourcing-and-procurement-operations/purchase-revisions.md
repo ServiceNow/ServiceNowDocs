@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-11-20"
 reading_time_minutes: 6
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase revisions
@@ -48,9 +49,9 @@ For both the shopper-initiated and procurement specialist-initiated purchase ord
 
 The state of the purchase order and the purchase order lines that were revised are updated to **Pending Revision**. The state of the purchase order lines which are not revised does not change.
 
-When the state of the purchase requisition is **Final Review** and the purchase requisition is of the type **Revision**, you can select **Update Purchase Order** to update the existing purchase order and purchase order lines with the revised information.
+When the state of the purchase requisition is **Final Review** and the purchase requisition is of the type **Revision**, you can select **Update Purchase Order** to update the existing purchase order and purchase order lines with the revised information. This action is available when the purchase order is in **Pending Revision** and you have write access to the purchase requisition.
 
-State of the purchase requisition is then updated to **Closed Complete**.
+The purchase requisition then moves to **Pending Submission**.
 
 **Note:**
 

@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 5
+last_updated: "2026-11-20"
+reading_time_minutes: 6
 breadcrumb: [Working with playbooks, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing intake guided experience with playbooks
@@ -52,11 +53,13 @@ The sourcing event playbook, also known as the negotiation setup playbook, enabl
     **Note:** This action in available in both the playbooks, depending on when you want to get started with managing qualification work.
 
 
+**Note:** When a negotiation is created from the sourcing intake playbook, **Assigned to** is set to System by default, so a purchasing assignment rule is not applied to it. For more information, see [Create a purchasing assignment rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/create-purchasing-assignment-rule.md).
+
 ## Configurations
 
 The playbook stages and activities of sourcing requests and sourcing events can be modified by the customer from Playbooks. ​The Declarative Actions can be edited or newly created, and their mappings modified in the Activity Definition section. The look and feel of the activities can also be configured from Activity Experience in the Activity Definition section.​
 
-For details on how administrators, agents, and fulfillers can configure playbooks, see [Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md). For more information on Playbooks stages and activities, see [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/process-automation-designer-lanes-activities.md).
+For details on how administrators, agents, and fulfillers can configure playbooks, see [Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-agents-and-fulfillers.md). For more information on Playbooks stages and activities, see [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/process-automation-designer-lanes-activities.md).
 
 ## Troubleshooting
 

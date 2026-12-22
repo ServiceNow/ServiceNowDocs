@@ -7,9 +7,11 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Exploring Legal Request Management
@@ -129,7 +131,7 @@ Legal Fulfiller
 
 </td></tr><tr><td>
 
-Attorney Client Privilege enables legal fulfillers to mark legal requests as privileged and confidential. This capability helps you protect sensitive legal communications and comply with attorney-client privilege requirements.
+Enable legal fulfillers to mark legal requests as privileged and confidential. Attorney Client Privilege capability helps you protect sensitive legal communications and conform with attorney-client privilege requirements.
 
 </td><td>
 

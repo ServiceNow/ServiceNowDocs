@@ -26,6 +26,8 @@ The following standalone AI agents are used in this workflow:
 -   Care team operations case intake AI agent
 -   Care team operations case creation AI agent
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 **Note:** For the **Request care team assistance** agentic workflow to create cases, the Care Team Operations plugin for cases of that request type must be installed.
 
 The following Care Team Operations plugins are available for use with this workflow:

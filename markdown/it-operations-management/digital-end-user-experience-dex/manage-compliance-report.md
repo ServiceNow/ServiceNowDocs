@@ -33,15 +33,15 @@ Role required: admin
 
 4.  Choose one or more of the following options to configure how you want to monitor the compliance of your organization's IT devices.
 
-<table id="choicetable_l2j_bvc_fdc"><thead><tr><th align="left" id="d346561e114">
+<table id="choicetable_l2j_bvc_fdc"><thead><tr><th align="left" id="d358249e114">
 
 Option
 
-</th><th align="left" id="d346561e117">
+</th><th align="left" id="d358249e117">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d346561e123">
+</th></tr></thead><tbody><tr><td id="d358249e123">
 
 **Manage compliance policy**
 
@@ -51,7 +51,7 @@ Steps
 2.  In the **Actions** drop-down list, select **Turn on monitoring**.
 
 
-</td></tr><tr><td id="d346561e147">
+</td></tr><tr><td id="d358249e147">
 
 **Manage applications**
 
@@ -61,7 +61,7 @@ Steps
 2.  In the **Actions** drop-down list, select **Turn on monitoring**.
  **Note:** To learn more about adding or editing an application to monitor, see [Add an application for monitoring](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/add-new-application.md) or [New web or installed application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/admin-new-app-form.md).
 
-</td></tr><tr><td id="d346561e188">
+</td></tr><tr><td id="d358249e188">
 
 **Manage metric rules**
 

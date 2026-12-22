@@ -9,6 +9,7 @@ last_updated: "2026-07-06"
 reading_time_minutes: 3
 keywords: [Playbook Capabilities]
 breadcrumb: [Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Capabilities

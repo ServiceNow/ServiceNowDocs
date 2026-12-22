@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Create an AI issue in the Control Tower, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Create an AI issue, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create new AI issue form

@@ -9,7 +9,7 @@ classification: supplier-lifecycle-operations
 topic_type: task
 last_updated: "2026-06-04"
 reading_time_minutes: 1
-breadcrumb: [Review supplier information using Relish, Manage supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Review supplier information using Relish, Managing supplier cases, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Verify supplier location change request

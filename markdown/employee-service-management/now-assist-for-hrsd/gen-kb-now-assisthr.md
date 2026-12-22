@@ -60,15 +60,15 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
 7.  Select one of the following in the **Use AI to draft this article?** modal.
 
-<table id="choicetable_cql_m25_vcc"><thead><tr><th align="left" id="d396099e245">
+<table id="choicetable_cql_m25_vcc"><thead><tr><th align="left" id="d403548e239">
 
 Option
 
-</th><th align="left" id="d396099e248">
+</th><th align="left" id="d403548e242">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d396099e254">
+</th></tr></thead><tbody><tr><td id="d403548e248">
 
 **Yes, draft with ServiceNow Otto**
 
@@ -76,7 +76,7 @@ Description
 
 Use ServiceNow Otto to draft an article based on task details.You can review and edit the article before it is published.
 
-</td></tr><tr><td id="d396099e270">
+</td></tr><tr><td id="d403548e264">
 
 **No, write it myself**
 

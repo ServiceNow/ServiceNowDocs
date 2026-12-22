@@ -48,15 +48,15 @@ Role required: sn\_doc\_processor.agent​
 
 7.  Select one of the following options.
 
-<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d136895e209">
+<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d137420e209">
 
 Task
 
-</th><th align="left" id="d136895e212">
+</th><th align="left" id="d137420e212">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d136895e218">
+</th></tr></thead><tbody><tr><td id="d137420e218">
 
 **Verify**
 
@@ -64,7 +64,7 @@ Action
 
 Select **Verify** if the document details are sufficient.
 
-</td></tr><tr><td id="d136895e230">
+</td></tr><tr><td id="d137420e230">
 
 **Reject**
 

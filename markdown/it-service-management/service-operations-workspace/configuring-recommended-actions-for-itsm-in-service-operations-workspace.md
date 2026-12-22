@@ -8,7 +8,7 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-09-01"
-reading_time_minutes: 8
+reading_time_minutes: 9
 keywords: [recommended actions, ITSM, Service Operations Workspace, AI-powered suggestions, incident management, problem management, change management, contexts, rules, recommendations, resource generators, guidance-based recommendations, field-level recommendations, AI search, Task Intelligence, Predictive Intelligence, major incident, similar incidents, knowledge articles, agent productivity]
 breadcrumb: [Contextual side panel configurations in Service Operations Workspace for ITSM, Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
 ---
@@ -97,11 +97,17 @@ The ITSM base system includes the following field-level recommendations:
     **Note:** All Predictive Intelligence -based recommendations included in the ITSM base system are inactive by default. To activate them, navigate to the Recommendations screen, edit the corresponding Active column to the required recommendation of **true**, and select **Update**.
 
 
+After you train a Task Intelligence model, set the preference for each predicted field in the Task Intelligence admin console. A field set to Autofill is filled in with the predicted value. A field set to Recommendation shows the predicted value as a recommendation.
+
+To predict other incident fields, whether out-of-box or custom, add them as output fields to the model in the Task Intelligence admin console. Train and deploy the model, then configure the fields in Recommended Actions for ITSM.
+
+**Note:** Custom client scripts, business rules, or other customizations that set the same field can override a predicted value. If a predicted value doesn't appear on the form, review the customizations on that field.
+
 For more information about the field-level recommendations field descriptions, see [Field level recommendations in Recommended Actions for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/service-operations-workspace/field-level-recommendations-in-recommended-actions-for-itsm.md).
 
 **Note:** To create a recommendation, see [Create a recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/ra-csm-recommendations-create.md).
 
-To create a guidance and field recommendations, see [Creating guidance and field recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/ra-csm-config-recommendations.md).
+To create a guidance and field recommendations, see [Creating guidance in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/ra-csm-config-recommendations.md).
 
 ## Resource generators in Recommended Actions for ITSM
 
@@ -123,6 +129,8 @@ The ITSM base system includes the following resource generators:
 -   Similar PRBs using similarity
 -   Resolved Incidents with same CI &amp; Service
 -   Similar resolved incidents using similarity.
+
+A resource generator maps to one trained and deployed model. Create a resource generator for each additional model that you deploy.
 
 For more information about the field descriptions of resource generators, see [Resource generators in Recommended Actions for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/service-operations-workspace/resource-generators-in-recommended-actions-for-itsm.md).
 
@@ -316,6 +324,17 @@ To use recommendations powered by Predictive Intelligence, install the following
 
 
 Train solution definitions to predict recommendations for an incident. For information about training solution definitions, see [Predictive Intelligence for Incident Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/predictive-intelligence-for-incident.md)
+
+## Troubleshooting recommendations that don't appear
+
+If recommendations don't appear for agents, check the following:
+
+-   The recommendation is active.
+-   The record meets the rule conditions and the user has the roles that the rule requires.
+-   The resource generator input mapping is correct.
+-   The guidance action input mapping is correct.
+-   All relevant solutions are mapped.
+-   No custom script or business rule is overriding a predicted field value.
 
 -   **[Recommended Actions for ITSM Workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/service-operations-workspace/sow-itsm-ra-workflow.md)**  
 Configure AI-driven recommendations for ITSM records by creating contexts, setting rules, and defining resource generators with action types. Use this workflow to enable guidance-based and field-level recommendations in Service Operations Workspace.

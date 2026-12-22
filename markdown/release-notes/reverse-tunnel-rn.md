@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-06-08"
 reading_time_minutes: 2
 keywords: [Reverse Tunnel, private connectivity, private relay, Zero Copy Connectors, Workflow Data Fabric, Reverse Tunnel, private connectivity, private relay, Zero Copy Connectors, Workflow Data Fabric]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Reverse Tunnel release notes

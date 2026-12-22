@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-08-05"
 reading_time_minutes: 2
 breadcrumb: [Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sales automation

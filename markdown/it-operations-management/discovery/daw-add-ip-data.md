@@ -7,7 +7,7 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Discovery IP address configuration, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
 ---
@@ -47,15 +47,15 @@ For collection types and format details, see [Discovery IP address configuration
 
 5.  Enter the required information for each IP data type you're adding.
 
-<table id="choicetable_pxd_mzd_ckc"><thead><tr><th align="left" id="d264651e157">
+<table id="choicetable_pxd_mzd_ckc"><thead><tr><th align="left" id="d272515e157">
 
 IP data type
 
-</th><th align="left" id="d264651e160">
+</th><th align="left" id="d272515e160">
 
 What to enter
 
-</th></tr></thead><tbody><tr><td id="d264651e166">
+</th></tr></thead><tbody><tr><td id="d272515e166">
 
 **IP address list**
 
@@ -63,7 +63,7 @@ What to enter
 
 Enter a name, then enter one or more IP addresses separated by commas.
 
-</td></tr><tr><td id="d264651e175">
+</td></tr><tr><td id="d272515e175">
 
 **IP ranges**
 
@@ -71,7 +71,7 @@ Enter a name, then enter one or more IP addresses separated by commas.
 
 Enter each range as startIP-endIP, separated by commas. For example: `10.0.0.1-10.0.0.254`
 
-</td></tr><tr><td id="d264651e188">
+</td></tr><tr><td id="d272515e188">
 
 **IP networks**
 
@@ -79,7 +79,7 @@ Enter each range as startIP-endIP, separated by commas. For example: `10.0.0.1-1
 
 Enter each network in CIDR notation, separated by commas. For example: `192.168.1.0/24`
 
-</td></tr><tr><td id="d264651e201">
+</td></tr><tr><td id="d272515e201">
 
 **Discovery range set**
 

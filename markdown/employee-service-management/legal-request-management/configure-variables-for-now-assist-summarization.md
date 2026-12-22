@@ -7,10 +7,12 @@ release: australia
 product: Legal Request Management
 classification: legal-request-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, ServiceNow Otto, generative AI]
-breadcrumb: [Customize summarization skill, Configure AI capabilities for LSD, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Customize AI skill, Activate LSD AI skills, Configure AI capabilities, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure variables for AI summarization
@@ -37,15 +39,15 @@ Role required: admin or sn\_lg\_ops.legal\_admin
 
 6.  Add a single variable or multiple variables to an intake form of the practice area.
 
-<table id="choicetable_f5z_wwd_w2c"><thead><tr><th align="left" id="d232951e129">
+<table id="choicetable_f5z_wwd_w2c"><thead><tr><th align="left" id="d239251e133">
 
 Option
 
-</th><th align="left" id="d232951e132">
+</th><th align="left" id="d239251e136">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d232951e138">
+</th></tr></thead><tbody><tr><td id="d239251e142">
 
 **Add a single variable**
 
@@ -56,7 +58,7 @@ Steps
 3.  Select the variable to add.
 
 
-</td></tr><tr><td id="d232951e165">
+</td></tr><tr><td id="d239251e169">
 
 **Add multiple variables**
 

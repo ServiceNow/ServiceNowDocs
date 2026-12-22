@@ -1,18 +1,18 @@
 ---
 title: Configure team roles for Simplified Change Management
-description: Assign the right people to the right roles in Change Management so your team can approve, implement, and manage changes with the correct access. Team roles control who can approve, build, or review a change.
+description: Assign people to roles in Change Management so your team can approve, implement, and manage changes with the correct access.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/configure-team-roles-for-change-management.html
 release: australia
 topic_type: task
-last_updated: "2026-05-04"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
 ---
 
 # Configure team roles for Simplified Change Management
 
-Assign the right people to the right roles in Change Management so your team can approve, implement, and manage changes with the correct access. Team roles control who can approve, build, or review a change.
+Assign people to roles in Change Management so your team can approve, implement, and manage changes with the correct access.
 
 ## Before you begin
 
@@ -34,7 +34,7 @@ When you add a user to the **Change Manager** or **Implementation groups** field
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Team roles**. \[Omitted image "simplified-change-team-roles.png"\] Alt text: Team roles configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Team roles**. \[Omitted image "simplified-change-team-roles.png"\] Alt text: Team roles configuration page
 
 5.  In the Who are your change managers? section, assign one or more groups or individuals in the **Change Manager** field.
 

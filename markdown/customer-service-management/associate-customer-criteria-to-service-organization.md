@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Configuring business organizations, Setting up inter-organization support, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configuring business organizations serviced by a business organization, Setting up inter-organization support, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
 ---
 
 # Define the configuration type for customers or business organizations
@@ -26,17 +26,17 @@ Role required: admin, sn\_customerservice\_manager, sn\_customerservice.svc\_loc
 
 2.  Select the desired internal or external organizations \(formerly internal or external business locations\) record and go to the **Configurations** tab.
 
-3.  Select the configuration type based on whether you intend to provide service to customers or business organizations \(formerly business locations\) within any service organization.
+3.  Select the configuration type based on whether you intend to provide service to customers or business organizations within any service organization.
 
-<table id="choicetable_tgr_32q_1cc"><thead><tr><th align="left" id="d160224e154">
+<table id="choicetable_tgr_32q_1cc"><thead><tr><th align="left" id="d164063e158">
 
 Configuration type
 
-</th><th align="left" id="d160224e157">
+</th><th align="left" id="d164063e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d160224e163">
+</th></tr></thead><tbody><tr><td id="d164063e167">
 
 **Customers served**
 
@@ -46,14 +46,14 @@ Customers that are served at a business organization. The customers served can b
 -   **Criteria-based**: Enables service organization staff to create and resolve issues only for customers associated with the service organization using a criteria.
 
 
-</td></tr><tr><td id="d160224e208">
+</td></tr><tr><td id="d164063e218">
 
-**Business locations served**
+**Business organizations served**
 
 </td><td>
 
 Internal or external organizations that are served by a business organization. The business organizations served can be defined with three options:-   **None**: Exclude support for any other business organization.
--   **Hierarchy-based**: Enables location support agents to create and resolve cases for formerly service organizations through hierarchical relationships.
+-   **Hierarchy-based**: Enables location support agents to create and resolve cases for service organizations through hierarchical relationships.
 
 In other words, it’s a service organization relationship where a business organization serves every business organization within its hierarchy. For example, regional support agents.
 

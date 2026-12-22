@@ -1,6 +1,6 @@
 ---
 title: Exclude CIs by installation status in tag-based discovery
-description: Use the CI installation status to create CI classes and exclude CIs from application services during tag-based discovery. By default, application services based on tags exclude CIs with the Retired or Absent install status. You can expand this list of excluded CIs to include additional installation statuses such as Pending install or Stolen.
+description: Use the CI installation status to create CI classes and exclude CIs from service instances during tag-based discovery. By default, service instances based on tags exclude CIs with the Retired or Absent install status. You can expand this list of excluded CIs to include additional installation statuses such as Pending install or Stolen.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/exclude\_cis\_install\_status\_tag\_mapping.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Tag-based discovery configuration, Advanced Service Mapping configu
 
 # Exclude CIs by installation status in tag-based discovery
 
-Use the CI installation status to create CI classes and exclude CIs from application services during tag-based discovery. By default, application services based on tags exclude CIs with the Retired or Absent install status. You can expand this list of excluded CIs to include additional installation statuses such as Pending install or Stolen.
+Use the CI installation status to create CI classes and exclude CIs from service instances during tag-based discovery. By default, service instances based on tags exclude CIs with the Retired or Absent install status. You can expand this list of excluded CIs to include additional installation statuses such as Pending install or Stolen.
 
 ## Before you begin
 

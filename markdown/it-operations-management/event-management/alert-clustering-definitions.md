@@ -32,7 +32,7 @@ To create a tag definition, users need to use a filter to define which alerts th
 
 2.  Select **New**.
 
-3.  Configure the fields on the [Event Management tag based alert grouping definition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/tag-based-alert-clustering-definition-form.md).
+3.  Configure the fields on the [Event Management tag-based alert grouping definition form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/tag-based-alert-clustering-definition-form.md).
 
 4.  Select **Save**.
 

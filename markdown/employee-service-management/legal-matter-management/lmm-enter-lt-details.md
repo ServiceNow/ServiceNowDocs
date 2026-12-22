@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Approve or reject outside counsel engagement request, Engage with outside counsel, Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Enter Legal Tracker details and submit for integration
@@ -32,15 +34,15 @@ Role required:
 
 1.  Open a legal matter task.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d97251e84">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d102987e88">
 
 Method
 
-</th><th align="left" id="d97251e87">
+</th><th align="left" id="d102987e91">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d97251e93">
+</th></tr></thead><tbody><tr><td id="d102987e97">
 
 **Using Legal Counsel Center homepage**
 
@@ -53,7 +55,7 @@ Action
 5.  Navigate to the Legal Tracker Details section.
 
 
-</td></tr><tr><td id="d97251e143">
+</td></tr><tr><td id="d102987e147">
 
 **Using Legal Counsel Center lists**
 
@@ -67,7 +69,7 @@ Action
 6.  Navigate to the Legal Tracker Details section.
 
 
-</td></tr><tr><td id="d97251e209">
+</td></tr><tr><td id="d102987e213">
 
 **Using platform view**
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/configure-customer-central.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-12-03"
+reading_time_minutes: 2
 breadcrumb: [Agent tools, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
@@ -34,7 +34,7 @@ For more information, see [Customer Central](https://raw.githubusercontent.com/S
 
 2.  On the Getting Started page of the guided setup, select **Get Started**.
 
-3.  In the Customer Central - Customer Information or Customer Central - Customer History category, view the list of tasks to configure the feature.
+3.  In the Customer Central - Customer Information for CSM Configurable Workspace or Customer Central - Customer History category, view the list of tasks to configure the feature.
 
 <table id="table_pz1_qqv_llb"><thead><tr><th>
 
@@ -58,7 +58,7 @@ The Customer Central application \(com.sn\_csm\_customer\_central\) is activated
 
 </td><td>
 
-Configure the display of the Customer Information view using CSM Configurable Workspace.
+Configure the display of the Customer Information view using CSM Configurable Workspace. The Customer Central - Customer Information for CSM Configurable Workspace category includes the Activate Customer Central, Customer Central properties, List Configuration, Report Configuration, and Contact Card Configuration tasks.
 
 </td></tr><tr><td>
 
@@ -66,7 +66,7 @@ Configure the display of the Customer Information view using CSM Configurable Wo
 
 </td><td>
 
-Configure the display of the customer history view.
+Configure the display of the Customer History view. The Customer Central - Customer History category includes the Customer Central properties, Activity Feed, and Activity Contexts tasks.
 
 </td></tr><tr><td>
 

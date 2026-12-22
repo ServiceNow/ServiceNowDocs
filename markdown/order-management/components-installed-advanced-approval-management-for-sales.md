@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-07-05"
 reading_time_minutes: 2
 breadcrumb: [Advanced Approval Management reference, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Advanced Approval Management

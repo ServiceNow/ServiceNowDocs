@@ -1,13 +1,13 @@
 ---
 title: Super Intelligence Control Tower release notes
-description: The ServiceNow Super Intelligence Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The Australia Patch 8 release adds improvements for policy management, security, discovery, and client-based access controls for AI Gateway.The Australia Patch 7 release adds support for policy management improvements, improved monitoring visualizations, and more.This release adds support for domain separation, policies, quality and safety metrics for specific assets, and more.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.
+description: The ServiceNow Super Intelligence Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The Australia Patch 10 release adds AI Passport and improvements for discovery, policies, and lifecycle playbooks in Super Intelligence Control Tower.The Australia Patch 8 release adds improvements for policy management, security, discovery, and client-based access controls for AI Gateway.The Australia Patch 7 release adds support for policy management improvements, improved monitoring visualizations, and more.This release adds support for domain separation, policies, quality and safety metrics for specific assets, and more.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.The ServiceNow Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. Control Tower was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/ai-control-tower-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 30
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 39
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # Super Intelligence Control Tower release notes
@@ -119,6 +119,145 @@ For more information on the legacy Control Tower experience, see [Super Intellig
 
 **Parent Topic:**[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/intelligent-experiences-rn-landing.md)
 
+## Australia Patch 10
+
+The Australia Patch 10 release adds AI Passport and improvements for discovery, policies, and lifecycle playbooks in Super Intelligence Control Tower.
+
+### What's new
+
+-   **[AI Passport](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-agent-passport.md)**
+
+    Issue and sign AI Passport from Control Tower to keep a verified record for each agent. Each passport is stored as the authoritative record for its agent. You can view passports, manage their lifecycle, reissue them, and retrieve them through the passport API.
+
+-   **[Automatic updates for AI assets added through indirect discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/disc-discovering-trace-connectors.md)**
+
+    Keep each AI system’s inventory current without manual updates. Control Tower now periodically requests a sample trace from each AI system and reads it to add newly found sub-agents, models, prompts, and tools to the system’s inventory. It also updates existing components when a field changes. This applies to all trace-based \(indirect\) discovery, including the Trace Loop SDK, Trace Collector, and NVIDIA NeMo Relay.
+
+-   **[NVIDIA NeMo Relay trace collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/disc-discovering-trace-connectors.md)**
+
+    Discover AI systems that you observe with NVIDIA NeMo Relay. You can configure NeMo Relay to send traces directly to Control Tower, which uses them to add each system and its sub-agents, models, prompts, and tools to your inventory. For details about configuring the connection to your NeMo Relay environment, see the [\[KB3241333\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB3241333) article in the Now Support Knowledge Base.
+
+-   **[NeMo Relay policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-pol-managing-nemo-relay-policies.md)**
+
+    Block specific tools for an AI agent with Gate policies that NVIDIA NeMo Relay enforces on your users’ devices. A policy names the AI agent and the tools to block. NeMo Relay retrieves published policies on a schedule and then stops the agent from calling those tools.
+
+-   **[Persona-based access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configuring-users-and-roles.md)**
+
+    Give each person the access their job calls for by adding them to a persona user group. Control Tower provides user groups for the Control Tower admin, AI steward, AI executive, AI product owner, and AI risk and compliance manager personas. Each group grants a persona role that contains the granular roles for the pages and actions that persona uses. The new AI executive persona has read-only access to a summary Home page, the AI inventory, risk and compliance posture, and value dashboards. Control Tower admins manage group membership on the Users and roles page.
+
+-   **[Page layouts, asset form layouts, and custom widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configuring-page-widgets.md)**
+
+    Arrange Control Tower pages around the information that your teams review most. On the Monitor, Risk and compliance, Strategize, Prioritize, and Execute pages, and on the Overview, Details, Monitor, Risk and compliance, Security, Value &amp; engagement, and Templates tabs of asset records, Control Tower admins can move, resize, remove, and add cards, and restore the default layout of a page area. Admins can also choose which fields and sections the asset forms show, and build their own cards with Widget Builder. Layouts apply to every user.
+
+-   **Indicator guide for Value templates**
+
+    Find the right usage, time, and quality indicators while you build a Value template. The indicator guide groups Performance Analytics indicators by their role in the productivity formula, describes each indicator, and adds an indicator to the formula with one selection.
+
+-   **Hashed user details on the Usage by user tab**
+
+    The **By user** tab of the **Usage by user and department** page now shows a hashed ID for each user instead of the user name. Each ID maps to one user, so per-user usage and cost totals remain available without identifying individuals.
+
+-   **In-app help for Value dashboard widgets**
+
+    Learn how the metrics on the Value dashboards are calculated. Select the information icon next to a widget title. This opens a popover that explains what the widget displays. It also defines key terms and lists the formulas used to calculate its values. Additionally, it identifies the tables from which the data is sourced.
+
+-   **[AI Service Graph Connector for LangGraph](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074885)**
+
+    Starting from version 1.3.0, you can discover sub-agents, models, prompts, and tools for agents deployed on an agent server.
+
+-   **[AI Service Graph Connector for GitHub Copilot](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233434)**
+
+    Starting from version 1.1.0 of the GitHub Copilot connector, you can create a connection using the GitHub OAuth App \(key-based authentication\).
+
+-   **[AI Service Graph Connector for Amazon](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074844)**
+    -   The Advanced settings \(non-commercial AWS environments only\) section has been added to the connection setup that is available with enabling the system property **sn\_ai\_disc\_aws\_sgc.show\_advanced\_settings\].**
+    -   The Amazon connector includes new additional attributes.
+-   **[AI Service Graph Connector for Snowflake](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3115215)**
+
+    The Snowflake connection now supports creating an X.509 certificate during the setup.
+
+-   **[AI Service Graph Connector for Microsoft - Agent 365](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3157064)**
+
+    The Microsoft A365 connector includes new additional attributes.
+
+-   **[AI Service Graph Connector for Salesforce](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074918)**
+
+    The Salesforce connector includes new additional attributes.
+
+-   **[AI Service Graph Connector for n8n](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074914)**
+
+    The AI Service Graph Connector for n8n connection includes the MID Server support in the setup.
+
+-   **[AI Service Graph Connector for Microsoft Copilot Lite](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241271)**
+
+    **Copilot Lite** is now a source system, independent of the Copilot connection, which can be selected for creating a Copilot Lite connection.
+
+    The Copilot Lite Connector includes new additional attributes.
+
+-   **[AI Service Graph Connector for Microsoft Copilot Studio](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074871)**
+
+    The Copilot Studio connector includes new additional attributes.
+
+-   **[AI Service Graph Connector for Microsoft Azure AI Foundry](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074855)**
+
+    The Microsoft Azure AI Foundry connector includes additional attributes.
+
+-   **[Skills and MCP servers in Arc policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-pol-working-with-arc-policy-rules.md)**
+
+    Give the users an Arc policy covers the skills and MCP servers they need. On a policy's **Skills** tab, add a published skill and choose whether Arc installs it for users automatically or offers it in Discover. On the **MCPs &amp; Connectors** tab, add an MCP server so that Arc can use its tools. MCP servers are available only to the users that a policy covers, and the default Arc policy includes none.
+
+
+### What's changed
+
+-   **[Gate policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-pol-create-explicit-block-policy.md)**
+
+    The Explicit Block policy type is renamed Gate. You create a Gate policy in Control Tower to define who is blocked and what they are blocked from using.
+
+-   **[Platform administration for Control Tower admins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-roles.md)**
+
+    The sn\_ai\_governance.workspace\_admin role, the persona role for Control Tower admins, now covers platform administration, including discovery, Veza, and security connections, Multi-instance Management, enforcement point configuration, value controls, and user administration. This role also contains the sn\_ai\_governance.ai\_steward role. AI stewards keep their governance work, such as authoring policies, approving AI assets, working security findings, and setting up trace connections. To keep platform administration with someone who had it as an AI steward, add them to the Control Tower Admin group.
+
+-   **[Data Privacy settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configuring-data-privacy.md)**
+
+    Configure Data Privacy settings in a new location in Control Tower. In Settings, Data Privacy moved from **Settings &gt; Rules &amp; Templates &gt; Security &gt; Runtime** to **Settings &gt; Data privacy**.
+
+-   **[Security event severity and insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-security-analyzer-agent.md)**
+
+    Choose how security event severity and insights that appear in **Your top recommendations** and **Post-runtime** metrics are determined. Determine them with rule criteria you specify, or automatically with the Control Tower Security Analyzer AI agent.
+
+-   **[Asset record improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/reviewing-ai-asset-status.md)**
+
+    The asset record is redesigned. Its header shows the actions that apply to the asset's current state, such as **Move to Managed** for an unmanaged asset. The **Overview** tab opens with an asset brief, which contains the asset's description and an asset journey that lists the steps to bring the asset under governance. A missing description can be generated with Otto. **Governance and Insights** and **Value &amp; engagement** cards with score and value tiles replace the governance radar chart, and the tab also includes the asset's relationship map, key details, and use and purpose. Proposed values for an asset's empty fields can be reviewed from the asset's record.
+
+-   **[Inventory page improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/disc-ai-asset-inventory.md)**
+
+    The inventory list has new **Managed** and **Unmanaged** tabs, which replace the managed status filter. The list also offers two views, **AI Steward view** and **AI Executive view**, which show different columns. The AI Executive view includes a usage column that shows how many times each asset was invoked in the last 30 days. The **Refine results** filters match the columns in the list, advanced filters keep the conditions set in the simple filters, and each column can be filtered. The first column stays fixed when you scroll horizontally.
+
+-   **[Restore defaults for card settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configure-widget.md)**
+
+    To return a card to the settings that it ships with, open the card menu and select **Restore defaults**. The card menu replaces the Reset option in the card settings panel.
+
+-   **Value template creation flow**
+
+    The first step in the flow includes a Scope section that defines the persona and AI system type. The indicator lists show indicators that begin with AIValue by default. When you set the AI system type in the first step, the Mapping step uses the same type.
+
+-   **Hashed user details on the Usage by user tab**
+
+    After you upgrade, the **By user** tab shows hashed IDs by default, including on instances that previously showed user names. To keep showing user names, Control Toweradministrators can set the property to **Show user details**.
+
+-   **[AI asset owners can view the AI asset inventory](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/disc-ai-asset-inventory.md)**
+
+    After you upgrade AI Asset Management to version 6.4.3, the product owner role \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] contains the sn\_ai\_governance.aict\_inventory\_viewer role, which gives view access to AI asset inventory. If you have the product owner role, you can view the inventory without requesting extra access.
+
+-   **[MCP servers in Arc after you upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-pol-arc-create-mcp-server.md)**
+
+    MCP servers are now available only to the users that a policy covers. If you added MCP servers before this release, they aren't available to users until you add each one to a policy that covers them. Users who had connected to one must connect again.
+
+
+### What's deprecated or removed
+
+-   ****
+
 ## Australia Patch 8
 
 The Australia Patch 8 release adds improvements for policy management, security, discovery, and client-based access controls for AI Gateway.
@@ -129,33 +268,37 @@ The Australia Patch 8 release adds improvements for policy management, security,
 
     Create policies and rules that control ServiceNow Arc usage.
 
+-   **[AI Gateway client-based access policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gw-controlling-client-access.md)**
+
+    Create client access policies that grant each MCP \(Model Context Protocol\) client access to specific tools on an MCP server. When you turn on access management for the server, clients can use only the tools that their policies grant.
+
 
 ### What's changed
 
 -   **[Security settings usability improvements and AI usage consent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configuring.md)**
 
-    Configure security settings using new sub-tabs in security settings: Overview, Runtime, Post-runtime, and Security insights. These sub-tabs correspond to metrics they configure, except Security insights. Security insights shows the status of the AICT Security Analyzer agent. In the Runtime sub-tab, the link to configure data patterns changed to go to Anonymization policies in Data Privacy. In the Post-runtime and Security insights sub-tabs, you're prompted to consent to consumption of assists when enabling settings.
+    Configure security settings using new sub-tabs in security settings: **Overview**, **Runtime**, **Post runtime**, and **Security insights**. The Overview, Runtime, and Post runtime sub-tabs correspond to the metrics they configure. Security insights shows the status of the AICT Security Analyzer agent and lets you enable it. In the Runtime sub-tab, the link to configure data patterns opens Anonymization policies in Data Privacy. In the Post runtime and Security insights sub-tabs, you're prompted to consent to assist consumption when enabling settings.
 
 -   **[Agent containment list filter and rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-review-kill-switch-protocol-log.md)**
 
     Filter the list of contained or reinstated agents by a particular agent. The Contained agents list is renamed to Agent containment list.
 
--   **[Post-runtime metrics configuration change and category rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
+-   **[Post runtime metrics configuration change and category rename](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
 
-    When you select Configure, you're directed to Settings to update your configuration instead of to a side panel. AICT correctness detection is renamed to Correctness detection.
+    Select **Configure** to go to Settings and update your configuration instead of a side panel. AICT correctness detection is renamed to Correctness detection.
 
 
 ### What's deprecated or removed
 
 -   **[V1 AI asset onboarding playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-playbooks-reference.md)**
 
-    Starting with the Brazil Early Availability release, the V1 AI asset onboarding playbook no longer receives updates and isn't active for new customers. New customers use the V2 AI asset onboarding playbook. Existing customers who use or customized the V1 playbook can continue to use it or migrate to the V2 playbook.
+    Starting with the Brazil Early Availability release, the V1 AI asset onboarding playbook no longer receives updates and isn't active for new customers. New customers use the V2 AI asset onboarding playbook. Existing customers who use or have customized the V1 playbook can continue to use it or migrate to the V2 playbook.
 
     For details, see the [Deprecation Process \[KB0867184\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support Knowledge Base.
 
 -   **[Prompt injection settings removed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
 
-    In Settings, under ServiceNow AI systems, the max skill calls and sample rate settings are removed from prompt injection. Instead, adjust these settings in [AI Guardian analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-guardian-analytics.md).
+    Adjust max skill calls and sample rate settings in [AI Guardian analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-guardian-analytics.md). The max skill calls and sample rate settings are removed from prompt injection under **ServiceNow AI systems** in Settings.
 
 
 ## Australia Patch 7
@@ -184,15 +327,10 @@ The Australia Patch 7 release adds support for policy management improvements, i
 
     Scope an Explicit Block policy to a department so everyone in that department is blocked from a specific AI agent, model, or domain.
 
--   **[Use new role to contain AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-manage-ai-agents-using-kill-switch-protocol.md)**
-
-    Perform AI agent containment \(kill switch\) with the AI Security Operator role. You can deactivate an AI agent without requiring full AI Steward–level access.
-
 -   **[Check whether the Security Analyzer agent is enabled](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/plat-ai-aict-security-analyzer-agent-ai-agent.md)**
 
-    Check the status of the Security Analyzer agent which determines security event severity and insights for your top recommendations, data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation metrics. Available on the Security Insights tab in Settings &gt; Rules and templates &gt; Security.
+    Check the status of the Security Analyzer agent which determines security event severity and insights for your top recommendations, data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation metrics. Available on the Security Insights tab in **Settings****&gt; Rules and templates****&gt; Security**.
 
--   ****
 -   **[Cost types and sub-vendor rates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/mc-ai-cost-types-and-sub-vendor-rates.md)**
 
     Set a rate for a specific service from an integrated vendor, such as an agent platform. The sub-vendor rate takes precedence over the vendor rate. The vendor rate applies to any usage that doesn't have a sub-vendor rate.
@@ -265,6 +403,10 @@ The Australia Patch 7 release adds support for policy management improvements, i
 
     The base system Traceloop Warehouse HTTPS connection \(sn\_ai\_security.Traceloop\_API alias\) is removed. If you're upgrading and use Traceloop-based external AI metrics, create a new HTTPS connection under that alias and re-create your credential with connection URL `https://api.traceloop.com`.
 
+-   **[Data integrity incident detection categories removed from external AI setting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
+
+    All categories are removed. For example, Guardrail Circumvention Attempt and Untrusted Links and Downloads are unavailable in the external AI setting.
+
 
 ## Australia Patch 6
 
@@ -320,7 +462,7 @@ This release adds support for domain separation, policies, quality and safety me
 
     Identify configuration issues in AI agents, tools, MCP servers, and system prompts that could lead to security risk with AI security posture metrics.
 
--   **[AI Inventory Intelligence Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
+-   **[Enriching asset data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
 
     AI Inventory Intelligence Agent automatically analyzes the AI asset inventory, identifies assets with incomplete metadata, and generates enrichment recommendations to improve data quality and governance readiness.
 
@@ -343,25 +485,21 @@ This release adds support for domain separation, policies, quality and safety me
 
     Use Control Tower on a domain-separated instance. In Security, detail pages for some metrics include a Domain column that shows the domain the AI asset belongs to, or shows `global` or is empty if domain separation isn't configured.
 
--   **[Domain separation and Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-domain-separation.md)**
-
-    Use Control Tower on a domain-separated instance. In Security, detail pages for some metrics include a Domain column that shows the domain the AI asset belongs to, or shows `global` or is empty if domain separation isn't configured.
-
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
     Agent status is renamed to Access posture on the Security tab for an AI asset. Also, Detection time is now the first column in the list of events.
 
--   **[Design-time metrics reorganized into subtabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
+-   **[Security design-time metrics reorganized into subtabs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
 
     Design-time metrics are organized into three subtabs: AI security posture, AI vulnerabilities, and AI validation. If the AI Security Exposure Management plugin isn't installed, use the source dropdown to filter the metrics by asset source \(for example, ServiceNow or AWS Bedrock\).
 
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
-    On the Security tab for an AI asset, a metric isn't shown if there's no data available for the asset. Also, access issues and access posture don't appear for AI models.
+    On the Security tab for an AI asset, access issues and access posture metrics aren't shown for AI models.
 
 -   **[Governing AI asset security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-ai-asset.md)**
 
-    AI agent containment using kill switch protocol is now available directly from an AI asset's Overview tab, not just its Security tab, for security events of any severity. It also supports retrying a failed or partial containment operation. You can also deactivate any managed AI agent directly from its asset record, whether or not it has an associated security event.
+    AI agent containment \(kill switch\) supports retrying a failed or partial containment operation from the asset record or the agent containment list. You can also deactivate any managed AI agent directly from its asset record, whether or not it has an associated security event. AI agent containment \(kill switch\) is now available directly from an AI asset's Overview tab, not just its Security tab, for security events of any severity.
 
 -   **[Configuring security connections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-configuring-security-connections.md)**
 
@@ -375,7 +513,7 @@ This release adds support for domain separation, policies, quality and safety me
 
     The Kill Switch Protocol Log is renamed the Agent containment list, and the **View details** option on the containment banner is renamed **View containment options**. The list now includes Domain and Actions columns. Containment details now show how the containment was initiated \(Manual or Automated\) and identity and enforcement details. The list can be filtered using the All, In progress, or Contained options, which replace the previous Show all link.
 
--   **[AI Gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gateway.md)**
+-   **[AI Gateway settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-gateway.md)**
 
     Starting in the September 2026 release, AI Gateway is available in AI Control Tower.
 
@@ -383,12 +521,32 @@ This release adds support for domain separation, policies, quality and safety me
     -   The GCP Vertex AI connector is renamed to Gemini Enterprise Agent Platform.
     -   The application AI Service Graph Connector for GCP is renamed to AI Service Graph Connector for Google.
     -   The Salesforce connector is renamed to AI Connector for Salesforce.
+-   **[Veza connector authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-create-ai-connection-veza.md)**
+
+    The Veza connector now authenticates using OAuth 2.0. Configure an OAuth profile and alias on the platform, then select it from **Settings** &gt; **Integrations** &gt; **Connectors**. Depending on which OAuth credential is active, tokens are either issued per user and tied to user identity, or shared at the system level, replacing the previous API key method.
+
+-   **[Create Asset Task action renamed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-use-events.md)**
+
+    The **Create AI Task** action, available on AI asset security events, privileged AI agents, and dormant AI agents, is renamed to **Create Asset Task**.
+
+-   **[Security dates and times shown in UTC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference.md)**
+
+    Date and time values in the Security tab — including the agent containment list, the Overview tab's Dormant AI agents and Privileged AI agents details, and the Post-runtime tab's security events — are now shown in Coordinated Universal Time \(UTC\) rather than your local timezone.
+
+-   **[Updated default Sampling rate and Max skill calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-configure-event-metrics.md)**
+
+    In **Settings** &gt; **Rules and templates** &gt; **Security**, the default values for Sampling rate and Max skill calls have changed to help ensure efficient, predictable analysis. If you're upgrading, your Sampling rate and Max skill calls are updated to the new defaults. Your Detection enabled setting for each metric is not affected. After upgrading, check your Sampling rate and Max skill calls settings under **Settings** &gt; **Rules and templates** &gt; **Security** and adjust if needed.
+
 
 ### What's deprecated or removed
 
 -   **[Now LLM Service deprecation notice](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/exploring-large-language-models.md)**
 
     Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
+
+-   **[Veza API key authentication deprecated](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/gov-sec-reference-system-properties.md)**
+
+    The Veza connector now authenticates using OAuth 2.0 instead of an API key. The sn\_ai\_security.veza.api.key system property is deprecated.
 
 -   **[V1 AI asset onboarding playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aict-playbooks-reference.md)**
 
@@ -560,7 +718,7 @@ The ServiceNow® Control Tower application provides a centralized workspace to t
 
     Publish the ServiceNow Agents to Microsoft Agent 365 ensuring the ServiceNow agents are sent to external registries.
 
--   **[Service Graph Connectors for Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/service-graph-connectors-for-ai-control-tower.md)**
+-   **[Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/service-graph-connectors-for-ai-control-tower.md)**
 
     AI Service Graph Connector for Databricks discover AI agents and import to AI Control Tower from Databricks environment.
 
@@ -571,7 +729,7 @@ The ServiceNow® Control Tower application provides a centralized workspace to t
 
 ### What's new
 
--   **[Security &amp; privacy tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/security-privacy-tab.md)**
+-   **[Security &amp; privacy tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/security-privacy-tab.md)**
     -   Customize the AI asset security score by weighting LLM guardrail categories that comprise the score. The score formula was changed to an average across all AI assets. The score was renamed to the AI asset security score.
     -   Measure whether your model's output or behavior potentially violates predefined LLM guardrail policies using the Data integrity incident detection chart.
     -   Review potential threats in AI agent output in Agent goal deviation, output with PII detected, and Agentic output injection detection charts.

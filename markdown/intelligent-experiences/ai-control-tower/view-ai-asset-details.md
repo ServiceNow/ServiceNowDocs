@@ -1,6 +1,6 @@
 ---
 title: View AI asset record details
-description: View the AI asset governance details to track the lifecycle status, phase, and the install status.
+description: View the AI asset governance details in Super Intelligence Control Tower to track the lifecycle status, phase, and the install status.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/view-ai-asset-details.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [generative AI]
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # View AI asset record details
 
-View the AI asset governance details to track the lifecycle status, phase, and the install status.
+View the AI asset governance details in Super Intelligence Control Tower to track the lifecycle status, phase, and the install status.
 
 ## Before you begin
 
@@ -23,7 +23,7 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From the Control Tower, open the AI assets view.
 
@@ -33,15 +33,15 @@ Role required: AI steward \[sn\_ai\_governance.ai\_steward\]
 
 4.  On the page, review the AI asset details.
 
-<table id="choicetable_pq3_wwl_ngc"><thead><tr><th align="left" id="d244616e90">
+<table id="choicetable_pq3_wwl_ngc"><thead><tr><th align="left" id="d264763e93">
 
 Field
 
-</th><th align="left" id="d244616e93">
+</th><th align="left" id="d264763e96">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d244616e99">
+</th></tr></thead><tbody><tr><td id="d264763e102">
 
 **Asset tag**
 
@@ -49,7 +49,7 @@ Description
 
 The asset tag contains the unique ID assigned to every asset. Each asset tag consists of a type prefix followed by a 20-digit number.
 
-</td></tr><tr><td id="d244616e108">
+</td></tr><tr><td id="d264763e111">
 
 **Name**
 
@@ -57,7 +57,7 @@ The asset tag contains the unique ID assigned to every asset. Each asset tag con
 
 The name of the AI asset. Identifies the asset in lists, searches, and records.
 
-</td></tr><tr><td id="d244616e117">
+</td></tr><tr><td id="d264763e120">
 
 **Description**
 
@@ -65,7 +65,7 @@ The name of the AI asset. Identifies the asset in lists, searches, and records.
 
 A brief summary of what the AI asset does. Explains the asset's purpose without opening the full record.
 
-</td></tr><tr><td id="d244616e126">
+</td></tr><tr><td id="d264763e129">
 
 **Managed status**
 
@@ -73,7 +73,7 @@ A brief summary of what the AI asset does. Explains the asset's purpose without 
 
 Indicates whether the asset is actively governed. Values typically include Managed and Unmanaged.
 
-</td></tr><tr><td id="d244616e139">
+</td></tr><tr><td id="d264763e142">
 
 **Version**
 
@@ -81,7 +81,7 @@ Indicates whether the asset is actively governed. Values typically include Manag
 
 The Version number of the asset.
 
-</td></tr><tr><td id="d244616e148">
+</td></tr><tr><td id="d264763e151">
 
 **Asset type**
 
@@ -97,7 +97,7 @@ Categorizes the AI asset by its type.-   generative AI
 -   MCP servers
 
 
-</td></tr><tr><td id="d244616e184">
+</td></tr><tr><td id="d264763e187">
 
 **Provider**
 
@@ -105,7 +105,7 @@ Categorizes the AI asset by its type.-   generative AI
 
 The vendor or team that built or supplies the AI asset.
 
-</td></tr><tr><td id="d244616e193">
+</td></tr><tr><td id="d264763e196">
 
 **Vendor**
 
@@ -113,7 +113,7 @@ The vendor or team that built or supplies the AI asset.
 
 Who has sold the Asset
 
-</td></tr><tr><td id="d244616e202">
+</td></tr><tr><td id="d264763e205">
 
 **Department**
 
@@ -121,7 +121,7 @@ Who has sold the Asset
 
 Department where the asset is allocated
 
-</td></tr><tr><td id="d244616e211">
+</td></tr><tr><td id="d264763e214">
 
 **Managed by**
 
@@ -129,7 +129,7 @@ Department where the asset is allocated
 
 Managed by the user who owns the asset
 
-</td></tr><tr><td id="d244616e221">
+</td></tr><tr><td id="d264763e224">
 
 **License details**
 
@@ -137,7 +137,7 @@ Managed by the user who owns the asset
 
 License details of the asset
 
-</td></tr><tr><td id="d244616e230">
+</td></tr><tr><td id="d264763e233">
 
 **Supported locations**
 
@@ -145,7 +145,7 @@ License details of the asset
 
 The geographic regions or environments where the asset is approved to operate, relevant for data residency and compliance purposes.
 
-</td></tr><tr><td id="d244616e239">
+</td></tr><tr><td id="d264763e242">
 
 **Source system**
 
@@ -153,7 +153,7 @@ The geographic regions or environments where the asset is approved to operate, r
 
 The system from which the asset record originated, such as an import script or an external discovery tool.
 
-</td></tr><tr><td id="d244616e248">
+</td></tr><tr><td id="d264763e251">
 
 **State**
 
@@ -166,7 +166,7 @@ The operational state of the asset.-   Deployed
 -   N/A
 
 
-</td></tr><tr><td id="d244616e274">
+</td></tr><tr><td id="d264763e277">
 
 **Lifecycle phase**
 
@@ -179,7 +179,7 @@ The current phase of the asset-   New
 -   Offboarding
 
 
-</td></tr><tr><td id="d244616e300">
+</td></tr><tr><td id="d264763e303">
 
 **Lifecycle status**
 
@@ -196,7 +196,7 @@ The current status within the lifecycle phase of the asset.-   In Review
 -   Canceled
 
 
-</td></tr><tr><td id="d244616e340">
+</td></tr><tr><td id="d264763e343">
 
 **Risk classification**
 
@@ -204,7 +204,7 @@ The current status within the lifecycle phase of the asset.-   In Review
 
 Risk classification of the asset
 
-</td></tr><tr><td id="d244616e349">
+</td></tr><tr><td id="d264763e352">
 
 **Created**
 
@@ -212,7 +212,7 @@ Risk classification of the asset
 
 Creation date
 
-</td></tr><tr><td id="d244616e358">
+</td></tr><tr><td id="d264763e361">
 
 **Updated**
 
@@ -220,7 +220,7 @@ Creation date
 
 Updated date
 
-</td></tr><tr><td id="d244616e367">
+</td></tr><tr><td id="d264763e370">
 
 **Documentation**
 
@@ -228,7 +228,7 @@ Updated date
 
 A free-text or rich-text field for attaching additional reference material, links, or notes about the asset.
 
-</td></tr><tr><td id="d244616e376">
+</td></tr><tr><td id="d264763e379">
 
 **Aggregated risk score**
 

@@ -20,6 +20,8 @@ Create modify a appointment booking slot recommendation rules to categorize the 
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
+[Enable appointment booking slot recommendation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/enable-appointment-booking-slot-recommendation.md)
+
 ## About this task
 
 Appointment Booking uses appointment slot recommendation rules to categorize the available slots for a service into recommended slots and available slots. Slot recommendation rules let you control how the appointment booking slots should be categorized.
@@ -30,15 +32,15 @@ By defining the rules, you can ensure that the appointment slots are well utiliz
 
 When seismic appointment booking Calender is activated, it uses these recommendation rules to display the recommended slots for a service.
 
-Field Service Management provides default slot recommendation rule, known as the **Appointment slot recommendation rule**. You can modify this default rule or use it as a template to create new rules.
+Field Service Management provides default slot recommendation rule, known as the **Appointment slot recommendation rule**. You can modify this default rule or use it as a template to create rules.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Appointment Booking** &gt; **Recommendation rules**.
 
-2.  To create a new rule, click **New**.
+2.  To create rule, select **New**.
 
-    To modify a rule, click the rule name.
+    To modify a rule, select the rule name.
 
 3.  In the form, fill the fields.
 

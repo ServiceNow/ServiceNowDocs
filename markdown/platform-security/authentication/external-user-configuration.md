@@ -8,7 +8,7 @@ product: Authentication
 classification: authentication
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Self-register to ServiceNow instance, Authentication, Access Management]
 ---
 
@@ -18,7 +18,7 @@ Create a user registration configuration record to bootstrap the onboarding proc
 
 ## Before you begin
 
--   Role required: external\_user\_self\_registration\_admin
+-   Role required: user\_registration\_admin
 -   [Activate External User Self-Registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/external-user-registration-plugin.md)
 
 ## Procedure
@@ -49,7 +49,7 @@ Roles assigned to provisioned users
 
 </td><td>
 
-Roles assigned to the provisioned users. The specified roles have to extend or contains the `snc_external` role. The specified role can also be `snc_external` role. For external users, each role must have an `snc_external` to notate an external user. If you have pre-configured roles, the roles should be accessible when you unlock the roles and search for users.
+Roles assigned to the provisioned users. The specified roles have to extend or contains the `snc_external` role. The specified role can also be `snc_external` role. For external users, each role must have an `snc_external` to notate an external user. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications. If you have pre-configured roles, the roles should be accessible when you unlock the roles and search for users.
 
 </td></tr><tr><td>
 

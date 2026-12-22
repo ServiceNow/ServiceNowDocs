@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-04-02"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Enterprise Service Management Foundation release notes
@@ -31,7 +31,7 @@ See [Enterprise Service Management Foundation](https://raw.githubusercontent.com
     Enterprise Service Management Foundation is available in the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html). For more details on the individual products, see [Core Business Suite release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/cbs-rn.md) and [Simplified IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/ai-native-it-service-desk-rn.md).
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 
 ## Australia
 
@@ -50,7 +50,7 @@ The ServiceNow® Enterprise Service Management \(ESM\) Foundation unifies IT, HR
 
     The following plugins are new in Australia:
 
-    -   ServiceNow Otto for Setup \(sn\_ia\): Simplifies instance management with a modular admin home dashboard and enables the Core Business Suite guided setup experience.
+    -   Setup Agent \(sn\_ia\): Simplifies instance management with a modular admin home dashboard and enables the Core Business Suite guided setup experience.
     -   Implementation Agent Content \(sn\_ia\_content\): Provides content assets for the Implementation Agent guided setup experience.
     -   Implementation Agent Common \(sn\_ia\_common\): Provides common components shared across the Implementation Agent framework.
     -   Simplified IT Service Management \(sn\_ai\_itsm\_cont\): Provides a tailored service desk with a central workspace, AI agent chat, an Employee Slate, and Now Assist to streamline ITSM and enhance productivity.

@@ -308,9 +308,7 @@ You can add an allocation if there is none. For more information on how to add a
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[Create a KPI Configuration]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

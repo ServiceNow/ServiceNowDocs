@@ -29,3 +29,5 @@ Field descriptions for the catalog client script new record form contains inform
 |Applies on Target Record|Option to apply the catalog client script on a record created for task-extended tables via record producers.|
 |Script|The script content.|
 
+**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-reference.md)
+

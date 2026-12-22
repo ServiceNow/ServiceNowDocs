@@ -24,10 +24,12 @@ In this release, the available prebuilt integrations with ServiceNow® Otto for 
 
 **Note:**
 
--   To enable Knowledge Graph for ServiceNow® Otto for Virtual Agent, ensure that **sn\_vad\_genai.knowledge\_graph.enabled** and **sn\_ais\_assist.enable\_knowledge\_graph\_nlq** system properties are set to true. See [Add a Knowledge Graph schema to a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/add-kg-schema-assistant.md).
+-   To enable Knowledge Graph for ServiceNow® Otto for Virtual Agent, ensure that **sn\_vad\_genai.knowledge\_graph.enabled** and **sn\_ais\_assist.enable\_knowledge\_graph\_nlq** system properties are set to true. See .
 -   To enable Knowledge Graph for external users, with user role `snc_external`, verify if the **sn\_kg.enable\_external\_user\_check** property is set to true.
 
-For more information see [Add a Knowledge Graph schema to a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/add-kg-schema-assistant.md).
+`snc_external` can access Knowledge Graph API only and not the Knowledge Graph designer, once they enable the **sn\_kg.enable\_external\_user\_check** property.
+
+For more information see .
 
 **Note:**
 

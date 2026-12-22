@@ -63,13 +63,13 @@ Compose and send emails directly from a supplier case or a supplier task in the 
 
 [Create a supplier from the Source-to-Pay Workspace]()
 
-[Manage supplier details]()
+[Managing supplier details]()
 
 [Manage internal stakeholders]()
 
 [Manage supplier contacts from the Source-to-Pay Workspace]()
 
-[Manage supplier cases from the Source-to-Pay Workspace]()
+[Managing supplier cases from the Source-to-Pay Workspace]()
 
 [Manage supplier tasks from the Source-to-Pay Workspace]()
 

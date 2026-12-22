@@ -24,7 +24,7 @@ The [Technology Controls Monitoring Accelerator](https://raw.githubusercontent.c
 
 ## Support for CIS Controls ™ v8
 
-Beginning with the Australia release, Cybersecurity Controls Accelerator supports CIS Controls ™ v8 authority documents, citations, and control objectives that are related to the citations.
+Cybersecurity Controls Accelerator supports CIS Controls ™ v8 authority documents, citations, and control objectives that are related to the citations.
 
 ## Content for CSA CCM v4.0
 

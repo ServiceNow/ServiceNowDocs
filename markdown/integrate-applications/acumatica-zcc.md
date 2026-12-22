@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/acumatica-zcc.html
 release: australia
 topic_type: concept
-last_updated: "2026-08-24"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Acumatica connector, REST connector, zero-copy connector, ERP data, data fabric]
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
@@ -20,8 +20,6 @@ Connection admins set up connections to Acumatica in the Zero Copy Connector Hub
 **Note:**
 
 This connector is available starting with Australia patch 6.
-
-**Note:**
 
 Acumatica is a **REST** connector. Before you set up this connection, review [REST connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/rest-connectors.md)for prerequisites, authentication requirements, and API consumption considerations.
 

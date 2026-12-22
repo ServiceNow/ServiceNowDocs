@@ -1,18 +1,18 @@
 ---
 title: Create child cases for a major case
-description: Users with the customer service manager role can create a child case for each of the customers included in the major case recipients list.
+description: Users with the major issue manager or customer service manager role can create a child case for each of the customers included in the major case recipients list.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/create-child-cases-for-major-case.html
 release: australia
 topic_type: task
-last_updated: "2026-10-28"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Major issue management overview, Manage cases, Use, Customer Service Management]
 ---
 
 # Create child cases for a major case
 
-Users with the customer service manager role can create a child case for each of the customers included in the major case recipients list.
+Users with the major issue manager or customer service manager role can create a child case for each of the customers included in the major case recipients list.
 
 ## Before you begin
 

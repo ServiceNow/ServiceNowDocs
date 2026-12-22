@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-06-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [MCP apps]
 breadcrumb: [Configure, MCP Server Console, Enable AI experiences]
 ---
@@ -82,9 +82,23 @@ Permissions
 Access granted to different browsers and devices needed to create the app. The options are microphone, camera, geolocation and clipboard.
 
 </td></tr></tbody>
-</table>5.  Select **Add reference** to add references to the HTML files that will be used to style, script or define the logic your app.
+</table>5.  Select **+ Add file** under **Attachments** to upload the HTML file containing the interactive interface.
 
-6.  Add details in the form:
+    Tool names used in the app's HTML \(tools/call\) must exactly match the tool names exposed by the MCP server \(as returned by tools/list\). A mismatch returns "Tool not found". See [https://apps.extensions.modelcontextprotocol.io/api/documents/csp-and-cors.html](https://apps.extensions.modelcontextprotocol.io/api/documents/csp-and-cors.html) to learn more.
+
+    A confirmation pop-up displays to add external references.
+
+    \[Omitted image "add-ext-references-html.png"\] Alt text: Confirm to add external references from the HTML file
+
+6.  Confirm or cancel the external references added.
+
+    -   Selecting 'Add' will add all the associated references in the HTML, by default. You can also delete the references you don't need, later.
+    -   Selecting 'Cancel' will remove the default external references.
+7.  You can also, manually add the references using **Add reference** option.
+
+8.  Select **Add reference** to add references to the HTML files that will be used to style, script or define the logic of your app.
+
+9.  Add details in the form:
 
     \[Omitted image "mcp-server-apps-ref.png"\] Alt text: Add a reference
 
@@ -92,16 +106,16 @@ Access granted to different browsers and devices needed to create the app. The o
 
     2.  Select **Type** of the reference.
 
+        -   External Connections are domains the HTML calls at runtime, such as AJAX or fetch requests to an API.
+        -   External Resources are the files the HTML loads when it renders JavaScript libraries, stylesheets, and fonts. Example: Libraries, fonts, or stylesheets that load when the app renders.
     3.  Add link to the **Library**.
-
-7.  Add link to the HTML file containing the interactive interface in 'Attachments'.
-
-    See [https://apps.extensions.modelcontextprotocol.io/api/documents/csp-and-cors.html](https://apps.extensions.modelcontextprotocol.io/api/documents/csp-and-cors.html) to learn more.
 
 
 ## What to do next
 
-Create an MCP tool and add one of these apps, created to render an interactive user experience displayed by the MCP client.
+See [https://www.servicenow.com/community/servicenow-otto-articles/configuring-mcp-apps-in-the-mcp-server-console/ta-p/3627835](https://www.servicenow.com/community/servicenow-otto-articles/configuring-mcp-apps-in-the-mcp-server-console/ta-p/3627835) for more information on configuring MCP apps in the MCP server console.
+
+Create an MCP tool and add one of these apps, created to render an interactive user experience displayed by the MCP client. See [Creating tools for a Model Context Protocol server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/creating-tools-mcp-server.md).
 
 **Parent Topic:**[Configuring MCP Server Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configuring-mcp-server-console.md)
 

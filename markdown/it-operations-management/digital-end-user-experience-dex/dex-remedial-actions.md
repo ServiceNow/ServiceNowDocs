@@ -22,7 +22,7 @@ You can create a remedial action or modify an existing one once you configure th
 Create your custom remedial actions from Check Definitions to resolve end-point related issues using Playbook.
 -   **[Trigger remedial actions from flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/Trigger-ra-flow.md)**  
 Trigger DEX remedial actions from a flow in Workflow Studio to remediate issues on a device.
--   **[Creating and executing a PowerShell script-based remedial action](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/remedial-actions-ps.md)**  
+-   **[Creating PowerShell script-based remedial actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/remedial-actions-ps.md)**  
 A custom remedial action can be created using a PowerShell script packaged in an Agent Client Collector \(ACC\) plugin and executed on endpoint devices through a check definition.
 -   **[DEX system tables for remedial actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/dex-sys-table-ra.md)**  
 Definitions for any remedial action are predetermined based on the rules and criteria that store configuration settings for remedial actions. Each execution of the remedial action is maintained in the DEX tables to track the progress of remedial action executions.

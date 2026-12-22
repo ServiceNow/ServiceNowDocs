@@ -62,5 +62,5 @@ After you associate the security incidents with MITRE-ATT&amp;CK information, yo
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 

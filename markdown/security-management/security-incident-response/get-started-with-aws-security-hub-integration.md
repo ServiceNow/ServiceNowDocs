@@ -1,20 +1,21 @@
 ---
 title: Get started with AWS Security Hub integration
-description: Activate and set up the AWS Security Hub findings integration for Security Operation plug-in to interface with your ServiceNow instance and Security Incident Response product.
+description: Activate and set up the AWS Security Hub findings integration for Security Operations plug-in to interface with your ServiceNow instance and Security Incident Response product.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/get-started-with-aws-security-hub-integration.html
 release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [AWS Security Hub, integration overview, security incident response]
 breadcrumb: [Amazon Web Services \(AWS\) Security Hub integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
 # Get started with AWS Security Hub integration
 
-Activate and set up the AWS Security Hub findings integration for Security Operation plug-in to interface with your ServiceNow® instance and Security Incident Response product.
+Activate and set up the AWS Security Hub findings integration for Security Operations plug-in to interface with your ServiceNow® instance and Security Incident Response product.
 
 ## Before you begin
 

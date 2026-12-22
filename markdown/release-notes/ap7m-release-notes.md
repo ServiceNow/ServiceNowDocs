@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-10-23"
 reading_time_minutes: 296
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia Patch 7m
@@ -41,8 +41,6 @@ Australia Patch 7 includes fixes for security-related problems that affected cer
 -   **[Monitoring Now Assist usage in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/monitoring-now-assist-usage.md)**
 
     , including Moveworks Assists,
-
-    View Moveworks assists broken down by skill. Moveworks skill names are distinguished by the "MW" prefix.
 
 
 ## Notable fixes
@@ -15246,5 +15244,5 @@ New
 |Zoom extension for Omnichannel Callback|1.3.6|2025-07-31|
 |Zoom Spoke|4.6.2|2026-01-20|
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

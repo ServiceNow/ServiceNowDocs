@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Third-Party paper contract request, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Modify supporting documents in the contract request
@@ -28,15 +30,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 3.  Modify the supporting documents.
 
-<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d702457e67">
+<table id="choicetable_phr_kxb_gzb"><thead><tr><th align="left" id="d713503e71">
 
 Action
 
-</th><th align="left" id="d702457e70">
+</th><th align="left" id="d713503e74">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d702457e76">
+</th></tr></thead><tbody><tr><td id="d713503e80">
 
 **Add supporting documents**
 
@@ -44,7 +46,7 @@ Steps
 
 [Add supporting documents to the contract request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-ss-add-suprt-doc.md)
 
-</td></tr><tr><td id="d702457e97">
+</td></tr><tr><td id="d713503e101">
 
 **Reclassify supporting documents**
 
@@ -52,7 +54,7 @@ Steps
 
 [Reclassify supporting documents in the contract request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-nss-reclassify-supdoc.md)
 
-</td></tr><tr><td id="d702457e111">
+</td></tr><tr><td id="d713503e115">
 
 **Remove the supporting document**
 

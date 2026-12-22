@@ -16,7 +16,7 @@ breadcrumb: [Flow-based Playbooks, Security Incident Response playbooks, Playboo
 
 This playbook provides systematic remediation steps to investigate incidents that indicate if someone was trying to remove the bash history \(`.bash_history`\) file from a Linux server.
 
-**Note:** You need to mitigate this alert cautiously, as this alerts gets rarely triggered and it potentially indicates an insider threat.
+**Note:** You need to mitigate this alert cautiously, as this alert gets rarely triggered and it potentially indicates an insider threat.
 
 -   **[Set up the User Deleting Bash History playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-setup-deleting-bash-history.md)**  
 Use the following steps to set up the User Deleting Bash History playbook.

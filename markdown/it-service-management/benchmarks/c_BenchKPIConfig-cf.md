@@ -1,20 +1,20 @@
 ---
 title: Benchmark KPIs
-description: You can enable or disable a benchmark KPI, and customize KPI conditions. Integration with Performance Analytics provides daily data collection and drill down capabilities on KPI data.
+description: Enable or disable benchmark KPIs and customize their conditions. Performance Analytics integration provides daily data collection and drill down.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/benchmarks/c\_BenchKPIConfig-cf.html
 release: australia
 product: Benchmarks
 classification: benchmarks
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [Reference, Benchmarks, IT Service Management]
 ---
 
 # Benchmark KPIs
 
-You can enable or disable a benchmark KPI, and customize KPI conditions. Integration with Performance Analytics provides daily data collection and drill down capabilities on KPI data.
+Enable or disable benchmark KPIs and customize their conditions. Performance Analytics integration provides daily data collection and drill down.
 
 Benchmarks offers ITSM, ITOM, Virtual Agent, Security Operations KPIs, Success Dashboard, and Strategic Portfolio Management.
 

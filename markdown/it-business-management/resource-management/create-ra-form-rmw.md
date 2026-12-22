@@ -94,7 +94,7 @@ Name
 
 </td><td>
 
-Enter a custom name for resource assignment.
+Enter a custom name for resource assignment. If you leave this field empty, the system populates it with the resource assignment number and its attributes.
 
 </td></tr><tr><td>
 

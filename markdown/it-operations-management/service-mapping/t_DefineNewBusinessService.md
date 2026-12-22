@@ -1,6 +1,6 @@
 ---
-title: Map a single application service using classic Service Mapping
-description: In addition to mapping application services in bulk, you can map individual, single application services by defining attributes for each application service. Use this mapping method if you already know or are planning to find out application service details. You must have Service Mapping enabled to map or review application services.
+title: Map a single service instance using classic Service Mapping
+description: In addition to mapping service instances in bulk, you can map individual, single service instances by defining attributes for each service instance. Use this mapping method if you already know or are planning to find out service instance details. You must have Service Mapping enabled to map or review service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/t\_DefineNewBusinessService.html
 release: australia
@@ -9,12 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 11
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Map a single application service using classic Service Mapping
+# Map a single service instance using classic Service Mapping
 
-In addition to mapping application services in bulk, you can map individual, single application services by defining attributes for each application service. Use this mapping method if you already know or are planning to find out application service details. You must have Service Mapping enabled to map or review application services.
+In addition to mapping service instances in bulk, you can map individual, single service instances by defining attributes for each service instance. Use this mapping method if you already know or are planning to find out service instance details. You must have Service Mapping enabled to map or review service instances.
 
 ## Before you begin
 
@@ -25,9 +25,9 @@ Role required: service\_mapping\_admin
 
 ## About this task
 
-You can map single application services in addition to bulk mapping, which is effective at mapping multiple application services, but is not precise. You may need to individually map application services omitted during bulk mapping.
+You can map single service instances in addition to bulk mapping, which is effective at mapping multiple service instances, but is not precise. You may need to individually map service instances omitted during bulk mapping.
 
-The most important attribute you must know and configure to discover an application service is an entry point.
+The most important attribute you must know and configure to discover a service instance is an entry point.
 
 An entry point is a point where clients access a service instance. Usually, it is either a URL or a combination of the IP address and port. Service Mapping starts the mapping process from this point. For example, to map your electronic mailing service instance, define an IP address or host name of the email server as an entry point.
 
@@ -41,7 +41,7 @@ After Service Mapping discovers configuration items \(CIs\) belonging to your se
 
 All service instances, both manually created and discovered by Service Mapping, are stored in the Mapped Service Instance \[cmdb\_ci\_service\_discovered\] table.
 
-You can also create a single application service manually using the flow based on Common Service Data Model. The Common Service Data Model \(CSDM\) helps you streamline service types and service offerings. You can add relationships between application services and other service-related objects in the CSDM: Business Application, Technical Service Offerings, or Business Service Offerings. For more information, see [Create application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-it-services.md) .
+You can also create a single service instance manually using the flow based on Common Service Data Model. The Common Service Data Model \(CSDM\) helps you streamline service types and service offerings. You can add relationships between service instances and other service-related objects in the CSDM: Business Application, Technical Service Offerings, or Business Service Offerings. For more information, see [Create application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/create-it-services.md) .
 
 ## Procedure
 
@@ -69,7 +69,7 @@ Name
 
 </td><td>
 
-Enter a unique application service name which is not in use by any other type of application service. Use self-explanatory names such as`mailing service` or `printing service`.
+Enter a unique service instance name which is not in use by any other type of service instance. Use self-explanatory names such as`mailing service` or `printing service`.
 
 </td></tr><tr><td>
 
@@ -157,53 +157,53 @@ Select the CI from the list of CIs of the selected CI type.**Note:** To eliminat
 
     -   Service Mapping doesn't offer to view CI list instead of a map for a service instance.
     -   There is no discovery message indicating that the service instance is too large: **The map does not display the entire service, because it is too large. The number of CI connections exceeded the allowed maximum.**
-    If some application services are too large, resolve the service size issue:
+    If some service instances are too large, resolve the service size issue:
 
     -   If you use customized discovery patterns and mapping results in very large service instances, modify the patterns so that they don't map irrelevant CIs.
     -   [Split the service into smaller services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-segment-to-business-service-map.md).
--   Send application services discovered without errors to their respective owners for approval. For more information, see [Send application service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/send-business-service-for-review.md).
+-   Send service instances discovered without errors to their respective owners for approval. For more information, see [Send service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/send-business-service-for-review.md).
 
 -   **[Request entry point information for service mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/request-info-entry-points.md)**  
 The most important attribute you must know and configure to discover an service instance is an entry point. If you do not know the entry points for the service instance, request this information from the service instance owner.
--   **[Provide entry points for mapping an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/provide-entry-point-info-owner.md)**  
-As an application service owner you may receive a request for information about entry points in an email notification. Provide information about entry points to enable administrators to start discovery of an application service.
+-   **[Provide entry points](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/provide-entry-point-info-owner.md)**  
+As a service instance owner you may receive a request for information about entry points in an email notification. Provide information about entry points to enable administrators to start discovery of a service instance.
 -   **[Manage CI connections for a single service using suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-remove-ci-connections-services.md)**  
-If discovery based on Predictive Intelligence is enabled, newly mapped application services include only configuration items \(CIs\) and CI connections added using discovery patterns. Use the suggestions for CI connections, generated by Service Mapping, to complete the application service.
--   **[Add CIs to an application service using connection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-cis-connection-rules-single.md)**  
-Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific application services using connection rules.
--   **[Enable traffic-based discovery for an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/enable-traffic-based-discovery-business-service.md)**  
-Make Service Mapping use traffic-based connections to discover CIs making up an application service.
+If discovery based on Predictive Intelligence is enabled, newly mapped service instances include only configuration items \(CIs\) and CI connections added using discovery patterns. Use the suggestions for CI connections, generated by Service Mapping, to complete the service instance.
+-   **[Add CIs to a service instance using connection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-cis-connection-rules-single.md)**  
+Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific service instances using connection rules.
+-   **[Enable traffic-based discovery for a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/enable-traffic-based-discovery-business-service.md)**  
+Make Service Mapping use traffic-based connections to discover CIs making up a service instance.
 -   **[Mapping Citrix XenApp and Presentation Server services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-citrix.md)**  
-Service Mapping can discover application services containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.
--   **[Application services with Microsoft Exchange Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-service-exchange.md)**  
+Service Mapping can discover service instances containing Citrix XenApp, Presentation Server, and Citrix Usage Collector.
+-   **[Service instances with Microsoft Exchange Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-service-exchange.md)**  
 Service Mapping can discover service instances containing a Microsoft Exchange Server and the Exchange Server components.
 -   **[Tibco BusinessWorks and EMS discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-tibco.md)**  
-Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover application services containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.
--   **[Application services with Oracle GlassFish Servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-glassfish.md)**  
-Service Mapping can discover application services containing Oracle GlassFish Servers.
--   **[Mapping application services containing Oracle Tuxedo platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-tuxedo.md)**  
-Service Mapping can discover application services containing Oracle Tuxedo platform and its components.
+Discovery can find Tibco ActiveMatrix BusinessWorks and Enterprise Message Service \(EMS\). Service Mapping can discover service instances containing Tibco BusinessWorks, Enterprise Message Service \(EMS\), and their components.
+-   **[Service instances with Oracle GlassFish Servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-glassfish.md)**  
+Service Mapping can discover service instances containing Oracle GlassFish Servers.
+-   **[Mapping service instances containing Oracle Tuxedo platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/mapping-services-tuxedo.md)**  
+Service Mapping can discover service instances containing Oracle Tuxedo platform and its components.
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 

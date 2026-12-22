@@ -42,15 +42,15 @@ A business user can also define such relationships as part of a privacy assessme
 
 5.  Create new relationships in one the following ways.
 
-<table id="choicetable_y5d_d1q_hkc"><thead><tr><th align="left" id="d298081e141">
+<table id="choicetable_y5d_d1q_hkc"><thead><tr><th align="left" id="d300500e141">
 
 Choice
 
-</th><th align="left" id="d298081e144">
+</th><th align="left" id="d300500e144">
 
 Path
 
-</th></tr></thead><tbody><tr><td id="d298081e150">
+</th></tr></thead><tbody><tr><td id="d300500e150">
 
 **From Hierarchy tab**
 
@@ -60,7 +60,7 @@ Path
 2.  Select **Add**.
 
 
-</td></tr><tr><td id="d298081e180">
+</td></tr><tr><td id="d300500e180">
 
 **From Data lineage map**
 

@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Source-to-Pay integration with Coupa, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -44,7 +44,7 @@ To view the status of the executed flow and a list of errors \(if any\), see [Vi
 
 [View the execution status of a flow]()
 
-[Use a flow or subflow in Coupa \(outbound\)]()
+[Use a flow or subflow in Coupa \(Outbound\)]()
 
 [Copy a flow or subflow in Coupa]()
 

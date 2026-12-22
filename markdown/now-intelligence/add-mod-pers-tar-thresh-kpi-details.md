@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 2
+keywords: [thresholds, personal thresholds, global thresholds, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
 ---
 

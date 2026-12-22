@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/exp
 release: australia
 topic_type: concept
 last_updated: "2026-06-26"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [Field Encryption, Encryption]
 ---
 
@@ -266,7 +266,6 @@ These roles are used to configure elements of Field Encryption.-   Field Encrypt
 -   Encrypted field configurations for fields and attachments
 -   Module Access Policies \(MAPs\)
 -   Configures, wraps, and uploads customer supplied keys \(for Field Encryption Enterprise\)
--   Configures Access Observer and review Access Observer logs.
 -   Schedule mass encryption, decryption, or re-keying
 
 </td></tr><tr><td>
@@ -292,7 +291,7 @@ During cloning, encrypted field data and encryption modules are copied to the ta
 
 Until a key exchange is performed, encrypted fields on the cloned instance appear empty or unreadable. This is expected behavior and does not indicate data corruption or loss.
 
-To restore access to encrypted fields on the target instance, complete a key exchange from the source instance. See [Configure Key Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/platform-encryption/configure-key-exchange.md).
+To restore access to encrypted fields on the target instance, complete a key exchange from the source instance. See .
 
 ## What to explore next
 

@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 10
-keywords: [Create pareto bar report, Create pareto bar visualization]
+keywords: [pareto bar report creation, pareto bar visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

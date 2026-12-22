@@ -56,6 +56,14 @@ Effort of the resource assignment.-   If you select **Hours**, the number of all
 
 </td></tr><tr><td>
 
+Name
+
+</td><td>
+
+Name of the resource assignment. If you leave this field empty, the system populates it with the resource assignment number and its attributes.
+
+</td></tr><tr><td>
+
 Start date
 
 </td><td>
@@ -171,6 +179,14 @@ Offset
 </td><td>
 
 Difference between actual or planned start date of project or task and resource assignment start date.
+
+</td></tr><tr><td>
+
+Notes
+
+</td><td>
+
+Additional details about the resource assignment to help the resource manager or project manager.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Form field information for Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/form-field-information-for-project-workspace.md)

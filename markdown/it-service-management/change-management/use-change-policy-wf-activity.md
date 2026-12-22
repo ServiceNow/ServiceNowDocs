@@ -1,24 +1,30 @@
 ---
 title: Use the Change Approval Policy workflow activity
-description: Apply your Change Policy in your Change Request workflow to manage the approvals.
+description: Apply your Change Approval Policy in your Change Request workflow to manage the approvals.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-service-management/change-management/use-change-policy-wf-activity.html
 release: australia
 product: Change Management
 classification: change-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating change approval policies, Use, Change Management, IT Service Management]
 ---
 
 # Use the Change Approval Policy workflow activity
 
-Apply your Change Policy in your Change Request workflow to manage the approvals.
+Apply your Change Approval Policy in your Change Request workflow to manage the approvals.
 
 ## Before you begin
 
 Role required: admin
+
+## About this task
+
+The **Change Approval Policy** activity generates approvals from the associated change approval policy. Approval timing, due dates, and escalation are governed by the approval definitions in the policy and not by the activity. To set due dates and automatic resolution \(approve, reject, or cancel on due date\), use the Apply Change Approval policy flow action.
+
+**Note:** The **Finish Condition** completes the activity ahead of time when the change request changes. For example, when the change request is on hold, it doesn't escalate pending approvals.
 
 ## Procedure
 
@@ -38,7 +44,7 @@ Role required: admin
 
     For example, when the change request is on-hold.
 
-7.  Click **Update**.
+7.  Select **Update**.
 
 
 **Parent Topic:**[Creating change approval policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/change-management/using-change-approval-policies-cf.md)

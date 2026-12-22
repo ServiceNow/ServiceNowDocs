@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2025-03-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [active savings, targeted savings, pipeline projects, work in progress, proration, savings metrics, analytics dashboard]
 breadcrumb: [Pipeline management tab, Sourcing Pipeline Management, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Active Savings \(Current Year\) metric calculation

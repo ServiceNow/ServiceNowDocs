@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-04-01"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [configure work prioritization, decision table configuration, priority rules, procurement administrator, work prioritization setup, purchase requisition priority, sourcing request priority, procurement case priority, sourcing and procurement operations, SPO]
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configuring work prioritization
@@ -31,7 +32,7 @@ Configure the **Priority defaulting for sourcing requests** decision table to au
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -43,13 +44,13 @@ Configure the **Priority defaulting for sourcing requests** decision table to au
 
 [Configure punchout for third-party site purchases]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

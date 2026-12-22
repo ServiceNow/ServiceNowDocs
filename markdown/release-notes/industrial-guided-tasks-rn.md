@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [question results, database view, report, question bank]
-breadcrumb: [Industrial Connected Workforce release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Industrial Connected Workforce release notes, Product release notes]
 ---
 
 # Industrial Guided Tasks release notes

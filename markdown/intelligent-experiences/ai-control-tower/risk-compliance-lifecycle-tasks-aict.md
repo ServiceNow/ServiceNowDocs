@@ -1,6 +1,6 @@
 ---
-title: AI Risk and Compliance lifecycle tasks in Control Tower
-description: The Risk and Compliance tab in the Control Tower workspace lets users with roles AI Steward \[sn\_ai\_governance.ai\_steward\], and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] view and act on risk and compliance lifecycle tasks without switching to a separate workspace.
+title: AI Risk and Compliance lifecycle tasks
+description: The Risk and Compliance tab in the Super Intelligence Control Tower workspace lets users with roles AI Steward \[sn\_ai\_governance.ai\_steward\], and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] view and act on risk and compliance lifecycle tasks without switching to a separate workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/risk-compliance-lifecycle-tasks-aict.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-08-01"
 reading_time_minutes: 1
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# AI Risk and Compliance lifecycle tasks in Control Tower
+# AI Risk and Compliance lifecycle tasks
 
-The Risk and Compliance tab in the Control Tower workspace lets users with roles AI Steward \[sn\_ai\_governance.ai\_steward\], and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] view and act on risk and compliance lifecycle tasks without switching to a separate workspace.
+The Risk and Compliance tab in the Super Intelligence Control Tower workspace lets users with roles AI Steward \[sn\_ai\_governance.ai\_steward\], and AI Risk and Compliance Analyst \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_analyst\] view and act on risk and compliance lifecycle tasks without switching to a separate workspace.
 
 A single user can hold the AI Asset Owner, AI Steward, and AI Risk and Compliance Analyst roles at the same time. Control Tower validates role entitlement and redirects users to the correct lifecycle task. Users with combined roles can complete assessments from playbook without switching workspaces. The Control Tower displays AI Risk and Compliance lifecycle tasks on the Playbook task page. When a user holds multiple roles, Control Tower streamlines the workflow by presenting all relevant tasks in a single location.
 
@@ -33,11 +33,5 @@ From the Playbook task page, an AI Steward or AI Asset Owner with the required r
 **Related topics**  
 
 
-[Initiate AI assessment on an AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/initiate-assessment-on-an-ai-asset.md)
-
-[Perform impact assessment on an AI use case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/perform-impact-assessment-of-ai-use-case.md)
-
-[Initiate risk assessment on AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/initiate-risk-assessment-on-ai-systems.md)
-
-[Perform risk assessments on AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/perform-risk-assessments-on-ai-systems.md)
+[bundle-grc.initiate-assessment-on-an-ai-asset]
 

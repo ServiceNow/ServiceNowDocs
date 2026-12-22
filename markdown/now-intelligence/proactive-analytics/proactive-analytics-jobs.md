@@ -9,6 +9,7 @@ classification: proactive-analytics
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
+keywords: [proactive analytics jobs, scheduled jobs, Sys Jobs]
 breadcrumb: [Insights on dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

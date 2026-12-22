@@ -30,15 +30,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Select any of the following context menu navigation options to make a multi-day.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d526969e102">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d535491e102">
 
 Location
 
-</th><th align="left" id="d526969e105">
+</th><th align="left" id="d535491e105">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d526969e111">
+</th></tr></thead><tbody><tr><td id="d535491e111">
 
 **Application navigation filter**
 
@@ -46,7 +46,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d526969e135">
+</td></tr><tr><td id="d535491e135">
 
 **From Employee Center Portal**
 
@@ -219,7 +219,7 @@ Reserve multiple workplace items spanning multiple buildings. The buildings time
 
     The map view shows available and booked spaces.
 
-    -   If your organization is using floor maps, view the floor maps using Mappedin or Indoor Mapping as your map provider.
+    -   If your organization is using floor maps, view the floor maps using Indoor Mapping as your map provider.
 
         .
 

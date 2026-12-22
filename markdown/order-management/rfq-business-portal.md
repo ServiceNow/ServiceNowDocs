@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-08-18"
 reading_time_minutes: 1
 breadcrumb: [Business Portal, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing request for quotes \(RFQs\) using Business Portal

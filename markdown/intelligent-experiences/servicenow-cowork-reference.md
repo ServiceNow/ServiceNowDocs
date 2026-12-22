@@ -16,7 +16,7 @@ breadcrumb: [ServiceNow Arc, Enable AI experiences]
 Reference information for ServiceNow Arc, including environment and capability controls, sandbox file protection, local MCP server management, and policy change testing.
 
 -   **[Turn off local MCP servers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/turn-off-local-mcp-servers.md)**  
-Turn off local MCP servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
+Turn off local Model Context Protocol \(MCP\) servers for users or user groups so that Arc can't run MCP server actions directly on user devices.
 -   **[Prevent changes to sandbox files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/prevent-changes-sandbox.md)**  
 Add a filesystem deny rule to your sandbox policy so that agent actions can't modify files in the sandbox runtime directory on user devices.
 -   **[Environment and capability controls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/environment-capability-controls.md)**  

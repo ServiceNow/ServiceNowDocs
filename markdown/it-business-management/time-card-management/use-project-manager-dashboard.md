@@ -32,6 +32,8 @@ Role required: it\_project\_manager, timecard\_admin
 
 3.  Review the displayed reports and take necessary actions, if required.
 
+4.  Select the more actions icon to duplicate, share or export the selected report, if required.
+
 
 **Parent Topic:**[Analytics Project manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/time-card-management/project-manager-dashboard.md)
 

@@ -20,7 +20,7 @@ This dashboard reveals the overall security posture of your organization, includ
 
 \[Omitted image "ciso-dashboard-vulnerability.png"\] Alt text: The Vulnerability Profile tab of the CISO dashboard
 
-\[Omitted image "ciso-dashboard-sec-controls.png"\] Alt text: The Security Controls Profile tab of the CISO dshboard with compliance metrics
+\[Omitted image "ciso-dashboard-sec-controls.png"\] Alt text: The Security Controls Profile tab of the CISO dashboard with compliance metrics
 
 \[Omitted image "ciso-dashboard-business-risk.png"\] Alt text: The Business Risk Profile tab showing risks by category
 

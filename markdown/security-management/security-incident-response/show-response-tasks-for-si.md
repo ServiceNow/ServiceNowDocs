@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
+keywords: [view response tasks, response task SLA, risk score audit, security incident tasks and outages]
 breadcrumb: [View information in a security incident, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -24,9 +25,9 @@ Role required: sn\_si.basic
 
 1.  If it is not already open, open the security incident for which you want to view response tasks.
 
-2.  Click the **Show Response Tasks** related link.
+2.  Select the **Show Response Tasks** related link.
 
-3.  Click any of the related lists to view or add information for the security incident.
+3.  Select any of the related lists to view or add information for the security incident.
 
 <table id="table_hng_51r_yy"><thead><tr><th>
 
@@ -85,12 +86,12 @@ Email Search
 A list of records that holds search criteria to run queries on an email server, such as a Microsoft® Exchange Server \(based on the implementation installed\), and stores the results received. **Note:** if the [Security Operations Integration- Email Search and Delete capability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/email-search-capability.md) is not active, the **Email Search** related link is not displayed.
 
 </td></tr></tbody>
-</table>4.  Click any of the following related links to further update the security incident:
+</table>4.  Select any of the following related links to further update the security incident:
 
     -   [Show Affected Items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/show-affected-items-for-si.md)
     -   [Show Related Items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/show-related-items-for-si.md)
     -   [Show IoC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/show-ioc-info-for-si.md)
     -   [Show Enrichment Data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/show-enrich-data-for-si.md)
-5.  When you have completed your entries, click **Submit**.
+5.  When you have completed your entries, select **Submit**.
 
 

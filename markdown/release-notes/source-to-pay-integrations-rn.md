@@ -1,18 +1,18 @@
 ---
 title: Source-to-Pay Operations Integrations release notes
-description: he ServiceNow Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.he ServiceNow Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
+description: The ServiceNow Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.The ServiceNow Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/source-to-pay-integrations-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Source-to-Pay Operations Integrations release notes
 
-he ServiceNow® Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
+The ServiceNow® Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
 
 ## About Source-to-Pay Operations Integrations
 
@@ -34,21 +34,21 @@ See [Source-to-Pay integration with third-party applications](https://raw.github
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/source-to-pay-operations-rn-landing.md)
 
-## Australia
+## Source-to-Pay Operations third-party integrations
 
-he ServiceNow® Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
+The ServiceNow® Source-to-Pay Operations extends its capabilities by integrating with third-party applications. The Source-to-Pay Operations integration with SAP, Oracle EBS, Coupa, SAP Ariba, and Oracle Financial Cloud are new applications in the Australia release.
 
 ### What's new
 
 -   **[Source-to-Pay integration with Oracle Financial Cloud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-oracle-fin-cloud-integration.md)**
-    -   You can use this integration to perform Integration Hub actions for invoices, cost centers, product models, payment terms, purchasing organizations, departments, GL accounts, currencies, FX rates, invoice payment details, suppliers, plant addresses, and legal entities.
+    -   Use this integration to perform Integration Hub actions on invoices, suppliers, payment terms, cost centers, GL accounts, currencies, FX rates, legal entities, and other related records.
     -   You can also fetch currencies, GL accounts, legal entities, and payment terms information from Oracle Financial Cloud.
 
 ### What's changed
 
 -   **[Source-to-Pay integration with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-sap-integration.md)**
     -   Enhanced integration to support data retrieval from SAP ECC, SAP OData, and SAP HANA RFC using the updated Buyer Group staging process.
-    -   Enhanced integration to support Read-Only security directives to strengthen data protection, applying required field-level changes in alignment with the Read-only field remediation guidelines to ensure compliance and consistency across integrations.
+    -   Enhanced integration to support read-only security directives, applying required field-level changes per the read-only field remediation guidelines to strengthen data protection and verify conformance across integrations.
     -   Updated entity naming convention from Department to Buyer Groups for improved standardization.
 -   **[Source-to-Pay integration with SAP Ariba](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/source-to-pay-integration-sap-ariba.md)**
     -   Enhanced integration to support fetch shipment details from SAP Ariba.

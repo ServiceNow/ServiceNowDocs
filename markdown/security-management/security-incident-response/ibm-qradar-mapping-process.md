@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 9
+keywords: [IBM QRadar, field mapping, event ingestion]
 breadcrumb: [Map offense fields, Setup IBM QRadar profile, Set up instance, IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -20,7 +21,7 @@ Map individual offense, event, and flow fields to fields on a ServiceNow AI Plat
 
 As a user with the sn\_si.admin role, use the fields from the Sample Offenses section on the left and map them to the security incident fields in the SIR Incident Field Mapping column. Edit the mapping configuration by dragging offense, event, or flow fields from the left side and dropping them on the ServiceNow SIR incident mapping section on the right. The mapping on the right associates the incoming offense field with an outgoing security incident field.
 
-1.  After you have fetched the sample data, the next step is map the offense, event, or flow fields to the security incident. To map a field value from the left side of the form to a field on the security incident on the right side of the form, click-hold a blue field name on the left side of the form.
+1.  After you have fetched the sample data, the next step is to map the offense, event, or flow fields to the security incident. To map a field value from the left side of the form to a field on the security incident on the right side of the form, click-hold a blue field name on the left side of the form.
 2.  Drag the field name, for example, `description`, and drop it on a field in the Input Expression column next to a field name in the Security Incident column.
 
     The field value is displayed in the Input Expression column. In the following image, `description` is mapped to the `Description` field on the security incident.

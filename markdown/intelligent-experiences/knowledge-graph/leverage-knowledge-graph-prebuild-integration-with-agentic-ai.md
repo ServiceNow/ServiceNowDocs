@@ -57,6 +57,8 @@ Example use case:
 -   User then proceeds with the task of retiring the assets: `Proceed with retiring the assets associated with Username1.`
 -   The next tool, used execute this task, will take the table name and sysId displayed in Knowledge Graph output and proceed with the task.
 
+Link to community page. For detailed example see: [https://www.servicenow.com/community/servicenow-otto-articles/quick-tutorial-ai-agent-knowledge-graph-tool/ta-p/3533655](https://www.servicenow.com/community/servicenow-otto-articles/quick-tutorial-ai-agent-knowledge-graph-tool/ta-p/3533655)
+
 ## Knowledge Graph API output in AI agents
 
 When a user ask a query `What is my Manager's name?`, AI agents reaches out to Knowledge Graph to fetch this information. Here's an example output of the query:

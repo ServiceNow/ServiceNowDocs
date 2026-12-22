@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-agent-advisor-deactivate-data-source.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Agent Advisor]
 breadcrumb: [Setting up automation opportunity discovery, Configure, AI Agent Advisor, AI Admin Center, Enable AI experiences]
@@ -48,6 +48,8 @@ Role required: sn\_na\_center.nac\_admin
 4.  Select **More options** \(\[Omitted image "icon-now-assist-center-options.png"\] Alt text: More options icon.\) on the data source analysis you want to deactivate.
 
 5.  Select **Deactivate**.
+
+6.  Select **Deactivate** in the confirmation box.
 
 
 ## Result

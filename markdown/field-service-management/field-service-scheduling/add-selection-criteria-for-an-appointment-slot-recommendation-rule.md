@@ -20,7 +20,7 @@ Enhance appointment booking by adding selection criteria to your recommendation 
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
-Ensure a recommendation rule already exists, or create one first.
+Ensure a recommendation rule already exists, or create one first. For more information, see [Create or modify an appointment booking slot recommendation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/create-or-modify-an-appointment-booking-slot-recommendation-rule.md).
 
 ## About this task
 
@@ -56,7 +56,7 @@ Criterion
 
 Select a criterion to recommend appointment slots.Field Service Management provides a default selection criterion **Proximate appointments** that recommends slots based on the appointment location.
 
-You can use this criterion or create a new one.
+You can use this criterion or create one.
 
 **Note:** The criterion should be a scripted criterion.
 
@@ -108,4 +108,8 @@ Select how to rank the criteria.
 ## Result
 
 The selection criterion is added successfully to the recommendation rule.
+
+## What to do next
+
+[Customize Appointment Booking email and SMS notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appointment-booking-notifications.md)
 

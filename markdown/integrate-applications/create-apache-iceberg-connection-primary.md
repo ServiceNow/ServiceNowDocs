@@ -70,7 +70,7 @@ Description of the connection explaining what it is about.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
-Object storage authentication
+Object Storage and Catalog Configurations
 
 </td></tr><tr><td>
 
@@ -89,7 +89,7 @@ Amazon S3
 
 </td></tr><tr><td>
 
-AWS access key
+AWS S3 access key
 
 </td><td>
 
@@ -97,7 +97,7 @@ Access key used to access AWS S3.
 
 </td></tr><tr><td>
 
-AWS secret key
+AWS S3 secret key
 
 </td><td>
 
@@ -105,7 +105,7 @@ Secret key used to access AWS S3.
 
 </td></tr><tr><td>
 
-AWS region
+AWS S3 region
 
 </td><td>
 
@@ -162,15 +162,15 @@ Access key for ADLS.
 </td></tr></tbody>
 </table>4.  Configure the object storage system that you want to use with Apache Iceberg.
 
-<table id="choicetable_q5x_dvj_xhc"><thead><tr><th align="left" id="d107419e362">
+<table id="choicetable_q5x_dvj_xhc"><thead><tr><th align="left" id="d110493e317">
 
 Option
 
-</th><th align="left" id="d107419e365">
+</th><th align="left" id="d110493e320">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107419e371">
+</th></tr></thead><tbody><tr><td id="d110493e326">
 
 **Amazon S3**
 
@@ -182,7 +182,7 @@ Description
 4.  Configure the metastore that you want to use with Apache Iceberg.
 
 
-</td></tr><tr><td id="d107419e399">
+</td></tr><tr><td id="d110493e350">
 
 **S3-Compatible**
 
@@ -192,10 +192,11 @@ Description
 2.  Enter the access key used to authenticate with your S3-compatible storage service.
 3.  Enter the secret key used to authenticate with your S3-compatible storage service.
 4.  Enter the region where your S3-compatible object storage bucket is located.
-5.  Configure the metastore that you want to use with Apache Iceberg.
+5.  Configure the connection security type. For field descriptions, see [Apache Iceberg connection security fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/apache-iceberg-connection-security-fields-zcc.md).
+6.  Configure the metastore that you want to use with Apache Iceberg.
 
 
-</td></tr><tr><td id="d107419e431">
+</td></tr><tr><td id="d110493e388">
 
 **Azure Data Lake Storage \(ADLS\)**
 
@@ -206,15 +207,17 @@ Enter the ADLS Access Key.
 </td></tr></tbody>
 </table>5.  Configure the metastore that you want to use with Apache Iceberg.
 
-<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d107419e451">
+    **Note:** AWS Glue appears when Amazon S3 is selected as the object storage system.
+
+<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d110493e412">
 
 Option
 
-</th><th align="left" id="d107419e454">
+</th><th align="left" id="d110493e415">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d107419e460">
+</th></tr></thead><tbody><tr><td id="d110493e421">
 
 **Hive Thrift**
 
@@ -228,7 +231,7 @@ Description
 
 `thrift://<host>:<port>`
 
-</td></tr><tr><td id="d107419e495">
+</td></tr><tr><td id="d110493e456">
 
 **AWS Glue**
 
@@ -239,18 +242,19 @@ Description
 3.  Enter the AWS region of the Glue Catalog.
  **Note:** AWS Glue appears when Amazon S3 is selected as the object storage system.
 
-</td></tr><tr><td id="d107419e523">
+</td></tr><tr><td id="d110493e480">
 
-**Rest**
+**Polaris \(REST Catalog\)**
 
 </td><td>
 
-1.  Enter the URI of your Iceberg REST Catalog server.
-2.  Enter the location where table data files are stored \(Warehouse\).
+1.  Enter the REST catalog URI.
+2.  Enter the warehouse location where table data files are stored.
 3.  Enter the client ID used to authenticate your application via OAuth2.
 4.  Enter the client secret used with the client ID to authenticate your application via OAuth2.
 5.  Enter the scope that specifies which resources and operations the application is authorized to access via OAuth2.
- **Note:** Rest appears when S3-Compatible is selected as the object storage system.
+6.  Select the connection security type for the metastore. For field descriptions, see [Apache Iceberg connection security fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/apache-iceberg-connection-security-fields-zcc.md).
+ **Note:** Polaris \(REST Catalog\) appears when S3-Compatible is selected as the object storage system.
 
 </td></tr></tbody>
 </table>6.  Select **Connect**.
@@ -265,4 +269,9 @@ A test connection is made to the external data source, verifying that the connec
 If the connection succeeds, configure data steward access on the **Access Control** tab. See [Manage access to an established connection using roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/manage-access-connection-zcc.md).
 
 If the connection fails, verify the connection details with your data source administrator and try again.
+
+**Related topics**  
+
+
+[Apache Iceberg connection security fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/apache-iceberg-connection-security-fields-zcc.md)
 

@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Automated, Test, Virtual Agent, designer, om.glide.cs.atf]
 breadcrumb: [Automated testing for Virtual Agent topics that use NLU topic discovery, Testing NLU/Keyword topics, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Create an automated test in Assistant Designer Asset library
@@ -57,15 +58,15 @@ As you work on a published topic, setup topic, or small talk topic, select **Tes
 
 9.  Perform one of the following actions.
 
-<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d158597e252">
+<table id="choicetable_ezr_zt3_w5b"><thead><tr><th align="left" id="d160814e252">
 
 Option
 
-</th><th align="left" id="d158597e255">
+</th><th align="left" id="d160814e255">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d158597e261">
+</th></tr></thead><tbody><tr><td id="d160814e261">
 
 **Discard the test case**
 
@@ -76,7 +77,7 @@ Description
 
 The test case is discarded and the testing conversation restarts.
 
-</td></tr><tr><td id="d158597e284">
+</td></tr><tr><td id="d160814e284">
 
 **Save the test case**
 

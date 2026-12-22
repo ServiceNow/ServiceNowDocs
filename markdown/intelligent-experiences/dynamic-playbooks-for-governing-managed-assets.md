@@ -9,6 +9,7 @@ last_updated: "2026-08-24"
 reading_time_minutes: 4
 keywords: [dynamic playbooks, AI governance, lifecycle management, AI asset onboarding, approval workflows, governance automation]
 breadcrumb: [Control Tower playbooks, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Updated playbooks for governing managed assets
@@ -19,7 +20,7 @@ Manage AI assets through structured lifecycle workflows using the updated playbo
 
 The legacy playbooks experience inhibits flexible, risk-aware governance at scale. Tasks originate from disparate integrations rather than the playbook itself, removing context between stages and task origins. When tasks fail or don't appear, users don't have an easy way of determining whether the tasks skipped or encountered errors. Governance tasks apply uniformly across assets regardless of risk classification.
 
-The updated playbooks improve on existing playbooks by introducing centralized task creation. This enables visibility into task lifecycle, providing a single source of truth for changes, allowing risk-based task differentiation, and improving discoverability through clearer navigation paths. The new playbooks provide structured workflows that guide AI stewards and asset owners through the complete lifecycle of AI assets. Playbooks automate governance tasks, assign responsibilities, and enforce compliance checkpoints as assets progress from initial onboarding through deployment, maintenance, and eventual retirement.
+The updated playbooks improve on existing playbooks by introducing centralized task creation. This enables visibility into task lifecycle, providing a single source of truth for changes, allowing risk-based task differentiation, and improving discoverability through clearer navigation paths. The new playbooks provide structured workflows that guide AI stewards and AI product owners through the complete lifecycle of AI assets. Playbooks automate governance tasks, assign responsibilities, and enforce compliance checkpoints as assets progress from initial onboarding through deployment, maintenance, and eventual retirement.
 
 ## How playbooks work
 

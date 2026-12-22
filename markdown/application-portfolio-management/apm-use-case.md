@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Enterprise Architecture and CSDM framework, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Enterprise Architecture and CSDM framework, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Enterprise Architecture and CSDM tables
@@ -45,8 +45,6 @@ The following ServiceNow products gain value from Enterprise Architecture:
 -   Information Technology Operations Management \(ITOM\): Understands the business context for the application services along with the hardware and software being managed.
 -   Governance, Risk, and Compliance \(GRC\): Auditors can leverage the business applications and related information objects. This helps auditors understand the design-time data sensitivity for scoping audits, measuring risks, and managing audit activities.
 -   Asset Management: Manages the software and hardware life cycles for business applications and business services.
-
-**Parent Topic:**[Enterprise Architecture \(EA\) and the CSDM framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/apm-use-case-product-view.md)
 
 **Related topics**  
 

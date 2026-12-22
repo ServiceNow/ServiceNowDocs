@@ -100,17 +100,22 @@ View consolidated reclamation summary across all publishers, SaaS integrations, 
 
 ## Reports tab
 
-Create, view, and run reports from this tab. The following base system reports are available:
+Create, view, and run reports from this tab. The following reports are available:
 
 -   [Software product lifecycle report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/software-models-and-entitlements.md)
 -   [Software license compliance position](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-license-position-report.md)
 -   [Azure BYOL realized savings report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/azure-byol-realized-savings-report.md)
 -   [Software models with deactivated discovery maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-content-updates.md)
+-   [Installs without a matching subscription](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/installs-without-matching-subs-report.md)
 -   [Oracle Database Deployments per Agreement report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/oracle-server-agreement.md)
 -   [Oracle Infrastructure report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/oracle-infrastructure-report.md)
 -   [Microsoft Windows and SQL Server infrastructure details reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/azure-byol-realized-savings-report.md)
 -   [SaaS detection report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/shadow-saas-analytics.md)
 -   [Microsoft Server Infrastructure and License Consumption report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/device-license-consumption-report.md)
+-   [ELP Grouping Report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/generate-elp-report-sam.md)
+-   [Usage indicators for Oracle Database Options and Management Pack report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/oracle-usage-indicators-report.md)
+-   [Licensable Software Products Deployed on Containers report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/microsoft-licensable-software-products-deployed-containers-report.md)
+-   [Microsoft core license optimization reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.md)
 
 To create and manage reports, see [Create and manage reports in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-new-report-workspace.md).
 

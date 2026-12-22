@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-05"
 reading_time_minutes: 1
+keywords: [MITRE ATLAS import, Execute Now, ATLAS collection refresh, revoked objects, manual deactivation overwritten, AI threat framework]
 breadcrumb: [MITRE ATLAS framework, Threat Intelligence, Enterprise security case management applications, Security Operations]
 ---
 
@@ -51,6 +52,8 @@ STIX™ \(Structured Threat Information Expression\) is a language for describin
     The **Run** field provides no scheduling choice for the ATLAS collection. **On Demand** is the only mode.
 
     To refresh the data, select **Execute Now**.
+
+    **Important:** Each import of the MITRE collection, whether scheduled or started by selecting **Execute Now**, sets all objects that are present in the MITRE data to active and not revoked. Manual deactivations are overwritten. Objects that are no longer in the MITRE data are marked as revoked and inactive. You can't exclude MITRE objects permanently, so you might need to redo your customizations, such as deactivations, after each import.
 
 
 ## What to do next

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Third-party contract review requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a legal request for a third-party contract review
@@ -24,15 +26,15 @@ Role required: sn\_lg\_ops.legal\_user and sn\_cm\_core.contract\_user
 
 1.  Access the third-party review intake form either from the Legal Service Portal or from Employee Center.
 
-<table id="choicetable_new_tpc"><thead><tr><th align="left" id="d597913e60">
+<table id="choicetable_new_tpc"><thead><tr><th align="left" id="d607065e64">
 
 Method
 
-</th><th align="left" id="d597913e63">
+</th><th align="left" id="d607065e67">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d597913e69">
+</th></tr></thead><tbody><tr><td id="d607065e73">
 
 **Legal Service Portal**
 
@@ -43,7 +45,7 @@ Action
 3.  Search for and open the **Third-party review** request item.
 
 
-</td></tr><tr><td id="d597913e108">
+</td></tr><tr><td id="d607065e112">
 
 **Employee Center**
 
@@ -61,15 +63,15 @@ Action
 
 3.  Attach one or more contract and supporting documents for the legal department to review.
 
-<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d597913e206">
+<table id="choicetable_vvd_bng_hxb"><thead><tr><th align="left" id="d607065e210">
 
 Method
 
-</th><th align="left" id="d597913e209">
+</th><th align="left" id="d607065e213">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d597913e215">
+</th></tr></thead><tbody><tr><td id="d607065e219">
 
 **Choose the file**
 
@@ -79,7 +81,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d597913e239">
+</td></tr><tr><td id="d607065e243">
 
 **Drag the file**
 
@@ -90,15 +92,15 @@ Drag files from your local computer into your browser window to attach them to t
 </td></tr></tbody>
 </table>4.  Classify the attached documents.
 
-<table id="choicetable_kjj_yws_5yb"><thead><tr><th align="left" id="d597913e257">
+<table id="choicetable_kjj_yws_5yb"><thead><tr><th align="left" id="d607065e261">
 
 Classification
 
-</th><th align="left" id="d597913e260">
+</th><th align="left" id="d607065e264">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d597913e266">
+</th></tr></thead><tbody><tr><td id="d607065e270">
 
 **Contract document**
 
@@ -110,7 +112,7 @@ In the **Document type** list, select the contract type that is relevant to the 
 
  **Note:** At least one document should be classified as a contract document.
 
-</td></tr><tr><td id="d597913e287">
+</td></tr><tr><td id="d607065e291">
 
 **Supporting document**
 

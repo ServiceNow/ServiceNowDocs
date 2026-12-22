@@ -9,6 +9,7 @@ last_updated: "2026-10-28"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Governing AI assets
@@ -23,7 +24,7 @@ The Govern area in Control Tower brings together Risk and Compliance, Security a
 
 Risk and Compliance provides visibility into regulatory classification, compliance posture, risk, assessments, and related governance records. Security and Privacy provides visibility into access concerns, privileged and dormant AI agents, AI asset security posture, and sensitive data protection. Policies provide automated enforcement, such as containing an AI agent when a threat is detected or blocking an AI agent, model, or domain from being used.
 
-For more information about how Control Tower and AI Risk and Compliance work together across the AI life cycle, see [AI governance life cycle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-gov-lifecycle.md).
+For more information about how Control Tower and AI Risk and Compliance work together across the AI life cycle, see .
 
 ## Managing AI risk and compliance
 
@@ -50,7 +51,7 @@ For supported AI assets in the AI asset inventory, the **Risk &amp; Compliance**
 
 AI cases and inquiries provide structured workflows for investigating and resolving governance concerns. Teams can use cases to track violations, risks, or compliance gaps through investigation and remediation. Inquiries support compliance-related requests for clarification.
 
-For more information about risk assessment workflows, compliance framework configuration, and governance case management, see [AI Risk and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-risk-and-compliance.md).
+For more information about risk assessment workflows, compliance framework configuration, and governance case management, see .
 
 **Note:** To use AI Risk and Compliance with Control Tower, install the required applications from the ServiceNow Store and activate the required plugins. AI Risk and Compliance can be installed as a standalone application from the ServiceNow Store, but life-cycle-driven governance requires integration with Control Tower. Control Tower is used to register AI systems, models, and datasets and to manage life-cycle progression that triggers risk and compliance assessments, governance tasks, and case workflows.
 
@@ -90,5 +91,5 @@ Control Tower supports the following types of policies:
 -   Arc policies: Control what ServiceNow Arc can do on your users' devices, including which actions wait for a person's approval.
 
 
-For more information about managing policies and reviewing enforcement activity, see [Controlling AI asset usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-pol-landing.md).
+For more information about managing policies and reviewing enforcement activity, see [Controlling AI asset usage via policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-pol-landing.md).
 

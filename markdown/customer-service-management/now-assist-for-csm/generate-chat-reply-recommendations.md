@@ -23,7 +23,7 @@ See the video to understand how generative AI provides agents with suggested, pe
 
 Role required: agent
 
-**Note:** To generate replies in a language other than English, a multilingual service must be enabled for ServiceNow Otto for CSM and the language must be activated on your instance. For the list of supported languages and the difference between native translation and Dynamic Translation, see [Multilingual service for Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/translation-for-now-assist.md).
+**Note:** To generate replies in a language other than English, a multilingual service must be enabled for ServiceNow Otto for CSM and the language must be activated on your instance. For the list of supported languages and the difference between native translation and Dynamic Translation, see [Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/translation-for-now-assist.md).
 
 ## About this task
 
@@ -51,15 +51,15 @@ You can do these actions by using the AI icon:
 
 4.  In the chat message window, either type a response, or leave blank, and then select the AI icon \[Omitted image "icon-ai-sparkle.png"\] Alt text: Sparkle icon for Now Assist.
 
-<table id="choicetable_nbt_cxv_bcc"><thead><tr><th align="left" id="d34721e168">
+<table id="choicetable_nbt_cxv_bcc"><thead><tr><th align="left" id="d36971e168">
 
 Chat message window
 
-</th><th align="left" id="d34721e171">
+</th><th align="left" id="d36971e171">
 
 AI icon
 
-</th></tr></thead><tbody><tr><td id="d34721e177">
+</th></tr></thead><tbody><tr><td id="d36971e177">
 
 **Typed response**
 
@@ -76,7 +76,7 @@ Provides the option to refine your response:
 -   Sympathetic
 
 
-</td></tr><tr><td id="d34721e211">
+</td></tr><tr><td id="d36971e211">
 
 **Left blank**
 

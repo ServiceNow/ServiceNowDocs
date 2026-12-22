@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Source-to-Pay integration with SAP, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -42,12 +42,12 @@ SAP supports the following protocols for transferring data:
 
 -   On-premises implementation on Azure or AWS:
 
-    The SAP instance could be on a cloud instance like Azure or AWS, but it’s still a type on-premises implementation as it is within a firewall, with the only difference being that the instance is hosted on a cloud server. Both SAP ECC and SAP S4 HANA can be implemented in this model.
+    The SAP instance can be hosted on a cloud server such as Azure or AWS, but it is still an on-premises implementation because it's within a firewall. Both SAP ECC and SAP S/4HANA support this model.
 
 -   Cloud implementation:
 
     The SAP instance is on a true cloud system. Only SAP S4 HANA can be implemented in this model, and SAP ECC can’t be implemented in this category.
 
 
-The current default SAP integration workflows offered by ServiceNow cater to the implementation of the first two types. However, it doesn’t exclude customers from implementing on cloud, which can easily be achieved by converting the wrapper function modules into web service WSDLs. However, this requires customizations at SAP and ServiceNow.
+The current default SAP integration workflows offered by ServiceNow cater to the implementation of the first two types. However, it doesn’t exclude you from implementing on cloud, which can easily be achieved by converting the wrapper function modules into web service WSDLs. However, this requires customizations at SAP and ServiceNow.
 

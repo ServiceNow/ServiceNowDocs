@@ -15,7 +15,7 @@ breadcrumb: [Operational Technology Setup, Operational Technology]
 
 Verify you have access to the pages needed to complete the Operational Technology \(OT\) configuration items.
 
--   **[Access ServiceNow Otto for Setup \(OT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/access-sn-otto-setup-ot.md)**  
+-   **[Access Setup Agent \(OT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/access-sn-otto-setup-ot.md)**  
 Use the Admin Home to access the Operational Technology \(OT\) card, and start setting up your organization's OT environment.
 
 **Parent Topic:**[Operational Technology Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/ot-setup-landing.md)

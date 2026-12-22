@@ -16,7 +16,7 @@ Remove access entries for a task plan template to control who can view or use it
 
 ## Before you begin
 
-Role required: sn\_task\_plan.admin or sn\_task\_plan.creator
+Role required: sn\_task\_plan.admin, or sn\_task\_plan.delete for template owners
 
 ## About this task
 
@@ -38,11 +38,12 @@ The Manage access view displays all existing access entries for a template. Acce
 
     The manage access view opens and displays all current access entries.
 
-5.  Select the check box next to one or more entries, then select **Remove access**.
+5.  Select the check box next to one or more entries, or select **Select All**, then select **Remove access**.
 
     -   If you remove access for all entries, the modal returns to the share plan view automatically.
     -   If you remove access for a subset of entries, the list refreshes to show the remaining entries.
-6.  Select **Back** to return to the share plan view without making changes.
+    -   A confirmation message, `Access removed for the selected user(s)`, appears below the search field. Select **OK** to dismiss it.
+6.  Select **Back** to return to the share plan view, or select **Cancel** to close the modal.
 
 
 **Related topics**  

@@ -7,7 +7,7 @@ release: australia
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-11-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 11
 breadcrumb: [AI Search for Next Experience, ServiceNow Store applications and integrations, AI Search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
@@ -26,7 +26,20 @@ To use global search, enter your search query in the Unified Navigation search f
 
 The search results page displays a list of previews for records that match your search query. You can open any search result record in a new browser tab by selecting its preview in the list. Your search remains open in your original browser tab, so you can return to it and refine it.
 
-**Note:** AI Search administrators can configure search results to open in the same browser tab as the search. To make this change, edit the EVAM configuration bundle from the EVAM definition for the **\[AIS\] Next Experience Search Configuration** search application, setting the **forceNewTab** property to false in the relevant Search Result card EVAM view configurations. For more details on editing EVAM display settings for search results, see [Configure EVAM display settings for search results in AI Search applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/configure-search-result-card-opts.md) and [List of Search Result EVAM card properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/search-result-evam-card-opts.md).
+**Note:** Administrators and AI Search administrators can configure search results to open in the same browser tab as the search. This configuration can be specified at the global level, for an individual search application, or for an individual search result type. For details on the available configuration options, see these topics:
+
+-   **Global setting \(changes default behavior for all applications and search result types\)**
+
+    [Specify which browser tab to open Genius Result and search result links in by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/specify-link-browser-tab-global.md)
+
+-   **Individual application setting \(overrides default setting for a single search application\)**
+
+    [Specify which browser tab to open a search application's search result links in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/specify-link-browser-tab-search-application.md)
+
+-   **Individual search result type \(overrides default and application settings for a single search result type\)**
+
+    [Configure EVAM display settings for search results in AI Search applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/configure-search-result-card-opts.md)
+
 
 \[Omitted image "unified-nav-ai-search-results.png"\] Alt text: Global search results page showing search results for a service desk search query.
 

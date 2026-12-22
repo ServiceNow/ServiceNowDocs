@@ -14,6 +14,17 @@ breadcrumb: [Unified Security Exposure Management AI agents, AI agents library, 
 
 The following AI agents are available for Unified Security Exposure Management.
 
+If you have the ServiceNow Otto for Unified Security Exposure Management Advanced or Prime tiered applications, or the legacy application, you must activate the Data Analysis AI agent to access the Security Exposure 360 agentic workflow.
+
+If you have the ServiceNow Otto for Unified Security Exposure Management Foundation tiered application, activate the VR data retrieval, Remediation compliance analysis, and Vulnerability exposure analysis AI agents to access their corresponding agentic workflows.
+
+|AI agents|Map to these USEM Agentic workflows|
+|---------|-----------------------------------|
+|Data Analysis AI agent|Security Exposure 360|
+|VR data retrieval AI agent|VR data retrieval|
+|Remediation compliance analysis AI agent|Remediation compliance|
+|Vulnerability exposure analysis AI agent|Vulnerability exposure analysis|
+
 -   **[VR data retrieval agent AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/usem-data-retrieval-agent-ai-agent.md)**  
 This Unified Security Exposure Management agent answers questions about vulnerability response data by constructing and executing table queries.
 -   **[Remediation compliance analysis AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/usem-remediation-compliance-analysis-ai-agent.md)**  

@@ -109,8 +109,8 @@ The following roles are available:
 
 **Note:** If you have the sn\_csm\_wfo\_workspa.admin or sn\_csm\_wfo\_workspa.manager role, you can automatically inherit the corresponding sn\_shift\_planning role.
 
--   **[Schedule Management standalone activation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/schedule-management-as-a-standalone-activation.md)**  
-Schedule Management as a standalone plugin supports to manage agent schedules, team calendars, shift swaps, time off, and adherence, with access from supported CSM workspaces without requiring the full WFO suite.
+-   **[Shift Planning standalone activation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/schedule-management-as-a-standalone-activation.md)**  
+Shift Planning \(sn\_shift\_planning\) as a standalone plugin supports to manage agent schedules, team calendars, shift swaps, time off, and adherence, with access from supported CSM workspaces without requiring the full WFO suite.
 
 **Parent Topic:**[Optimize workforce operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/setup-configurable-wfo-cs.md)
 

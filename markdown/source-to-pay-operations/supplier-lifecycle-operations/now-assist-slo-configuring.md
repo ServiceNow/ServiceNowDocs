@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [generative AI, gen AI, genai, artificial intelligence, Now Assist Admin, Case summarization, KPI performance summarization]
 breadcrumb: [ServiceNow Otto for SLO, Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -18,6 +18,8 @@ breadcrumb: [ServiceNow Otto for SLO, Supplier Lifecycle Operations, Finance and
 Configure the ServiceNow Otto for Supplier Lifecycle Operations \(SLO\) application to enable supplier managers to use generative AI skills in Source-to-Pay Workspace and Core UI.
 
 ## Before you begin
+
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
@@ -50,7 +52,7 @@ The following table lists the feature and skill that you can access from the AI 
 
 4.  Activate and configure the AI skills for Supplier Lifecycle Operations.
 
-    **For example**
+    The following table shows an example.
 
 <table id="table_bcq_z34_tcc"><thead><tr><th>
 
@@ -77,21 +79,21 @@ Supplier case summarization
 
 7.  Select **Choose input** for the skill and review the base input table and input fields, and then select **Save and continue** to go to the next step in the Guided Setup.
 
-8.  Select **Customize and test Prompt** to test the prompt on a record
+8.  Select **Customize and test Prompt** to test the prompt on a record.
 
 9.  Select **Save and continue** to go to the next step in the Guided Setup.
 
 10. Select **Define Availability** and select one of the following options.
 
-<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d129769e399">
+<table id="choicetable_e25_bvj_1cc"><thead><tr><th align="left" id="d133089e412">
 
 Option
 
-</th><th align="left" id="d129769e402">
+</th><th align="left" id="d133089e415">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d129769e408">
+</th></tr></thead><tbody><tr><td id="d133089e421">
 
 **Skill is always available**
 
@@ -99,7 +101,7 @@ Description
 
 The skill is available to users at all times.
 
-</td></tr><tr><td id="d129769e417">
+</td></tr><tr><td id="d133089e430">
 
 **Customize skill availability**
 
@@ -112,15 +114,15 @@ The skill is available only when certain conditions are met \(Default\).Use the 
 
 12. Choose **Select display** to determine where you'd like to display the skill.
 
-<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d129769e453">
+<table id="choicetable_x1c_5b2_1cc"><thead><tr><th align="left" id="d133089e466">
 
 Option
 
-</th><th align="left" id="d129769e456">
+</th><th align="left" id="d133089e469">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d129769e462">
+</th></tr></thead><tbody><tr><td id="d133089e475">
 
 **In-product desktop**
 
@@ -128,13 +130,13 @@ Description
 
 AI skills are displayed on forms and workspaces.
 
-</td></tr><tr><td id="d129769e471">
+</td></tr><tr><td id="d133089e484">
 
 **ServiceNow Otto panel**
 
 </td><td>
 
-AI skills are available in the ServiceNow Otto panel. Turn on multi-language support for user-entered text with Dynamic Translation in ServiceNow Otto applications. For more information, see [Configure multilingual service for ServiceNow Otto applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/enable-dynamic-translation-for-now-assist-applications.md).**Note:** If you don't see this option, you must activate the ServiceNow Otto panel. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activate-now-assist-panel.md).
+AI skills are available in the ServiceNow Otto panel. Turn on multi language support for user-entered text with Dynamic Translation in ServiceNow Otto applications. For more information, see [Configure multilingual service for ServiceNow Otto applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/enable-dynamic-translation-for-now-assist-applications.md).**Note:** If you don't see this option, you must activate the ServiceNow Otto panel. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activate-now-assist-panel.md).
 
 </td></tr></tbody>
 </table>13. Select **Save and continue** to go to the next step.

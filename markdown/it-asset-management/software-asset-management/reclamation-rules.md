@@ -361,7 +361,7 @@ Yes
 
 </td><td>
 
-Removes the user's access to the application, associated plans, and services. If a user has access to an application through a group membership, reclaiming the subscription removes the user from the group and revokes access to the subscription and its associated plans.
+Removes the user's access to the application, associated plans, and services. If a user has access to an application through a group membership, reclaiming the subscription removes the user from the group. Also, it revokes access to the subscription and its associated plans.
 
 </td></tr><tr><td>
 
@@ -758,12 +758,13 @@ Removes user's access to the Zendesk application, preventing sign-in.
 
 </td></tr><tr><td>
 
-[Zoom](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/saas-license-management/integrate-with-zoom.md)
+[Zoom Workplace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/saas-license-management/integrate-with-zoom.md)
 
 </td><td>
 
--   Host a meeting
--   Host a webinar
+-   Last login
+-   Meeting start time
+-   Webinar start time
 
 </td><td>
 
@@ -771,15 +772,17 @@ Yes
 
 </td><td>
 
--   If the user has Zoom Pro account, they're downgraded to Zoom Basic.
+-   If the user has Zoom Workplace Licensed account \(Pro, Business, or Enterprise\), they're downgraded to Zoom Basic.
 -   If the user has Zoom Basic account, their license is removed. All cloud-recorded meetings are deleted, but the locally saved recordings aren't affected.
--   If the user has Zoom Webinar, the Zoom Webinar license is removed.
+-   Removes the user's access to the specific products such as Zoom Webinar, Zoom Phone. The user can still access other Zoom Workplace products.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Software Asset Management references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/references.md)
 
 **Related topics**  
 
+
+[Software reclamation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sw-reclamation-rules.md)
 
 [Reclamation rules for Adobe integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/reclamation-rules-adobe.md)
 

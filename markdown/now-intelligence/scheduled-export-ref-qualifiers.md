@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-08-20"
 reading_time_minutes: 1
+keywords: [scheduled export, reference qualifiers, recipients, par\_notification\_email\_recipients]
 breadcrumb: [Schedule exports, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

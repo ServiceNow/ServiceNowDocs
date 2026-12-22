@@ -43,6 +43,8 @@ SLO generation with the SLO creator agent
 
 Analyzes CI data and automatically generates baseline SLOs for eligible configuration items \(CIs\). You can review, update, and manage the generated SLOs and adjust the agent settings.
 
+ **Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 </td><td>
 
 An operator needs baseline SLOs for new or existing CIs without manually defining thresholds.

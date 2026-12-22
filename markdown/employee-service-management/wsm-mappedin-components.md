@@ -41,26 +41,11 @@ As a system admin, you can do the following:-   Access the application completel
 
  As a Workplace Space Mapping space map admin, you can do the following:
 
--   Create, manage, and edit floor maps from Mappedin.
 -   Manage map properties and customize the map legend.
 
 </td><td>
 
-sn\_wsd\_mappedin.admin
-
-</td></tr><tr><td>
-
-Workplace Service Delivery Mappedin admin \[sn\_wsd\_mappedin.admin\]
-
-</td><td>
-
-Create, manage, and edit floor maps from Mappedin.
-
-</td><td>
-
--   flow\_operator
--   import\_admin
--   web\_service\_admin
+ 
 
 </td></tr><tr><td>
 

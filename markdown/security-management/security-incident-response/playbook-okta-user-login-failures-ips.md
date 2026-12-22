@@ -16,7 +16,7 @@ breadcrumb: [Flow-based Playbooks, Security Incident Response playbooks, Playboo
 
 This playbook provides systematic remediation steps to investigate incidents for user login failures on Okta.
 
-The Okta User Login Failures from Multiple IPs playbook provides instructions on analyzing the alert when ServiceNow account failures are observed on Okta from Multiple Non-ServiceNow IPs. The alert related to this playbook checks the Okta logs. It triggers an alert when login failure occurs for ServiceNow user IDs from more than three non-ServiceNow IP ranges in a 1-hour duration.
+The Okta User Login Failures from Multiple IPs playbook provides instructions on analyzing the alert when ServiceNow account failures are observed on Okta from multiple Non-ServiceNow IPs. The alert related to this playbook checks the Okta logs. It triggers an alert when login failure occurs for ServiceNow user IDs from more than three non-ServiceNow IP ranges in a 1-hour duration.
 
 -   **[Set up the Okta User Login Failures from Multiple IPs playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-setup-okta-user-login-failures-multiple.md)**  
 Use the following steps to set up the Okta User Login Failures from Multiple IPs playbook.

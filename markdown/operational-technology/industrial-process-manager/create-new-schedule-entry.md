@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Managing an equipment model entity schedule, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Managing an equipment model entity schedule, Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Create a schedule entry

@@ -74,3 +74,5 @@ For more information about the Reservation planner role, refer to [Components in
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

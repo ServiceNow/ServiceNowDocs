@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2025-12-05"
 reading_time_minutes: 1
-keywords: [Copy a data visualization, Copy a report]
+keywords: [data visualization duplication, report duplication]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

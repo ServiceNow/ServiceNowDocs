@@ -31,6 +31,8 @@ Make sure that you have selected Indoor Mapping as your map provider to view map
 
 Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reader \(read only; to view a scenario\)
 
+To print the map, you must have the `sn_map_core.map_printer` role.
+
 ## Procedure
 
 1.  Navigate to one of the following locations:
@@ -53,15 +55,15 @@ Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reade
 
 5.  Edit the scenario by using the floor map.
 
-<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d735637e214">
+<table id="choicetable_y3x_khj_3vb"><thead><tr><th align="left" id="d746823e220">
 
 Action
 
-</th><th align="left" id="d735637e217">
+</th><th align="left" id="d746823e223">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d735637e223">
+</th></tr></thead><tbody><tr><td id="d746823e229">
 
 **Zoom in or out on the map**
 
@@ -69,7 +71,7 @@ Description
 
 Use the zoom options \(\[Omitted image "zoom-options.png"\] Alt text: Zoom options.\) on the map.
 
-</td></tr><tr><td id="d735637e238">
+</td></tr><tr><td id="d746823e244">
 
 **Change the map to a different floor and building**
 
@@ -77,7 +79,7 @@ Use the zoom options \(\[Omitted image "zoom-options.png"\] Alt text: Zoom optio
 
 Select a building and floor from the **Building** and **Floor** list options.
 
-</td></tr><tr><td id="d735637e253">
+</td></tr><tr><td id="d746823e259">
 
 **Share a floor**
 
@@ -94,7 +96,7 @@ A link to the floor is copied and can be shared with other space planners. Make 
 -   You can only share floors from scenario planning.
 
 
-</td></tr><tr><td id="d735637e294">
+</td></tr><tr><td id="d746823e300">
 
 **Select spaces based on a filter query**
 
@@ -111,7 +113,7 @@ Spaces on the map are selected based on the conditions that you added.
 
  **Note:** You can select spaces only while editing a scenario.
 
-</td></tr><tr><td id="d735637e339">
+</td></tr><tr><td id="d746823e345">
 
 **View the details of a space**
 
@@ -123,7 +125,7 @@ The details of the selected spaces are displayed on the Space details panel sect
 
 **Note:** You can select spaces only while editing a scenario.
 
-</td></tr><tr><td id="d735637e355">
+</td></tr><tr><td id="d746823e361">
 
 **Edit the allocation of a space**
 
@@ -145,7 +147,7 @@ You can select multiple spaces by holding the Shift key. You can also hold the S
 5.  Select **Apply**, then save the scenario.
  **Note:** For Workplace Entities, if you add a parent and child entity as allocations, only the child entity is displayed on the map legend.
 
-</td></tr><tr><td id="d735637e436">
+</td></tr><tr><td id="d746823e442">
 
 **Edit the assignment type of a space**
 
@@ -160,7 +162,7 @@ You can select multiple spaces by holding the Shift key. You can also hold the S
 4.  Select **Apply**, then save the scenario.
 
 
-</td></tr><tr><td id="d735637e474">
+</td></tr><tr><td id="d746823e480">
 
 **Assign a user to a space**
 
@@ -178,7 +180,7 @@ You can also select multiple users.
 4.  Select **Apply**, then save the scenario.
 
 
-</td></tr><tr><td id="d735637e514">
+</td></tr><tr><td id="d746823e520">
 
 **Remove a user assigned to a space**
 
@@ -191,7 +193,7 @@ You can select only a single space to remove a user.
 2.  On the Space details panel, on the **Assignment** card, remove a user by selecting the remove assignment option.
 
 
-</td></tr><tr><td id="d735637e537">
+</td></tr><tr><td id="d746823e543">
 
 **Edit the display of user assignment and assignment type on the map**
 
@@ -203,7 +205,7 @@ You can select only a single space to remove a user.
     -   **Assignment type**: Option to display the type of assignment, that is, flexible or permanent.
 
 
-</td></tr><tr><td id="d735637e571">
+</td></tr><tr><td id="d746823e577">
 
 **View the map as defined in the Map Studio**
 
@@ -214,7 +216,7 @@ You can select only a single space to remove a user.
 
 The map displays spaces as defined in the Map Studio.
 
-</td></tr><tr><td id="d735637e594">
+</td></tr><tr><td id="d746823e600">
 
 **Change the opacity of colored spaces**
 

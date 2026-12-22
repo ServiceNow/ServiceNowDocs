@@ -1,18 +1,19 @@
 ---
 title: Duplicate, delete, copy, or move an answer in an exploration
-description: Duplicate, delete or reorder an individual question and response from inside an exploration. Yiou can also copy a response to another exploration.
+description: Duplicate, delete or reorder an individual question and response from inside an exploration. You can also copy a response to another exploration.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/nowass-expl-dup-del-question-resp.html
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [AI Data Explorer, response duplication, response deletion, response copy, response move]
 breadcrumb: [Questions and responses in an exploration, Use, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 
 # Duplicate, delete, copy, or move an answer in an exploration
 
-Duplicate, delete or reorder an individual question and response from inside an exploration. Yiou can also copy a response to another exploration.
+Duplicate, delete or reorder an individual question and response from inside an exploration. You can also copy a response to another exploration.
 
 ## Before you begin
 

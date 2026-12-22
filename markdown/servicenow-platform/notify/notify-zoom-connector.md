@@ -18,15 +18,15 @@ Use the Notify Zoom connector to start and manage Zoom meetings from any task re
 
 ## Compatibility
 
-New York and later.
+Starting with the New York release.
 
-## Key Features
+## Key features
 
--   Start and end Zoom meeting directly from any task record such as incident, or a change or even from the Major incident Workbench.
+-   Start and end Zoom meeting directly from any task record such as an incident or a change, or from the Major incident Workbench.
 -   Manage a Zoom meeting by adding or removing participants.
 -   Track and report meeting details such as meeting duration and attendees for further analysis.
 
-## System Requirements
+## System requirements
 
 -   Install and activate the Notify plugin \(com.snc.notify\) before you install the application.
 -   Ensure that the system has Zoom spoke, version 1.0.2, for ServiceNow Integration Hub plugin \(sn\_zoom\_spoke\) installed and the necessary Integration Hub license to use Zoom for meeting management.
@@ -34,7 +34,7 @@ New York and later.
 ## Plugins
 
 -   [ServiceNow IntegrationHub Installer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/request-ih-overview.md) \(com.glide.hub.integrations\): Suite of plugins necessary to design integration flows in the Workflow Studio application.
--   The Zoom spoke, version 1.0.2 \(com.sn.zoom.spoke\) for ServiceNow Integration Hub provides actions that allow user to create and manage the conference meetings.
+-   The Zoom spoke, version 1.0.2 \(com.sn.zoom.spoke\) for ServiceNow Integration Hub provides actions that enable you to create and manage the conference meetings.
 
 **Parent Topic:**[Exploring Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/exploring-notify.md)
 

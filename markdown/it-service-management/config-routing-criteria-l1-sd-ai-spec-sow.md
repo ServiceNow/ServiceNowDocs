@@ -25,7 +25,7 @@ A routing criterion is a record generated from a reviewed evaluation. It defines
 
 If the incident matches, the criteria determine whether the L1 IT Service Desk AI Specialist continues to resolve it or routes it to a TSE or another L1 agent.
 
-If no routing criteria match, the L1 IT Service Desk AI Specialist uses the default routing decision. For how the default routing decision is determined, see [Triage and diagnose](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/config-tasks-l1-sd-ai-spec-sow.md) fields.
+If no routing criteria match, the L1 IT Service Desk AI Specialist uses the default routing decision. For how the default routing decision is determined, see [Advanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/config-tasks-l1-sd-ai-spec-sow.md) fields.
 
 ## Procedure
 

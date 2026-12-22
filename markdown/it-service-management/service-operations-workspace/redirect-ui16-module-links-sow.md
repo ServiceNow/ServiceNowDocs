@@ -18,6 +18,11 @@ Redirect classic UI16 module navigation links to the equivalent Service Operatio
 
 ## Before you begin
 
+The following plugins must be installed and active:
+
+-   User Experience Redirection plugin \(com.snc.exp\_redirect\)
+-   Service Operations Workspace ITSM Admin Center plugin \(com.snc.uib.sow\_itsm\_admin\)
+
 Role required: sn\_exp\_redirect.sn\_redirect\_config\_admin
 
 ## About this task

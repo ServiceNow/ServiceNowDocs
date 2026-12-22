@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-08-31"
 reading_time_minutes: 3
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Add a button in Shopping Hub
@@ -60,7 +61,7 @@ For more information about UI Builder, see [UI Builder](https://raw.githubuserco
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Install Sourcing and Procurement Operations]()
 
@@ -74,11 +75,11 @@ For more information about UI Builder, see [UI Builder](https://raw.githubuserco
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

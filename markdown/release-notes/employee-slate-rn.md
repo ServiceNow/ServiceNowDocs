@@ -1,14 +1,14 @@
 ---
 title: Employee Slate release notes
-description: Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.ServiceNow EmployeeWorks Web App provides enhancements in Browse experience, admin configurations, added themes, and added filter and sorting options for daily chores.Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.
+description: Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.ServiceNow EmployeeWorks Web App adds Favorites, delegate management from the Preferences page, and open and completed views for tasks and requests.ServiceNow EmployeeWorks Web App Extended brings microsite content to topic pages and refreshes the News and Events detail pages.ServiceNow Now Assist Virtual Agent Web App \(formerly known as Employee Slate built for Now Assist\) adds Favorites and delegate management from the Preferences page.EmployeeWorks is now available in Now Mobile, so employees can manage their tasks and requests from their phone.ServiceNow EmployeeWorks Web App provides enhancements in Browse experience, admin configurations, added themes, and added filter and sorting options for daily chores.Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.Employee Slate is a new AI-first employee experience that boosts employee productivity, powered by Moveworks or Now Assist.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/employee-slate-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 4
-keywords: [Employee Slate, Moveworks, Now Assist, conversation-first, Employee Slate, Moveworks, Now Assist, conversation-first, Employee Slate, Moveworks, Now Assist, conversation-first]
-breadcrumb: [Unified Employee Experience release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 8
+keywords: [Employee Slate, Moveworks, Now Assist, conversation-first, EmployeeWorks, Favorites, My Delegates, EmployeeWorks, Microsites, News and Events, Now Assist Virtual Agent Web App, Employee Slate built for Now Assist, Favorites, Employee Slate, Moveworks, Now Assist, conversation-first, Employee Slate, Moveworks, Now Assist, conversation-first]
+breadcrumb: [Unified Employee Experience release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Employee Slate release notes
@@ -51,6 +51,101 @@ For more information, see  documentation.
 
 
 **Parent Topic:**[Unified Employee Experience release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/uex-rn-landing.md)
+
+## EmployeeWorks Web App Version 1.7.1
+
+ServiceNow EmployeeWorks Web App adds Favorites, delegate management from the Preferences page, and open and completed views for tasks and requests.
+
+### What's new
+
+-   **[Favorites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/eslate-favorites.md)**
+
+    Save knowledge articles, catalog items, and topic pages as favorites and return to them from the Favorites page in the sidebar, on desktop and mobile. Filter and sort favorites by type, and see a notice when a favorited item is no longer available.
+
+-   ****
+
+    Delegate your assignments and approvals to another employee for a set period of time. Assign delegates with start and end dates and specific duties from the Preferences page.
+
+
+### What's changed
+
+-   **[Tasks and Requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/emp-slate-inbox.md)**
+
+    Switch between open and completed items on the Tasks and Requests tabs. When users have no tasks, the page opens on the Requests tab, and admins can configure tab behavior inline.
+
+-   **AI assets go default OFF in December 2026**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+
+## EmployeeWorks Web App Extended Version1.0.2
+
+ServiceNow EmployeeWorks Web App Extended brings microsite content to topic pages and refreshes the News and Events detail pages.
+
+### What's new
+
+-   **Microsites on topic pages**
+
+    Publish rich content to EmployeeWorks topic pages, where it follows the portal theme, including dark mode. Preview content on the portal from the authoring flow or through a URL that highlights the content, and set the section header and the Support Resources widget content scope inline.
+
+-   **News and Events**
+
+    Read news articles and company events on redesigned detail pages with an updated header, layout, and comments and reactions. RSVP to events, join or leave a waitlist, and see when RSVP has closed.
+
+
+## Now Assist Virtual Agent Web App Version 1.7.2
+
+ServiceNow Now Assist Virtual Agent Web App \(formerly known as Employee Slate built for Now Assist\) adds Favorites and delegate management from the Preferences page.
+
+### What's new
+
+-   **[Favorites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/eslate-favorites.md)**
+
+    Save knowledge articles, catalog items, and topic pages as favorites and return to them from the Favorites page in the sidebar. Filter and sort favorites by type, and see a notice when a favorited item is no longer available.
+
+-   **My Delegates**
+
+    Assign delegates with start and end dates and specific duties from the Preferences page. Review and remove active and scheduled delegations, and view past delegations and delegations assigned to you through a task.
+
+
+### What's changed
+
+-   **Product name**
+
+    Employee Slate \(built for Now Assist\) is renamed to Now Assist Virtual Agent Web App. Your existing features and configuration aren't affected by this.
+
+
+### Plugin information
+
+-   **Renamed or changed plugins**
+
+    Employee Slate \(built for Now Assist\) \(sn\_ex\_emp\_hub\_na\): Renamed to Now Assist Virtual Agent Web App \(sn\_ex\_emp\_hub\_na\).
+
+
+## Patch = Australia 8
+
+EmployeeWorks is now available in Now Mobile®, so employees can manage their tasks and requests from their phone.
+
+### What's new
+
+-   **[ServiceNowEmployeeWorks Web App Mobile Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/employeeworks-mobile-experience.md)**
+
+    Manage your tasks and requests from your phone. Submit and track requests, complete tasks, search for services, and find knowledge articles in Now Mobile® without going back to a desktop.
+
+    EmployeeWorks Mobile Experience is available with the latest version of ServiceNow EmployeeWorks Web App, so there is no need for a separate app to install.
+
+
+-   **Experience control for admins**
+
+    Make EmployeeWorks the default experience, turn on the experience switcher so users can choose between EmployeeWorks and the classic experience, or limit access to specific roles.
+
+
+### What's changed
+
+-   **Mobile experience setup for Australia Patch 2**
+
+    Admins can now enable and configure the Mobile experience from the Mobile setup page on the ServiceNow EmployeeWorks Web App. Earlier versions still follow the manual setup procedure. For more information on manual set up, refer to [Set up mobile experience manually for ServiceNow EmployeeWorks Web App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/set-up-mobile-experience-manually-for-servicenow-employeeworks.md).
+
 
 ## Patch = Australia 7
 

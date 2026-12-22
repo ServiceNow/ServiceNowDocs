@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-07-13"
 reading_time_minutes: 1
 breadcrumb: [Channels in Conversational Interfaces, Exploring Conversational Interfaces Console, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Disable live agent support for a channel

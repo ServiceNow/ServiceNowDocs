@@ -174,6 +174,18 @@ Option that excludes the software discovery model details from being transferred
 
  **Note:** This field is only shown for custom products when you have opted in to the Software Asset Management Content Service.
 
+</td></tr><tr><td>
+
+Software model
+
+</td><td>
+
+References the software model associated with the discovery model for reporting purposes. This association enables reporting on software models and their related Configuration items \(CIs\) through the discovery model relationship.
+
+ The field is automatically populated with an existing software model that has the closest matching version. If a matching software model does not exist, a new model is created only when automatic software model creation is enabled, and otherwise the field remains empty.
+
+**Note:** The field is not required for software license reconciliation. An empty value does not indicate an error and does not affect reconciliation.
+
 </td></tr></tbody>
 </table>## Additional Information section
 

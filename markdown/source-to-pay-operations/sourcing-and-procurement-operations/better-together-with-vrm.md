@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-10-15"
 reading_time_minutes: 8
 breadcrumb: [Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Sourcing and Procurement Operations integration with Third-party Risk Management

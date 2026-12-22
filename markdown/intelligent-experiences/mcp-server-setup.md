@@ -1,6 +1,6 @@
 ---
 title: MCP server setup
-description: Explore the complete MCP server setup process in configuring and introducing MCP servers via AI Gateway.
+description: Explore the complete MCP server setup process in configuring and introducing MCP servers via AI Gateway in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/mcp-server-setup.html
 release: australia
@@ -8,11 +8,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # MCP server setup
 
-Explore the complete MCP server setup process in configuring and introducing MCP servers via AI Gateway.
+Explore the complete MCP server setup process in configuring and introducing MCP servers via AI Gateway in Super Intelligence Control Tower.
 
 Role required: sn\_ai\_governance.ai\_steward
 

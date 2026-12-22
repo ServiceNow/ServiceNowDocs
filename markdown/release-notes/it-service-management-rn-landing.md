@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # IT Service Management release notes
@@ -24,8 +24,8 @@ The ServiceNow® Change Management application provides a systematic approach to
 The ServiceNow® DevOps Change Velocity application improves visibility into your DevOps data in a single system, automates and accelerates change processes, and helps you gain insights to measure the performance of your DevOps environment. DevOps Change Velocity was enhanced and updated in the Australia release.
 -   **[Digital Product Release release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/digital-product-release-rn.md)**  
 ServiceNow® Digital Product Release is a release management solution that helps release managers, product managers, and program managers manage the release process. See the following sections for release notes by version.
--   **[Employee Slate for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/itsm-employeeslate-moveworks-rn.md)**  
-The ServiceNow® Employee Slate for ITSM application surfaces active outages, scheduled maintenance, and trending incidents directly on the employee home page. Employee Slate for ITSM is a new application in the Australia release.
+-   **[EmployeeWorks Web App for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/itsm-employeeslate-moveworks-rn.md)**  
+The ServiceNow® EmployeeWorks Web App for ITSM application surfaces active outages, scheduled maintenance, and trending incidents directly on the employee home page. EmployeeWorks Web App for ITSM is a new application in the Australia release.
 -   **[Incident Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/incident-management-rn.md)**  
 The ServiceNow® Incident Management application helps you to restore normal service operations while minimizing the impact to business operations and maintaining quality. Incident Management was enhanced and updated in the Australia release.
 -   **[ITSM MCP Server release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/itsm-mcp-server-rn.md)**  
@@ -38,8 +38,10 @@ The ServiceNow® On-Call Onboarding for the On-Call Scheduling app enables you t
 The ServiceNow® On-Call Scheduling application enables you to verify that dedicated support team members are available to resolve issues when they occur. On-Call Scheduling was enhanced and updated in the Australia release.
 -   **[Service Operations Workspace for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/service-operations-workspace-itsm-rn.md)**  
 The ServiceNow® Service Operations Workspace \(SOW\) application is a configurable workspace that provides a unified agent experience for multiple IT Service Management and IT Operations Management capabilities. Service Operations Workspace for IT Service Management was enhanced and updated in the Australia release.
+-   **[Surveys for EmployeeWorks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/surveys-for-employeeworks-rn.md)**  
+The ServiceNow® Surveys for EmployeeWorks application lets employees answer surveys assigned to them, save their progress, and submit their responses from the EmployeeWorks Web App home page. See the following sections for release notes by version.
 -   **[Workforce Optimization for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/workforce-optimization-for-itsm-rn.md)**  
 The ServiceNow® Workforce Optimization for ITSM application helps IT managers automate the management, monitoring, and mentoring of their teams. This application is currently supported for the Australia release, but it will be deprecated in a future release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

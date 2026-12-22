@@ -16,6 +16,8 @@ This AI agent retrieves information beyond the incident itself and presents the 
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent retrieves information such as the caller's hardware assets, the caller's recent incidents, similar resolved incidents, and on-call experts.
 
 1.  Analyze user request and understand intent.

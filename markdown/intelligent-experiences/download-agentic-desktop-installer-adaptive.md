@@ -42,6 +42,7 @@ Role required: sn\_aia.admin or now\_assist\_panel\_user
 
 ## What to do next
 
+-   Activate the ServiceNow AI Lens and AI Desktop Actions skills from All &gt; AI Admin Hub &gt; Skills &gt; Platform &gt; Others to enable your users to execute desktop actions using AI. The skills are turned off by default. For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-a-now-assist-skill.md).
 -   Configure policies and rules to control access to various resources. For more information, see [Controlling what AI Desktop Actions can access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/security_policy_governance_concept.md).
 -   Use AI Desktop Actions to run adaptive desktop actions for desktop and web. For more information, see [Execute adaptive desktop actions for desktop and web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use_ai_desktop_actions_adaptive.md).
 

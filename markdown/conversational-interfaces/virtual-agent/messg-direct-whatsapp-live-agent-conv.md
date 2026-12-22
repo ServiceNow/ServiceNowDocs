@@ -7,9 +7,10 @@ release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-12-08"
+reading_time_minutes: 3
 breadcrumb: [Using, Conversational Integration with WhatsApp \(WhatsApp Cloud API\), Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Transfer WhatsApp chat conversations to live agents
@@ -37,13 +38,15 @@ Role required: admin
 
     2.  In the **Name** column of the Service Channels list, search for `WhatsApp`.
 
-    3.  Select **Whatsapp**.
+    3.  Select **WhatsApp**.
 
     4.  If a message states that the record is in another application but Global is the current application, select **here** to edit the record.
 
     5.  On the Service Channel form, select the **Active** check box.
 
     6.  Select **Update**.
+
+    **Note:** If you customized the out-of-box WhatsApp service channel, your customized record isn't updated when you upgrade. Change its condition to `Subtype is WhatsApp`.
 
     For more information, see [Service channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-service-channels.md).
 
@@ -75,11 +78,11 @@ Role required: admin
 
     For more information, see [Configure agent presence states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/advanced-work-assignment/awa-configure-agent-presence.md).
 
-4.  Add agents to the Agent Whatsapp Group.
+4.  Add agents to the Agent WhatsApp Group.
 
     1.  Navigate to **User Administration** &gt; **Groups**.
 
-    2.  Open the Agent Whatsapp Group record.
+    2.  Open the Agent WhatsApp Group record.
 
     3.  On the **Group Members** tab, select **Edit**.
 

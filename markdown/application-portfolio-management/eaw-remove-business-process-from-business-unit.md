@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-08-03"
 reading_time_minutes: 1
 keywords: [business process, business unit, enterprise architecture, remove association]
-breadcrumb: [Manage business units, Using business architecture, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage business units, Using business architecture, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Remove a business process from a business unit

@@ -5,10 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/onboard-ai-specialist.html
 release: australia
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-30"
+reading_time_minutes: 3
 keywords: [onboard, AI specialist, AIOps, NOC]
-breadcrumb: [AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
 ---
 
 # Onboard the AIOps specialist
@@ -23,8 +23,8 @@ Very you have the following setting
 -   ServiceNow Otto for IT Operations Management \(ITOM\) application, version 2.10.0 or later.
 -   AIOps Experience application, version 27.2.68 or later.
 -   AIOps AI Specialist \(sn\_ai\_aiops\_force\) plugin, version 3.0.0 or later.
-
 -   Create a team in your instance to which you want to add the AIOps specialist.
+-   All AI agents and skills that the AIOps specialist uses are enabled. If any are disabled, you can't add the specialist to your team and a warning appears. Ask a system admin to enable the agents and skills in the Configuration Console. For more information, see [Configure AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/conf-console-ai-specialist.md).
 
 **Important:** AIOps AI Specialist isn't supported on domain-separated instances. For more information, see [Domain separation support for AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md).
 
@@ -71,8 +71,10 @@ Define which alerts your AI Specialist receives by setting filter conditions—t
 Task modules are the AI Specialist's built-in capabilities. Each module handles a distinct part of the alert lifecycle, and you control which modules are active and how they behave.
 -   **[Configure task modules for the AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/configure-task-modules-ai-specialist.md)**  
 Enable and configure the AI Specialist's capabilities by activating the Deflect, Investigate, and Remediate modules that control what the AI Specialist does when it receives an alert.
+-   **[Add a custom alert source name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/add-custom-alert-source-names.md)**  
+Configure the AIOps AI specialist to run observability investigations on alerts with custom source names. This task applies only if your observability tools use non-default alert source names.
 -   **[Test and activate the AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/test-activate-ai-specialist.md)**  
 Run the AI Specialist with a real alert to preview its output before it goes live as an active member of your NOC team.
 
-**Parent Topic:**[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
+**Parent Topic:**[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)
 

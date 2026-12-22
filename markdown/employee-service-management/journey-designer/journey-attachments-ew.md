@@ -19,13 +19,11 @@ Upload, view, and download attachments on a journey or lifecycle event case from
 
 ## Before you begin
 
-Role required: sn\_jny.manager
-
-You must have permission to access the associated journey or lifecycle event.
+Role required: You must have permission to access the associated journey or lifecycle event.
 
 ## About this task
 
-The Journey Details page includes an Attachments tab. Attachments are shown for both journey records and standalone lifecycle event cases.
+Journey Details page includes an Attachments tab. Attachments are shown for both journey records and standalone lifecycle event cases.
 
 ## Procedure
 

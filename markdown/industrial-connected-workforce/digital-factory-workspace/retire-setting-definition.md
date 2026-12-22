@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 breadcrumb: [Industrial Centerlines, Configure, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Retire a setting definition

@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [hierarchical relationships, score aggregation, reusable filters]
 breadcrumb: [Domain separation, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

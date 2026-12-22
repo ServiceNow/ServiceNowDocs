@@ -1,6 +1,6 @@
 ---
 title: Establish an SAP connection using basic authentication
-description: After you have deployed the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
+description: After you deploy the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/add-sap-connection.html
 release: australia
@@ -9,16 +9,17 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
+keywords: [establish SAP connection, SAP connection profile, basic authentication, SAP connection setup, ABAP program, SAP WSDL, SAP credential alias, MID Server, SAP data pull]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Establish an SAP connection using basic authentication
 
-After you have deployed the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
+After you deploy the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
 
 ## Before you begin
 
-Before establishing a connection between SAP and your ServiceNow instance, check if your SAP system network is accessible to external applications like ServiceNow. If external connections are blocked, you can install a MID Server. A MID Server enables communication and data movement between a ServiceNow instance and external applications or data sources. For instructions, see [Installing the MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/mid-server-installation.md).
+Before establishing a connection between SAP and your ServiceNow instance, your SAP system network must be accessible to external applications like ServiceNow. If external connections are blocked, a MID Server can be installed. A MID Server enables communication and data movement between a ServiceNow instance and external applications or data sources. For instructions, see [Installing the MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/mid-server-installation.md).
 
 If you already have a MID Server installed in the network and connected to your ServiceNow instance, this SAP connection automatically uses it.
 
@@ -44,7 +45,7 @@ Name
 
 </td><td>
 
-Name of connection profile.
+Name of the connection profile.
 
 </td></tr><tr><td>
 
@@ -256,7 +257,7 @@ Controls the data pull from SAP for user transaction activity data.
 
     3.  Select **Submit**.
 
-10. View SAP clients in the **SAP Clients** related list.
+10. View SAP clients in the SAP Clients related list.
 
     The SAP clients are generated when SAP data is pulled during the scheduled job.
 
@@ -274,7 +275,7 @@ You can start creating software models and entitlements.
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[SAP integration setup]()
 
 [Establish an SAP connection using OAuth 2.0]()
 
@@ -297,8 +298,6 @@ You can start creating software models and entitlements.
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

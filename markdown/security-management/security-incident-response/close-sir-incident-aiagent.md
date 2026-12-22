@@ -23,7 +23,7 @@ Role required: sn\_si.analyst or sn\_si.manager
 
 ## About this task
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 ## Procedure
 
@@ -31,21 +31,21 @@ Role required: sn\_si.analyst or sn\_si.manager
 
 2.  Open the security incident that you want to close by using the AI agent.
 
-3.  Select the ServiceNow Otto icon \(\[Omitted image "icon-ai-sparkle.png"\] Alt text: AI Sparkle icon.\) icon.
+3.  Select the ServiceNow Otto icon.
 
     The panel is displayed.
 
 4.  Close the security incident by using one of the following options.
 
-<table id="choicetable_ytr_35h_m2c"><thead><tr><th align="left" id="d40606e117">
+<table id="choicetable_ytr_35h_m2c"><thead><tr><th align="left" id="d43650e107">
 
 Option
 
-</th><th align="left" id="d40606e120">
+</th><th align="left" id="d43650e110">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d40606e126">
+</th></tr></thead><tbody><tr><td id="d43650e116">
 
 **Close a security incident**
 
@@ -71,7 +71,7 @@ The AI agent closes the security incident.
 
 **Note:** When a field is changed, the activity stream appends the words "AI AGENT:" with a description of the update made by the AI agent. For example, `AI AGENT: Close code is updated`.
 
-</td></tr><tr><td id="d40606e210">
+</td></tr><tr><td id="d43650e200">
 
 **Close a security incident as false positive**
 

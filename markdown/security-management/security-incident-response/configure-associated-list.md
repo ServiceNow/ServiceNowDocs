@@ -20,13 +20,13 @@ Configure each associated list from the view to handle run time data rendering.
 
 **Note:** This step is mandatory for each associated list configured in the associated info view. Otherwise, the associated list will not be available on the investigation page.
 
-Each of the associated list added \(while mapping an associated info view to an entry point list\) [Mapping View of the Associate Info to the entry point list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/map-view-to-the-entry-point-list.md) \(or from the view directly\) need an additional configuration to filter the data with respect to the runtime record selection and filters selection.
+Each of the associated lists added \(while mapping an associated info view to an entry point list\) [Mapping view of the Associate Info to the entry point list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/map-view-to-the-entry-point-list.md) \(or from the view directly\) needs an additional configuration to filter the data with respect to the runtime record selection and filters selection.
 
 Role required: admin
 
 ## Procedure
 
-1.  Click **New** from the **Associated List Configs**.
+1.  Select **New** from the **Associated List Configs**.
 
     \[Omitted image "associated-related-lists-config.png"\] Alt text: Associated related lists configs
 

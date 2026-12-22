@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-09-25"
 reading_time_minutes: 5
-keywords: [Create calendar report, Create calendar visualization]
+keywords: [calendar report creation, calendar visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

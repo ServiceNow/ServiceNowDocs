@@ -28,15 +28,15 @@ Role required: sn\_ins\_claim\_indl.fnol\_representative
 
 3.  Create a case from the individual life claim cases list.
 
-<table id="choicetable_jsk_byx_4bc"><thead><tr><th align="left" id="d105014e92">
+<table id="choicetable_jsk_byx_4bc"><thead><tr><th align="left" id="d105639e92">
 
 Option
 
-</th><th align="left" id="d105014e95">
+</th><th align="left" id="d105639e95">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d105014e101">
+</th></tr></thead><tbody><tr><td id="d105639e101">
 
 **Individual life claim**
 
@@ -61,15 +61,15 @@ Steps
 
 9.  In the Reporter details activity, enter the details of the entity reporting the incident.
 
-<table id="choicetable_ctl_hys_1cc"><thead><tr><th align="left" id="d105014e180">
+<table id="choicetable_ctl_hys_1cc"><thead><tr><th align="left" id="d105639e180">
 
 Reporter status
 
-</th><th align="left" id="d105014e183">
+</th><th align="left" id="d105639e183">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d105014e189">
+</th></tr></thead><tbody><tr><td id="d105639e189">
 
 **Is a policy participant**
 
@@ -80,7 +80,7 @@ Steps
 3.  In the **Consumer** \(person\) or **Account** \(company\) field, use the search function to search for policy participants. The contact details populate after selecting the participant.
 
 
-</td></tr><tr><td id="d105014e222">
+</td></tr><tr><td id="d105639e222">
 
 **Is not a policy participant**
 

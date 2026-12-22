@@ -7,8 +7,8 @@ release: australia
 product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: concept
-last_updated: "2026-09-28"
-reading_time_minutes: 8
+last_updated: "2026-11-10"
+reading_time_minutes: 9
 keywords: [HAM dashboard metrics, CMDB data quality monitoring, CIs missing model data, CI data quality issues, CI and asset related issues, dashboard model category filters]
 breadcrumb: [Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
 ---
@@ -26,6 +26,8 @@ The CMDB success advisor for HAM dashboard enables CMDB administrators to identi
 ## Access the dashboard
 
 To open the dashboard, select **View insights** for HAM on the CMDB success advisor landing page. See [Access CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/cmdb-sa-access.md). The dashboard displays a **Last updated** timestamp reflecting the completion time of the most recent HAM data collector job run.
+
+For how the data refreshes and why a chart total can differ from a list count, see [CMDB success advisor dashboard data refresh and chart totals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/cmdb-sa-dashboard-data-refresh.md).
 
 **Note:** The CMDB success advisor for HAM dashboard is available only after the setup process is complete. For more information, see [CMDB success advisor for HAM setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-config-settings.md).
 
@@ -92,6 +94,10 @@ A percentage gap of more than 15 points between issues in the same category can 
 Select **View reasoning** to open the Reasoning popover, which explains the ranking and includes a **Learn more** link to the same topic.
 
 **Note:** Available only when the summarize CMDB readiness skill is configured. See [Configure the summarize CMDB readiness skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/na-cmdb-config-summ-rdy.md).
+
+The skill is inactive by default, so the summary doesn't appear on the dashboard until you activate the skill.
+
+A banner on the dashboard lists the summarize CMDB readiness skill when the skill is available but inactive and your roles can use it. The banner prompts you to contact your administrator. Close the banner to hide it on this dashboard until you log in again.
 
 </td></tr><tr><td>
 
@@ -162,10 +168,10 @@ Displays key metrics related to CIs missing model details, ownership, and other 
 
 |Card|Description|Indicators|
 |----|-----------|----------|
-|CIs missing model name|Operational CIs not associated with a model ID or associated with a model ID missing a name.|[CIs missing model name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
+|CIs missing model name|Operational CIs not associated with a model ID or associated with a model ID missing a name.CIs whose model is named Unknown are also counted.|[CIs missing model name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
 |CIs missing model number|Operational CIs not associated with a model ID or associated with a model ID missing a model number.|[CIs missing model number](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
 |CIs missing model manufacturer|Operational CIs not associated with a model ID or associated with a model ID missing a manufacturer.|[CIs missing manufacturer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
-|CIs missing model ID|Operational CIs not associated with a model ID.|[CIs missing model ID](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
+|CIs missing model ID|Operational CIs not associated with a model ID.CIs whose model is named Unknown are also counted.|[CIs missing model ID](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
 |CIs missing assigned to|Operational CIs not assigned to a specific user, leading to unclear ownership and delayed action.|[CIs missing assigned to](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
 |CIs missing location|Operational CIs not associated with a location, leading to gaps in asset tracking and service mapping.|[CIs missing location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
 |CIs missing managed by group|Operational CIs not managed by a specific ownership group, leading to inefficient support assignment and operational risk.|[CIs missing managed by group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/cmdb-sa-ham-dashboard-indicators.md)|
@@ -228,7 +234,11 @@ Operational CIs identified as duplicates based on key matching attributes, causi
 
 Displays key metrics related to mismatches and missing links between CIs and assets, leading to incomplete asset life cycle tracking and reporting issues.
 
-**Note:** The KPI Details trend chart for the CIs missing asset, Virtual CIs with asset, and Assets missing CI cards covers the most recent 6 months of data.
+**Note:**
+
+The KPI Details trend chart for the CIs missing asset, Virtual CIs with asset, and Assets missing CI cards covers the most recent 6 months of data.
+
+On instances with many CIs, the CIs missing asset and Virtual CIs with asset lists show CIs from one class only. Each list shows the class that comes first alphabetically in the dashboard scope. Use the **Class** filter in the list to view CIs from another class. The card count includes CIs from all classes in the dashboard scope.
 
 <table id="table_ck3_zmj_fgc"><thead><tr><th>
 

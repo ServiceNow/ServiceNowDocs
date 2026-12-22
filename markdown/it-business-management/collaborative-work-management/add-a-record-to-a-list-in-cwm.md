@@ -10,7 +10,7 @@ topic_type: task
 last_updated: "2026-08-25"
 reading_time_minutes: 1
 keywords: [add record, Lists, Collaborative Work Management]
-breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage lists in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Add a record to a list in CWM

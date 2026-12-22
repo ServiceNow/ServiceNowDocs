@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Variables, sidebar, script, topic, Virtual Agent designer]
 breadcrumb: [Creating a Virtual Agent topic, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Define script variables for a topic

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/healthcare-life-sciences/configure-iframe-portal.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Embed Care Team Portal in Epic, Configure, Care Team Portal, Healthcare Operations, Healthcare and Life Sciences]
 ---
@@ -20,15 +20,17 @@ Role required: admin
 
 ## Procedure
 
-1.  Set your scope to **Global** and elevate your role to **security\_admin**.
+1.  Set your scope to **Global**.
 
-2.  Navigate to **All** &gt; **HTTP Response Headers** \(or type in sys\_response\_header.list\).
+2.  In the navigation filter, enter `sys_response_header.list` and press Enter.
 
 3.  Select the **Global** response header.
 
 4.  Add the domain name for your Epic hyperspace instance to the list of values.
 
     For example, \*.yourdomain.com
+
+    Enter the domain of the web address that clinicians use to open Epic Hyperspace or Hyperdrive. To allow every subdomain of that domain, start it with a wildcard, as in \*.yourdomain.com. Separate multiple domains with a space.
 
 5.  Ensure that **Active** is set to true.
 

@@ -7,7 +7,7 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Manage post incident activities, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -18,13 +18,13 @@ You can target questions to specific pre-defined groups by assigning roles to Po
 
 ## Before you begin
 
-Role required: admin
+Role required: assessment\_admin, user\_admin
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Assessments** &gt; **Metric Definition** &gt; **Types**.
 
-2.  Under the **Types** column, search for a **Post Incident Review** record.
+2.  Under the **Name** column, search for a **Post Incident Review** record.
 
 3.  Open the record.
 

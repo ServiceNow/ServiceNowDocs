@@ -9,6 +9,7 @@ last_updated: "2026-07-07"
 reading_time_minutes: 1
 keywords: [store audit, retail audit, audit plan, store audit case, audit operations]
 breadcrumb: [Explore, Retail]
+category: translation-type:source
 ---
 
 # Retail Store Audit Operations

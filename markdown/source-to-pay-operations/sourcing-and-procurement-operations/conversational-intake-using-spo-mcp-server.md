@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-26"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Conversational intake, SPO MCP Server, MCP Client]
-breadcrumb: [Use SPO MCP Server, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [SPO MCP Server, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Request a procurement item using SPO MCP Server
@@ -55,7 +56,10 @@ Use conversational intake to streamline procurement requests. You can ask procur
     -   What is the quantity you need?
     -   What is the purchase reason?
     -   What is your budget?
+    -   Any other details specific to your request, such as monitor size, specifications, or preferred date.
     Respond conversationally or select from the options provided.
+
+    The Search Catalog Offerings tool processes your answers and displays product recommendations based on your requirements.
 
 4.  Review the product recommendations displayed in the chat.
 

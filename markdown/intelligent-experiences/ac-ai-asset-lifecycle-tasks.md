@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [lifecycle task, lifecycle playbook, onboarding, maintain, offboarding, retire]
 breadcrumb: [Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # AI asset lifecycle tasks

@@ -9,6 +9,7 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 5
+keywords: [value ranges, discrete groupings, scripted results, boolean buckets, field mapping, label translation, script ranges, discrete ranges, script mapping, value recategorization, range definitions, group setup]
 breadcrumb: [Breakdown sources, Indicator breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

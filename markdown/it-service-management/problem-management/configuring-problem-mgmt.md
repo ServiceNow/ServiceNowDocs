@@ -8,7 +8,7 @@ product: Problem Management
 classification: problem-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Problem Management, IT Service Management]
 ---
 
@@ -43,7 +43,9 @@ Enable the Problem Management models system property so that you can create and 
 Create custom Problem Management models with states and transitions tailored to your use cases.
 7.  [Create a problem task model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/create-problem-task-model.md)  
 Create custom Problem Management models with states and transitions tailored to your use cases.
-8.  [Applying CSDM guidelines to Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/pm-use-case-product-view.md)  
+8.  [Problem state model customization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/problem-state-model-customization.md)  
+Understand how the Problem Management state model works in the classic UI \(UI16\) before you add an intermediate state to it.
+9.  [Applying CSDM guidelines to Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/pm-use-case-product-view.md)  
 Problem Management helps identify the cause of an error in the IT infrastructure, reported as occurrences of related incidents. The goal of this product view is to help you to understand how Problem Management key entities work with the core CSDM framework.
 
 **Parent Topic:**[Problem Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-service-management/problem-management/c_ProblemManagement.md)

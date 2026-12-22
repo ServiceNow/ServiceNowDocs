@@ -507,11 +507,11 @@ Stores the mapping between the negotiation and contract.
 
 </td></tr><tr><td>
 
-Negotiation Event\[sn\_shop\_negotiation\_event\]
+Sourcing Event\[sn\_shop\_negotiation\_event\]
 
 </td><td>
 
-Stores the negotiation events that are created for a supplier product in a sourcing activity.
+Stores the sourcing events that are created for a supplier product in a sourcing activity.
 
 </td></tr><tr><td>
 

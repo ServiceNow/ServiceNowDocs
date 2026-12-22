@@ -2515,7 +2515,7 @@ Boolean
 
 Flag that indicates whether the current user has at least one of the specified roles.Possible values:
 
--   true: User has at least one of the passed-in roles. Also returns true if the user has the administrator role.
+-   true: User has at least one of the passed-in roles. Also returns true if the user has the administrator role. The administrator role doesn't grant scoped application roles, such as `sn_hr_core.admin`.
 -   false: User does not have any of the passed-in roles.
 
 </td></tr></tbody>

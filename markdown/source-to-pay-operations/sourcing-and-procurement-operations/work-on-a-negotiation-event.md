@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Procurement Case Management, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Work on a sourcing event
@@ -48,15 +49,15 @@ Role required: sn\_shop.procurement\_specialist
 
 9.  Do one of these actions.
 
-<table id="choicetable_bhm_f5c_htb"><thead><tr><th align="left" id="d181948e162">
+<table id="choicetable_bhm_f5c_htb"><thead><tr><th align="left" id="d186207e164">
 
 Action
 
-</th><th align="left" id="d181948e165">
+</th><th align="left" id="d186207e167">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d181948e171">
+</th></tr></thead><tbody><tr><td id="d186207e173">
 
 **Save**
 
@@ -64,7 +65,7 @@ Description
 
 Saves the details of the sourcing event for further action.
 
-</td></tr><tr><td id="d181948e180">
+</td></tr><tr><td id="d186207e182">
 
 **Cancel**
 
@@ -72,7 +73,7 @@ Saves the details of the sourcing event for further action.
 
 Cancels the sourcing event and moves all its negotiations and associated sourcing requests and purchase lines to the Closed Cancelled state. This sourcing event is no longer considered for the awarding process.
 
-</td></tr><tr><td id="d181948e189">
+</td></tr><tr><td id="d186207e191">
 
 **Award single supplier**
 
@@ -80,7 +81,7 @@ Cancels the sourcing event and moves all its negotiations and associated sourcin
 
 Opens the **Select a supplier to award** dialog box, where you can select one of the suppliers from the list and select **OK** to award the supplier. The awarded negotiation moves to the Closed Decided state while all the others move to Closed Rejected. The purchase lines for the awarded negotiation are automatically converted to purchase requisitions.
 
-</td></tr><tr><td id="d181948e204">
+</td></tr><tr><td id="d186207e206">
 
 **Award multiple suppliers**
 
@@ -90,7 +91,7 @@ Opens the **Award suppliers** tab, where you can select one or more suppliers fr
 
  For information on more options that are available to you on this tab, see [Award multiple suppliers from a sourcing event](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/award-multiple-suppliers-from-a-ne.md).
 
-</td></tr><tr><td id="d181948e233">
+</td></tr><tr><td id="d186207e235">
 
 **Reject bids**
 

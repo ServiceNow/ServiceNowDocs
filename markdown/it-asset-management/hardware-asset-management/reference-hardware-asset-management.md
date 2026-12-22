@@ -24,6 +24,8 @@ Validate that Hardware Asset Management \(HAM\) still works after you make any c
 Details of the out-of-the-box roles that can access Hardware Asset Workspace.
 -   **[Stockroom types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/r_StockroomTypes.md)**  
 Stockroom types are categories of stockrooms.
+-   **[Import and receiving reference for stockroom assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/stockroom-receiving-reference-ham.md)**  
+Source types, quantity rules, statuses, counters, and alerts that apply when you receive assets at a stockroom by import.
 -   **[Installed with Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/installed-with-ham.md)**  
 Several types of components are installed with activation of the sn\_hamp plugin, including tables, user roles, and scheduled jobs.
 -   **[Asset record fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/asset-record-fields.md)**  
@@ -66,4 +68,6 @@ Comprehensive reference of HAM table fields that are restricted from UI editing 
 System properties control asset lifecycle, procurement, inventory, reporting, and system configuration for the Hardware Asset Management application. You can view and update these properties from the Properties setup item in the Configuration Console.
 -   **[Modules in the Configuration Console for HAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/config-console-modules-ham.md)**  
 Module-by-module listing of the setup items in the Configuration Console for HAM, with descriptions of what each item configures.
+-   **[Troubleshooting Apple Business scheduled jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/apple-business-job-log-reference.md)**  
+Use the Asset Job Log \[asset\_job\_log\] table to check the results of the Apple Business scheduled jobs and fix failed runs.
 

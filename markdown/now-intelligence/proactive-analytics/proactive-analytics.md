@@ -9,6 +9,7 @@ classification: proactive-analytics
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 8
+keywords: [proactive analytics, insights on dashboards, automated insights]
 breadcrumb: [Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

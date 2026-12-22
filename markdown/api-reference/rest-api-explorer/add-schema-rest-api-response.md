@@ -28,15 +28,15 @@ Role required: web\_service\_admin
 
     If you navigate through the scripted REST API record, most fields in the REST Response record are pre-populated.
 
-<table id="choicetable_mvh_34d_j3c"><thead><tr><th align="left" id="d723694e64">
+<table id="choicetable_mvh_34d_j3c"><thead><tr><th align="left" id="d738374e64">
 
 Option
 
-</th><th align="left" id="d723694e67">
+</th><th align="left" id="d738374e67">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d723694e73">
+</th></tr></thead><tbody><tr><td id="d738374e73">
 
 **Navigate through a scripted REST API record**
 
@@ -48,7 +48,7 @@ Procedure
 4.  In the **Response Schema** tab, select **New**.
 
 
-</td></tr><tr><td id="d723694e118">
+</td></tr><tr><td id="d738374e118">
 
 **Navigate directly to the REST Response record**
 

@@ -343,5 +343,9 @@ After the scenario is deployed, a workplace case is created for every change. Af
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

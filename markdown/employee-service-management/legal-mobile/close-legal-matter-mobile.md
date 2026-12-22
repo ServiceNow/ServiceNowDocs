@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Promote a legal request to a legal matter through Mobile Agent, Work on a legal request through Mobile Agent, Legal Mobile, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Close a legal matter through Mobile Agent

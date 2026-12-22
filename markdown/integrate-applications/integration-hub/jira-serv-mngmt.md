@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Jira Service Management spoke v2.0.1 is the latest version. For version history of the spoke, see [Jira Service Management spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira-service-mgmt.html).
+Jira Service Management spoke v2.0.2 is the latest version. For version history of the spoke, see [Jira Service Management spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira-service-mgmt.html).
 
 ## Spoke requirements
 

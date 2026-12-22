@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-05-19"
 reading_time_minutes: 2
 keywords: [Retail Strategic Portfolio Management Suite, SPM retail, retail store projects, store lifecycle management, retail playbooks, Retail Strategic Portfolio Management Suite, SPM retail, retail store projects, store lifecycle management, retail playbooks]
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Retail Strategic Portfolio Management Suite release notes

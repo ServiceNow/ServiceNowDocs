@@ -8,7 +8,7 @@ product: Notify
 classification: notify
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Numbers and number groups, Notify reference, Notify, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -32,7 +32,7 @@ Numbers associated with a group appear on the **Notify Phone Numbers** related l
 
     \[Omitted image "NumberGroups.png"\] Alt text: Use the Notify Number Groups module to group phone numbers into groups
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Enter a **Name**, and select **Notify: \(Re\)join Conference Call** for the **Incoming call workflow** field.
 
@@ -86,14 +86,14 @@ Outgoing SMS workflow
 
 </td><td>
 
-Workflow to run when there is an outgoing SMS message for this group.**Note:** The Out of the Box workflow "Notify: Join Conference Call Via SMS" should not be populated for "Outgoing SMS workflow". Populating a workflow that sends an SMS under Outgoing SMS Workflow will trigger the same workflow thus causing recursive loop.
+Workflow to run when there is an outgoing SMS message for this group.**Note:** The base system workflow "Notify: Join Conference Call Via SMS" should not be populated for "Outgoing SMS workflow". Populating a workflow that sends an SMS under Outgoing SMS Workflow will trigger the same workflow thus causing recursive loop.
 
 </td></tr></tbody>
 </table>    Incoming call workflows must run on the Notify Call \[notify\_call\] table. Incoming and outgoing SMS workflows must run on the Notify Message \[notify\_message\] or Global \[global\] tables.
 
     Short codes can only be associated with SMS workflow groups. You cannot add an incoming or outgoing call to a short code group.
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ## What to do next
@@ -104,7 +104,7 @@ After creating a number group, associate numbers with that group to use the sele
 
 **Note:** Each phone number can only be associated with one number group.
 
-You can create multiple number groups and configure with different Twilio numbers. You can then the associate the number groups with the various workflows based on your requirement.
+You can create multiple number groups and configure with different Twilio numbers. You can then associate the number groups with the various workflows based on your requirement.
 
 **Parent Topic:**[Numbers and number groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/c_NumberGroups.md)
 

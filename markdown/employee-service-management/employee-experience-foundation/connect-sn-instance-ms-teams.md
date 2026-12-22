@@ -24,11 +24,11 @@ Role required: External admin \(external\_app\_install\_admin\)
 
 1.  Navigate to **All** &gt; **ServiceNow for Microsoft 365** &gt; **Install Azure apps**.
 
-2.  Click **Connect** to install Microsoft Teams in your instance.
+2.  Select **Connect** to install Microsoft Teams in your instance.
 
     \[Omitted image "install-azure-apps-02.png"\] Alt text: Install Azure apps.
 
-3.  Select the **Consent on behalf of your organization** option to provide the consent for all your users, and click **Accept** button to provide the admin consent.
+3.  Select the **Consent on behalf of your organization** option to provide the consent for all your users, and select **Accept** button to provide the admin consent.
 
     \[Omitted image "sso-activity-notification-admin-consent.png"\] Alt text: Admin consent for the app.
 
@@ -36,8 +36,8 @@ Role required: External admin \(external\_app\_install\_admin\)
 
     Select the **Consent on behalf of your organization** option to provide the consent for all your users.
 
-    **Note:** All the users must also accept the permissions, not accepting the permissions result in not being able to use the ServiceNow integrations with Microsoft Teams.
+    **Note:** All users must also accept the permissions. If they don't, they can't use the ServiceNow integrations with Microsoft Teams.
 
 
-**Parent Topic:**[Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
+**Parent Topic:**[Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-multi-tenant.md)
 

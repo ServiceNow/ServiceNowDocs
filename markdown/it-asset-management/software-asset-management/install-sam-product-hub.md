@@ -22,7 +22,7 @@ Check your entitlements to determine whether you have access to the Software Ass
 
 Install the application matching your subscription from the ServiceNow Store:
 
--   ServiceNow Otto for Setup \(sn\_ia\) — for AI Native subscriptions
+-   Setup Agent \(sn\_ia\) — for AI Native subscriptions
 -   [Setup Hub](https://store.servicenow.com/store/app/4f085e4997e9831876b932471153afa8) \(sn\_ia\_base\) — for non-AI Native subscriptions
 
 Role required: admin or sn\_ia\_config.ia\_admin

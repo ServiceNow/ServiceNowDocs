@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 7
 keywords: [Configuring, Virtual Agent, Conversational Interfaces Console, Agent Chat]
 breadcrumb: [Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configuring Virtual Agent
@@ -204,7 +205,7 @@ Detect and dynamically translate Virtual Agent topics into a different language
 
 </td><td>
 
-[Language detection and dynamic translation in Virtual Agent enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md)
+[Language detection and dynamic machine translation in Virtual Agent in enhanced chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/dynamic-lang-detection-translation-enhanced-chat.md)
 
 </td></tr></tbody>
 </table>## Virtual Agent security

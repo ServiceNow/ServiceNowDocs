@@ -36,7 +36,7 @@ Role required: clone\_admin
 
 8.  On your source instance, retrieve the update set.
 
-    **Important:** Don’t commit!
+    **Warning:** Don’t commit!
 
     The parent update set is added to the retrieved update sets on your source instance.
 

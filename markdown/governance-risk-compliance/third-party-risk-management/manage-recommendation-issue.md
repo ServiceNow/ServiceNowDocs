@@ -19,7 +19,7 @@ Accept recommendations to create issues based on historical assessment data, or 
 
 ## Before you begin
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 Role required: sn\_vdr\_risk\_asmt.vendor\_assessment\_reviewer
 
@@ -53,15 +53,15 @@ Role required: sn\_vdr\_risk\_asmt.vendor\_assessment\_reviewer
 
 5.  Create issues based on these recommendations or dismiss the recommendations.
 
-<table id="choicetable_mqj_mcr_23c"><thead><tr><th align="left" id="d39941e240">
+<table id="choicetable_mqj_mcr_23c"><thead><tr><th align="left" id="d42445e236">
 
 Option
 
-</th><th align="left" id="d39941e243">
+</th><th align="left" id="d42445e239">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d39941e249">
+</th></tr></thead><tbody><tr><td id="d42445e245">
 
 **Create issues or dismiss issues from the Predicted issues pane**
 
@@ -71,7 +71,7 @@ Description
 2.  Select **Create issue** or **Dismiss**.
 
 
-</td></tr><tr><td id="d39941e273">
+</td></tr><tr><td id="d42445e269">
 
 **Create issues or dismiss issues from the Predicted issues list**
 

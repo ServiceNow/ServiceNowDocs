@@ -26,19 +26,19 @@ Role required: notify\_view, ia\_admin or notify\_setup\_admin
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Conference** tab.
+3.  Select the **Conference** tab.
 
 4.  For the relevant incident communications task, under **Actions**, perform one of the following actions.
 
-<table id="choicetable_erb_xlq_thb"><thead><tr><th align="left" id="d651680e92">
+<table id="choicetable_erb_xlq_thb"><thead><tr><th align="left" id="d662260e94">
 
 Option
 
-</th><th align="left" id="d651680e95">
+</th><th align="left" id="d662260e97">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d651680e101">
+</th></tr></thead><tbody><tr><td id="d662260e103">
 
 **Join Conference Call**
 
@@ -46,7 +46,7 @@ Description
 
 If you are not already logged into the conference call, you can join the conference.
 
-</td></tr><tr><td id="d651680e112">
+</td></tr><tr><td id="d662260e114">
 
 **End Conference Call**
 

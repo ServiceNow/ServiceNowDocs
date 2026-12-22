@@ -1,6 +1,6 @@
 ---
 title: Playbooks in Autonomous Engineer
-description: Use Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+description: Use Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-playbooks.html
 release: australia
@@ -13,9 +13,9 @@ breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNo
 
 # Playbooks in Autonomous Engineer
 
-Use Autonomous Engineer to author and manage Playbook Designer artifacts through a conversation. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
+Use Autonomous Engineer to author and manage Playbook Designer artifacts through a chat. You can generate playbook structures, configure activities, set runtime permissions, and define launcher configurations without manually navigating the Playbook Designer UI.
 
-Build Agent and Autonomous Engineer can generate and configure Playbook Designer artifacts from a conversation. Describe the playbook structure, activity logic, or configuration you need, and Build Agent or Autonomous Engineer produces the corresponding records and settings on your instance.
+Build Agent and Autonomous Engineer can generate and configure Playbook Designer artifacts from a chat. Describe the playbook structure, activity logic, or configuration you need, and Build Agent or Autonomous Engineer produces the corresponding records and settings on your instance.
 
 For more information on playbooks, see [Exploring Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/process-automation-designer.md).
 

@@ -1,5 +1,5 @@
 ---
-title: Example workflow for assigning tasks to agents based on Capacity and Reservations
+title: Example workflow for task assignment using capacity reservations
 description: Explore how dynamic scheduling intelligently distributes tasks, considering the defined capacity reservations, work types, and overflow settings, ensuring optimal utilization of resources in the group.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/field-service-management/workforce-optimization-for-field-service/example-for-capacity-and-reservations-management.html
@@ -8,11 +8,11 @@ product: Workforce Optimization for Field Service
 classification: workforce-optimization-for-field-service
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Capacity and Reservations Management, Set up workforce, Configure, Field Service Management]
 ---
 
-# Example workflow for assigning tasks to agents based on Capacity and Reservations
+# Example workflow for task assignment using capacity reservations
 
 Explore how dynamic scheduling intelligently distributes tasks, considering the defined capacity reservations, work types, and overflow settings, ensuring optimal utilization of resources in the group.
 
@@ -51,4 +51,13 @@ Prerequisites:
 8.  Dynamic Scheduling:
     -   Open the four tasks created in the list view and click 'Auto Assign' from the overflow action menu.
     -   A modal window displays possible assignments, allocating tasks based on the predefined 25% capacity for 'Install' type, 25% for 'Break fix' type, and the remaining 50% for any type or no type at all.
+
+**Related topics**  
+
+
+[Configuring Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/configuring-capacity-management.md)
+
+[Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-management.md)
+
+[View Capacity Usages information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-manager-workforce/capacity-usage.md)
 

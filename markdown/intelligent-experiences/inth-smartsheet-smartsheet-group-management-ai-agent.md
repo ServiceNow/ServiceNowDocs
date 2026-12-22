@@ -114,7 +114,5 @@ Not applicable.
 **Related topics**  
 
 
-[Smartsheet Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/smartsheet-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.smartsheet-spoke]
 

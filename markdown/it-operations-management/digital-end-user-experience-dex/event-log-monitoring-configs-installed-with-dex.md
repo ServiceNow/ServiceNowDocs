@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [event log monitoring config, base system events, windows event log, macos unified log, event monitoring, default event configurations, com.sn\_dex, event log monitoring configs table, device health plugin, windows event ids, macos system log, vpn connection failure, application crash monitoring, failed login attempt, usb device monitoring, kernel panic, endpoint event tracking]
 audience: administrator
 breadcrumb: [DEX Application and Device Health reference, Reference, Digital End-User Experience, IT Operations Management]
+category: Device health monitoring
 ---
 
 # Event log monitoring configurations installed with DEX

@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [Core UI reports, upgraded instances, data visualizations library]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

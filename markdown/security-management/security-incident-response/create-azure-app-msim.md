@@ -31,7 +31,7 @@ Role required: admin, Azure admin
 
     For example, Microsoft SharePoint graph.
 
-4.  Select **Supported account types: Accounts in this organizational directory only \(Service Now only - Single tenant**\).
+4.  Select **Supported account types: Accounts in this organizational directory only \(ServiceNow only - Single tenant**\).
 
 5.  Select **Web** type from the drop down list under the Redirect URI \(optional\) field.
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operati
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Use, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
 
@@ -57,6 +57,8 @@ A purchase order exception record is created, which links to the original univer
 [Resolving purchase order exceptions]()
 
 [Managing purchase order confirmations]()
+
+[Multiple confirmations and supersession for purchase order lines]()
 
 [Universal Request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/universal-request.md)
 

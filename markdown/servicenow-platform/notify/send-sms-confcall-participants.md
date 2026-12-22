@@ -28,13 +28,13 @@ You must configure a telephony provider like Twilio so that you can use one of t
 
 1.  Navigate to **All** &gt; **Major Incident Management** &gt; **View Workbench**.
 
-2.  In the **Conference** tab, select the type of the call and click **Start Call**.
+2.  In the **Conference** tab, select the type of the call and select **Start Call**.
 
-3.  In the **Include a brief message for participants** field, type the message that you want to send to the conference call participants and click **Start Call**.
+3.  In the **Include a brief message for participants** field, enter the message that you want to send to the conference call participants and select **Start Call**.
 
     \[Omitted image "StartCall.png"\] Alt text: Initiating a conference call.
 
-    **Note:** Upon clicking **Start Call** the message text entered will be stored as description on the conference call record. If the OOB workflow is not modified, then the workflow takes care of sending this message text as SMS to the user. This is applicable if you have configured a telephony provider.
+    **Note:** After you select **Start Call** the message text entered is stored as description on the conference call record. If the base system workflow is not modified, then the workflow takes care of sending this message text as SMS to the user. This is applicable if you have configured a telephony provider.
 
 
 **Parent Topic:**[Using Notify for making conference calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/c_NotifyConferenceCalls.md)

@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-07-23"
 reading_time_minutes: 1
 breadcrumb: [Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Control topic visibility in Virtual Agent messaging channels

@@ -21,6 +21,8 @@ Use the Help manage hardware asset requests agentic workflow, driven by AI agent
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Australia Patch 10\), this agentic workflow is inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate it, along with its triggers, AI agents, and any dependencies, before use. Activate all related components together. To activate AI agents or agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 ## Help manage hardware asset requests agentic workflow overview
 
 The AI agents in the Help manage hardware asset requests agentic workflow help to speed up request resolution, improve operational efficiency, and enhance user satisfaction. This agentic workflow processes and fulfills requests for hardware, consumables, bundles, and pallets.
@@ -185,6 +187,8 @@ To modify the Help manage hardware asset request agentic workflow [duplicate it]
 ## AI agents used in the Help manage hardware asset requests agentic workflow
 
 The Help manage hardware asset requests agentic workflow uses specific AI agents to consume local stock, transfer assets between stockrooms, and procure assets from vendors.
+
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Australia Patch 10\), these AI agents are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them before use. To activate AI agents, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
 
 <table id="table_hyw_1mh_y2c"><thead><tr><th>
 

@@ -66,7 +66,7 @@ For a complete list of all AI Risk and Compliance system requirements and plugin
 
 -   For the complete list of dependencies, see the AI Risk and Compliance listing in the ServiceNow Store.
 
--   For more information about Control Tower, see [Activation and installation of Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md) for complete setup and plugin dependency guidance.
+-   For more information about Control Tower, see [Activation and installation of Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/activation-and-installation-of-ai-control-tower.md) for complete setup and plugin dependency guidance.
 
 -   For more information about roles, see [Roles and responsibilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/ai-risk-management/roles-installed-with-ai-risk-and-compliance.md).
 -   For more information about tables, see [System tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/ai-risk-management/tables-installed-with-ai-risk-and-compliance.md).

@@ -1,16 +1,16 @@
 ---
-title: Plugin information for all Australia features and products
+title: Plugin information
 description: Cumulative release notes summary on plugin information for Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-plugin-info.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 24
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Plugin information for all Australia features and products
+# Plugin information
 
 Cumulative release notes summary on plugin information for Australia features and products.
 
@@ -56,7 +56,7 @@ Accounts Payable Operations
 
 </td><td>
 
-Tax Engine Integration with Vertex \(com.sn\_fsc\_vertex\): This plugin enables the integration of APO with Vertex \(vendor\) to perform tax validation on invoices resulting in tax accuracy and compliance.
+Tax Engine Integration with Vertex \(sn\_fsc\_vertex\): This plugin enables the integration of APO with Vertex \(vendor\) to perform tax validation on invoices resulting in tax accuracy and compliance.
 
 </td></tr><tr><td>
 
@@ -75,14 +75,6 @@ Advanced Approval Management
 </td><td>
 
 Advanced Approval Management \(com.sn\_adv\_appr\_mgmt\): Create workflows for approving entities such as customer quotes submitted by sales agents.
-
-</td></tr><tr><td>
-
-Advanced Approval Management AI
-
-</td><td>
-
-Advanced Approval Management AI \(com.sn\_adv\_apr\_mgmt\_ai\): MCP server tools for managing advanced approval requests by using natural language in the conversational interface of an MCP client.
 
 </td></tr><tr><td>
 
@@ -279,7 +271,7 @@ Enterprise Service Management Foundation
 
 </td><td>
 
--   ServiceNow Otto for Setup \(sn\_ia\): Simplifies instance management with a modular admin home dashboard and enables the Core Business Suite guided setup experience.
+-   Setup Agent \(sn\_ia\): Simplifies instance management with a modular admin home dashboard and enables the Core Business Suite guided setup experience.
 -   Implementation Agent Content \(sn\_ia\_content\): Provides content assets for the Implementation Agent guided setup experience.
 -   Implementation Agent Common \(sn\_ia\_common\): Provides common components shared across the Implementation Agent framework.
 -   Simplified IT Service Management \(sn\_ai\_itsm\_cont\): Provides a tailored service desk with a central workspace, AI agent chat, an Employee Slate, and Now Assist to streamline ITSM and enhance productivity.
@@ -389,7 +381,7 @@ ServiceNow Otto for Purchase Order Management \(POM\) \(sn\_poem\_gen\_ai\): Aut
 
 </td></tr><tr><td>
 
-Recommended Actions for Operational Technology Service Management \(OTSM\)
+Recommended Actions for OTSM
 
 </td><td>
 
@@ -450,6 +442,14 @@ ServiceNow Arc \(sn\_app\_cowork\): Provides the Arc policy, approval, and confi
 
 </td></tr><tr><td>
 
+ServiceNow Otto for Advanced Approval Management
+
+</td><td>
+
+Advanced Approval Management AI \(com.sn\_adv\_apr\_mgmt\_ai\): MCP server tools for managing advanced approval requests by using natural language in the conversational interface of an MCP client.
+
+</td></tr><tr><td>
+
 ServiceNow Otto for Care Team Operations
 
 </td><td>
@@ -475,21 +475,6 @@ ServiceNow Otto for OT Service Management \(com.sn\_otsm\_gen\_ai\): Contains th
 
 </td></tr><tr><td>
 
-ServiceNow Otto for Setup
-
-</td><td>
-
-The following plugins are new in Australia:
-
--   app-ia
--   app-ia-content
--   app-ia-now-assist
--   app-ia-common
--   app-ia-config
--   admin-center
-
-</td></tr><tr><td>
-
 ServiceNow Otto for Source-to-Pay Operations
 
 </td><td>
@@ -503,6 +488,21 @@ ServiceNow Vault
 </td><td>
 
 Vault Suite \(com.snc.vault\_suite\): Automates the deployment of the complete ServiceNow Vault offering, including Vault Console, Field Encryption, Zero Trust Access, Log Export Service, Code Signing Enterprise, and Cloud Encryption, on instances with a ServiceNow Vault subscription.
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+The following plugins are new in Australia:
+
+-   app-ia
+-   app-ia-content
+-   app-ia-now-assist
+-   app-ia-common
+-   app-ia-config
+-   admin-center
 
 </td></tr><tr><td>
 
@@ -922,5 +922,5 @@ Zero Copy Connectors
 -   [Australia Patch 1](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/australia-patch-1.md): Zero Copy Connectors \(sn\_data\_fabric\_zcc\): Now available as two separate installation options — Zero Copy Connectors Primary \(sn\_zcc\_primary\) for primary connectors only, or Zero Copy Connectors \(sn\_data\_fabric\_zcc\) for both primary and community connectors.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

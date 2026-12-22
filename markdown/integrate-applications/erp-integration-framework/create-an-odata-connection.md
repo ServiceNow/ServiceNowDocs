@@ -76,8 +76,6 @@ An admin or a user with the sn\_erp\_integration.erp\_admin role must enable the
 
     2.  In **Select service**, search for and select a service, for example **API\_BUSINESS\_PARTNER \(Remote API for business partner\)** in the OData service catalog.
 
-        When you specify the service, a call is made to the SAP service to read its metadata. The default service is /sap/opu/odata/iwfnd/CATALOGSERVICE;v=2/ServiceCollection. If you must change the service, create a property named sn\_erp\_integration.catalog\_service\_path and set the value. This property applies to all ERP systems in the instance.
-
         If you can't find the service you need, see [Add an OData service manually in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/erp-integration-framework/erp-add-a-service-manually.md).
 
     3.  In **Select the endpoints**, search for and select an endpoint, for example **A\_BusinessPartnerType**.

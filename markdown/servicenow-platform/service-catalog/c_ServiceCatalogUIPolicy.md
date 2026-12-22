@@ -22,9 +22,9 @@ Catalog UI policies control the behavior of catalog item forms when presented to
 
 -   A catalog UI policy applies to either a specific catalog item or any item that uses a specific variable set.
 -   A catalog UI policy can only contain and reference variables that are defined for the catalog item or variable set.
--   Like UI policy conditions, the variables in a service catalog UI policy condition must be visible \(even if hidden by UI policy or read-only\) on the form for the condition to be tested. Also, ensure that the variables have names. For more information, see Create a catalog client script.
+-   Like UI policy conditions, the variables in a service catalog UI policy condition must be visible \(even if hidden by UI policy or read-only\) on the form for the condition to be tested. Also, verify that the variables have names. For more information, see Create a catalog client script.
 -   Limited UI policy functionality applies to following variables:
-    -   The Mandatory and Read Only policy do not apply to the following variable types: Break, Container Split, Container End, UI Macro, UI Macro with Label, Label, UI Page.
+    -   The Mandatory and Read Only policy don't apply to the following variable types: Break, Container Split, Container End, UI Macro, UI Macro with Label, Label, UI Page.
     -   The Set visible policy does not apply to the following variable types: Break, Container Split, Container End.
 -   Service catalog UI policies are applied to variables and variable sets of catalog items ordered in the service catalog. Policies can also be applied when the variables are present in a Requested Item or Catalog Task form.
 
@@ -35,14 +35,15 @@ Catalog UI policies control the behavior of catalog item forms when presented to
 
     1.  Mandatory \(highest\)
     2.  ReadOnly/Display
-    If a variable is set to mandatory and does not have value, readonly or hide do not work on that variable. If a variable is hidden or readonly, and then set to mandatory, the variable field becomes visible or editable.
+    If a variable is set to mandatory and does not have value, readonly or hide don't work on that variable. If a variable is hidden or readonly, and then set to mandatory, the variable field is set to visible or editable.
 
-    This priority order is also applicable for variable sets and containers. If a variable set or container has a mandatory variable without any value, then the container or variable set cannot be hidden.
+    This priority order is also applicable for variable sets and containers. If a variable set or container has a mandatory variable without any value, then the container or variable set can't be hidden.
 
 -   Catalog UI policies are supported for catalog items viewed in a service catalog wizard.
 
-    **Note:** The UI policy for catalog items always takes precedence over UI policy for variable sets. You can change this behavior by editing the **glide.sc.ui\_policy.variable\_set\_run\_first** property.
+    **Note:** The UI policy for catalog items takes precedence over UI policy for variable sets. You can change this behavior by editing the **glide.sc.ui\_policy.variable\_set\_run\_first** property.
 
+-   Catalog UI policies don't affect which variables the Variable Summarizer tab displays on the standard ticket page. The Variable Summarizer shows all variables submitted with the request, including variables that a UI policy hides on the catalog item form.
 
 -   **[Create a UI policy for catalog items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-catalog/t_CreatUIPolicyForSvcCalgIt.md)**  
 You can apply UI policies for catalog items ordered in the service catalog.

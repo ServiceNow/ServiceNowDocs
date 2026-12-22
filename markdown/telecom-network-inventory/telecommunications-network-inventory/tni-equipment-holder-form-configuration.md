@@ -207,6 +207,14 @@ Unit position of this network asset.
 
 </td></tr><tr><td>
 
+Rack Slot Sequence
+
+</td><td>
+
+Direction in which the rack units of this rack or cabinet are numbered in the rack view. Select **Bottom to top** or **Top to bottom**. If you leave the field empty, the rack or cabinet uses the RU numbering direction of its rack model.
+
+</td></tr><tr><td>
+
 Network Domain
 
 </td><td>

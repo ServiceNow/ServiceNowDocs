@@ -118,23 +118,8 @@ Operational status \[operational\_status\]
 
 </td><td>
 
-Operational status of the subscription, derived from its Azure state. For example: Operational or Non-Operational.
-
-</td></tr><tr><td>
-
-Life Cycle Stage \[life\_cycle\_stage\]
-
-</td><td>
-
-Life cycle stage of the subscription, derived from its Azure state. For example: Operational, End of Operation, or End of Life.
-
-</td></tr><tr><td>
-
-Life Cycle Stage Status \[life\_cycle\_stage\_status\]
-
-</td><td>
-
-Life cycle stage status of the subscription, derived from its Azure state. For example: In Use, Action Required, On Hold, Billing Past Due, or Retired.
+Operational status of the subscription, derived from its Azure state.-   **Operational**: The subscription state is Enabled or Past Due.
+-   **Non-Operational**: The subscription state is Warned, Disabled, or Expired.
 
 </td></tr><tr><td>
 
@@ -143,6 +128,28 @@ Install Status \[install\_status\]
 </td><td>
 
 Install status of the resource. Default value is Installed.
+
+</td></tr><tr><td>
+
+Life Cycle Stage Status \[life\_cycle\_stage\_status\]
+
+</td><td>
+
+Life cycle stage status of the subscription, derived from its Azure state.-   **In Use**: The subscription state is Enabled.
+-   **On Hold**: The subscription state is Disabled.
+-   **Retired**: The subscription state is Expired.
+-   **Billing Past Due**: The subscription state is Past Due.
+-   **Action Required**: The subscription state is Warned.
+
+</td></tr><tr><td>
+
+Life Cycle Stage \[life\_cycle\_stage\]
+
+</td><td>
+
+Life cycle stage of the subscription, derived from its Azure state.-   **Operational**: The subscription state is Enabled or Past Due.
+-   **End of Operation**: The subscription state is Warned or Disabled.
+-   **End of Life**: The subscription state is Expired.
 
 </td></tr></tbody>
 </table>Discovery populates the data in the CMDB when running the Azure Management Groups pattern extension.

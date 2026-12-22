@@ -1,18 +1,21 @@
 ---
-title: Manage store inquiries
+title: Create and manage store inquiries
 description: Manage your store inquiry cases by creating, managing, and resolving them by using the retail portal, workspace, or mobile app.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/rahi-retail-manage-store-inquiries.html
 release: australia
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Retail]
+category: translation-type:source
 ---
 
-# Manage store inquiries
+# Create and manage store inquiries
 
 Manage your store inquiry cases by creating, managing, and resolving them by using the retail portal, workspace, or mobile app.
+
+To create a store inquiry case, see [Create a store inquiry case from the Retail portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-create-store-service-portal.md) or [Create a store inquiry case from a mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-creating-request-mobile.md).
 
 For more information on your store inquiry cases, see the following topics:
 

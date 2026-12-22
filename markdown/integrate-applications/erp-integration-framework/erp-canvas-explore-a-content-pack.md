@@ -25,7 +25,7 @@ Role required: sn\_erp\_integration.erp\_admin
 
 1.  Navigate to **All** &gt; **Zero Copy Connector for ERP** &gt; **Zero Copy Connector for ERP Home**.
 
-2.  Open the ERP models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\]in the side panel.
+2.  Open the ERP models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\] in the side panel.
 
 3.  Review the list of ERP models.
 

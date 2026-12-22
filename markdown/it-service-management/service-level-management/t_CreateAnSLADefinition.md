@@ -26,7 +26,7 @@ If the requirement is to pause when incident.company.cost\_center is Engineering
 
 **Note:** The deeper the dot walk, the more business rules are required.
 
-Role required: admin
+Role required: adminsla\_admin, sla\_manager, or admin
 
 ## Procedure
 

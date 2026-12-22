@@ -16,7 +16,7 @@ breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
 
 Create, activate, and edit alert rules for your organization.
 
--   **[DEX metric rule creation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)**  
+-   **[DEX metric rule creation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)**  
 You can create a metric rule to establish criteria and thresholds for performance metrics, enabling timely alerts and proactive system management.
 -   **[Creating an event rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/creating-an-event-rule.md)**  
 You can create an event rule to establish criteria and thresholds for performance, enabling timely alerts and proactive system management.

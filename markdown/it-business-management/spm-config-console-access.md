@@ -1,6 +1,6 @@
 ---
-title: Access ServiceNow Otto for Setup \(SPM\)
-description: Use Open ServiceNow Otto for Setup from the Admin Home page to start setting up Strategic Portfolio Management \(SPM\) applications for your organization.
+title: Access Setup Agent \(SPM\)
+description: Use Open Setup Agent from the Admin Home page to start setting up Strategic Portfolio Management \(SPM\) applications for your organization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-business-management/spm-config-console-access.html
 release: australia
@@ -9,16 +9,17 @@ last_updated: "2026-05-25"
 reading_time_minutes: 1
 keywords: [Strategic Portfolio Management, SPM, Now Assist for Setup, Admin Home, Admin Center, configuration console, setup console, portfolio management setup]
 audience: administrator
-breadcrumb: [ServiceNow Otto for Setup \(SPM\), Strategic Portfolio Management]
+breadcrumb: [Setup Agent \(SPM\), Strategic Portfolio Management]
+category: Setup and configuration
 ---
 
-# Access ServiceNow Otto for Setup \(SPM\)
+# Access Setup Agent \(SPM\)
 
-Use Open ServiceNow Otto for Setup from the Admin Home page to start setting up Strategic Portfolio Management \(SPM\) applications for your organization.
+Use Open Setup Agent from the Admin Home page to start setting up Strategic Portfolio Management \(SPM\) applications for your organization.
 
 ## Before you begin
 
-Install ServiceNow Otto for Setup from ServiceNow store or from the prompt on the Admin Home page.
+Install Setup Agent from ServiceNow store or from the prompt on the Admin Home page.
 
 Role required: admin
 
@@ -26,7 +27,7 @@ Role required: admin
 
 1.  Navigate to **All** &gt; **Admin Center** &gt; **Admin Home**.
 
-2.  On the Admin Home page, locate and select the **Strategic Portfolio Management** card to open the ServiceNow Otto for Setup workspace for SPM.
+2.  On the Admin Home page, locate and select the **Strategic Portfolio Management** card to open the Setup Agent workspace for SPM.
 
     The card appears only when your organization has at least one Strategic Portfolio Management \(SPM\) application licensed. The modules and items inside the console are filtered to match your specific entitlements.
 
@@ -36,6 +37,6 @@ Role required: admin
 
 5.  Complete the tasks for each module in the setup.
 
-    For a complete listing of modules and the per-application setup task each item links to, see [Modules in ServiceNow Otto for Setup \(SPM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/spm-config-console-modules.md).
+    For a complete listing of modules and the per-application setup task each item links to, see [Modules in Setup Agent \(SPM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/spm-config-console-modules.md).
 
 

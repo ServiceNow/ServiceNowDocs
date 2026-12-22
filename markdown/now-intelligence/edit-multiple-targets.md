@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 6
+keywords: [target editing, multiple targets, target configuration, KPI details]
 breadcrumb: [Targets and thresholds, KPI Details, Platform Analytics experience, Platform Analytics]
 ---
 

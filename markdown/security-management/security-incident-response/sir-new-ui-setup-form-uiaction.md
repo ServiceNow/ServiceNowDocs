@@ -43,7 +43,7 @@ Action
 
 </td><td>
 
-Select an UI action from the choice list.
+Select a UI action from the choice list.
 
 </td></tr><tr><td>
 

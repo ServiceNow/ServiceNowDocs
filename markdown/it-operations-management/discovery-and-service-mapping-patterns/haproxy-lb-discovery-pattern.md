@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
 ---
@@ -88,19 +88,22 @@ Discovery populates the data in the CMDB when running the HA Proxy Pattern.
 |Pool \[pool\]|References the Load Balancer Pool \[cmdb\_ci\_lb\_pool\] table.|
 |Load balancer \[load\_balancer\]|References the HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\] table.|
 
-## CI relationships
+## CI relationships and references
 
-Discovery creates these relationships to support the HAProxy load balancer discovery.
+Discovery creates these relationships and references to support the HAProxy load balancer discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Allocated to::Allocated from|Load Balancer Service \[cmdb\_ci\_lb\_service\]|
 |Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Owns::Owned by|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|
-|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|References|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
-|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|References|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|
-|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|References|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
-|Load Balancer Service \[cmdb\_ci\_lb\_service\]|References|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
 |Load Balancer Service \[cmdb\_ci\_lb\_service\]|Runs on::Runs|Hardware \[cmdb\_ci\_hardware\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Load Balancer Service \[cmdb\_ci\_lb\_service\]|Load balancer \[load\_balancer\]|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
+|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Load balancer \[load\_balancer\]|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
+|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Pool \[pool\]|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|
+|Load Balancer Pool Member \[cmdb\_ci\_lb\_pool\_member\]|Load balancer \[load\_balancer\]|HAProxy Load Balancer \[cmdb\_ci\_lb\_haproxy\]|
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

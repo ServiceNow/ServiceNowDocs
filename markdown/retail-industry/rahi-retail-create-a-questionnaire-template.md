@@ -9,6 +9,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [questionnaire template, customer feedback, retail survey, data collection, template configuration]
 breadcrumb: [Retail store plans, Explore, Retail]
+category: translation-type:source
 ---
 
 # Retail questionnaire
@@ -27,15 +28,12 @@ Using questionnaire templates offers several advantages for retail operations:
 
 ## Types of questionnaire templates
 
-Retail Operations supports various types of questionnaire templates designed for different business scenarios:
+Retail Operations includes two questionnaire template types. You can attach a questionnaire only to a store task in either template.
 
 |Template Type|Description|Common Use Cases|
 |-------------|-----------|----------------|
 |HQ Communication|Templates focused on creating questionnaires for selected stores|Promotional campaign rollout,Product recall oversight|
-|Product Feedback|Templates designed to collect opinions and reviews about specific products|Product reviews, feature requests, quality assessments|
-|Employee Engagement|Templates for gathering feedback from retail staff and employees|Job satisfaction surveys, training feedback, workplace environment assessments|
-|Market Research|Templates for conducting market analysis and customer behavior studies|Brand awareness studies, purchasing behavior analysis, demographic research|
-|Operational Assessment|Templates for evaluating store operations and process effectiveness|Store audits, process improvement surveys, compliance assessments|
+|Audit|Templates for store audit plans. Attach a questionnaire to an audit task to collect the audit results.|Store audits, compliance checks|
 
 -   **[Smart Assessment questionnaires for Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-smart-assessment-questionnaires.md)**  
 Smart Assessment enables users with the sn\_rtl\_hq\_ops.plan\_author role to create smart assessment templates and associate them with store tasks.

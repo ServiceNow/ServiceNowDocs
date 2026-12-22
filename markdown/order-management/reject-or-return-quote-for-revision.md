@@ -9,6 +9,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 2
 keywords: [approvals, quote, reject, revision]
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reject or return a quote for revision

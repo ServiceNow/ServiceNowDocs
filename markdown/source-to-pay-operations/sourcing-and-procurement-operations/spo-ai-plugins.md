@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-06-11"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [SPO, Sourcing and Procurement Operations, SPO Foundation, SPO Prime, AI plugin installation sequence, AI plugins]
-breadcrumb: [Configure ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [Configure AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Application plugins for AI capabilities in SPO
@@ -41,8 +42,8 @@ SPO - Foundation \(sn\_ai\_spo\_fdn\)
 
 </td><td>
 
--   ServiceNow Otto for Sourcing and Procurement Operations \(com.snc.sn\_spend\_gen\_ai\)
--   Finance and Procurement - Foundation \(com.snc.ai.fsc.foundation\)
+-   ServiceNow Otto for Sourcing and Procurement Operations \(sn\_spend\_gen\_ai\)
+-   Finance and Procurement - Foundation \(sn\_ai\_fsc\_fdn\)
 
 </td></tr><tr><td>
 
@@ -54,9 +55,9 @@ SPO - Prime \(sn\_ai\_spo\_prime\)
 
 </td><td>
 
--   SPO - Foundation \(com.snc.ai.spo.foundation\)
--   Sourcing and Purchasing Automation \(com.snc.sn\_pr\)
--   Finance and Procurement - Prime \(com.snc.ai.fsc.prime\)
+-   SPO - Foundation \(sn\_ai\_spo\_fdn\)
+-   Sourcing and Purchasing Automation \(sn\_pr\)
+-   Finance and Procurement - Prime \( sn\_ai\_fsc\_prime\)
 
 </td></tr><tr><td>
 
@@ -68,9 +69,9 @@ ServiceNow Otto for Sourcing and Procurement Operations \(sn\_spend\_gen\_ai\)
 
 </td><td>
 
--   Now Assist for Platform \(com.sn.now.platform\)
+-   ServiceNow Otto for Platform \(sn\_genai\_platform\)
 -   Procurement Case Management \(com.sn\_spend\_psd\)
--   ServiceNow Otto for Finance and Procurement \(com.snc.sn\_fsc\_genai\)
+-   ServiceNow Otto for Finance and Procurement \(sn\_fsc\_genai\)
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Configure ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/configure-now-assist-for-spo.md)

@@ -25,7 +25,7 @@ Role required: sn\_si.analyst or sn\_si.manager.
 
 ## About this task
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 This agentic workflow answers questions about the data in Security Incident Response Core. The AI agent returns only the data that you're authorized to access. If you ask about data that your roles don't grant access to, the AI agent responds that it can't provide that information at your access level.
 

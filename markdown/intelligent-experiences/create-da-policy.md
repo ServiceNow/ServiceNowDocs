@@ -92,5 +92,3 @@ Description of the policy explaining the policy's purpose, affected resources, a
 7.  Select **Submit**.
 
 
-**Parent Topic:**[Controlling what AI Desktop Actions can access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/security_policy_governance_concept.md)
-

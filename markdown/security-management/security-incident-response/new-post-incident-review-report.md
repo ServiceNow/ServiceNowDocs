@@ -9,6 +9,7 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 7
+keywords: [post incident review report, PIR report, download PIR report, security incident review report]
 breadcrumb: [Manage post incident activities, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -19,8 +20,6 @@ The Post Incident Review \(PIR\) reports feature enables you to set up and downl
 The security admin can create and configure the report templates and map those templates to the security incident using the report configuration. A security analyst can then view or download the report after the security incident is resolved and the status is updated to Review state.
 
 A PDF report is generated and attached to the security incident when the incident is moved to the Closed state after successful configuration.
-
-**Note:** The reports feature is applicable and supported from Orlando Patch9.
 
 To customize your post incident review reports, you must do the following configuration.
 
@@ -61,13 +60,13 @@ Report templates key points:
     **Note:** Images selected from the db\_image table won’t be displayed on the post incident review report.
 
 2.  Videos aren’t supported in the post incident review report.
-3.  The URLs in the PDF are non-clickable. To enable the URLs non-clickable \(.\) is denoted as \(dot\).
+3.  The URLs in the PDF are non-clickable. To make the URLs non-clickable \(.\) is denoted as \(dot\).
 4.  The report isn’t generated if the size of the report template exceeds 50MB. 
 5.  The font family selected for the report template content won’t be applied to the PDF if it isn’t supported by the PDF generator.
 
     **Note:** If the corresponding font is not there, the PDF generator identifies the closest alternative font and then generates the PDF.
 
-6.  If you provide higher page margin values, generate post incident review report is failed. For example, Top and Bottom margin &gt; 450  and Left and Right margin &gt; 450.
+6.  If you provide higher page margin values, the post incident review report generation fails. For example, Top and Bottom margin &gt; 450  and Left and Right margin &gt; 450.
 7.  If a large text is included in the report template without spaces, then the text may be truncated. Preview the text and modify it accordingly.
 
 The security admin can preview the report using the **Preview Report** button available on the Report Template page.
@@ -87,7 +86,7 @@ Report template branding key points:
 1.  The maximum size allowed for the header and footer image is 5MB. If the size exceeds more than the specified limit, then an error message, ‘Image format cannot be recognized’ is displayed in the security incident.
 2.  The footer text length is limited to 100 characters.
     1.  If the footer image text and report content are overlapped while previewing, you must change the branding record.
-    2.  If the footer text contains a URL link, then it may overlap on to the footer image. Preview and correct it as required.
+    2.  If the footer text contains a URL link, then it may overlap onto the footer image. Preview and correct it as required.
 
 ## Timeline
 

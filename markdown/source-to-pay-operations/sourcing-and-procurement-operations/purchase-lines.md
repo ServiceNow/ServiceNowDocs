@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-02"
 reading_time_minutes: 11
 breadcrumb: [Sourcing and Purchasing Automation, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Purchase lines
@@ -521,7 +522,9 @@ Cost center
 Cost center that incurs the cost of this transaction.
 
 </td></tr></tbody>
-</table>The capex account, expense account, and pre-payment details are populated from [ledger assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/ledger-assignment-rules.md).
+</table>The answers to the additional questions that shoppers complete at checkout are stored as variables on the purchase line and carried over to the purchase order line. In the platform view, the variables appear in the **Variables** section of the Default view of the purchase line form. In Source-to-Pay Workspace, the variables appear inline in the **Details** tab of the purchase line; there is no separate Variables tab. Handling fee lines use the Handling Fee view, which doesn’t have a Variables section.
+
+The capex account, expense account, and pre-payment details are populated from [ledger assignment rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/ledger-assignment-rules.md).
 
 The following are the related lists of a purchase line:
 

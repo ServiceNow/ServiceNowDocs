@@ -22,14 +22,16 @@ Running your Lux application starts a local development server that serves your 
 You can start the development server from the title bar at the top of the app, using the following buttons:
 
 -   **Run** starts the development server.
--   **Preview** starts the development server and opens the Preview panel at the same time.
+-   **Preview** starts the development server and opens the Preview panel at the same time. Select the arrow next to **Preview** to choose where the preview opens:
+    -   **Preview on Local** opens the application from the development server in the Preview panel.
+    -   **Preview on Instance** opens the connected instance in your default browser.
 
 As the server starts, the button updates to reflect its current state. The button labels for each state are listed in the following table.
 
 |State|Button label|
 |-----|------------|
 |Server stopped|**Run**|
-|Server starting|Transitioning \(indicator shown\)|
+|Server starting|**Starting...**|
 |Server running|**Stop**|
 
 You can select **Stop** at any time to stop the development server.
@@ -81,4 +83,6 @@ pnpm build
 ```
 
 The build writes its output to the `dist/` directory. Build logs stream into the **Build** tab of the bottom panel.
+
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/using-lux-lab.md)
 

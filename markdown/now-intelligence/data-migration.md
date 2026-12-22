@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-keywords: [Migrate a dashboard, migrate a Core UI dashboard, migrate a responsive dashboard]
+keywords: [dashboard migration, Core UI dashboard migration, responsive dashboard migration]
 breadcrumb: [Platform Analytics experience, Platform Analytics]
 ---
 

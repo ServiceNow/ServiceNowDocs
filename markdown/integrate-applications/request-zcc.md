@@ -20,7 +20,7 @@ The Zero Copy Connectors app requires a separate subscription and must be activa
 
 To purchase a subscription, contact your ServiceNow account manager. The account manager can arrange to have the plugin activated on your organization's production and subproduction instances, generally within a few days.
 
-**Important:** The Zero Copy Connectors app is only supported on production and non-production instances. The Zero Copy Connectors app is not supported on demo instances.
+**Warning:** The Zero Copy Connectors app is only supported on production and non-production instances. The Zero Copy Connectors app is not supported on demo instances.
 
 If you don't have an account manager, decide to delay activation after purchase, or want to evaluate the product on a subproduction instance without charge, follow these steps.
 

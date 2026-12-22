@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2025-12-05"
 reading_time_minutes: 2
-breadcrumb: [Platform module configuration, Configure, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Platform module configuration, Configure, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
 # Outbound email
@@ -139,5 +139,5 @@ Manage the behavior of outgoing emails with Properties.
 
 See [Outbound email configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/r_OutboundMailConfiguration.md) for more information.
 
-**Parent Topic:**[Platform module configuration in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-config-platform-il.md)
+**Parent Topic:**[Platform module configuration in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-config-platform-il.md)
 

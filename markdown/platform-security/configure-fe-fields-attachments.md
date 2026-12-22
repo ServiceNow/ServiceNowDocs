@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-security/configure-fe-fields-attachments.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 2
 breadcrumb: [Configuring Field Encryption, Field Encryption, Encryption]
 ---
@@ -23,6 +23,8 @@ You must have a configured field encryption module with a ServiceNow or customer
 ## Procedure
 
 1.  Ensure that you are in the same application scope as the table you want to encrypt.
+
+    **Warning:** Don't create encrypted field configurations on fields of the `sys_user` table without first contacting Customer Support. Many platform processes read this table directly and can't handle encrypted values. Encrypting these fields can cause login failures. It can also break workflows and email notifications. Users might see empty or encrypted values in the user interface. Never create an encrypted field configuration on the `sys_user_role` table. It breaks module access policy evaluation on the platform.
 
 2.  Navigate to **All** &gt; **System Security** &gt; **Field Encryption** &gt; **Field Encryption Experience** &gt; **Modules**.
 

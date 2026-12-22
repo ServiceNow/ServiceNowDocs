@@ -7,7 +7,7 @@ release: australia
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
 ---
@@ -24,7 +24,7 @@ Role required: sn\_fsm\_planned\_wm.planned\_work\_admin
 
 Avoid generating duplicate work orders for overlapping schedule occurrences by changing the start or end date, either advancing or delaying the maintenance work as needed.
 
-**Note:** You can modify a schedule occurrence only if either no work orders are generated for it or the work orders generated for it are in the Draft state.
+**Note:** You can modify a schedule occurrence only if either no work orders are generated for it or the work orders generated for it are in the **Draft** state.
 
 ## Procedure
 
@@ -40,4 +40,12 @@ Avoid generating duplicate work orders for overlapping schedule occurrences by c
 
 6.  Select **Update**.
 
+
+## Result
+
+Planned work is rescheduled.
+
+## What to do next
+
+[Create a work order for the planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/creating-work-orders-from-planned-work.md)
 

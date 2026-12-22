@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/explore-ai-in-itom-aiops.html
 release: australia
 topic_type: concept
-last_updated: "2026-07-02"
-reading_time_minutes: 8
+last_updated: "2026-11-22"
+reading_time_minutes: 9
 keywords: [AI, ITOM AIOps, generative AI, agentic AI]
 breadcrumb: [ITOM AIOps, IT Operations Management]
 ---
@@ -19,13 +19,15 @@ AI features in ITOM AIOps span several products. The following tables summarize 
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
+**Note:** AI skills, AI agents, and AI specialists ship disabled. An administrator must enable the skills and agents before users can use these features. For the AIOps AI specialist, a system admin can enable all of its agents and skills at once in the Configuration Console. See [Configure AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/conf-console-ai-specialist.md).
+
 ## AI specialists
 
 ITOM AIOps AI specialists are AI-powered team members that work alongside operators to handle routine alert triage and reliability analysis. They are onboarded like human operators, assigned a name and team, and hold the Operator role.
 
 |Product|AI feature|Description|Use case|Resources|
 |-------|----------|-----------|--------|---------|
-|ITOM AIOps|AIOps AI specialist|Triages and filters alerts, deflects noise, and performs root cause analysis by searching related alerts and changes. It also assesses impact across service instances and business services, surfacing remediation playbooks for operators to activate.|An operations team wants routine alert triage handled autonomously, with a specialist that works alongside human operators and escalates only when approval is needed.|[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)|
+|ITOM AIOps|AIOps AI specialist|Triages and filters alerts, deflects noise, and performs root cause analysis by searching related alerts and changes. It also assesses impact across service instances and business services, surfacing remediation playbooks for operators to activate.|An operations team wants routine alert triage handled autonomously, with a specialist that works alongside human operators and escalates only when approval is needed.|[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/ai-specialist-aiops-overview.md)|
 
 ## Agentic workflows
 
@@ -123,6 +125,7 @@ Standalone AI agents in ITOM AIOps run autonomously on a schedule or in response
 |Product|AI feature|Description|Use case|Resources|
 |-------|----------|-----------|--------|---------|
 |Service Reliability Management|SLO creator agent|Runs every 14 days and processes up to 25 services or CIs that do not already have auto-generated SLOs. Analyzes historical alerts, incidents, and outages to generate one SLO per service or CI with up to 10 service level indicators \(SLIs\). Generated SLOs are active by default. Email notifications are sent to team managers when SLOs are generated and when the error budget falls to 25% or lower. Requires ServiceNow Otto for ITOM and Service Reliability Management.|A team wants to adopt SLOs without manually defining them, using historical incident and alert data to generate a starting point for each service.|[Generating service level objectives](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-level-objective-management/now-assist-itom-slo-generation.md)|
+|AI Agents for AIOps|Alert Automation AI Agent|Interprets free-text requests about alert automation and detects whether the user wants to enrich, group, or respond to alerts. Provides links to the matching automation pages and creates an alert grouping automation record when requested. Ships deactivated and must be activated before use.|An event management administrator or team operator wants to set up alert automation without building the rules by hand. They describe the automation in plain language, for example grouping alerts by node and location within 30 minutes. The agent checks the requested fields, summarizes the planned automation, and creates the grouping automation record once the user accepts it. For enrich or respond requests, the agent links the user to the matching automation page.|[Alert automation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aiops-alert-automation-ai-agent.md)|
 
 ## Generative AI skills
 

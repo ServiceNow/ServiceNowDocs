@@ -8,9 +8,9 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-08-20"
-reading_time_minutes: 6
+reading_time_minutes: 7
 keywords: [board views, Dashboard view, List view, Gantt view, Kanban view, CWM, quick filters, scrum tasks, sprint tracking]
-breadcrumb: [Board views in CWM, Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Board views in CWM, Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Dashboard, List, Gantt, and Kanban views in CWM
@@ -86,6 +86,16 @@ The Kanban view organizes work items into columns and rows based on attributes y
 
     -   Set the vertical lane to **State** and the horizontal lane to **Task type** to view all epics grouped by state, then filter to show only epics.
     -   Set the vertical lane to **Sprint** and the horizontal lane to **Task type** to view connected stories grouped by sprint.
+-   **Adding cards from the Kanban view**
+
+    When you select **Add card** in a lane, the work item type of the new item depends on how the Board is organized:
+
+    -   If the vertical lane or horizontal swimlane is set to **Task type**, the new item uses the work item type of that lane.
+    -   If a single work item type is selected in the work item type filter, the new item uses that type.
+    In both cases, the work item type is preselected in the form. Even if the type isn't enabled on the Board or is a connected work item type, such as Incident. For a connected work item type, if the lane or swimlane is set to **Sprint**, the sprint of that lane is prefilled.
+
+    Scrum tasks are the exception. If the new item would be a scrum task, the form doesn't open and the message `Scrum tasks can only be created under a story` appears. Add scrum tasks from the **Scrum Tasks** tab of the story. For more information, see [Scrum tasks for stories in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/managing-scrum-tasks-for-stories-cwm.md).
+
 
 -   **[Personalize List, Gantt and Kanban display for CWM Boards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/collaborative-work-management/personalize-cwm-board-views.md)**  
 Show, hide, or rearrange columns and apply sorting or filters to personalize the way data is displayed in Collaborative Work Management Boards based on your workflow.

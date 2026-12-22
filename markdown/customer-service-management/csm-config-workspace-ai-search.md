@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/csm-config-workspace-ai-search.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 3
+last_updated: "2026-12-09"
+reading_time_minutes: 4
 breadcrumb: [Set up CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
@@ -37,6 +37,10 @@ Indexed sources reflect what content users are able to search on. The CSM Config
 -   Order Line Item \[csm\_order\_line\_item\]
 -   Order \[csm\_order\]
 -   Catalog item \[sc\_cat\_item\]
+
+The CSM Configurable Workspace Bundle v10.0.4 \(Australia Patch 4\) store app includes changes to the Contact, Account, and Consumer tables that reduce indexing and improve AI Search performance. Most of the fields in these tables have an attribute that is set to **no\_text\_index**. This attribute setting removes the fields from AI Search indexing, reducing system event queue load and indexing overhead.
+
+To include one or more of these fields in AI Search, you can remove the field entry from the Indexed Sources list for the selected table. For more information, see [Remove fields from the Indexed Source list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/config-csm-ai-search-index-attributes.md).
 
 ## Navigation tabs
 

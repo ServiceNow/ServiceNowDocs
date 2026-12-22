@@ -1,6 +1,6 @@
 ---
 title: Roles installed with Notify
-description: Notify adds the following roles.Administrator with privileges for Notify 2 functionality.Assign to users who need to view notify content.
+description: Review the roles that Notify installs and how they control access to its tables.The administrator role provides privileges for Notify 2 functionality.Assign to users who need to view notify content.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_NotifyRoles.html
 release: australia
@@ -14,11 +14,11 @@ breadcrumb: [Components installed with Notify, Notify reference, Notify, Manage 
 
 # Roles installed with Notify
 
-Notify adds the following roles.
+Review the roles that Notify installs and how they control access to its tables.
 
-If you have created a new role, then you must add the new role to the corresponding deny ACL list to not allow user to access the Notify tables.
+If you have created a new role, add it to the corresponding deny ACL list to restrict users from accessing the Notify tables.
 
-**Note:** Only the user with the Notify administrator \[notify\_admin\], and Notify viewer \[notify\_view\] roles can have access to Notify tables. The deny unless authenticated ACLs restrict access to the Notify tables for any unauthenticated role such as public role user.
+**Note:** Only users with the Notify administrator \[notify\_admin\] and Notify viewer \[notify\_view\] roles can access Notify tables. The deny unless authenticated ACLs restrict access to the Notify tables for any unauthenticated role such as public role user.
 
 To learn more about managing subscriptions, see [Managing per-user subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/managing-user-subscriptions-v2.md) and contact your account representative.
 
@@ -26,9 +26,9 @@ To learn more about managing subscriptions, see [Managing per-user subscriptions
 
 ## Notify administrator \[notify\_setup\_admin\]
 
-Administrator with privileges for Notify 2 functionality.
+The administrator role provides privileges for Notify 2 functionality.
 
-### Contains Roles
+### Contains roles
 
 List of roles contained within the role.
 
@@ -52,7 +52,7 @@ None.
 
 Assign to users who need to view notify content.
 
-### Contains Roles
+### Contains roles
 
 List of roles contained within the role.
 

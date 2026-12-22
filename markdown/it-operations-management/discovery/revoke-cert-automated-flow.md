@@ -1,5 +1,5 @@
 ---
-title: Revoke a certificate using automated certificate management
+title: Revoke certificates using automated certificate management
 description: Revoke certificate for an application. Revocation doesn't require approval if order Id and certificate Id are present in the Certificate Extension table. If order Id and certificate Id aren't present in the Certificate Extension table, then you need approval.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/discovery/revoke-cert-automated-flow.html
@@ -7,12 +7,12 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Automated certificate management for TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
-# Revoke a certificate using automated certificate management
+# Revoke certificates using automated certificate management
 
 Revoke certificate for an application. Revocation doesn't require approval if **order Id** and **certificate Id** are present in the Certificate Extension table. If **order Id** and **certificate Id** aren't present in the Certificate Extension table, then you need approval.
 
@@ -22,15 +22,15 @@ Revoke certificate for an application. Revocation doesn't require approval if **
 
 To revoke an existing certificate, make sure the certificate has its extension details populated in the \[sn\_disco\_certmgmt\_certificate\_extension\] table. You don't need to include an endpoint URL. The system will automatically hardcode the revoke URLs for the discovery. Currently, these details populate automatically by the Discovery DigiCert CA Pattern or for any certificates created through the automated flow. However, for Entrust certificates, this only works if you [Request certificates using automated flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/request-new-cert-automated-flow.md).
 
-Role required: pki\_admin or admin
+Role required: sn\_disco\_certmgmt.pki\_admin, sn\_disco\_certmgmt.pki\_approver, or admin
 
 **Note:** Currently, approvals are only supported in the Fulfiller approval experience.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Service Catalog** &gt; **Certificate Management**.
+1.  Navigate to **All** &gt; **Service Catalog** &gt; **Certificate Management** &gt; **Automated Flow**.
 
-2.  Select **Revoke Certificate – Automated flow**.
+2.  Select **Revoke Certificate \(Automated\)**.
 
 3.  Enter the Issued Certificate which you want to revoke \(for instance: www.undefined.com\).
 
@@ -47,22 +47,12 @@ Role required: pki\_admin or admin
 
 ## Result
 
-1.  A task is automatically created when you request a revocation.
-    -   If **order Id** and **certificate Id** are present in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table, revocation does not require approval.
-    -   If **order Id** and **certificate Id** aren't present in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table, then the task requests approval.
-    -   If the serial number for Entrust CA Gateway isn't present in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table, then the task requests approval.
-2.  Once the PKI team provides approval, the mapping between the certificate and CA occurs based on the Routing policy selected.
-3.  This triggers the revocation operation for the CA selected which uses the CA APIs.
-4.  Details are stored in the Certificate Extension table.
-5.  Every 30 minutes, the following scheduled job runs and checks for status: DigiCert – Track Certificate Order Status.
+The system creates a revocation task. The task is processed as follows:
 
-    **Note:** There are no scheduled jobs for Entrust CA Gateway and Microsoft CA.
+-   If **order Id** and **certificate Id** are present in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table, revocation does not require approval and proceeds automatically.
+-   If **order Id** and **certificate Id** aren't present, or if the serial number for Entrust CA Gateway is missing, the task requests approval. A user with the **sn\_disco\_certmgmt.pki\_approver** role must select **Approve &amp; Choose Routing Policy** to proceed.
 
-6.  The status of the certificate is marked as revoked.
+The system maps the certificate to the CA based on the routing policy and triggers the revocation using the CA APIs. Details are stored in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table and the certificate status is set to revoked. Every 30 minutes, the Track Certificate Order Status scheduled job runs and checks for status. This job applies to DigiCert, Microsoft CA, and CyberArk. Every 5 minutes, a scheduled job runs and marks failed certificate orders. Daily, a scheduled job runs and removes private keys from completed certificate tasks.
 
-**Note:**
-
-Certificates can't be revoked if Certificate Authority or Certificate Id details are missing in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table. For Entrust CA Gateway, certificates can't be revoked if the Serial number is missing. Discover the certificate via [Certificate Authority query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/run-cert-discovery.md) to populate the required details in the Certificate Extension table. After that, Discovery selects the routing policy and approves the task.
-
-Revoke certificate API request. If "skip\_approval" is true, the revoke process is completed faster. If "skip\_approval" is false, the revoke process is completed when the DigiCert or Entrust CA Gateway admin has approved or rejected the revoke request. To skip the approval step, the API key must have admin privileges.
+**Note:** Certificates can't be revoked if the Certificate Authority or Certificate Id details are missing in the Certificate Extension \[sn\_disco\_certmgmt\_certificate\_extension\] table. For Entrust CA Gateway, certificates can't be revoked if the serial number is missing. Discover the certificate via [Certificate Authority query](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery/run-cert-discovery.md) to populate the required details, then select the routing policy and approve the task.
 

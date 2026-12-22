@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-02-17"
 reading_time_minutes: 1
 breadcrumb: [Related dashboards page, Analyzing assistants, ServiceNow Otto for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Add a dashboard to dashboard library

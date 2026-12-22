@@ -23,9 +23,9 @@ Role required:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Threat Group-MITRE ATT&amp;CK Techniques**.
+1.  Navigate to **All** &gt; **Threat Intelligence** &gt; **MITRE ATT&amp;CK Administration** &gt; **Threat Group-MITRE ATT&amp;CK Technique Mapping**.
 
-2.  Right click the **Source Object** and select **Group By Source Object** to view all the attack patterns associated with a threat group.
+2.  Select and hold \(or right-click\) **Source Object** and select **Group By Source Object** to view all the attack patterns associated with a threat group.
 
 
 **Parent Topic:**[MITRE-ATT&amp;CK administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/mitre-att-ck-administration.md)

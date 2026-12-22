@@ -26,7 +26,7 @@ Remediate a single de-duplilcation task using a de-duplication template in CMDB 
     For more information about:
 
     -   Setting up ServiceNow Otto for CMDB, see [ServiceNow Otto for Configuration Management Database \(CMDB\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-landing-cmdb.md).
-    -   The De-duplication task resolution assistant skill, see [Resolving de-duplication tasks with ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-dupe-task-resolution.md).
+    -   The De-duplication task resolution assistant skill, see [Resolve de-duplication tasks with AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-dupe-task-resolution.md).
 
 Role required:
 
@@ -47,15 +47,15 @@ Role required:
 
 6.  In the Remediate dialog box, choose which method you want to use for remediation, and then select **Remediate**.
 
-<table id="choicetable_khq_wpd_fzb"><thead><tr><th align="left" id="d272197e205">
+<table id="choicetable_khq_wpd_fzb"><thead><tr><th align="left" id="d279667e196">
 
 Choice
 
-</th><th align="left" id="d272197e208">
+</th><th align="left" id="d279667e199">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d272197e214">
+</th></tr></thead><tbody><tr><td id="d279667e205">
 
 **Use the Duplicate CI Remediator**
 
@@ -65,7 +65,7 @@ Use the Duplicate CI Remediator built on Core UI to remediate the task.
 
  To continue with this choice of remediation, see [Remediate a de-duplication task \(manual\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/reconcile-dup-task.md).
 
-</td></tr><tr><td id="d272197e236">
+</td></tr><tr><td id="d279667e227">
 
 **Use the Duplicate CI Remediator \(AI\)**
 
@@ -75,7 +75,7 @@ Use the De-duplication task resolution assistant skill to make suggestions for t
 
  The De-duplication task resolution assistant skill skips directly to the final dashboard of the Duplicate CI Remediator where you can review the selections made by the skill.
 
-</td></tr><tr><td id="d272197e254">
+</td></tr><tr><td id="d279667e245">
 
 **Use the Duplicate CI Remediator in Restricted Mode**
 
@@ -85,7 +85,7 @@ Appears only if the **glide.duplicate\_ci\_remediator.enable\_restricted\_mode**
 
  To continue with this choice, see [Remediate a de-duplication task \(manual\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/reconcile-dup-task.md). Skip to step \#5 in the procedure.
 
-</td></tr><tr><td id="d272197e286">
+</td></tr><tr><td id="d279667e277">
 
 **Remediate using a template**
 

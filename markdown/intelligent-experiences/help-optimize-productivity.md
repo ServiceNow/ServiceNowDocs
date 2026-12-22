@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: concept
 last_updated: "2026-10-27"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Platform agentic workflows, Agentic workflows, AI assets, Enable AI experiences]
 ---
 
@@ -32,7 +32,7 @@ The agents and tools that are associated with the agentic workflow are provided 
 
 ## Sample utterance
 
-After the workflow has been activated in AI Agent Studio, enter "Give me optimized assignment evaluations for the Software assignment group" or similar phrases in the ServiceNow Otto panel to trigger the workflow. You must name the specific assignment group you're allocating work for.
+After the workflow has been activated in AI Agent Studio, use the following formula for your utterance to trigger the agentic workflow: "Give me optimized assignment evaluations for the \[assignment group name\] assignment group." For example, "Give me optimized assignment evaluations for the Software assignment group" or similar phrases in the ServiceNow Otto panel to trigger the workflow. You must name the specific assignment group you're allocating work for.
 
 You must have the sn.now\_assist\_panel\_user role to run the workflow. You can also run this workflow on the Testing page of AI Agent Studio with the same utterance in the Task field if you have the sn.aia\_admin role.
 
@@ -42,7 +42,7 @@ To access this workflow, you must have ServiceNow Otto for Platform installed on
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.platform\_ai\_help\_allocate\_work.
+Role required: sn\_uxc\_gen\_ai.platform\_ai\_help\_allocate\_work
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/implement-aias-security-new.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -50,15 +50,20 @@ In the data access settings, you must also add the necessary roles to enable rea
 
 ## Additional configuration
 
-You can change different settings related to the agentic workflow by changing values for the Now Assist Skill Config Var Set. To access the variable set and make changes, do the following while in the Platform AI Agents and Skills scope:
+The Now Assist Skill Config \[sn\_nowassist\_skill\_config\] record for **Optimal Ticket Assignment** contains two Now Assist Skill Config Var Sets \[sn\_nowassist\_skill\_config\_var\_set\]:
+
+-   **AI Agent Work Allocator**: Settings for how the agentic workflow evaluates team members' workloads and past work and which tickets it considers for assignment.
+-   **Trigger frequency**: Settings for running the agentic workflow automatically on a schedule.
+
+To change the settings in an existing Var Set, do the following while in the Platform AI Agents and Skills scope:
 
 -   Go to the Now Assist Skill Config \[sn\_nowassist\_skill\_config\] table.
 -   Open the record named **Optimal Ticket Assignment**.
--   In the Now Assist Skill Config Var Set related list, select **Work Allocator**.
+-   In the Now Assist Skill Config Var Set related list, select **Work Allocator** or **Trigger frequency**.
 -   Edit the variable values.
 -   Save or update the record.
 
-The Help optimize team productivity configuration variable sets include the following variables.
+The Help optimize team productivity configuration variable sets include the following config types and variables.
 
 <table><thead><tr><th>
 
@@ -74,19 +79,19 @@ Tickets per batch
 
 </td><td>
 
-The number of tickets processed by the agentic workflow for evaluation.
+The number of tickets processed by the agentic workflow for evaluation per batch.
 
- Default: 25
+ Default: 50
 
 </td></tr><tr><td>
 
-Metrics Calculation Window
+Lookback period for metrics calculation \(in days\)
 
 </td><td>
 
-How many days back to include in metric calculations.
+How many days back to include in metric calculations. Records beyond the maximum time frame aren't included in evaluation, even if asked for in the user utterance.
 
- Default: 600
+ Default: 60
 
 </td></tr><tr><td>
 
@@ -104,6 +109,8 @@ Table for Query
 
 The table used to gather information about the work assigned to team members.
 
+ Default: Task
+
 </td></tr><tr><td>
 
 Backlog Ticket Query
@@ -114,19 +121,29 @@ Filter conditions for determining what counts as "backlog" work for team members
 
 </td></tr><tr><td>
 
-Similarity Score Table
-
-</td><td>
-
-The table used for gathering information about other work that has been previously assigned to team members.
-
-</td></tr><tr><td>
-
 Similarity Score Fields
 
 </td><td>
 
-Fields to consider for calculating which tasks are similar to the one that needs assigning. For example, selecting category and subcategory as similarity score fields includes those fields in calculating whether a team member has worked on similar assignments within the metric calculation window.
+Fields to consider for calculating which tasks are similar to the one that needs assigning. For example, selecting category and subcategory as similarity score fields includes those fields in calculating whether a team member has worked on similar assignments.
+
+</td></tr><tr><td>
+
+Enabled filters
+
+</td><td>
+
+Filters used for defining which agents are eligible for work assignment. Options include location, language, and skills.
+
+ Default: Location and language
+
+</td></tr><tr><td>
+
+Location filter scope
+
+</td><td>
+
+Defines the location variable used for filtering. Options include city, country, and state/province.
 
 </td></tr></tbody>
 </table><table><thead><tr><th>
@@ -184,6 +201,14 @@ To access the agentic workflow in the legacy AI Agent Studio:
 2.  Select **Help optimize team productivity**.
 
 The first step of the guided setup includes a complete list of included AI agents. Selecting the name of an AI agent opens it in a new browser tab, where you can see the full description, role, list of steps, and tools. Tools are displayed in the second step of the AI agent guided setup, Add tools and information.
+
+## In-product agentic AI and UI actions
+
+By default, after the agentic workflow is activated, it is accessible in the ServiceNow Otto panel.
+
+To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels** step. You can select a UI action as a possible way to access the workflow.
+
+If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/enable-inproduct-aia.md).
 
 ## Testing the Help optimize team productivity agentic workflow
 

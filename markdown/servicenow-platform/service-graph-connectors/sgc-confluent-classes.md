@@ -16,20 +16,6 @@ breadcrumb: [Confluent, Service Graph Connectors, Integrating third-party data i
 
 When you complete setting up the connection, you can configure the integration to periodically pull data from Confluent. The data is saved in tables that extend from the Configuration item \[cmdb\_ci\] table.
 
-## Kafka Topic \[cmdb\_ci\_appl\_kafka\_topic\]
-
-The following attributes in the Kafka Topic \[cmdb\_ci\_appl\_kafka\_topic\] table are populated by collected data:
-
-|Attribute label|Attribute name|
-|---------------|--------------|
-|Operational Status|operational\_status|
-|Replication Factor|replication\_factor|
-|Name|name|
-|Life Cycle Stage|life\_cycle\_stage|
-|Partition Count|partition\_count|
-|Topic Id|topic\_id|
-|Life Cycle Stage Status|life\_cycle\_stage\_status|
-
 ## Confluent Environment \[cmdb\_ci\_confluent\_env\]
 
 The following attributes in the Confluent Environment \[cmdb\_ci\_confluent\_env\] table are populated by collected data:
@@ -71,6 +57,20 @@ The following attributes in the Kafka Cluster \[cmdb\_ci\_kafka\_cluster\] table
 |Parent class|Relationship type|Child class|
 |------------|-----------------|-----------|
 |cmdb\_ci\_kafka\_cluster|Provides::Provided by|cmdb\_ci\_appl\_kafka\_topic|
+
+## Kafka Topic \[cmdb\_ci\_appl\_kafka\_topic\]
+
+The following attributes in the Kafka Topic \[cmdb\_ci\_appl\_kafka\_topic\] table are populated by collected data:
+
+|Attribute label|Attribute name|
+|---------------|--------------|
+|Operational Status|operational\_status|
+|Replication Factor|replication\_factor|
+|Name|name|
+|Life Cycle Stage|life\_cycle\_stage|
+|Partition Count|partition\_count|
+|Topic Id|topic\_id|
+|Life Cycle Stage Status|life\_cycle\_stage\_status|
 
 ## Confluent Organization \[cmdb\_ci\_confluent\_org\]
 

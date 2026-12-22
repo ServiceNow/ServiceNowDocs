@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-07-28"
 reading_time_minutes: 8
+keywords: [Platform Analytics list visualization, list visualizations, table records, drilldown]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

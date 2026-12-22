@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-07-31"
 reading_time_minutes: 7
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Container Vulnerability Response release notes

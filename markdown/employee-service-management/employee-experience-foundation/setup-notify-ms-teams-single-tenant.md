@@ -22,9 +22,9 @@ You might need to use the self-configured app setup due to your company or regul
 Create an app to make outbound calls from Microsoft Teams.
 -   **[Manage permissions and authenticate the Notify connector app/bot in Microsoft Azure portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/manage-permissions-notify.md)**  
 Assign permissions to users to be able to authenticate successfully and participate in conference calls in Microsoft Teams.
--   **[Create a Service user to make calls from Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/provide-app-access-policy-nc-st.md)**  
+-   **[Create a service user to make calls from Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/provide-app-access-policy-nc-st.md)**  
 Create a service user role to be able to start online meetings on behalf of users in Microsoft Teams.
--   **[Create a Microsoft Teams application registry entry to connect the created app to ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/create-app-registry-entry.md)**  
+-   **[Create a Microsoft Teams application registry entry for ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/create-app-registry-entry.md)**  
 Register your Microsoft Teams application with your ServiceNow instance for OAuth authorization.
 -   **[Create a Connection &amp; Credentials alias for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/create-connection-credential-aliases.md)**  
 Create an alias to associate the connection information with the credential data required to complete the application integration in Microsoft Teams.

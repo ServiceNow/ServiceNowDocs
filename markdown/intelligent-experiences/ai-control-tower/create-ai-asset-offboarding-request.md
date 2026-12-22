@@ -1,6 +1,6 @@
 ---
 title: Create offboarding requests for AI assets
-description: Create an offboarding request to retire AI assets that are no longer needed.
+description: Create an offboarding request in Super Intelligence Control Tower to retire AI assets that are no longer needed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-asset-offboarding-request.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Creating requests for AI assets, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Creating requests for AI assets, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create offboarding requests for AI assets
 
-Create an offboarding request to retire AI assets that are no longer needed.
+Create an offboarding request in Super Intelligence Control Tower to retire AI assets that are no longer needed.
 
 ## Before you begin
 
@@ -38,7 +38,7 @@ You can create offboarding requests for the following AI asset types:
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  If you have the AI asset owner \(sn\_ai\_asset\_mgmt.ai\_asset\_owner\) role, create an offboarding request.
 

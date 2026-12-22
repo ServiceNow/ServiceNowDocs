@@ -38,7 +38,7 @@ Roles are hierarchical. A role grants everything it contains, so assigning playb
 |delegated\_developer|Granted automatically when a user is assigned as a delegated developer. Grants access to all activity definitions through the default content filtering rule.|None|
 |playbook.write.public\_access|Create and edit public access playbooks. Users without this role have read-only access to them. Required for delegated developers as well.|None|
 |playbook.content\_author.public\_access|Edit the public access field on an activity definition.|None|
-|playbook.automation\_runner|The restricted runner that automations execute as in a public access playbook. Automations don't run with broad system access.|None|
+|playbook.automation\_user|The restricted user that automations execute as in a public access playbook. Automations don't run with broad system access.|None|
 
 ## Roles granted outside playbook administration
 

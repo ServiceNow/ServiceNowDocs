@@ -8,7 +8,7 @@ product: Industrial Workspace
 classification: industrial-workspace
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Configure, Industrial Workspace, Operational Technology]
 ---
 
@@ -17,6 +17,19 @@ breadcrumb: [Configure, Industrial Workspace, Operational Technology]
 Use the Industrial Workspace Admin guided setup to walk you through configuring the Hardware Vulnerability Assessment feature available on the Industrial Workspace menu.
 
 ## Before you begin
+
+**Important:** HVA assesses only the OT devices that have Firmware Installation \[cmdb\_firmware\_install\] records in the CMDB. The following Service Graph Connectors create these records when they import OT devices:
+
+-   Service Graph Connector for Microsoft Excel
+-   Service Graph Connector Integration for Claroty CTD
+
+If you add OT devices through a different integration, an import set, or manual entry, and that method doesn't create Firmware Installation records, HVA doesn't assess those devices.
+
+No assessment records are created for them, and they don't appear on any HVA tab.
+
+Before you start, verify that your OT devices have Firmware Installation \[cmdb\_firmware\_install\] records. For more information, see [Operational Technology Hardware Vulnerability Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-workspace/understanding-hwd-vuln-assessment.md).
+
+Verify that the Vulnerability Response Integration with NVD \(sn\_vul\_nvd\) application is installed. The **Install and Run NVD Integration** step of the guided setup requires this application. For more information, see [Install the Vulnerability Response Integration with the NIST National Vulnerability Database](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/security-management/install-nvd.md).
 
 Role required: admin
 

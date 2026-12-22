@@ -31,7 +31,7 @@ The following are the two ways to create crews:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Territories**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
 
 2.  From the territories list, open the territory for which you want to assign crews.
 

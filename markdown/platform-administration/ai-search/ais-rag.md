@@ -1,5 +1,5 @@
 ---
-title: AI Search RAG \(Retrieval-Augmented Generation\)
+title: AI Search RAG
 description: The AI Search RAG \(Retrieval-Augmented Generation\) capability provides a framework that enhances the search accuracy of AI Search results by using relevant indexed data to provide context for the LLM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/platform-administration/ai-search/ais-rag.html
@@ -7,18 +7,18 @@ release: australia
 product: AI Search
 classification: ai-search
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-04"
+reading_time_minutes: 2
 breadcrumb: [Semantic index configuration for indexed sources, Indexed sources, Configure, AI Search, Search administration, Configure core features, Administer the ServiceNow AI Platform]
 ---
 
-# AI Search RAG \(Retrieval-Augmented Generation\)
+# AI Search RAG
 
 The AI Search RAG \(Retrieval-Augmented Generation\) capability provides a framework that enhances the search accuracy of AI Search results by using relevant indexed data to provide context for the LLM.
 
 ## AI Search RAG overview
 
-RAG \(Retrieval Augmented Generation\) technology helps enhance search capabilities of your AI Search application by combining information retrieval with text generation. It includes the following steps:
+RAG technology helps enhance search capabilities of your AI Search application by combining information retrieval with text generation. It includes the following steps:
 
 -   **Indexing**
 
@@ -38,8 +38,6 @@ The AI Search RAG capability orchestrates the complete RAG process using compone
 -   Re-ranker: Uses LLM to further refine the ranking of retrieved results.
 -   Final Response: The output of the re-ranker is returned as the final response.
 
-The following diagram shows how AI Search RAG components work together.
-
 The AI Search RAG system works by first organizing data into a searchable format using specific indexing configurations. When a user asks a question, the system processes it and may rephrase the query for better understanding. It then searches for relevant information with the help of retriever and the re-ranker uses AI to arrange them in the most useful order. All of these steps work together under the guidance of a search profile to produce an accurate and context-rich answer for the user.
 
 ## Embedding model in AI Search RAG
@@ -48,9 +46,9 @@ AI Search RAG uses the advanced search methods, such as semantic or vector searc
 
 In a RAG system, the embedding model helps identify and retrieve relevant information from indexed sources. The retrieved content is represented as vectors and then passed to the LLM to help generate accurate responses. ServiceNow AI Search RAG uses the default ServiceNow Embedding \(E5\) model. It also supports additional third-party embedding models, such as Azure OpenAI Embedding and Gemini Text Embedding. You can also bring your own third-party hosted custom embedding model to create embeddings for your RAG use case.
 
-## Activating AI Search RAG \(Retrieval-Augmented Generation\)
+## Activating AI Search RAG
 
-AI Search RAG \(Retrieval-Augmented Generation\) functionality is provided by the AI Search RAG plugin \(sn\_ais\_rag\). This plugin is automatically activated for your instance when you install [Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/installing-generative-ai-controller.md) or any [ServiceNow Otto® application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/platform-now-assist-landing.md).
+AI Search RAG functionality is provided by the AI Search RAG plugin \(sn\_ais\_rag\). This plugin is automatically activated for your instance when you install [Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/installing-generative-ai-controller.md) or any [ServiceNow Otto® application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/platform-now-assist-landing.md).
 
 **Parent Topic:**[Semantic index configuration for indexed sources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ai-search/semantic-index-cfg-ais.md)
 

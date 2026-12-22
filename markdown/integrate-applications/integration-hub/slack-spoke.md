@@ -22,7 +22,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-The Slack spoke v1.9.3 is the latest version. For version history of the spoke, see [Slack spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-slack.html).
+The Slack spoke v1.9.5 is the latest version. For version history of the spoke, see [Slack spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-slack.html).
 
 ## Slack account requirements
 

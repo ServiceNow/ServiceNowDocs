@@ -129,5 +129,9 @@ Conditions used to filter spaces from the selected table. For more information a
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

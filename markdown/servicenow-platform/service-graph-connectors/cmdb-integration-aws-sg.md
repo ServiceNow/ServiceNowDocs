@@ -80,7 +80,7 @@ Import CI relationships established between virtual private clouds \(VPCs\), sub
 
 ## Additional resources
 
-See the following articles on the ServiceNow Community site for any additional information on the AWS set up:
+See the following articles on the ServiceNow Community site and the Now Support Knowledge Base for additional information on the AWS set up:
 
 -   [Service Graph Connector for AWS - Introduction](https://www.servicenow.com/community/cmdb-articles/service-graph-connector-for-aws-introduction/ta-p/2300757)
 -   [Service Graph Connector for AWS - Diagnostic Tool &amp; Troubleshooting Issues](https://community.servicenow.com/community?id=community_article&sys_id=668651e71bde4150c465ece6b04bcb23)

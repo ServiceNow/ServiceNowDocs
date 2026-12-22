@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/test-ai-asset-new.html
 release: australia
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-10"
 reading_time_minutes: 4
 breadcrumb: [AI Agent Studio, Enable AI experiences]
 ---
@@ -16,7 +16,7 @@ Manually test an AI agent or agentic workflow to verify it functions as defined 
 
 ## Before you begin
 
-If you don't have the roles necessary to pass the ACLs of the agentic AI asset and all of its tools, you will be notified that you don't have the necessary access and the test won't execute. The trace log can redirect you to the **Access Analyzer** for additional details.
+If you don't have the roles necessary to pass the ACLs of the agentic AI asset and its subcomponents, the test won't execute. You are notified that you don't have the necessary access. The trace log can redirect you to the **Access Analyzer** for additional details.
 
 Decide which records you will test against before you start. Identifiers like record numbers are not offered in the test dialog, and a test that refers to a record needs one that resolves on the instance. If your instance has no suitable records, you can load demo data.
 
@@ -26,7 +26,12 @@ Role required: sn\_aia.admin and either admin or at least one role required by t
 
 After you create an AI agent or agentic workflow, test it to verify the agentic AI asset functions as defined. A test shows what the agentic AI asset did, including which tools it called, in what order, and what it returned. The test doesn't tell you whether that behavior is correct. You need to judge that yourself.
 
-You can access the test interface from the node map view or from the guided setup. During a test, you can view a chat session, examine node and card expansions that show different agents or tools within an agentic AI asset, review the trace log containing execution information, and analyze test details.
+You can access the test interface from the node map view or from the setup. During a test, you can:
+
+-   view a chat session,
+-   examine node and card expansions that show different agents or tools within an agentic AI asset,
+-   review the trace log containing execution information, and
+-   analyze test details.
 
 ## Procedure
 
@@ -42,17 +47,13 @@ You can access the test interface from the node map view or from the guided setu
 
     **Note:** You can't test and evaluate the same agentic AI asset at the same time.
 
-5.  Select the AI agent or agentic workflow you want to test from the dropdown.
+5.  Select a test scenario, choose an objective, or write your own objective.
 
-6.  In the **Version** dropdown, select the version you want to test.
+    Test scenarios are configurable in the agentic AI asset's settings. Open the component from the node map to make changes.
 
-    See [Version control for AI agents and agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/version-control.md) for more information about creating and managing versions.
+    The objective should describe what you want your agentic AI asset to accomplish. If the objective refers to a record, the identifier, such as name or number, has to be present on the instance. For example, "help me resolve incident INC0001234." If you invent a record that doesn't exist with that identifier, the run fails when the lookup returns nothing.
 
-7.  Under **Objective for your test subject**, choose an objective or write your own.
-
-    Describe what you want your agentic AI asset to accomplish. If the objective refers to a record, the identifier, such as name or number, has to be present on the instance. For example, "help me resolve incident INC0001234." If you invent a record that doesn't exist with that identifier, the run fails when the lookup returns nothing.
-
-8.  Select **Run single test**.
+6.  Select **Run single test**.
 
     \[Omitted image "aias-test-modal.png"\] Alt text: Run a test modal showing test type selection between Single test and Evaluation, with objective options and text field to write custom objectives.
 

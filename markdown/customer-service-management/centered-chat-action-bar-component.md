@@ -18,6 +18,7 @@ The action bar on the CSM centered chat interaction record page includes the fol
 
 -   **Discuss**: Opens a pop-up window to start a Sidebar discussion.
 -   **Create Case**: Creates a new case record.
+-   **Create Incident**: Creates an Incident record from the interaction, opens the record in a subtab, and adds the record to the Related Tasks related list.
 -   **End Chat**: Ends the chat conversation.
 -   **Save**: Saves changes to the interaction record.
 -   **More Actions**: Perform additional actions such as creating a request or associating a record.
@@ -29,10 +30,10 @@ The action bar on the CSM centered chat interaction record page includes the fol
 
 The CSM centered chat interaction record page supports actions from the following Customer Service Management and CSM Configurable Workspace plugins:
 
--   Case Management Core \(com.sn\_customerservice\)
--   CRM Workspace Core \(com.snc.agent\_workspace.csm\)
+-   Customer Service \(com.sn\_customerservice\)
+-   CSM Workspace \(com.snc.agent\_workspace.csm\)
 -   CRM Workspace \(com.snc.uib.csm\_agent\_workspace\)
--   CSM Configurable Workspace Foundation \(com.snc.uib.cwf\_workspace\)
+-   CRM Workspace Foundation \(com.snc.uib.cwf\_workspace\)
 -   Major Issue Management \(com.sn\_majorissue\_mgt\)
 -   Customer Service with Service Management \(com.sn\_cs\_sm\)
 -   Customer Service with Request Management \(com.sn\_cs\_sm\_request\)

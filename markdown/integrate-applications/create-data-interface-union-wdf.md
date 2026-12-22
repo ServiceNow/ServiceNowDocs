@@ -21,7 +21,7 @@ Before you begin, verify the following:
 -   All source tables are discoverable in the Data Catalog.
 -   The source tables have compatible schemas. Columns that you map to the same target column must have compatible data types.
 -   For tables in external systems, a zero copy connector for each system is configured in Connect Hub. For setup instructions, see the [Zero copy connectors documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/zero-copy-connectors.md).
--   Role required: data\_product\_admin, delegated\_developer, df\_data\_steward, and delegatedadmin \(scope admin\)
+-   Role required: data\_product\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

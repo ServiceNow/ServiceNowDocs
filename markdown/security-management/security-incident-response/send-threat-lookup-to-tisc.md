@@ -40,7 +40,7 @@ Role required: sn\_si.analyst
 
     -   If the selected Threat Lookup observable isn't present in TISC, then in manual mode first the observable is created as observable source and then once source observable creates TISC observable record, the observable record will be automatically associated with the newly created observable. Also, selected threat lookup will also be pushed to the newly created threat lookup observable in manual mode.
     -   In an automatic mode, the observables will not be pushed if the observable is present, then the threat lookups will be pushed automatically. If the observables are not present, then the threat lookups will not be pushed.
-5.  A confirmation message is displayed that `The observable (1.9.78.242) for the selected threat lookup record does not exist in TISC. It will take sometime to create observable and to automatically associate the observable threat lookup record in TISC.`
+5.  A confirmation message is displayed that `The observable (1.9.78.242) for the selected threat lookup record does not exist in TISC. It will take some time to create observable and to automatically associate the observable threat lookup record in TISC.`
 
     Once this is processed and pushed, you can see the results.
 

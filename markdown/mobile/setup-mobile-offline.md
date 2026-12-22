@@ -38,7 +38,7 @@ Decide which mobile apps support offline mode to set the foundation for the enti
 
 4.  Under **Mobile push application**, select which app type the offline scheduled download should be associated with.
 
-    For more information, see [Configure scheduled offline caching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/scheduled-offline-caching.md).
+    For more information, see [Configure scheduled offline caching process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/scheduled-offline-caching.md).
 
 5.  Under **Settings**, select **Offline enabled**.
 

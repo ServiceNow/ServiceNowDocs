@@ -38,7 +38,7 @@ AI Authoring for Catalog Builder is a capability within the ServiceNow Otto for 
 
 5.  Verify that ServiceNow Otto for Creator is installed:
 
-    1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Features**.
+    1.  Navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**.
 
     2.  In the workflow list, select **Creator**.
 

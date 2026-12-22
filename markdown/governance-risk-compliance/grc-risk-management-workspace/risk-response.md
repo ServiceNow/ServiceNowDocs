@@ -23,6 +23,8 @@ After risks are assessed, the assessor determines how to approach those risks. T
 -   Avoid: Change the plan to completely avoid the risk.
 -   Transfer: Transfer or share the risk with a third party.
 
+The assessor is the user assigned to assess the risk. Risk users are the users assigned the risk response tasks.
+
 After an assessor identifies the appropriate risk response strategy, they can create risk response tasks and assign them to users with any of the following roles:
 
 -   sn\_grc.business\_user
@@ -66,6 +68,8 @@ Each strategy is explained as follows:
     -   Delete
 
 **Note:** The risk response workflow is not available for an object assessment.
+
+You can choose only one response strategy for a risk. Choosing a strategy doesn't lock the others.
 
 **Parent Topic:**[Advanced Risk Assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/governance-risk-compliance/grc-risk-management-workspace/advanced-risk-assessment.md)
 

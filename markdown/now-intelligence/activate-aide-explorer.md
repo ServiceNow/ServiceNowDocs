@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 3
+keywords: [AI Data Explorer, skill activation, now\_assist\_explorer\_user, configuration]
 breadcrumb: [Configure, AI Data Explorer, ServiceNow Otto for Platform Analytics, Platform Analytics]
 ---
 
@@ -18,9 +19,7 @@ Enable AI Data Explorer skills under AI skills for Data and Analytics to give us
 
 The correct Workflow Data Fabric entitlement is required.
 
-**Important:** These generative AI skills are turned on by default. The skills will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
-The Query Generation skills "analytics query generation" and "analytics insight generation" are required. To support queries on indicator data, the Query Generation skill "analytics query generation for indicators" is required. These skills are active by default. For more information, see [Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/enable-query-generation.md).
+This application calls Query Generation skills. Those skills are activated by default. Query Generation skills are not available in the AI Admin Hub.
 
 Role required: now\_assist\_explorer\_admin or higher
 
@@ -55,7 +54,7 @@ Assign the now\_assist\_explorer\_user role, and activate the AI Data Explorer s
 
 7.  Configure the analytics exploration skill.
 
-    1.  In the **Advanced options** page, you can activate record-level analysis, or indicator support.
+    1.  In the **Advanced options** page, you can activate [agentic mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/agentic-mode-overview.md),record-level analysis, or indicator support.
 
         For record-level analysis, you can also set which tables it applies to. For more information, see [Configure record level analysis in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/record-level-analysis.md) and [Deactivate indicator support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/aide-deactivate-indicator-support.md).
 

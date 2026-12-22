@@ -24,7 +24,7 @@ Role required: sn\_si.admin
 
 1.  Navigate to the Overview page to which you want to add the vulnerability significance gauge.
 
-2.  Click **Add content** in the top left corner of the page to open the widget selection control.
+2.  Select **Add content** in the top left corner of the page to open the widget selection control.
 
 3.  In the three selection boxes, make the selections depending on the gauge \(tree map or score report\) you want to add:
 
@@ -36,7 +36,7 @@ Role required: sn\_si.admin
         -   Performance Analytics
         -   Score
         -   Services with Vulnerability Significance
-4.  Click the location on the screen you want to add the gauge.
+4.  Select the location on the screen you want to add the gauge.
 
 5.  Close the **Add content** box.
 

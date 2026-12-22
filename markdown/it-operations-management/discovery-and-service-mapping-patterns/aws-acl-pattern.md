@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-03"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AWS Network ACL, AWS ACL discovery, AWS patterns, Network ACL pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -44,7 +44,7 @@ Discovery populates the data in the CMDB when running the Amazon AWS - ACL \(LP\
 
 ## CI relationships
 
-The Amazon AWS - ACL \(LP\) pattern creates the following relationships and references to support AWS Network ACL discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+The Amazon AWS - ACL \(LP\) pattern creates the following relationships to support AWS Network ACL discovery.
 
 |CI|Relationship|CI|
 |---|------------|---|

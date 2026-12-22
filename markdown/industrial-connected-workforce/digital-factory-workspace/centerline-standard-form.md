@@ -10,6 +10,7 @@ topic_type: reference
 last_updated: "2026-10-02"
 reading_time_minutes: 2
 breadcrumb: [Industrial Centerlines, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Centerline standard form

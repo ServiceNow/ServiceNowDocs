@@ -1,6 +1,6 @@
 ---
 title: ServiceNow AI Lens release notes
-description: With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.
+description: With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.AI assets are now turned off by default.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.With ServiceNow AI Lens, which is a ServiceNow Otto application, you can use generative AI to scan, extract, comprehend, and synthesize data to optimize your workflows. ServiceNow AI Lens was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/servicenow-lens-rn.html
 release: australia
@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2025-08-19"
 reading_time_minutes: 7
 keywords: [ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist, ai-now-assist]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # ServiceNow AI Lens release notes
@@ -47,6 +47,24 @@ See [ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 
 **Parent Topic:**[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/intelligent-experiences-rn-landing.md)
+
+## December 2026
+
+AI assets are now turned off by default.
+
+### What's new
+
+-   **New model provider**
+
+    ServiceNow AI Lens now supports NowLLM model provider for analyzing visual data.
+
+
+### What's changed
+
+-   **AI assets default OFF**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, and agentic workflows\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents and agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## August 2026
 

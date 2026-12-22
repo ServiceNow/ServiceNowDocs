@@ -29,11 +29,11 @@ Role required: sn\_si.analyst
 
 1.  Navigate to the security incident with the enriched process on which you want to invoke a procdump by clicking **All** &gt; **Security Incident** &gt; **Show Open Incidents**, and open a security incident.
 
-2.  Click the **Enrichment Data** tab.
+2.  Select the **Enrichment Data** tab.
 
-3.  Click the **Retrieve Running Processes** enrichment record.
+3.  Select the **Retrieve Running Processes** enrichment record.
 
-4.  Select the check boxes for the running processes you want to perform a procdump for, click the Actions on selected rows drop-down list at the bottom of the list, and click **Run Procdump**.
+4.  Select the check boxes for the running processes you want to perform a procdump for, select the Actions on selected rows drop-down list at the bottom of the list, and select **Run Procdump**.
 
     An **Initiated prodump workflow for selected process** message appears at the top of the list, and the **Security Incident Response - Run procdump** workflow executes.
 

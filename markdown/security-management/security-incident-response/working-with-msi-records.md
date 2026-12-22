@@ -27,7 +27,7 @@ The Major Security Incident Management \(MSIM\) UI actions are displayed on the 
 -   **[Propose as Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/propose-to-major-security-incident.md)**  
 Propose a security incident as a Major Security Incident \(MSI\).
 -   **[Promote to Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/promote-to-major-security-incident.md)**  
-Promote a security incident to major security incident.
+Promote a security incident to a major security incident.
 -   **[Link to Major Security Incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/link-to-major-security-incident.md)**  
 Link a security incident to a major security incident as child security incident\(s\).
 

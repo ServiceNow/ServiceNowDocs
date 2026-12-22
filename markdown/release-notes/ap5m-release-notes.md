@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-09-03"
 reading_time_minutes: 329
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia Patch 5m
@@ -17819,5 +17819,5 @@ New
 |Zoom extension for Omnichannel Callback|1.3.6|2025-07-31|
 |Zoom Spoke|4.6.2|2026-01-20|
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-10-27"
+last_updated: "2026-12-12"
 reading_time_minutes: 4
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -44,11 +44,13 @@ Sprints are created only for Agile Teams whose planning methodology is Scrum. Wh
 
     2.  In the **Create Planning Interval** modal, enter values in the **Name**, **Start date**, and **End date** fields.
 
-    3.  To create child Sprints for the Planning Interval at the same time, turn on **Create child entries on Sprint**, then enter the number of child Sprints and the Sprint length in days.
+    3.  To create child Sprints at the same time, turn on **Create child sprints**, then enter values in **Number of Sprints** and **Sprint duration \(days\)**.
 
         If the ART shares its planning calendar with sibling ARTs that already have Sprints, child Sprints are automatically created to match the existing calendar. In that case, you don't have to specify the count or length.
 
     4.  Select **Create**.
+
+        Create is unavailable while a required field is empty. When child Sprints are on, **Number of Sprints** must be from 1 to 30 and **Sprint duration \(days\)** must be at least 1.
 
     A Planning Interval is created for the selected ART with the dates you entered. If Agile Teams are associated with the ART, Sprints are created for those teams that align with the Planning Interval and its child spans. A confirmation message identifies the new iteration.
 
@@ -69,6 +71,8 @@ Sprints are created only for Agile Teams whose planning methodology is Scrum. Wh
     An Agile Team gets its Sprints from the parent ART's Planning Interval. Create a Sprint from the team-level Backlog only if the team needs a Sprint that doesn't align with the ART's Planning Interval, or if the team isn't yet linked to an ART calendar.
 
     If the parent ART has no Planning Interval, **Create Sprint** returns the error "Parent iteration does not exist. Create planning intervals first before creating sprints." Create a Planning Interval for the ART, and then create the Sprint.
+
+    If the Sprint calendar of the team has no Parent calendar, Sprint creation fails with the error "parent iteration does not exist." Set the **Parent** of that calendar to the Planning Interval calendar of the ART. For more information, see [Create a planning calendar in EAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/enterprise-agile-planning/create-planning-calendar-type-in-eap.md).
 
     1.  From the left navigation panel, select an Agile Team.
 

@@ -50,5 +50,7 @@ The approver is configured to review the scenario.
 **Related topics**  
 
 
+[Assign colors to different allocations]()
+
 [Install Workplace Central]()
 

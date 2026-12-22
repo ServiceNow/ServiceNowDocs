@@ -34,15 +34,15 @@ Role required: admin
 
 3.  Enter the following information.
 
-<table id="choicetable_wfd_v4x_3q"><thead><tr><th align="left" id="d577796e112">
+<table id="choicetable_wfd_v4x_3q"><thead><tr><th align="left" id="d588243e112">
 
 Field
 
-</th><th align="left" id="d577796e115">
+</th><th align="left" id="d588243e115">
 
 Value
 
-</th></tr></thead><tbody><tr><td id="d577796e121">
+</th></tr></thead><tbody><tr><td id="d588243e121">
 
 **Name**
 
@@ -50,7 +50,7 @@ Value
 
 Hello
 
-</td></tr><tr><td id="d577796e130">
+</td></tr><tr><td id="d588243e130">
 
 **Type**
 
@@ -58,7 +58,7 @@ Hello
 
 Script
 
-</td></tr><tr><td id="d577796e139">
+</td></tr><tr><td id="d588243e139">
 
 **Path**
 
@@ -66,7 +66,7 @@ Script
 
 Hello
 
-</td></tr><tr><td id="d577796e148">
+</td></tr><tr><td id="d588243e148">
 
 **Script**
 

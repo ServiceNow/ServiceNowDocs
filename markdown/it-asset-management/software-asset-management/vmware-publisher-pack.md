@@ -8,7 +8,7 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
@@ -24,7 +24,7 @@ You can collect and identify data for your VMware software installations by usin
 
 View your VMware license compliance position in the License usage view of the Software Asset Workspace. If any of your VMware software products are out of compliance, the License usage view provides corresponding remediation suggestions. For more information, see [License usage view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-workspace-workbench.md).
 
-View compliance analysis results for VMware in either the Software Publisher Analytics dashboard for VMware \(Software Asset Management classic application\) or the publisher overview for VMware, Inc. \(Software Asset Workspace\). For more information on the Software Publisher Analytics dashboard for VMware, see [Software Publisher Analytics dashboard for VMware in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-vmware.md). For more information on the publisher overview for VMware, Inc., see [Publisher overview for VMware, Inc. in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/publisher-overview-vmware.md).
+View compliance analysis results for VMware using the publisher overview for VMware, Inc. in Software Asset Workspace. For more information on the publisher overview for VMware, Inc., see [Publisher overview for VMware, Inc. in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/publisher-overview-vmware.md).
 
 ## VMware licensing
 
@@ -62,8 +62,6 @@ You can calculate licensing requirements for these software products by using th
 -   Per OSI: You must license the underlying physical and virtual servers on which you access the software product. Each server requires one right.
 -   Per Processor: You must license the processors on the underlying physical hosts. Each processor requires one right for every 32 cores.
 
--   **[Software Publisher Analytics dashboard for VMware in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/dashboard-vmware.md)**  
-View compliance analysis results related to VMware on the Software Publisher Analytics dashboard in the Software Asset Management classic application.
 -   **[Publisher overview for VMware, Inc. in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/publisher-overview-vmware.md)**  
 View license usage information related to VMware in the publisher overview for VMware, Inc. in the Software Asset Workspace.
 

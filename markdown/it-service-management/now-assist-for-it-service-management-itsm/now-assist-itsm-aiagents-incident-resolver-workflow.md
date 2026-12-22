@@ -19,6 +19,8 @@ Use the Investigate and recommend incident resolution AI agent team to get recom
 
 ## Investigate and recommend incident resolution agentic workflow overview
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 Using the Investigate and recommend incident resolution agentic workflow:
 
 1.  Check for related catalog items and select the most relevant item.

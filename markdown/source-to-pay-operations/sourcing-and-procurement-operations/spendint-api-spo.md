@@ -1,23 +1,28 @@
 ---
 title: SpendInt APIs
-description: SpendInt APIs allow external procurement systems to send catalog, pricing, order, shipment, and invoice data to ServiceNow, synchronizing procurement data from third-party systems.
+description: SpendInt APIs allow external procurement systems to send catalog, pricing, order, and shipment data to ServiceNow, synchronizing procurement data from third-party systems.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/sourcing-and-procurement-operations/spendint-api-spo.html
 release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-10-15"
-reading_time_minutes: 5
-keywords: [SpendInt API, inbound REST API, procurement integration, Source-to-Pay Integration Framework, catalog ingestion, price updates, order acknowledgements, shipment updates, invoice ingestion, sn\_spend\_intg]
+last_updated: "2026-11-26"
+reading_time_minutes: 6
+keywords: [SpendInt API, inbound REST API, procurement integration, Source-to-Pay Integration Framework, catalog ingestion, price updates, order acknowledgements, shipment updates, sn\_spend\_intg]
 breadcrumb: [Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # SpendInt APIs
 
-SpendInt APIs allow external procurement systems to send catalog, pricing, order, shipment, and invoice data to ServiceNow, synchronizing procurement data from third-party systems.
+SpendInt APIs allow external procurement systems to send catalog, pricing, order, and shipment data to ServiceNow, synchronizing procurement data from third-party systems.
 
 The Source-to-Pay Integration Framework provides the SpendInt API in the **sn\_spend\_intg** namespace. The API supports data-level, asynchronous integrations where external systems send updates to ServiceNow after the source system changes data.
+
+## Before you begin
+
+Register the supplier in Third-Party Registration with **SpendInt API** selected. For more information, see [Third‑party registration for PIF and PFTF integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/third-party-registration-for-pif-pftf.md).
 
 ## Purpose and usage
 
@@ -27,20 +32,100 @@ SpendInt APIs are appropriate when procurement data is created or managed outsid
 
 A dedicated SpendInt endpoint under the `/api/**sn\_spend\_intg**/spendint` path handles each inbound procurement scenario.
 
-|Data scenario|Purpose|SpendInt API|
-|-------------|-------|------------|
-|Catalog ingestion|Create or update supplier products, product models, categories, and related attributes|`POST /**sn\_spend\_intg**/spendint/catalog`|
-|Price updates|Update pricing for existing supplier product records|`POST /**sn\_spend\_intg**/spendint/price`|
-|Availability updates|Update product availability or stock information|`POST /**sn\_spend\_intg**/spendint/availability`|
-|Order acknowledgements|Send order confirmation details after a purchase is submitted|`POST /**sn\_spend\_intg**/spendint/orderack`|
-|Shipment updates|Send shipping and delivery status for orders|`POST /**sn\_spend\_intg**/spendint/shipment`|
-|Invoice ingestion|Send invoice data generated in external systems into ServiceNow|`POST /**sn\_spend\_intg**/spendint/invoice`|
+**Important:** The Spend Invoice API \(`POST /**sn\_spend\_intg**/spendint/invoice`\) is not supported. To create invoices from external systems, use the [AP Invoice API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/ap-invoice-api.md).
 
-For details about individual APIs, request payloads, and field mappings, see the [SpendInt API reference documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md).
+<table><thead><tr><th>
+
+Data scenario
+
+</th><th>
+
+Purpose
+
+</th><th>
+
+SpendInt API
+
+</th></tr></thead><tbody><tr><td>
+
+Catalog ingestion
+
+</td><td>
+
+Create or update supplier products, product models, categories, and related attributes
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/catalog`
+
+</td></tr><tr><td>
+
+Price updates
+
+</td><td>
+
+Update pricing for existing supplier product records
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/price`
+
+</td></tr><tr><td>
+
+Availability updates
+
+</td><td>
+
+Update product availability or stock information
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/availability`
+
+</td></tr><tr><td>
+
+Order acknowledgements
+
+</td><td>
+
+Send order confirmation details after a purchase is submitted
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/orderack`
+
+</td></tr><tr><td>
+
+Shipment updates
+
+</td><td>
+
+Send shipping and delivery status for orders
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/shipment`
+
+</td></tr><tr><td>
+
+Invoice ingestion
+
+</td><td>
+
+Send invoice data generated in external systems into ServiceNow.
+
+ **Important:** The Spend Invoice API \(`POST /**sn\_spend\_intg**/spendint/invoice`\) is not supported. To create invoices from external systems, use the [AP Invoice API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/ap-invoice-api.md).
+
+</td><td>
+
+`POST /**sn\_spend\_intg**/spendint/invoice`
+
+</td></tr></tbody>
+</table>For details about individual APIs, request payloads, and field mappings, see the [SpendInt API reference documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/spendint-api.md).
 
 ## Data processing
 
-SpendInt endpoints receive inbound payloads and write them to integration staging tables managed by the Source-to-Pay Integration Framework. The framework then validates and transforms the data into the appropriate procurement records, such as products, orders, shipments, or invoices.
+SpendInt endpoints receive inbound payloads and write them to integration staging tables managed by the Source-to-Pay Integration Framework. The framework then validates and transforms the data into the appropriate procurement records, such as products, orders, or shipments.
 
 This design separates data ingestion from record creation, allowing consistent handling of supplier data across integration scenarios.
 
@@ -70,13 +155,48 @@ The structure of the payload, not the endpoint, determines how the request is pr
 -   `products`: catalog payload. Price and availability updates are also sent in the catalog payload format.
 -   `sales_order_lines`: order acknowledgement payload.
 -   `shipment_lines`: shipment payload.
--   `invoice_lines`: invoice payload.
+-   `invoice_lines`: invoice payload. Not supported. See the important note above the endpoints table.
 
 A catalog payload must include the `customer_id`, `catalog_id`, `supplier_id`, and `products` attributes. A successful request returns a 200 response with `{"response": "success"}`. If the request is not valid, the response is a 400 error with a list of messages.
 
 Punchout suppliers use separate endpoints under `/api/sn_spend_intg/punchout/{supplier sys_id}` for the order message, order confirmation, and shipping confirmation.
 
-**Parent Topic:**[Integrate Sourcing and Procurement Operations with other applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/integrating-spo.md)
+## System properties
+
+<table><thead><tr><th>
+
+Property
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+`sn_spend_intg.rest.payload.processor.factory`
+
+Type: String
+
+Default value: `DefaultPayloadProcessorFactory`
+
+</td><td>
+
+Specifies a custom payload processor factory class. Change it only if you want to use custom processors.
+
+</td></tr><tr><td>
+
+`sn_spend_intg.third_party_integration.error.batch_size`
+
+Type: Integer
+
+Default value: `100`
+
+</td><td>
+
+The maximum number of import errors in each outbound error record.
+
+</td></tr></tbody>
+</table>**Parent Topic:**[Integrate Sourcing and Procurement Operations with other applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/integrating-spo.md)
 
 **Related topics**  
 

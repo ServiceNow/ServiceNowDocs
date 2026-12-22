@@ -16,7 +16,7 @@ Create a governed data interface that combines rows from two or more source tabl
 
 ## Before you begin
 
-Role required: data\_product\_admin, df\_data\_steward, delegated\_developer, and delegatedadmin \(scope admin\)
+Role required: data\_product\_author, delegated\_developer, and delegatedadmin \(scope admin\)
 
 ## Procedure
 

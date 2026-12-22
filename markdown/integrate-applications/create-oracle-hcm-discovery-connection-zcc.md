@@ -20,7 +20,7 @@ Establish a zero copy connection to an external Oracle HCM account in Zero Copy 
 2.  Install the REST Config Framework plugin.
 3.  Install the Oracle HCM plugin.
 
-The Oracle HCM \(Discovery\) connector appears in the Zero Copy Connector Hub UI only after both plugins are installed.
+The Oracle HCM connector appears in the Zero Copy Connector Hub UI only after both plugins are installed.
 
 Role required: df\_connection\_admin
 
@@ -38,7 +38,7 @@ Work with your data source admin to create a connection to Oracle HCM.
 
     -   Navigate to **All** &gt; **Zero Copy Connector Hub** &gt; **Available connectors** &gt; **Primary connectors**.
     -   Navigate to **Admin** &gt; **Zero Copy Connector Hub** &gt; **Available connectors** &gt; **Primary connectors**.
-2.  Find the Oracle HCM \(Discovery\) connector and select **Connect**.
+2.  Find the **Oracle HCM \(Discovery\)** connector and select **Connect**.
 
 3.  On the form, fill in the fields.
 

@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2025-12-16"
 reading_time_minutes: 1
 breadcrumb: [Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Virtual Agent API

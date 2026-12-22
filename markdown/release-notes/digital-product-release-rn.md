@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [Digital Product Release release notes, DPR release notes, Digital Product Release release notes]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Digital Product Release release notes

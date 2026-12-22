@@ -180,7 +180,7 @@ Be familiar with the exact service structure: sys\_id of each CI comprising the 
 
 </td></tr><tr><td>
 
-[Populate an application service using the Manual method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/populate-app-service-manual.md) Create a manual application service with one CI only: the entry point. To populate a manually created application service, add other CIs manually as described in [Manually add CIs to an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md).
+[Populate an application service using the Manual method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/populate-app-service-manual.md) Create a manual application service with one CI only: the entry point. To populate a manually created application service, add other CIs manually as described in [Manually add CIs to a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md).
 
  Alternatively, create and populate manual application services by [converting business services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/convert-bus-to-app-svc-intro.md) created in the CMDB and stored in \[cmdb\_ci\_service\].
 

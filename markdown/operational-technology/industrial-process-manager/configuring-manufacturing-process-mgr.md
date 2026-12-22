@@ -1,6 +1,6 @@
 ---
-title: Configure the Industrial Process Manager
-description: Configure the Industrial Process Manager application so that you can create the Equipment Model data foundation that is required for the ServiceNow Operational Technology solution.
+title: Industrial Process Manager configuration
+description: The Industrial Process Manager application creates the equipment model data foundation required for the ServiceNow Operational Technology \(OT\) solution.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/industrial-process-manager/configuring-manufacturing-process-mgr.html
 release: australia
@@ -12,15 +12,11 @@ reading_time_minutes: 3
 breadcrumb: [Industrial Process Manager, Operational Technology]
 ---
 
-# Configure the Industrial Process Manager
+# Industrial Process Manager configuration
 
-Configure the Industrial Process Manager application so that you can create the Equipment Model data foundation that is required for the ServiceNow® Operational Technology solution.
+The Industrial Process Manager application creates the equipment model data foundation required for the ServiceNow Operational Technology \(OT\) solution.
 
-**Note:**
-
-If you have the admin role, you can use the Industrial Guided Setup to lead you through the setup of the Industrial Process Manager application.
-
-To access the Guided Setup, navigate to **Industrial Workspace Admin** &gt; **Guided Setup**.
+**Note:** If you have the admin role, you can use the Industrial Guided Setup to lead you through the setup of the Industrial Process Manager application. To access the Guided Setup, navigate to **Industrial Workspace** &gt; **Admin** &gt; **Guided Setup**.
 
 <table id="table_dt5_rxj_4nb"><thead><tr><th>
 
@@ -44,15 +40,15 @@ Installs the Industrial Process Manager application and supporting plugins.
 
 </td><td>
 
-Assigns roles to control the actions that are available for each user.
+Assigns roles to control available actions for each user.
 
 </td></tr><tr><td>
 
-3. Populate a Microsoft Excel spreadsheet for Service Graph Connector import.
+3. Populate a Microsoft Excel spreadsheet for Service Graph Connector Connector import.
 
 </td><td>
 
-Creates and populates a Microsoft Excel spreadsheet with your existing ISA-95 Equipment Model data for upload to the ServiceNow AI Platform.
+Creates and populates a Microsoft Excel spreadsheet with your existing ISA-95 equipment model data for upload to the ServiceNow AI Platform.
 
 </td></tr><tr><td>
 
@@ -60,15 +56,15 @@ Creates and populates a Microsoft Excel spreadsheet with your existing ISA-95 Eq
 
 </td><td>
 
-Uploads your existing ISA-95 Equipment Model data to the Configuration Management Database \(CMDB\).
+Uploads your existing **ISA-95 Equipment Model** data to the Configuration Management Database \(CMDB\).
 
 </td></tr><tr><td>
 
-5. Install Service Graph\[service-graph\] connectors that are provided by ServiceNow® partners, and import the equipment model data using the integrations.
+5. Install Service Graph connectors that are provided by ServiceNow partners, and import the equipment model data using the integrations.
 
 </td><td>
 
-Installs ServiceNow connectors that are provided by partners as they become available in the ServiceNow® Store, and imports equipment model data.
+Installs ServiceNow connectors that are provided by partners when they are available in the ServiceNow Store, and imports equipment model data.
 
 </td></tr><tr><td>
 
@@ -87,7 +83,7 @@ Optional: [Automate mapping of OT devices](https://raw.githubusercontent.com/Ser
 Automates mapping of OT devices to the production process. **Note:** Enabling the mapping feature requires the following plugins:
 
 -   [Operational Technology Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-manager/operational-technology-manager.md)
--   [Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/industrial-process-manager-overview.md)
+-   Industrial Process Manager
 
 </td></tr></tbody>
 </table>-   **[Install the Industrial Process Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/install-manufacturing-process-mgr.md)**  
@@ -98,8 +94,8 @@ After you install the application and related plugins, you can use the Industria
 Assign roles to your users so that you can control their access to the features, capabilities, and data in the Industrial Process Manager application.
 -   **[View and edit OT system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/view-and-edit-ot-system-properties.md)**  
 View and edit all of the Operational Technology \(OT\) related system properties for different applications.
--   **[Defining equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)**  
-Create templates that you can assign to the equipment model entities that you created in the ServiceNow AI Platform. You can use these templates to characterize an equipment model or structure the data that describes your physical industrial facility by grouping similar types of equipment model entities.
+-   **[Equipment model templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/defining-equipment-model-templates.md)**  
+Equipment model templates group similar types of equipment model entities to structure the data that describes your physical industrial facility.
 -   **[Importing equipment model data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/importing-isa95-equipment-model-etl.md)**  
 The scheduled import function enables you to import your existing equipment model data from a populated Microsoft Excel flat-file spreadsheet. You can use it to import your ISA-95 Equipment Model data to the Configuration Management Database \(CMDB\).
 -   **[Manage equipment model site access for non-administrators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/industrial-process-manager/create-user-criteria-for-equipment-model-entity-site-users.md)**  

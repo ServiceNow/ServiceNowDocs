@@ -24,7 +24,7 @@ Role required: oauth\_admin
 
 Mapping a Microsoft Teams Application Registry after creation automatic creates an OIDC Application Registry as a part of the self-configured app setup. If this automatic creation fails, issues occur in processing call backs that might cause meeting information not to be updated in real time.
 
-For more information, see [Create a Microsoft Teams application registry entry to connect the created app to ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/create-app-registry-entry.md) and [Update the records in the Microsoft Teams Configuration page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/map-app-reg-cred-alias-ms-teams-config.md).
+For more information, see [Create a Microsoft Teams application registry entry for ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/create-app-registry-entry.md) and [Update the records in the Microsoft Teams Configuration page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/map-app-reg-cred-alias-ms-teams-config.md).
 
 ## Procedure
 
@@ -52,7 +52,7 @@ For more information, see [Create a Microsoft Teams application registry entry t
 
     7.  For the **Redirect URL** valuesas **invalid\_value** \(This value is not relevant\).
 
-    8.  Right-click the form header and select **Save**.
+    8.  Select and hold \(or right-click\) the form header, and then select **Save**.
 
     By default, an OAuth Entity profile is created. Ensure the **Grant Type** is **Client Credentials**.
 
@@ -66,12 +66,12 @@ For more information, see [Create a Microsoft Teams application registry entry t
 
     3.  Enter `https://api.botframework.com/.default` as the OAuth scope.
 
-    4.  Right-click the form header and select **Save**.
+    4.  Select and hold \(or right-click\) the form header, and then select **Save**.
 
 
 ## What to do next
 
-[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md).
+[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md).
 
 **Parent Topic:**[Integrating Notify connector self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/setup-notify-ms-teams-single-tenant.md)
 

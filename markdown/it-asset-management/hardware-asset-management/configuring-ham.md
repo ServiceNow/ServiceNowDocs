@@ -20,6 +20,8 @@ Configure Hardware Asset Management to have centralized asset data for accurate 
 
 Here's an overview of the process for configuring Hardware Asset Management.
 
+**Note:** To know more about HAM tables, workflows, and better together solutions, see [Hardware Asset Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/hardware-asset-management/ham-architecture.md).
+
 <table id="table_wqh_n4l_2yb"><thead><tr><th>
 
 Step

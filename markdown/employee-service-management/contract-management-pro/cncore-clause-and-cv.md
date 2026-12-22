@@ -7,9 +7,11 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure contract templates, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure dynamic clauses for contract templates
@@ -41,12 +43,12 @@ As a contract configurator, create a clause variation to use in a contract templ
 -   **[Add metadata to a clause using add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-add-meta-cls-addin.md)**  
 As a contract configurator, add metadata to pre-fill information that will be placed in the contract document.
 
-**Parent Topic:**[Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-document-templates.md)
+**Parent Topic:**[Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-document-templates.md)
 
 **Related topics**  
 
 
-[Creating a contract template using Microsoft Word add-in]()
+[Create contract template using Word add-in]()
 
 [Create contract template by manually adding content controls]()
 

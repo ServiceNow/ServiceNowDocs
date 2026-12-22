@@ -7,7 +7,7 @@ release: australia
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 5
 breadcrumb: [Manage IP addresses, Inventory number allocation, Define inventory records, Use, Telecommunications Network Inventory]
 ---
@@ -99,7 +99,7 @@ Current life-cycle status. This field is automatically set to **In Use**. **Note
 
     If the CIDR fails validation, an inline error message is displayed beneath the CIDR field. Correct the CIDR and resubmit. On successful submission, the system navigates to the new IP Address Block record. The record shows three tabs: Details, IP Subnetwork, and Packs.
 
-6.  Create attributes for this IP Address Block by selecting **Set Inventory Attributes**.
+6.  To add network inventory attributes to this IP Address Block, select **Set Inventory Attributes**.
 
     When you select Set Inventory Attributes, the system creates a TNI CI Attributes record. The record is created in the CI table and in the CI Attributes tables, and linked to the CI record.
 
@@ -136,4 +136,6 @@ You can also review or update the fields, create a related tab record, or delete
 [IP Address Block form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/ip-address-block-form.md)
 
 [Create a managed network](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/create_managed_network.md)
+
+[Create an IP Address Block by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-address-block-by-using-a-change-request.md)
 

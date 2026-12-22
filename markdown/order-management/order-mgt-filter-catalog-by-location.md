@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-04-13"
 reading_time_minutes: 1
 breadcrumb: [Creating orders, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Filter product catalog by location

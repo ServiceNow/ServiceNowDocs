@@ -11,6 +11,7 @@ last_updated: "2026-10-24"
 reading_time_minutes: 3
 keywords: [Virtual Agent, Designer, AI Agents]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Managing AI agents in Assistant Designer

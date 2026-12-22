@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/access-build-agent.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-04"
+last_updated: "2026-12-02"
 reading_time_minutes: 6
 keywords: [Build Agent, ServiceNow Studio, ServiceNow IDE, access, development, AI agent, chat panel, Personal Developer Instance, PDI, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
+category: task
 ---
 
 # Accessing Build Agent in ServiceNow Studio
@@ -17,20 +19,22 @@ Build Agent is available in ServiceNow Studio for UI-first, declarative workflow
 
 ## Opening Build Agent
 
-When you open ServiceNow Studio, the central chat area on the home page is where you chat with Build Agent to start a new conversation.
+When you open ServiceNow Studio, the central chat area on the home page is where you chat with Build Agent to start a new chat.
 
 \[Omitted image "ba-sns-panel-left.png"\] Alt text: Home screen in ServiceNow Studio with the Build Agent panel open. For a description of the interface panels, refer to the surrounding text.
 
-To open an existing conversation, select the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel. The Build Agent panel then opens on the left.
+To open an existing chat, select the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel. The Build Agent panel then opens on the left.
 
 \[Omitted image "ba-sns-full-page-chat.png"\] Alt text: ServiceNow Studio home screen with a Build Agent prompt input area, Recents panel, Recent chats panel, and Plans panel listing example plans with statuses.
 
 **Note:**
 
--   Currently, only admins have permissions to use Build Agent.
+-   Currently, only adminsand users with the delegated admin permission have permissions to use Build Agent.
+-   Users who have the delegated admin permission can use Build Agent only for the application scopes that they administer. To give a delegated developer access, grant the delegated admin permission for the scopes that the developer works on. For more information, see [ServiceNow Studio personas and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/servicenow-studio-classic/sn-studio-personas-roles.md).
 -   You must have the correct plugins installed to access Build Agent. For more information, see [Install Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/install-build-agent.md).
+-   An admin must turn on the Build Agent and Build Agent Preprocessor skills in AI Admin Hub before you can use Build Agent. For more information, see [Install Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/install-build-agent.md).
 
-You can start a Build Agent session with an active working set already loaded by right-clicking an artifact in the ServiceNow AI Platform, which displays a list of related metadata that you can edit. Then select the **Configure** option, which opens the record in ServiceNow Studio. From there, you can start a new Build Agent conversation about what you want to do with the metadata.
+You can start a Build Agent session with an active working set already loaded by right-clicking an artifact in the ServiceNow AI Platform, which displays a list of related metadata that you can edit. Then select the **Configure** option, which opens the record in ServiceNow Studio. From there, you can start a new Build Agent chat about what you want to do with the metadata.
 
 ## Build Agent environments
 
@@ -59,22 +63,22 @@ Your choice on where to access Build Agent depends on your role and workflow.
 |Best fit|Iterative configuration, edits, low-code delivery|Greenfield app creation, deep refactors, debugging, multi-artifact edits|
 |Dependencies|Uses the ServiceNow Studio agentic experience layer and metadata explorers|Relies on the ServiceNow IDE workspace, file and metadata explorers, and build pipeline|
 
-**Note:** You can do conversational checkpoints with Build Agent and roll back to the last conversation checkpoint in both ServiceNow Studio and the ServiceNow IDE.
+**Note:** You can do chat checkpoints with Build Agent and roll back to the last checkpoint in both ServiceNow Studio and the ServiceNow IDE.
 
-Build Agent is available in both ServiceNow Studio and the ServiceNow IDE, but each environment emphasizes a different development style. ServiceNow Studio provides a guided, UI-first experience that focuses on metadata creation and controlled, iterative changes. The ServiceNow IDE provides a code-first experience with an autonomous agent capable of generating and modifying full-stack applications through conversational prompts.
+Build Agent is available in both ServiceNow Studio and the ServiceNow IDE, but each environment emphasizes a different development style. ServiceNow Studio provides a guided, UI-first experience that focuses on metadata creation and controlled, iterative changes. The ServiceNow IDE provides a code-first experience with an autonomous agent capable of generating and modifying full-stack applications through chat prompts.
 
 Choose the environment based on your skill set and the type of work:
 
 -   ServiceNow Studio: Low-code builders and admins who prefer declarative, metadata-driven workflows with previews, diffs, and guardrails.
--   ServiceNow IDE: Pro-code developers who need conversational, code-centric generation, advanced customization, and end-to-end build and deploy steps.
+-   ServiceNow IDE: Pro-code developers who need chat-based, code-centric generation, advanced customization, and end-to-end build and deploy steps.
 
-## Handing off ServiceNow Otto conversations to Build Agent
+## Handing off ServiceNow Otto chats to Build Agent
 
-You can continue a ServiceNow Otto conversation from another product in Build Agent without repeating your intent. When ServiceNow Otto detects that you want to build or modify an application, it creates a handoff record. ServiceNow Studio then uses that handoff record to open Build Agent with your conversation context already loaded.
+You can continue a ServiceNow Otto chat from another product in Build Agent without repeating your intent. When ServiceNow Otto detects that you want to build or modify an application, it creates a handoff record. ServiceNow Studio then uses that handoff record to open Build Agent with your chat context already loaded.
 
-The handoff record stores a versioned summary of the conversation and a reference to the full transcript. ServiceNow Studio reads the handoff record and opens Build Agent with the summary pre-filled as an editable prompt in the chat panel. When that happens, Build Agent doesn't run automatically. You must review and edit the pre-filled prompt before submitting it. The full ServiceNow Otto transcript is attached to the session so you can reference details from the original conversation that the summary doesn't include.
+The handoff record stores a versioned summary of the chat and a reference to the full transcript. ServiceNow Studio reads the handoff record and opens Build Agent with the summary pre-filled as an editable prompt in the chat panel. When that happens, Build Agent doesn't run automatically. You must review and edit the pre-filled prompt before submitting it. The full ServiceNow Otto transcript is attached to the session so you can reference details from the original chat that the summary doesn't include.
 
-**Note:** To use conversation handoff:
+**Note:** To use chat handoff:
 
 -   You must have access to both ServiceNow Otto® and Build Agent.
 -   You must be working in ServiceNow Studio.

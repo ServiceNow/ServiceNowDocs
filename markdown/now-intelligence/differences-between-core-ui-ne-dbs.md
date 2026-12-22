@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 3
-keywords: [What's the difference between old and new dashboards]
+keywords: [Core UI dashboards, Platform Analytics dashboards, unified analytics]
 breadcrumb: [Explore, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

@@ -11,6 +11,7 @@ last_updated: "2026-05-13"
 reading_time_minutes: 2
 keywords: [Conversational, Subflow, Virtual Agent, Designer, GenAI]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Managing conversational subflows in Assistant Designer

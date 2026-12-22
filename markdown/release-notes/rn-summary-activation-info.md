@@ -1,16 +1,16 @@
 ---
-title: Activation information for all Australia features and products
+title: Activation information
 description: Cumulative release notes summary on activation information for Australia features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/rn-summary-activation-info.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 62
-breadcrumb: [Release notes summaries for Australia features, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Activation information for all Australia features and products
+# Activation information
 
 Cumulative release notes summary on activation information for Australia features and products.
 
@@ -180,14 +180,6 @@ Install Advanced Approval Management by requesting it from the ServiceNow Store.
 
 </td></tr><tr><td>
 
-Advanced Approval Management AI
-
-</td><td>
-
-Install Advanced Approval Management AI by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
-</td></tr><tr><td>
-
 Advanced Risk
 
 </td><td>
@@ -317,7 +309,7 @@ Build Agent and Autonomous Engineer
 
 </td><td>
 
-Build Agent is a ServiceNow AI Platform feature that is active by default. You must install Autonomous Engineer.
+Build Agent is a ServiceNow AI Platform feature that is active by default. You must install Autonomous Engineer. In AI Admin Hub, you must also turn on the Build Agent Premium, Build Agent Preprocessor skills, and the Autonomous Engineer skills.
 
 **Note:** Build Agent is dependent on ServiceNow Otto for Creator. For more information, see [ServiceNow Otto for Creator release notes](). Autonomous Engineer is dependent on Build Agent.
 
@@ -714,11 +706,11 @@ Access the Employee Slate setup experience through the profile icon to configure
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
-Enable Employee Slate for ITSM by setting up Moveworks for Employee Slate and enabling the Employee Slate for ITSM plugin. For more information, see [Configure Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/configure-employeeworks-itsm.md).
+EmployeeWorks Web App for ITSM is available with activation of the ITSM Employee Slate for Moveworks plugin. For details, see [Configure EmployeeWorks Web App for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/configure-employeeworks-itsm.md).
 
 </td></tr><tr><td>
 
@@ -726,7 +718,7 @@ Encryption
 
 </td><td>
 
-Platform Encryption is available with activation of the com.glide.encryption.external\_kms, which requires a separate subscription. For details, see [Encryption and Key Management subscription bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/encryption-sku.md).
+Platform Encryption is available with activation of the com.glide.encryption.external\_kms, which requires a separate subscription. For details, see Encryption and Key Management subscription bundle.
 
 </td></tr><tr><td>
 
@@ -1073,7 +1065,7 @@ Key Management
 
 The Platform Encryption subscription bundle is a group commercial entitlement that includes Field Encryption Enterprise and Cloud Encryption.
 
-Field Encryption Enterprise is the unlimited license of Field Encryption. The Enterprise plugin is available with the activation of the com.glide.now.platform.encryption plugin. For details, see [Encryption and Key Management subscription bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/encryption-sku.md).
+Field Encryption Enterprise is the unlimited license of Field Encryption. The Enterprise plugin is available with the activation of the com.glide.now.platform.encryption plugin. For details, see Encryption and Key Management subscription bundle.
 
 </td></tr><tr><td>
 
@@ -1109,6 +1101,14 @@ Contact your ServiceNow account manager to get started with L1 IT Service Desk A
 
 **Note:** Domain separation is not supported on this version of L1 IT Service Desk AI Specialist.
 
+
+</td></tr><tr><td>
+
+Language Governance Center
+
+</td><td>
+
+Install Language Governance Center by requesting it from the ServiceNow Store. See [Language Governance Center on the ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/application/03226056b7125210a5e5911cde11a950). Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1159,14 +1159,6 @@ Live Connect
 Live Connect is a ServiceNow feature that is available with the activation of Live Connect plugin \(com.glide.rest.sqlapiserver\). The ServiceNow instance requires RaptorDB Professional entitlement to activate the Live Connect server-side plugin.
 
 The Live Connect client drivers are freely available for download by anyone with a valid account to the ServiceNow Store. However, the Live Connect client would not be able to connect to the ServiceNow instance until the server-side plugin is enabled. For more information, see [Install Live Connect on your ServiceNow instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/api-reference/web-services/install-sql-api-plugin.md).
-
-</td></tr><tr><td>
-
-Localization Workspace
-
-</td><td>
-
-Install Localization Workspace by requesting it from the ServiceNow Store. See [Localization Workspace on the ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/application/03226056b7125210a5e5911cde11a950). Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1351,22 +1343,6 @@ Install the following Operational Technology Discovery applications using the Se
 -   Discovery Collector
 
 Install Operational Technology Discovery by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/bundle/store-release-notes/page/release-notes/store/sn-store-release-notes.html).
-
-</td></tr><tr><td>
-
-Operational Technology Incident Management
-
-</td><td>
-
-Install Operational Technology Incident Management by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
-</td></tr><tr><td>
-
-Operational Technology Manager
-
-</td><td>
-
-Install Operational Technology Manager by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1601,14 +1577,6 @@ Install Recommended Actions for HRSD by requesting it from the ServiceNow Store.
 
 </td></tr><tr><td>
 
-Recommended Actions for Operational Technology Service Management \(OTSM\)
-
-</td><td>
-
-Install Recommended Actions for OTSM and AI Enhanced Recommended Actions for OTSM by requesting them from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
-</td></tr><tr><td>
-
 Recruitment workspace
 
 </td><td>
@@ -1795,8 +1763,16 @@ ServiceNow Lux Lab for VS Code
 
 -   ****
 
-Install ServiceNow Lux Lab for VS Code by requesting it from the Visual Studio Code Marketplace.
+Install ServiceNow Lux Lab for VS Code directly from the Visual Studio Code Marketplace.
 
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Advanced Approval Management
+
+</td><td>
+
+Install ServiceNow Otto for Advanced Approval Management by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1926,14 +1902,6 @@ Install ServiceNow Otto for OT Service Management by requesting it from the Serv
 
 </td></tr><tr><td>
 
-ServiceNow Otto for Setup
-
-</td><td>
-
-Install ServiceNow Otto for Setup by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
-</td></tr><tr><td>
-
 ServiceNow Otto for Software Asset Management \(SAM\)
 
 </td><td>
@@ -2003,6 +1971,14 @@ ServiceNow Vault
 </td><td>
 
 Install Vault Console, ServiceNow Otto for Vault and Vault Suite by requesting them from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+Install Setup Agent by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -2099,6 +2075,17 @@ Supplier Lifecycle Operations
 </td><td>
 
 Install Supplier Lifecycle Operations by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+</td></tr><tr><td>
+
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   ****
+
+An administrator must install the Surveys for EmployeeWorks app and configure the **Surveys** quick link for Employee Slate for Moveworks or Employee Slate for Now Assist. For details, see [Configure Surveys for EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/configure-surveys-employeeworks-itsm.md).
+
 
 </td></tr><tr><td>
 
@@ -2250,5 +2237,5 @@ Install Zero Copy Connector Hub by requesting it from the ServiceNow Store. Visi
 Zero Copy Connector Hub is also available with activation of the Zero Copy Connectors app \(sn\_data\_fabric\_zcc\), which requires a separate subscription. For details, see [Request Zero Copy Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/request-zcc.md).
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Australia features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/release-notes-summaries.md)
 

@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [Palo Alto Networks NGFW, installation, configuration]
 breadcrumb: [Palo Alto Networks Next-Generation Firewall integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -53,7 +54,7 @@ Set up any EDL profiles, security policy rules, and certificate profiles in Palo
 
 </td><td>
 
-Refer to Palo Alto Networks general documentation and requirements at the: [Paloalto Networks Documentation website](https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin).
+Refer to Palo Alto Networks general documentation and requirements at the: [Palo Alto Networks Documentation website](https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin).
 
 </td></tr><tr><td>
 

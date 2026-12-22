@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/renamed-entities.html
 release: australia
 topic_type: reference
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-11-19"
+reading_time_minutes: 2
 breadcrumb: [Reference, Customer Service Management]
 ---
 
@@ -59,4 +59,15 @@ The following foreign key field labels have been updated across impacted entitie
 |Responsibility Access Config|service\_organization|Service Organization|Business Organization|
 
 Also, the Business Location Service Portal has been renamed to Business Organization Support Portal.
+
+**Related topics**  
+
+
+[Service Model Foundation overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/csm-industry-data-model.md)
+
+[Using the Business Location Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/using-blsp-portal.md)
+
+[Using Business Location 360](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/using-the-business-location-360.md)
+
+[Outsourced Service Provider agent tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/customer-service-management/osp-agent-tasks.md)
 

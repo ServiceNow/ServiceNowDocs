@@ -20,11 +20,11 @@ After you clone your instance, you must reestablish the connection between the c
 
 Role required: admin
 
-The clone must be completed. For more information on cloning, see [Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/system-clone-landing.md).
+The clone must be completed. For more information on cloning, see .
 
 ## About this task
 
-After you clone your Service Exchange, the inbound and outbound connections move to an error or down state. You must reestablish the connection between provider and consumer target instances to promote proper functionality.
+After you clone an instance, Service Exchange disables the remote systems and sets the process sync definitions to inactive. The inbound and outbound connections move to an error or down state until you reactivate them. Reestablish the connection between the provider and consumer instances to resume data sync.
 
 ## Procedure
 
@@ -38,7 +38,17 @@ After you clone your Service Exchange, the inbound and outbound connections move
 
 4.  In the Process Sync Remote System Provider Instance page, select the **Validate and Activate Remote System** related links.
 
-5.  Activate inactive Capture Definitions.
+5.  Check for authentication errors.
+
+    1.  In the **Outbound Queue States** related list, look for records with status **Error** and Error Info **User Not Authenticated**.
+
+        **Note:** If any exist, upgrade the connection authorization. For V2.5.x or later.
+
+    2.  Set the Status of each errored record to **Ready**.
+
+    3.  Select **Validate and Activate Remote System** again.
+
+6.  Activate inactive Capture Definitions.
 
     1.  Navigate to **All** &gt; **IntegrationHub** &gt; **Remote Process Sync** &gt; **Process Sync Definitions**.
 
@@ -52,5 +62,5 @@ After you clone your Service Exchange, the inbound and outbound connections move
 
 [Reestablish connection after a clone for a provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-cloning-instances.md)
 
-[List of preservers and exclusions tables for cloning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-cloning.md)
+[Cloning instances with Service Exchange](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-cloning.md)
 

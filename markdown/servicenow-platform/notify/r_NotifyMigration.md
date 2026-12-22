@@ -1,6 +1,6 @@
 ---
 title: Migrating from Legacy Notify
-description: When migrating to Notify from the Legacy Notify functionality, several changes are made to the instance.
+description: Review the automatic changes that occur when you migrate from Legacy Notify to Notify, such as menu and module updates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/servicenow-platform/notify/r\_NotifyMigration.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Activate Notify, Configuring Notify, Notify, Manage service capabil
 
 # Migrating from Legacy Notify
 
-When migrating to Notify from the Legacy Notify functionality, several changes are made to the instance.
+Review the automatic changes that occur when you migrate from Legacy Notify to Notify, such as menu and module updates.
 
 If the Legacy Notify functionality is already enabled, several automatic changes occur when you activate Notify:
 
@@ -23,8 +23,8 @@ If the Legacy Notify functionality is already enabled, several automatic changes
 
     **Note:** The added modules are not the same modules that were in the Legacy Notify menu. Any customizations made to the Legacy Notify modules are not preserved.
 
--   The notify\_admin role allows access to Notify modules.
--   The notifynow\_admin role allows access to Legacy Notify modules.
+-   The notify\_admin role provides access to Notify modules.
+-   The notifynow\_admin role provides access to Legacy Notify modules.
 -   All workflow activities from the Legacy Notify application are moved to the **Legacy Notify** group.
 
 **Parent Topic:**[Activate Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/t_ActivateNotify.md)

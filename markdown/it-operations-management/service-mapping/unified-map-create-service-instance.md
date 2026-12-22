@@ -156,7 +156,7 @@ Parent service
 
 </td><td>
 
-Search for and select a parent application service. Use this field to establish hierarchical relationships and build logical context for your service instance.
+Search for and select a parent service instance. Use this field to establish hierarchical relationships and build logical context for your service instance.
 
  Single selection only. If you type text without selecting from the list, an error state appears \(red border\). The **Next** button is disabled until you select a valid option or clear the field.
 

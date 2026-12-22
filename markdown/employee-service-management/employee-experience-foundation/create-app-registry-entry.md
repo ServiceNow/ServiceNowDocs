@@ -1,5 +1,5 @@
 ---
-title: Create a Microsoft Teams application registry entry to connect the created app to ServiceNow instance
+title: Create a Microsoft Teams application registry entry for ServiceNow instance
 description: Register your Microsoft Teams application with your ServiceNow instance for OAuth authorization.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/employee-service-management/employee-experience-foundation/create-app-registry-entry.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Integrating Notify connector self-configured app with Microsoft Teams, Integration for Agent Experience, Setup for integrating self-configured apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
 ---
 
-# Create a Microsoft Teams application registry entry to connect the created app to ServiceNow instance
+# Create a Microsoft Teams application registry entry for ServiceNow instance
 
 Register your Microsoft Teams application with your ServiceNow instance for OAuth authorization.
 
@@ -54,7 +54,7 @@ Role required: admin
         4.  Copy the Directory \(tenant\) ID value.
         5.  Go to **Endpoints** &gt; **Get the OAuth 2.0 token endpoint \(v2\)**.
         6.  Replace `common` with the copied Directory \(tenant\) ID value.
-6.  Select **OAuth Entity Scopes** in related list and add a scope record
+6.  Select **OAuth Entity Scopes** in the related list and add a scope record.
 
     Set the following values:
 

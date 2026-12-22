@@ -7,7 +7,7 @@ release: australia
 topic_type: reference
 last_updated: "2026-08-19"
 reading_time_minutes: 1
-breadcrumb: [Available patches and hotfixes, Learn about the Australia release, Australia release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Australia Patch 4 Hotfix 4
@@ -21,7 +21,7 @@ The Australia Patch 4 Hotfix 4 release contains fixes to these problems.
     Build tag: glide-australia-02-11-2026\_\_patch4-hotfix4-08-13-2026
 
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -75,5 +75,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Australia security and notable fixes](https://www.servicenow.com/docs/r/release-notes/australia-security-notables.html)
 -   [All other Australia fixes](https://www.servicenow.com/docs/r/release-notes/australia-all-other-fixes.html)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/available-versions.md)
 

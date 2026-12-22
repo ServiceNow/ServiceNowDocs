@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 5
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # RPA Hub release notes
@@ -51,7 +51,7 @@ See [Learn about RPA suite of applications](https://raw.githubusercontent.com/Se
 
 -   **Browser requirements**
 
-    ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/browser-support.md).
+    ServiceNow workspaces don’t support mobile devices. For more information about the list of supported browsers, see Browser support.
 
 -   **Additional requirements**
 

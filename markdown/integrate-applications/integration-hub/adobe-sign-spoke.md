@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Adobe Sign spoke v2.11.0 is the latest version. For version history of the spoke, see [Adobe Acrobat Sign spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-adobe-sign.html).
+Adobe Sign spoke v2.11.2 is the latest version. For version history of the spoke, see [Adobe Acrobat Sign spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-adobe-sign.html).
 
 ## Spoke dependencies
 
@@ -34,6 +34,9 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 
 -   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   ServiceNow IntegrationHub Runtime \(com.glide.hub.integration.runtime\)
+-   Complex Object \(com.glide.cobject\)
+-   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
+-   ServiceNow IntegrationHub Action Template - Data Stream \(com.glide.hub.action\_type.datastream\)
 
 **Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 

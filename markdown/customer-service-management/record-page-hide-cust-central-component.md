@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/record-page-hide-cust-central-component.html
 release: australia
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Set up CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -41,6 +41,8 @@ The Customer Central installation can result in the Customer Activity and Custom
 
     -   Customer Activity default
     -   Customer Information default
+    **Note:** In UI Builder, the Customer Activity default variant is listed under the Customer History page.
+
 5.  In the Availability section, disable the **Active** check box.
 
 6.  Select **Save**.

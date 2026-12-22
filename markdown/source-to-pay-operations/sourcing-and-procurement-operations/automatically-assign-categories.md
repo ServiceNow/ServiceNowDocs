@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-07-28"
+last_updated: "2026-11-26"
 reading_time_minutes: 6
-breadcrumb: [Explore ServiceNow Otto for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+breadcrumb: [AI capabilities for SPO, ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Automatically assign categories during SR and PR creation
@@ -48,7 +49,7 @@ You can access the similarity definitions by navigating to **All** &gt; **Predic
 
 To use the solution definitions for both PRL and POL in your instance, open each definition and select **Update and Retrain**. This action ensures that the solution definitions are trained to meet your specific requirements. Any PR or SR with empty Product category and Spend category fields is updated using the latest model outputs.
 
-**Note:** Users with the category\_manager\_admin and now\_assist\_admin roles can update the solution definitions.
+**Note:** Users with the sn\_spend\_mgmt.category\_manager\_admin and sn\_nowassist\_admin.nsa\_admin can update the solution definitions.
 
 Both solution types retrain automatically based on configured training frequency. By default, the solution definitions run automatically once every seven days.
 
@@ -71,6 +72,10 @@ When both ML classification or similarity solutions and RAG semantic search retu
 
 These skills predict and update the **Product category** and **Spend category** fields on the PRLs for an SR or PR.
 
+The Spend categorization agent runs these skills as tools. To use this tier, turn on both skills and the Spend categorization agent. Use the skills when there isn't enough data for ML classification and RAG semantic search to predict a category. If the skills are off and no earlier tier returns a result, the **Product category** and **Spend category** fields stay empty, and users select the categories manually.
+
+Other category prediction paths, such as spend category validation, use ML classification and RAG semantic search only. The background rules that categorize purchase lines imported from integrations run only when the Spend categorization agent is on. If the agent is off, the rules skip the lines and write a warning. The lines are not categorized later when you turn the agent on.
+
 View these skills by navigating to **All** &gt; **AI Admin Hub** &gt; **Finance &amp; Supply Chain** &gt; **Sourcing and Procurement Operations**.
 
 ## How to configure
@@ -80,7 +85,6 @@ The following system properties control category prediction behavior:
 |Property|Description|Default value|
 |--------|-----------|-------------|
 |`sn_spend_gen_ai.spend_category_confidence_score_threshold`|Defines the confidence score threshold for predicting the Product category and Spend category fields. Set a value between 0 and 100.|80|
-|`sn_spend_gen_ai.enable_category_fallback_logic`|Enables LLM-based fallback \(Product category predictor and Spend category predictor skills\) for product and spend category prediction when both ML and RAG semantic search return no results. Configurable by users with the `sn_shop.procurement_administrator` role.|true|
 
 ## Product and spend category prediction logic
 
@@ -89,7 +93,7 @@ The Spend categorization agent uses a three-tier fallback chain to predict produ
 |Tier|Mechanism|Condition to advance to next tier|
 |----|---------|---------------------------------|
 |1|ML Classification and Similarity|Returns no result|
-|2|RAG Semantic Search|Returns no result and `sn_spend_gen_ai.enable_category_fallback_logic` is set to `true`|
+|2|RAG Semantic Search|Returns no result|
 |3|Product category predictor and Spend category predictor skills|None|
 
 **Note:** When a product category is already populated on a purchase request line \(PRL\), spend category candidates are filtered based on the spend-category-to-product-category mappings in the Spend Categories table. For more information, see [Map spend categories to product categories manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/map-spend-product-categories.md).

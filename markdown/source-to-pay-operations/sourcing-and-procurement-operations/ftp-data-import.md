@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
-reading_time_minutes: 2
+last_updated: "2026-11-26"
+reading_time_minutes: 3
 breadcrumb: [Procurement File Transfer Framework, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Import data using FTP server
@@ -19,11 +20,7 @@ Import a file from a local source, a remote network server, or another instance 
 ## Before you begin
 
 -   Understand the data import workflows and FTP functionality.
--   Ensure that you install and configure an FTP client.
--   Ensure that you install and configure MID Server in your ServiceNow instance to connect to the ERP server. See [Installing the MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/mid-server-installation.md) for details.
-
-    **Note:** The MID Server integration is required only for an ERP integration using SOAP services.
-
+-   Ensure that you have an SFTP server that holds the files, with its address, user name, and password.
 -   Ensure you have permissions to access and pull data from FTP.
 
 Role required: import\_admin or admin
@@ -37,6 +34,19 @@ Role required: import\_admin or admin
     The entire list of available data sources is displayed.
 
 3.  In the **Name** search field, enter **spend** to find and select the spend data sources you want to configure.
+
+    The shipped data sources are preset to **File**, **JSON**, **SFTP**, and port 22. You only enter **Server**, **Username**, **Password**, and **File path**, which ship blank. The application includes the following data sources:
+
+    |Data source|Staging table it loads|
+    |-----------|----------------------|
+    |Spend FTP Catalog Import|sn\_spend\_ftp\_intg\_catalog\_stage \(Inbound Catalog Stage\)|
+    |Spend FTP Price Import|sn\_spend\_ftp\_intg\_catalog\_stage \(Inbound Catalog Stage\)|
+    |Spend FTP Product Availability Import|sn\_spend\_ftp\_intg\_catalog\_stage \(Inbound Catalog Stage\)|
+    |Spend FTP Order Acknowledgement Import|sn\_spend\_ftp\_intg\_order\_ack\_stage \(Inbound Order Acknowledgement Stage\)|
+    |Spend FTP Shipment Import|sn\_spend\_ftp\_intg\_shipment\_stage \(Inbound Shipment Stage\)|
+    |Spend FTP Invoice Import|sn\_spend\_ftp\_intg\_invoice\_stage \(Inbound Invoice Stage\)|
+
+    After a file is loaded, the data source removes it from the SFTP server, so keep your own copy of the file.
 
 4.  On the form, fill in the fields:
 

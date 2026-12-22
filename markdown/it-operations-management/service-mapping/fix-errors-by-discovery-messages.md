@@ -9,7 +9,7 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
-breadcrumb: [Fix errors in individual application service maps, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Fix errors in individual service maps, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
 # Fix service mapping errors using discovery messages
@@ -18,13 +18,13 @@ Service Mapping does not offer semi-automated resolution options for errors that
 
 ## Before you begin
 
-Try fixing errors using semi-automated resolution options as described in [Fix errors in individual application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md).
+Try fixing errors using semi-automated resolution options as described in [Fix errors in individual service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md).
 
 Role required: service\_mapping\_admin
 
 ## About this task
 
-You can fix errors in individual application services at any time.
+You can fix errors in individual service instances at any time.
 
 ## Procedure
 
@@ -60,10 +60,10 @@ The following discovery message is displayed: `The map does not display the enti
 
 </td><td>
 
-Reduce the application service size.-   For an application service mapped using pattern-based and traffic-based discovery, perform the following actions:
+Reduce the service instance size.-   For a service instance mapped using pattern-based and traffic-based discovery, perform the following actions:
     -   If you use customized discovery patterns and mapping results in very large service instances, modify the patterns so that they don't map irrelevant CIs.
     -   [Split the service into smaller services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/add-segment-to-business-service-map.md).
--   For an application service converted from an application service, perform the following actions:
+-   For a service instance converted from a service instance, perform the following actions:
     -   Review the converted service instance to identify CI relations irrelevant or redundant for this service. Remove such CI relations in the CMDB.
     -   Decide how many levels of related CIs you must include into this service instance. If necessary, [change the number of levels used in conversion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/update-services-from-cmdb.md) to reduce the service size.
 
@@ -185,7 +185,7 @@ A cluster CI appears detached from all CIs in map tiers above or below it.
 
 </td></tr><tr><td>
 
-The service instance map shows a different load balancer from the one you expected to see in this application service.
+The service instance map shows a different load balancer from the one you expected to see in this service instance.
 
 </td><td>
 
@@ -223,7 +223,7 @@ Perform the procedure described in [Upload the rctrlx.exe file to MID Servers](h
 
 </td></tr><tr><td>
 
-A CI or a segment of the map is grayed out after Service Mapping runs the top-down discovery on a previously mapped service instance.In this application service Service Mapping failed to rediscover the CI or connections leading to this CI.
+A CI or a segment of the map is grayed out after Service Mapping runs the top-down discovery on a previously mapped service instance.In this service instance Service Mapping failed to rediscover the CI or connections leading to this CI.
 
 </td><td>
 
@@ -235,12 +235,12 @@ Perform the following steps:1.  \(Optional for grayed out segments\) Identify th
 </table>5.  Click **Run Discovery**.
 
 
-**Parent Topic:**[Fix errors in individual application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
+**Parent Topic:**[Fix errors in individual service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
 
 **Related topics**  
 
 
-[Skip errors to continue discovering an application service]()
+[Skip errors to continue discovery]()
 
 [Resolve pattern-related mapping errors]()
 

@@ -11,6 +11,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [question bank, add question, task authoring, IGT standard]
 breadcrumb: [Industrial Guided Tasks, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Add a question bank question to an IGT standard

@@ -8,7 +8,7 @@ product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 9
+reading_time_minutes: 10
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
 ---
@@ -22,6 +22,8 @@ If you have the admin role, you can customize a ServiceNow Otto for IT Service M
 Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 From the AI Admin Hub console, you can select the input tables, related lists, and fields for each input template of the incident summarization skill.
 
@@ -333,6 +335,8 @@ Closed
 
         -   The table name is **Incident** by default and is read-only.
         -   The **Form fields** field displays the field where the Otto context menu displays the resolution notes. The default field is **Close notes**. You can change this field based on where you would like to display the resolution notes.
+        Beginning with the December 2026 release, Resolution notes Otto context menu config is turned OFF by default.
+
     2.  Select **Save and Continue**.
 
         The **Configure experience** screen displays.
@@ -363,5 +367,5 @@ Closed
 
 When setting inputs, follow the process in step 6. Editing the sn\_nowassist\_skill\_config\_var\_set record, specifically changing the **Resolution Choice** output field to anything other than **None**, is not a supported configuration.
 
-\[Omitted image "image.now-assist-itsm-customize-rel-notes1"\] Alt text: Resolution notes generation skill config var set record with resolution choice out field set to none.
+\[Omitted image "now-assist-itsm-customize-rel-notes1.png"\] Alt text: Resolution notes generation skill config var set record with resolution choice out field set to none.
 

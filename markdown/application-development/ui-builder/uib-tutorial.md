@@ -46,15 +46,15 @@ In this UI Builder tutorial, you perform the following tasks to build a [page](h
 
 3.  Create a page.
 
-<table id="choicetable_n3q_gmd_jjb"><thead><tr><th align="left" id="d78334e242">
+<table id="choicetable_n3q_gmd_jjb"><thead><tr><th align="left" id="d80595e242">
 
 To do this task
 
-</th><th align="left" id="d78334e245">
+</th><th align="left" id="d80595e245">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e251">
+</th></tr></thead><tbody><tr><td id="d80595e251">
 
 **Create a page**
 
@@ -93,15 +93,15 @@ Do the following
 
     For more information about layouts, see [Organize components in UI Builder pages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/ui-builder/work-layouts.md).
 
-<table id="choicetable_hgv_b1x_d4b"><thead><tr><th align="left" id="d78334e426">
+<table id="choicetable_hgv_b1x_d4b"><thead><tr><th align="left" id="d80595e426">
 
 To do this task
 
-</th><th align="left" id="d78334e429">
+</th><th align="left" id="d80595e429">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e435">
+</th></tr></thead><tbody><tr><td id="d80595e435">
 
 **Change the layout of the page to two columns**
 
@@ -123,15 +123,15 @@ Do the following
 </td></tr></tbody>
 </table>5.  Add a **Heading** component, and a **Button** component to the left column.
 
-<table id="choicetable_q1g_4fl_vnb"><thead><tr><th align="left" id="d78334e504">
+<table id="choicetable_q1g_4fl_vnb"><thead><tr><th align="left" id="d80595e504">
 
 To do this task
 
-</th><th align="left" id="d78334e507">
+</th><th align="left" id="d80595e507">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e513">
+</th></tr></thead><tbody><tr><td id="d80595e513">
 
 **Add a heading component to your left-column container**
 
@@ -149,7 +149,7 @@ You can add components to the page in different ways. For more information on th
     -   Leave the Level as **1**.
 
 
-</td></tr><tr><td id="d78334e601">
+</td></tr><tr><td id="d80595e601">
 
 **Add and configure a button component to your left-column container**
 
@@ -197,15 +197,15 @@ For more information about event handlers, see [Manage actions in UI Builder pag
 
     A data visualization component contains data that you display in a visual manner. Configure the data visualization component parameters. Then, add a data resource to it.
 
-<table id="choicetable_j31_whl_vnb"><thead><tr><th align="left" id="d78334e814">
+<table id="choicetable_j31_whl_vnb"><thead><tr><th align="left" id="d80595e814">
 
 To do this task
 
-</th><th align="left" id="d78334e817">
+</th><th align="left" id="d80595e817">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e823">
+</th></tr></thead><tbody><tr><td id="d80595e823">
 
 **Add and configure a data visualization component to your right-column container**
 
@@ -232,15 +232,15 @@ You can add components to the page in different ways. For more information on th
 
 7.  Save the new page one last time.
 
-<table id="choicetable_md1_c5m_vnb"><thead><tr><th align="left" id="d78334e946">
+<table id="choicetable_md1_c5m_vnb"><thead><tr><th align="left" id="d80595e946">
 
 To do this task
 
-</th><th align="left" id="d78334e949">
+</th><th align="left" id="d80595e949">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e955">
+</th></tr></thead><tbody><tr><td id="d80595e955">
 
 **Save your page**
 
@@ -253,15 +253,15 @@ Do the following
 </td></tr></tbody>
 </table>8.  Now preview your page to see what it looks like in a browser.
 
-<table id="choicetable_cyg_qg2_24b"><thead><tr><th align="left" id="d78334e988">
+<table id="choicetable_cyg_qg2_24b"><thead><tr><th align="left" id="d80595e988">
 
 To do this task
 
-</th><th align="left" id="d78334e991">
+</th><th align="left" id="d80595e991">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d78334e997">
+</th></tr></thead><tbody><tr><td id="d80595e997">
 
 **Preview your page**
 

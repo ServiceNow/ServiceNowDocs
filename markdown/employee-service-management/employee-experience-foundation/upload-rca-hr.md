@@ -93,9 +93,7 @@ Role required: admin
 
 3.  Select **Add Teams chat Field Decorator** fix script.
 
-4.  Select **Active** check box.
-
-5.  Select **Run Fix Script**.
+4.  Select **Run Fix Script**.
 
     The \[Omitted image "teams-decorator.png"\] Alt text: Microsoft Teams decorator icon is displayed as a field decorator in a record.
 

@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-08-11"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS Linux Server discovery, AWS Linux Server pattern, AWS SSM server CI, EC2 Linux server]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -42,7 +42,7 @@ Discovery and Service Mapping Patterns finds AWS Linux Server configuration item
 
 ## Data collected by Discovery during horizontal discovery
 
-Discovery populates the data in the CMDB when running the AWS - Linux Server \(LP\) pattern.
+Discovery populates the data in the CMDB when running the Amazon AWS - Linux Server \(LP\) pattern.
 
 <table id="table_linux_server_main"><thead><tr><th>
 
@@ -158,7 +158,7 @@ Operational status of the resource. The value is set to **Operational**.
 
 ## CI relationships and references
 
-The AWS - Linux Server \(LP\) pattern creates the following relationships and references to support AWS Linux Server discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+The Amazon AWS - Linux Server \(LP\) pattern creates the following relationships and references to support AWS Linux Server discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|

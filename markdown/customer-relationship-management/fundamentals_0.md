@@ -9,6 +9,7 @@ last_updated: "2026-07-06"
 reading_time_minutes: 2
 keywords: [Playbooks basics, understanding playbooks, playbook fundamentals]
 breadcrumb: [Playbooks, Workspace experience, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Fundamentals

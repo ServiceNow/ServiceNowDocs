@@ -9,6 +9,7 @@ last_updated: "2026-07-16"
 reading_time_minutes: 1
 keywords: [AI case, breach, root cause analysis]
 breadcrumb: [Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # AI cases
@@ -25,5 +26,5 @@ Once the case analyst completes the root cause analysis, the **Primary cause** a
 
 ## Where AI cases appear
 
-AI cases appear on the **Cases** sub-tab of the **Team**, **Assigned to you**, **Unassigned**, and **Submitted by you** tabs in Activity Center, depending on assignment.
+AI cases appear on the **Cases** sub-tab of the **Team**, **Assigned to you**, and **Submitted by you** tabs in Activity Center, depending on assignment.
 

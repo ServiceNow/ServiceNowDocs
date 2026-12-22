@@ -212,6 +212,22 @@ All SaaS integrations
 
 </td></tr><tr><td>
 
+Subscription assigned
+
+</td><td>
+
+Time at which the user was created in an external vendor system.
+
+</td><td>
+
+Yes
+
+</td><td>
+
+Not all, depends on which vendor provides the details.
+
+</td></tr><tr><td>
+
 Licensable software model
 
 </td><td>

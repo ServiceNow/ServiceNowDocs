@@ -41,8 +41,6 @@ Configure assignment rules for each business unit in Core Business Suite to cont
 Core Business Suite provides two setup options for configuring Employee Slate as the default employee support portal. You can select any one according to your organizational requirement.
 -   **[Configure Core Business Suite using guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/config-cbs-using-guided-setup.md)**  
 Configure Core Business Suite business units using guided setup in the configuration console.
--   **[Configure Core Business Suite using Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/configure-cbs-using-now-assist.md)**  
-Configure Core Business Suite using a conversational interface provided by Now Assist.
 -   **[Configure instance options for Help topics widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/instance-option-helpt.md)**  
 Configure the instance options for the Help topics widget on the CBS employee portal according to your organizational requirement.
 -   **[Groups in Core Business Suite module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/core-business-suite/groups-cbs.md)**  

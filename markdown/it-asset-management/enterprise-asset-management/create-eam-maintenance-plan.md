@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Asset Management
 classification: enterprise-asset-management
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing work orders for your enterprise assets, Enterprise Asset Management, Asset Management]
 ---
@@ -26,22 +26,24 @@ Role required: sn\_eam.enterprise\_asset\_manager
 
 2.  On the **Maintenance plans** tab, select **New**.
 
-3.  Select **Maintenance plan** from the **Plan type** list.
+    The Select target asset table dialog box opens.
 
-4.  Select a table from the **Asset table** list.
+3.  From the **Asset table** drop-down list, select the table that stores the assets that you want the maintenance plan to apply to.
 
     The Enterprise asset table is selected by default.
 
-5.  Select **Create**.
+4.  Select **Create**.
 
-6.  On the Create New Maintenance Plan page, fill in the details.
+5.  On the Create New Maintenance Plan form, fill in the details.
 
-    For a detailed description of all the maintenance plan fields, see [Maintenance plan fields for Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/enterprise-asset-management/maintenance-plan-fields-eam.md).
+    For a detailed description of all maintenance plan fields, see [Maintenance plan fields for Enterprise Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/enterprise-asset-management/maintenance-plan-fields-eam.md).
 
-7.  Select **Save**.
+6.  Select **Save**.
 
-    The page closes and you’re automatically redirected to the new maintenance plan record.
+    The form closes and you’re automatically redirected to the new maintenance plan record.
 
-    You can further configure your maintenance plan by creating [maintenance schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/enterprise-asset-management/create-eam-maintenance-schedule.md), work orders, and work order tasks. You can view all your maintenance plan records in the list view in the **Maintenance plans** tab. Every maintenance plan record is prefixed with **MP**.
 
+## What to do next
+
+Further configure your maintenance plan by creating [maintenance schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/enterprise-asset-management/create-eam-maintenance-schedule.md), work orders, and work order tasks.
 

@@ -19,6 +19,8 @@ Use the Triage and categorize ITSM incidents AI agent team to assign incident ca
 
 ## Triage and categorize ITSM incidents agentic workflow overview
 
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
+
 Using the Triage and categorize ITSM incidents agentic workflow, autonomously assign incident categories by assigning a category and a subcategory to incidents based on the incident short description. After categorizing the incident, assign the service, service offering, and configuration item \(CI\) related to the incident. Then, automatically link incidents to major incidents or known problems.
 
 To modify the Triage and categorize ITSM incidents agentic workflow, [duplicate it](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/clone-aia-usecase.md), and adjust the settings according to your requirements.

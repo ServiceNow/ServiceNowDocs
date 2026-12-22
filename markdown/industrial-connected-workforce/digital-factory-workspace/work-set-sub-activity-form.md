@@ -11,6 +11,7 @@ last_updated: "2026-09-03"
 reading_time_minutes: 4
 keywords: [sub-activity form, work set sub-activity]
 breadcrumb: [Industrial Standards, Reference, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Work set sub-activity form

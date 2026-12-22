@@ -32,7 +32,7 @@ AI Analytics supports domain separation only for indicators using the following 
 -   \[Now Assist Analytics\] Daily Data Collection
 -   \[Now Assist Analytics\] Historical Data Collection
 
-See [Approaches to Performance Analytics with domain separation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/now-intelligence/pa-domain-configurations.md) for more information on applying domain separation configuration.
+See  for more information on applying domain separation configuration.
 
 **Note:** Be sure to check the Run as field in the data collection job records has a valid user.
 

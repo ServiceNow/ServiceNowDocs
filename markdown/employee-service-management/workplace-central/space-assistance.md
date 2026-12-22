@@ -53,3 +53,5 @@ The Workplace Central workspace enables you to manage the space requests submitt
 
 [Kiosk Indoor Mapping]()
 
+[Workplace entities in Workplace Central]()
+

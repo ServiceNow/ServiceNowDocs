@@ -10,6 +10,7 @@ topic_type: concept
 last_updated: "2026-10-15"
 reading_time_minutes: 1
 breadcrumb: [Source-to-Pay Workspace, Explore, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Form action layouts for workspace record forms

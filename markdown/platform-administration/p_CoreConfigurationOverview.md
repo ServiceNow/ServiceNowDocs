@@ -25,7 +25,7 @@ Learn about these ServiceNow AI Platform basic system components and settings:
 -   **[Experimentation framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown)**  
 The experimentation framework enables ServiceNow to test and release new features using A/B testing in order to collect feedback to improve product experiences.
 -   **[Feature Preview Program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/feature-preview-program.md)**  
-The Feature Preview Program provides access to pre-release capabilities on your instance. You can activate, test, and provide feedback on individual features before they are generally available.
+The Feature Preview Program gives you early access to the latest innovations before they are generally available. You can activate, test, and share feedback on pre-release features.
 -   **[ServiceNow plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/c_ServiceNowPlugins.md)**  
 Plugins are software components that provide features and functionalities within a ServiceNow instance.
 -   **[Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/find-components.md)**  

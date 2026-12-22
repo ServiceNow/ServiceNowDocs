@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-03-12"
-reading_time_minutes: 1
+last_updated: "2026-12-08"
+reading_time_minutes: 2
 breadcrumb: [Procurement File Transfer Framework, Integrate, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Data source table information
@@ -32,21 +33,7 @@ Data sources are used to create an import set so that data can be processed, if 
 
 ## Folder structure
 
-See the following folder structure. You can use the `<type>.request` for taking the data and `<type>.response` for posting the data back to the FTP server:
-
-```
-catalog.request
-catalog.response
-
-invoice.request
-invoice.response
-
-orders.request
-orders.response
-
-shipment.request
-shipment.response
-```
+The application has no fixed folder structure for these files. Each file is written to the folder that you enter in the **FTP server path** field on the **FTP Integration Configuration** record, or in the **Mid server path** field when the file goes through a MID Server.
 
 ## Associated Table Transform Map
 
@@ -62,6 +49,15 @@ Table transform map is associated with the table to transform the `File Based Ca
 |Shipment Import|sn\_spend\_intg\_imp\_shipment|
 |Order Acknowledgment|sn\_spend\_intg\_imp\_purchase\_order\_ack|
 |Price Import|sn\_spend\_intg\_imp\_price|
+
+|Transform map|Staging table|Target table|
+|-------------|-------------|------------|
+|Load Spend Catalog Import Interface|File Based Catalog Import \[sn\_spend\_ftp\_intg\_catalog\_stage\]|Catalog Import \[sn\_spend\_intg\_imp\_catalog\]|
+|Load Order Acknowledgement Import Interface|File Based Order Acknowledgement \[sn\_spend\_ftp\_intg\_order\_ack\_stage\]|Order Acknowledgement \[sn\_spend\_intg\_imp\_purchase\_order\_ack\]|
+|Load Shipment Import Interface|File Based Shipment Import \[sn\_spend\_ftp\_intg\_shipment\_stage\]|Shipment Import \[sn\_spend\_intg\_imp\_shipment\]|
+|Load Invoice Import Interface|File Based Invoice Import \[sn\_spend\_ftp\_intg\_invoice\_stage\]|Invoice import table \[sn\_spend\_intg\_imp\_invoice\]|
+
+The Spend FTP Catalog, Price and Product Availability Import data sources all load into the catalog staging table, so they use the catalog transform map. For price and availability files, the payload processor then creates the matching Price Import and Availability Import records.
 
 -   **[Payloads samples and errors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/payloads-information.md)**  
 Use the following sample payloads to enable procurement data import and export.

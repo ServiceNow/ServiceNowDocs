@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio-management/eaw-tpm.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-19"
 reading_time_minutes: 10
-breadcrumb: [Exploring Technology Portfolio view, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring Technology Portfolio view, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Exploring Technology Lifecycle Management \(TLM\) in Enterprise Architecture Workspace
@@ -46,11 +46,11 @@ The following are the indicators for Technology Lifecycle Management \(TLM\) in 
 
 |Indicator|Description|
 |---------|-----------|
-|Technology Lifecycle Risk \[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
+|\[sn\_apm\_tpm\_technology\_risk\]|Calculates the lifecycle risk score for business applications.|
 
 ## TLM reference model in EA Workspace
 
-In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the **Update TPM data** action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
+In EA Workspace, the Technology Lifecycle Management enables you to align technologies using the action from a business application record or using the schedule job **Populate TPM Discovered Technologies and Lifecycles**.
 
 \[Omitted image "new-tpm-ref-model.png"\] Alt text: TLM Reference Model in Enterprise Architecture Workspace
 
@@ -65,7 +65,7 @@ The following is the technology discovery and alignment process for business app
     \[Omitted image "eaw-tpm-serv-con-item-asso.png"\] Alt text: Service Configuration Item Associations
 
 -   For each computer identified in the Service Configuration Item Associations \[svc\_ci\_assoc\] table, you can see the installed software by selecting the Software Installations tab. Also, if a Hardware Model is associated with the computer, you can see the Hardware type details in the TLM Discovered Technologies tab.
--   For each software install, you can see the associated discovery model. The software discovery models must be of a product type Licensable or Unknown and they must be normalized or manually normalized to get any appropriate information. You can also also use the **sn\_apm\_tpm.softwareDiscoveryModelProductFilterForTPMsystem** property to gather data on non-licensable software products. For information see, [Filter software results using an encoded query in TLM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/use-tpm-encoded-query.md).
+-   For each software install, you can see the associated discovery model. The software discovery models must be of a product type Licensable or Unknown and they must be normalized or manually normalized to get any appropriate information. You can also use the **sn\_apm\_tpm.softwareDiscoveryModelProductFilterForTPM** property to gather data on non-licensable software products. For information see, [Filter software results using an encoded query in TLM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/use-tpm-encoded-query.md).
 -   For each discovery model, create a TLM Discovered Technology record.
 -   When you create a record for the TLM Discovered Technology, it triggers the creation of an associated TLM Technology Lifecycles record and it fetches the lifecycle information for the hardware or software technology. An unique TLM lifecycle record identifier is also generated. On selecting the record identifier, more information on the TLM lifecycle record is displayed.
 
@@ -133,7 +133,7 @@ Assess the technology risks of your business applications by calculating their r
 -   **[Technology portfolio audit details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-view-technology-portfolio-audit-risk.md)**  
 The  **Technology portfolio audit** tab shows audit information for your applications. An entry in this table indicates that at least one lifecycle for that software product or hardware model was either approximated, or not found, or doesn’t exist.
 
-**Parent Topic:**[Exploring Technology Portfolio view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/eaw-technology-portfolio-view.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

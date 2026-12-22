@@ -9,7 +9,7 @@ classification: industrial-process-manager
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage equipment model site access for non-admins, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+breadcrumb: [Manage equipment model site access for non-admins, Configure, Industrial Process Manager, Operational Technology]
 ---
 
 # Assign user criteria for Can Edit access to a site

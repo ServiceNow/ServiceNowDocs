@@ -96,7 +96,7 @@ Urgency
 
 </td><td>
 
-The urgency of this issue. Options are:-   1 - High
+How quickly you need help. Options are:-   1 - High
 -   2 - Medium
 -   3 - Low
 

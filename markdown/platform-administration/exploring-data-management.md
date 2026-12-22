@@ -40,7 +40,7 @@ This infographic depicts how an administrator uses a data management policy to c
 4.  The instance admin reviews the data management policies for the tables in question. One of the tables has never been archived or cleaned before, so the instance admin creates a data management policy for this table.
 5.  The instance admin determines that older records in one of the tables can be moved to an archive table. The instance admin creates multiple archive rules using different criteria to move data from the primary table to an archive table.
 6.  The instance admin decides that older records in the other table aren't needed after a certain date. The admin adds a table cleaner rule to the data management policy that deletes records from the table periodically as the records age out.
-7.  After the archive and table cleaner jobs are finished, the instance admin continues to monitor the Data Management Console to verify that data consumption is reduced and continues to monitor the top 10 tables.
+7.  After the archive and table cleaner jobs are finished, the instance admin monitors the Data Management Console to verify that data consumption is reduced. The instance admin also monitors the top 10 tables.
 
 ## Data Management benefits
 

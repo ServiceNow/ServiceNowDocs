@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operati
 release: australia
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Submit delivery plan change, Delivery plan change, New exception record, Raise an issue]
 breadcrumb: [Use, Purchase Order Management, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -37,6 +37,8 @@ Submit a delivery plan change request directly from a purchase order line in the
 [Create purchase order exception from Universal Request]()
 
 [Managing purchase order confirmations]()
+
+[Multiple confirmations and supersession for purchase order lines]()
 
 [Explore Purchase Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/explore-purch-order-mgmt.md)
 

@@ -1,18 +1,18 @@
 ---
 title: Using Omnichannel Callback for Customer Service Management
-description: The ServiceNow Omnichannel Callback for Customer Service Management app enables a callback option for customers when there's a long wait time for a live agent.Additionally, agents can schedule callbacks on behalf of customers from CSM Configurable Workspace
+description: The ServiceNow Omnichannel Callback for Customer Service Management app enables a callback option for customers when there's a long wait time for a live agent. Agents can also schedule callbacks on behalf of customers from CSM Configurable Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/csm-omnichannel-callback.html
 release: australia
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-11-24"
 reading_time_minutes: 4
 breadcrumb: [Customer communication, Use, Customer Service Management]
 ---
 
 # Using Omnichannel Callback for Customer Service Management
 
-The ServiceNow® Omnichannel Callback for Customer Service Management app enables a callback option for customers when there's a long wait time for a live agent.Additionally, agents can schedule callbacks on behalf of customers from CSM Configurable Workspace
+The ServiceNow® Omnichannel Callback for Customer Service Management app enables a callback option for customers when there's a long wait time for a live agent. Agents can also schedule callbacks on behalf of customers fromCSM Configurable Workspace.
 
 For more information, see [Omnichannel Callback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/conversational-interfaces/omnichannel-callback.md).
 
@@ -31,9 +31,19 @@ The callback workflow proceeds as follows:
 7.  The agent calls the customer.
     -   If the customer accepts the call, the interaction is marked as complete when the call ends.
     -   If the customer doesn't accept the call, the agent can retry the callback later.
+    -   If the call can't continue, the agent can select **Re-attempt Callback** while still on the call with the customer, close the call, and submit a retry reason.
 8.  The agent can decide to close the interaction or queue the callback again manually from the workspace.
 
 \[Omitted image "callback-flow-diagram.png"\] Alt text: Callback flow diagram
+
+## Callback retry reasons
+
+When an agent selects **Re-attempt Callback**, the agent submits one of the following retry reasons:
+
+-   Customer is busy
+-   Voicemail
+-   Dead air
+-   Other. The agent enters a custom reason.
 
 ## Callback requests
 

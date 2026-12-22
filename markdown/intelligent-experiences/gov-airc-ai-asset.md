@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI asset risk and compliance, regulatory risk classification, compliance score, aggregated risk rating, risk heat map]
 breadcrumb: [Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Governing AI asset risk and compliance

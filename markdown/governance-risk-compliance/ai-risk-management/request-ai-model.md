@@ -29,15 +29,15 @@ An AI model is a core component of an AI system that performs learning, predicti
 
 1.  Request an AI model using one of the following options.
 
-<table><thead><tr><th align="left" id="d97517e103">
+<table><thead><tr><th align="left" id="d99966e103">
 
 Option
 
-</th><th align="left" id="d97517e106">
+</th><th align="left" id="d99966e106">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d97517e112">
+</th></tr></thead><tbody><tr><td id="d99966e112">
 
 **Employee Center**
 
@@ -50,7 +50,7 @@ Description
 
 AI Risk and Compliance Business User and AI Asset owner can complete this option.
 
-</td></tr><tr><td id="d97517e164">
+</td></tr><tr><td id="d99966e164">
 
 **AI Control Tower**
 
@@ -89,7 +89,7 @@ AI Product Owner or Requester \[`sn_grc_ai_gov.ai_risk_and_compliance_business_u
 
 AI Steward or AI Center of Excellence \(AI CoE\) \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager, sn\_ai\_asset\_mgmt.ai\_asset\_owner\]: Review submitted requests for business and strategy alignment, initiate the review process and trigger required assessments, and coordinate cross-functional reviews. Continue to oversee the AI model through its life cycle, including inventory tracking, governance activities, linkage to related datasets and AI systems, and collaboration across stakeholders.
 
-For more information, see [Control Tower dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-governance.md).
+For more information, see [Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-governance.md).
 
 Risk and Compliance Manager \[sn\_grc\_ai\_gov.ai\_risk\_and\_compliance\_manager\]: Assess the AI model for regulatory, policy, and risk considerations. Assign risk and impact assessments, recommend controls and attestations, and monitor compliance throughout the AI model life cycle and its associated AI system life cycle.
 

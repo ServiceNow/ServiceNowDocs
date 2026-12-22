@@ -8,9 +8,10 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: reference
 last_updated: "2026-04-06"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [LLM, Topic, Testing, Virtual Agent, Large Language Model]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing LLM topics
@@ -42,7 +43,7 @@ You can find LLM testing option on the Virtual Agent Designer canvas.
 
 The chat test window opens in the ServiceNow Otto in Virtual Agent chat widget.
 
-\[Omitted image "test-llm-widget.png"\] Alt text:
+\[Omitted image "test-llm-widget.png"\] Alt text: Chat test window with a topic conversation in the chat widget and the Analysis, Modify instructions, Variables, and Logs tabs for the topic.
 
 If the topic is associated with multiple LLM assistants, select the **Test skill discovery** check box, then open the Assistant drop-down list to select which assistant you want to test. For more information about LLM assistants, see [LLM assistants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/now-assist-in-virtual-agent/llm-assistants.md).
 

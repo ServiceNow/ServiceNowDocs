@@ -21,8 +21,8 @@ Activate the virtual agent chatbot \(chat channel\) in the supplier portal for s
 
 Activate the following plugins for the chat channel in the supplier portal to be available to access predefined conversation topics:
 
--   The Virtual Agent \(com.glide.cs.chatbot\)
--   Advanced Work Assignment with Supplier life cycle Operations \(com.snc.sn\_slm\_awa\)
+-   The Virtual Agent \(glide.cs.chatbot\)
+-   Advanced Work Assignment with Supplier life cycle Operations \(snc.sn\_slm\_awa\)
 
 Role required: Accounts payable specialist, Accounts payable agent, supplier.
 

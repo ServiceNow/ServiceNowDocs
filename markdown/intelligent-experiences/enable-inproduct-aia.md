@@ -1,6 +1,6 @@
 ---
-title: Enable the in-product experience for agentic workflows
-description: Enable the AI Workflows panel and UI actions for agentic workflows on forms in the Core UI and workspaces to track agentic AI executions.
+title: Enable the in-product experience for agentic AI processes
+description: Enable the AI Workflows panel and UI actions on forms in the Core UI and workspaces to track agentic AI executions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/enable-inproduct-aia.html
 release: australia
@@ -11,9 +11,9 @@ keywords: [agentic ai]
 breadcrumb: [In-product agentic AI, Agentic workflows, AI assets, Enable AI experiences]
 ---
 
-# Enable the in-product experience for agentic workflows
+# Enable the in-product experience for agentic AI processes
 
-Enable the AI Workflows panel and UI actions for agentic workflows on forms in the Core UI and workspaces to track agentic AI executions.
+Enable the AI Workflows panel and UI actions on forms in the Core UI and workspaces to track agentic AI executions.
 
 ## Before you begin
 
@@ -21,9 +21,9 @@ Role required: admin
 
 ## About this task
 
-Agentic workflows can perform work on certain records, and you can track their progress or provide input in the AI Workflows panel available for forms and workspaces. See [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/in-product-agentic-ai.md) for more details about the functions and features of the AI Workflows panel.
+Agentic AI can perform work on certain records, and you can track their progress or provide input in the AI Workflows panel available for forms and workspaces. See [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/in-product-agentic-ai.md) for more details about the functions and features of the AI Workflows panel.
 
-The following task describes the process for enabling the system property that allows you to see the AI Workflows panel and see UI actions for agentic workflows: **com.glide.agentic\_processes\_view.enabled**.
+The following task describes the process for enabling the system property that allows you to see the AI Workflows panel and see UI actions for agentic workflows: **com.glide.agentic\_processes\_view.enabled**. If you don't see this property, contact Now Support.
 
 To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow. See [Select channels and access for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/channels-access-aw.md) for more information.
 

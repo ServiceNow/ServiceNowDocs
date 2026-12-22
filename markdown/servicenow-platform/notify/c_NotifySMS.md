@@ -28,8 +28,8 @@ To send SMS messages to one or more recipients, use the Notify API sendBulkSMS m
 
 The Notify-Twilio integration provides programmable SMS outbound message status tracking with Status Callbacks. These callbacks can be helpful to see if a message has been delivered, failed, or ran into some other delivery issues.
 
--   **[SMS Statuses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/r_SMSStatus.md)**  
-Every Twilio SMS message request has a status value which describes the current state of the message. Use this information for troubleshooting SMS related incidents/ issues. Here are few descriptions of possible statuses of SMS sent from Notify through Twilio REST API.
+-   **[SMS statuses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/r_SMSStatus.md)**  
+Use Twilio SMS statuses to troubleshoot issues with messages sent from Notify through the Twilio REST API.
 -   **[Send an SMS with Zoom meeting invite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/send-sms-with-zoom-link.md)**  
 Send an SMS with the Zoom meeting invite so participants and newly added participants get the meeting details.
 -   **[Outbound communication requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/r_OutboundRequirements.md)**  

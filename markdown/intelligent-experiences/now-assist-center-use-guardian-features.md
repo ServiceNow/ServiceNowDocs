@@ -44,7 +44,7 @@ AI Guardian provides safety and governance controls for AI-generated content. It
 
 In AI Admin Center, the integration of AI Guardian includes multi-tabbing support for working with safety and governance controls without leaving the application context.
 
-For more information on AI Guardian, see .
+For more information on AI Guardian, see [AI Guardian](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/now-assist-guardian.md).
 
 **Note:** This topic describes the AI Admin Center feature based on the Next Experience UI. If you're using the Lux user experience for AI Admin Center, see the Lux UI version of this topic.
 
@@ -60,15 +60,15 @@ For more information on AI Guardian, see .
 
     AI Guardian provides three guardrails. Each guardrail has a different scope.
 
-<table id="choicetable_bs2_qzh_w3c"><thead><tr><th align="left" id="d372644e296">
+<table id="choicetable_bs2_qzh_w3c"><thead><tr><th align="left" id="d400157e297">
 
 Guardrail
 
-</th><th align="left" id="d372644e299">
+</th><th align="left" id="d400157e300">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d372644e305">
+</th></tr></thead><tbody><tr><td id="d400157e306">
 
 **Prompt injection detection**
 
@@ -80,7 +80,7 @@ This guardrail attempts to override LLM instructions or expose restricted inform
 
  For more information on how to configure this guardrail, see [Configure prompt injection attack protection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/configure-prompt-injection-attack-protection.md).
 
-</td></tr><tr><td id="d372644e330">
+</td></tr><tr><td id="d400157e331">
 
 **Offensiveness detection**
 
@@ -92,7 +92,7 @@ This guardrail detects offensive or harmful content in AI inputs and outputs. It
 
  For more information on how to configure this guardrail, see [Activate offensiveness protection for generative AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/activate-offensiveness-protection-for-generative-ai.md).
 
-</td></tr><tr><td id="d372644e355">
+</td></tr><tr><td id="d400157e356">
 
 **Sensitive topic filters**
 

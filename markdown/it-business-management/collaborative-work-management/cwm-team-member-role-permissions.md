@@ -10,7 +10,7 @@ topic_type: reference
 last_updated: "2026-04-21"
 reading_time_minutes: 1
 keywords: [team member, permissions, collaborative work management]
-breadcrumb: [Manage SPM work from CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage SPM work from CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Team member role access permissions in CWM
@@ -84,7 +84,7 @@ Demand task
 </td><td>
 
 -   Read
--   Write
+-   Write \(work notes only\)
 
 </td><td>
 

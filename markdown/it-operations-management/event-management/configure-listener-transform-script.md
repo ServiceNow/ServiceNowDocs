@@ -198,6 +198,8 @@ Integrate New Relic with Event Management by adding a standard webhook in the Ne
 Integrate Catchpoint with Event Management by adding an alert webhook in the Catchpoint platform.
 -   **[Integrate Google Cloud Platform \(GCP\) events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/gcp-events-integration.md)**  
 Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
+-   **[Integrate Google Cloud Platform \(GCP\) events using API Key Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/gcp-events-integration-api-key.md)**  
+Integrate Google Cloud Platform \(GCP\) with Event Management by adding a standard webhook in the GCP console.
 -   **[Event collection from Google Cloud Platform \(GCP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/event-collection-GCP.md)**  
 The MID WebService Event Collector enables you to collect JSON formatted event messages sent from Google Cloud Platform \(GCP\).
 -   **[Integrate Grafana events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/event-management/grafana-integration.md)**  

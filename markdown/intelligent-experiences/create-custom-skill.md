@@ -1,6 +1,6 @@
 ---
 title: Create a custom skill in ServiceNow Arc
-description: Create a skill for Arc to do a specific task, customizing it to fit your needs. After running the same type of task a few times, turn it into a skill so future runs require only one prompt instead of detailed instructions.
+description: Create a skill for Arc to do a specific task or turn a task you repeat into a skill, customizing it to fit your needs, so that Arc can run it from one prompt instead of detailed instructions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/create-custom-skill.html
 release: australia
@@ -8,12 +8,12 @@ topic_type: task
 last_updated: "2026-09-27"
 reading_time_minutes: 1
 keywords: [custom skills, skill creator, slash commands]
-breadcrumb: [Extend ServiceNow Arc, Use, ServiceNow Arc, Enable AI experiences]
+breadcrumb: [Skills in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Create a custom skill in ServiceNow Arc
 
-Create a skill for Arc to do a specific task, customizing it to fit your needs. After running the same type of task a few times, turn it into a skill so future runs require only one prompt instead of detailed instructions.
+Create a skill for Arc to do a specific task or turn a task you repeat into a skill, customizing it to fit your needs, so that Arc can run it from one prompt instead of detailed instructions.
 
 ## Before you begin
 
@@ -21,7 +21,7 @@ Role required: sn\_app\_arc.user
 
 ## About this task
 
-Arc includes a default skill, that builds new skills for you. You describe the task, and Arc creates the skill with a name, a description that the agent uses to determine when to apply it, and instructions.
+Arc includes a default skill that builds new skills for you. You describe the task, and Arc creates the skill with a name, a description that the agent uses to determine when to apply it, and instructions.
 
 ## Procedure
 
@@ -37,20 +37,20 @@ Arc includes a default skill, that builds new skills for you. You describe the t
 
 5.  Navigate to **Settings** &gt; **Skills**.
 
-6.  Select the refresh icon to view the skill.
+6.  To view the skill, select the refresh icon.
 
     The skill appears in the list.
 
-7.  Filter the list by selecting **Custom** under **Filters**.
+7.  To show only custom skills, select **Custom** under **Filters**.
 
 
 ## Result
 
-Arc uses the skill automatically when a request matches its description. If the skill is user invoked, enter its name as a slash command \(/\) in the message box.
+Arc uses the skill automatically when a request matches its description. For a skill that runs only when you call it, enter a slash \(/\) followed by the skill name in the message box.
 
 ## What to do next
 
-Be specific about the output you need. A skill that names its format and sources gives more consistent results. To edit a skill's files, navigate to the Skills page.
+To change a custom skill's instructions, see [Preview and edit a skill in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/edit-custom-skill-arc.md).
 
-**Parent Topic:**[Extend ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/extending-cowork.md)
+**Parent Topic:**[Skills in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/skills-arc.md)
 

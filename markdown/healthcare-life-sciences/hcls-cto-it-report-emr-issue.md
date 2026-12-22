@@ -64,7 +64,7 @@ Urgency
 
 </td><td>
 
-The urgency of this issue. Options are:-   1 - High
+How quickly you need help. The fulfiller sets the impact, and the case priority is calculated from urgency and impact. Options are:-   1 - High
 -   2 - Medium
 -   3 - Low
 

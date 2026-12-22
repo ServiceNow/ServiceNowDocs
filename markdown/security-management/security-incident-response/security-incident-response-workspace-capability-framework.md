@@ -1,6 +1,6 @@
 ---
 title: Unified experience framework for integrations powered by Capability Framework
-description: In the classic UI, the experience is disjointed when performing orchestration activities such as running threat look, performing sighting search, and so on. Each capability has its own experience while executing it. In the new workspace, there is unified experience across all capabilities.
+description: In the classic UI, the experience is disjointed when performing orchestration activities such as running threat lookup, performing sighting search, and so on. Each capability has its own experience while executing it. In the new workspace, there is unified experience across all capabilities.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/security-incident-response/security-incident-response-workspace-capability-framework.html
 release: australia
@@ -14,9 +14,9 @@ breadcrumb: [SIR Workspace Orchestration, Working with Security Incident Records
 
 # Unified experience framework for integrations powered by Capability Framework
 
-In the classic UI, the experience is disjointed when performing orchestration activities such as running threat look, performing sighting search, and so on. Each capability has its own experience while executing it. In the new workspace, there is unified experience across all capabilities.
+In the classic UI, the experience is disjointed when performing orchestration activities such as running threat lookup, performing sighting search, and so on. Each capability has its own experience while executing it. In the new workspace, there is unified experience across all capabilities.
 
-The unified experience is applicable only for those integrations and orchestration activities that fall within the capability framework. There can be actions specific to integration, for example, Create Indicators in Microsoft Defender. These actions will have its own experience as required by the use-case.
+The unified experience is applicable only for those integrations and orchestration activities that fall within the capability framework. There can be actions specific to integration, for example, Create Indicators in Microsoft Defender. These actions will have their own experience as required by the use-case.
 
 The new framework consists of modal screens with three steps as explained below.
 
@@ -26,7 +26,7 @@ The new framework consists of modal screens with three steps as explained below.
 
     Each implementation will have the details of the Integration Source. Refer to the table below. Additional information is also presented against each implementation.
 
-    Additional Information can include for example information on any filters, types of observables supported, etc. The Additional Information can be configured as desired. For more information, to UX framework technical configuration procedure.
+    Additional Information can include for example information on any filters, types of observables supported, etc. The Additional Information can be configured as desired. For more information, see the UX framework technical configuration procedure.
 
 <table id="table_ysx_rc1_vvb"><thead><tr><th>
 

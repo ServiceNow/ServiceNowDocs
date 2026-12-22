@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/modify-ai-agent-new.html
 release: australia
 topic_type: task
-last_updated: "2026-07-21"
+last_updated: "2026-11-20"
 reading_time_minutes: 3
 breadcrumb: [Create an AI agent, AI Agent Studio, Enable AI experiences]
 ---
@@ -32,11 +32,11 @@ The instructions field supports multiple versions within the same AI agent, allo
 
 2.  Select the AI agent that you want to modify.
 
-3.  In the node view, select either the pencil edit icon or the more options icon.
+3.  In the node view, select either **View** or the more options icon.
 
     The first node contains the main configuration settings for the AI agent. The other nodes represent the tools that comprise the underlying architecture.
 
-    The pencil edit icon directs you to the original guided setup for the AI agent. You can add tools in the guided setup, but you can't add child agents.
+    The **View** button directs you to the original guided setup for the AI agent. You can add tools in the guided setup, but you can't add child agents.
 
     If you want to add child agents, select the more options icon and select **Add child agent**. You can add an existing AI agent or create one from scratch. Choosing to add an AI agent from scratch opens a new tab with the guided setup for the AI agent. It will be added as a child agent to the AI agent you're modifying once it's saved.
 

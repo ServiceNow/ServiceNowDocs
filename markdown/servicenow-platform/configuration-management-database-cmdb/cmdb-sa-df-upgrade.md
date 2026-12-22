@@ -59,7 +59,7 @@ Automatic principal class marking happens only once during upgrade. Later change
 
 2.  Confirm that the marked classes align with your Data Foundations advisor scope, then remove any unwanted classes and add others as needed.
 
-    You can select up to 200 principal classes.
+    You can select up to the principal class selection limit. The default limit is 200. For more information, see [Principal classes in CMDB success advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/configuration-management-database-cmdb/cmdb-sa-principal-class.md).
 
 3.  If CI picker filtering affects users, adjust behavior using the system properties for CMDB success advisor.
 

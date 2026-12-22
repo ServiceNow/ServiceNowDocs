@@ -42,7 +42,7 @@ User: owner
 **Related topics**  
 
 
-[Create a document record]()
+[Create document records]()
 
 [Document versions]()
 

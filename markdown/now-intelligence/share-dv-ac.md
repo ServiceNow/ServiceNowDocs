@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 5
-keywords: [Share a visualization, Share a report]
+keywords: [visualization sharing, report sharing, visualization access, visualization sharing rights, access rights, visualization sharing, reference qualifiers, par\_visualization\_permission]
 breadcrumb: [Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -49,7 +49,7 @@ Edit rights granted by sharing a data visualization do not apply to that visuali
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d82416e165">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d84493e165">
 
 **Add as viewer**
 
@@ -57,7 +57,7 @@ Edit rights granted by sharing a data visualization do not apply to that visuali
 
 Grant only viewing rights to the users, groups, or roles you share the visualization with. The recipients cannot edit it.
 
-</td></tr><tr><td id="d82416e174">
+</td></tr><tr><td id="d84493e174">
 
 **Add as editor**
 

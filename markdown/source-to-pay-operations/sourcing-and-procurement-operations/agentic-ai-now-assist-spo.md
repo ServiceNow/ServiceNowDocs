@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2026-07-28"
+last_updated: "2026-12-03"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI, AI Agents]
 breadcrumb: [ServiceNow Otto for SPO, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Use agentic workflows in ServiceNow Otto for Sourcing and Procurement Operations \(SPO\)
@@ -58,7 +59,9 @@ Scans contracts, spend, and supplier data on a recurring schedule to surface ran
 -   Supplier Optimization Opportunity Finder Agent
 
 </td></tr></tbody>
-</table>To run the AI agents autonomously, you must activate the agentic workflow. For more information, see [Enable AI agents for the Conversational intake for sourcing and procurement agentic workflow in the ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/activate-fulfill-pr-agentic-workflow.md).
+</table>**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+To run the AI agents autonomously, you must activate the agentic workflow. For more information, see [Enable AI agents for the Conversational intake for sourcing and procurement agentic workflow in the ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/activate-fulfill-pr-agentic-workflow.md).
 
 For more information about savings opportunities and how the Opportunity Finder agents work, see [Savings opportunity identification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/savings-opportunity-identification.md).
 

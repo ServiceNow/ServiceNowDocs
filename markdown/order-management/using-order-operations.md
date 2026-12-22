@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using order operations applications
 
 Learn how to use order operations applications.
 
-[Manage cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/manage-cases.md)
+
 
 Case management provides a structured and efficient approach to handling a wide variety of service requests, incidents, and inquiries. It encompasses the processes and tools used to manage individual cases from initiation through resolution, ensuring that service delivery is consistent, timely, and aligned with organizational goals.
 

@@ -35,7 +35,7 @@ Now Assist in Document Intelligence skills are turned on by default. The skills 
 
     -   The skill was previously turned on, and then turned off again.
     -   An admin has adjusted roles for the skill.
-    For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-skills/now-assist-skills-on-by-default.md).
+    For more information, see .
 
 
 Before activating a document intelligence skill in Now Assist, the following applications and their respective plugins must be installed.

@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Order operations reference
 
 Reference for order operations applications.
 
-[Components installed with Order Operations Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/csm-case-mgmt-order-ops-install-comp.md)
+
 
 Several types of components are installed with the Order Operations Case Management application, including tables, roles, and service definitions.
 

@@ -55,7 +55,7 @@ Developer
 -   admin
 -   sn\_sb.admin
 
- **Note:** If the user does not have the admin role, the catalog admin role is required to modify and publish Remote Record Producers.
+ **Note:** If the user does not have the admin role, the catalog admin role is required to modify and publish Remote Record Producers and to create variable sets.
 
 </td></tr><tr><td>
 
@@ -100,6 +100,8 @@ Has agent skills
 -   \*incident\_read​
 -   \*problem\_read​
 -   \*change\_read
+
+ **Note:** \* These roles aren't assigned by default. Assign them to Provider Fulfiller users as needed.
 
 </td></tr></tbody>
 </table>**Note:** Beginning with Service Exchange version 2.3. 18, some of the granular roles have changed. For more information, see the [Now Support KB article \(KB3065259\)](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3065259).

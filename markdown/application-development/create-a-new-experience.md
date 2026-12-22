@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/application-developme
 release: australia
 topic_type: task
 last_updated: "2026-09-30"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [Create a new experience]
 breadcrumb: [Using Lux Lab, Lux Lab, Building pro-code applications, Developing your application, Building applications]
 ---
@@ -27,30 +27,34 @@ To create an experience that extends an existing application instead, see [Exten
 
 ## Procedure
 
-1.  Select the project name in the title bar.
+1.  Start a new project in one of the following ways:
 
-2.  Select **New Project**.
+    -   Select the name of the current project to open the project menu, and then select **New Project**.
+    -   If no file is open, select **New Project** in the editor area.
+2.  In the **Create New Project** dialog, on the **Create New** tab, select the **Starter template**.
 
-3.  In the **Create New Project** dialog, on the **Create New** tab, select the **Base AIUX template**.
+3.  Enter a **Project Name**.
 
-4.  Enter a **Project Name**.
-
-5.  Select a **Project Location** on your local drive.
+4.  Select a **Project Location** on your local drive.
 
     To pick a folder, select **Browse**.
 
-6.  Confirm or edit the **Scope**.
+5.  Confirm or edit the **Scope**.
 
     The field is auto-filled from your connected instance, for example with `x_snc_`. The full scope takes the form `x_abc_myapp`.
 
-7.  Select **Create Project**.
+6.  Select **Create Project**.
 
 
 ## Result
 
-Lux Lab scaffolds the project, installs dependencies, and opens it in the app automatically. The new project contains sample pages, widgets, and other Lux Lab experience metadata, following the standard project structure \(`aiux.json`, `application.js`, `pages/`, `widgets/`, and so on\).
+Lux Lab scaffolds the project, installs dependencies, and opens it in the app automatically. The new project contains sample pages, widgets, and other Lux Lab experience metadata, following the standard project structure.
+
+The `aiux.json` file is at the project root. The `application.js` file and the `pages/` and `widgets/` folders are in the `src/lux/` folder.
 
 ## What to do next
 
 Start creating pages and widgets in your experience. For the ways to add a page, see [Create a page with Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/create-a-page-with-lux-lab.md).
+
+**Parent Topic:**[Using Lux Lab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/using-lux-lab.md)
 

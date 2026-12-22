@@ -7,7 +7,7 @@ release: australia
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 keywords: [human-assisted SMS OTP, SMS OTP, one-time passcode, agent identity verification, generateCode, validateCode]
 breadcrumb: [Authentication factors, Authentication, Access Management]
@@ -84,7 +84,7 @@ Every generateCode and validateCode call is logged with the agent ID, end user I
 -   Human-assisted SMS OTP is not available as a factor in AI Voice Assistant Designer. It operates independently through the scriptable APIs.
 -   The platform does not provide an agent-facing UI for triggering or validating OTP. The consuming application must build and maintain the agent workflow.
 -   In BYO mode, the platform has no visibility into whether or where the SMS was actually delivered. Audit records reflect only what was passed to the API.
--   The combination of BYO delivery mode with config-table-lookup phone number resolution is not supported and is blocked at save time.
+-   When Delivery Mode is BYO, the Resolved from configured table option for Phone Number Resolution isn't shown, so the combination isn't supported.
 
 ## Availability
 

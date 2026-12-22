@@ -59,6 +59,10 @@ Request additional information from the requester to continue working on the cas
 Submit an invoice inquiry case for an internal review by creating a review task and assigning it to the reviewers.
 -   **[Close an invoice inquiry case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/close-inquiry-case.md)**  
 Mark an invoice inquiry case as resolved after completing all necessary activities and tasks.
+-   **[Automatic reopening of invoice inquiry cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/automatic-reopen-of-invoice-inquiry-cases.md)**  
+When a supplier or employee replies to an email about a closed invoice inquiry case, Invoice Case Management can reopen that case or create a linked case so that follow-up replies aren't missed.
+-   **[Automatic reopening of invoice inquiry cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/reopen-inquiry-cases-from-email.md)**  
+When a supplier replies by email to a closed invoice inquiry case, the application either reopens the case or creates a linked case, depending on how much time has passed since the case was closed.
 
 **Parent Topic:**[Using Invoice Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/accounts-payable-operations/use-invoice-case-mgmt.md)
 

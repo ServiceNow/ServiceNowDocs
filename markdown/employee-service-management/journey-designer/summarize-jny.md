@@ -39,6 +39,8 @@ The following sections appear in the summary that is generated:
     This section provides the manager with the next steps that either they, their employee, or another team member should take to resume the journey's progress.
 
 
+\[Omitted image "summarize-view-jny.png"\] Alt text: Image displaying the summary with the sections.
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Employee Center** &gt; **Journeys**.
@@ -48,6 +50,8 @@ The following sections appear in the summary that is generated:
     The Journey detail page for the employee you selected appears.
 
 3.  Select **Summarize** in the Now Assist can summarize this journey widget.
+
+    \[Omitted image "summarize-jny.png"\] Alt text: Image displaying the summarize button.
 
     A summary of the employee's journey is generated and includes the following information:
 

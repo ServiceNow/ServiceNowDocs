@@ -1,5 +1,5 @@
 ---
-title: Explore CSM Configurable Workspace
+title: Explore CSM/FSM Configurable Workspace
 description: CSM Configurable Workspace is a workspace that can easily be configured and extended using UI Builder.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/exploring-configurable-workspace.html
@@ -7,10 +7,10 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Migrating to CSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
+breadcrumb: [Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CSM Configurable Workspace, Organize agent workspaces, Configure, Customer Service Management]
 ---
 
-# Explore CSM Configurable Workspace
+# Explore CSM/FSM Configurable Workspace
 
 CSM Configurable Workspace is a workspace that can easily be configured and extended using UI Builder.
 

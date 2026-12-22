@@ -1,6 +1,6 @@
 ---
 title: AI Service Graph Connector for OCI
-description: The AI Service Graph Connector for OCI enables you to discover and import AI assets from your OCI environment into ServiceNow Control Tower.
+description: The AI Service Graph Connector for OCI enables you to discover and import AI assets from your OCI environment into Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/ai-sgc-oci.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-05-01"
 reading_time_minutes: 1
-breadcrumb: [Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI Service Graph Connector for OCI
 
-The AI Service Graph Connector for OCI enables you to discover and import AI assets from your OCI environment into ServiceNow Control Tower.
+The AI Service Graph Connector for OCI enables you to discover and import AI assets from your OCI environment into Super Intelligence Control Tower.
 
 The AI Service Graph Connector for OCI integrates with your OCI account to catalog AI systems, agents, models, and prompts. Usage data is automatically collected and populated into the Control Tower value dashboard, providing comprehensive visibility and governance of your AI operations.
 

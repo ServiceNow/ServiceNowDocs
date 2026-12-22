@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Order fulfillment, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review an order orchestration plan
@@ -43,15 +45,15 @@ To learn more, see [Using the order orchestration UI](https://raw.githubusercont
 
 5.  Access the order orchestration UI for a selected order, order line item, or domain order by performing the respective task from the following table.
 
-<table id="choicetable_u3t_rjd_54b"><thead><tr><th align="left" id="d51699e133">
+<table id="choicetable_u3t_rjd_54b"><thead><tr><th align="left" id="d53307e137">
 
 Task
 
-</th><th align="left" id="d51699e136">
+</th><th align="left" id="d53307e140">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d51699e142">
+</th></tr></thead><tbody><tr><td id="d53307e146">
 
 **Review the orchestration plan for an entire customer order**
 
@@ -59,7 +61,7 @@ Description
 
 In the Customer Order form, under Order breakdowns, select **View order orchestration**.
 
-</td></tr><tr><td id="d51699e154">
+</td></tr><tr><td id="d53307e158">
 
 **Review the orchestration plan for a customer order line item**
 
@@ -69,7 +71,7 @@ In the Customer Order form, under Order breakdowns, select **View order orchestr
 2.  Select the **Order Orchestration** tab.
 
 
-</td></tr><tr><td id="d51699e178">
+</td></tr><tr><td id="d53307e182">
 
 **Review the orchestration plan for a domain order associated with a customer order line item**
 

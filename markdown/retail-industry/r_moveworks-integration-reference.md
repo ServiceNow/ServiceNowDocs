@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/retail-industry/r\_moveworks-integration-reference.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Components installed with plugins, Reference, Retail]
+category: translation-type:source
 ---
 
 # Components for ServiceNow Otto integration for break-fix

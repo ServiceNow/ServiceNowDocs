@@ -1,5 +1,5 @@
 ---
-title: Connect intermediate certificates to root certificates
+title: Connect an intermediate certificate to its root certificate
 description: Connect intermediate certificates to recently imported certificates or to root certificates located outside the servers to complete the certificate chain of trust.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/discovery/connect-intermediate-certificate-to-root.html
@@ -7,12 +7,12 @@ release: australia
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Visibility to TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
 ---
 
-# Connect intermediate certificates to root certificates
+# Connect an intermediate certificate to its root certificate
 
 Connect intermediate certificates to recently imported certificates or to root certificates located outside the servers to complete the certificate chain of trust.
 
@@ -38,7 +38,7 @@ Your intermediate certificate and your end-entity certificate are on your server
 
 4.  Save the record by selecting **Update**.
 
-5.  Rerun the Certificate discovery
+5.  Rerun the Certificate discovery.
 
     You can rerun the discovery using a port probe or a URL based Discovery.
 
@@ -46,4 +46,8 @@ Your intermediate certificate and your end-entity certificate are on your server
 ## Result
 
 Your intermediate certificate identifies its root certificate, completing Discovery of your certificate chain of trust.
+
+## What to do next
+
+If intermediate certificates are marked as self-signed due to an incomplete chain, set the **sn\_disco\_certmgmt.mark\_self\_signed\_for\_incomplete\_chain** property to `false`.
 

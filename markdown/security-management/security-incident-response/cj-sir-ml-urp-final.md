@@ -30,7 +30,7 @@ The following conditions are available with the base system:
 
 -   Predicted as suspicious: When predictive intelligence has classified the user reported phishing email as **suspicious**.
 -   At least one observable is malicious: When an observable involved in the security incident \(For example, URL, Domain, IP, Hash\) has been classified as **malicious** by threat intelligence sources.
--   Observable enrichment are suspect: When enrichment on observables \(For example, recency of phishing domain registration, country of phishing domain registration\) are deemed to be suspect.
+-   Observable enrichment is suspect: When enrichment on observables \(For example, recency of phishing domain registration, country of phishing domain registration\) are deemed to be suspect.
 -   Sender domain is spoofed: When the phisher’s email domain is suspected of spoofing a trusted domain.
 -   Sender name is spoofed: When the phisher’s email address is suspect of spoofing an trusted employee of an organization.
 

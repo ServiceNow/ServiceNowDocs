@@ -11,6 +11,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [setting definition, centerline audit, parameter details]
 breadcrumb: [Execute a centerline task, Use, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Open setting definition details during a centerline audit

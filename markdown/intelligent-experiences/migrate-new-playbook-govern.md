@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [playbook]
 breadcrumb: [Control Tower playbooks, Configure, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Migrate to updated AI asset onboarding playbook
@@ -113,7 +114,7 @@ If the default flows are customized.
 
 </td><td>
 
-Modify the flow to introduce a check. For more information, see [Edit a flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/flow-edit.md)1.  Add an action **Check if AI Asset Governance Details record is linked to the old playbook** to the customized flow.
+Modify the flow to introduce a check. For more information, see 1.  Add an action **Check if AI Asset Governance Details record is linked to the old playbook** to the customized flow.
 2.  Add an **If** condition immediately after the check.
 3.  Configure the condition: if the AI Asset Governance Details record is not linked to the old playbook, add an **End Flow** step.
 

@@ -9,7 +9,7 @@ classification: service-reliability-management
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Working with SRM reliability tasks, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
+breadcrumb: [Working with SRM reliability activity, Using Service Reliability Management, Service Reliability Management, ITOM AIOps, IT Operations Management]
 ---
 
 # Working with incidents in SRM
@@ -78,5 +78,5 @@ Close an incident when it’s not an issue or has already been handled.
 -   **[Reopen an SRM incident](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-reopen-incident.md)**  
 Reopen a closed incident if you think the issue is not yet resolved.
 
-**Parent Topic:**[Working with SRM reliability tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
+**Parent Topic:**[Working with SRM reliability activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-reliability-management/sr-work-reliability-tasks.md)
 

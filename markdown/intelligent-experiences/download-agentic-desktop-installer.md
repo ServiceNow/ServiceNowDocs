@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2025-11-02"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Defined desktop actions for desktop, Configure, AI Desktop Actions, Enable AI experiences]
 ---
 
@@ -67,6 +67,8 @@ If AI Desktop Actions is not installed using Windows administrator privileges, y
 3.  Restart your system.
 
 ## What to do next
+
+Activate the ServiceNow AI Lens and AI Desktop Actions skills from All &gt; AI Admin Hub &gt; Skills &gt; Platform &gt; Others to enable your users to record desktop actions using AI. The skills are turned off by default. For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-a-now-assist-skill.md).
 
 Use AI Desktop Actions to design defined desktop actions. For more information, see [Defined desktop actions in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/desktop-actions-designer-workspace-ad.md).
 

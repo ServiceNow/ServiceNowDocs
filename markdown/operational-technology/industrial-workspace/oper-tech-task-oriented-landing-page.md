@@ -131,6 +131,8 @@ The OT CMDB Health helps you monitor and maintain the health of your devices in 
 
 The following table describes the tiles in the OT CMDB Health section. To view the OT CMDB Health section, you must have the **cmdb\_ot\_isa\_viewer** role.
 
+**Note:** A scheduled Performance Analytics job collects the tile counts and includes only the OT devices created up to the day before the most recent job run. The list that opens when you select **All records** shows real-time data, so it can contain more records than the tile shows. The difference consists of OT devices created after the most recent job run. The tile count includes them after the next scheduled run.
+
 <table id="table_bns_jsj_r1c"><thead><tr><th>
 
 Tile

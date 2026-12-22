@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-11-09"
 reading_time_minutes: 5
+keywords: [dashboard creation, inline editor, inline dashboard creation]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 
@@ -23,7 +24,7 @@ Role required: Any user with an internal role can create dashboards with the inl
 **Note:**
 
 -   The user must be allowed to create dashboards. By default, anybody with an internal role can create a dashboard, but your organization might restrict this permission.
--   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see [UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/application-development/ui-builder-overview.md).
+-   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see [Technical dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/technical-dashboards.md).
 -   Data visualizations based on table data are automatically shared with users that you share a dashboard with.
 
 ## Procedure

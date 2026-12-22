@@ -1,6 +1,6 @@
 ---
 title: Set up the Microsoft Exchange Server spoke
-description: Connect your ServiceNow instance with the Microsoft Exchange Server by setting up the connection and credential records for both the Microsoft Exchange Server that are provided when you install Integration Hub on your instance.Configure a connection for the Exchange alias to establish a connection between the ServiceNow instance and the Microsoft Exchange Server host.Configure a connection for the Exchange\_https alias to establish a connection between the ServiceNow instance and the Microsoft Exchange Server host.
+description: Connect your ServiceNow instance with the Microsoft Exchange Server host by setting up the connection and credential records for both the Microsoft Exchange Server aliases that are provided when you install Integration Hub on your instance.Configure a connection for the Exchange alias to establish a connection between the ServiceNow instance and the Microsoft Exchange Server host.Configure a connection for the Exchange\_https alias to establish a connection between the ServiceNow instance and the Microsoft Exchange Server host.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/integration-hub/setup-msexchange.html
 release: australia
@@ -14,7 +14,7 @@ breadcrumb: [Microsoft Exchange Server Spoke, Integration Hub spokes, Build inte
 
 # Set up the Microsoft Exchange Server spoke
 
-Connect your ServiceNow instance with the Microsoft Exchange Server by setting up the connection and credential records for both the Microsoft Exchange Server that are provided when you install Integration Hub on your instance.
+Connect your ServiceNow instance with the Microsoft Exchange Server host by setting up the connection and credential records for both the Microsoft Exchange Server aliases that are provided when you install Integration Hub on your instance.
 
 ## Before you begin
 

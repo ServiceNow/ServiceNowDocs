@@ -782,7 +782,7 @@ Change Management
 
 </td><td>
 
-[Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/installed-with-cm-itsm-roles.md)
+[Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-service-management/installed-with-cm-itsm-roles.md)
 
 </td></tr><tr><td>
 

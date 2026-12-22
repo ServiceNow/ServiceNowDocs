@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for n8n
-description: Create an AI connection for n8n in Control Tower using the  AI Service Graph Connector for n8n \(Version 1.0.2\).
+description: Create an AI connection for n8n in Super Intelligence Control Tower using the  AI Service Graph Connector for n8n \(Version 1.0.2\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-a-ai-connection-for-n8n.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [n8n, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [n8n, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for n8n
 
-Create an AI connection for n8n in Control Tower using the  AI Service Graph Connector for n8n \(Version 1.0.2\).
+Create an AI connection for n8n in Super Intelligence Control Tower using the  AI Service Graph Connector for n8n \(Version 1.0.2\).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configuration** &gt; **AI connection**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configuration** &gt; **AI connection**.
 
 2.  Select **n8n** from the available connectors and then select **Create connection**.
 

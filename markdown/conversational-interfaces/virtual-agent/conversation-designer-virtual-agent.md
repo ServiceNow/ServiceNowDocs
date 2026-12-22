@@ -11,6 +11,7 @@ last_updated: "2026-03-24"
 reading_time_minutes: 16
 keywords: [virtual agent, designer, topic, controls]
 breadcrumb: [Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Getting started with the Asset library in Assistant Designer

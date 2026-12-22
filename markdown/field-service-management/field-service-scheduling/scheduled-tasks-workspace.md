@@ -16,6 +16,10 @@ breadcrumb: [Working on scheduled tasks, Using Dispatcher Workspace, Assigning t
 
 As a dispatcher, you can move scheduled tasks to the Assigned state or move them back to the Pending dispatch state in Dispatcher Workspace.
 
+## About this task
+
+**Note:** Resizing a multi-day task on the calendar in Dispatcher Workspace updates its **Scheduled start** and **Estimated end**. To change the work duration of a multi-day task, update **Estimated work duration** in the work order task record.
+
 ## Before you begin
 
 Role required: wm\_dispatcher or wm\_crew\_moderator
@@ -28,15 +32,15 @@ Role required: wm\_dispatcher or wm\_crew\_moderator
 
 3.  Assign or update a scheduled task.
 
-<table id="choicetable_qhx_zpy_3sb"><thead><tr><th align="left" id="d46160e98">
+<table id="choicetable_qhx_zpy_3sb"><thead><tr><th align="left" id="d47274e116">
 
 Option
 
-</th><th align="left" id="d46160e101">
+</th><th align="left" id="d47274e119">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d46160e107">
+</th></tr></thead><tbody><tr><td id="d47274e125">
 
 **Assign a scheduled task**
 
@@ -48,7 +52,7 @@ Steps
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d46160e137">
+</td></tr><tr><td id="d47274e155">
 
 **Unassign a scheduled task**
 
@@ -59,7 +63,7 @@ Steps
 3.  Move a scheduled task to the Pending dispatch state by selecting **Unassign task**.
 
 
-</td></tr><tr><td id="d46160e161">
+</td></tr><tr><td id="d47274e179">
 
 **Reschedule a scheduled task**
 
@@ -70,7 +74,7 @@ Steps
 
 **Note:** This option appears only if the scheduled task starts beyond the 12-hour threshold.
 
-</td></tr><tr><td id="d46160e184">
+</td></tr><tr><td id="d47274e202">
 
 **Edit the duration of a scheduled task**
 
@@ -81,7 +85,7 @@ Steps
 
 **Note:** The travel duration won’t be affected.
 
-</td></tr><tr><td id="d46160e205">
+</td></tr><tr><td id="d47274e223">
 
 **Remove time gaps between tasks**
 

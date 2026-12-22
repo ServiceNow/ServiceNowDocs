@@ -11,6 +11,7 @@ last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [centerline audit task form, centerline task fields]
 breadcrumb: [Reference, Industrial Connected Workforce Mobile Experience, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Centerline audit task form

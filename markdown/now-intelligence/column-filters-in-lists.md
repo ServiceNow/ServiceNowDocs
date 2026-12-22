@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-08-03"
 reading_time_minutes: 2
+keywords: [column filters, list components, list filtering]
 breadcrumb: [List visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

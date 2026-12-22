@@ -1,26 +1,25 @@
 ---
 title: Connect ServiceNow Arc to Microsoft 365
-description: Connect your Microsoft account so ServiceNow Arc can work with your mail, calendar, Microsoft OneDrive files, and Teams chats and channels. After you connect, you can ask Arc to draft and send email, schedule meetings, find files, and post to Microsoft Teams.
+description: Connect your Microsoft account so that ServiceNow Arc can work with your mail, calendar, Microsoft OneDrive files, and Microsoft Teams chats and channels.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/connect-cowork-microsoft.html
 release: australia
 topic_type: task
 last_updated: "2026-09-27"
 reading_time_minutes: 1
-breadcrumb: [Connectors in ServiceNow Arc, Use, ServiceNow Arc, Enable AI experiences]
+keywords: [Microsoft 365 connector, Outlook, OneDrive, Teams, connect Microsoft account]
+breadcrumb: [Connectors in Arc, Use, ServiceNow Arc, Enable AI experiences]
 ---
 
 # Connect ServiceNow Arc to Microsoft 365
 
-Connect your Microsoft account so ServiceNow Arc can work with your mail, calendar, Microsoft OneDrive files, and Teams chats and channels. After you connect, you can ask Arc to draft and send email, schedule meetings, find files, and post to Microsoft Teams.
+Connect your Microsoft account so that ServiceNow Arc can work with your mail, calendar, Microsoft OneDrive files, and Microsoft Teams chats and channels.
 
 ## Before you begin
 
-Role required: sn\_app\_arc.user
-
-## About this task
-
 Your organization must configure the Microsoft 365 app.
+
+Role required: sn\_app\_arc.user
 
 ## Procedure
 
@@ -28,7 +27,7 @@ Your organization must configure the Microsoft 365 app.
 
 2.  Select **Add**.
 
-3.  From the Connector type list, select **Microsoft 365**.
+3.  From the **Connector type** list, select **Microsoft 365**.
 
 4.  Select **Connect Microsoft 365**.
 
@@ -36,8 +35,8 @@ Your organization must configure the Microsoft 365 app.
 
 6.  Complete your organization's identity verification.
 
-7.  When Authorization Successful appears, close the browser tab and return to ServiceNow Arc.
+7.  When `Authorization Successful` appears, close the browser tab and return to ServiceNow Arc.
 
 
-**Parent Topic:**[Connectors in ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md)
+**Parent Topic:**[Connectors in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connectors-in-cowork.md)
 

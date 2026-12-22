@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/integrate-application
 release: australia
 topic_type: concept
 last_updated: "2026-11-11"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
 ---
 
@@ -37,6 +37,7 @@ Primary connectors are developed, made available, and supported by ServiceNow.
 |[Acumatica \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/acumatica-zcc.md)|Starting with Australia patch 6|
 |[Oracle HCM \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/oracle-hcm-discovery-zcc.md)|Starting with Australia patch 6|
 |[Microsoft SQL Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/sqlserver-zcc.md)|Starting with Australia patch 6|
+|[Jira \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/integrate-applications/jira-zcc.md)|Starting with Australia patch 6|
 
 For additional information on data types and authentication methods that aren't supported with primary connectors, see [Workflow Data Fabric - Primary Connectors Limitations \[KBB0010487\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KBB0010487).
 

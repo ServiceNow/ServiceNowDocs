@@ -60,7 +60,7 @@ Service Profile
 
 </td><td>
 
-Select the service profile. Example: Choosing a voice agent: **Now Assist Voice Deployment - 22**.
+Select the service profile. Example: Choosing a voice agent: **Voice Deployment - Example**.
 
 </td></tr><tr><td>
 

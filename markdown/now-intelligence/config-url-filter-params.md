@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-06-19"
 reading_time_minutes: 1
-keywords: [enable, configure, URL parameters, dashboard, Platform Analytics]
+keywords: [URL filter parameter enablement, URL filter parameter configuration, URL parameters, dashboard, Platform Analytics]
 breadcrumb: [URL filter parameters for dashboard filters, Filters, Platform Analytics experience, Platform Analytics]
 ---
 

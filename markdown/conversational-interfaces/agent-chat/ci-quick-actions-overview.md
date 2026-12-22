@@ -11,6 +11,12 @@ last_updated: "2026-03-12"
 reading_time_minutes: 9
 keywords: [Configuring, quick actions, Agent Chat, Virtual Agent]
 breadcrumb: [Configure, Agent Chat, Conversational Interfaces]
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
+category: translation-type:source
 ---
 
 # Configuring quick actions

@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/exclude-case-type-from-major-cases.html
 release: australia
 topic_type: task
-last_updated: "2026-06-05"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Configure major issue management, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
 ---
@@ -36,9 +36,11 @@ Onboarding and order cases are excluded by default.
 
 4.  Go back to the **Script Includes** list, search for **CSUIActionsImpl**, and open the **CSUIActionsImpl script include**.
 
-5.  Paste the code you copied from the **CSUIActions** script include, and add the case type that you want to exclude.
+5.  Paste the code you copied from the **CSUIActions** script include, remove the `//` characters at the start of the line, and add the case type that you want to exclude.
 
-    \[Omitted image "csuiactionsimpl.png"\] Alt text: CSUIActions script include record
+    Keep `csm_order_case` and `sn_onboarding_case` in the list so that order and onboarding cases stay excluded.
+
+    \[Omitted image "csuiactionsimpl.png"\] Alt text: CSUIActionsImpl script include record
 
 6.  Save the record.
 

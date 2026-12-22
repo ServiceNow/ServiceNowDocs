@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-06-24"
 reading_time_minutes: 2
 keywords: [MCP tools, quote details, quote header, quote lines, Advanced Approval Management AI]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get quote details in an MCP client
@@ -19,7 +21,7 @@ Retrieve quote header and line-level information using natural language in a Mod
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input required: Number of an active quote.
@@ -73,5 +75,5 @@ For example:
 -   If you're a requester and the quote has not been submitted for approval, the MCP client asks if you want to preview the approval routing for the quote. If the quote is in a rejected state, the MCP client asks if you want to see the approval history. You can view the rejection reason so that you can update the quote accordingly before resubmitting the quote for approvals.
 -   If you're an approver, the MCP client asks if you want to see your pending approvals so that you can take action on your approval requests.
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/order-management/use-advanced-approval-mgmt-ai.md)
 

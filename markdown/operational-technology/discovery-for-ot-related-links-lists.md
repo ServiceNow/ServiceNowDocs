@@ -28,7 +28,7 @@ Quick Ranges
 
 </td><td>
 
-IP addresses and address ranges to scan when the OT discovery schedule runs. Enter IP addresses in multiple formats \(network, range, or list\) in a single, comma-delimited string. The MID Server in use must be able to connect to the specified IP ranges.For more information, see Create a Quick IP range for a Discovery schedule.
+IP addresses and address ranges to scan when the OT discovery schedule runs. Enter IP addresses in multiple formats \(network, range, or list\) in a single, comma-delimited string. The MID Server in use must be able to connect to the specified IP ranges.For more information, see [Create a Quick IP range for a Discovery schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/discovery-ip-address-configuration.md).
 
 </td></tr><tr><td>
 
@@ -87,7 +87,7 @@ History of the results of the current and past OT discovery schedule runs.
 
 [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/servicenow-platform/mid-server-landing.md)
 
-[bundle-itom.r_DiscoveryPortsAndProtocols]
+[Shazzam probe, port probes, and protocols](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/r_DiscoveryPortsAndProtocols.md)
 
-[bundle-itom.t_ConfigureTheShazzamProbe]
+[Create a Shazzam probe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/it-operations-management/t_ConfigureTheShazzamProbe.md)
 

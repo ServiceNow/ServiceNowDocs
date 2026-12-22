@@ -39,15 +39,15 @@ Role required:
 
 5.  Create a blank page, start with a predefined template, or duplicate a page.
 
-<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d289480e130">
+<table id="choicetable_yrn_2mf_zjc"><thead><tr><th align="left" id="d295886e130">
 
 Goal
 
-</th><th align="left" id="d289480e133">
+</th><th align="left" id="d295886e133">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d289480e139">
+</th></tr></thead><tbody><tr><td id="d295886e139">
 
 **Create a blank page**
 
@@ -55,7 +55,7 @@ Actions
 
 Select **Create page**.
 
-</td></tr><tr><td id="d289480e151">
+</td></tr><tr><td id="d295886e151">
 
 **Create a page from a template**
 
@@ -65,7 +65,7 @@ Select **Create page**.
 2.  In the card for the template that you want to use, select **Use**.
 
 
-</td></tr><tr><td id="d289480e178">
+</td></tr><tr><td id="d295886e178">
 
 **Duplicate a page**
 

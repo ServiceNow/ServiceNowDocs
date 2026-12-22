@@ -1,6 +1,6 @@
 ---
 title: Fine-tune Service Mapping with MID affinity and IP reuse
-description: The MID Server needed to map an application service might be misidentified in subnetworks with overlapping IP ranges and reused IP addresses. To enable the successful discovery of resources associated with a subnetwork, Service Mapping provides several properties for MID Server identification.
+description: The MID Server needed to map a service instance might be misidentified in subnetworks with overlapping IP ranges and reused IP addresses. To enable the successful discovery of resources associated with a subnetwork, Service Mapping provides several properties for MID Server identification.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/network-location-mid-affinity-td-discovery.html
 release: australia
@@ -14,9 +14,9 @@ breadcrumb: [Advanced Service Mapping configuration, Configuring Service Mapping
 
 # Fine-tune Service Mapping with MID affinity and IP reuse
 
-The MID Server needed to map an application service might be misidentified in subnetworks with overlapping IP ranges and reused IP addresses. To enable the successful discovery of resources associated with a subnetwork, Service Mapping provides several properties for MID Server identification.
+The MID Server needed to map a service instance might be misidentified in subnetworks with overlapping IP ranges and reused IP addresses. To enable the successful discovery of resources associated with a subnetwork, Service Mapping provides several properties for MID Server identification.
 
-The networks of large organizations are often divided into numerous subnetworks, each acting as a network of its own. Service Mapping selects the MID Server based on its IP range. Subnetworks with overlapping IP ranges and reuse of IP addresses risk misidentification of the MID Server needed to map an application service. Discovery can therefore fail, resulting in incomplete or inaccurate service maps.
+The networks of large organizations are often divided into numerous subnetworks, each acting as a network of its own. Service Mapping selects the MID Server based on its IP range. Subnetworks with overlapping IP ranges and reuse of IP addresses risk misidentification of the MID Server needed to map a service instance. Discovery can therefore fail, resulting in incomplete or inaccurate service maps.
 
 Two properties included with Service Mapping offer a solution to system administrators.
 

@@ -67,9 +67,9 @@ Provides ability to set SMS preferences for receiving messages from different pr
 
 
 -   **[Differences between Notify and Legacy Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/differences-notify-legacy-notify.md)**  
-Describes the differences between the Notify and Legacy Notify applications, including architecture, workflows, Twilio support, and task-initiated conference calls.
+Compare Legacy Notify and Notify, including architecture, workflows, Twilio support, and task-initiated conference calls.
 -   **[Migrating from Legacy Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/r_NotifyMigration.md)**  
-When migrating to Notify from the Legacy Notify functionality, several changes are made to the instance.
+Review the automatic changes that occur when you migrate from Legacy Notify to Notify, such as menu and module updates.
 
 **Parent Topic:**[Configuring Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/notify/configuring-notify.md)
 

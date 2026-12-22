@@ -117,6 +117,14 @@ All remaining fields in the Change Request \[change\_request\] table.
 
 **Note:** The attribute name must match the change request field name, and the value specified must be valid.
 
+Attribute values are validated when the change request is created. The following rules apply:
+
+-   For Boolean fields, such as **cab\_required**, specify `true`, `false`, `1`, `0`, or their string forms. The values `True`, `TRUE`, `False`, and `FALSE` are also accepted. An empty value isn’t validated.
+-   For text fields, specify a string value. Objects and arrays aren’t accepted.
+-   For standard changes, if you set **type** to `standard`, you must also specify **standard\_change\_template**.
+
+If any attribute is invalid, the change request and the related step execution are canceled. The error message lists each invalid field in the format `<field name> is invalid: <reason>`, separated by commas. For example, `cab_required is invalid: expected true or false`.
+
 ## Sample JSON payload
 
 ```

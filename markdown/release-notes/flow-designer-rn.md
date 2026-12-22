@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-09-02"
 reading_time_minutes: 3
-breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Product release notes]
 ---
 
 # Flows, subflows, and actions release notes

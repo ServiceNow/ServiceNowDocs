@@ -1,19 +1,20 @@
 ---
 title: Properties, tables, and roles installed with Build Agent
-description: System properties installed with Build Agent control operational settings and resource limits. Tables store conversation, message, checkpoint, and telemetry data. Roles define access control for properties and features.
+description: System properties installed with Build Agent control operational settings and resource limits. Tables store chat, message, checkpoint, and telemetry data. Roles define access control for properties and features.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ba-properties-installed-with.html
 release: australia
 topic_type: reference
-last_updated: "2026-11-02"
-reading_time_minutes: 4
+last_updated: "2026-12-09"
+reading_time_minutes: 5
 keywords: [system properties, tables, roles, access control, ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Build Agent, Agentic development on the ServiceNow AI Platform, Building applications]
+solution_area: Platform
 ---
 
 # Properties, tables, and roles installed with Build Agent
 
-System properties installed with Build Agent control operational settings and resource limits. Tables store conversation, message, checkpoint, and telemetry data. Roles define access control for properties and features.
+System properties installed with Build Agent control operational settings and resource limits. Tables store chat, message, checkpoint, and telemetry data. Roles define access control for properties and features.
 
 ## System properties
 
@@ -28,7 +29,7 @@ These properties can be read by admin but not written.
 |Property|Type|Default|Read role|Write role|Description|
 |--------|----|-------|---------|----------|-----------|
 |**sn\_build\_agent.prompt\_limit\_period\_days**|Integer|30|admin|None|Rolling window period \(in days\) used in prompt-limit calculations.|
-|**sn\_build\_agent.user\_prompt\_limit**|Integer|100|admin|None|Maximum prompts per user per rolling window in production environments.|
+|**sn\_build\_agent.user\_prompt\_limit**|Integer|100|admin|None|Maximum prompts per user per rolling window in production environments.As you approach the limit, Build Agent \(Trial\) displays a warning that shows how many prompts remain.|
 |**sn\_build\_agent.user\_prompt\_limit\_pdi**|Integer|25|admin|None|Maximum prompts per user per rolling window in non-production instances.|
 |**sn\_build\_agent.tier\_override**|String|None|admin|None|Overrides the Build Agent tier. Valid options: `free` or `paid`. Setting `paid` requires the `sn_build_agent_pro` scope to be installed. No entitlement check is performed through `sn_now_creator`.|
 
@@ -51,20 +52,20 @@ These properties can be read by admin but not written.
 |--------|----|-------|---------|----------|-----------|
 |**sn\_build\_agent.implementation\_job\_monitor.enabled**|Boolean|true|sn\_glider.admin|sn\_glider.admin|Main kill switch for the Implementation Jobs Monitor scheduled job. Set to false to stop all monitor activity without disabling the scheduled trigger.|
 |**sn\_build\_agent.implementation\_job\_monitor.max\_per\_run**|Integer|50|sn\_glider.admin|sn\_glider.admin|Maximum number of in-progress work items the watchdog scans and interrupts in a single run. Caps script execution time. Remaining candidates are caught on the next run.|
-|**sn\_build\_agent.implementation\_job\_monitor.stall\_threshold\_sec**|Integer|900|sn\_glider.admin|sn\_glider.admin|Seconds a work item's newest run conversation can go without a new message before the watchdog interrupts it \(moves it to `needs_attention`\). A conversation that never received a message is measured from when its run was dispatched.|
+|**sn\_build\_agent.implementation\_job\_monitor.stall\_threshold\_sec**|Integer|900|sn\_glider.admin|sn\_glider.admin|Seconds a work item's newest run chat can go without a new message before the watchdog interrupts it \(moves it to `needs_attention`\). A chat that never received a message is measured from when its run was dispatched.|
 
 ## Main tables
 
-The following table lists tables in the `sn_build_agent` scope. The access shown is for sn\_glider.admin. Descriptions are inferred from table and field names. Conversation, message, and checkpoint tables are controlled by scripts and are not listed here.
+The following table lists tables in the `sn_build_agent` scope. The access shown is for sn\_glider.admin. Descriptions are inferred from table and field names. Chat, message, and checkpoint tables are controlled by scripts and aren't listed here.
 
 |Table|What it stores|Access for sn\_glider.admin|
 |-----|--------------|---------------------------|
-|Build Agent Activity \[sn\_build\_agent\_activity\]|Units of work the agent performs in a conversation, with outcome and retry state|Read, update, create, delete|
+|Build Agent Activity \[sn\_build\_agent\_activity\]|Units of work the agent performs in a chat, with outcome and retry state|Read, update, create, delete|
 |Build Agent Plan \[sn\_build\_agent\_plan\]|Plans the agent drafts for a request, with state and order|Read, update, create, delete|
 |Build Agent Work Item Dependency \[sn\_build\_agent\_work\_item\_dependency\]|Links between work items that set the order of work|Read, update, create, delete|
 |Build Agent ATF Test \[sn\_build\_agent\_atf\_test\]|Automated Test Framework results for an activity|Read, update, create, delete|
-|Build Agent Conversation Change Log \[sn\_build\_agent\_conversation\_change\_log\]|Files and records the agent changed in a conversation|Read, update, create, delete|
-|Build Agent IDE File Mount \[sn\_build\_agent\_ide\_file\_mount\]|Mapping of conversations to IDE file locations|Read, create, delete|
+|Build Agent Chat Change Log \[sn\_build\_agent\_conversation\_change\_log\]|Files and records the agent changed in a chat|Read, update, create, delete|
+|Build Agent IDE File Mount \[sn\_build\_agent\_ide\_file\_mount\]|Mapping of chats to IDE file locations|Read, create, delete|
 |Build Agent Script Request \[sn\_build\_agent\_script\_request\]|Requests for the agent to run a script, with execution history|Read, update, create, delete|
 |Build Agent Instruction \[sn\_build\_agent\_instruction\]|Admin-defined instructions the agent follows|Read, update, create, delete|
 |Build Agent Skill \[sn\_build\_agent\_skill\]|Skills the agent can use|Read, update, create, delete|
@@ -73,20 +74,32 @@ The following table lists tables in the `sn_build_agent` scope. The access shown
 |Event telemetry \[sn\_build\_agent\_event\_telemetry\]|Usage metrics for individual agent events|Read, update, delete|
 |Task telemetry \[sn\_build\_agent\_task\_telemetry\]|Usage metrics per agent task|Read, update, delete|
 
+## Roles
+
+The following table lists the roles and permissions that control access to Build Agent and Autonomous Engineer, depending on your entitlements.
+
+|Role|Description|
+|----|-----------|
+|admin|Role that gives users access to Build Agent and Autonomous Engineer. Also gives read access on protected system properties, such as prompt limits and tier overrides.|
+|Delegated admin|Permission for an application that gives users access to Build Agent/Autonomous Engineer for that application's scope only. The other delegated developer permissions don't give this access. For more information, see [ServiceNow Studio personas and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/servicenow-studio-classic/sn-studio-personas-roles.md).|
+|&lt;read-only role&gt;|Restriction that limits a user to Read mode in Build Agent and Autonomous Engineer. The role doesn't grant access on its own, so users must also have a role that gives them access to Build Agent/Autonomous Engineer. The role takes precedence over every other role for Build Agent. For more information, see .|
+
 ## Access control \(ACLs\)
 
-Build Agent \(Trial\) requires the sn\_glider.admin role for every feature, and there is no separate customer role. Some records are also limited to the user who created them.
+Build Agent \(Trial\) requires the sn\_glider.admin role for every feature, and there is no separate customer role. Some records are also limited to the user who created them.Users who have the delegated admin permission for an application can also use Build Agent and Autonomous Engineer for that application's scope.
+
+Users who have the read-only role are limited to Read mode in Build Agent. The role doesn't grant access on its own. For more information, see .
 
 |Access level|Meaning|Applies to|
 |------------|-------|----------|
 |Role only|Any user with sn\_glider.admin|Plans, work items, skills, instructions, script requests, file mounts, ATF test results, change logs, activity, task telemetry|
-|Role and ownership|Role required, and the user must own the record|Conversations, messages, checkpoints|
+|Role and ownership|Role required, and the user must own the record|Chats, messages, checkpoints|
 |Hidden|Not visible to customers|Records marked internal, such as Build Agent background runs|
 
 Points to know:
 
--   Users with the same role can't see each other's conversations or messages. This is intended.
--   Admin doesn't bypass ownership on conversations and messages. Even base admin must own the conversation to change it.
+-   Users with the same role can't see each other's chats or messages. This is intended.
+-   Admin doesn't bypass ownership on chats and messages. Even base admin must own the chat to change it.
 -   Most properties are read and write for the sn\_glider.admin role. The prompt-limit properties and **tier\_override** are read-only for admin, so customers can view them but not change them.
 
 **Parent Topic:**[Build Agent configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/configure-build-agent.md)

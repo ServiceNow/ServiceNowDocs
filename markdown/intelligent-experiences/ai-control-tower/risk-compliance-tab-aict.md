@@ -1,6 +1,6 @@
 ---
-title: Risk and compliance tab in Control Tower
-description: The Risk and compliance tab on the Control Tower displays the risk classification of AI assets and the compliance posture for selected authority documents and policies.
+title: Risk and compliance tab
+description: The Risk and compliance tab in Super Intelligence Control Tower displays the risk classification of AI assets and the compliance posture for selected authority documents and policies.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/risk-compliance-tab-aict.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-05-28"
 reading_time_minutes: 4
-breadcrumb: [Control Tower Home, Control Tower dashboard, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Home, Dashboard, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Risk and compliance tab in Control Tower
+# Risk and compliance tab
 
-The Risk and compliance tab on the Control Tower displays the risk classification of AI assets and the compliance posture for selected authority documents and policies.
+The Risk and compliance tab in Super Intelligence Control Tower displays the risk classification of AI assets and the compliance posture for selected authority documents and policies.
 
 AI assets refer to the various components and resources that are essential for the development, deployment, and operation of artificial intelligence systems. These assets can include:
 
@@ -22,7 +22,7 @@ AI assets refer to the various components and resources that are essential for t
 2.  AI models: The mathematical and computational models that are trained on data to perform specific tasks. These models can range from simple linear regression models to complex deep learning neural networks.
 3.  AI datasets: The collections of data used to train, validate, and test AI models.
 
-For more information, see [AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-system-airc.md), [AI models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-model-airc.md), and [Datasets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/dataset-airc.md).
+For more information, see , , and .
 
 Understanding and managing these AI assets is crucial for ensuring that AI systems are effective, reliable, and compliant with regulatory and ethical standards as defined by your organization.
 
@@ -46,7 +46,7 @@ The Risk and compliance dashboard has the following sections. You can drill down
 
     The authority documents are provided solely for informational and guidance purposes to assist with the initial setup of AI Risk and Compliance frameworks. It does not constitute legal advice or assurance of regulatory compliance. You are solely responsible for ensuring that all use of the content complies with applicable laws, regulations, directives, and industry standards in their jurisdictions.
 
-    **Note:** You can configure which authority documents and policies you want to display on the home page. For more information, see [Set up properties for compliance posture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/configure-airc-properties.md).
+    **Note:** You can configure which authority documents and policies you want to display on the home page. For more information, see Set up properties for compliance posture.
 
 
 ## Risk overview
@@ -64,7 +64,7 @@ This section monitors and tracks the risk posture of the AI assets in your organ
 
 ## Regulatory landscape overview
 
-You need to install GRC: Regulatory Change Management application to see this section. For more information, see [Installing Regulatory Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/activate-grc-rcm.md).
+You need to install GRC: Regulatory Change Management application to see this section. For more information, see Installing Regulatory Change Management.
 
 -   **Overview**
     -   Alerts
@@ -84,5 +84,5 @@ The following image shows the Risk and compliance dashboard.
 
 \[Omitted image "riask-and-compliance-dashboard-aict.png"\] Alt text: The dashboard monitors and manages the risk and compliance posture of the AI assets in your organization.
 
-For more information, see [AI Risk and Compliance documentation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/ai-risk-and-compliance.md).
+For more information, see AI Risk and Compliance documentation.
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom context variable
@@ -52,7 +54,7 @@ Type
 
 </td><td>
 
-Context variable type. Choose the type of field for the variable. For example, the choice list field type lets your user select from a predefined list of choices.For more information on the different field types, see [Field types reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/r_FieldTypes.md).
+Context variable type. Choose the type of field for the variable. For example, the choice list field type lets your user select from a predefined list of choices.For more information on the different field types, see .
 
 **Note:** Depending on the **Type** selected, other fields and sections in the form are displayed.
 

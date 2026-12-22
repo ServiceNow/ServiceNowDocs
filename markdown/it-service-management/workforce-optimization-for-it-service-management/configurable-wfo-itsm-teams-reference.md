@@ -7,7 +7,7 @@ release: australia
 product: Workforce Optimization for IT Service Management
 classification: workforce-optimization-for-it-service-management
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Teams, Workforce Optimization for ITSM, IT Service Management]
 ---
@@ -51,6 +51,8 @@ Teams Manager \[sn\_team\_perf.team\_performance\_manager\]
 </td><td>
 
 Grants access to Team Performance module in Manager Workspace.
+
+This role also contains the pa\_power\_user role, which lets users with this role add KPIs to KPI groups.
 
 </td></tr></tbody>
 </table>## Properties

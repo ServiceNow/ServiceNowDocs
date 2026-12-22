@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-06-17"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Azure Public IP, Azure public IP address, Azure discovery, Azure patterns, Public IP pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -41,7 +41,7 @@ Discovery populates the data in the CMDB when running the Azure - Public IP \(LP
 |Public DNS \[public\_dns\]|The public DNS name.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
 The Azure - Public IP \(LP\) pattern creates the following relationships and references to support Azure Public IP discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -51,8 +51,8 @@ The Azure - Public IP \(LP\) pattern creates the following relationships and ref
 |Cloud Mgmt Network Interface \[cmdb\_ci\_nic\]|Contains::Contained by|Cloud Public IP Address \[cmdb\_ci\_cloud\_public\_ipaddress\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Public IP Address \[cmdb\_ci\_cloud\_public\_ipaddress\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Public IP Address \[cmdb\_ci\_cloud\_public\_ipaddress\]|
 
 ## Azure Tag discovery

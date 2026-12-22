@@ -1,20 +1,20 @@
 ---
 title: Approve or reject a push
-description: Code reviewers must approve or reject a push from the Team Development application.
+description: Use this task to approve or reject a push from the Team Development application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/team-development/t\_ApproveOrRejectAPush.html
 release: australia
 product: Team Development
 classification: team-development
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-08"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Building applications]
 ---
 
 # Approve or reject a push
 
-Code reviewers must approve or reject a push from the Team Development application.
+Use this task to approve or reject a push from the Team Development application.
 
 ## Before you begin
 
@@ -30,17 +30,17 @@ Although reviewers can see the individual versions within a push, they must appr
 
 2.  Navigate to **Team Development** &gt; **Code Review Requests**.
 
-3.  Select a change in the Awaiting Code Review stage.
+3.  Select a change in the **Awaiting Code Review** stage.
 
 4.  Review the changes in the Push or Pull Versions related list.
 
-5.  Click **Approve or Reject**.
+5.  Select **Approve or Reject**.
 
-6.  Enter review comments in Comments.
+6.  In the **Comments** field, enter review comments.
 
     These comments are visible to anyone who can see the Pushes and Pulls history.
 
-7.  Click either **Approve** or **Reject**, as appropriate.
+7.  Select either **Approve** or **Reject**, as appropriate.
 
     \[Omitted image "ApproveOrRejectChanges.png"\] Alt text: Approve or reject changes
 

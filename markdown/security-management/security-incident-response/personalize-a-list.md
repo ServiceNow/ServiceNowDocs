@@ -32,7 +32,7 @@ Role required: sn\_si.analyst
 
     \[Omitted image "create-new-list.png"\] Alt text: New List view: Creating a new list from My Lists view.
 
-    Security analysts can create either another version of an existing list or an entirely a new customized list.
+    Security analysts can create either another version of an existing list or an entirely new customized list.
 
 5.  **To create from an existing list view:**
 

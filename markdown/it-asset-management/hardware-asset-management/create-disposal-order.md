@@ -39,15 +39,15 @@ Starting with Hardware Asset Management 15.0.0 version, the asset resale option 
 
 1.  Navigate to **All** &gt; **Hardware Asset Workspace** &gt; **Inventory view**.
 
-<table id="choicetable_l5h_scg_kyb"><thead><tr><th align="left" id="d370930e147">
+<table id="choicetable_l5h_scg_kyb"><thead><tr><th align="left" id="d376631e147">
 
 Interface
 
-</th><th align="left" id="d370930e150">
+</th><th align="left" id="d376631e150">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d370930e156">
+</th></tr></thead><tbody><tr><td id="d376631e156">
 
 **Core UI**
 
@@ -55,7 +55,7 @@ Action
 
 Navigate to **All** &gt; **Inventory** &gt; **Create Disposal Order**.
 
-</td></tr><tr><td id="d370930e177">
+</td></tr><tr><td id="d376631e177">
 
 **Hardware Asset Workspace**
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experienc
 release: australia
 topic_type: task
 last_updated: "2026-06-05"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [Five9, voice assistant, voice integration, CCaaS, telephony provider, AI voice agent, SIP]
 breadcrumb: [Integrating voice assistant with CCaaS provider, Deploy AI voice agents, AI Agent Studio \(legacy\), Enable AI experiences]
 ---
@@ -75,6 +75,10 @@ Connect your Five9 contact center to a ServiceNow voice assistant using the Sess
     PUT(ToIVA, "x-snc-param", "*x-snc-param value*")
     ```
 
+10. Configure context passing to send the caller's language, call reason, and other details from Five9 to the voice assistant.
+
+    See [Configure context passing for Five9](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-five9.md).
+
 
 ## Result
 
@@ -83,6 +87,9 @@ Five9 is connected to your ServiceNow voice assistant. Incoming calls routed thr
 ## What to do next
 
 For live agent transfer configuration and advanced SIP trunk settings, refer to the [Five9 BYO SIP Trunk Integration Guide](https://documentation.five9.com/bundle/byo-sip-trunk-integration-guide/resource/byo-sip-trunk-integration-guide.pdf) or contact Five9 support.
+
+-   **[Configure context passing for Five9](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/configure-context-passing-five9.md)**  
+Send the caller's language, call reason, and other details from Five9 to a ServiceNow voice assistant, so callers don't have to repeat information.
 
 **Parent Topic:**[Integrating voice assistant with CCaaS provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md)
 

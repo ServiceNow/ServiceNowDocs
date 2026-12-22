@@ -23,7 +23,7 @@ Restrict the primary contact role for a contact to prevent them from accessing a
 -   **[Reassign tasks to a different contact from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/reassign-task-contact.md)**  
 Reassign a task to a different contact in the Supplier Collaboration Portal.
 -   **[Update the supplier contact email from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/update-supp-contact-email.md)**  
-Update the email address of the contacts to ensure that they don't miss any email notifications.
+Update the email address of the contacts so that they don't miss any email notifications.
 -   **[Remove a supplier contact from the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/remove-supplier-contact.md)**  
 Remove a supplier contact that you no longer require from the Supplier Collaboration Portal.
 

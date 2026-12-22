@@ -1,13 +1,14 @@
 ---
 title: Sourcing and Procurement Operations release notes
-description: The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.
+description: The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.Sourcing and Procurement Operations AI skills and agents are no longer active by default, and category prediction fallback now runs through the Spend categorization agent.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.The ServiceNow Sourcing and Procurement Operations application provides your employees with a simple automated tool that they can use to shop for goods and services that they need at work. Sourcing and Procurement Operations was enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/sourcing-procurement-operations-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 4
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 5
+keywords: [default off, Now Assist skills, Savings Opportunity Discovery, category prediction]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Sourcing and Procurement Operations release notes
@@ -47,6 +48,25 @@ See [Sourcing and Procurement Operations](https://raw.githubusercontent.com/Serv
 
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/source-to-pay-operations-rn-landing.md)
+
+## Australia Patch 10
+
+Sourcing and Procurement Operations AI skills and agents are no longer active by default, and category prediction fallback now runs through the Spend categorization agent.
+
+### What's changed
+
+-   **[Sourcing and Procurement Operations AI skills and agents are no longer active by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/configure-now-assist-for-spo.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+    This change applies to the email response, summarization, sentiment analysis, knowledge article generation, and case activity response skills, to the Contract, Supplier, and Spend Optimization Opportunity Finder agents, the Spend categorization agent, the Procurement inquiry analysis, Procurement request tracking, and Procurement request path recommendation agents, and to the Conversational intake for sourcing and procurement agentic workflow in ServiceNow Otto for SPO.
+
+-   **[Category prediction fallback runs through the Spend categorization agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/automatically-assign-categories.md)**
+
+    The built-in AI fallback no longer runs. Spend category validation and other category prediction paths now use ML classification and RAG semantic search only. When ML classification and RAG semantic search return no result, the Spend categorization agent can run the Product category predictor and Spend category predictor skills as tools. Both skills are off by default. To use this fallback, turn on both skills and the Spend categorization agent.
+
+    The background rules that categorize purchase lines imported from integrations run only when the Spend categorization agent is on. If the agent is off, the rules skip the lines and write a warning. The lines are not categorized later when you turn the agent on.
+
 
 ## June 2026
 

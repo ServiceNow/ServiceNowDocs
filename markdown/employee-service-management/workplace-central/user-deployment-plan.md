@@ -113,5 +113,9 @@ Workplace case record that is created for assignment changes of the user.Workpla
 
 [User Workplace Profile form]()
 
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
 [Resolving custom variant issues in Workplace Central]()
 

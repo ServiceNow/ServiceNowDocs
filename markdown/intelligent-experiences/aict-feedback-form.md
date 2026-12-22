@@ -1,6 +1,6 @@
 ---
 title: Feedback form
-description: Learn about the fields of the feedback form. Use this form to create or edit the details of a feedback record in Control Tower.
+description: Learn about the fields of the feedback form. Use this form to create or edit the details of a feedback record in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/aict-feedback-form.html
 release: australia
@@ -8,11 +8,12 @@ topic_type: reference
 last_updated: "2026-04-29"
 reading_time_minutes: 1
 breadcrumb: [Reference, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Feedback form
 
-Learn about the fields of the feedback form. Use this form to create or edit the details of a feedback record in Control Tower.
+Learn about the fields of the feedback form. Use this form to create or edit the details of a feedback record in Super Intelligence Control Tower.
 
 **Note:** Operational Sustainability Workspace and Strategic Planning users can’t view the fields that aren’t added to the default/custom form layout in the workspace. Configure the default/custom form layout to view those fields.
 

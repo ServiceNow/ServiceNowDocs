@@ -122,7 +122,7 @@ Queries the Wi-Fi Access Register \[sn\_imt\_tracing\_wifi\_access\_register\] t
 
 </td><td>
 
-Queries the Wearable Access Register \[sn\_imt\_tracing\_wearable\_access\_register\] table to fetch employees equipped with handheld or wearable devices who were in the close proximity with the affected employee during the specified time period. The Handheld/Wearables tracing system has the Zebra MotionWorks Proximity tracing system added as a child tracing system.
+Queries the Wearable Access Register \[sn\_imt\_tracing\_wearable\_access\_register\] table to fetch employees equipped with handheld or wearable devices who were in the close proximity with the affected employee during the specified time period.
 
 </td></tr><tr><td>
 

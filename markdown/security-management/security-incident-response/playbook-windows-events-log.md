@@ -18,7 +18,7 @@ This playbook provides remediation steps to investigate incidents that track eve
 
 This alert can track the following types of events:
 
--   **Event 517**: The Primary username and Client username fields identifies the user who cleared the log. The Primary username corresponds to the system, and the Client username indicates the user who cleared the log.
+-   **Event 517**: The Primary username and Client username fields identify the user who cleared the log. The Primary username corresponds to the system, and the Client username indicates the user who cleared the log.
 -   **Event 1102**: The Account Name and Domain Name fields identifies the user who cleared the log. The Logon ID enables you to correlate backwards to the log on event and other events logged during the same logon session.
 
 -   **[Set up the T1070 - Windows Events Logs Cleared playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/playbook-setup-windows-events-logs.md)**  

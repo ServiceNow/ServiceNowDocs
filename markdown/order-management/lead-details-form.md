@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-04-22"
 reading_time_minutes: 2
 breadcrumb: [Lead Management reference, Sales automation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Lead details form

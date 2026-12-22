@@ -34,7 +34,7 @@ For more information, see [Request IntegrationHub](https://raw.githubusercontent
 
 ## Configuration
 
--   To configure the MSIM Conference Call Microsoft Teams integration using the pre-configured app, see [Integrate Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-multi-tenant.md).
+-   To configure the MSIM Conference Call Microsoft Teams integration using the pre-configured app, see [Integrating Notify connector pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-multi-tenant.md).
 -   To configure the MSIM Conference Call Microsoft Teams integration using the self-configured app, see [Integrating Notify connector self-configured app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/setup-notify-ms-teams-single-tenant.md).
 
 -   **[Use the MSIM Conference Call Microsoft Teams integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/using-conf-call-ms-teams-integration.md)**  

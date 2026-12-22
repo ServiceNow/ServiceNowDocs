@@ -122,7 +122,5 @@ Microsoft Endpoint Configuration Manager Collection Management Agentic Team
 **Related topics**  
 
 
-[Client Software Distribution 2.0 application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/csd-app-2.md)
-
-[Integration Hub solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/solutions.md)
+[bundle-crint.csd-app-2]
 

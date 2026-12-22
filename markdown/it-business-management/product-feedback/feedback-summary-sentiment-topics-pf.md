@@ -8,7 +8,7 @@ product: Product Feedback
 classification: product-feedback
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Use, Feedback in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
 ---
 
@@ -18,24 +18,11 @@ Generate a summary from the name and description of feedback records. This helps
 
 ## Before you begin
 
-**Important:** This AI skill is now turned on by default. The skill will be automatically available to appropriate role users for the application. This change simply activates the skill and does not touch the roles that are needed to use the skill. The new default behavior works as follows:
-
--   **New customers**
-
-    When you install a Otto product, designated skills will turn on automatically.
-
--   **Existing customers who are upgrading**
-
-    Any previously unconfigured skill will turn on automatically \(the skill was never turned on, then off again\).
-
-    There is no change to Otto skills that are currently enabled and customized.
-
-    Previously configured skills that were turned on, then off, will remain inactive.
-
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 If you have users with custom roles that need access to this skill, you must update ACLs for those roles and also add those custom roles to the In product role.
 
-The Feedback or Multi feedback summarization skill is activated by default. For more information on how to activate the skill if it isn't automatically activated or if you want to change the skill configuration, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/configuring-na-spm.md).
+For more information on how to activate the skill, see [Configure AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/project-workspace/configuring-na-spm.md).
 
 Role required: pf\_user
 
@@ -71,15 +58,15 @@ With the feedback or multi feedback summarization skill, you can get enough deta
 
 5.  When you're finished summarizing the feedback, you can expand or collapse the summary, provide feedback, copy it, or view information about it.
 
-<table id="choicetable_mzf_fyg_y1c"><thead><tr><th align="left" id="d157950e201">
+<table id="choicetable_mzf_fyg_y1c"><thead><tr><th align="left" id="d161641e171">
 
 Option
 
-</th><th align="left" id="d157950e204">
+</th><th align="left" id="d161641e174">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d157950e210">
+</th></tr></thead><tbody><tr><td id="d161641e180">
 
 **Expand or collapse the summary**
 
@@ -87,7 +74,7 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand-spm.png"\] Alt text: Expand card icon.\) or the collapse card icon \(\[Omitted image "icon-collapse-spm.png"\] Alt text: Collapse card icon.\) to see more details or fewer summary details.
 
-</td></tr><tr><td id="d157950e231">
+</td></tr><tr><td id="d161641e201">
 
 **More information on summary**
 
@@ -95,7 +82,7 @@ Select the expand card icon \(\[Omitted image "icon-expand-spm.png"\] Alt text: 
 
 If you want to check some details about the summary, select the more info icon \(\[Omitted image "icon-more-information-spm.png"\] Alt text: More information icon.\).
 
-</td></tr><tr><td id="d157950e246">
+</td></tr><tr><td id="d161641e216">
 
 **View more or less summary**
 
@@ -103,7 +90,7 @@ If you want to check some details about the summary, select the more info icon \
 
 Select **View more** or **View less** to see more or less summary information.
 
-</td></tr><tr><td id="d157950e261">
+</td></tr><tr><td id="d161641e231">
 
 **Provide feedback for the summary**
 
@@ -111,7 +98,7 @@ Select **View more** or **View less** to see more or less summary information.
 
 If you think that the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful-feedback.png"\] Alt text: Helpful icon.\). If you think that the summary wasn’t helpful, select the not helpful icon \(\[Omitted image "icon-nt-helpful.png"\] Alt text: Not helpful icon.\).This feedback improves the generative AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated summary and stores it in the generative AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d157950e285">
+</td></tr><tr><td id="d161641e255">
 
 **Copy the feedback summary**
 
@@ -119,7 +106,7 @@ If you think that the summary was helpful, select the helpful icon \(\[Omitted i
 
 Select the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt text: Copy to clipboard icon.\) to use the feedback summary information for another purpose, such as pasting it into an email.
 
-</td></tr><tr><td id="d157950e300">
+</td></tr><tr><td id="d161641e270">
 
 **Refresh the summary**
 
@@ -127,7 +114,7 @@ Select the copy to clipboard icon \(\[Omitted image "icon-copy-spm.png"\] Alt te
 
 Select **Refresh** to reload the feedback summary.
 
-</td></tr><tr><td id="d157950e312">
+</td></tr><tr><td id="d161641e282">
 
 **Copy and create epic from summary**
 

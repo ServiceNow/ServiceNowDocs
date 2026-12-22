@@ -1,13 +1,14 @@
 ---
 title: Accounts Payable Operations release notes
-description: The ServiceNow Accounts Payable Operations application adds capabilities for supplier case resolution and confirmation workflows. The large language model \(LLM\)-aided email parser agent automatically classifies incoming supplier inquiries, eliminating manual intervention and routes invoice inquiry cases to the appropriate teams. Invoice exceptions in Accounts Payable Operations are enhanced and updated in the Australia release.The ServiceNow Accounts Payable Operations application adds capabilities for supplier case resolution and confirmation workflows. The large language model \(LLM\)-aided email parser agent automatically classifies incoming supplier inquiries, eliminating manual intervention and routes invoice inquiry cases to the appropriate teams. Invoice exceptions in Accounts Payable Operations are enhanced and updated in the Australia release.
+description: The ServiceNow Accounts Payable Operations application adds capabilities for supplier case resolution and confirmation workflows. The large language model \(LLM\)-aided email parser agent automatically classifies incoming supplier inquiries, eliminating manual intervention and routes invoice inquiry cases to the appropriate teams. Invoice exceptions in Accounts Payable Operations are enhanced and updated in the Australia release.APO can now reopen a closed invoice inquiry case when a supplier replies by email within a set time. Replies that arrive later create a linked case instead.The ServiceNow Accounts Payable Operations application adds capabilities for supplier case resolution and confirmation workflows. The large language model \(LLM\)-aided email parser agent automatically classifies incoming supplier inquiries, eliminating manual intervention and routes invoice inquiry cases to the appropriate teams. Invoice exceptions in Accounts Payable Operations are enhanced and updated in the Australia release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/release-notes/accounts-payable-operations-rn.html
 release: australia
 topic_type: topic
 last_updated: "2026-03-12"
-reading_time_minutes: 3
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+reading_time_minutes: 5
+keywords: [reopen case, reply window, linked case, invoice inquiry case]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Accounts Payable Operations release notes
@@ -55,6 +56,38 @@ See [Accounts Payable Operations](https://raw.githubusercontent.com/ServiceNow/S
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/source-to-pay-operations-rn-landing.md)
 
+## December 2026
+
+APO can now reopen a closed invoice inquiry case when a supplier replies by email within a set time. Replies that arrive later create a linked case instead.
+
+### What's new
+
+-   **[Automatic case reopening](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/reopen-inquiry-cases-from-email.md)**
+
+    Before this release, a reply to a closed invoice inquiry case created a duplicate case, and agents lost the earlier conversation. Now, APO matches the reply to the original case by the watermark in the email. This works whichever email in the thread the supplier replies to. The application then handles the reply as follows:
+
+    -   If the reply arrives within the reopen window, the application reopens the closed case. The case keeps its assigned agent, history, and attachments. The agent receives a notification, and the case records the reopen count.
+    -   If the reply arrives after the reopen window, or after the case reaches the maximum number of reopenings, the application creates a new linked case. The original case appears in the **Parent** field of the new case, and the original case stays closed.
+    -   The rule doesn't reopen canceled cases.
+    The rule is off by default. A user with the admin role must turn it on.
+
+-   **[Reopen rule settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/source-to-pay-operations/configure-inquiry-case-reopen-rule.md)**
+
+    A user with the admin role can control how the rule works by using the following settings:
+
+    -   **Reopen closed cases from email replies**: Turns the rule on or off. The default is off.
+    -   **Reopen window \(hours\)**: Sets how long after a case closes that a reply reopens the case. The default is 72 hours.
+    -   **Maximum re-openings**: Sets how many times a case can reopen before replies create a linked case. The default is 5.
+
+### What's changed
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/aias-landing.md).
+
+-   **SLAs for reopened cases**
+
+    Reopened cases use the same service level agreement \(SLA\) policies as other invoice cases, whether an agent or the rule reopens them.
+
+
 ## Australia
 
 The ServiceNow® Accounts Payable Operations application adds capabilities for supplier case resolution and confirmation workflows. The large language model \(LLM\)-aided email parser agent automatically classifies incoming supplier inquiries, eliminating manual intervention and routes invoice inquiry cases to the appropriate teams. Invoice exceptions in Accounts Payable Operations are enhanced and updated in the Australia release.
@@ -85,6 +118,6 @@ The ServiceNow® Accounts Payable Operations application adds capabilities for s
 
     The following plugins are new in Australia:
 
-    Tax Engine Integration with Vertex \(com.sn\_fsc\_vertex\): This plugin enables the integration of APO with Vertex \(vendor\) to perform tax validation on invoices resulting in tax accuracy and compliance.
+    Tax Engine Integration with Vertex \(sn\_fsc\_vertex\): This plugin enables the integration of APO with Vertex \(vendor\) to perform tax validation on invoices resulting in tax accuracy and compliance.
 
 

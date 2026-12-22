@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Jira spoke v6.1.3 is the latest version. For version history of the spoke, see [Jira spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira.html).
+Jira spoke v6.1.4 is the latest version. For version history of the spoke, see [Jira spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-jira.html).
 
 ## Spoke dependencies
 
@@ -39,6 +39,7 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 -   ServiceNow IntegrationHub Action Step - REST \(com.glide.hub.action\_step.rest\)
 -   ServiceNow Flow Designer - Dynamic Inputs \(com.glide.hub.dynamic\_inputs\)
 -   Integrations - External Authentication Framework \(com.glide.external.app\)
+-   ServiceNow IntegrationHub External Trigger \(com.glide.ih.external\_trigger\)
 
 **Note:** Some of these plugins are licensable features and require an appropriate license if used outside the spoke implementation. For information on licenses, contact your account manager.
 

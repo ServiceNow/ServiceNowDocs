@@ -9,6 +9,7 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [policy stacking, precedence, priority, restrictiveness, user criteria, arc policies]
 breadcrumb: [Managing Arc policies, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Policy stacking and precedence in ServiceNow Arc

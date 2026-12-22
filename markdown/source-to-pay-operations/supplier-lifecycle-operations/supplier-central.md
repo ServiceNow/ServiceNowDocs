@@ -1,22 +1,22 @@
 ---
 title: Supplier Collaboration Portal
-description: The ServiceNow Supplier Collaboration Portal application provides a seamless unified employee portal experience for supplier contacts.
+description: The ServiceNow Supplier Collaboration Portal application provides a unified employee portal experience for supplier contacts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/supplier-central.html
 release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Explore, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Supplier Collaboration Portal
 
-The ServiceNow® Supplier Collaboration Portal application provides a seamless unified employee portal experience for supplier contacts.
+The ServiceNow® Supplier Collaboration Portal application provides a unified employee portal experience for supplier contacts.
 
-**Important:** Check your entitlements to determine whether you have access to this feature.
+**Note:** Check your entitlements to determine whether you have access to this feature.
 
 Supplier Collaboration Portal enables you to do the following:
 
@@ -34,7 +34,7 @@ For more information about installing the Supplier Collaboration Portal, see [In
 
 ## Supplier Collaboration Portal header
 
-The portal header contains the following options:
+The portal header contains the following options.
 
 <table id="table_e4s_mmj_lsb"><thead><tr><th>
 
@@ -52,7 +52,7 @@ My Company
 
 Opens the Supplier Profile page, which shows the supplier details. You can submit a request to update the details by selecting **Request Change**.For more information, see [Update company profile using the supplier catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/update-supp-profile.md).
 
-**Important:** From Xanadu December 2024 release onwards, after enabling M2M mapping between supplier contact and suppliers, the list of suppliers linked with the contact are displayed on selecting **My Company**. You can select a supplier from the list which opens the company-specific Supplier Profile page.
+**Note:** From Xanadu December 2024 release onwards, after enabling M2M mapping between supplier contact and suppliers, the list of suppliers linked with the contact are displayed on selecting **My Company**. You can select a supplier from the list which opens the company-specific Supplier Profile page.
 
 </td></tr><tr><td>
 
@@ -131,9 +131,9 @@ As a supplier contact, you can view and work on specific items. The information 
 
  The Contracts, Supplier Products, Purchase Orders, Shipments, and Invoices tiles are displayed if you have installed the Sourcing and Purchasing Automation \(com.snc.sn\_pr\) and Source-to-Pay Common Architecture \(com.snc.sn\_shop\) plugins.
 
- **Important:**
+ **Note:**
 
-The data for **My active items** is sourced from the **Activity Configurations** table. For all the new custom records added to **Activity Configurations** that need to be shown in **My active items**, the corresponding ACLs for sn\_slm\_contact must also be explicitly added.
+The data for **My active items** is sourced from the **Activity Configurations** table. For all the new custom records added to **Activity Configurations** that need to be shown in **My active items**, the corresponding ACLs for sn\_slm.contact must also be explicitly added.
 
 Also, for restricting the data appearing in **My active items**, you can configure the user criteria by updating the **Activity Access** list of the **Activity Configurations** table.
 
@@ -143,7 +143,7 @@ My tasks
 
 </td><td>
 
-Displays a list of supplier tasks assigned to you. Selecting a task directly opens it on the My To-dos page so that you can work on that task. Select **View All** to view a list of all the tasks assigned to you.**Important:** The data for **My tasks** is sourced from the **To-dos Configurations** table. For all the new custom records added to **To-dos Configurations** that need to be shown in **My tasks**, the corresponding ACLs for sn\_slm\_contact must also be explicitly added.
+Displays a list of supplier tasks assigned to you. Selecting a task directly opens it on the My To-dos page so that you can work on that task. Select **View All** to view a list of all the tasks assigned to you.**Note:** The data for **My tasks** is sourced from the **To-dos Configurations** table. For all the new custom records added to **To-dos Configurations** that need to be shown in **My tasks**, the corresponding ACLs for sn\_slm.contact must also be explicitly added.
 
 </td></tr><tr><td>
 
@@ -181,7 +181,7 @@ My contacts
 
 </td><td>
 
-Displays a list of members on your team. You can call a member directly or send an email to a member by selecting the phone icon \(\[Omitted image "phone-icon.png"\] Alt text: Phone icon.\) or the email icon \(\[Omitted image "email-icon.png"\] Alt text: Email icon.\) respectively, next to that team member's name. You can also invite new members to register to by selecting **Invite**.**Note:** The **Invite** option is available only to the primary supplier contact and the supplier administrator. Only the primary supplier contact and the supplier administrator can invite new members to access the Supplier Collaboration Portal. For more information, see [Invite a member to access the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/invite-member-supp-portal.md).
+Displays a list of members on your team. You can call a member directly or send an email to a member by selecting the phone icon \[Omitted image "phone-icon.png"\] Alt text: or the email icon \[Omitted image "email-icon.png"\] Alt text: respectively, next to that team member's name. You can also invite new members to register to by selecting **Invite**.**Note:** The **Invite** option is available only to the primary supplier contact and the supplier administrator. Only the primary supplier contact and the supplier administrator can invite new members to access the Supplier Collaboration Portal. For more information, see [Invite a member to access the Supplier Collaboration Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/invite-member-supp-portal.md).
 
 </td></tr><tr><td>
 

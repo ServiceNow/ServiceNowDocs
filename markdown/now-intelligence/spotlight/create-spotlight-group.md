@@ -9,6 +9,7 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 7
+keywords: [threshold settings, record definitions, trigger score, live collection, score overwrite, data source modes]
 breadcrumb: [Setting up Spotlight, Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
 ---
 

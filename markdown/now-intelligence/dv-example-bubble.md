@@ -7,6 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-03-23"
 reading_time_minutes: 4
+keywords: [bubble visualization, compare fields, example]
 breadcrumb: [Bubble visualization, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

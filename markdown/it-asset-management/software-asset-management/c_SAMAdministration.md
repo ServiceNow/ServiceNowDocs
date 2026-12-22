@@ -43,7 +43,7 @@ Create custom rules to manually define file sets and normalize data not recogniz
 -   **[Configure third-party discovery sources for Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/configure-third-party-discovery.md)**  
 Set up a third-party discovery source for Software Asset Management to populate the Software Installation \[cmdb\_sam\_sw\_install\] table with the software found in your environment.
 -   **[Delete uninstalled software from the Software Installation table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/delete-disco-entries-sam.md)**  
-Delete installations from the Software Installation \[cmdb\_sam\_sw\_install\] table if those software installations are also uninstalled from a CI.
+When using Discovery to monitor installed applications, it automatically deletes any uninstalled software from the Software Installation table. Use this method when you manually need to delete a software installation.
 -   **[Create a reclamation rule to import Microsoft SCCM usage data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-reclamation-rule-sccm.md)**  
 To import your Microsoft SCCM data, create a reclamation rule for the product that you want the usage information for.
 -   **[Add a custom part number](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/sam-add-custom-part-number.md)**  

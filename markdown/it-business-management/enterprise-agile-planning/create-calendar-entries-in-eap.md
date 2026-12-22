@@ -1,20 +1,20 @@
 ---
 title: Create calendar entries for iterations in EAP
-description: Define timelines for planning calendars so that the teams can create their own iterations in the Backlog and Planning Board of Enterprise Agile Planning.
+description: Optionally, define timelines for planning calendars centrally so that the teams can create their own iterations in the Backlog and Planning Board of Enterprise Agile Planning.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-business-management/enterprise-agile-planning/create-calendar-entries-in-eap.html
 release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 3
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
 
 # Create calendar entries for iterations in EAP
 
-Define timelines for planning calendars so that the teams can create their own iterations in the Backlog and Planning Board of Enterprise Agile Planning.
+Optionally, define timelines for planning calendars centrally so that the teams can create their own iterations in the Backlog and Planning Board of Enterprise Agile Planning.
 
 ## Before you begin
 

@@ -53,15 +53,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d135735e354">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d141896e354">
 
 Option
 
-</th><th align="left" id="d135735e357">
+</th><th align="left" id="d141896e357">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d135735e363">
+</th></tr></thead><tbody><tr><td id="d141896e363">
 
 **Existing cloud account**
 
@@ -69,7 +69,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name** and **Project ID/Folder ID** fields auto-populate.
 
-</td></tr><tr><td id="d135735e378">
+</td></tr><tr><td id="d141896e378">
 
 **New cloud account**
 

@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+keywords: [signal detection jobs, automated detection, KPI signals, jobs, formula indicators, signal detection job, scheduling, KPI signals]
 breadcrumb: [Configure, KPI Signals, Platform Analytics experience, Platform Analytics]
 ---
 

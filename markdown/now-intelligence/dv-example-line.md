@@ -7,6 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-24"
 reading_time_minutes: 5
+keywords: [time series visualization, trend, line chart, example]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
 ---
 

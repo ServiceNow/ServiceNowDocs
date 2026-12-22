@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-27"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Install Sourcing and Procurement Operations
@@ -18,7 +19,7 @@ Install Sourcing and Procurement Operations \(SPO\) on your instance from the Pr
 
 ## Before you begin
 
--   The ServiceNow Otto for Setup application \(sn\_ia\) must be installed on your instance. See [Set up ServiceNow Otto with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-now-assist.md).
+-   The Setup Agent application \(sn\_ia\) must be installed on your instance. See [Set up ServiceNow Otto with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-setup-now-assist.md).
 -   Your instance must be entitled to at least one SPO resource for the SPO tile to display on admin Home.
 
 Role required: admin
@@ -94,7 +95,7 @@ Several types of components are installed with the activation of Sourcing and Pr
 
 [Sourcing and Procurement Operations product tile]()
 
-[Sourcing and Procurement Operations Product Hub]()
+[Sourcing and Procurement Operations product hub]()
 
 [Sourcing and Procurement Operations Configuration Console]()
 
@@ -106,13 +107,13 @@ Several types of components are installed with the activation of Sourcing and Pr
 
 [Configuring work prioritization]()
 
+[ShoppingHub configurations]()
+
 [Add a button in Shopping Hub]()
 
 [Add a footer link in Shopping Hub]()
 
 [Customize your top suppliers on Shopping Hub]()
-
-[Configure conditions for merging purchase requisitions]()
 
 [Service portal configuration for ShoppingHub]()
 

@@ -42,15 +42,15 @@ Configuration for form views of work item tables determines the fields that are 
 
 5.  Create form views or update them.
 
-<table id="choicetable_xcm_cz1_f1c"><thead><tr><th align="left" id="d108082e134">
+<table id="choicetable_xcm_cz1_f1c"><thead><tr><th align="left" id="d111285e134">
 
 Option
 
-</th><th align="left" id="d108082e137">
+</th><th align="left" id="d111285e137">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d108082e143">
+</th></tr></thead><tbody><tr><td id="d111285e143">
 
 **Create form views**
 
@@ -69,7 +69,7 @@ You can also rearrange them in the order of your choice.
 5.  Repeat the steps to complete creating the other two form views.
 
 
-</td></tr><tr><td id="d108082e220">
+</td></tr><tr><td id="d111285e220">
 
 **Edit existing form views**
 

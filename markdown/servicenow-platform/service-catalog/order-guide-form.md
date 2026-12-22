@@ -8,7 +8,7 @@ product: Service Catalog
 classification: service-catalog
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Service Catalog Reference, Service Catalog, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
@@ -31,6 +31,14 @@ Name
 </td><td>
 
 Order guide name that appears in the catalog.
+
+</td></tr><tr><td>
+
+Catalogs
+
+</td><td>
+
+Catalogs that the order guide is associated with.
 
 </td></tr><tr><td>
 
@@ -62,7 +70,7 @@ Icon
 
 </td><td>
 
-A 16x16 pixel image to appear as an icon beside the order guide name in the catalog. If no image is uploaded, the default icon appears beside this order guide.To use your own default icon, upload an image, overwriting the image stored in images/service\_catalog/generic\_small.gif.
+A 27x27 pixel image to appear as an icon beside the order guide name in the catalog. If no image is uploaded, the default icon appears beside this order guide.To use your own default icon, upload an image, overwriting the image stored in images/service\_catalog/generic\_small.gif.
 
 </td></tr><tr><td>
 
@@ -70,7 +78,15 @@ Cascade variables
 
 </td><td>
 
-Check box to select whether the variables used cascade, which passes their values to the ordered items. If this check box is cleared, variable information entered in the order guide is not passed on to ordered items.
+Check box to select whether the order guide's variable values are passed to the ordered items. This check box is cleared by default. When selected, a value is passed only to ordered-item variables that have the same name as the order guide variable. For example, an order guide variable named dept passes its value to an ordered-item variable named dept, but not to one named dept\_x. Variables with no matching name are left empty, and no error is displayed. If this check box is cleared, variable information entered in the order guide is not passed on to ordered items.
+
+</td></tr><tr><td>
+
+Expand help for all questions
+
+</td><td>
+
+Check box to display the help text for all variables \(questions\) in an expanded state when the order guide opens, instead of collapsed. This is not applicable for Service Portal.
 
 </td></tr><tr><td>
 
@@ -78,7 +94,7 @@ Ordered Item Link
 
 </td><td>
 
-Link to more information about an ordered item. Select a predefined link item to appear on the ordered item screen. Customers can click the link to access more information. This is not applicable for Service Portal.
+Link to more information about an ordered item. Select a predefined link item to appear on the ordered item screen. Users can select the link to access more information. This is not applicable for Service Portal.
 
 </td></tr><tr><td>
 
@@ -134,7 +150,9 @@ Order to cart
 
 </td><td>
 
-Check box allowing users to add order guides to their cart, then continue shopping rather than checking out immediately. This is not applicable for Service Portal.**Note:** This setting only works when the Two step check box is also set to true.
+Check box allowing users to add order guides to their cart, then continue shopping rather than checking out immediately. This field isn't on the Order guide form by default. To use it, add it to the form by using **Configure** &gt; **Form Layout**. This is not applicable for Service Portal.
+
+ **Note:** This setting only works when the Two step check box is also set to true.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 

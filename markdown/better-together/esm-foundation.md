@@ -19,7 +19,7 @@ Enterprise Service Management Foundation combines the Core Business Suite and th
 
 Enterprise Service Management Foundation \(ESM Foundation\) brings together the Core Business Suite and the Simplified IT Service Management to create a comprehensive service delivery platform.
 
-The integration eliminates service silos and provides employees with a unified experience for all their service requests, while enabling organizations to use AI-assisted automation and intelligent routing across service domains.
+The integration eliminates service silos and provides employees with a unified experience. Employees can raise service requests, while enabling organizations to use AI-assisted automation and intelligent routing across service domains.
 
 |Feature|Core Business Suite only|Simplified IT Service Management only|ESM Foundation \(both together\)|
 |-------|------------------------|-------------------------------------|--------------------------------|
@@ -33,14 +33,14 @@ The integration eliminates service silos and provides employees with a unified e
 Using Core Business Suite with Simplified IT Service Management together provides the following benefits:
 
 -   Streamline service delivery across IT, HR, finance, legal, workplace services, and procurement on a unified platform.
--   Leverage AI-assisted automation for incident triage, resolution recommendations, and intelligent routing.
+-   Use AI-assisted automation for incident triage, resolution recommendations, and intelligent routing.
 -   Reduce administrative overhead through automated workflows and standardized processes.
 -   Improve employee satisfaction with consistent, AI-assisted service experiences across all departments.
 -   Accelerate resolution times through AI-assisted knowledge management and contextual recommendations.
 -   Support multi-channel engagement including chat, email, and portal interactions.
 -   Provide Supplier Collaboration Portal capabilities alongside employee service delivery.
 
-The following figure shows how employees, service agents, administrators, and suppliers use ESM Foundation to deliver seamless, AI-enhanced service experiences. Employees access all services through a unified portal with AI search and conversation-interface support, while specialized agents handle requests using AI-assisted tools that share common workflows and intelligent automation.
+The following figure shows how employees, service agents, administrators, and suppliers use ESM Foundation. It provides seamless, AI-enhanced service experiences. Employees access all services through a unified portal with AI search and conversation-interface support. Specialized agents handle requests using AI-assisted tools that share common workflows and intelligent automation.
 
 \[Omitted image "esm-foundation.png"\] Alt text: ESM Foundation workflow with unified portal, AI routing, and supplier collaboration.
 
@@ -157,7 +157,7 @@ End-to-end procurement management with supplier portal content integration.
 </td></tr></tbody>
 </table>## Simplified IT Service Management capabilities
 
-Simplified IT Service Management provides request management support across the entire service delivery lifecycle, enhancing administrator, employee, and fulfiller experiences.
+Simplified IT Service Management provides request management support across the entire service delivery life cycle, enhancing administrator, employee, and fulfiller experiences.
 
 <table id="table_ai_native_capabilities"><thead><tr><th>
 
@@ -262,7 +262,7 @@ ESM Foundation plugin is available in the ServiceNow® Store. The following capa
 4.  Now Assist for ITSM - delivers AI-powered skills and agentic workflows for service automation
 5.  Virtual Agent - enables conversational AI support and guided interactions
 6.  Service Portal - supports self-service capabilities across all service domains
-7.  ServiceNow Otto for Setup - facilitates guided setup and configuration management
+7.  Setup Agent - facilitates guided setup and configuration management
 8.  Now Assist for Core Business Suite - provides conversational configuration experience
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
@@ -271,7 +271,7 @@ ESM Foundation plugin is available in the ServiceNow® Store. The following capa
 
 Get started with ESM Foundation by completing the following implementation and configuration tasks:
 
-1.  Install ServiceNow Otto for Setup to enable modular admin home dashboard access
+1.  Install Setup Agent to enable modular admin home dashboard access
 2.  Install and configure Core Business Suite with default configurations for all required business units
 3.  Install Simplified IT Service Management with guided setup and default presets
 4.  Configure Employee Center portal to provide unified access to all service domains

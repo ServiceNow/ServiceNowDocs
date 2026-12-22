@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration settings on Source-to-Pay side, Source-to-Pay integration framework, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -24,7 +24,7 @@ Role required: sn\_shop.procurement\_administrator
 
 1.  Navigate to **All** &gt; **Finance – ERP Integration** &gt; **ERP Source Configuration**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  On the form, fill in the fields.
 
@@ -34,7 +34,7 @@ Role required: sn\_shop.procurement\_administrator
     |ERP Source|ERP source for which the integration is required.|
     |Name|Name of the ERP.|
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
 
 ## What to do next

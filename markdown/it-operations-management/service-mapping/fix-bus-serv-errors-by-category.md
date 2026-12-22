@@ -1,5 +1,5 @@
 ---
-title: Fix application service errors in bulk
+title: Fix service instance errors in bulk
 description: Service Mapping classifies errors by their root cause, for example, missing credentials or task timeout. For a fast and efficient process, fix errors belonging to the same category in bulk.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.html
@@ -9,10 +9,10 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 6
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
 ---
 
-# Fix application service errors in bulk
+# Fix service instance errors in bulk
 
 Service Mapping classifies errors by their root cause, for example, missing credentials or task timeout. For a fast and efficient process, fix errors belonging to the same category in bulk.
 
@@ -24,16 +24,16 @@ Role required: service\_mapping\_admin or admin
 
 You can view errors by category, for example, **Configuration**, **Network**, and **Credentials**. Each category tile also displays the error counter.
 
-As part of the Service Mapping workflow, after you map application services in bulk, you can fix multiple application service errors in bulk \(as a group\).
+As part of the Service Mapping workflow, after you map service instances in bulk, you can fix multiple service instance errors in bulk \(as a group\).
 
 \[Omitted image "SMMapFlowFixBulk.png"\] Alt text: Fixing errors in bulk as part of the Service Mapping workflow
 
-After performing initial mapping, Service Mapping rediscovers configuration items \(CIs\) regularly, constantly updating the list of errors. Discovery schedules define how often Service Mapping runs the discovery process for CIs. Service Mapping discovers only CIs belonging to application services with Operational status.
+After performing initial mapping, Service Mapping rediscovers configuration items \(CIs\) regularly, constantly updating the list of errors. Discovery schedules define how often Service Mapping runs the discovery process for CIs. Service Mapping discovers only CIs belonging to service instances with Operational status.
 
 There may be discovery errors not assigned to any category:
 
 -   After upgrading Service Mapping from Jakarta release or earlier.
--   If there are configuration items \(CIs\) that have errors associated with them, and that were first removed from application services and then readded to application services.
+-   If there are configuration items \(CIs\) that have errors associated with them, and that were first removed from service instances and then readded to service instances.
 
 ## Procedure
 
@@ -55,7 +55,7 @@ There may be discovery errors not assigned to any category:
 
 3.  If there are uncategorized errors, categorize them by clicking **Rediscover Relevant CIs**, and clicking **Continue** in the confirmation message.
 
-    Service Mapping discovers all CIs discovered with errors and belonging to application services with Operational status.
+    Service Mapping discovers all CIs discovered with errors and belonging to service instances with Operational status.
 
 4.  Click an error category box.
 
@@ -119,26 +119,26 @@ There may be discovery errors not assigned to any category:
 8.  If you performed an action on a selection and the error was resolved, you can click **Resolve All** to apply the same action to all items in the list.
 
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map multiple application services suggested by classic Service Mapping]()
+[Map multiple service instances suggested by classic Service Mapping]()
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 

@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-08-06"
 reading_time_minutes: 1
 keywords: [ServiceNow AI Experience Lab for VS Code, ServiceNow AI Experience Lab for VS Code release notes, AI Experience Framework, Extend ServiceNow experiences]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # ServiceNow Lux Lab for VS Code release notes
@@ -28,11 +28,11 @@ See [ServiceNow Lux Lab for VS Code extension](https://raw.githubusercontent.com
 
 ## Activation and other requirements
 
-**Note:** ServiceNow Lux Lab for VS Code is available in the Visual Studio Code Marketplace. For details, see the following activation information.
+**Note:** ServiceNow Lux Lab for VS Code is available in the Visual Studio Code Marketplace.
 
 -   **Activation information**
 
-    Install ServiceNow Lux Lab for VS Code by requesting it from the Visual Studio Code Marketplace.
+    Install ServiceNow Lux Lab for VS Code directly from the Visual Studio Code Marketplace.
 
 -   **Additional requirements**
 
@@ -110,7 +110,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>

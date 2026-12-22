@@ -39,3 +39,7 @@ The maintenance plan will be deactivated and a new plan record will be created i
 
 To verify that the plan was migrated, navigate to **All** &gt; **Planned Work Management** &gt; **Plans**.
 
+After migrating a work plan, configure a schedule to the work plan. For more information, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/configure-work-plan.md).
+
+Optionally, you can specify grouping criteria to group work orders. For more information, see [Add grouping criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/work-order-management/add-grouping-criteria.md).
+

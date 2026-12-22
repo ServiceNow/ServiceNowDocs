@@ -20,6 +20,8 @@ Configure appointment booking rules for a service configuration, for example, Po
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
 
+Create a service configuration for which this rule applies. For more information, see [Create or modify service configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/field-service-scheduling/appt-booking-create-service-config.md).
+
 ## About this task
 
 Service Configuration Rules determine which advanced configuration is applied to a specific service use case. Using advanced configuration, you can define location-specific or day-specific appointment windows and slot settings. These advanced configurations are applied when the defined conditions are met.
@@ -32,7 +34,7 @@ Service Configuration Rules determine which advanced configuration is applied to
 
     -   To create appointment booking service configuration rules for work orders, select **Field Service Order Configuration**
     -   To create appointment booking service configuration rules for work order tasks, select **Field Service Task Configuration**
-3.  In the Appointment Booking Service Configuration related list, select a service configuration to which you want to add rules.
+3.  In the **Appointment Booking Service Configuration** related list, select a service configuration to which you want to add rules.
 
 4.  Select either **Enable advanced configurations** or **Use appointment schedule** check box if not already selected.
 

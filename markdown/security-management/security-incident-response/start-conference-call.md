@@ -52,7 +52,7 @@ The call participants can include the following:
 
 5.  In the Conference bridge field, choose a **Conference bridge** that you want to connect from.
 
-    For example, Microsoft Team, Zoom, or Cisco Webex.
+    For example, Microsoft Teams, Zoom, or Cisco Webex.
 
 6.  In the Title field, provide a title that describes the reason for the conference call.
 

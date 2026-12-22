@@ -75,3 +75,5 @@ Role required: sn\_dex.admin
 
 [Define alert criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/define-alert-metric-criteria.md).
 
+**Parent Topic:**[DEX metric rule creation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-end-user-experience-dex/create-metric-rules-dex.md)
+

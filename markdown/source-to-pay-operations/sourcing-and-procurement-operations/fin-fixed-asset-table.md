@@ -8,8 +8,9 @@ product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: reference
 last_updated: "2026-07-13"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Primary data tables, Reference, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Fixed Asset \[sn\_fin\_fixed\_asset\] table

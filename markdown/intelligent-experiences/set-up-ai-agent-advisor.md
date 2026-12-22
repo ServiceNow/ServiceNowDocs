@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/set-up-ai-agent-advisor.html
 release: australia
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 keywords: [AI Agent Advisor, AI Admin Center, Agent Miner, AI agents, AI opportunities, AI setup]
 breadcrumb: [Configure, AI Agent Advisor, AI Admin Center, Enable AI experiences]
@@ -22,6 +22,8 @@ The Next Experience AI Admin Center workspace is being prepared for future depre
 In AI Admin Center version 6.1, the Next Experience and Lux user interfaces are both available.
 
 ## Before you begin
+
+AI Admin Center must be installed. For more information, see [Confirm installation of AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-install.md).
 
 All required plugins must be installed before attempting to run AI Agent Advisor. For a list of dependencies, see [Supporting information for AI Agent Advisor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/supporting-information-ai-agent-advisor.md).
 

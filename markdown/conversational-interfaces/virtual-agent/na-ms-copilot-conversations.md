@@ -7,9 +7,10 @@ release: australia
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
-breadcrumb: [Integrating with Microsoft Copilot, Use ServiceNow Otto for Virtual Agent in Teams conversations, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+breadcrumb: [Integrating ServiceNow Otto for Virtual Agent with Microsoft Copilot, Use ServiceNow Otto for Virtual Agent in Teams conversations, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # ServiceNow Otto in Virtual Agent conversations with Microsoft Copilot
@@ -65,7 +66,7 @@ With the Microsoft Copilot integration, you can initiate generative AI chat with
 
     \[Omitted image "msteams-copilot-catalog-request.png"\] Alt text: Microsoft Copilot helping out with the Catalog item search.
 
-    With Copilot, there’s no conversational flow, but when a conversational catalog is requested, Copilot hands off the chat to the Virtual Agent bot \(the  plugin that you used to connect with Copilot\) for continuing the conversation. When Copilot hands off the request to Virtual Agent, it sends a `Continuing the conversation from Copilot` message and invokes the conversational catalog that you requested from Copilot.
+    With Copilot, there’s no conversational flow, but when a conversational catalog is requested, Copilot hands off the chat to the Virtual Agent bot \(the ServiceNow Otto for Virtual Agent plugin that you used to connect with Copilot\) for continuing the conversation. When Copilot hands off the request to Virtual Agent, it sends a `Continuing the conversation from Copilot` message and invokes the conversational catalog that you requested from Copilot.
 
     \[Omitted image "msteams-copliot-support-catlog-req.png"\] Alt text: Virtual Agent completes the request submission by continuing with the Copilot conversation.
 
@@ -91,5 +92,5 @@ To add a bot to Copilot, login to your Microsoft Teams tenant and navigate to **
 
 \[Omitted image "copilot-declarative-agent.png"\] Alt text: Adding a bot to Copilot as a declarative Agent to use it for unique business needs.
 
-**Parent Topic:**[Integrating with Microsoft Copilot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/ms-copilot-na-va.md)
+**Parent Topic:**[Integrating ServiceNow Otto for Virtual Agent with Microsoft Copilot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/ms-copilot-na-va.md)
 

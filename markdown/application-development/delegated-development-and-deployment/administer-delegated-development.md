@@ -1,20 +1,20 @@
 ---
-title: Administer Delegated Development Delegated Development
-description: Perform administrative duties in Delegated Development.
+title: Administration of Delegated Development
+description: Manage users, permissions, and developer access in Delegated Development.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/delegated-development-and-deployment/administer-delegated-development.html
 release: australia
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [Delegated Development, Planning your application, Building applications]
+breadcrumb: [Delegated Development, Application planning, Building applications]
 ---
 
-# Administer Delegated Development Delegated Development
+# Administration of Delegated Development
 
-Perform administrative duties in Delegated Development.
+Manage users, permissions, and developer access in Delegated Development.
 
 ## Overview of Delegated Development
 
@@ -28,6 +28,6 @@ Perform administrative duties in Delegated Development.
 
 -   [Remove a developer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/delegated-development-and-deployment/t_RemoveADeveloper.md)
 
-    Remove a user as a developer prevents the user from developing, changing, or deploying the application in the current instance.
+    Removing a user as a developer prevents them from developing, changing, or deploying the application in the current instance.
 
 

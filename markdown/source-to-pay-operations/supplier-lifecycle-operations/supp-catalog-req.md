@@ -42,7 +42,7 @@ Submit a request to add a new supplier location or remove an existing one to kee
 -   **[Add a supplier contact using the supplier catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/enroll-contact-catalog.md)**  
 Add the supplier contacts so that they can access the Supplier Collaboration Portal and start working on the assigned tasks.
 -   **[Remove a supplier contact using the supplier catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/remove-contact-catalog.md)**  
-Remove a supplier contact that you no longer require.
+Submit a request in the Supplier Collaboration Portal to remove a supplier contact that you no longer require and reassign their tasks.
 -   **[Ask a question using the supplier catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/submit-question.md)**  
 Submit a question that you need an answer for.
 -   **[Submit an idea using the supplier catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/submit-idea.md)**  

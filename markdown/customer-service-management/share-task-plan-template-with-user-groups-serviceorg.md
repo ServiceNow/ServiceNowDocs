@@ -1,6 +1,6 @@
 ---
 title: Share a task plan template with other users or groups
-description: Share templates and grant access to the template with specific users, groups, or service organization or organization criteria and member type.
+description: Share templates and grant access to the template with specific users, groups, business organizations, or organization criteria and member type.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/customer-service-management/share-task-plan-template-with-user-groups-serviceorg.html
 release: australia
@@ -12,11 +12,11 @@ breadcrumb: [Sharing task plan templates, Task Plan Templates, Case management, 
 
 # Share a task plan template with other users or groups
 
-Share templates and grant access to the template with specific users, groups, or service organization or organization criteria and member type.
+Share templates and grant access to the template with specific users, groups, business organizations, or organization criteria and member type.
 
 ## Before you begin
 
-Role required: admin
+Role required: sn\_task\_plan.admin, or sn\_task\_plan.creator for template owners
 
 ## About this task
 

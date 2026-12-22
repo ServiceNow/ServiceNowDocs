@@ -11,6 +11,8 @@ last_updated: "2025-01-13"
 reading_time_minutes: 1
 keywords: [conflict of interest, COI, disclosure request, conversational intake, ServiceNow Otto]
 breadcrumb: [Use, Legal Conflict of Interest, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit COI requests

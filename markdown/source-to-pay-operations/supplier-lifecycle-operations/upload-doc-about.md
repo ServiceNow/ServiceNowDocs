@@ -28,11 +28,11 @@ The supplier document configuration enables the following:
 
 [Create a supplier document configuration]()
 
-[Manually run a supplier document configuration]()
+[Run a supplier document configuration manually]()
 
 [Configure document expiration monitoring attributes]()
 
 [Create a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/create-doc-config.md)
 
-[Manually run a supplier document configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
+[Run a supplier document configuration manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.md)
 

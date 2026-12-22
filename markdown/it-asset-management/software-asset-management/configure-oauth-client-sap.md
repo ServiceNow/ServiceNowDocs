@@ -1,6 +1,6 @@
 ---
 title: Configure an OAuth client in SAP
-description: Register and configure an OAuth 2.0 client in SAP using the system user created for OAuth authentication, to enable secure data exchange with your ServiceNow instance.
+description: Register and configure an OAuth 2.0 client in SAP by using the system user created for OAuth authentication, to enable secure data exchange with your ServiceNow instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/it-asset-management/software-asset-management/configure-oauth-client-sap.html
 release: australia
@@ -9,19 +9,19 @@ classification: software-asset-management
 topic_type: task
 last_updated: "2026-05-12"
 reading_time_minutes: 1
-keywords: [OAuth client, SOAUTH2, SAP OAuth configuration, OAuth scopes]
-breadcrumb: [Set up SAP integration to establish a connection with SAP, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+keywords: [OAuth client, SOAUTH2, SAP OAuth configuration, OAuth scopes, OAuth 2.0 client, grant types, redirect URI, Authorization Code grant, refresh token, SAML 2.0 Bearer, OAuth client ID, /NOW/ODATA\_VALIDATE\_REFRESH\_SRV\_0001, /NOW/ODATA\_PULL\_DATA\_SRV\_0001]
+breadcrumb: [SAP integration setup, Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
 ---
 
 # Configure an OAuth client in SAP
 
-Register and configure an OAuth 2.0 client in SAP using the system user created for OAuth authentication, to enable secure data exchange with your ServiceNow instance.
+Register and configure an OAuth 2.0 client in SAP by using the system user created for OAuth authentication, to enable secure data exchange with your ServiceNow instance.
 
 ## Before you begin
 
-A system user for OAuth authentication must exist in SAP before configuring the OAuth client. For details, see [Create a system user for OAuth authentication in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-system-user-oauth-sap.md).
+A system user for OAuth authentication must exist in SAP before you configure the OAuth client. For details, see [Create a system user for OAuth authentication in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-system-user-oauth-sap.md).
 
-SAP Role required: SAP Basis administrator
+Role required: SAP Basis administrator
 
 ## About this task
 
@@ -33,11 +33,11 @@ Use transaction code **SOAUTH2** to register the OAuth client and define the gra
 
 2.  In the **Client ID** field, select the system user created for OAuth authentication.
 
-    For example, `OAUTH_USER`. For information on creating a system user, see [Create a system user for OAuth authentication in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-system-user-oauth-sap.md).
+    For example, `OAUTH_USER`. For information about creating a system user, see [Create a system user for OAuth authentication in SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/software-asset-management/create-system-user-oauth-sap.md).
 
 3.  Enter a description for the OAuth client, then select **Next**.
 
-4.  On the Grant Types screen, fill in the fields.
+4.  On the **Grant Types** screen, fill in the fields.
 
     |Field|Value|
     |-----|-----|

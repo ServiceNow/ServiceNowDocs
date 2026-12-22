@@ -69,15 +69,15 @@ For users familiar with the classic Event Management experience, this provides a
 
     \[Omitted image "respond-automation-actions.png"\] Alt text: Respond automation actions
 
-<table id="choicetable_cng_cfz_pbc"><thead><tr><th align="left" id="d619210e246">
+<table id="choicetable_cng_cfz_pbc"><thead><tr><th align="left" id="d637701e246">
 
 Action
 
-</th><th align="left" id="d619210e249">
+</th><th align="left" id="d637701e249">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d619210e255">
+</th></tr></thead><tbody><tr><td id="d637701e255">
 
 **Create incident and other response actions**
 
@@ -120,7 +120,7 @@ You can define conditions that are evaluated after the wait period to determine 
 
 To add another response action, select **+ Add response action**.
 
-</td></tr><tr><td id="d619210e468">
+</td></tr><tr><td id="d637701e468">
 
 **Use outbound webhooks to send data to other systems**
 
@@ -151,9 +151,4 @@ Sends notifications to other systems using outbound webhooks. For example, this 
 
     The response automation that you created appears on the All response automations page where you can view, edit, or delete the existing automations.
 
-
-**Related topics**  
-
-
-[alert-management-rule-evaluation]
 

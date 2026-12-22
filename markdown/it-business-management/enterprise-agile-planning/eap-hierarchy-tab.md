@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: concept
-last_updated: "2026-10-16"
+last_updated: "2026-12-14"
 reading_time_minutes: 7
 breadcrumb: [Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -82,7 +82,7 @@ If you need to track work items at a single level \(for example, stories for you
     -   If the grid displays more than 100 non-root items or more than 100 stories, selecting Refresh shows a confirmation dialog before collapsing all rows. Select **Cancel** to keep your current view unchanged.
 -   **Interactive filters**
 
-    Filter the hierarchy by work item type using the Filters option. Filtering enables you to focus on the work items that you need and are relevant for you.
+    Filter the hierarchy by work item type using the Filters option. Filtering enables you to focus on the work items that you need and are relevant for you. You can filter only by the highest work item type that the team's configuration supports, for example, epics in a Full Configuration, or features in an Essential Configuration that doesn't use epics.
 
     **Note:** Your filter selections do not persist across sessions; you must reapply filters each time you access the hierarchy.
 

@@ -41,9 +41,9 @@ If you want to turn off automated archiving instead, see [Turn off automated arc
     Your change is saved.
 
 
-## Change the wait period to 30 days
+## Change the wait period for automated archiving
 
-\[Omitted image "change-archive-wait-period.gif"\] Alt text: Changing the Value from 14 to 30
+\[Omitted video\] Description: Configure automated archival
 
 **Parent Topic:**[Archive process contexts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/archive-process-executions.md)
 

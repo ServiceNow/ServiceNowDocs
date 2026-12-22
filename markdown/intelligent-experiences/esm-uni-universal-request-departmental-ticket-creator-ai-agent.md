@@ -110,7 +110,7 @@ Used in agentic workflows
 Universal Request Router
 
 </td></tr></tbody>
-</table>Learn more about Employee Service Management at [Employee Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/employee-service-management-overview.md).
+</table>Learn more about Employee Service Management at .
 
 **Parent Topic:**[Employee Service Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/esm-ai-agents-overview.md)
 

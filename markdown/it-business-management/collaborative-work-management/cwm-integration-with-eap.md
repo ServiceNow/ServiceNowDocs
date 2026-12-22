@@ -7,9 +7,9 @@ release: australia
 product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
-last_updated: "2026-10-22"
-reading_time_minutes: 3
-breadcrumb: [Use, Collaborative Work Management, Strategic Portfolio Management]
+last_updated: "2026-09-10"
+reading_time_minutes: 4
+breadcrumb: [Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
 ---
 
 # Connecting EAP with Collaborative Work Management
@@ -42,6 +42,8 @@ For EAP teams integrated with CWM, existing sprints and their scheduled work aut
 
 Sprint name, state, capacity, and dates all sync automatically from EAP to CWM, including for Agile teams that use non-calendar-based iterations.
 
+When a sprint starts or is completed in CWM, its committed story points sync to the team's iteration in EAP. Committed story points don't include the story points of scrum tasks. Sprints that started before an upgrade can still show higher committed story points in EAP. This occurs because the value was recorded with scrum task story points when the sprint started.
+
 As the team progresses through assigned work, they can update the work status directly in the Sprints section. The sprint can be marked **Complete** from this view and any incomplete work items can be moved either to the backlog or the next sprint, if it exists.
 
 New sprints for the team must be created in EAP. After creating new sprints in EAP, they will sync to CWM, allowing the team to schedule work into these sprints from CWM.
@@ -49,6 +51,16 @@ New sprints for the team must be created in EAP. After creating new sprints in E
 **Note:** Sprints for EAP teams are not created directly at the Agile team level. Sprints are created automatically when a Planning Interval \(PI\) is defined for the parent Agile Release Train \(ART\) in EAP and sync to CWM automatically.
 
 \[Omitted image "eap-cwm-sprints.png"\] Alt text: Sprint planning view for EAP teams in CWM.
+
+## Sprint access on EAP connected Boards
+
+Sprints on a CWM Board that is connected to an EAP team follow the same Space access levels as sprints on any other Board. Users with the CWM user role \[sn\_cwm.cwm\_user\] and Owner or Editor access to the Space can start and complete sprints. They can also change the story points capacity of a sprint. These changes sync to the team's iteration in EAP. Users with Viewer access can view the sprints but can't change them.
+
+Membership in the EAP team and EAP roles aren't considered. A user who isn't a member of the EAP team can still manage the team's sprints if they have Owner or Editor access to the Space.
+
+**Important:** Before you share a Space that contains an EAP connected Board, decide who should manage the team's sprints. Give Owner or Editor access only to those users, and give Viewer access to everyone else.
+
+You can't create or delete sprints for an EAP connected Board from CWM, and you can't edit the sprint name, duration, start date, or end date. Make these changes in EAP.
 
 ## Tabs and sprint actions for connected teams
 

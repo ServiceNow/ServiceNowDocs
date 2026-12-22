@@ -48,7 +48,7 @@ The flow process actions include:
 
 3.  Add a configuration item \(computer, server, or similar\).
 
-4.  Click **Update**.
+4.  Select **Update**.
 
     Security Incident Response Orchestration provides network statistics information in the **Related Links** &gt; **Security Incident Enrichments** tab. For more information see, [Security Operations enrichment data mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/enrichment-data-mapping.md).
 

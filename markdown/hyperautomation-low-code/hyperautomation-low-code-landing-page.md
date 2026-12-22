@@ -9,6 +9,7 @@ last_updated: "2026-06-16"
 reading_time_minutes: 3
 keywords: [low-code, no-code, app development, workflow automation, digital transformation, App Engine, App Engine Studio, App Engine Management Center, Automated Test Framework, Build Agent, Creator Studio, Guided Application Creator, Mobile App Builder, Now Assist for Creator, Performance Analytics, Predictive Intelligence, Playbooks, Service Portal, ServiceNow IDE, ServiceNow Studio, UI Builder, Virtual Agent, Workflow Studio, developer sandboxes, vibe coding, agentic development]
 audience: administrator
+category: App development
 ---
 
 # App development, agentic development, and low-code

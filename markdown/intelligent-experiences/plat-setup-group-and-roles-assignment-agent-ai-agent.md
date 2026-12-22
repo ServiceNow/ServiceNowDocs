@@ -1,6 +1,6 @@
 ---
 title: Group and roles assignment AI agent
-description: This ServiceNow Otto for Setup AI agent provisions access by creating groups, adding users to a group, assigning roles to a group, and adding users to a role.
+description: This Setup Agent AI agent provisions access by creating groups, adding users to a group, assigning roles to a group, and adding users to a role.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/plat-setup-group-and-roles-assignment-agent-ai-agent.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # Group and roles assignment AI agent
 
-This ServiceNow Otto for Setup AI agent provisions access by creating groups, adding users to a group, assigning roles to a group, and adding users to a role.
+This Setup Agent AI agent provisions access by creating groups, adding users to a group, assigning roles to a group, and adding users to a role.
 
 ## Workflow
 
@@ -131,7 +131,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

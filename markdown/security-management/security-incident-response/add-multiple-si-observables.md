@@ -18,7 +18,7 @@ To save time, you can add multiple security incident observables to the security
 
 ## Before you begin
 
-Role required: sn\_ti\_write
+Role required: sn\_si.basic
 
 **Note:** When adding multiple security incident observables, duplicates are ignored during processing.
 

@@ -28,13 +28,13 @@ You can also perform this task from the [Time Sheet Portal](https://raw.githubus
 
 1.  Open the time sheet record that you want to create the time cards for.
 
-2.  Click the **Copy from previous time sheet** related link.
+2.  Select the **Copy from previous time sheet** related link.
 
 3.  In the **Select Time Sheet** field, select a previous time sheet that you want to copy the time cards from.
 
 4.  You can copy the time logged for the tasks in the previous time sheet, select the **Copy time logged** check box.
 
-5.  Click **OK**.
+5.  Select **OK**.
 
 
 ## Result

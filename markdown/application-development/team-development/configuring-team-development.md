@@ -7,9 +7,9 @@ release: australia
 product: Team Development
 classification: team-development
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
-breadcrumb: [Team Development, Planning your application, Building applications]
+breadcrumb: [Team Development, Application planning, Building applications]
 ---
 
 # Configuring Team Development
@@ -20,7 +20,7 @@ Configure Team Development for your instance.
 
 1.  [Access rights for developers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/team-development/r_GrantingAccessRightsToDevelopers.md)
 
-    To enable parallel development on multiple non-production instances, administrators can set up the Team Development instance hierachy and grant access rights for developers.
+    To enable parallel development on multiple non-production instances, administrators can set up the Team Development instance hierarchy and grant access rights for developers.
 
 2.  [Create an exclusion policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/team-development/t_CreateAnExclusionPolicy.md)
 

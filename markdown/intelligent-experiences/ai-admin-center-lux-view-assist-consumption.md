@@ -5,10 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-admin-center-lux-view-assist-consumption.html
 release: australia
 topic_type: task
-last_updated: "2026-10-05"
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
-breadcrumb: [Assist management page \(Lux UI\), Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
+breadcrumb: [Managing assist consumption \(Lux UI\), Setting up AI capabilities and configurations, AI Admin Center, Enable AI experiences]
 ---
 
 # View your assist consumption in AI Admin Center \(Lux UI\)
@@ -31,7 +31,7 @@ Follow these steps to view the AI assist consumption on your instance.
 
 An assist is the unit of measurement for AI usage on the ServiceNow AI Platform. Assists are used to measure usage of generative AI skills through performed skill actions. Users consume assists when they execute skill actions.
 
-Use the Assist management page to track total assist consumption and identify usage patterns across AI assets, departments, and users. For more information, see AI Admin Center Assist management page.
+Use the Assist usage page to track total assist consumption and identify usage patterns across AI assets, departments, and users. For more information, see AI Admin Center Assist usage page.
 
 **Note:** This topic describes the AI Admin Center feature based on the Lux user experience \(UI\). There is no Next Experience UI version of this topic.
 
@@ -39,10 +39,10 @@ Use the Assist management page to track total assist consumption and identify us
 
 1.  Navigate to **All** &gt; **AI Admin Center** &gt; **Home** or **Admin** &gt; **AI Admin Center**.
 
-2.  Select **Assist management** \(\[Omitted image "icon-aiac-lux-nav-assists.png"\] Alt text: AI readiness icon.\) in the side navigation panel.
+2.  Select **Assist usage** \[Omitted image "icon-aiac-lux-nav-assists.png"\] Alt text: AI readiness icon. in the side navigation panel.
 
-    The Assist management page opens to the **Overview** dashboard.
+    The Assist usage page opens to the **Current instance** section of the **Overview** tab. Select **All instances** to view account-level assist usage.
 
-    For more information, see [AI Admin Center Assist management page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-assist-consumption.md).
+    For more information, see [AI Admin Center Assist usage page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/now-assist-center-assist-consumption.md).
 
 

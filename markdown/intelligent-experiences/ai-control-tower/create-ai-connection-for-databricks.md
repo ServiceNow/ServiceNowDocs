@@ -1,6 +1,6 @@
 ---
 title: Create an AI connection for Databricks
-description: Create an AI connection for Databricks in Control Tower using the  AI Service Graph Connector for Databricks.
+description: Create an AI connection for Databricks in Super Intelligence Control Tower using the  AI Service Graph Connector for Databricks.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-ai-connection-for-databricks.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-05-05"
 reading_time_minutes: 1
-breadcrumb: [Databricks, Service Graph Connectors for Control Tower, AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Databricks, Service Graph Connectors, AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create an AI connection for Databricks
 
-Create an AI connection for Databricks in Control Tower using the  AI Service Graph Connector for Databricks.
+Create an AI connection for Databricks in Super Intelligence Control Tower using the  AI Service Graph Connector for Databricks.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_ai\_disc.discovery\_admin and sn\_cmdb\_int\_util.sgc\_admin
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI connections**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI connections**.
 
 2.  Select **Databricks** from the available connectors and then select **Create connection**.
 

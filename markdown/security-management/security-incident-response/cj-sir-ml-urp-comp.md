@@ -45,7 +45,7 @@ To use the new enhancements, you must upgrade the following applications:
     -   Prediction result
     -   Confidence score
 -   **Script includes**
-    -   URPMLUtil: Retrieves configuration, run prediction job, and track prediction process.
+    -   URPMLUtil: Retrieves configuration, runs prediction jobs, and tracks prediction process.
     -   URPMLProcessor: Extracts and processes data from the sn\_si\_phishing\_email table.
     -   URPMLAction: Executes flow to accept prediction result.
 

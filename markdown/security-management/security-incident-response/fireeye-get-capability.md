@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [FireEye HX, security incident response, SecOps integration]
 breadcrumb: [FireEye Endpoint Security integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -50,7 +51,7 @@ Triggering Get File Profile and create a FireEye HX capability profile with **Ge
 
     -   Open the file acquisition .zip file.
     -   Enter the password required to open the file. Password can be viewed by hovering over download link in FireEye HX Console. Follow the below steps to view the password:
-        -   Login to FireEye HX console.
+        -   Log in to FireEye HX console.
         -   Navigate to **Acquisitions** and filter by Acquisition type – File.
         -   Select the desired record.
 

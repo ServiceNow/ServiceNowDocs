@@ -18,7 +18,10 @@ Starting with v12.6.3 of Qualys Integration for Security Operations, you can use
 
 ## Before you begin
 
-Role required: admin
+Roles required:
+
+-   sn\_vul.configure\_qualys\_integration: to open the Qualys integration instances and configure their parameters.
+-   sn\_vul.vulnerability\_admin or sn\_vul.configure\_integrations: both include the configure role, so you can use either one to configure the integration.
 
 ## About this task
 

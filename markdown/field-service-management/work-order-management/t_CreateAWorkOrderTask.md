@@ -235,7 +235,9 @@ Allow assignment override
 
 </td><td>
 
-Option to show all the groups in the **Assignment group** field that belongs to the selected territory and dispatch group irrespective of the location, assets and skills for the task.
+Option to allow assigning the task to a technician or crew that belongs to a different territory than the task's territory. When selected, you can assign the task to an agent or crew outside its territory.
+
+When cleared, you can assign the task only to agents or crews in its territory.
 
 </td></tr><tr><td>
 

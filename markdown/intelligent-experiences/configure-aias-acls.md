@@ -47,5 +47,5 @@ You can use the Access Analyzer in the Test page chat window of an AI Agent, age
 
 [Granular admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-security/granular-admin-roles.md)
 
-[Configuring user access and data permissions for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/employee-service-management/cmpro-conf-users-agentic-wf.md)
+[bundle-emplsm.cmpro-conf-users-agentic-wf]
 

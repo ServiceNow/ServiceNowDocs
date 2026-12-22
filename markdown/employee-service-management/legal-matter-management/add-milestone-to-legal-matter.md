@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Work on a legal matter, Use, Legal Matter Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add a milestone to a legal matter
@@ -34,15 +36,15 @@ You can track the upcoming milestones in a matter in the **Home** tab of the Leg
 
 3.  In the **Lists** tab, open a legal matter by selecting an option under **Matters**.
 
-<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d658289e114">
+<table id="choicetable_qbl_2bj_gtb"><thead><tr><th align="left" id="d669023e118">
 
 Option
 
-</th><th align="left" id="d658289e117">
+</th><th align="left" id="d669023e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d658289e123">
+</th></tr></thead><tbody><tr><td id="d669023e127">
 
 **As an assignee**
 
@@ -54,7 +56,7 @@ Steps
 
 The state of the legal matter updates to Work in Progress.
 
-</td></tr><tr><td id="d658289e152">
+</td></tr><tr><td id="d669023e156">
 
 **As a collaborator**
 

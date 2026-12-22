@@ -31,15 +31,15 @@ You can create a processing activity in two ways:
 
 1.  Navigate to one of the following.
 
-<table id="choicetable_kjs_yc1_sqb"><thead><tr><th align="left" id="d420970e81">
+<table id="choicetable_kjs_yc1_sqb"><thead><tr><th align="left" id="d423283e81">
 
 Action
 
-</th><th align="left" id="d420970e84">
+</th><th align="left" id="d423283e84">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d420970e90">
+</th></tr></thead><tbody><tr><td id="d423283e90">
 
 **To create a new processing activity**
 
@@ -49,7 +49,7 @@ Procedure
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d420970e126">
+</td></tr><tr><td id="d423283e126">
 
 **To update a processing activity**
 

@@ -1,18 +1,18 @@
 ---
 title: Create a configuration to publish TRM data
-description: Define configuration for a Technology Reference Model \(TRM\) catalog that can be published to the knowledge base article.
+description: Define configuration for a Technology Reference Model \(TRM\) catalog that can be published to the knowledge portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-portfolio-management/config-trm-data-to-publish.html
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 3
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 2
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # Create a configuration to publish TRM data
 
-Define configuration for a Technology Reference Model \(TRM\) catalog that can be published to the knowledge base article.
+Define configuration for a Technology Reference Model \(TRM\) catalog that can be published to the knowledge portal.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: sn\_apm.apm\_admin and knowledge\_admin
 
 \[Omitted video\] Description: Create a new configuration to publish TRM data in Enterprise Architecture Workspace
 
-Publishing a TRM catalog involves creating a publishing configuration in the Publishing Center and executing it to generate knowledge base content.
+Publishing a TRM catalog involves creating a publishing configuration in the Publishing Center and executing it to publish content to the knowledge portal.
 
 **Note:** If you can’t republish the catalog due to permissions, contact a knowledge administrator to republish and apply the changes.
 
@@ -53,14 +53,12 @@ Publishing a TRM catalog involves creating a publishing configuration in the Pub
 
 When you create a new TRM publishing configuration, the system automatically creates default publishing components. The following related records are created automatically:
 
--   **Article configurations**- For TRM, this tab displays the Software and Hardware product links along with display fields to appear on the knowledge base. By default, system displays the article configuration and content configuration for the product to be published. You can open the links to modify the article configuration and life cycle configuration. For more details, see [Edit a published TRM catalog configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/modify-trm-cat-pub-config.md).
+-   **Article configurations**- For TRM, this tab displays the Software and Hardware product links along with display fields to appear on the knowledge article. By default, system displays the article configuration and content configuration for the product to be published. You can open the links to modify the article configuration and life cycle configuration. For more details, see [Edit a published TRM catalog configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/modify-trm-cat-pub-config.md).
 -   **Portals**- displays associated portals, where the knowledge base is published. You can associate a new knowledge base to the service portal. For more details, see Associate a portal to the knowledge base.
 
     **Note:** You can see this tab only when you have the Service Portal admin \(sp\_admin\) role assigned to you.
 
 -   **Run logs**- displays the publishing status. You can also open the run log link and article configuration links to see all details for the published catalog. For more details, see [View publishing status and run log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/view-run-log.md).
-
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/working-with-publishing-center.md)
 
 **Related topics**  
 
@@ -69,7 +67,7 @@ When you create a new TRM publishing configuration, the system automatically cre
 
 [Associate a portal with a knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/associate-portal-to-trm-cat.md)
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/publish-trm-cat-to-kb.md)
 
 [View publishing status and run log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-portfolio-management/view-run-log.md)
 

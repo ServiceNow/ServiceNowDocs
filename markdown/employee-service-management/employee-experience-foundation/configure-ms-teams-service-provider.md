@@ -52,10 +52,10 @@ Role required: notify\_admin
 
         For example, you can configure Microsoft Teams as a provider for all the conferences initiated from incidents, and Zoom as the provider for all the conferences related to change or problem.
 
-        **Note:** Selecting both values results in error.
+        **Note:** Selecting both values results in an error.
 
     2.  Select **Submit**.
 
 
-**Parent Topic:**[Configure Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
+**Parent Topic:**[Notify connector for Microsoft Teams configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-experience-foundation/config-notify-ms-teams.md)
 

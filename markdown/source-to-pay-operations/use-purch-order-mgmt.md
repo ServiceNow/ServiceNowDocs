@@ -23,6 +23,8 @@ After an exception is flagged, you can access the exception details, which expla
 Operational buyers can convert universal requests into purchase order exceptions during triage, cutting down on manual effort and ensuring that purchase order related issues are tracked and resolved more efficiently.
 -   **[Managing purchase order confirmations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/managing-po-confirmations.md)**  
 As a supplier, create and review purchase order confirmations in the Supplier Collaboration Portal.
+-   **[Multiple confirmations and supersession for purchase order lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/po-confirmation-supersession.md)**  
+Through selected confirmation channels, a supplier can submit more than one confirmation for the same purchase order line. When a newer confirmation arrives, its confirmation lines supersede the earlier ones, so the purchase order line confirmation status reflects the latest supplier response.
 
 **Parent Topic:**[Purchase Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/purchase-order-mgmt-landing-page.md)
 

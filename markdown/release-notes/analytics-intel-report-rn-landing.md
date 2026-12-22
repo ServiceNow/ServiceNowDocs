@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Platform Analytics release notes
@@ -25,5 +25,5 @@ Now Assist in Platform Analytics consists of several skills and applications tha
 -   **[Usage Insights release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/user-experience-analytics-rn.md)**  
 The ServiceNow® Usage Insights application, formerly known as User Experience Analytics, enables you to monitor how users interact with your ServiceNow Core UI, Next Experience, Mobile, and Service Portal applications so product managers and applicationners can gain insight into application usage and adoption. Usage Insights was enhanced and updated in the Australia release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/release-notes/new-features-changes.md)
 

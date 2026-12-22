@@ -65,7 +65,7 @@ Activate the ServiceNow Otto for APO store app \(sn\_ap\_gen\_ai\) to use the Ca
 
 This store app has the following dependencies:
 
-ServiceNow Otto for Platform \(com.sn.now.platform\)
+ServiceNow Otto for Platform \(sn.now.platform\)
 
 Activate the applications in the following order:
 

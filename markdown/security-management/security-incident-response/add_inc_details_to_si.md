@@ -7,7 +7,7 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -45,7 +45,7 @@ Read access
 Gives a user with the **special access** role read access to the security incident. The user is able to read and write work notes. **Note:**
 
 -   If a user is added to both **Read access** and **Privileged access** lists, then only the **Privileged access** permissions persist.
--   User with sn\_si.admin role only can modify both read access and privileged access.
+-   Users with the sn\_si.special\_access\_read\_manager role can modify the **Read access** field. Users with the sn\_si.special\_access\_write\_manager role can modify the **Privileged access** field. Users with the sn\_si.admin role can modify both fields.
 
 
 </td></tr><tr><td>
@@ -64,9 +64,11 @@ Privileged access
 
 Gives a user with the **special access** role read and write access to all fields of the security incident except **Assigned to**. Users with special access roles have their own module containing all security incidents assigned to them. No other modules are available to them. No one else can see the **Visible to Me** module.**Note:**
 
-Only an assigned user or someone with a security role \(for example, sn\_si\_analyst or sn\_si.admin\) can change the **Assigned to** field.
+Only an assigned user or someone with a security role \(for example, sn\_si.analyst or sn\_si.admin\) can change the **Assigned to** field.
 
 If a user is added to both **Read access** and **Privileged access** lists, then only the **Privileged access** permissions persist.
+
+Users with the sn\_si.special\_access\_write\_manager or sn\_si.admin role can modify the **Privileged access** field.
 
 </td></tr><tr><td>
 
@@ -98,7 +100,7 @@ Work notes
 
 </td><td>
 
-Type work notes that are not visible to the customer. Work notes appear in the **Activity** area.
+Type work notes that aren't visible to the customer. Work notes appear in the **Activity** area.
 
 </td></tr><tr><td>
 

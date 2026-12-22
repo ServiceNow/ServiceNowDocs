@@ -16,7 +16,7 @@ breadcrumb: [Security incident manual creation, Security incident creation, Secu
 
 In addition to automatic methods for creating security incidents, you can create them manually, as needed.
 
-This video shows a visual overview of how you could create a security incident from the Security Incident list.
+This video shows a visual overview of how you could create a security incident from the security incident list.
 
 ## Before you begin
 
@@ -182,7 +182,7 @@ Business impact
 
 </td><td>
 
-Select the importance of this security incident to your business. The default value is Non-critical. If, after the security incident record has been saved, you change the value in the **Priority** fand/or **Risk** fields, the **Business impact** is recalculated.
+Select the importance of this security incident to your business. The default value is Non-critical. Business impact is calculated from the Impact, Severity, Priority, and Risk values when the incident is created or its configuration item changes. It's also calculated when you select **Calculate Severity**.
 
 </td></tr><tr><td>
 
@@ -232,7 +232,7 @@ As you type the short description, links to related articles from the knowledge 
     -   [Security Operations - Get Running Processes Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/secops-integration-get-running-processes-workflow.md). This workflow retrieves a list of running processes on a configuration item \(CI\) from a host or endpoint.
     -   [Security Incident Response - Get Running Services workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/get-running-services-workflow.md). This workflow retrieves a list of running services from Windows-based CIs.
     -   [Security Operations Integrations - Get Network Statistics flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/secops-integration-get-network-stats-workflow.md). This workflow retrieves a list of active network connections from a host or endpoint.
-5.  To view the information retrieved by these workflows, click the **Show Enrichment Data** related link, and then click any of the indicated tabs.
+5.  To view the information retrieved by these workflows, select the **Show Enrichment Data** related link, and then select any of the indicated tabs.
 
     **Note:** Additional workflows are executed based on the third-party integrations you have activated as follows [Security Operations Carbon Black Integration - Get Running Processes Flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/secops-integration-cb-get-running-processes-workflow.md)
 

@@ -113,8 +113,6 @@ Whether this field is required is controlled by the property. To know more, see 
 
     2.  Script Configuration as **Identification**: Validate against an external system during identification:
 
-        **Note:** KBA Answers - **Script Configuration**: Works for only users with `snc_external`role users.
-
 <table><thead><tr><th>
 
 Field
@@ -137,6 +135,8 @@ Define the custom script to validate the caller's answer against an external sys
 
  -   `table_name`: The ServiceNow AI Platform table where the matched record is located.
 -   `sys_id`: The `sys_id` of the matched record within the specified table.
+ If no matching record is found, leave `table_name` and `sys_id` empty. The caller isn't identified with this answer.
+
  For script execution time limits, see [System Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-security/authentication/create-knowledge-based-answers.md).
 
 </td></tr></tbody>
@@ -144,7 +144,7 @@ Define the custom script to validate the caller's answer against an external sys
 
     3.  Script Configuration as **Authentication**: Validate against an external system during authentication:
 
-        **Note:** KBA Answers - **Script Configuration**: Works for only users with `snc_external`role users.
+        **Note:** KBA Answers - **Script Configuration**: Works only for users with the `snc_external` role. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications.
 
 <table><thead><tr><th>
 
@@ -194,7 +194,7 @@ Define the custom script to verify the caller's answer against an external syste
 
 ## Result
 
-You're redirected to the Knowledge Based Answers list view. Verify if your answer is successfully added.
+You're redirected to the Knowledge Based Answers list view. Your answer is added to the list alongside the out-of-box answers.
 
 \[Omitted image "kba-answers-3.png"\] Alt text: Knowledge Based Answers - list
 

@@ -21,6 +21,8 @@ Use the create incident form with ServiceNow Otto for IT Service Management \(IT
 
 To get personalized results, the user context based on hardware and location context must be configured.
 
+**Note:** Deflection user context is enabled by default. To turn it off, set the **sn\_ais\_assist.AISearchUserContextProvider** extension points to inactive.
+
 Role required: none
 
 ## About this task

@@ -9,6 +9,8 @@ last_updated: "2025-12-04"
 reading_time_minutes: 8
 keywords: [explore]
 breadcrumb: [Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Order management

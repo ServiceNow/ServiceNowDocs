@@ -11,6 +11,7 @@ last_updated: "2026-06-04"
 reading_time_minutes: 2
 keywords: [Now Assist, Virtual Agent, enhanced chat, topics, subflows, actions, assistant]
 breadcrumb: [Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Testing assistants

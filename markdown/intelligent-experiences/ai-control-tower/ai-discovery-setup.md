@@ -1,6 +1,6 @@
 ---
 title: AI connections setup
-description: Explore the AI connections setup page and its features.
+description: Explore the AI connections setup page in Super Intelligence Control Tower and its features.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/ai-discovery-setup.html
 release: australia
@@ -10,12 +10,12 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Gen AI, Generative AI]
-breadcrumb: [AI connections, Explore, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [AI connections, Explore, Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # AI connections setup
 
-Explore the AI connections setup page and its features.
+Explore the AI connections setup page in Super Intelligence Control Tower and its features.
 
 ## AI connections overview
 

@@ -29,7 +29,7 @@ For a Playbook to be invoked automatically, a process needs to be defined using 
 
 ## Add playbook manually
 
-For a Playbook to be invoked manually, navigate to the Form UI action drop down and select **Add Playbook**. For more information see, [Add Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/security-incident-playbook.md)
+For a Playbook to be invoked manually, select **Add Playbook** in the security incident header. For more information, see [Add Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/security-incident-playbook.md)
 
 **Note:** If there is already a playbook available then the new playbooks added will run in parallel to the existing playbooks.
 
@@ -59,7 +59,7 @@ For a Playbook to be invoked manually, navigate to the Form UI action drop down 
 
         \[Omitted image "playbook-hide-pending-activities.png"\] Alt text: Hide pending activities in Phishing Manual playbook.
 
-    -   **Show pending stages and activities**: Select this option to show pending stages and activities that you would to like to see on the playbook section of the workspace.
+    -   **Show pending stages and activities**: Select this option to show pending stages and activities that you would like to see on the playbook section of the workspace.
 
         \[Omitted image "playbook-show-pending-stages.png"\] Alt text: Show pending stages and activities in Phishing Manual playbook
 
@@ -109,11 +109,11 @@ Role required: sn\_si.analyst
 
 ### Procedure
 
-1.  Navigate to **All** &gt; **Security Incident** &gt; **Security Analyst Workspace**.
+1.  Navigate to **Workspaces** &gt; **Security Incident Response Workspace**.
 
 2.  Open an incident record.
 
-3.  Select **Add Playbook**.
+3.  In the header, select **Add Playbook**.
 
     \[Omitted image "manually-invoke-playbook.png"\] Alt text: Add a playbook manually
 

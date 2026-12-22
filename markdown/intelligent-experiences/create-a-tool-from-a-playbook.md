@@ -59,6 +59,14 @@ Add an internal name for the tool.
 
 </td></tr><tr><td>
 
+MCP app
+
+</td><td>
+
+An active MCP app linked to this tool.
+
+</td></tr><tr><td>
+
 Description
 
 </td><td>
@@ -66,6 +74,24 @@ Description
 The description of what the tool intends to do. This input is exposed to AI clients and used to determine when to call this tool.
 
 **Note:** Add a specific, action-oriented description so AI clients can determine when to invoke the particular playbook.
+
+</td></tr><tr><td>
+
+Annotations
+
+</td><td>
+
+Indication of the tool's behavior with MCP clients, including whether it only reads data, is idempotent, makes destructive changes or updates, or can call external links. You can also specifically combine these annotations as needed.
+
+ The MCP client will use the selected annotations to categorize tools according to their behavior.
+
+</td></tr><tr><td>
+
+Required roles
+
+</td><td>
+
+The MCP Tools administrator selects one or more roles from the User Role \[sys\_user\_role\] table to determine which roles are allowed to access and use the tool. This control operates in conjunction with the existing controls.
 
 </td></tr><tr><td>
 
@@ -97,7 +123,7 @@ From the `MCP Servers` list, select a sever to which you want to add the tool. T
 
 Invoke the tool using an MCP client and verify that it works as expected. Launch MCP client to test end-to-end execution. For more information, see [Connecting to an MCP server from an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/connect-mcp-server-client.md).
 
-See [Playbooks as an MCP tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/build-workflows/playbook-as-mcp-tool.md) to learn more.
+See  to learn more.
 
 **Parent Topic:**[Creating tools for a Model Context Protocol server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/creating-tools-mcp-server.md)
 

@@ -28,9 +28,9 @@ Lookups are automatically performed for the default lookup type for each lookup 
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Security Incident Catalog**.
 
-2.  Click **IoC Lookup**.
+2.  Select **IoC Lookup**.
 
-3.  Click **Lookup files, hash values, URLs or IP addresses**.
+3.  Select **Lookup files, hash values, URLs or IP addresses**.
 
 4.  Enter one or more of the following:
 
@@ -48,7 +48,7 @@ Files
 
 </td><td>
 
-Click the paperclip icon, then locate and attach the files you want to lookup. **Note:** By default, the **Lookup Type** for **File**is inactive. Files are converted and submitted as a hash value.
+Select the paperclip icon, then locate and attach the files you want to lookup. **Note:** By default, the **Lookup Type** for **File**is inactive. Files are converted and submitted as a hash value.
 
 </td></tr><tr><td>
 
@@ -75,11 +75,11 @@ Hash values
 In the **Hash values** field, enter the hash values you want to lookup, separated by commas.**Note:** When the **Lookup Type** for **File** is inactive, this value is the default action for both **File** and **Hash values**.
 
 </td></tr></tbody>
-</table>5.  When you have made your selections, click **Submit**.
+</table>5.  When you have made your selections, select **Submit**.
 
 6.  To view the status and/or results of the lookups, navigate to **Self-Service** &gt; **My Requests**.
 
-7.  Click the SR number for the request.
+7.  Select the SR number for the request.
 
     The work notes under **Activity** list the tasks performed during the lookup, including the creation of individual lookups for each file, hash value, URL, or IP address, and the lookup results.
 

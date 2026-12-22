@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-08"
 reading_time_minutes: 1
 breadcrumb: [Order header tasks, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an order header task

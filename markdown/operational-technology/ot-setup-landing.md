@@ -1,6 +1,6 @@
 ---
 title: Operational Technology Setup
-description: You can complete Operational Technology \(OT\) configuration items by navigating through the Admin Home and Product Hub, which use the ServiceNow Otto for Setup framework.
+description: You can complete Operational Technology \(OT\) configuration items by navigating through the Admin Home and Product Hub, which use the Setup Agent framework.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/operational-technology/ot-setup-landing.html
 release: australia
@@ -12,7 +12,7 @@ breadcrumb: [Operational Technology]
 
 # Operational Technology Setup
 
-You can complete Operational Technology \(OT\) configuration items by navigating through the Admin Home and Product Hub, which use the ServiceNow Otto for Setup framework.
+You can complete Operational Technology \(OT\) configuration items by navigating through the Admin Home and Product Hub, which use the Setup Agent framework.
 
 ## Get started
 

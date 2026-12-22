@@ -8,7 +8,7 @@ product: Security Incident Response
 classification: security-incident-response
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [List view in SIR Workspace, Explore, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -20,14 +20,14 @@ Use the Shift Handover records list view to create, edit, copy, or delete Shift 
 
 Role required:
 
--   sn\_escm\_sh.shift\_analyst: Minimum requirement to access the Shift Handover records.
+-   sn\_escm\_sh.shift\_analyst: Minimum requirement to access the Shift Handover records. View all the Shift Handover log records but can contribute only to In-progress Shift Handover records assigned to the Shift Analyst's group.
 -   sn\_escm\_sh.shift\_owner: Create, edit, and delete handover log records in the user groups the Shift Owner is part of. This role inherits the sn\_escm\_sh.shift\_analyst role.
--   sn\_escm\_sh.shift\_analyst: View all the Shift Handover log records but can contribute only to In-progress Shift Handover records assigned to the Shift Analyst's group.
 -   sn\_si.analyst - Inherits the sn\_escm\_sh.shift\_analyst role.
+-   sn\_si.manager - Inherits the sn\_escm\_sh.shift\_analyst role.
 -   sn\_si.admin - Inherits the sn\_escm\_sh.shift\_admin role.
 -   sn\_escm\_sh.shift\_admin - Inherits the sn\_escm\_sh.shift\_owner role
 
-**Important:** To learn how to configure the Shift Handover Template as an Admin, see [Configure Shift Handover Templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-shift-handover-templates.md).
+**Important:** To learn how to configure the Shift Handover Template as an admin, see [Configure Shift Handover Templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configure-shift-handover-templates.md).
 
 ## About this task
 
@@ -54,7 +54,7 @@ Shift Handover template key points:
 
 5.  Select **Assigned to Team** to view the list of Shift Handover records that are assigned to all the teams/user groups that the analysts belong to.
 
-6.  To create a new Shift Handover record, select **New**.
+6.  To create Shift Handover record, select **New**.
 
 7.  On the form, fill the fields.
 
@@ -131,7 +131,7 @@ The shift name containing the shift start and shift end details. For example, US
 
     You can format your report with all the options in the editor, like fonts, colors, bullets, links, and attachments.
 
-    **Note:** The Shift Owner and Shift Analyst can both modify the content.
+    **Note:** Only the Shift Owner can modify the content.
 
     1.  After making the required changes to the Shift Handover report, select **Save**.
 
@@ -143,15 +143,15 @@ The shift name containing the shift start and shift end details. For example, US
 
     **Note:** The Shift Owner and Shift Analyst can both modify the content.
 
-    1.  To mention a particular record in the editor, use **/** and choose **Select a record**, and then select a record from the list of tables that pops-up.
+    1.  To mention a particular record in the editor, use **/** and choose **Select a record**, and then select a record from the list of tables that pop up.
 
-        For example, if you select **Security Incidents** record, then a list of security incident appear. Select a security incident \(**SIR0010025**\) from the list and update the required Shift Handover details. You can also mention the fields associated with the security incident like short description, watch list by using **/** after the security incident number.
+        For example, if you select **Security Incidents** record, then a list of security incidents appears. Select a security incident \(**SIR0010025**\) from the list and update the required Shift Handover details. You can also mention the fields associated with the security incident like short description, watch list by using **/** after the security incident number.
 
         \[Omitted image "shift-handover-sample.png"\] Alt text: Shift Handover notes
 
-    2.  To mention a particular user in the editor, use **/** and choose **Select a user**, and then select a user from the list that pops-up.
+    2.  To mention a particular user in the editor, use **/** and choose **Select a user**, and then select a user from the list that pop up.
 
-    3.  To mention the count of records in the editor, use **/** and choose **Mention count**, and then select the record from the list that pops-up.
+    3.  To mention the count of records in the editor, use **/** and choose **Mention count**, and then select the record from the list that pop up.
 
     4.  You can format your report with all the options in the editor, like fonts, colors, bullets, links, and attachments.
 
@@ -185,7 +185,7 @@ The shift name containing the shift start and shift end details. For example, US
 
     1.  To edit an existing Shift Handover record, select the record and select the **Edit** action.
 
-        You can modify only the Start time, End time, Description, and Region.
+        You can modify only the Description, User group, and Shift Name.
 
     2.  To create a copy of a Shift Handover record, select the record and select **Create copy** action.
 

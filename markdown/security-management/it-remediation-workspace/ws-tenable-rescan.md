@@ -1,6 +1,6 @@
 ---
-title: Rescan Tenable.io and Tenable.sc vulnerable items from the Vulnerability Response workspaces
-description: Verify your vulnerable items have been remediated between scheduled scanning cycles. Initiate rescans in the Tenable.io and Tenable.sc products on-demand from the IT Remediation Workspace in your ServiceNow AI Platform instance.
+title: Rescan Tenable Vulnerability Management and Tenable Security Center vulnerable items from the Vulnerability Response workspaces
+description: Verify your vulnerable items have been remediated between scheduled scanning cycles. Initiate rescans in the Tenable Vulnerability Management and Tenable Security Center products on-demand from the IT Remediation Workspace in your ServiceNow AI Platform instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/security-management/it-remediation-workspace/ws-tenable-rescan.html
 release: australia
@@ -12,18 +12,18 @@ reading_time_minutes: 4
 breadcrumb: [Rescan vulnerable items and remediation tasks in the IT Remediation Workspace, Use, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
 ---
 
-# Rescan Tenable.io and Tenable.sc vulnerable items from the Vulnerability Response workspaces
+# Rescan Tenable Vulnerability Management and Tenable Security Center vulnerable items from the Vulnerability Response workspaces
 
-Verify your vulnerable items have been remediated between scheduled scanning cycles. Initiate rescans in the Tenable.io and Tenable.sc products on-demand from the IT Remediation Workspace in your ServiceNow AI Platform instance.
+Verify your vulnerable items have been remediated between scheduled scanning cycles. Initiate rescans in the Tenable Vulnerability Management and Tenable Security Center products on-demand from the IT Remediation Workspace in your ServiceNow AI Platform instance.
 
 ## Before you begin
 
-To initiate a rescan for the Tenable.io and Tenable.sc products from the classic environment of Vulnerability Response, see [Initiate rescan for the Tenable.sc integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-rescan.md) and [Initiate rescan for the Tenable.io integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-rescan-tenable-io.md).
+To initiate a rescan for the Tenable Vulnerability Management and Tenable Security Center products from the classic environment of Vulnerability Response, see [Initiate rescan for the Tenable Security Center integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-rescan.md) and [Initiate rescan for the Tenable Vulnerability Management integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-rescan-tenable-io.md).
 
-To perform rescans from your ServiceNow AI Platform, you need your Tenable credentials. For more information about setting up your Tenable.io and Tenable.sc scanners and importing your credentials from Tenable, see [Configure the Tenable Vulnerability Integration using Setup Assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-config-in-SA.md).
+To perform rescans from your ServiceNow AI Platform, you need your Tenable credentials. For more information about setting up your Tenable Vulnerability Management and Tenable Security Center scanners and importing your credentials from Tenable, see [Configure the Tenable Vulnerability Integration using Setup Assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/vulnerability-response/vr-tenable-config-in-SA.md).
 
--   You can initiate rescans on-demand for vulnerable items and remediation tasks that have the Tenable.io or Tenable.sc product as the source from the IT Remediation Workspace in your ServiceNow AI Platform.
--   On a remediation task record, the record can be in any state other than **Closed**, and all the associated VIs must be from the Tenable.io or the Tenable.sc product.
+-   You can initiate rescans on-demand for vulnerable items and remediation tasks that have the Tenable Vulnerability Management or Tenable Security Center product as the source from the IT Remediation Workspace in your ServiceNow AI Platform.
+-   On a remediation task record, the record can be in any state other than **Closed**, and all the associated VIs must be from the Tenable Vulnerability Management or the Tenable Security Center product.
 -   To initiate rescans in the IT Remediation Workspace from vulnerable item and remediation task records, these records must be assigned to you.
 
 Roles required:
@@ -39,7 +39,7 @@ Roles required:
 
 2.  In the upper right of a record, click **Rescan**.
 
-    You are prompted to choose the instance or instances for the rescan and the scanner credentials you want to use to access the scanner. The displayed credentials are those imported by the Tenable.io and Tenable.sc Scan Credential Integrations.
+    You are prompted to choose the instance or instances for the rescan and the scanner credentials you want to use to access the scanner. The displayed credentials are those imported by the Tenable Vulnerability Management and Tenable Security Center Scan Credential Integrations.
 
 3.  In the modal, click the search icon.
 
@@ -47,15 +47,15 @@ Roles required:
 
     See the following table for more information.
 
-<table id="choicetable_em4_cxs_xqb"><thead><tr><th align="left" id="d495853e227">
+<table id="choicetable_em4_cxs_xqb"><thead><tr><th align="left" id="d507180e227">
 
 Column
 
-</th><th align="left" id="d495853e230">
+</th><th align="left" id="d507180e230">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d495853e236">
+</th></tr></thead><tbody><tr><td id="d507180e236">
 
 **Name**
 
@@ -63,25 +63,25 @@ Description
 
 Choose the name of the credential\(s\) you want. Roll over the column title. Use the vertical three dots menu in the column title to filter the names of your credentials.
 
-</td></tr><tr><td id="d495853e245">
+</td></tr><tr><td id="d507180e245">
 
 **Integration instance**
 
 </td><td>
 
-Choose a Tenable.io or, if for Tenable.sc, the Tenable.sc integration instance that you want to initiate the rescan from.
+Choose a Tenable Vulnerability Management or, if for Tenable Security Center, the Tenable Security Center integration instance that you want to initiate the rescan from.
 
- All your integration instances for Tenable.io or Tenable.sc are displayed. If a VI exists in more than one integration instance, you can use this filter to limit or expand the instances you want to scan.
+ All your integration instances for Tenable Vulnerability Management or Tenable Security Center are displayed. If a VI exists in more than one integration instance, you can use this filter to limit or expand the instances you want to scan.
 
  **Note:** If you choose to rescan VIs from a remediation task record for a single integration instance, only the active VIs that are associated with that remediation task, for that instance, using the credential\(s\) that you select are scanned.
 
-</td></tr><tr><td id="d495853e278">
+</td></tr><tr><td id="d507180e278">
 
 **Type**
 
 </td><td>
 
-These are the available scanner credentials imported from the Tenable.io or Tenable.sc products.Roll over the column title. Use the vertical three dots menu in the column title to open the modal and select the credential types you want.
+These are the available scanner credentials imported from the Tenable Vulnerability Management or Tenable Security Center products.Roll over the column title. Use the vertical three dots menu in the column title to open the modal and select the credential types you want.
 
 </td></tr></tbody>
 </table>4.  In the updated Rescan modal, click **Request rescan**.
@@ -99,6 +99,6 @@ These are the available scanner credentials imported from the Tenable.io or Tena
 
     The time-out does not stop the scan. The time-out refers to when the ServiceNow AI Platform® stopped tracking your rescan status, not when the actual rescan stopped.
 
-    All VIs that have transitioned, or will transition, to Closed/Fixed are imported with the next scheduled import of the Tenable.io or Tenable.sc integrations.
+    All VIs that have transitioned, or will transition, to Closed/Fixed are imported with the next scheduled import of the Tenable Vulnerability Management or Tenable Security Center integrations.
 
 

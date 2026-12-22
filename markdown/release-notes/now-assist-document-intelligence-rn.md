@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 keywords: [Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence, Now Assist, Gen AI, Generative AI, Document Intelligence]
-breadcrumb: [ServiceNow Otto and agentic AI release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [ServiceNow Otto and agentic AI release notes, Product release notes]
 ---
 
 # Now Assist in Document Intelligence release notes
@@ -68,7 +68,7 @@ The ServiceNow® Now Assist in Document Intelligence application uses generative
     Changed the label in the extraction review panel banner from Document Q&amp;A to Extracted data.
 
 
--   **[Now Assist in Document Intelligence skills are now turned on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md)**
+-   **Now Assist in Document Intelligence skills are now turned on by default**
 
     The new default behavior works as follows:
 

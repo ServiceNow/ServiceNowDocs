@@ -1,6 +1,6 @@
 ---
-title: Tables installed with Control Tower
-description: Certain Tables or fields are installed along with the activation of the Control Tower core plugin.
+title: Tables installed
+description: Certain Tables or fields are installed along with the activation of the Super Intelligence Control Tower core plugin.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/tables-installed-with-ai-control-tower.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 1
-breadcrumb: [Reference \(legacy\), Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
-# Tables installed with Control Tower
+# Tables installed
 
-Certain Tables or fields are installed along with the activation of the Control Tower core plugin.
+Certain Tables or fields are installed along with the activation of the Super Intelligence Control Tower core plugin.
 
 The following table is provided to understand the AI assessment and AI task fields.
 

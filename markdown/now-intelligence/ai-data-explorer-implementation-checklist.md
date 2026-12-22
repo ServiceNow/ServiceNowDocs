@@ -21,6 +21,7 @@ Use this checklist to verify that AI Data Explorer is properly configured and re
 
 -   Verify that the AI Data Explorer application is installed. For more information, see [Install AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/install-aide.md).
 -   Verify that required AI skills are activated.
+-   Decide whether to run AI Data Explorer initially in agentic or non-agentic mode. You can reverse your decision later. For more information, see [Agentic mode in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/agentic-mode-overview.md).
 -   Verify that the AI Data Explorer skills are activated. For more information, see [Activate AI Data Explorer skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/activate-aide-explorer.md).
 -   Enable Record Level Analysis in the Analytics Exploration skill to get better insights. For more information, see [Configure record level analysis in AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/record-level-analysis.md).
 -   Check the base health of Query Generation using the [Query Generation Health page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/now-intelligence/querygen-health-page.md).

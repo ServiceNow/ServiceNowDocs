@@ -7,7 +7,7 @@ release: australia
 product: Source-to-Pay Integration Framework
 classification: source-to-pay-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration settings on Source-to-Pay side, Source-to-Pay integration framework, Integration with third-party applications, Integrations, Source-to-Pay Operations, Finance and Supply Chain]
 ---
@@ -31,15 +31,15 @@ If the application needs to support multiple ERP instances, create a separate cr
 
 1.  Navigate to **Connections &amp; Credentials** &gt; **Connection &amp; Credential Aliases**.
 
-2.  Click **New**.
+2.  Select **New**.
 
 3.  Enter a unique name for the alias and set the **Type** value to **Credential**.
 
-4.  Click **Submit**.
+4.  Select **Submit**.
 
     A new credential alias with a unique ID is created.
 
-5.  In the Credentials related list, click **New** and then select **Basic Auth Credentials**.
+5.  In the Credentials related list, select **New** and then select **Basic Auth Credentials**.
 
 6.  On the form, fill in the fields.
 
@@ -47,10 +47,10 @@ If the application needs to support multiple ERP instances, create a separate cr
     |-----|-----------|
     |Name|Name of the authentication configuration.|
     |Username|User name as provided by ERP.|
-    |Password|Password as provided by ERP. This username and password is used to authenticate the HTTP request when this basic authentication profile is enabled.|
+    |Password|Password as provided by ERP. This username and password is used to authenticate the HTTP request when this basic authentication profile is turned on.|
     |Credential alias|Credential alias created for the ERP configuration. This alias is auto-populated when you create an authentication profile from a credential alias.|
 
-7.  Click **Submit**.
+7.  Select **Submit**.
 
 
 ## What to do next

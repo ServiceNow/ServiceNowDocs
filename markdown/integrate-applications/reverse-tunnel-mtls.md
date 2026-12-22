@@ -5,10 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/integrate-applications/reverse-tunnel-mtls.html
 release: australia
 topic_type: concept
-last_updated: "2026-05-31"
+last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [mTLS, mutual TLS, gateway authentication, Reverse Tunnel, iPKI]
-breadcrumb: [Configure, Reverse Tunnel, Workflow Data Fabric]
+breadcrumb: [Explore, Reverse Tunnel, Workflow Data Fabric]
 ---
 
 # Reverse Tunnel mTLS authentication
@@ -25,5 +25,15 @@ When a private relay starts up for the first time, a certificate signing request
 
 ServiceNow iPKI issues and renews relay certificates automatically; you don't manage them.
 
-Certificate expiration is checked on startup and daily. If the certificate expires within 30 days, a new CSR is generated, submitted to the instance, and the connection is re-established using the renewed certificate.
+Certificate expiration is checked on startup and daily. If the certificate expires within 30 days or has been revoked, a new CSR is generated and submitted to the instance. The connection is re-established using the renewed certificate.
+
+## Certificate revocation
+
+Revoke a relay certificate when the relay host is compromised, or when you retire a relay and want its certificate to stop working before it expires. By default, a relay certificate is valid for 365 days.
+
+Users with the sn\_zc\_tunnel.relay\_manager role can revoke a relay certificate. Revoke the certificate through the platform's iPKI certificate revocation. The Reverse Tunnel app doesn't have its own revoke action.
+
+The relay checks the instance certificate revocation list \(CRL\) daily. If its certificate is revoked, the relay generates a new CSR and requests a replacement certificate by using its service account.
+
+**Warning:** Revoking the certificate alone doesn't block a compromised relay. To block it, also deactivate the relay's service account or remove the sn\_zc\_tunnel.relay\_user role from that account. If the relay host stays in use, also change the service account password and update the **glide.relayUserPassword** setting in `config.yaml`.
 

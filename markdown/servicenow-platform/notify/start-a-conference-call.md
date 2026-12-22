@@ -34,7 +34,7 @@ Call participants can include:
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Initiate Conference Call** related link.
+3.  Select the **Initiate Conference Call** related link.
 
 4.  From the dialog box that appears, choose the **Conference Bridge** that you want to dial from.
 
@@ -42,36 +42,36 @@ Call participants can include:
 
     \[Omitted image "StartCall.png"\] Alt text: Initiating a conference call.
 
-    The dialog box displays the Recommended and Selected participants for the conference. All users from the **User Contacts**list in the incident communication plan are in the Recommended section by default. The user who initiates the conference call is added to the selected list of participants.
+    The dialog box displays the Recommended and Selected participants for the conference. All users from the **User Contacts** list in the incident communication plan are in the Recommended section by default. The user who initiates the conference call is added to the selected list of participants.
 
     If a shift exists for the group contacts, the primary and secondary on-call resources are shown in the **Recommended** list.
 
-    Calls are placed to the number in the **Mobile** phone field on the user record. If that information is blank, the user cannot be contacted through Notify. The mobile phone number has to be an E.164 compliant phone number. If the phone number is a local number, without the + prefix, the number will be retrieved based on the user's location and, if possible, converted into a valid E.164 number.
+    Calls are placed to the number in the **Mobile** phone field on the user record. If that information is empty, the user cannot be contacted through Notify. The mobile phone number has to be an E.164 compliant phone number. If the phone number is a local number, without the + prefix, the number is retrieved based on the user's location and, if possible, converted into a valid E.164 number.
 
 6.  To select ad-hoc participants,
 
-<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d175480e157">
+<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d180770e156">
 
-**Click the reference lookup icon, and select the relevant user.**
+**Select the reference lookup icon, and select the relevant user.**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
-</td></tr><tr><td id="d175480e169">
+</td></tr><tr><td id="d180770e168">
 
 **Enter the participant's phone number**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
 </td></tr></tbody>
-</table>7.  After the participant list is finalized, click **Start Call**.
+</table>7.  After the participant list is finalized, select **Start Call**.
 
     The conference call starts and a **Conference call initiated** message is displayed at the top of the incident communication plan form. Each user is called and can accept the call to join the conference.
 
-8.  Click the **Conference call initiated** message to see details of that conference call.
+8.  Select the **Conference call initiated** message to see details of that conference call.
 
     When the final participant leaves the conference, the conference call closes.
 

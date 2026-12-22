@@ -9,6 +9,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 3
 keywords: [milestone setup, admin, decision table, configuration]
 breadcrumb: [Creating orders, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set Up Order Line Milestones

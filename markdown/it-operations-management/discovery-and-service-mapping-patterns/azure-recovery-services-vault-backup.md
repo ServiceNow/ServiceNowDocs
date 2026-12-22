@@ -7,7 +7,7 @@ release: australia
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
@@ -79,15 +79,18 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Resource type \[resource\_type\]|Type of resource. The value is set to **microsoft.recoveryservices/vaults/backupfabrics/protectioncontainers/protectedItems**.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Recovery Services Vault Backup Item - Extended Inventory\(LP\) pattern creates these relationships to support Azure Recovery Services Vault Backup Item discovery.
+The Azure - Recovery Services Vault Backup Item - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Recovery Services Vault Backup Item discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Recovery Services - Vault Backup Item \[cmdb\_azure\_recovery\_services\_vault\_backup\_item\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Recovery Services - Vault Backup Item \[cmdb\_azure\_recovery\_services\_vault\_backup\_item\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 
 **Parent Topic:**[Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
 

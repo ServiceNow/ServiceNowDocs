@@ -11,6 +11,7 @@ last_updated: "2026-05-17"
 reading_time_minutes: 1
 keywords: [SQDC Analytics, Overview dashboard, OEE, safety incidents, losses]
 breadcrumb: [Industrial Analytics and Reporting, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # View the SQDC Analytics Overview dashboard

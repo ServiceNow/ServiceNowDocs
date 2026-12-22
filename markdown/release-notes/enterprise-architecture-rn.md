@@ -7,7 +7,7 @@ release: australia
 topic_type: topic
 last_updated: "2026-05-13"
 reading_time_minutes: 26
-breadcrumb: [Enterprise Architecture release notes, Features and changes by product, Release notes for upgrading from Zurich, Learn about the Australia release, Australia release notes]
+breadcrumb: [Enterprise Architecture release notes, Product release notes]
 ---
 
 # Enterprise Architecture release notes

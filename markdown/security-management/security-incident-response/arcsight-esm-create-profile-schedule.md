@@ -7,8 +7,9 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [ArcSight ESM, scheduled retrieval, integration profile]
 breadcrumb: [Use, Set up instance, ArcSight ESM Event Ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
 
@@ -34,15 +35,15 @@ As a user with the sn\_si.admin role, you configure these polling intervals on a
 
 2.  Choose one to schedule how and when correlation events are pulled from the &lt;ArcSight&gt; console.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d194295e93">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d199229e99">
 
 Option
 
-</th><th align="left" id="d194295e96">
+</th><th align="left" id="d199229e102">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194295e102">
+</th></tr></thead><tbody><tr><td id="d199229e108">
 
 **-   Ongoing Event Ingestion field selected
 -   One-Time Retrieval field cleared
@@ -52,7 +53,7 @@ Description
 
 On-going EventBased on the default setting, the ServiceNow AI Platform instance pulls from the ArcSight ESM server for new correlation events every five minutes. Security incidents are created if correlation events are found and incident generation filtering criteria are matched. To balance ingestion polling overhead desire to get the most current data, five minutes is the default setting. However, this value can be modified to as low as one minute if needed.
 
-</td></tr><tr><td id="d194295e129">
+</td></tr><tr><td id="d199229e135">
 
 **-   Ongoing Event Ingestion field cleared
 -   One-Time Retrieval field selected

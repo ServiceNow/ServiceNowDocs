@@ -7,7 +7,7 @@ release: australia
 product: Scenario Planning in SPW
 classification: scenario-planning-in-spw
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
 ---
@@ -23,6 +23,12 @@ When you reschedule a planning item on the roadmap, the due dates of its milesto
 The milestones that are out of sync with the item's schedule can be viewed from the Milestones tab on the side panel. From the side panel, you can edit and adjust the due date of the milestone to reflect the change of plans. See [Update roadmap item milestones](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/scenario-planning-in-spw/manage-planning-item-milestones.md).\[Omitted image "milestone-out-of-range.gif"\] Alt text: Item milestone out of date range.
 
 **Note:** You can’t update a project milestone from the roadmap view. Updating project milestones may impact the associated cost and resource plans of the project. So, it’s recommended to update project milestones using Project Workspace in Project Portfolio Management \(PPM\).
+
+## Milestones from integrations
+
+Milestones that come in through an integration must also meet the date range condition. If a milestone's due date falls outside the approved start and end dates of its project, the milestone isn't created in the planning item. Instead, the Integrations Errors tab records the Restrict planning item milestone business rule.
+
+Changing the approved start or end date of a project doesn't update existing milestone dates. Update those milestones in Project Workspace so they fall within the approved range, then run the import again.
 
 **Parent Topic:**[Strategic Planning Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-business-management/scenario-planning-in-spw/alignment-planner-workspace-reference.md)
 

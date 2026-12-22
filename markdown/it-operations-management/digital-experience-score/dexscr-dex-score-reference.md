@@ -31,7 +31,7 @@ Update the configuration for sending the surveys to collect feedback from employ
 -   **[DEX Score metrics calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-experience-score/dexscr-dex-score-metrics-calc.md)**  
 Learn more about how the metrics values are calculated in the Digital Experience Score​ dashboard.
 -   **[DEX Score normalization for metric scores](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-experience-score/dexscr-dex-score-normalization.md)**  
-Learn how normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
+Normalization adjusts individual scores of each metric to a common scale, enabling comparison across different metrics.
 -   **[Data collection frequency for DEX Score metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-operations-management/digital-experience-score/dexscr-metric-data-load.md)**  
 Application and device health metrics are collected daily, weekly, and monthly from employees' devices, imported into the ServiceNow instance, and displayed on the Digital Experience Score​ dashboard.
 

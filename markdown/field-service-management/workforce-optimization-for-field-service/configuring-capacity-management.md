@@ -41,13 +41,13 @@ The steps for configuring Field Service Capacity and Reservations Management are
 
     Allocate work to different task attributes based on their reserved capacity percentage and defined source of capacity.
 
-7.  [Associate technicians with demand channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/map-resource-demand-channel.md)
+7.  [Create a capacity assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/assign-work-based-on-the-defined-capacity-.md)
+
+    Create the assignment of work based on the selected source, such as aggregated agent schedules, tasks, or hours.
+
+8.  [Associate technicians with demand channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/map-resource-demand-channel.md)
 
     Associate a technician with the required demand channel to accurately assign the tasks to the technician.
-
-8.  [Create a capacity assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/assign-work-based-on-the-defined-capacity-.md)
-
-    Create the assignment of work based on the selected source, such as agent schedules, tasks, or hours.
 
 9.  [Create a capacity assignment override](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/override-capacity-assignment.md)
 
@@ -62,4 +62,8 @@ The steps for configuring Field Service Capacity and Reservations Management are
 [Field Service Capacity and Reservations Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-management-components.md)
 
 [Field Service Territory Capacity Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-dashboard.md)
+
+[Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/capacity-management.md)
+
+[Example workflow for task assignment using capacity reservations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/field-service-management/workforce-optimization-for-field-service/example-for-capacity-and-reservations-management.md)
 

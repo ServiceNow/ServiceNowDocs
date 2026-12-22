@@ -16,6 +16,8 @@ breadcrumb: [Use generative AI skills, Use, Security Incident Response Workspace
 
 Generate correlation insights to avoid duplicating your investigation into affected users, configuration items, and observables and resolve the security incident that you're working on quickly. You select the criteria from a security incident that you want to base the correlation insights on.
 
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
 ## Generating correlation insights from the Security Incident Response Workspace
 
 Starting with v3.0.0 of ServiceNow Otto for Security Incident Response \(SIR\), generate and view correlation insights and view the results in the Security Incident Response Workspace.
@@ -29,7 +31,7 @@ Starting with v3.0.0 of ServiceNow Otto for Security Incident Response \(SIR\), 
     **Note:** After you generate an observable associated with a security incident, the insights are stored for that observable until you regenerate it with a different time range. Your insights for your new time range are displayed.
 
 
-The correlation insights generation skill must be activated before you can see the **Generate correlation insights** option in the Security Incident Response Workspace. For more information, see [Configure a skill for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/activate-skills-for-now-assist-security-incident.md).
+The correlation insights generation skill must be activated before you can see the **Generate correlation insights** option in the Security Incident Response Workspace. For more information, see [Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/configuring-now-assist-for-security-operations.md).
 
 ## Generating correlation insights from the ServiceNow Otto panel in the Security Incident Response Workspace and in UI \(UI16\)
 

@@ -1,19 +1,19 @@
 ---
-title: Autonomous Engineer chat panel
-description: The Autonomous Engineer chat panel within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
+title: Autonomous Engineer conversations panel
+description: The Autonomous Engineer conversations channel, also called the chat panel, within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/application-development/ae-chat-panel.html
 release: australia
 topic_type: concept
-last_updated: "2026-11-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 keywords: [Autonomous Engineer, Build Agent, chat panel, mode selector]
 breadcrumb: [Overview, Autonomous Engineer, Agentic development on the ServiceNow AI Platform, Building applications]
 ---
 
-# Autonomous Engineer chat panel
+# Autonomous Engineer conversations panel
 
-The Autonomous Engineer chat panel within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
+The Autonomous Engineer conversations channel, also called the chat panel, within Build Agent is where you interact with the AI agent during planning and development. Use it to submit requests, review responses, run tests, and apply generated code.
 
 Use the Build Agent or Autonomous Engineer chat panel to create or update an app or app file. Make a selection to begin the chat, or enter a prompt.If you have a longer prompt, the chat box expands as you extend your input. The chat panel runs in Build Agent mode by default. To use Autonomous Engineer, select **Build Agent** from the selector in the chat panel and choose Autonomous Engineer.
 
@@ -21,7 +21,7 @@ Use the Build Agent or Autonomous Engineer chat panel to create or update an app
 
 \[Omitted image "ba-sns-select-plan-mode.png"\] Alt text: Autonomous Engineer option selected from the Build Agent mode selector.
 
-Continue your conversation in the chat panel until you're happy with the results.
+Continue your conversation in the chat panel until you're happy with the results.If you refresh the page, your chat remains available. When a chat reaches a threshold of the context window that the model supports, Build Agent and Autonomous Engineer compact and summarize the chat so that you can continue.
 
 <table id="table_x2g_4c2_m3c"><thead><tr><th>
 

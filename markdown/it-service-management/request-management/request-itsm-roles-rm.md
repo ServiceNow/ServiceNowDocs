@@ -69,15 +69,17 @@ ITSM Roles — Change Management \[com.snc.itsm.roles.change\_management\]
 
 </td></tr><tr><td>
 
-ITSM Roles — Request Management \[com.snc.service\_management.roles.request\_management\]
+ITSM Roles — Request Management \[com.snc.itsm.roles.request\_management\]
 
 </td><td>
 
 -   sn\_request\_read
 -   sn\_request\_write
--   sn\_request\_comment\_write
+-   sn\_request\_comments\_write
+-   sn\_request\_approver\_read \(read access only for users with an approval record\)
+-   sn\_request\_admin
 
- **Note:** The sn\_request\_comment\_write role alone doesn't give access to comments write, you need write access for the table.
+ **Note:** The sn\_request\_comments\_write role alone doesn't give access to comments write, you need write access for the table.
 
 </td></tr></tbody>
 </table>To purchase a subscription, contact your ServiceNow account manager. The account manager can arrange to have the plugin activated on your organization's production and subproduction instances, generally within a few days.

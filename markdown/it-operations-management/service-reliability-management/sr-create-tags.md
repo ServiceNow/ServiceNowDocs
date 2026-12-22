@@ -38,7 +38,7 @@ This task describes how to add tags to services and incidents in SRM. For inform
 
     **Note:** If you use other Service Operations Workspace \(SOW\) applications, you may see the SOW Home page instead of the SRM Home page. The SOW Home page includes SRM alerts and incidents in its metrics.
 
-2.  From the primary navigation, select **Services** or **Reliability tasks**.
+2.  From the primary navigation, select **Services** or **Reliability activity**.
 
 3.  Open a service or incident.
 

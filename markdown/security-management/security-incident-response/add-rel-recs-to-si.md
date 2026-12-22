@@ -7,7 +7,7 @@ release: australia
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Add information to a security incident, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
 ---
@@ -24,7 +24,7 @@ Role required: sn\_si.basic
 
 1.  If it is not already open, open the security incident you want to update.
 
-2.  Click the **Related Records** tab.
+2.  Select the **Related Records** tab.
 
 3.  Fill in the fields, as needed.
 
@@ -82,6 +82,6 @@ Select a Change Request \(CHG\) record that resolves the underlying issue that c
     -   [Incident Details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/add_inc_details_to_si.md)
     -   [Post Incident Review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/c_PostIncidentReview.md)
     -   [Closure Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/add-closure-info-to-si.md)
-5.  When you have completed your entries, click **Submit**.
+5.  When you have completed your entries, select **Submit**.
 
 

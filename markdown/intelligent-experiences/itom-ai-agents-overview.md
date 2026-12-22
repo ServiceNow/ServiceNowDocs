@@ -34,10 +34,14 @@ This AI agent investigates Google Cloud alerts by driving a Gemini Cloud Assist 
 This AI agent fetches the incident insights report for a Kentik alert.
 -   **[LogicMonitor API AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-obs-logicmonitor-api-agent-ai-agent.md)**  
 This AI agent investigates LogicMonitor alerts and monitored entities, assesses entity health, and recommends next steps.
+-   **[Meraki MCP AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-obs-meraki-mcp-agent-ai-agent.md)**  
+This AI agent investigates Meraki alerts and answers questions about Meraki organizations, networks, and devices.
 -   **[Network SME AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-obs-network-sme-agent-ai-agent.md)**  
 This AI agent investigates network issues and recommends next steps.
 -   **[New Relic MCP server AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-obs-new-relic-mcp-server-agent-ai-agent.md)**  
 This AI agent queries and interprets observability data from New Relic using the full suite of New Relic MCP server tools.
+-   **[Observability AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-observability-ai-agent.md)**  
+This AI agent investigates alert impact using source evidence and saves a concise observability report.
 -   **[Prometheus API AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-obs-prometheus-api-agent-ai-agent.md)**  
 This AI agent analyzes and investigates Prometheus alerts and answers general Prometheus questions, surfacing infrastructure metrics through instant and range queries.
 -   **[Service map AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/itom-service-map-creation-ai-specialist-ai-agent.md)**  

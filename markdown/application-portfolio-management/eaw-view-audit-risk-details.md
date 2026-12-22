@@ -7,7 +7,7 @@ release: australia
 topic_type: task
 last_updated: "2026-07-28"
 reading_time_minutes: 1
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
 ---
 
 # View technology portfolio audit risk details

@@ -1,20 +1,47 @@
 ---
-title: Configure scheduled offline caching
-description: Configure offline caching so your field technicians can receive scheduled updates to their offline data cache. Scheduled downloads are based on the user's work schedule.
+title: Configure scheduled offline caching process
+description: Scheduled offline cache downloads automatically prepare and deliver updated offline data to users based on their work schedules. Before a scheduled shift, the platform generates an offline cache payload on the server and sends it to the user's mobile device. This helps users have the data they need without manually downloading their cache before going offline.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/mobile/scheduled-offline-caching.html
 release: australia
 topic_type: concept
 last_updated: "2026-06-09"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Scheduled offline caching, Configure offline cache to devices, Offline mode setup options, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
 ---
 
-# Configure scheduled offline caching
+# Configure scheduled offline caching process
 
-Configure offline caching so your field technicians can receive scheduled updates to their offline data cache. Scheduled downloads are based on the user's work schedule.
+Scheduled offline cache downloads automatically prepare and deliver updated offline data to users based on their work schedules. Before a scheduled shift, the platform generates an offline cache payload on the server and sends it to the user's mobile device. This helps users have the data they need without manually downloading their cache before going offline.
 
-## Activate the Agent Schedule plugin
+## How scheduled offline cache downloads work
+
+After an administrator configures the schedule source and enables the feature, the following process runs periodically:
+
+-   **1. Check upcoming shifts**
+
+    The Scheduled Script Execution named Scheduled Download of Offline Payload runs periodically \(hourly by default\) and checks for shifts that begin within the configured cache synchronization offset.
+
+-   **2. Check upcoming shifts**
+
+    The job reads the configured work-schedule table and offline download schedule records to identify users with upcoming shifts, taking the applicable roles and schedule settings into account.
+
+-   **3. Queue cache generation**
+
+    The job queues payload-generation events for eligible users.
+
+-   **4. Generate the offline cache**
+
+    The server generates an offline data payload for each eligible user.
+
+-   **5. Send the payload**
+
+    The server uses a silent push mechanism to deliver the generated payload to the user's mobile device. The user must have an active session in the ServiceNow mobile app when the job runs.
+
+-   **6. Receive the cache on the device**
+
+    If background downloading is enabled, the device can receive the updated cache before the user's shift begins.
+
 
 To enable and configure scheduled offline caching, the Agent Schedule plugin \[com.snc.agent\_schedule\] must be activated. For details on plugin activation, see [Activate a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/platform-administration/t_ActivateAPlugin.md).
 
@@ -95,9 +122,6 @@ Defines the total amount of storage the offline cache can use for attachments in
 
 </td></tr></tbody>
 </table>For information on other related offline system properties, see [System properties in offline mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/mobile-system-properties.md).
-
--   **[General guidelines for scheduling offline caching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/general-guidelines-schedule-caching.md)**  
-When scheduling offline caches keep these general guidelines in mind for usability and a good user experience.
 
 **Parent Topic:**[Scheduled offline caching](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/mobile/offline-caching-scheduled.md)
 

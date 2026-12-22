@@ -19,7 +19,7 @@ The security incident map provides data by geographical location. The world map 
 -   **[Add map to Security Incident Response overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/t_AddGeoHeatmapToSIROverview.md)**  
 You can add the map to the Security Incident Response overview to view security incident data by geographical location. A map allows you to drill down to security incident information by location.
 -   **[Modify security incident map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/t_ModifySecIncGeoHeatmap.md)**  
-Administrators in the global domain, can modify how the security incident map handles security incidents using filters.
+Administrators in the global domain can modify how the security incident map handles security incidents using filters.
 
 **Parent Topic:**[Security Incident Response Overview dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/c_SIROverview.md)
 

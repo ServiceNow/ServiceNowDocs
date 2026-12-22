@@ -9,7 +9,7 @@ classification: supplier-lifecycle-operations
 topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 2
-breadcrumb: [Manage supplier details, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
+breadcrumb: [Managing supplier details, Using Source-to-Pay Workspace, Use, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
 # Manage documents from the Source-to-Pay Workspace
@@ -36,15 +36,15 @@ The **Documents** tab contains the **Link Documents** option, which enables you 
 
 3.  Select the **Documents** tab and do one of the following.
 
-<table id="choicetable_k4g_m1w_dvb"><thead><tr><th align="left" id="d205158e140">
+<table id="choicetable_k4g_m1w_dvb"><thead><tr><th align="left" id="d210001e140">
 
 To
 
-</th><th align="left" id="d205158e143">
+</th><th align="left" id="d210001e143">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d205158e149">
+</th></tr></thead><tbody><tr><td id="d210001e149">
 
 **Upload a document**
 
@@ -55,7 +55,7 @@ Do this
 3.  Select **Submit**.
 
 
-</td></tr><tr><td id="d205158e188">
+</td></tr><tr><td id="d210001e188">
 
 **Download a document**
 
@@ -65,7 +65,7 @@ Do this
 2.  Select **Download Document**.\[Omitted image "download-doc.png"\] Alt text: Download a document
 
 
-</td></tr><tr><td id="d205158e214">
+</td></tr><tr><td id="d210001e214">
 
 **Remove a document**
 
@@ -75,7 +75,7 @@ Do this
 2.  Select **Remove**.\[Omitted image "remove-doc.png"\] Alt text: Remove a document
 
 
-</td></tr><tr><td id="d205158e240">
+</td></tr><tr><td id="d210001e240">
 
 **Upload a new version of a document**
 
@@ -96,7 +96,7 @@ A new version of the document is created and displayed in the **Versions** tab.
 
 The required action is completed for the selected document.
 
-**Parent Topic:**[Manage supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)
+**Parent Topic:**[Managing supplier details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/supp-ws-details-page.md)
 
 **Related topics**  
 

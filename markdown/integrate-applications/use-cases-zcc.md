@@ -63,7 +63,7 @@ Enhance the performance of AI experiences using the Knowledge Graph.
 
 </td><td>
 
-Enhance the performance of Now Assist Virtual Agent, AI agents, and generative AI skills by using data fabric tables in the Knowledge Graph application. For more information, see[Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/knowledge-graph-landing.md).
+Enhance the performance of Now Assist Virtual Agent, AI agents, and generative AI skills by using data fabric tables in the Knowledge Graph application. For more information, see [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/knowledge-graph-landing.md).
 
 </td></tr></tbody>
 </table>

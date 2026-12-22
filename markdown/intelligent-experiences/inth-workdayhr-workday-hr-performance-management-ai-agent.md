@@ -115,7 +115,5 @@ Fetch Employee Profile and Rewards Details and Latest Performance Review
 **Related topics**  
 
 
-[Workday HR Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/workday-hr-spoke.md)
-
-[Integration Hub spokes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/integrate-applications/spokes-list.md)
+[bundle-crint.workday-hr-spoke]
 

@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [Configure Contract Management Pro, Configure Word Add-in, Configure contract templates, Configure Contract Workspace, Configure Obligation Management, Create word document template, Contract configuration]
 breadcrumb: [Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configuring Contract Management Pro
@@ -45,7 +47,7 @@ This section provides a guided overview of all foundational setup tasks, from in
 
     Define various types of contract used in your organization and associate it with a contract model.
 
-6.  [Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-document-templates.md)
+6.  [Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cncore-document-templates.md)
 
     Create a contract template to add content controls for contract metadata, clauses, signatories, and dynamic tables. Contract documents in own-paper requests are generated from these contract templates based on contract type and other applicable rules.
 

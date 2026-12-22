@@ -25,7 +25,11 @@ To access the Discovery Admin Workspace Schedules page, navigate to **Workspaces
 
 -   **Quick Discovery option**
 
-    Enables you to perform an IP-based discovery in just a few steps. You can select an IP range, choose the MID selection method, pick the MID Server, and run the discovery all within one interface. The **Quick Discovery** option is available from any tab on the **Schedules** page.
+    Enables you to perform an IP-based discovery in just a few steps. Enter IP addresses, choose the MID selection method, pick the MID Server, and run the discovery.
+
+    You can enter a single IP address, multiple IP addresses, an IP address range, or an IP network.Starting with v1.24.0, you can separate multiple IP addresses with commas, spaces, or new lines, or paste a list of IP addresses copied from an export.
+
+    The **Quick Discovery** option is available from any tab on the **Schedules** page.
 
 -   **New Discovery option**
 

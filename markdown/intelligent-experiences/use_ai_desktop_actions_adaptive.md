@@ -22,7 +22,10 @@ Use AI Desktop Actions to automate desktop or web-based tasks. Describe your tas
 -   Confirm that the following system requirements are met:
 
     -   macOS machine is used.
-    -   The ServiceNow AI Lens skill must be active on your instance. Contact your ServiceNow administrator if you're unsure whether this condition is met.
+    -   The ServiceNow AI Lens and AI Desktop Actions skills must be active on your instance. Contact your ServiceNow administrator if you're unsure whether this condition is met.
+
+        **Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
 
 Role required: sn\_aia.admin and lens\_user, now\_assist\_panel\_user and lens\_user, or desktop\_action\_user
 
@@ -46,7 +49,7 @@ AI Desktop Actions maintains context of the task until it is completed or failed
     -   **Accessibility**: Enables the AI agent to control your keyboard and cursor
     You can grant system permissions by selecting **Open system settings**. After granting permissions, restart the application.
 
-    \[Omitted image "ai-da-system-settings.png"\] Alt text:
+    \[Omitted image "ai-da-system-settings.png"\] Alt text: Grant permissions by opening the system settings, making changes, and then restarting the application.
 
     If you have already granted the permissions, the application displays the login page.
 
@@ -73,7 +76,7 @@ AI Desktop Actions maintains context of the task until it is completed or failed
     -   Where the data is located
     -   What the result should be
     -   Any specific values or settings to use
-    Example: Open /users/sales\_data.xlsx. Navigate to sheets "Q1", "Q2", "Q3". In each sheet, identify column C \(Revenue\) and sum all values. Create a new sheet named "Annual\_Summary". In this new sheet, create a table with: Row headers \(Q1, Q2, Q3\), Column A with quarterly totals calculated from each sheet, Column B with monthly averages. Add a row for Annual Total. Format cells with currency format. Save the file.
+    Example: Open /users/sales\_data.xlsx. Navigate to sheets "Q1", "Q2", "Q3". In each sheet, identify column C \(Revenue\) and sum all values. Create a sheet named "Annual\_Summary". In this new sheet, create a table with: Row headers \(Q1, Q2, Q3\), Column A with quarterly totals calculated from each sheet, Column B with monthly averages. Add a row for Annual Total. Format cells with currency format. Save the file.
 
     **Note:** Some actions, such as background processing or non-UI operations, displays an "Executing in background" tag in AI steps to indicate that the AI agent is working on a task that is not visible on your screen.
 
@@ -94,15 +97,15 @@ AI Desktop Actions maintains context of the task until it is completed or failed
     -   **Cancel**: Select this option if you want to modify the plan and resubmit with more specific instructions.
 10. Depending on the security policy evaluation result, do one of the following.
 
-<table id="choicetable_tlm_zjb_jkc"><thead><tr><th align="left" id="d247708e367">
+<table id="choicetable_tlm_zjb_jkc"><thead><tr><th align="left" id="d268005e376">
 
 Resource access
 
-</th><th align="left" id="d247708e370">
+</th><th align="left" id="d268005e379">
 
 Description and action
 
-</th></tr></thead><tbody><tr><td id="d247708e376">
+</th></tr></thead><tbody><tr><td id="d268005e385">
 
 **Denied**
 
@@ -112,7 +115,7 @@ Description and action
 -   Application: The AI agent tries an alternative approach to open the application.
 
 
-</td></tr><tr><td id="d247708e394">
+</td></tr><tr><td id="d268005e403">
 
 **Allowed**
 
@@ -120,7 +123,7 @@ Description and action
 
 The AI agent continues with the task automatically.
 
-</td></tr><tr><td id="d247708e403">
+</td></tr><tr><td id="d268005e412">
 
 **Neither allowed nor denied**
 
@@ -154,13 +157,6 @@ After the AI agent completes all planned steps, verify that the results match yo
 
 -   If the results are correct, the task is complete. Any data collected, files created, or changes made are available for your review.
 -   If adjustments are needed, you can start a new task or manually edit any changes the AI agent made.
-
--   **[Take control of AI Desktop Actions execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/control_ai_desktop_actions_execution_adaptive.md)**  
-Take control and pause the execution that AI agent is running. Make manual changes to your desktop, and then resume execution by providing handoff notes to the AI agent.
--   **[Known issues and limitations of adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/adaptive-desktop-actions-troubleshooting.md)**  
-Reference known issues, limitations, and resolution steps for AI Desktop Actions on macOS.
-
-**Parent Topic:**[Examples of executing desktop actions using AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/use-agentic-desktop.md)
 
 **Related topics**  
 

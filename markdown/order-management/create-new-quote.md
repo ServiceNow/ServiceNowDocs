@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-07-14"
 reading_time_minutes: 2
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a quote
@@ -33,15 +35,15 @@ When you start a quote, a dialog box prompts you for quote information. You can 
 
 3.  On the **Create new quote** form, fill in the fields.
 
-<table id="choicetable_wss_lcm_11c"><thead><tr><th align="left" id="d168041e114">
+<table id="choicetable_wss_lcm_11c"><thead><tr><th align="left" id="d171708e118">
 
 To
 
-</th><th align="left" id="d168041e117">
+</th><th align="left" id="d171708e121">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d168041e123">
+</th></tr></thead><tbody><tr><td id="d171708e127">
 
 **Create quote for an account**
 
@@ -60,7 +62,7 @@ Select the **Account** and enter the following:-   Expiration date: Date and tim
 -   Short description: Brief description of the quote for this account.
 
 
-</td></tr><tr><td id="d168041e175">
+</td></tr><tr><td id="d171708e179">
 
 **Create quote for a consumer**
 

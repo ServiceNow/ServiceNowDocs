@@ -7,7 +7,7 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [generative AI, gen AI, genai, artificial intelligence]
 breadcrumb: [ServiceNow Otto for SLO, Supplier Lifecycle Operations, Finance and Supply Chain]
@@ -19,7 +19,9 @@ With the ServiceNow Otto for Supplier Lifecycle Operations \(SLO\) application, 
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-## Overview of ServiceNow Otto for SLO
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
+
+## ServiceNow Otto for SLO
 
 With ServiceNow Otto for Supplier Lifecycle Operations \(SLO\) skills, supplier managers can generate summary of supplier cases and supplier's KPI performance. The Supplier case summarization skill provides supplier managers a concise overview of the case, actions completed so far, and the next steps that need to be taken. The Supplier performance summarization skill helps the supplier managers know the overall supplier performance score, trend, performance details, historical context, and next steps.
 
@@ -44,7 +46,7 @@ The ServiceNow Otto for SLO application includes generative AI skills and featur
 
     Provides supplier managers a summary of the supplier-related cases. Supplier managers can see the status of any case in the supply process and take the necessary actions quickly. Supplier managers can also refresh and post the summary to the work notes or activity stream.
 
-    Fulfillers can customize prompt configuration and prompt optimization using the preprocessor in the AI Skill kit. The skill supports multiple models such as OpenAI, Claude, Gemini, Now LLM. To customize the prompt instructions, sn\_skill\_builder\_admin role is mandatory.
+    Fulfillers can customize prompt configuration and prompt optimization using the preprocessor in the AI Skill kit. The skill supports multiple models such as OpenAI, Claude, Gemini, Now LLM. To customize the prompt instructions, sn\_skill\_builder\_admin role is required.
 
     For more information about how to summarize a case, see [Summarize a case by using ServiceNow Otto for Supplier Lifecycle Operations \(SLO\) in Source-to-Pay Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/supplier-lifecycle-operations/now-assist-slo-summarize-case.md).
 

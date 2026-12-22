@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/analytics-center.html
 release: australia
 topic_type: concept
-last_updated: "2026-10-05"
+last_updated: "2026-11-25"
 reading_time_minutes: 3
 breadcrumb: [Platform Analytics experience, Platform Analytics]
 ---
@@ -54,7 +54,7 @@ No
 
 </th><th>
 
-Field \(or\) Element Name
+Field or element name
 
 </th><th>
 
@@ -117,7 +117,7 @@ Data Collection Metrics for classic indicators
 
 </td><td>
 
-Single score filter
+Single score
 
 </td><td>
 
@@ -143,7 +143,7 @@ Usage and performance metrics
 
 </td><td>
 
-Single score filter
+Single score
 
 </td><td>
 
@@ -155,6 +155,8 @@ This section has three visualizations:-   Usage of recently created dashboards
 -   Dashboards with load time greater than 5 secs \(Single score visible to the dashboard\_admin user - this user can select the visualization to view the underlying list.\)
 
 **Note:** The visualization **Usage of recently created dashboards** requires Usage Insights to be enabled for your instance and corresponding Usage Insights data. Only users with the platform\_analytics\_admin role can see this visualization.
+
+Usage Insights is not supported for on-premise instances. Therefore, these visualizations are not available for those users.
 
 </td></tr><tr><td>
 
@@ -171,10 +173,6 @@ List
 </td><td>
 
 -   Bookmarked: This tab lists the bookmarked Dashboards, Data Visualizations, and Indicators from the Usage Insights library.
--   Created by me: This tab lists the Dashboards, Data Visualizations, and Indicators you created in the Usage Insights library.
--   Certified: This tab lists the certified Dashboards, Data Visualizations, and Indicators from the Usage Insights library.
-
- **Note:** You can see Dashboards, Data Visualizations, and Indicators \(only in the Active state\) from both Core UI and Next Experience libraries listed in the same table.
 
 </td></tr></tbody>
 </table>

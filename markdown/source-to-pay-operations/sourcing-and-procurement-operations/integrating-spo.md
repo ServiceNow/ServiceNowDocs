@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: concept
-last_updated: "2025-06-10"
-reading_time_minutes: 6
+last_updated: "2026-11-26"
+reading_time_minutes: 7
 keywords: [integration, ERP, SAP, Oracle, Coupa, SAP Ariba, third-party integration, ERP integration, procurement integration, application integration]
 breadcrumb: [Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Integrate Sourcing and Procurement Operations with other applications
@@ -64,6 +65,18 @@ Sourcing and Procurement Operations integrates with the following third-party ER
 
     For more information, see [ERP Integration Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/source-to-pay-integration-framework/erp-integration-framework.md).
 
+-   **Source-to-Pay Integration Framework**
+
+    The Source-to-Pay Integration Framework provides the SpendInt API and the staging tables that exchange catalog, price, availability, order acknowledgement, shipment, and invoice data with third parties.
+
+    For more information, see [SpendInt APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/spendint-api-spo.md) and [Third‑party registration for PIF and PFTF integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/third-party-registration-for-pif-pftf.md).
+
+-   **Procurement File Transfer Framework**
+
+    The Procurement File Transfer Framework exchanges files with suppliers over SFTP.
+
+    For more information, see [Procurement File Transfer Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/procurement-file-transfer-framework.md).
+
 -   **Sourcing and Procurement Operations integration with SAP**
 
     Send purchase orders, receipts, and invoices created in Sourcing and Procurement Operations to SAP ECC and SAP S/4HANA, and look up or extract primary data from SAP into ServiceNow®.
@@ -98,7 +111,7 @@ Sourcing and Procurement Operations integrates with the following third-party ER
 -   **[Sourcing and Procurement Operations integration with Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/spo-itam-better-together.md)**  
 The Asset Management Integration for Sourcing and Procurement Operations plugin \(sn\_spend\_asset\) provides an integration between Asset Management \(Asset Management\) and Sourcing and Procurement Operations \(SPO\) applications, enhancing operational efficiency.
 -   **[Sourcing and Procurement Operations integration with Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/employee-center-integration-psm.md)**  
-As an employee, shopper, or requester, you can view all procurement case types available to you, knowledge articles, open to-dos and purchasing tasks assigned to you, track your requests, and even access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
+As an employee, shopper, or requester, you can view procurement case types, knowledge articles, open to-dos, and purchasing tasks assigned to you. You can also track your requests and access your purchases on the Employee Center \(EC\) portal by integrating Sourcing and Procurement Operations with Employee Center.
 -   **[Sourcing and Procurement Operations integration with third-party sourcing solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/psm-integration-third-party-sourcing.md)**  
 ServiceNow can integrate with third-party sourcing solutions to automate the sourcing process within the Sourcing and Procurement Operations product. A generic, easily configurable sourcing integration framework is provided within Source-to-Pay Integration Framework to enable you to specify the business criteria for triggering an integration. This integration framework can also integrate with multiple third-party sourcing solutions based on different criteria.
 -   **[Sourcing and Procurement Operations integration with Third-party Risk Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/better-together-with-vrm.md)**  
@@ -114,7 +127,7 @@ The Source-to-Pay Operations with Contract Management Pro plugin \(sn\_spend\_cl
 -   **[ERP source validation on Sourcing and Procurement Operations objects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/erp-source-val-spo-objects.md)**  
 Sourcing and Procurement Operations supports multi-ERP integration that enables you to use different ERP systems for different regions or lines of business, as required.
 -   **[SpendInt APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/spendint-api-spo.md)**  
-SpendInt APIs allow external procurement systems to send catalog, pricing, order, shipment, and invoice data to ServiceNow, synchronizing procurement data from third-party systems.
+SpendInt APIs allow external procurement systems to send catalog, pricing, order, and shipment data to ServiceNow, synchronizing procurement data from third-party systems.
 -   **[Procurement File Transfer Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/source-to-pay-operations/sourcing-and-procurement-operations/procurement-file-transfer-framework.md)**  
 Procurement File Transfer Framework \(PFTF\) helps you transfer information between the ServiceNow database and a third-party reseller through a File Transfer Protocol \(FTP\). You can set up an FTP server for access and transfer of reseller data without any spoke development by the third-party reseller.
 

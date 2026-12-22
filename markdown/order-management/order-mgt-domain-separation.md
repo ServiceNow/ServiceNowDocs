@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Order Management reference, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Domain separation and Order Management
@@ -32,7 +34,7 @@ The order fulfillment module in Order Management supports domain separation at a
 
 ## How domain separation works in Order Management
 
--   Ensure that the account is domain separated according to the domain separation guidelines in Customer Service Management. For more information, see [Domain separation and Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/customer-service-management/domain-separation-customer-service.md).
+-   Ensure that the account is domain separated according to the domain separation guidelines in Customer Service Management. For more information, see Domain separation and Customer Service Management.
 -   Customer orders, customer order line items, service orders, service order lines, and order tasks are domain separated using the account name.
 -   If an administrator assigns fulfillment agents and managers to work on customer orders, service orders, and order tasks for a specific domain, they can work on these types of transactions across accounts.
 

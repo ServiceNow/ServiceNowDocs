@@ -41,7 +41,7 @@ Description
 As a user with the admin role, verify that you have the Security Incident Response core application installed on a ServiceNow AI Platform instance. This is the ServiceNow AI Platform instance that you view on your mobile device.**Note:** The Security Incident Response core application and the ServiceNow AI Platform instance should be from the same family release.
 
  1.  To verify the core application is installed on your instance, navigate to **Plugins** and search for Security Incident Response.
-2.  If the Security Incident Response core application is not already installed, click **Install** to install it.
+2.  If the Security Incident Response core application is not already installed, select **Install** to install it.
 
  For more information about installing the Security Incident Response core application, see [Install and configure Security Incident Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/security-management/security-incident-response/install-and-configure-sir.md).
 

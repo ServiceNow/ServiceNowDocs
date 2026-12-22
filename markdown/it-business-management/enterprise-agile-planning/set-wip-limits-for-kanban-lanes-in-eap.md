@@ -7,7 +7,7 @@ release: australia
 product: Enterprise Agile Planning
 classification: enterprise-agile-planning
 topic_type: task
-last_updated: "2026-10-14"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 keywords: [WIP limits, Kanban lanes, Team Settings, Planning board]
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
@@ -49,7 +49,7 @@ Each lane of a team can have one WIP limit. If you rename a substate, the lane n
 
 7.  In the **WIP limit** field, enter the maximum number of work items for the lane.
 
-    The limit can't be a negative number.
+    Enter 1 or more.
 
 8.  Select **Save**.
 
@@ -57,7 +57,7 @@ Each lane of a team can have one WIP limit. If you rename a substate, the lane n
 
     If the limit isn't valid, the record isn't saved and one of the following messages appears:
 
-    -   `WIP limit can't be a negative number.`
+    -   `Enter a WIP limit of 1 or more.`
     -   `A WIP limit already exists for this team and Kanban lane.`
     -   `Select a valid Kanban lane for the WIP limit.`
 

@@ -29,6 +29,7 @@ try{
 	sm.setStringParameter("symbol", "NOW");
 	sm.setStringParameterNoEscape("xml_data","<data>test</data>");
 	sm.setMIDServer('mid_server_name');
+	sm.setAuthMIDServer('mid_server_name');  // Routes OAuth token requests through the MID Server. Applies only to OAuth messages.
 	response = sm.executeAsync(); // Might throw exception if http connection timed out or some issue with sending request itself because of encryption/decryption of password.
 
 	response.waitForResponse(60); // In seconds. Wait at most 60 seconds to get response from ECC Queue/Mid Server //Might throw exception timing out waiting for response in ECC queue.

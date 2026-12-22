@@ -8,7 +8,7 @@ product: Service Exchange
 classification: service-exchange
 topic_type: concept
 last_updated: "2026-05-13"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [journal field framework, JFF, journal synchronization, comments work notes, remote task definition]
 breadcrumb: [Explore, Service Exchange]
 ---
@@ -43,8 +43,18 @@ With JFF, you can do the following:
         -   journal field \(source\) to non-journal field \(target\)
     Journal field framework doesn’t supports non-journal field \(source\) to journal field \(target\) mapping.
 
-    **Note:** In a Remote Task Definition \(RTD\), you cannot use the same journal source field twice for different mappings. For example, work notes to work notes and work notes to comments in the same RTD are not allowed.
+    **Note:** In a Remote Task Definition \(RTD\), you can't use the same journal source field twice for different mappings. For example, work notes to work notes and work notes to comments in the same RTD aren't allowed.
 
+    As a consumer, you can send a non-journal field value to your provider as a journal entry. First write the value to a journal field on your instance. Then the RTD syncs it through a journal to journal mapping. For example, you want your provider to see changes to the Configuration item field on an incident. A mapping from Configuration item to Work notes isn't supported and creates empty journal entries. Use this approach instead:
+
+    1.  On your instance, create a business rule or flow that adds the Configuration item value to a journal field, such as Work notes, when the field changes. For example: Configuration item changed to &lt;CI name&gt;.
+    2.  In the RTD inbound fields, check that the journal field you used maps to a journal field on the provider instance. If no such mapping exists, ask your provider to add one in a new RTD revision.
+    The value reaches your provider through a supported journal to journal mapping.
+
+    **Note:**
+
+    -   The RTD must have a compatibility of 2.2.x or later.
+    -   The journal entry shows the user that runs the business rule or flow as its author.
 -   **Write journal entries as an actual user**
 
     Write journal entries using user identities rather than a generic company name. For example, all comments for user David would appear as David \(xyz company\).

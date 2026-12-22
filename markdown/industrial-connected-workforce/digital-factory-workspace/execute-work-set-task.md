@@ -11,6 +11,7 @@ last_updated: "2026-05-25"
 reading_time_minutes: 1
 keywords: [execute work set, run work set task]
 breadcrumb: [Standard and task life cycles, Industrial Standards, Use, Digital Factory Workspace, Industrial Connected Workforce]
+category: translation-type:source
 ---
 
 # Execute a work set task

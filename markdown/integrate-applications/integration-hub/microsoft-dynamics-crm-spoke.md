@@ -22,7 +22,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Dynamics CRM spoke v1.10.1 is the latest version. For version history of the spoke, see [Microsoft Dynamics CRM spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-dynamics.html).
+Microsoft Dynamics CRM spoke v1.10.2 is the latest version. For version history of the spoke, see [Microsoft Dynamics CRM spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-dynamics.html).
 
 ## Spoke dependencies
 

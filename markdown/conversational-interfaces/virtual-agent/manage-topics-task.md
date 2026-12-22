@@ -10,6 +10,7 @@ topic_type: task
 last_updated: "2026-03-26"
 reading_time_minutes: 2
 breadcrumb: [Creating a Virtual Agent topic, Getting started with the Asset library in Assistant Designer, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Control topic discovery and visibility

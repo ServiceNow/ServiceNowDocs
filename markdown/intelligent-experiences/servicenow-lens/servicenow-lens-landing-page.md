@@ -40,8 +40,8 @@ With ServiceNow AI Lens, which is a ServiceNow® AI application, you can use gen
 
 -   Some ServiceNow AI products/features are currently unavailable for customers in the FedRAMP, NSC DOD IL5, or Australia IRAP-Protected data centers, self-hosted customers, or in other restricted environments. For more information, see the [KB0743854](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854) article in the Now Support Knowledge Base. Be sure to check for availability updates in future releases.
 -   Some ServiceNow AI products/features are currently available only for customers in some regions. Be sure to check for availability updates in future releases.
--   Don't scan any personally identifiable information, such as medical reports, financial reports, or other sensitive data, when using ServiceNow AI Lens as you don't want to expose the large language model \(LLM\) to any sensitive information.
 -   ServiceNow AI Lens currently uses Azure OpenAI GPT-4o LLM.
+-   For more information about AI security and Zero Data Retention \(ZDR\) guidelines, see [Security Best Practices Guide](https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/instance-security-best-practice.pdf).
 
 ## Troubleshoot and get help
 

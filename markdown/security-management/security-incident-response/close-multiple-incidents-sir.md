@@ -36,7 +36,7 @@ Role required: sn\_si.analyst
     -   If at least one security incident selected for closing has no pending closing activities, the **Security incidents ready to be closed** link is displayed.
     \[Omitted image "bulk-closure-sir.png"\] Alt text: Close multiple security incidents
 
-    Any active pending active tasks, playbooks, child SIs, assessments, and active flows will automatically be closed when you proceed with the bulk closure.
+    Any pending active tasks, playbooks, child SIs, assessments, and active flows will automatically be closed when you proceed with the bulk closure.
 
 5.  If you're not sure whether active items for incidents should be closed, review the security incidents with active items.
 
@@ -50,7 +50,7 @@ Role required: sn\_si.analyst
 
     5.  Select **Take me back**.
 
-6.  Select **next**.
+6.  Select **Next**.
 
 7.  In the **Close Code** field, select the applicable close code.
 

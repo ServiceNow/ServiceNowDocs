@@ -11,6 +11,7 @@ last_updated: "2026-06-01"
 reading_time_minutes: 2
 keywords: [Now Assist, application, translation, dynamic, language]
 breadcrumb: [Localization options for Virtual Agent, Build and deploy, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Configure multilingual service for ServiceNow Otto applications

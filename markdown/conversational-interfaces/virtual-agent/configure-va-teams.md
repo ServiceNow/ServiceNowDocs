@@ -11,6 +11,7 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [Manage, Virtual Agent, integration, Microsoft Teams, MSTeams]
 breadcrumb: [Integrate VA with Teams, Conversational Integration with Microsoft Teams, Integrate VA with messaging apps, Integrate VA with other channels, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Manage the ServiceNow Virtual Agent integration with Microsoft Teams
@@ -44,7 +45,7 @@ Manage your ServiceNow® Virtual Agent bot branding and customize the bot messag
 
 6.  Select the **Branding** tab to brand your Now Virtual Agent bot.
 
-    For more information about branding your bot, see [Configure branding for your ServiceNow Virtual Agent bot in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-msteams-branding.md).
+    For more information about branding your bot, see [Configure branding for ServiceNow Otto for Virtual Agent bot in Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/configure-msteams-branding.md).
 
 7.  Select the **Bot Messages** tab to create and edit a bot message.
 

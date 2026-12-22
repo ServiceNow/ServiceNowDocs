@@ -18,13 +18,13 @@ View actionable optimization insights with a comprehensive AI-generated summary 
 
 ## Before you begin
 
-All the required plugins must be installed for the Cloud cost summarizer generative AI skill to function smoothly. For more details, see [Supported version and required plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/supporting-info-ai-ccm.md).
+All the required applications must be installed for the Cloud cost summarizer generative AI skill to function smoothly. For more details, see [Supported version and required plugins](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/it-asset-management/cloud-cost-management/supporting-info-ai-ccm.md).
 
 Role required: insights\_admin
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The Cloud cost summarizer generative AI skill generates comprehensive summary of your cloud spend trends across cloud providers, top cost drivers, and optimization recommendations. The summary displays month-over-month changes, commitment coverage, and the top five recommendations to reduce costs. These insights help you to make more informed decisions about your cloud spend.
 
@@ -42,15 +42,15 @@ The Cloud cost summarizer generative AI skill generates comprehensive summary of
 
 5.  You can perform the following actions on the generated summary.
 
-<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d108527e136">
+<table id="choicetable_swv_41f_f2c"><thead><tr><th align="left" id="d110924e132">
 
 Action
 
-</th><th align="left" id="d108527e139">
+</th><th align="left" id="d110924e135">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d108527e145">
+</th></tr></thead><tbody><tr><td id="d110924e141">
 
 **Copy to clipboard icon**
 
@@ -58,7 +58,7 @@ Description
 
 Copies the summary to a clipboard.
 
-</td></tr><tr><td id="d108527e154">
+</td></tr><tr><td id="d110924e150">
 
 **Refresh icon**
 
@@ -66,7 +66,7 @@ Copies the summary to a clipboard.
 
 Regenerates the publisher summary.
 
-</td></tr><tr><td id="d108527e163">
+</td></tr><tr><td id="d110924e159">
 
 **Feedback**
 

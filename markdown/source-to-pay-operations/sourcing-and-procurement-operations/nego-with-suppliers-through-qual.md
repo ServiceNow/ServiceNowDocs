@@ -7,9 +7,10 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Sourcing intake guided experience playbooks, Working with playbooks, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Set up negotiations with suppliers and manage qualifications in playbook
@@ -28,15 +29,15 @@ Ensure that you’ve selected the appropriate sourcing approach. For details, se
 
 2.  Do one of these actions.
 
-<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d112787e75">
+<table id="choicetable_drb_mxq_flb"><thead><tr><th align="left" id="d116037e77">
 
 Decision
 
-</th><th align="left" id="d112787e78">
+</th><th align="left" id="d116037e80">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d112787e84">
+</th></tr></thead><tbody><tr><td id="d116037e86">
 
 **Create a type of work**
 
@@ -44,7 +45,7 @@ Action
 
 On the Create a type of work pop-up window, select the required case or task, and add it to the sourcing event.
 
-</td></tr><tr><td id="d112787e93">
+</td></tr><tr><td id="d116037e95">
 
 **Complete qualification**
 

@@ -168,7 +168,7 @@ The Oracle OCI - Virtual Machine \(LP\) pattern collects tags and populates them
 
 ## OCI BYOL discovery
 
-Starting with Discovery and Service Mapping Patterns version 1.35.1, the pattern extension section discovers the following license types for Windows VMs:
+Starting with Discovery and Service Mapping Patterns version 1.35.2, the pattern extension section discovers the following license types for Windows VMs:
 
 -   Bring Your Own License \(BYOL\)
 -   License included

@@ -8,7 +8,7 @@ product: Service Exchange
 classification: service-exchange
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Reference, Service Exchange]
 ---
 
@@ -81,6 +81,7 @@ Service Exchange admin \[sn\_sb.admin\]
 -   sn\_customerservice.case\_viewer
 -   sn\_customerservice.customer\_data\_viewer
 -   catalog
+-   sn\_fds.admin \(when FDS is installed\)
 
 </td></tr></tbody>
 </table>## Business rules installed
@@ -1530,4 +1531,5 @@ Repair RPS Consumer Connection
 Attempts to fix Remote Process Sync errors on Consumer Connection.
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/service-exchange/service-bridge-v2-reference.md)
+

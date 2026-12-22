@@ -36,6 +36,9 @@ The Service Graph Connector for Tanium Atlas Endpoints enables your IT Asset Man
 -   Identify and assess dependencies between CIs discovered by Tanium.
 -   Identify data quality issues, reconcile inconsistencies, and manage incidents and changes on discovered CIs.
 -   Schedule periodic synchronization of Tanium data to keep your CMDB up to date.
+-   Detect delta changes for efficient incremental imports from Tanium to the ServiceNow AI Platform.
+-   Perform detailed hardware and software inventory tracking, with or without Software Asset Management \(SAM\) installed.
+-   Track software usage and reclaim licenses by detecting removed software with SAM installed.
 
 ## Configuring a connection for the connector
 
@@ -49,6 +52,8 @@ The Integration Commons for CMDB store app provides a dashboard with a central v
 
 
 [Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/cmdb-sgc-available.md)
+
+[Configure the Tanium environment for the Service Graph Connector for Tanium Atlas Endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/sgc-cmdb-tanium-endpoints-configure-task.md)
 
 [Configure Service Graph Connector for Tanium Atlas Endpoints using SGC Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/servicenow-platform/service-graph-connectors/sgcc-configure-tanium-endpoints.md)
 

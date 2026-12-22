@@ -23,17 +23,17 @@ Role required: sn\_app\_arc.user
 
 1.  Navigate to **Settings** &gt; **Sub-Agents**.
 
-2.  Enter a term in the **Search sub-agents** field to find a sub-agent.
+2.  To find a sub-agent, enter a term in the **Search sub-agents** field.
 
 3.  Select the sub-agent.
 
     A details panel opens with the sub-agent's name, description, system prompt, and the file that stores it.
 
-4.  Select **Preview** for formatted text or **Source** for Markdown to change how the system prompt displays.
+4.  To change how the system prompt displays, select **Preview** for formatted text or **Source** for Markdown.
 
 5.  Select **Edit Sub-Agent**.
 
-6.  Make the updates.
+6.  Change the description, skills, MCP servers, or system prompt as needed.
 
 7.  Select **Update**.
 

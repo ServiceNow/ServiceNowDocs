@@ -21,7 +21,7 @@ Example natural-language prompts that you can use across Employee Slate features
 
 The prompt library groups example prompts by feature area. Use the prompts as written or adapt the phrasing to your context. The assistant retains conversation context across turns, so you can refine results with follow-up prompts in the same chat.
 
-For more information, see [Employee Slate \(built for Now Assist\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-slate-nowassist.md).
+For more information, see [Now Assist Virtual Agent Web App](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/employee-slate-nowassist.md).
 
 **Note:** These prompts are for reference purpose. Tweak them to suit your requirements.
 

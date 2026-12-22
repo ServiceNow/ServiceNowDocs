@@ -34,7 +34,7 @@ The Operational Technology \(OT\) change approval lets reviewers approve your re
 You can view, create, or edit the change requests that belong to your site or other sites by using the Operational Technology Change Management application. By viewing the change requests from other sites, you can implement similar changes at your site.
 -   **[Visibility of change model records across sites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/visibility-of-ot-changes-across-sites.md)**  
 Depending on your Operational Technology \(OT\) change role and site role, you can view, create, or edit the change model record for your site or other sites.
--   **[Change email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/change-email-notifications.md)**  
+-   **[OT Change email notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/change-email-notifications.md)**  
 Use email notifications to alert users when an Operational Technology \(OT\) change request or a change task is updated.
 
 **Parent Topic:**[Operational Technology Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/operational-technology/operational-technology-change-management/operational-technology-change-management-landing-page.md)

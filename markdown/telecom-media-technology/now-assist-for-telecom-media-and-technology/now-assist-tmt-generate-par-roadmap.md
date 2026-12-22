@@ -66,8 +66,6 @@ Use ServiceNow Otto to generate a roadmap by analyzing the engagement's details 
 11. Review the generated roadmap, make any necessary adjustments by dragging items between lanes and select **Finalize roadmap**.
 
 
-**Parent Topic:**[Using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/telecom-media-technology/now-assist-for-telecom-media-and-technology/now-assist-spm-using.md)
-
 **Related topics**  
 
 

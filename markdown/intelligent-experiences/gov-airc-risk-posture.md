@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [use]
 breadcrumb: [Reviewing AI governance posture and compliance status, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Reviewing AI risk posture
@@ -17,7 +18,7 @@ Aggregated risk posture displays inherent risk, residual risk, and control effec
 
 ## Overview of AI risk posture
 
-Risk posture views in Control Tower help you understand the level of risk associated with AI assets and how that risk changes when control effectiveness is considered.
+Risk posture views in Super Intelligence Control Tower help you understand the level of risk associated with AI assets and how that risk changes when control effectiveness is considered.
 
 At the portfolio level, risk posture views summarize how AI assets are distributed by risk level and highlight concentrations of higher-risk assets. At the AI system level, aggregated risk rating views show the relationship between inherent risk, control effectiveness, and resulting residual risk for a specific AI system.
 
@@ -39,7 +40,7 @@ Residual risk: Risk level after controls, mitigations, and safeguards are implem
 
 ## Risk heat map
 
-The Risk heat map widget displays identified risks for AI assets. By default, the widget applies the **Residual risk** filter, but you can filter the heat map by **Inherent risk**. Segmentation changes based on the selected filter. Risks appear under the respective combination of risk and control effectiveness, or impact and likelihood, depending on the selected risk classification filter. You can filter the risk heat map by Risk Assessment Methodology \(RAM\) when more than one methodology is available. For more information about RAMs, see [Risk assessment methodologies reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/governance-risk-compliance/airc-rams-ref.md).
+The Risk heat map widget displays identified risks for AI assets. By default, the widget applies the **Residual risk** filter, but you can filter the heat map by **Inherent risk**. Segmentation changes based on the selected filter. Risks appear under the respective combination of risk and control effectiveness, or impact and likelihood, depending on the selected risk classification filter. You can filter the risk heat map by Risk Assessment Methodology \(RAM\) when more than one methodology is available. For more information about RAMs, see .
 
 \[Omitted image "aict-risk-heat-map.png"\] Alt text: Heat map grid showing AI asset counts by inherent risk level and control effectiveness, with color coding from green to red.
 

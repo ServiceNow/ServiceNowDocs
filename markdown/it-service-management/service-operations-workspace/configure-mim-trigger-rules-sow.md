@@ -7,7 +7,7 @@ release: australia
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring Major Incident Management in Service Operations Workspace, Setting up Major Incident Management in Service Operations Workspace, Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
 ---
@@ -88,7 +88,7 @@ Action taken on the incident when the trigger rule is executed. Possible values:
 
  -   **Propose Major Incident**: Incident is proposed as a major incident candidate when the trigger rule is executed. After it’s approved, the incident is promoted to a major incident.
 -   **Promote Major Incident**: Incident is promoted directly to a major incident when the trigger rule is executed.
- **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .min.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
+ **Note:** The **Create major incident from candidate** \(**sn\_major\_inc\_mgmt.com.snc.incident .mim.major\_incident\_creation**\) system property creates different behaviors depending on which options are selected.
 
  When the system property is set to **Create new**, the following behaviors occur in relation to the **Action to take values**:
 

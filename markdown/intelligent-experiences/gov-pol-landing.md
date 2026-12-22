@@ -1,19 +1,20 @@
 ---
-title: Controlling AI asset usage
-description: Create AI asset usage policies in Super Intelligence Control Tower that automatically respond to detected AI threats or block an AI agent, domain, or model outright.
+title: Controlling AI asset usage via policies
+description: Block an AI agent, domain, model, or tool outright and respond to detected AI threats by creating policies in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/gov-pol-landing.html
 release: australia
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-20"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Govern AI assets, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
-# Controlling AI asset usage
+# Controlling AI asset usage via policies
 
-Create AI asset usage policies in Super Intelligence Control Tower that automatically respond to detected AI threats or block an AI agent, domain, or model outright.
+Block an AI agent, domain, model, or tool outright and respond to detected AI threats by creating policies in Super Intelligence Control Tower.
 
 ## Get started
 
@@ -27,7 +28,7 @@ Create AI asset usage policies in Super Intelligence Control Tower that automati
 
 </td><td>
 
-[Manage policies\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Create and manage Threat Response and Explicit Block policies.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-pol-managing-policies.md)
+[Manage policies\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Create and manage Threat Response and Gate policies.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/intelligent-experiences/gov-pol-managing-policies.md)
 
 </td></tr><tr><td>
 

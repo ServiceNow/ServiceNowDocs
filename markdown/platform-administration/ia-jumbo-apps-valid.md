@@ -7,7 +7,7 @@ release: australia
 topic_type: concept
 last_updated: "2026-08-27"
 reading_time_minutes: 2
-breadcrumb: [Administer, ServiceNow Otto for Setup, Get started, Administer the ServiceNow AI Platform]
+breadcrumb: [Administer, Setup Agent, Get started, Administer the ServiceNow AI Platform]
 ---
 
 # Jumbo apps and entitlement validation
@@ -51,5 +51,5 @@ Entitlement validation follows these rules:
 -   **[Entitlement validation rules reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-entitlement-validation-rules.md)**  
 Technical reference documenting entitlement validation rules, error states, and validation logic for jumbo apps and App Manager integration in product bundle installation workflows.
 
-**Parent Topic:**[Administer ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-administer.md)
+**Parent Topic:**[Administer Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/ia-administer.md)
 

@@ -7,10 +7,12 @@ release: australia
 product: Contract Management Pro
 classification: contract-management-pro
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Now Assist in contract management pro, Now Assist for contract management pro, AI for contract management pro, AI in contract management pro, ServiceNow Otto use cases, ServiceNow Otto for contract management pro]
 breadcrumb: [Explore, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # AI capabilities in Contract Management Pro
@@ -18,6 +20,10 @@ breadcrumb: [Explore, Contract Management Pro, Legal and Contract Operations, Em
 Use AI capabilities to identify non-standard and missing clauses in contracts, extract metadata and obligations from signed contracts, and search contract metadata and documents using natural language.
 
 ## ServiceNow Otto for Contract Management Pro overview
+
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+To use the AI capabilities in ServiceNow Otto for Contract Management Pro, install the Contract Management Pro - Prime plugin, then activate and configure the skills, agents, and agentic workflows listed in the following table. For installation instructions, see [Install the Contract Management Pro - Prime plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/employee-service-management/contract-management-pro/cmpro-install-prime.md)x.
 
 ServiceNow Otto for Contract Management Pro provides the following AI capabilities for contract management:
 

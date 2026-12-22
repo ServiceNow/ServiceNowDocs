@@ -7,7 +7,8 @@ release: australia
 topic_type: concept
 last_updated: "2026-09-30"
 reading_time_minutes: 2
-breadcrumb: [Manage store plans, Retail]
+breadcrumb: [Create and manage store plans, Retail]
+category: translation-type:source
 ---
 
 # Fulfill In-store operations cases and tasks on the Retail Portal
@@ -40,7 +41,7 @@ Complete individual work items tied to a Store Case, including a linked question
 -   **[Complete a questionnaire for a Store Task on the Retail Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-complete-questionnaire-portal.md)**  
 Complete task-based questionnaires for HQ-to-store communication directly on the Retail Portal.
 
-**Parent Topic:**[Manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
+**Parent Topic:**[Create and manage store plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/retail-industry/rahi-retail-manage-store-plans.md)
 
 **Related topics**  
 

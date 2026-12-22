@@ -26,7 +26,7 @@ Provide service around the globe with language translation and localization for 
 
 </td></tr><tr><td>
 
-[Localization Workspace \[Omitted image "bus-global.svg"\] Alt text: Localization Workspace is a targeted translation management experience for content owners and translation requesters. With Localization Workspace you can manage and deliver multilingual content at scale.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md)
+[Language Governance Center \[Omitted image "bus-global.svg"\] Alt text: Language Governance Center is a targeted translation management experience for content owners and translation requesters. With Language Governance Center you can manage and deliver multilingual content at scale.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/platform-administration/localization-workspace/localization-workspace.md)
 
 </td><td>
 
@@ -43,9 +43,9 @@ Translate user-generated content live on your instance to streamline communicati
 
 The Localization Framework app uses configurable workflows to standardize the process of translating artifacts across the platform. Translate Service Catalog items, Knowledge Base articles, Document Templates, and more.
 
-## Localization Workspace
+## Language Governance Center
 
-Localization Workspace is a targeted translation management experience for content owners and translation requesters. It streamlines and automates task creation and translation workflows. With Localization Workspace you can manage and deliver multilingual content at scale.
+Language Governance Center is a targeted translation management experience for content owners and translation requesters. It streamlines and automates task creation and translation workflows. With Language Governance Center you can manage and deliver multilingual content at scale.
 
 ## System localization
 

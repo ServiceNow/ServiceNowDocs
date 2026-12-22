@@ -31,5 +31,9 @@ Some of the key benefits of using Dispute Rules Content Pack for Mastercard are:
 -   Disputes are categorized for accurate processing.
 -   Chargeback eligibility is determined based on the Mastercard Chargeback rules.
 
+## Disclaimer
+
+**Important:** The Mastercard content pack provides preconfigured rules, reason codes, timeframes, and workflows based on ServiceNow's interpretation of the Mastercard rules as of the content pack's release date. It is not guaranteed to be complete, current, or compliant with all Mastercard requirements. Customer is responsible for implementation of this application, including reviewing, configuring, and validating all rules, reason codes, timeframes, and workflows. Customer remains solely responsible for complying with applicable legal and network obligations, including the Mastercard Rules and the Mastercard Chargeback Guide.
+
 **Parent Topic:**[Dispute Rules Content Pack for Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/financial-services-operations/dispute-management/dispute-rules-content-pack-for-mastercard-landing-page.md)
 

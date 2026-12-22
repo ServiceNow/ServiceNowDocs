@@ -1,6 +1,6 @@
 ---
 title: Create new AI case form
-description: Use the Create New AI case form in the Control Tower to report an AI case with the necessary details.
+description: Use the Create New AI case form in the Super Intelligence Control Tower to report an AI case with the necessary details.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/ai-control-tower/create-new-ai-case-form.html
 release: australia
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2026-03-12"
 reading_time_minutes: 4
-breadcrumb: [Create an AI case in the Control Tower, Use, Control Tower \(legacy\), Enable AI experiences]
+breadcrumb: [Create an AI case, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Enable AI experiences]
 ---
 
 # Create new AI case form
 
-Use the Create New AI case form in the Control Tower to report an AI case with the necessary details.
+Use the Create New AI case form in the Super Intelligence Control Tower to report an AI case with the necessary details.
 
 See the following table for a description of the field values.
 

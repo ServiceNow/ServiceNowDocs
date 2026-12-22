@@ -1,18 +1,19 @@
 ---
 title: Set up usage tracking by user and department
-description: Add user email and department information to the User table so that Control Tower can break down usage and cost by user and by department.
+description: Add user email and department information to the User table so that Super Intelligence Control Tower can break down usage and cost by user and by department.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/intelligent-experiences/md-set-up-usage-tracking-by-user-and-department.html
 release: australia
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Dashboards, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Enable AI experiences]
+solution_area: Platform
 ---
 
 # Set up usage tracking by user and department
 
-Add user email and department information to the User table so that Control Tower can break down usage and cost by user and by department.
+Add user email and department information to the User table so that Super Intelligence Control Tower can break down usage and cost by user and by department.
 
 ## Before you begin
 
@@ -24,15 +25,17 @@ Usage by user and department is available for ServiceNow and the Anthropic servi
 
 ## Procedure
 
-1.  Navigate to **Insights** &gt; **Value** and review the usage by user and department widget.
+1.  Navigate to **Insights** &gt; **Value**.
 
-2.  For a user who has no record in the User \[sys\_user\] table, create the user record with the email address.
+2.  Select the external link icon and review the usage by user and department widget.
 
-3.  For a user with a missing department, add the department in the User \[sys\_user\] table.
+3.  For a user who has no record in the User \[sys\_user\] table, create the user record with the email address.
+
+4.  For a user with a missing department, add the department in the User \[sys\_user\] table.
 
     When email or department information is missing, you will see a message. The message indicates that information may be unavailable for some users and prompts you to update the email and department details in the User table.
 
-4.  Run the sync to pick up the new records.
+5.  Run the sync to pick up the new records.
 
     The sync job runs every four hours and picks up newly created records.
 

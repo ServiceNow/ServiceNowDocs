@@ -26,15 +26,15 @@ Role required: timecard\_user
 
 2.  Create a time card.
 
-<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d115583e74">
+<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d118816e74">
 
 Assignment type
 
-</th><th align="left" id="d115583e77">
+</th><th align="left" id="d118816e77">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d115583e83">
+</th></tr></thead><tbody><tr><td id="d118816e83">
 
 **Demand task assigned to you**
 
@@ -44,7 +44,7 @@ Actions
 2.  Select the **Add to Time Sheet** link.
 
 
-</td></tr><tr><td id="d115583e107">
+</td></tr><tr><td id="d118816e107">
 
 **Demand task assigned to you as an additional assignee**
 

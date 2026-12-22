@@ -8,7 +8,7 @@ product: Event Management
 classification: event-management
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [MID Web Server and agent mTLS Authentication, Configure the MID Web Server extension, MID Web Server, Event Management setup, Configure, Event Management, ITOM AIOps, IT Operations Management]
 ---
 
@@ -79,8 +79,10 @@ Role required: agent\_client\_collector\_admin
     -   macOS:
         1.  `chown _servicenow:_servicenow acc.key`
         2.  `chmod 0400 acc.key`
-    **Note:** The agent must be run with the default servicenow user.
+    **Note:**
 
+    -   The commands display the default servicenow user; ensure that the invoked user is the same as the user running the service on the host.
+    -   Ensure that the user running the agent has file permissions to access the client certificate and private key.
 7.  In the acc.yml configuration file, add the following parameters to specify the path to your key and certificate files.
 
     ```

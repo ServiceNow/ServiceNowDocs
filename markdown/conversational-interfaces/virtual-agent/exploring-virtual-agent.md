@@ -8,9 +8,10 @@ product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
 last_updated: "2026-03-12"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [Virtual Agent, Exploring, Now Assist, LLM, NLU, Natural Language Understanding, Large language model]
 breadcrumb: [Virtual Agent, Conversational Interfaces]
+category: translation-type:source
 ---
 
 # Exploring Virtual Agent
@@ -165,7 +166,7 @@ Serve your international Virtual Agent users, regardless of their language and l
 
 </td><td>
 
-
+[Localization options for Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/conversational-interfaces/virtual-agent/multi-language-options-va.md)
 
 </td><td>
 

@@ -40,3 +40,5 @@ The Agent Chat Harness panel is open. For ways to open it, see [Agent chat harne
 
 Lux Lab saves the plan as a work item file in your project.
 
+**Parent Topic:**[Work items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/application-development/work-items.md)
+

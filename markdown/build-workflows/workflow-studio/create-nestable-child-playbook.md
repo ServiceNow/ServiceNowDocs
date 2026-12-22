@@ -56,7 +56,7 @@ To define a launch playbook permission for the child playbook:
 
 5.  Select the stage to define the stage details and runtime permissions in the properties panel.
 
-    For more information, see [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    For more information, see [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/australia/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 6.  Select the **Start** node, and then on the **Inputs &amp;Outputs** tab, add the inputs that the parent playbook passes to the child and the outputs that the child returns to the parent.
 

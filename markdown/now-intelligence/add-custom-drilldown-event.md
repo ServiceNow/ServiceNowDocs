@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/australia/now-intelligence/add-
 release: australia
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 5
-keywords: [Add a drilldown event to a data visualization in UI Builder, Add a drilldown event to a report in UI Builder]
+reading_time_minutes: 4
+keywords: [drilldown event addition, UI Builder drilldown events]
 breadcrumb: [Technical dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
 ---
 

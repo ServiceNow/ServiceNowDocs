@@ -7,10 +7,11 @@ release: australia
 product: Sourcing and Procurement Operations
 classification: sourcing-and-procurement-operations
 topic_type: task
-last_updated: "2026-08-19"
+last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [purchase requisition, purchase order, Progress Tracker, state configuration, S2P Custom Configuration]
 breadcrumb: [Configure the Progress Tracker, Use, Sourcing and Procurement Operations, Finance and Supply Chain]
+solution_area: Finance and Supply Chain
 ---
 
 # Configure PR and PO Progress Tracker states

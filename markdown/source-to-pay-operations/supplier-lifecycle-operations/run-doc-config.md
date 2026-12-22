@@ -1,5 +1,5 @@
 ---
-title: Manually run a supplier document configuration
+title: Run a supplier document configuration manually
 description: Run a supplier document configuration to enable supplier managers, supplier owners, and supplier contacts to immediately upload the required documents.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/australia/source-to-pay-operations/supplier-lifecycle-operations/run-doc-config.html
@@ -7,18 +7,18 @@ release: australia
 product: Supplier Lifecycle Operations
 classification: supplier-lifecycle-operations
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Supplier Document Management, Configure, Supplier Lifecycle Operations, Finance and Supply Chain]
 ---
 
-# Manually run a supplier document configuration
+# Run a supplier document configuration manually
 
 Run a supplier document configuration to enable supplier managers, supplier owners, and supplier contacts to immediately upload the required documents.
 
 ## Before you begin
 
-Role required: sn\_slm.manager, sn\_slm.owner, sn\_slm.contact or sn\_slm.admin
+Role required: sn\_slm.manager or sn\_slm.admin
 
 ## About this task
 
@@ -34,15 +34,15 @@ The supplier document configuration is configured to run based on the run condit
 
 1.  Do one of the following.
 
-<table><thead><tr><th align="left" id="d77048e98">
+<table><thead><tr><th align="left" id="d79400e102">
 
 To
 
-</th><th align="left" id="d77048e101">
+</th><th align="left" id="d79400e105">
 
-Do This
+Do this
 
-</th></tr></thead><tbody><tr><td id="d77048e107">
+</th></tr></thead><tbody><tr><td id="d79400e111">
 
 **Run a document configuration from the Platform UI**
 
@@ -50,14 +50,14 @@ Do This
 
 Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Administration** &gt; **Document Configuration**
 
-</td></tr><tr><td id="d77048e131">
+</td></tr><tr><td id="d79400e135">
 
 **Run a document configuration from the Source-to-Pay Workspace**
 
 </td><td>
 
 1.  Navigate to **All** &gt; **Supplier Lifecycle Operations** &gt; **Source-to-Pay Workspace**.
-2.  Select the list icon \(\[Omitted image "cases-list-icon.png"\] Alt text: List icon.\) and navigate to **Lists** &gt; **Administration** &gt; **Document Configuration**.
+2.  Select the list icon \[Omitted image "cases-list-icon.png"\] Alt text: and navigate to **Lists** &gt; **Administration** &gt; **Document Configuration**.
 
 
 </td></tr></tbody>
