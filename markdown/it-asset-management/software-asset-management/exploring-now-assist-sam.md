@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AI in Software Asset Management
@@ -41,19 +43,26 @@ With ServiceNow Otto for Software Asset Management \(SAM\) generative AI skills,
 -   Generate user resolution rules to support accurate mapping of incoming subscription data to SAM users.
 -   Create entitlements by extracting information from software contracts, reducing manual effort.
 -   Resolve entitlement import errors by normalizing the unresolved Publisher and Product field value.
--   Identify software purchases in imported spend transactions, extract raw publisher and raw product values, and match them to existing publisher and product records in Software Asset Management Content Library for accurate spend reporting.
+-   Identify software purchases in imported spend transactions and extract the raw publisher and product values. Match those values to existing publisher and product records in Software Asset Management Content Library for accurate spend reporting.
+-   Standardize raw, incomplete, or unrecognized publisher and product values submitted during entitlement import with the Software normalization skill.
+-   Confirm the correct product against a predicted product name with the Product match reviewer skill, which runs when Software normalization can't find a match.
+-   Generate publisher aliases and distinctive keywords with the Publisher Search Tags Generation skill to improve matching against the Content Library.
+-   Review candidate publisher matches from the Content Library with the Publisher Match Review skill and get reasoning for each verdict.
+-   Generate product aliases and distinctive keywords with the Product Search Tags Generation skill to improve matching against the Content Library.
+-   Review candidate product matches from the Content Library with the Product Match Review skill and get reasoning for each verdict.
+-   Select the correct product with the Product Resolution skill when multiple Content Library products match the source product.
 
 For more information about AI capabilities in ServiceNow Otto for Software Asset Management \(SAM\), see the following:
 
 -   [Agentic workflows in ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/using-now-assist-sam-ai-agents-usecases.md)
--   [Generative AI skills in ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/using-now-assist-sam.md)
+-   [Generative AI skills in ServiceNow Otto for Software Asset Management \(SAM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/explore-generative-ai-skills-now-assist-sam.md)
 
 For information about AI assets that are available on the ServiceNow AI Platform, see the following topics:
 
 -   [Generative AI skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills.md)
 -   [Agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sn-aia-use-cases-list.md)
 
-You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
+You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
 
 Domain separation is supported in ServiceNow Otto for Software Asset Management \(SAM\). For details, see [Domain separation in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/domain-separation-in-the-now-assist-admin-console.md).
 

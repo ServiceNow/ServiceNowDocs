@@ -1,6 +1,6 @@
 ---
 title: Roles installed with billing accounts
-description: The Billing Account Core application installs granular roles across three families: platform, CRM, and customer access management. Users inherit these granular roles through the functional or persona roles assigned to them.
+description: Billing account granular roles come in three families: platform, CRM, and customer access management. Billing Account Core installs the platform roles. The CRM and customer access management roles require the CSM plugins. Users inherit these granular roles through the functional or persona roles assigned to them.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/roles-installed-with-billing-accounts.html
 release: brazil
@@ -8,15 +8,19 @@ topic_type: reference
 last_updated: "2026-09-11"
 reading_time_minutes: 2
 breadcrumb: [Configuring billing accounts, Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles installed with billing accounts
 
-The Billing Account Core application installs granular roles across three families: platform, CRM, and customer access management. Users inherit these granular roles through the functional or persona roles assigned to them.
+Billing account granular roles come in three families: platform, CRM, and customer access management. Billing Account Core installs the platform roles. The CRM and customer access management roles require the CSM plugins. Users inherit these granular roles through the functional or persona roles assigned to them.
 
 ## How billing account roles are used
 
-The billing account roles are granular roles that act as the role condition on the application's ACLs. You don't assign a granular role to a user directly. Instead, a functional or persona role that is enabled for the responsibility framework contains the granular roles, and users inherit them. On its own, a granular role has no effect. The customer access management roles additionally drive related-party access through the declarative responsibility framework.
+The billing account roles are granular roles that act as the role condition on the application's ACLs. Except for the Billing Authorized Contact and Billing Authorized Consumer roles, you don’t assign a granular role to a user directly. Instead, a functional or persona role that is enabled for the responsibility framework contains the granular roles, and users inherit them. On its own, a granular role has no effect. The customer access management roles additionally drive related-party access through the declarative responsibility framework.
+
+Billing account granular roles grant access only to billing account data. They don't grant access to Customer Service Management tables or any other table. To give users that access, add the billing account granular roles to a functional role that also contains the other roles they need.
 
 ## Platform granular roles
 

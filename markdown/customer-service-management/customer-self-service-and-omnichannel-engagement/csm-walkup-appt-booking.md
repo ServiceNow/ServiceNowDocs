@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Walk-up Experience appointment booking
@@ -31,7 +33,7 @@ A service configuration is required for each of the walk-up queue locations with
 
 **Note:** Both the application configuration and the service configuration must be active to book appointments.
 
-For detailed information about the **Appointment Booking** application, see [Managing appointments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/managing-appointments.md).
+For detailed information about the **Appointment Booking** application, see Managing appointments.
 
 **Related topics**  
 

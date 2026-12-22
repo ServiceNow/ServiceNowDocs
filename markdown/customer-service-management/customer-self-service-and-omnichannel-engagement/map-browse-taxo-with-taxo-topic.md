@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Portal Taxonomy Topic widget, Set up Configurable Portal widgets, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a Portal Browse Taxonomy widget to work with the Portal Taxonomy Topic widget

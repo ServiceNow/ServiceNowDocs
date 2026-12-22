@@ -1,6 +1,6 @@
 ---
-title: Control Tower roles
-description: Certain roles are installed along with the installation of the Control Tower.
+title: Roles
+description: Certain roles are installed along with the installation of the Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/roles-installed-with-ai-control-tower.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Reference \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Control Tower roles
+# Roles
 
-Certain roles are installed along with the installation of the Control Tower.
+Certain roles are installed along with the installation of the Super Intelligence Control Tower.
 
 <table id="table_a4d_hpy_yfc"><thead><tr><th>
 

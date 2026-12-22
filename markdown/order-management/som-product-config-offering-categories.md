@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-product-config-offering-categories.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Create product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+last_updated: "2026-11-23"
+reading_time_minutes: 3
+breadcrumb: [Create product offerings, Creating product offerings, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add product catalog categories
@@ -28,26 +30,32 @@ This procedure explains the Product Offering Categories tab. To set up categorie
 
 **Note:** Creating a product offering category and associating it to the product offering is required for validating product offerings before publishing them using the In Test and Staged intermediate life cycle states. For more information on the life cycle states, see [Validating product offerings before publishing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/extended-product-lifecycle-states.md).
 
+You can also ask the product offering AI agent in the ServiceNow Otto panel to add an existing category to a product offering. For more information, see [Create a product offering using the product offering AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-offering-product-catalog-agent.md).
+
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** icon \[Omitted image "list-outline-24.svg"\] Alt text:.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering you're working with.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the **Product Offering Categories** tab.
+3.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering you're working with.
 
-4.  Select **New**.
+    You can't add a product offering that's in the Retired or Archived state to a category.
 
-5.  On the form, fill in the fields.
+4.  Select the **Product Offering Categories** tab.
+
+5.  Select **New**.
+
+6.  On the form, fill in the fields.
 
     |Field|Description|
     |-----|-----------|
-    |Category|Select an existing published leaf category. A category with Leaf cleared can’t hold offerings.|
+    |Category|Select an existing draft or published leaf category. A category with Leaf cleared can’t hold offerings.|
     |Product offering|Name of the product offering you're working with.|
 
-6.  Select **Save**.
+7.  Select **Save**.
 
-7.  Review the category information and select one of the following options.
+8.  Review the category information and select one of the following options.
 
     -   Ready for Test
     -   Publish
@@ -62,6 +70,8 @@ This procedure explains the Product Offering Categories tab. To set up categorie
 -   [Add a unit of measure to a product offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-add-unit-of-measure.md)
 -   [Create a product offering version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-create-new-version.md)
 -   [Create product offering relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-relationship-groups.md)
+
+**Parent Topic:**[Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md)
 
 **Related topics**  
 

@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-lux-view-ai-assets.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
-reading_time_minutes: 5
+last_updated: "2026-12-07"
+reading_time_minutes: 4
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Managing AI assets, Setting up AI capabilities and configurations, AI Admin Center, Getting started with AI, Enable AI Experiences]
 ---
@@ -27,7 +27,7 @@ Role required: sn\_na\_center.nac\_admin
 
 ## About this task
 
-Follow these steps to view and manage the AI assets on your instance. AI assets include agents, agentic workflows, skills, subflows, actions, intents, virtual assistants, and topics. They also include datasets, knowledge graphs, and catalog items.
+Follow these steps to view and manage the AI assets on your instance. AI assets include agents, agentic workflows, skills, intents, virtual assistants, datasets, and knowledge graphs.
 
 **Note:** This topic describes the AI Admin Center feature based on the Lux user interface \(UI\). If you're using the Next Experience UI for AI Admin Center, see the Next Experience UI version of this topic.
 
@@ -39,7 +39,7 @@ Follow these steps to view and manage the AI assets on your instance. AI assets 
 
     The Asset library page opens showing tabs for the various asset types.
 
-    \[Omitted image "ai-admin-center-lux-asset-library.png"\] Alt text: Asset library page showing tabs for asset types.
+    \[Omitted image "ai-admin-center-lux-asset-library-2.png"\] Alt text: Asset library page showing tabs for asset types.
 
 3.  Select the tab to view your AI assets for that type.
 
@@ -50,16 +50,12 @@ Follow these steps to view and manage the AI assets on your instance. AI assets 
     |Tab|Description|
     |---|-----------|
     |Overview|Displays the total number of each asset type and a full list of all assets in your instance. Select the **Recently created** or **New from ServiceNow** filters in the **Available assets** section to see new AI assets.|
-    |Agents|Displays a list of all AI agents. An AI agent is an autonomous digital worker that uses LLMs, tools, and workflows to complete tasks on behalf of users. They can reason, plan, and act independently or collaboratively.|
+    |AI agents|Displays a list of all AI agents. An AI agent is an autonomous digital worker that uses LLMs, tools, and workflows to complete tasks on behalf of users. They can reason, plan, and act independently or collaboratively.|
     |Agentic workflows|Displays a list of all agentic workflows. An agentic workflow is a structured sequence of tasks executed by one or more AI agents with minimal human intervention to fulfill a business objective.|
     |Skills|Displays a list of all generative AI skills. A generative AI skill is a capability that uses generative AI to perform tasks such as generating summaries and resolution notes. You can have base system skills or custom skills created in AI Skill Kit.|
     |Intents|Displays a list of all intents. An intent is a data record that captures and defines what a user is trying to accomplish in a chat request. Intent records help the system classify, understand, and route user input appropriately.|
-    |Virtual assistants|Displays a list of all virtual assistants. A virtual assistant is the container for the end-to-end administrative configuration for a chat or voice conversation.|
-    |Subflows|Displays a list of all subflows. A subflow is an automated process that is part of a larger automated process. It consists of reusable actions and flow logic, data inputs, and outputs.|
+    |Assistants|Displays a list of all virtual assistants. A virtual assistant is the container for the end-to-end administrative configuration for a chat or voice conversation.|
     |Data assets|Displays a list of all datasets. A custom dataset and data collection in AI Data Kit is used for evaluations in AI Skill Kit.|
-    |Actions|Displays a list of all actions. An action is a single step or task performed by an AI agent, a workflow, or a subflow.|
-    |Topics|Displays a list of all topics. A conversational topic is used to structure back-and-forth conversations between the virtual agent and the end user.|
-    |Catalog items|Displays a list of all catalog items. A catalog item is used to publish a service to users in the Service Catalog.|
     |Knowledge graphs|Displays a list of all knowledge graphs. A knowledge graph is a graphical representation of real-world entities \(tables\) and their relationships. It's used to add context and meaning to information to enable intelligent search, insights, and AI-driven experiences.|
 
 4.  Select a combination of sort and filter options to refine the list.
@@ -76,11 +72,11 @@ Follow these steps to view and manage the AI assets on your instance. AI assets 
 
 5.  Change the columns that appear in the list table.
 
-    1.  Select the **Personalize columns** button \(\[Omitted image "icon-aiac-lux-personalize.png"\] Alt text: Personalize columns icon.\).
+    1.  Select the **Personalize list** button \(\[Omitted image "icon-aiac-lux-personalize.png"\] Alt text: Personalize columns icon.\).
 
         The **Personalize columns** box opens.
 
-        \[Omitted image "ai-admin-center-lux-asset-library-personalize.png"\] Alt text: Personalize columns box showing column options.
+        \[Omitted image "ai-admin-center-lux-asset-library-personalize-2.png"\] Alt text: Personalize columns box showing column options.
 
     2.  Customize the columns as needed.
 
@@ -109,9 +105,5 @@ Follow these steps to view and manage the AI assets on your instance. AI assets 
 
 [Create an asset in AI Admin Center \(Lux UI\)]()
 
-[Create an intent in AI Admin Center \(Lux UI\)]()
-
-[Edit an intent in AI Admin Center \(Lux UI\)]()
-
-[Create a data asset in AI Admin Center \(Lux UI\)]()
+[Managing intents in AI Admin Center \(Lux UI\)]()
 

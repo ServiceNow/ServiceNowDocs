@@ -27,9 +27,9 @@ Role required: auth\_factors\_admin
     |Question|Default answer source|Type|Category|
     |--------|---------------------|----|--------|
     |Phone Number|sys\_user.mobile\_phone|Identification|Phone, triggers Automatic Number Identification \(ANI\)|
-    |Employee ID|sys\_user.employee\_number|Identification or Authentication|Others|
+    |Employee ID|sys\_user.employee\_number|Identification|Others|
     |Email|sys\_user.email|Identification or Authentication|Others|
-    |Manager|sys\_user.manager|Identification or Authentication|Others|
+    |Manager|sys\_user.manager|Identification|Others|
     |Zip Code|sys\_user.zip|Identification or Authentication|Others|
 
 
@@ -163,7 +163,7 @@ Regular expression pattern that validates the spoken response against the expect
 
 ## Result
 
-You’re redirected to the Knowledge Based Questions list view. Verify if your question is successfully added.
+You’re redirected to the Knowledge Based Questions list view. Your question is added to the list alongside the out-of-box questions.
 
 \[Omitted image "kba-question-3.png"\] Alt text: Knowledge Based Question - list
 

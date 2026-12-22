@@ -1,18 +1,20 @@
 ---
-title: Publish a TRM catalog to the knowledge base
-description: Publish a Technology Reference Model \(TRM\) catalog to the ServiceNow Knowledge Base, making approved technology standards available for broader discovery and consumption.
+title: Publish a TRM catalog to the knowledge portal
+description: Publish a Technology Reference Model \(TRM\) catalog to the ServiceNow knowledge portal, making approved technology standards available for broader discovery and consumption.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/publish-trm-cat-to-kb.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Publish a TRM catalog to the knowledge base
+# Publish a TRM catalog to the knowledge portal
 
-Publish a Technology Reference Model \(TRM\) catalog to the ServiceNow Knowledge Base, making approved technology standards available for broader discovery and consumption.
+Publish a Technology Reference Model \(TRM\) catalog to the ServiceNow knowledge portal, making approved technology standards available for broader discovery and consumption.
 
 ## Before you begin
 
@@ -22,7 +24,7 @@ Role required: sn\_apm.apm\_admin and knowledge\_admin
 
 \[Omitted video\] Description: Create a new configuration to publish TRM data in Enterprise Architecture Workspace
 
-When you publish a TRM catalog, the details such as products, lifecycle phases, and standards are transformed into structured Knowledge Base articles. These articles can be searched, browsed, and consumed across the organization. This allows technology standards maintained by enterprise architects to be accessed by a much broader audience, including application owners, developers, and solution architects.
+When you publish a TRM catalog, the details such as products, lifecycle phases, and standards are transformed into structured knowledge articles. These articles can be searched, browsed, and consumed across the organization. This allows technology standards maintained by enterprise architects to be accessed by a much broader audience, including application owners, developers, and solution architects.
 
 **Note:** You can create only one publishing configuration for a specific combination of catalog type and access type within the same domain.
 
@@ -49,11 +51,9 @@ When you publish a TRM catalog, the details such as products, lifecycle phases, 
 
 After publishing, you can see the following changes on the **Details** tab:
 
--   A message appears on the banner with a link to the published knowledge base article. You can select the **View catalog** link to navigate to the knowledge base article.
+-   A message appears on the banner with a link to the published knowledge article. You can select the **View catalog** link to navigate to the knowledge article.
 -   The **Status** field value is changed to **Published**.
 -   The **Catalog link** field displays a URL to the published catalog.
-
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/working-with-publishing-center.md)
 
 **Related topics**  
 

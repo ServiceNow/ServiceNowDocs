@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # IT Service Management release notes
@@ -22,8 +22,8 @@ The ServiceNow® Change Management application provides a systematic approach to
 The ServiceNow® DevOps Change Velocity application improves visibility into your DevOps data in a single system, automates and accelerates change processes, and helps you gain insights to measure the performance of your DevOps environment. See the following sections for release notes by version.
 -   **[Digital Product Release release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/digital-product-release-rn.md)**  
 ServiceNow® Digital Product Release is a release management solution that helps release managers, product managers, and program managers manage the release process. See the following sections for release notes by version.
--   **[Employee Slate for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itsm-employeeslate-moveworks-rn.md)**  
-The ServiceNow® Employee Slate for ITSM application surfaces active outages and degradations for employees. It also lets employees check in for walk-in IT help or book an appointment. See the following sections for release notes by version.
+-   **[EmployeeWorks Web App for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itsm-employeeslate-moveworks-rn.md)**  
+The ServiceNow® EmployeeWorks Web App for ITSM application surfaces active outages and degradations for employees. It also lets employees check in for walk-in IT help or book an appointment. See the following sections for release notes by version.
 -   **[Incident Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/incident-management-rn.md)**  
 The ServiceNow® Incident Management application helps you to restore normal service operations while minimizing the impact to business operations and maintaining quality. Incident Management was enhanced and updated in the Brazil release. See the following sections for release notes by version.
 -   **[ITSM MCP Server release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itsm-mcp-server-rn.md)**  
@@ -38,8 +38,10 @@ The ServiceNow® Process Mining for ITSM application helps analysts and process 
 The ServiceNow® Request Management application enables catalog items to be requested and fulfilled based on defined flows.. See the following sections for release notes by version.
 -   **[Service Operations Workspace for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/service-operations-workspace-itsm-rn.md)**  
 The ServiceNow® Service Operations Workspace \(SOW\) application is a configurable workspace that provides a unified agent experience for multiple IT Service Management and IT Operations Management capabilities. See the following sections for release notes by version.
+-   **[Surveys for EmployeeWorks release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/surveys-for-employeeworks-rn.md)**  
+The ServiceNow® Surveys for EmployeeWorks application lets employees answer surveys assigned to them, save their progress, and submit their responses from the EmployeeWorks Web App home page. See the following sections for release notes by version.
 -   **[Workforce Optimization for ITSM release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/workforce-optimization-for-itsm-rn-2026-09.md)**  
 The ServiceNow® Workforce Optimization for ITSM application helps IT managers automate the management, monitoring, and mentoring of their teams. This application is currently supported for the Brazil release, but it will be deprecated in a future release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

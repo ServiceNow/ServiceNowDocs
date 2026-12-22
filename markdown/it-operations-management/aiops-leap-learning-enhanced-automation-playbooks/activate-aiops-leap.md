@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate LEAP
@@ -50,4 +52,8 @@ and the application scope must be LEAP.
 
     If errors are encountered, then LEAP provides links to knowledge base articles to understand the root cause and steps to resolve issues.
 
+
+## Result
+
+The LEAP skill is activated. AI agents, generative AI skills, and agentic workflows are enabled when LEAP is activated.
 

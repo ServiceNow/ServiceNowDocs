@@ -1,18 +1,24 @@
 ---
 title: Set up the grants program announcement details
-description: Build the program announcement. Define the required forms, terms and conditions, required budget categories, and external-facing point of contact. Provides you with an opportunity to review the grant details.Add members of your internal program team to a points of contact list to allow them to be contacted by grant seekers. This list is displayed on the grants program announcement page.Add links, knowledge articles, or documents that provide supplemental information about this program, its sponsoring agency, impact, or any other details that may help grant seekers better understand this opportunity.
+description: Enter the details that appear on the program announcement: Announcement details, Points of contact, and Resources and support.Add members of your internal program team to a points of contact list to allow them to be contacted by grant seekers. This list is displayed on the grants program announcement page.Add links, knowledge articles, or documents that provide supplemental information about this program, its sponsoring agency, impact, or any other details that may help grant seekers better understand this opportunity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-using-gmp-pgr-announcement.html
 release: brazil
 topic_type: concept
 last_updated: "2026-03-11"
 reading_time_minutes: 3
-breadcrumb: [Grants Management Program Setup, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management Program Setup, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up the grants program announcement details
 
-Build the program announcement. Define the required forms, terms and conditions, required budget categories, and external-facing point of contact. Provides you with an opportunity to review the grant details.
+Enter the details that appear on the program announcement: Announcement details, Points of contact, and Resources and support.
 
 Configure the announcement details with information that should be displayed on the program opportunity announcement page that is shown to prospective applicants. You must provide a banner image, grant synopsis, eligibility summary, and grant description.
 

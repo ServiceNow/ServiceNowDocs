@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbooks, Playbooks and Solutions, Explore, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring the License and Permit Administration

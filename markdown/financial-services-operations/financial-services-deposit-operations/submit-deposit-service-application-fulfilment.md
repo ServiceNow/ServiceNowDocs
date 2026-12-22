@@ -9,7 +9,9 @@ classification: financial-services-deposit-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Deposit Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage deposit service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a deposit service case for fulfillment

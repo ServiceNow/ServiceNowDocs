@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Create Case Reports, Generate Case Reports using template]
 breadcrumb: [Create Case Reports, Working with Reports in TISC, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Case Report using a template

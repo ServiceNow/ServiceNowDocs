@@ -12,6 +12,9 @@ reading_time_minutes: 5
 keywords: [configure, set up, install, digital end-user experience, dex, agent client collector, acc, application monitoring, device monitoring, network monitoring, browser extension, metric rules, event rules, alerts, agent policy, remedial actions, non-persistent vdi, microsoft 365, zoom, dex score, proactive engagement, self-service, guided setup, desktop assistant]
 audience: administrator
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: configuring-framework
 ---
 
 # Configuring Digital End-User Experience

@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/create-partition-ewd.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Configure, SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and configure a partition

@@ -22,7 +22,7 @@ Apply an IP access control to outbound traffic, inbound traffic, or bidirectiona
 
 Role required: admin
 
-**Important:** IP Address Control access control rules can affect the MID Server outbound traffic. If you configure the denylist, add the MID Server IP addresses as allowlist exceptions to avoid connectivity disruptions. For MID Server IP requirements, see [MID Server system requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/r_MIDServerSystemRequirements.md)
+**Important:** IP Address Control access control rules can affect the MID Server outbound traffic. If you configure the denylist, add the MID Server IP addresses as allowlist exceptions to avoid connectivity disruptions. For MID Server IP requirements, see 
 
 ## Procedure
 
@@ -48,7 +48,7 @@ MID Server traffic
 
 </td><td>
 
-MID Server outbound connections use the MID Server host IP address and not the instance. When using rules, add the MID Server host IP addresses to allowlist with the **Outbound** direction to avoid blocking MID Server traffic. For a list of MID Server IP requirements, see [MID Server system requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/r_MIDServerSystemRequirements.md)
+MID Server outbound connections use the MID Server host IP address and not the instance. When using rules, add the MID Server host IP addresses to allowlist with the **Outbound** direction to avoid blocking MID Server traffic. For a list of MID Server IP requirements, see 
 
 </td></tr><tr><td>
 

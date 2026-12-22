@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Third-party \(external\) risk assessment management, Reference, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create new external assessment template form

@@ -9,7 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [card operations, financial services, credit card management, dispute resolution, card blocking, credit limit, debit card, ACH dispute, dispute cases, card opening, card closing, financial institution, dispute agents, Mastercard, dispute intake questionnaire, fraud type, dispute summarization, NACM, AI Summary Card, dispute record page, Now Assist, card operations, financial services, Visa, dispute intake, consumer disputes, cardholder, compelling evidence, hotel disputes, price discrepancy, card operations, financial services]
 audience: [administrator, user]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
+category: Financial Services
 ---
 
 # Financial Services Card Operations release notes
@@ -23,7 +24,7 @@ The ServiceNow® Financial Services Card Operations application streamlines, dig
 -   Enable agents to create and manage dispute cases for both personal and business, debit and credit card accounts, and ACH dispute cases.
 -   Enhanced user experience through guided workflows and real-time visibility.
 
-See [Financial Services Card Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/card-ops-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 

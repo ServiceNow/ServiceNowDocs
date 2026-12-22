@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-29"
 reading_time_minutes: 2
+keywords: [Go to data drilldown, data views, chart interactions]
 breadcrumb: [Chart interactions in a data visualization, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data views for different data sources

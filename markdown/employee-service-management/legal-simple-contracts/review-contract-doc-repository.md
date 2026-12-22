@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage, Legal Simple Contracts, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Preview and download a signed contract document
@@ -45,15 +47,15 @@ Access to a contract document is based on the following user roles and condition
 
 6.  Download the contract document.
 
-<table id="choicetable_chr_vty_2zb"><thead><tr><th align="left" id="d457332e165">
+<table id="choicetable_chr_vty_2zb"><thead><tr><th align="left" id="d466332e167">
 
 External integration status
 
-</th><th align="left" id="d457332e168">
+</th><th align="left" id="d466332e170">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d457332e174">
+</th></tr></thead><tbody><tr><td id="d466332e176">
 
 **Active and published**
 
@@ -61,7 +63,7 @@ Action
 
 Select the link in the Signed Contract list in the **Details** tab
 
-</td></tr><tr><td id="d457332e186">
+</td></tr><tr><td id="d466332e188">
 
 **Not available**
 

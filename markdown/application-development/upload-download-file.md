@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/upload-
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [file upload, file download, web agent, human in the loop]
-breadcrumb: [Adaptive desktop actions, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
+breadcrumb: [Adaptive desktop actions for web, Configure, AI Desktop Actions, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # File upload and download in adaptive desktop actions
@@ -38,8 +38,9 @@ This functionality provides the following benefits:
 -   A downloaded file's path carries forward automatically only within the same task session. If the upload happens in a different session, the agent asks the user for the file path instead of guessing.
 -   Blocked file types and download status values are listed in the file transfer reference.
 -   Automated downloads require Chrome configuration. For more information, see [Configure Chrome to download files automatically](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/config-chrome-download.md).
+-   For AI agents to upload or download files, turn on **Allow access to file URLs**. The file upload and download feature works only after you turn on this setting. For more information, see [Install the Google Chrome extension for adaptive desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-install-browser-extension.md).
 
-**Parent Topic:**[Configuration for adaptive path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
+**Parent Topic:**[Configuration for adaptive path desktop actions for web](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ad-adaptive-path-da.md)
 
 **Related topics**  
 

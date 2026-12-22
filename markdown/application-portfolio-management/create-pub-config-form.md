@@ -1,18 +1,20 @@
 ---
 title: Create publishing configuration form
-description: Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge base.
+description: Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge portal.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/create-pub-config-form.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create publishing configuration form
 
-Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge base.
+Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge portal.
 
 <table id="table_edl_5bz_f3c"><thead><tr><th>
 
@@ -44,7 +46,7 @@ Access type
 
 </td><td>
 
-Select the type of access for the catalog. It can be either of the following:-   Internal- For internal users only. Users must sign in to access the published catalog in the Knowledge Base.
+Select the type of access for the catalog. It can be either of the following:-   Internal- For internal users only. Users must sign in to access the published catalog in the knowledge base.
 -   Public- For all users. The catalog can be configured to allow guest access to published content.
 
 </td></tr><tr><td>
@@ -71,5 +73,5 @@ Link to access the published TRM catalog. This field is auto-populated with a UR
 
 [Create a configuration to publish TRM data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/config-trm-data-to-publish.md)
 
-[Publish a TRM catalog to the knowledge base](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/publish-trm-cat-to-kb.md)
+[Publish a TRM catalog to the knowledge portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/publish-trm-cat-to-kb.md)
 

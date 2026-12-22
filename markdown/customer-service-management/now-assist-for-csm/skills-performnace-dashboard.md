@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Skills performance dashboard
@@ -80,7 +82,5 @@ To drill into specific skill performance:
 **Related topics**  
 
 
-[Analyzing Now Assist usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-analytics-and-monitoring.md)
-
-[AI Analytics dashboard indicator details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-analytics-dashboard-indicators.md)
+[bundle-platai.now-assist-analytics-and-monitoring]
 

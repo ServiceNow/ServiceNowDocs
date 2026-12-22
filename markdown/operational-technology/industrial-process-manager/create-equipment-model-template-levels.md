@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-13"
 reading_time_minutes: 2
 breadcrumb: [Defining equipment model templates, Configure the Industrial Process Manager, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create sorting levels for equipment model templates

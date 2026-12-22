@@ -7,10 +7,12 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [AI for document designer, Document designer]
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # AI for document designer

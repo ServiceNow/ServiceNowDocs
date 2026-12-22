@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Guidewire, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Guidewire, Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Financial Services Operations Integration with Guidewire
@@ -55,6 +57,4 @@ Role required: admin
 
     The Execution Details open.
 
-
-**Parent Topic:**[Financial Services Operations Integration with Guidewire](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-guidewire-landing-page.md)
 

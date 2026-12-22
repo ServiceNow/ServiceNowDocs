@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [How to share a dashboard, How to share a Platform Analytics dashboard, How to share a Next Experience dashboard]
+keywords: [dashboard sharing, Platform Analytics dashboards, Next Experience dashboards]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Share a Platform Analytics dashboard
@@ -53,7 +55,7 @@ Rights to the underlying data only matter when the visualizations contain raw da
 
 6.  Select one of the following options.
 
-<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d37285e178">
+<table id="choicetable_yxb_j15_q5b"><tbody><tr><td id="d37685e180">
 
 **Add as viewer**
 
@@ -61,7 +63,7 @@ Rights to the underlying data only matter when the visualizations contain raw da
 
 Grant only viewing rights to the users, groups, or roles you're sharing the dashboard with. Users who only have viewing rights can make changes to the dashboard's content, but aren't able to save those changes.
 
-</td></tr><tr><td id="d37285e187">
+</td></tr><tr><td id="d37685e189">
 
 **Add as editor**
 

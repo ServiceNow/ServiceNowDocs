@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up the Action-Oriented Landing Page, Configure, Industrial Workspace, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set the system properties for the Operational Technology Action-Oriented Landing Page

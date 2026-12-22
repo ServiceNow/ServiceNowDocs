@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Mobile experience for CSM
@@ -73,5 +75,5 @@ Use the ServiceNow Agent mobile app to access the Customer Service mobile applic
 **Related topics**  
 
 
-[Getting started with ServiceNow Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-experience.md)
+[bundle-mobile.mobile-experience]
 

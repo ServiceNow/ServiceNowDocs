@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Monitoring Schedule Optimization assignments, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reviewing Schedule Optimization results
@@ -33,7 +35,7 @@ The Run Summary module provides a central location to track all optimization act
     -   Assigned: The task was assigned to a technician.
     -   Dropped: The task wasn't considered for optimization
     -   Unassigned: The task wasn't assigned to a technician.
-    -   Unchanged: The task wasn't modified during the optimization run.
+    -   Unchanged: The task wasn't modified during the optimization run. Tasks with Schedule lock selected on the work order task record remain Unchanged.
     **Note:**
 
     When technicians don't have enough capacity, Schedule Optimization can't assign every task. The run still completes. The unassigned tasks wait for the next optimization run. What happens to a task depends on its state before the run:

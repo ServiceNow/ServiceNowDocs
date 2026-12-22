@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create monetary benefit plans for your projects in Project Workspace
@@ -31,15 +33,15 @@ Create and manage monetary benefit plans to capture the potential benefits while
 
 2.  Create a monetary benefit plan using one of the options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d369885e104">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d380195e106">
 
 Option
 
-</th><th align="left" id="d369885e107">
+</th><th align="left" id="d380195e109">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d369885e113">
+</th></tr></thead><tbody><tr><td id="d380195e115">
 
 **Using Monetary benefit plan related list**
 
@@ -50,7 +52,7 @@ Procedure
 
 \[Omitted image "fin-slct-monetary-benefit-plan-gif.gif"\] Alt text: GIF showing selection of Monetary Benefit Plans related link.
 
-</td></tr><tr><td id="d369885e143">
+</td></tr><tr><td id="d380195e145">
 
 **Using finanicals record page**
 

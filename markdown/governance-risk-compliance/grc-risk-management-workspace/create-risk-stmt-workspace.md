@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Create a risk framework in the Risk Workspace, Use Risk Workspace, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a risk statement in the Risk Workspace

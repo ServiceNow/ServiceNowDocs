@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [CMDB administrator tasks, Configure, API Insights, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure settings to manage APIs in API Insights
@@ -32,7 +36,7 @@ Role required: sn\_api\_insights\_ws.api\_mgmt\_architect\_adminor sn\_cmdb\_adm
 
 4.  In the API creation tool section, select an API creation tool from the available options.
 
-<table id="choicetable_mvn_tgd_ncc"><tbody><tr><td id="d77185e108">
+<table id="choicetable_mvn_tgd_ncc"><tbody><tr><td id="d78201e112">
 
 **None**
 
@@ -40,7 +44,7 @@ Role required: sn\_api\_insights\_ws.api\_mgmt\_architect\_adminor sn\_cmdb\_adm
 
 Uses no external tool.
 
-</td></tr><tr><td id="d77185e117">
+</td></tr><tr><td id="d78201e121">
 
 **Digital Integration Management**
 
@@ -48,7 +52,7 @@ Uses no external tool.
 
 Uses the Digital Integration Management application \(part of the Enterprise Architecture Workspace\), if enabled, to initiate the API design process by creating a digital interface record.
 
-</td></tr><tr><td id="d77185e129">
+</td></tr><tr><td id="d78201e133">
 
 **External tool**
 
@@ -66,15 +70,15 @@ Uses a third-party tool for API creation, requiring the URL for the external too
 
 6.  In the Ownership group section, set the ownership group responsible for managing the API.
 
-<table id="choicetable_ots_vkd_ncc"><thead><tr><th align="left" id="d77185e202">
+<table id="choicetable_ots_vkd_ncc"><thead><tr><th align="left" id="d78201e206">
 
 Option
 
-</th><th align="left" id="d77185e205">
+</th><th align="left" id="d78201e209">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d77185e211">
+</th></tr></thead><tbody><tr><td id="d78201e215">
 
 **Managed by Group**
 
@@ -84,7 +88,7 @@ Assigns the API to a specific group responsible for its overall management and g
 
 By default, the **SyncOwnershipGroupsOfAPIVersions** scheduled job is active, ensuring that the managed by group is synced for the next API version.
 
-</td></tr><tr><td id="d77185e228">
+</td></tr><tr><td id="d78201e232">
 
 **Change Group**
 
@@ -92,7 +96,7 @@ By default, the **SyncOwnershipGroupsOfAPIVersions** scheduled job is active, en
 
 Assigns the API to a group that oversees changes, managing the life cycle to ensure modifications are documented and implemented without disrupting services.
 
-</td></tr><tr><td id="d77185e237">
+</td></tr><tr><td id="d78201e241">
 
 **Approval Group**
 
@@ -100,7 +104,7 @@ Assigns the API to a group that oversees changes, managing the life cycle to ens
 
 Assigns the API to a group handling approvals for actions like changes or deployments, ensuring necessary approvals are secured.
 
-</td></tr><tr><td id="d77185e246">
+</td></tr><tr><td id="d78201e250">
 
 **Support Group**
 

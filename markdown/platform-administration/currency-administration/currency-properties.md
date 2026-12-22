@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Defaults required for standard currency use, Configure, Currency administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Control default currency field configuration and use in an instance

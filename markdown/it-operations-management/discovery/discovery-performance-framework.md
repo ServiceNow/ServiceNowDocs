@@ -10,6 +10,18 @@ topic_type: concept
 last_updated: "2026-11-01"
 reading_time_minutes: 10
 breadcrumb: [Discovery monitoring and issue resolution, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery performance metrics

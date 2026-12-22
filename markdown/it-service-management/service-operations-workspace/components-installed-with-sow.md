@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-21"
 reading_time_minutes: 3
 breadcrumb: [Service Operations Workspace for ITSM reference, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Service Operations Workspace ITSM Applications
@@ -182,7 +184,7 @@ Problem Management for Service Operations Workspace \[sn\_sow\_problem\]
 
 </td><td>
 
-Problem creation process to identify the cause of a service interruption reported by a significant or recurring incidents in Service Operations Workspace.
+Problem creation process to identify the cause of a service interruption reported by significant or recurring incidents in Service Operations Workspace.
 
 </td></tr><tr><td>
 
@@ -222,7 +224,7 @@ Service Operations Workspace Admin Center\[sn\_sow\_admin\]
 
 </td><td>
 
-Provides quick access to configurations of customisable pages in Service Operations Workspace and recommends the additional setup needed to extend Service Operations Workspace capabilities.
+Provides quick access to configurations of customizable pages in Service Operations Workspace and recommends the additional setup needed to extend Service Operations Workspace capabilities.
 
 </td></tr><tr><td>
 

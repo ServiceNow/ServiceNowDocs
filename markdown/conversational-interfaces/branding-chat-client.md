@@ -8,9 +8,12 @@ product: Conversational Interfaces
 classification: conversational-interfaces
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [Branding, chat, client, customize, interface, brand, Conversational Integration, Virtual agent]
 breadcrumb: [General chat settings, Configuring Conversational Interfaces, Conversational Interfaces Console, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Branding your chat client

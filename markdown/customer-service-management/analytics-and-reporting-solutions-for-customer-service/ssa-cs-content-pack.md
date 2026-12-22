@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Analytics and reporting, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Platform Analytics Solutions for Self-Service Analytics for Customer Service
@@ -27,5 +29,5 @@ The following roles and tasks are associated with this Solution:
 
 [Configure the Platform Analytics Solution for Self-Service Analytics for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ssa-solution-config.md)
 
-[Self-Service Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/self-service-analytics.md)
+[bundle-platcap.self-service-analytics]
 

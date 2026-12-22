@@ -9,6 +9,9 @@ last_updated: "2026-07-07"
 reading_time_minutes: 1
 keywords: [Field Service for Audit, sn\_fsm\_audit, audit roles, wm\_audit\_task]
 breadcrumb: [Components installed with plugins, Reference, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Field Service for Audit

@@ -1,5 +1,5 @@
 ---
-title: Configure event management assignment group admin roles \[New in Security Center 1.5\]
+title: Configure event management assignment group admin roles
 description: Use the evt\_mgmt.connector\_assignment\_group\_admin\_roles property to set which roles are authorized for admin access over the assignment group field in connector instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-configure-event-management-assignment-group-admin-roles.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Configure event management assignment group admin roles \[New in Security Center 1.5\]
+# Configure event management assignment group admin roles
 
 Use the **evt\_mgmt.connector\_assignment\_group\_admin\_roles** property to set which roles are authorized for admin access over the assignment group field in connector instances.
 

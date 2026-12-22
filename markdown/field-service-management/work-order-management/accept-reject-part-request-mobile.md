@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept or reject part requests from peer agents
@@ -38,15 +40,15 @@ Role required: wm\_agent
 
 3.  Check the part availability in your personal stockroom and determine whether you want to accept or reject the part request.
 
-<table id="choicetable_ar5_wkb_35b"><thead><tr><th align="left" id="d152649e149">
+<table id="choicetable_ar5_wkb_35b"><thead><tr><th align="left" id="d157667e151">
 
 Part availability
 
-</th><th align="left" id="d152649e152">
+</th><th align="left" id="d157667e154">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d152649e158">
+</th></tr></thead><tbody><tr><td id="d157667e160">
 
 **The part is not available**
 
@@ -54,7 +56,7 @@ Action
 
 Tap **Reject**.
 
-</td></tr><tr><td id="d152649e170">
+</td></tr><tr><td id="d157667e172">
 
 **You cannot transfer the part because you have an insufficient quantity or need the part yourself**
 
@@ -62,7 +64,7 @@ Tap **Reject**.
 
 Tap **Reject**.
 
-</td></tr><tr><td id="d152649e182">
+</td></tr><tr><td id="d157667e184">
 
 **The part is available to fulfill the request**
 

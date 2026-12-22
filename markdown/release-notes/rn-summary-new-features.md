@@ -1,16 +1,16 @@
 ---
-title: New features and products in Brazil
+title: What's new
 description: Cumulative release notes summary on new Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-new-features.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 175
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 183
+breadcrumb: [Release summaries]
 ---
 
-# New features and products in Brazil
+# What's new
 
 Cumulative release notes summary on new Brazil features and products.
 
@@ -141,16 +141,16 @@ AI Desktop Actions
 
 </td><td>
 
--   **Execute recorded desktop actions on macOS**
+-   **[Execute recorded desktop actions on macOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/reusable-skills-adaptive-da.md)**
     -   Enable the system property to automatically record adaptive desktop actions during execution and reuse them for similar tasks.
     -   Automated recording captures your exact steps and converts them instantly into reusable skills.
     -   AI-powered search automatically suggests matching skills based on your current task.
--   **New system property added**
+-   **[New system property added](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/components-installed-with-agentic-desktop.md)**
 
 The sn\_desktop\_core.enable\_reusable\_assets system property is added to manage the reusable skills feature. The system property creates reusable skills from adaptive desktop action recordings and enables deterministic replay. The default value is false.
 
 
--   **Execute adaptive desktop actions on macOS**
+-   **[Execute adaptive desktop actions on macOS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ai_desktop_actions_adaptive.md)**
 
 Download the new AI Desktop Actions installer for macOS with M-series processor support \(ARM64 architecture\). The adaptive desktop actions enable AI agents to navigate applications and browsers and perform tasks on macOS systems. Both adaptive and defined desktop actions are now available with platform-specific installers.
 
@@ -160,18 +160,18 @@ Download the new AI Desktop Actions installer for macOS with M-series processor 
     -   Refer the real-time status tracking that shows whether the AI agent is initiating, running, or paused.
     -   Take control of the execution where your input is needed.
     -   The AI agent batches consecutive actions into single execution calls where possible, minimizing round trips and reducing overall execution time.
--   **Control resource access using policy and rules**
+-   **[Control resource access using policy and rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/security_policy_governance_concept.md)**
 
 Create policies and rules to control which resources AI agents can access.
 
     -   Policies: Collection of resource access rules that applies to a specific user group or set of users based on defined user criteria.
     -   Resource access rules: Specific restrictions controlling agent access to various resource types, such as files, folders, websites, and applications.
     -   Bi-directional policy-rule mapping: Link policies to rules from either the policy record or the rule record, enabling rule reuse across multiple policies.
--   **Credential and dynamic parameter management**
+-   **[Credential and dynamic parameter management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/credential-storage.md)**
 
 Reference credentials or other user-specific values by name in your instructions. The agent resolves them securely at execution time, so you never have to type them in yourself.
 
--   **File upload and download**
+-   **[File upload and download](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/upload-download-file.md)**
 
 Upload files to web forms and track file downloads during automated browser tasks. The agent validates file safety, confirms the target field with the reasoning model, and escalates to the user when it can't proceed safely.
 
@@ -182,7 +182,7 @@ AI Risk and Compliance
 
 </td><td>
 
--   **[Updated playbooks for governing managed assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/dynamic-playbooks-for-governing-managed-assets.md)**
+-   ****
 
 After upgrading to version 23.0.3, manage AI assets through structured life cycle workflows using the updated playbooks in Control Tower. These playbooks automate governance tasks, route approvals, and track compliance requirements across onboarding, maintenance, and retirement phases. Use the **Review and switch** button to review the effect on your existing playbooks, flows, and subflows before switching to the new playbook.
 
@@ -216,6 +216,10 @@ Preserve your search state in portal search and global/workspace search by confi
 -   **[Display search result title links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-search-result-links-standard.md-anchors.md)**
 
 Preserve your search state in portal search and global/workspace search by configuring display of search result title links as standard HTML anchors. With this setting configured, you can open search results in new browser tabs using your browser's native right-click or long-press functionality.
+
+-   **[Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-genius-result-links-standard.md-anchors.md)**
+
+Preserve your search state in portal search and global/workspace search by configuring display of Genius Result citation links as standard HTML anchors. With this setting configured, you can open Genius Result citations in new browser tabs using your browser's native right-click or long-press functionality.
 
 
 </td></tr><tr><td>
@@ -389,11 +393,22 @@ Register an external authorization server as a trusted token issuer for the MCP 
 
 </td></tr><tr><td>
 
+Automated Test Framework
+
+</td><td>
+
+-   **[ATF Health Check](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/atf-health-check-suites.md)**
+
+Use ATF Health Check to proactively identify common configuration issues that can affect ATF performance, manageability, and upgradability. Run the available Instance Scan checks and review findings to identify and resolve issues in your ATF environment.
+
+
+</td></tr><tr><td>
+
 Automation Center
 
 </td><td>
 
--   **[Migration Accelerator now supports Automation Anywhere](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/migrating-automations-from-uipath.md)**
+-   **Migration Accelerator now supports Automation Anywhere**
 
 Migration Accelerator enables the migration of Automation Anywhere automations along with Blue Prism and UiPath automations into ServiceNow RPA Hub, optimizing costs and minimizing effort.
 
@@ -446,6 +461,10 @@ Starting with Brazil Patch 3, you can use the Anthropic Claude Opus 5.5 model wi
 -   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-models-versions.md)**
 
 Starting with Brazil Patch 2, you can use OpenAI GPT 6.1 Sol and Google Gemini 3.8 Flash models with Build Agent and Autonomous Engineer.
+
+-   **[Reusable test support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-testing.md)**
+
+You can define reusable tests for the Automated Test Framework \(ATF\) in ServiceNow Fluent and call them from other tests to avoid redundant test steps.
 
 
 -   **[New model support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-models-versions.md)**
@@ -619,6 +638,10 @@ Assign an ITIL change process to a change model so the ChangeRequest API uses th
 
 Use state field policies to make change request fields mandatory or read-only at each state in a change model. Policies are enforced on the form when a change request is created or updated.
 
+-   **[Create approval definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/create-approval-definitions.md)**
+
+Use a script to determine the approvers in a change approval definition. Select the **Advanced** option to replace the **Approver source** field with a **Script** field that returns user or group sys\_ids based on the change request. Only users with the sn\_chg\_approval\_def\_script\_editor role can create or edit approval definition scripts.
+
 
 </td></tr><tr><td>
 
@@ -712,13 +735,13 @@ Container Vulnerability Response
 
 </td><td>
 
--   **[Enhancements to the Wiz Vulnerability Response Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/wiz-container-runtime-exposure-cvr.md)**
+-   **[Enhancements to the Vulnerability Response Integration with Wiz](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/wiz-container-runtime-exposure-cvr.md)**
 
 Two new chained integrations for the Wiz container vulnerability pipeline:
 
     -   The Wiz Container Grouped Vulnerability Integration that retrieves vulnerability findings from Wiz that are grouped by image.
     -   The Wiz Container Deployment Context Integration that retrieves the complete deployment/execution context that includes clusters, namespaces, services for each image.
-    -   View both integrations in your Vulnerability Integrations list alongside the existing Wiz Container Vulnerability Integration. The integrations are installed automatically and are activated by default.
+    -   View both integrations in your Vulnerability Integrations list alongside the existing Wiz Container Vulnerability Integration. The integrations are installed automatically and are activated by default. The three integrations are chained and trigger after the successful completion of the Wiz Container Grouped Vulnerability Integration.
 
 **Note:** To disable this integration chain, set the sn\_vul\_wiz.deployment\_context\_gate\_writes system property to 'false'. This deactivates the Wiz Container Grouped Vulnerability and Wiz Container Deployment Context integrations so that container vulnerable item creation remains based on your existing settings with the Wiz Container Vulnerability Integration integration.
 
@@ -860,6 +883,11 @@ Customer self-service for Sales Customer Relationship Management
 
 </td><td>
 
+-   **[Update a single cart line item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-cart-external-integration.md)**
+
+Enable external ordering systems to change one cart line item without resending the whole cart, by using the Sales Cart REST API to update a single line item in a Draft cart. You can update the quantity, shipping and service locations, shipping address, billing account, payment profile, and the line's existing characteristics. Sales Cart validates the proposed line against the product configuration rules before saving, leaves the other lines in the cart unchanged, and recalculates the cart totals. Both customers \(B2B users\) and consumers \(B2C users\) can use the update.
+
+
 -   **[Query cart line items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-cart-external-integration.md)**
 
 Enable external ordering systems to retrieve only the cart line items they need by using the Sales Cart REST API to return the line items that match an encoded query. Results are limited to the specified cart, include only the line item fields that are configured for the cart and that you can read, and return up to 50 line items per request. Both customers \(B2B users\) and consumers \(B2C users\) can use the query.
@@ -888,50 +916,50 @@ Data Catalog
 
 </td><td>
 
--   **Data Catalog Analytics dashboards**
+-   **[Data Catalog Analytics dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/data-catalog-analytics-overview-dc.md)**
 
 Track catalog adoption and collector health from dashboards inside Workflow Data Fabric. The Adoption overview tab shows how many users have access to Data Catalog, how many are active, and how activity changes over time. The Collector health tab shows how many collector runs succeeded or failed, which collectors are active, and which collectors have not run recently.
 
--   **SQL Server Reporting Services \(SSRS\) metadata collector**
+-   **[SQL Server Reporting Services \(SSRS\) metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/sql-server-reporting-services-collector.md)**
 
 Collect and catalog metadata from your SSRS environment. The collector harvests datasets, data sources, folders, KPIs, reports, and linked reports, including lineage between datasets, data sources, and reports.
 
--   **Databricks Unity Catalog metric views**
+-   **[Databricks Unity Catalog metric views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/databricks-metadata-collector.md)**
 
 The Databricks collector harvests Unity Catalog metric views, including dimensions, measures, YAML definition, source table, filter, and materialization status. Lineage from a metric view to its source table is available even if the metric view has never been queried.
 
--   **Salesforce OAuth authorization code flow**
+-   **[Salesforce OAuth authorization code flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/salesforce-metadata-collector.md)**
 
 The Salesforce collector supports OAuth authorization code flow using a refresh token, alongside the existing username and password and OAuth client ID and secret options.
 
--   **Download lineage nodes and edges as CSV**
+-   **[Download lineage nodes and edges as CSV](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Download the nodes, edges, or both from your current lineage view to a CSV file to analyze dependencies in other tools.
 
 
--   **Metadata enrichment with ServiceNow Otto**
+-   **[Metadata enrichment with ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ai-metadata-enrichment-overview-dc.md)**
 
 Accelerate catalog curation using AI-powered enrichment. Enrich asset names and descriptions across multiple assets in a single request, review AI-generated recommendations, and publish richer metadata to your catalog with less manual effort.
 
--   **Lineage search facet and CSV export**
+-   **[Lineage search facet and CSV export](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 A new "Has lineage" search facet shows how much of your catalog has lineage and which assets have a lineage view in Graph Explorer. Download your current lineage view to CSV to analyze and use the data in other tools.
 
--   ****
+-   **[Microsoft Fabric metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/microsoft-fabric-metadata-collector.md)**
 
 Automatically collect and synchronize metadata from Microsoft Fabric using metadata collectors.
 
--   **MID Server routing for metadata collectors**
+-   **[MID Server routing for metadata collectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/metadata-collector-deployment-models.md)**
 
 Choose whether a connection runs in the ServiceNow hosted cloud infrastructure \(the default\) or through a MID Server to reach your data sources. When a collector is configured to run on a MID Server, three routing models control how the system assigns a MID Server to the collection job.
 
--   **Email notifications for collector runs**
+-   **[Email notifications for collector runs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/subscribe-to-collector-run-notifications.md)**
 
 When a collector run completes or fails, the platform sends an email notification to the collector owner and any subscribers. Notifications use the ServiceNow Notification framework.
 
--   **Data classification with Vault**
+-   **[Data classification with Vault](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/enable-vault-classification.md)**
 
-Enable a metadata collector to classify harvested columns using ServiceNow Vault. The following metadata collector types support Vault classification:
+Enable a metadata collector to classify harvested columns using ServiceNow Vault. To generate classifications automatically for ServiceNow assets, use the [Vault agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-classify-servicenow-assets.md) workflow. Classifications the agent produces are written to Vault's classification tables and picked up by the metadata collector on its next run. The following metadata collector types support Vault classification:
 
     -   Snowflake
     -   Amazon Redshift
@@ -943,15 +971,15 @@ Enable a metadata collector to classify harvested columns using ServiceNow Vault
     -   Microsoft SQL Server
     -   SAP HANA
 
--   **Bulk import and export glossary terms**
+-   **[Bulk import and export glossary terms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/managing-glossary-terms.md)**
 
 Manage large volumes of glossary terms by importing and exporting them in bulk through XLSX files. Preview changes before committing, and get detailed feedback on any rows that fail so you can correct and re-upload. Reduce glossary enrichment time significantly.
 
--   **Cloud collectors for metadata collection**
+-   **[Cloud collectors for metadata collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/metadata-collector-deployment-models.md)**
 
 Collect metadata from your data sources without hosting and maintaining a MID Server.
 
--   **Rich text editing and image embedding in data assets**
+-   **[Rich text editing and image embedding in data assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/update-data-asset.md)**
 
 Document your data assets with rich text formatting and embedded images. Use bold, italics, lists, and links to format content, and embed images directly into catalog fields and resize them as needed.
 
@@ -1060,7 +1088,11 @@ In support, the following have been added when the new com.glide.dsb.licensing p
     -   The new sandbox admin role \(`sn_dsb_commons.sandbox_license_admin`\) lets users distribute sandbox packs to non-production instances without full admin access.
 -   **[Four free sandbox licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-entitlements.md)**
 
-All instances now get four free sandboxes per non-production instance to try out Developer Sandboxes. You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
+All instances now get four free sandboxes that you can use on one non-production instance to try out Developer Sandboxes.
+
+**Note:** Both the production and the non-production instances must be on Brazil to use the four free sandboxes.
+
+You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
 
 
 -   **[Sandbox pooling for faster provisioning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/allocating-sandboxes.md)**
@@ -1146,7 +1178,7 @@ The IP Inventory page now includes a **Shazzam** tab that displays Shazzam Summa
 Get a consolidated view of the Kubernetes resources discovered in your environment without leaving the Discovery Admin Workspace. The new Kubernetes explorer dashboard organizes discovered clusters, nodes, namespaces, services, workloads, pods, and Docker images across dedicated tabs. Each tab includes a resource table and visualizations such as data counts, bar charts, and donut charts. Interact with a visualization to filter the table on the same tab. You can also select a resource to open its details page. The details page shows the resource properties and a Dependency View of related configuration items.
 
 
--   **Monitor discovery with read-only access**
+-   **[Monitor discovery with read-only access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/daw-discovery-operator-access.md)**
 
 The `discovery_operator` role gives team members read-only access to Discovery Admin Workspace so they can monitor Discovery health, investigate failures, and validate results. Operators can view schedules, diagnostics, anomaly detection, and IP inventory. They can run an existing schedule with **Discover now** and export data from the IP inventory and available insights. Available insights depend on installed plugins and instance configuration.
 
@@ -1164,15 +1196,6 @@ Domain separation doesn't apply to the **Settings** and **Tuning** tabs, which s
 Discovery store applications
 
 </td><td>
-
--   **[Discover AI agents in Microsoft Foundry \(new\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-new-pattern.md)**
-    -   Discovers AI agents, models, prompts, and tags.
-    -   Creates Product and Asset Models for each discovered item, with AI Control Tower \(AICT\) populated.
-    -   Establishes relationships between Agent and Model.
--   **[Discover AI assistants in Microsoft Foundry Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-hub-pattern.md)**
-    -   Discovers AI assistants, prompts, models, hub projects, and tags.
-    -   Creates Product and Asset Models for each discovered item, with AICT populated.
-    -   Establishes relationships between Assistant and Model, and between Assistant and Hub Project.
 
 -   **[New patterns for resource discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_MappingPatternsCustomization.md)**
 
@@ -1222,6 +1245,15 @@ Discover Oracle Databases on Windows using Oracle Wallet instead of storing appl
 
 Discover Kubernetes clusters using the "Kubernetes Cluster - Per-Namespace LP" pattern to handle large cluster payloads.
 
+
+-   **[Discover AI agents in Microsoft Foundry \(new\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-new-pattern.md)**
+    -   Discovers AI agents, models, prompts, and tags.
+    -   Creates Product and Asset Models for each discovered item, with Super Intelligence Control Tower populated.
+    -   Establishes relationships between Agent and Model.
+-   **[Discover AI assistants in Microsoft Foundry Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-hub-pattern.md)**
+    -   Discovers AI assistants, prompts, models, hub projects, and tags.
+    -   Creates Product and Asset Models for each discovered item, with Control Tower populated.
+    -   Establishes relationships between Assistant and Model, and between Assistant and Hub Project.
 
 -   **Life cycle management for service accounts, IP addresses, and tags**
 
@@ -1369,16 +1401,11 @@ Evaluate chargeback ineligibility conditions against a fixed Mastercard rule eff
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
--   **Surveys for EmployeeWorks**
-
-Answer the questions in a survey assigned to you, save your progress, and submit your responses.
-
-
--   **[Use Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/use-employee-works-itsm.md)**
+-   **[Use EmployeeWorks Web App for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/use-employee-works-itsm.md)**
     -   Send email notifications to keep you updated on your walk-in visit.
     -   Send email notifications when a user subscribes to a service to keep them informed of the subscription status.
 
@@ -1861,7 +1888,7 @@ Use request item tools to create and manage your own tickets in the ITSM MCP Ser
 
 For example:
 
-    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `requester.create_incident`.
+    -   Create incidents or request catalog items through a guided workflow that includes knowledge base deflection, catalog item redirection, and duplicate detection using `incident.create`.
     -   Escalate an incident's urgency with a mandatory reason using `requester.escalate`.
     -   Add customer-visible comments to your open incidents or requested items using `requester.add_comment`.
 -   **[Managing on-call schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/manage-on-call-schedule-itsm-mcp-server.md)**
@@ -1890,6 +1917,15 @@ Impact
 
 -   **[Latest Accelerators by release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/new-accelerators-australia-release.md)**
 
+Impact now includes an accelerator that delivers tailored product demonstrations and another that helps you connect the Impact Store App to Service Exchange.
+
+This release includes the following accelerators:
+
+    -   Accelerate comprehension and adoption of your purchased products through persona-based demonstrations aligned to your business goals and use cases with Product Activation Demo.
+    -   Connect your Impact Store App to Service Exchange through a guided, screen-share setup session with Setup Your Impact App.
+
+-   **[Latest Accelerators by release](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/new-accelerators-australia-release.md)**
+
 ServiceNow Impact now includes an accelerator that introduces you to the Impact Store App and another that helps build knowledge of Machine Identity Security.
 
 This release includes the following:
@@ -1897,7 +1933,7 @@ This release includes the following:
     -   Turn insights into action by using value measurement, product adoption, and consumption data to identify meaningful next steps with Introduction to the Impact App.
     -   Govern non-human identities using the Machine Identity Console and Machine Identity Access Controls with Jumpstart Your Machine Identity Security.
 
--   **[Use the Impact Setup Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/use-impact-setup-hub.md)**
+-   **[Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/use-impact-setup-hub.md)**
 
 Configure Impact through an interactive Setup Hub UI that replaces the previous linear guided setup. Setup progress persists across upgrades.
 
@@ -1907,7 +1943,7 @@ ServiceNow Impact now includes new self-service maturity assessment accelerators
 
     -   generate prioritized action plans with domain-specific tasks, assigned owners, and completion criteria aligned to business priorities
     -   address the identified gaps
--   **[Value Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
+-   **[Value management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
     -   Use the Impact Product Console to view and customize estimated data definitions switch any estimated metric to real, verified data, connected directly to Manage Objectives and Outcomes.
     -   Configure an Estimated data definition using a two step flow. The first step explains the current approximation and what you're about to change. The second step maps the metric to the Performance Analytics indicator and updates the metric status from Not configured to Configured.
     -   Map Tier 1 and Tier 2 groups and apply the mapping across IT Service Management, Customer Service Management, and HR Service Delivery metrics. Adding or removing a group from any product updates the mapping for all products.
@@ -1928,7 +1964,7 @@ Access core product adoption functionality, capabilities map and product adoptio
     -   Call the Scan Engine API to provide trigger scans on demand, check scan status and results, and integrate findings into pipeline approval gates.
     -   Use exception approval workflows with explicit **Save Draft** and **Submit** actions.
     -   Use configurable exception reason scope controls.
--   **[Value Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
+-   **[Value management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
     -   View the same product line label in the Impact Delivery Instance as in the Impact Store Application for the same product. For example, IT Service Management instead of ITSM. Both legacy and current models in the Impact Delivery Instance now map to the correct product line taxonomy.
     -   Filter outcomes by version using the new Outcome version filter, available on the Objectives &amp; Outcomes landing page and the Outcome Insights page in Impact Delivery Instance.
 
@@ -2062,7 +2098,7 @@ Admins can enable and configure 3P model support and users can utilize expanded 
 
 </td></tr><tr><td>
 
-Localization Workspace
+Language Governance Center
 
 </td><td>
 
@@ -2101,6 +2137,15 @@ MCP for Strategic Portfolio Management
 
 </td><td>
 
+-   **[Create demands using an AI assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/conversational-demand-creation-mcp.md)**
+
+Create a demand from a chat message or a shared document in an AI assistant that supports MCP. The assistant maps your content to demand fields, shows a preview, and saves the demand in the Draft state after you confirm. Before it creates anything, you can ask the assistant to check for similar demands that you have access to, so you can avoid duplicates.
+
+-   **[Manage and track demands using an AI assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/conversational-demand-creation-mcp.md)**
+
+Update demand fields such as priority, dates, and costs, or add work notes and comments, with a preview before each change is saved. Find demands by number, text, your own demands, or field values such as state, priority, or portfolio, and read the latest comments or work notes on a demand.
+
+
 -   **[SPM MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/spm-mcp-server-landing-page.md)**
 
 Connect any MCP-compatible AI assistant to your ServiceNow instance to query Strategic Portfolio Management data through natural language, without opening the ServiceNow application. The SPM MCP server ships as a standalone application \(com.sn.spm.mcp\) and is managed through the MCP Server Console.
@@ -2135,6 +2180,23 @@ Enable secure multi-user device sharing with Microsoft Entra Shared Device Mode.
 -   **[Mobile scripting in offline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-script-concept.md)**
 
 Use mobile scripts to run reusable JavaScript on the user’s device while offline, so offline buttons and write-back actions stay consistent with online behavior. Mobile scripts are a subset of web scripts, which are stored centrally on the instance. The platform pushes them to mobile devices as part of the offline cache.
+
+-   **Refreshed native design**
+
+Updated look and feel on both platforms, with Liquid Glass on iOS and Material 3 Expressive on Android, plus redesigned login and settings flows.
+
+
+-   **[Change your mobile app header color](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/enable-mobile-header-color.md)**
+
+Enable the header color property to use your organization's branding color for your mobile header.
+
+-   **[Enforce OS and app version requirements for users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/device-version-control.md)**
+
+Set minimum operating system \(OS\) and app versions for your users to ensure full feature parity.
+
+-   **More control in mobile publishing**
+
+Enable or disable features such as Voice Agents and offline mode in branded apps.
 
 
 </td></tr><tr><td>
@@ -2210,7 +2272,7 @@ Operational Technology Setup
 
 </td><td>
 
--   **[OT use case for ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/ot-sn-otto-setup.md)**
+-   **[OT use case for Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/ot-sn-otto-setup.md)**
 
 You can access the Admin Home, Product Hub, and OT Configuration Console to help automate the completion of admin tasks, such as user creation, group creation, and user or group role assignments.
 
@@ -2222,6 +2284,23 @@ You can access the Admin Home, Product Hub, and OT Configuration Console to help
 Opportunity Management
 
 </td><td>
+
+-   **Pipeline sweep**
+
+Review your open deals at the start of the day. The results include details such as stage, forecast, close date, last activity, next task, and flags for risk, inactivity, and missing information. Add a note or task directly from the results.
+
+-   **Post-meeting update**
+
+Provide a meeting transcript, link, or notes, and review the suggested updates before you save them. The results include details such as a meeting summary with buyer sentiment, a MEDDIC table, and suggested changes to the close date, products, contacts, competitors, and tasks. Save the updates you want to the opportunity.
+
+-   **Meeting preparation**
+
+Prepare for an upcoming customer meeting. The briefing includes details such as attendees, recent opportunity changes, customer priorities, risks, and talking points.
+
+-   **Meeting preparation agent**
+
+Use ServiceNow Otto for Opportunity management to prepare for your upcoming customer meetings. The agent returns a briefing for the opportunity, including talking points.
+
 
 -   **[ServiceNow Otto support on Opportunity Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/crm-conversational-query.md)**
 
@@ -2249,7 +2328,7 @@ Partner Relationship Management
 
 </td><td>
 
--   **Deal Registration AI agent**
+-   **[Register a deal using conversationally using AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/register-deal-using-agentic-ai.md)Deal Registration AI agent**
 
 Accelerate deal registration with an AI agent that assists users with deal intake, validation, and record creation. This helps reduce manual effort by guiding users through the deal registration process and supporting more accurate deal submissions.
 
@@ -2283,7 +2362,7 @@ Platform Analytics experience
 
 -   **[Explore mode for read-only users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/editing-dv-in-line-db.md)**
 
-Read-only users can temporarily reconfigure a visualization in-session — on inline dashboards or in the Visualization Designer — without saving changes. When Explore mode is active, an informational alert indicates that changes aren't persisted, and the Save action is not available. This enables dashboard consumers to explore data on their own terms without requiring edit access.
+Read-only users can temporarily reconfigure a visualization in-session in the Visualization Designer — without saving changes. When Explore mode is active, an informational alert indicates that changes aren't persisted, and the Save action is not available. This enables visualization consumers to explore data on their own terms without requiring edit access.
 
 -   **[Share dashboard with all internal users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/share-db-in-ac.md)**
 
@@ -2307,7 +2386,7 @@ Portfolio Planning
 
 </td><td>
 
--   **[Enterprise-Wide Deployment for demands](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-for-demands-ppw.md)**
+-   **[Partitions and data access for demands](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-for-demands-ppw.md)**
 
 Partition demand data by any criteria, such as department or business unit, using Enterprise-Wide Deployment \(EWD\) partitioning on the Demand table and related entities. Demands are stamped with a matching partition, and users see only the demands, list views, search results, and dashboards for the partitions their role grants them.
 
@@ -2379,7 +2458,9 @@ Define pricing and eligibility rules for individual consumers with the new syste
 
 -   **[Deselected lines in the pricing response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-crm-pricing-api.md)**
 
-Keep a complete view of the transaction in pricing responses by returning deselected lines. When the **price\_all\_lines** request setting is true, lines sent with **selected** set to false are included in the response. Deselected lines don't contribute to derived prices.
+Include deselected, non-derived lines in pricing responses by setting `settings.price_all_lines: true` in the pricing request. These lines are priced and returned with the same price fields as selected lines, including list price, base price, one-time and recurring prices, and a status. Deselected lines are excluded from line rollups and header totals, such as total\_amount, total\_new\_amount, and total\_acv. If no lines are selected, the totals are 0.
+
+This setting doesn't apply to derived lines, and deselected derived lines remain excluded from the response. By default, the setting is turned off, and only selected lines are returned.
 
 
 -   **[Cache for derived price rule results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-related-product-pricing.md)**
@@ -2452,11 +2533,11 @@ Process Mining
 
 </td><td>
 
--   **[Meter-based usage guardrails and controls introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/meter-based-guardrails.md)**
+-   **[Meter-based usage guardrails and controls introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/meter-based-guardrails.md)**
 
 Configure table-level guardrails and mandatory filters to control entitlement usage and prevent unexpected overage charges. Projects with configured guardrails are automatically validated, capped, or flagged before mining starts.
 
--   **[Process Mining for Playbooks enhanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/playbook-project.md)**
+-   **[Process Mining for Playbooks enhanced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/playbook-project.md)**
 
 Playbook projects are enhanced:
 
@@ -2464,35 +2545,35 @@ Playbook projects are enhanced:
     -   to filter playbook executions by recency to focus on current performance trends
     -   to view execution-time histograms for each activity and phase to identify performance patterns and outliers
     -   to compare playbook variants on overall and per-activity efficiency
--   **[Evaluation project experience improved](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/evaluate-pm.md)**
+-   **[Evaluation project experience improved](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/evaluate-pm.md)**
 
 Explore evaluation projects directly from the Process Mining workspace landing page, with guided onboarding that highlights key areas of the interface and suggests where to start exploring. Human Resources and Security Operations users get personal evaluation projects scoped to their own data access, so no administrator impersonation is required.
 
--   **[AI-assisted process configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/gen_process_config_ai.md)**
+-   **[AI-assisted process configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/gen_process_config_ai.md)**
 
 Generate process configuration field values with AI directly from the process configuration header, then review, select, and confirm the suggested fields before applying them. Map states to stakeholder responsibilities with AI in the Process details step.
 
--   **[Launch Process Mining from any ServiceNow workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/list-proj-crt.md)**
+-   **[Launch Process Mining from any ServiceNow workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/list-proj-crt.md)**
 
 Create a Process Mining project directly from a list of records from any ServiceNow workspace.
 
--   **[Project sharing with edit rights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/share-project.md)**
+-   **[Project sharing with edit rights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/share-project.md)**
 
 Share a project with other users as **Can view** or **Can edit**. Users with edit rights can modify the project definition and perform mining, but can't share or delete the project.
 
--   **[Contextual Task Mining project names](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/task-mining-naming.md)**
+-   **[Contextual Task Mining project names](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/task-mining-naming.md)**
 
 Task Mining projects launched from Process Mining include the triggering node or improvement opportunity name in the project name, making it easier to distinguish between multiple task mining projects.
 
--   **[Template creation and management introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pm_templates.md)**
+-   **[Template creation and management introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/pm_templates.md)**
 
 Create multiple templates per table to support several distinct use cases instead of one generic configuration.
 
--   **[Preset filters for transitions introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/filter-auto.md)**
+-   **[Preset filters for transitions introduced](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/filter-auto.md)**
 
 Create filters from the available filters after selecting the Select quick starter from Process steps in Analyst workbench. This makes the process of creating filters easier and faster.
 
--   **[Three new system properties added](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/components-installed.md)**
+-   **[Three new system properties added](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/components-installed.md)**
 
 The following three system properties are added:
 
@@ -2593,7 +2674,7 @@ Public Sector Digital Services
 
 </td><td>
 
--   **[Rolling grant approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-gm-rolling-grant-approvals-concept.md)**
+-   ****
 
 The Rolling grant approval feature enhances the grants management funding workflow. It gives grant program managers the flexibility to propose awards and declines for any scored subset of applications at any time. Grant program managers no longer need to wait for the entire proposal portfolio to complete review. They can process funding decisions incrementally as proposals are scored, or continue working in the traditional full-portfolio model.
 
@@ -2601,97 +2682,76 @@ The feature introduces the Funding Allocation Request as a new record type — a
 
 Release result letters per proposal for Rolling grant approval scenarios in Grants Management. Once a proposal’s funding or decline decision is approved through its Funding Allocation Request \(FAR\), the corresponding letter can be issued to that applicant. Award, decline, or ineligibility letters can be issued independently without waiting for program-wide completion.
 
--   **[Investigative Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-explore-inv-case-management.md)**
+-   ****
 
-Create an investigative case using Investigative Case Management. Investigative Case Management guides investigators through the process of organizing, tracking, and resolving investigations, ​developing case details,​ assigning investigators and team members​, and track evidence with logging and metadata. The following features are available as part of Investigative Case Management:
+Create an investigative case using .  guides investigators through the process of organizing, tracking, and resolving investigations, ​developing case details,​ assigning investigators and team members​, and track evidence with logging and metadata. The following features are available as part of :
 
     -   Entity Management
     -   Evidence Management
 With Entity Management, investigators can create investigative tasks and workflows for investigative activities with automated metadata capture \(time, source, entities, classification\)​, as well as define processing with teams and attorneys and collaborate across agencies/divisions. With Evidence Management, investigators can log and triage evidence metadata \(digital, physical, testimonial\)​ and maintain an audit trail \(Chain of Custody logging\), as well as draft, review, and create reports with supporting evidence​​.
 
--   **[Task Tab and Field Service Management case escalation in Investigative Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-icm.md)**
+-   **Task Tab and  case escalation in **
 
-Use the Tasks tab in the investigative case record to view and create investigative tasks directly within the case context. Use the **Create Work Order** to escalate a case directly to an Field Service Management work order without leaving the ICM workspace​​.
+Use the Tasks tab in the investigative case record to view and create investigative tasks directly within the case context. Use the **Create Work Order** to escalate a case directly to an  work order without leaving the  workspace​​.
 
--   **[ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md)**
+-   ****
+-   **Use  Skills to create case narratives and screen documents**
 
-The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available:
+Complete case narratives and make refinements to investigative case records using  Gen-AI skills. Investigators can streamline case narrative refinement by editing content, adjusting tone, and regenerating the narrative for clarity and completeness.
 
-    -   Foundation: AI basics to deliver insights
-    -   Advanced: AI to boost productivity across relevant use cases
-    -   Prime: Act autonomously with all AI assets, and create your own
-Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents.
-
--   **[Use ServiceNow Otto for Public Sector Digital Services \(PSDS\) Skills to create case narratives and screen documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/now-assist-psds-using.md)**
-
-Complete case narratives and make refinements to investigative case records using ServiceNow Otto for PSDS Gen-AI skills. Investigators can streamline case narrative refinement by editing content, adjusting tone, and regenerating the narrative for clarity and completeness.
-
--   **[Use the Case Narrative Refinement AI Agent to refine case narratives in Investigative Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-na-refine-icm-case-narrative.md)**
+-   **Use the Case Narrative Refinement AI Agent to refine case narratives in **
 
 Produce clear, accurate, and well-structured case narratives using the Case narrative refinement AI agent, embedded within the case record page. This AI agent analyzes existing narratives and related case data to suggest improvements in clarity, structure, tone, and completeness, and highlighting gaps and inconsistencies.
 
--   **[Document Screening AI Skill for Social Benefits Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-ai-skill-doc-screening.md)**
+-   **Document Screening AI Skill for **
 
-Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details using the Document Screening AI Skill in Social Benefits Playbook, part of ServiceNow Otto for Public Sector Digital Services \(PSDS\).
+Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details using the Document Screening AI Skill in , part of .
 
--   **[GOV.UK Developer Toolkit GDS Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-gdsp-overview.md)**
+-   **GOV.UK Developer Toolkit GDS Service Portal**
 
 Launch citizen-facing services using the GOV.UK Developer Toolkit. This collection of pre-built, GDS-compliant portal widgets enables developers and partners to build service portals for UK government agencies. The GOV.UK Developer toolkit includes standardized components such as homepage, FAQs, Registration, Profile, login, case detail, knowledge search, and record producers. Use these components to assemble portals that meet UK accessibility and design standards and comply with GOV.UK Design System patterns. The toolkit is WCAG 2.2AA compliant and supports 400% zoom and reflow.
 
--   **[Granular configuration admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/roles-installed-with-public-sector-digital-services.md)**
+-   **Granular configuration admin roles**
 
-Several new granular admin roles enable admins to complete administrative configuration tasks on the Public Sector Digital Services platform without requiring the full admin role. These granular access roles enable a high-level administrator to define and assign custom roles that contain only the specific permissions a user needs. This decreases the number of users with full administrative power over the instance. For more information on granular admin roles, see [Granular admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/granular-admin-roles.md).
-
-
--   **[Rolling grant approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-gm-rolling-grant-approvals-concept.md)**
-
-Propose awards and declines for any scored subset of applications at any time. The Rolling grant approval feature enhances the Grants management funding workflow, by giving Grant Program Managers the flexibility to propose awards and declines for any scored subset of applications at any time, without waiting for the entire proposal portfolio to complete review. From this release, Grant Program Managers can choose to process funding decisions incrementally as proposals are scored, or continue working in the traditional full-portfolio model.
-
-The feature introduces the Funding Allocation Request as a new record type — an approval packet that groups a subset of proposals for Grant Program Director review. The Grant Program Director can either approve the Funding Allocation Request or reject it, returning all proposals in the batch, regardless of whether they were on the funding or decline track. The proposals in the rejected batch feed back into the Grant Program Manager's working queue, re-entering the funding pool for future review and funding allocation opportunities. The Funding Allocation Requests introduce an alternative to the previous all-or-none approval model and enable continuous, long-running grant programs to operate on a single program record.
-
-Release result letters per proposal for Rolling grant approval scenarios in Grants Management. Once a proposal’s funding or decline decision is approved through its Funding Allocation Request \(FAR\), the corresponding award, decline, or ineligibility letter can be issued to that applicant independently—without waiting for program-wide completion.
-
--   **[GOV.UK Developer Toolkit GDS Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-gdsp-overview.md)**
-
-Launch citizen-facing services using the GOV.UK Developer Toolkit, a collection of pre-built, GDS-compliant portal widgets that developers and partners can use to build service portals for UK government agencies. The GOV.UK Developer Toolkit comes with standardized components \(homepage, FAQs, Registration, Profile, login, case detail, knowledge search, record producers\) that can be used to assemble portals that meet UK accessibility and design standards and are compliant with GOV.UK Design System patterns​. WCAG 2.2AA compliant, and 400% zoom/reflow support has been added.
+Several new granular admin roles enable admins to complete administrative configuration tasks on the  platform without requiring the full admin role. These granular access roles enable a high-level administrator to define and assign custom roles that contain only the specific permissions a user needs. This decreases the number of users with full administrative power over the instance. For more information on granular admin roles, see .
 
 
--   **[Investigative Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-explore-inv-case-management.md)**
+-   ****
 
-Create an investigative case using Investigative Case Management. Investigative Case Management guides investigators through the process of organizing, tracking, and resolving investigations, ​developing case details,​ assigning investigators and team members​, and track evidence with logging and metadata. The following features are available as part of Investigative Case Management:
+Create an investigative case using .  guides investigators through the process of organizing, tracking, and resolving investigations, ​developing case details,​ assigning investigators and team members​, and track evidence with logging and metadata. The following features are available as part of :
 
     -   Entity Management
     -   Evidence Management
 With Entity Management, investigators can create investigative tasks and workflows for investigative activities with automated metadata capture \(time, source, entities, classification\)​, as well as define processing with teams and attorneys and collaborate across agencies/divisions. With Evidence Management, investigators can log and triage evidence metadata \(digital, physical, testimonial\)​ and maintain an audit trail \(Chain of Custody logging\), as well as draft, review, and create reports with supporting evidence​​.
 
--   **Task Tab and Field Service Management case escalation in Investigative Case Management**
+-   **Task Tab and  case escalation in **
 
-Use the Tasks tab in the investigative case record to view and create investigative tasks directly within the case context. Use the **Create Work Order** to escalate a case directly to an Field Service Management work order without leaving the ICM workspace​​.
+Use the Tasks tab in the investigative case record to view and create investigative tasks directly within the case context. Use the **Create Work Order** to escalate a case directly to an  work order without leaving the  workspace​​.
 
--   **[ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md)**
+-   ****
 
-The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available:
+The  now brings you a new AI experience with three licensing tiers available:
 
     -   Foundation: AI basics to deliver insights
     -   Advanced: AI to boost productivity across relevant use cases
     -   Prime: Act autonomously with all AI assets, and create your own
 Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents.
 
--   **Use ServiceNow Otto for Public Sector Digital Services \(PSDS\) Skills to create case narratives and screen documents**
+-   **Use  Skills to create case narratives and screen documents**
 
-Complete case narratives and make refinements to investigative case records using ServiceNow Otto for PSDS Gen-AI skills. Investigators can streamline case narrative refinement by editing content, adjusting tone, and regenerating the narrative for clarity and completeness.
+Complete case narratives and make refinements to investigative case records using  Gen-AI skills. Investigators can streamline case narrative refinement by editing content, adjusting tone, and regenerating the narrative for clarity and completeness.
 
--   **Use the Case Narrative Refinement AI Agent to refine case narratives in Investigative Case Management**
+-   **Use the Case Narrative Refinement AI Agent to refine case narratives in **
 
 Produce clear, accurate, and well-structured case narratives using the Case narrative refinement AI agent, embedded within the case record page. This AI agent analyzes existing narratives and related case data to suggest improvements in clarity, structure, tone, and completeness, and highlighting gaps and inconsistencies.
 
--   **Document Screening AI Skill for Social Benefits Playbook**
+-   **Document Screening AI Skill for **
 
-Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details for case agents using the Social Benefits Playbook with the Document Screening Al Skill, part of ServiceNow Otto for Public Sector Digital Services \(PSDS\).
+Validate large volumes of uploaded documents, verify information, flag issues, and highlight key details for case agents using the  with the Document Screening Al Skill, part of .
 
--   **[Granular configuration admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/roles-installed-with-public-sector-digital-services.md)**
+-   **Granular configuration admin roles**
 
-Several new granular admin roles enable admins to complete administrative configuration tasks on the Public Sector Digital Services platform without requiring the full admin role. These granular access roles enable a high-level administrator to define and assign custom roles that contain only the specific permissions a user needs, decreasing the number of users with full administrative power over the instance. For more information on granular admin roles, see [Granular admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/granular-admin-roles.md).
+Several new granular admin roles enable admins to complete administrative configuration tasks on the  platform without requiring the full admin role. These granular access roles enable a high-level administrator to define and assign custom roles that contain only the specific permissions a user needs, decreasing the number of users with full administrative power over the instance. For more information on granular admin roles, see .
 
 
 </td></tr><tr><td>
@@ -2715,7 +2775,7 @@ ReleaseOps
 
 </td><td>
 
--   **Create a deployment request**
+-   **[Create a deployment request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-a-new-deployment-request.md)**
 
 Begin assessing deployment requests before having to create or select a release. As some assessments can take much longer than the time needed for a release, this feature enables you to start assessments early and speed up your time to deployment.
 
@@ -2837,6 +2897,11 @@ Define and use task plan templates without a Sales Customer Relationship Managem
 Generate reusable orchestration templates with an enhanced conversational AI Agent instead of a flat task list. When no template exists for a product specification, the agent converts an uploaded fulfilment-journey image into a draft template, or proposes one from the closest matching specification's past orders. Product Catalog Managers define dependencies and publish the template, which then automatically orchestrates the current and all future orders for that specification and action.
 
 
+-   **[Changing a product offering within the same product family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/change-offer-same-product-family-somt.md)**
+
+Upgrade or downgrade a customer's product offering within the same product family using a single change order. The existing product inventory is updated instead of being ceased and re-created.
+
+
 </td></tr><tr><td>
 
 Security Incident Response
@@ -2871,7 +2936,21 @@ Self-service and omnichannel engagement for CSM
 
 </td><td>
 
--   **[Enable WebRTC for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
+-   **[Enable the authenticated user flow for WhatsApp](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/enable-direct-whatsapp-authenticated-flow.md)**
+
+Enable requesters to sign in with their ServiceNow account directly from a WhatsApp conversation by using the authenticated user flow:
+
+    -   Receive a link to the ServiceNow login page, log in, and then confirm the account link.
+    -   Enable the authenticated user flow by selecting the **Allow account linking** check box on the provider channel record. The flow is disabled by default.
+    -   Control who can open the account linking page with the `account_linking_confirmation` access control. By default, only users with the **snc\_internal** role can open the page.
+-   **[Shortened source links in WhatsApp synthesized responses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/whatsapp-cloud-api-provider-properties.md)**
+
+View shortened source links in the Sources block of synthesized responses in the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application:
+
+    -   Control shortened links with the new **shorten\_citation\_links** provider property. This property is `true` by default.
+    -   Set the **shorten\_citation\_links** property to `false` to show the original tracked links and get link click metrics. Virtual Agent analytics doesn't record clicks on shortened links.
+
+-   **[Enable WebRTC for Voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
 
 Use the voice call widget to send digits during a call and to call without signing in:
 
@@ -2883,7 +2962,7 @@ Use the voice call widget to send digits during a call and to call without signi
 
 View and track work orders directly in the Consumer Portal \(B2C\) using the new Work Orders page.
 
--   **[Enable WebRTC for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
+-   **[Enable WebRTC for Voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
 
 Customers can now make voice calls directly from portal pages or the Engagement Messenger. Call context stays intact as customers navigate between pages. These calls connect to AI Voice Agents to deliver conversational voice experiences without relying on contact center platforms.
 
@@ -2904,7 +2983,7 @@ Control whether service subscriptions can bypass "Available for" user criteria o
 
 The property controls this behavior with the following two modes:
 
-    -   require\_criteria: Prevents access to users who don't meet the item's criteria, even if they are subscribed to the parent service offering.
+    -   require\_criteria: Helps prevent access to users who don't meet the item's criteria, even if they are subscribed to the parent service offering.
     -   allow\_bypass: Preserves existing behavior that means users gain access through the "Available for" user criteria. "allow\_bypass" is a default value.
 -   **[Migration from Core UI to Angular portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/migrate-core-ui-to-angular-catalog-exp.md)**
 
@@ -3076,7 +3155,7 @@ Build funnels, cohorts, and retention reports, and drill down from aggregate cha
 
 Register ServiceNow Arc as a managed AI system in Control Tower to monitor its use across your organization. Sessions and traces flow into Control Tower, where each trace receives quality, safety, and risk assessment scores. You can drill down from a session to its individual steps, including tool calls and policy decisions.
 
--   **Kill switch and heartbeat monitoring in Control Tower**
+-   **[Kill switch and heartbeat monitoring in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/cowork-architecture-arc.md)**
 
 Monitor and control ServiceNow Arc across your organization from Control Tower. The fleet view shows who installs ServiceNow Arc and who is active. Heartbeat monitoring checks each installation at regular intervals and flags any that stop responding, so you can find offline installations before they affect users. If an agent takes unsafe actions, use the kill switch to stop them from escalating. The kill switch revokes credentials and terminates running actions.
 
@@ -3162,6 +3241,23 @@ Reduce manual software spend classification with AI-powered detection. The Softw
 ServiceNow Otto for Virtual Agent
 
 </td><td>
+
+-   **[Manage the disambiguation attribute and default settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/nava-configure-disambiguation-manually.md)**
+
+Manage disambiguation through the new attribute for ServiceNow Otto for Virtual Agent for premium chat. For premium chat, disambiguation is now manageable at the assistant level rather than the instance level. The new **disambiguation\_enabled** attribute, found in the Now Assist Deployment Config Attributes \[sys\_now\_assist\_deployment\_config\_attributes\] table, is configurable per assistant and defaults to on for new premium chat customers. For new enhanced or standard chat customers, disambiguation that is still controlled by the **sn\_aia.type\_2\_disamb** property now defaults to `high`. This property is also automatically set to `high` if you uninstall and reinstall the ServiceNow Otto AI Agents plugin.
+
+-   **[Display your assistant on a portal, channel, or mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/display-assistant-portal-channel.md)**
+
+For new customers, eligible display experiences \(portals, channels, and mobile apps\) default to premium chat. If premium chat isn’t an eligible option for a display experience, such as some legacy portals, the default is enhanced chat.
+
+-   **[Assistant assessment check results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/assistant-health-check-results.md)**
+
+Evaluate the AI readiness of your assistant. Assessment checks find configuration problems that affect answers, chat display, and upgrades. Each check has a rating \(Critical, Warning, or Passing\), and each check links to the place where you can fix it.
+
+-   **[Test a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/test-assistant.md)**
+
+When you test a premium chat assistant, the test panel opens in the new Lux UI.
+
 
 -   ****
 -   **[New features for premium chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/nava-integrated-chat.md)**
@@ -3262,9 +3358,9 @@ Calculate and adjust transaction pricing directly from a quote.
     -   Set automatic pricing behavior by stage. For example, enable automatic reprice in **Draft** stage, but disable for **Order Submitted** stage.
     -   Adjust prices manually. Apply a fixed-amount or percentage discount or uplift to a line or the header total. Each adjustment is preserved as a distinct input and tracked for audit.
     -   Apply automatic price adjustments. Use rules such as volume tiers, promotions, and contracted discounts during a pricing call. A manual adjustment always takes precedence over an automatic one on the same line or header.
--   **Configure ServiceNow Quote Experience through Guided Setup**
+-   **[Set up ServiceNow CPQ Configurator and ServiceNow Quote Experience using guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/guided-setup.md)**
 
-Set up ServiceNow Quote Experience directly from the Guided Setup for CPQ Integration. Configure it alongside the rest of your ServiceNow CPQ integration in a single guided flow, instead of configuring components separately.
+Set up ServiceNow Quote Experience directly from the Guided Setup for ServiceNow CPQ Integration. Configure it alongside the rest of your ServiceNow CPQ integration in a single guided flow, instead of configuring components separately.
 
 
 </td></tr><tr><td>
@@ -3297,11 +3393,11 @@ ServiceNow Vault
 
 </td><td>
 
--   **Agentic classification for ServiceNow assets**
+-   **[Agentic classification for ServiceNow assets through Workflow Data Fabric](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-classify-servicenow-assets.md)**
 
 Classify sensitive data across a large table estate without labeling each column by hand. Select a category of ServiceNow assets in the Data Catalog, and the agent recommends a data class for each column in scope, with the reason for each recommendation. Recommendations are based on schema metadata, such as table and column names and any existing classifications. Review the recommendations and then confirm to apply them. The classifications appear on the data assets after the next ServiceNow metadata collector run.
 
--   **Vault coverage report email**
+-   **[Vault coverage report email](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/vault-email-notifications.md)**
 
 Stay informed about how much of your sensitive data is protected with a Vault coverage report email. Active administrators receive it on the last Monday of each month. The email is sent only when Vault finds sensitive columns on your instance.
 
@@ -3310,17 +3406,13 @@ Stay informed about how much of your sensitive data is protected with a Vault co
 
 Reduce the time you spend interpreting individual charts by reading an AI-generated summary of your data security, with a recommended next step for each area. Insights appears at the top of the Vault console home page and reports on data discovery, classification, and data protection.
 
--   **[Field encryption and auto-generate access policies agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/now-assist-vault-field-encryption-access-policies.md)**
+-   **Field encryption and auto-generate access policies agentic workflow**
 
 Keep encrypted fields readable for the roles that need them by creating the module access policies as part of field encryption. Request encryption for a table field, review the roles that currently have access to it, and confirm the final list. The workflow creates a module access policy for each confirmed role and then encrypts the field, so you no longer review access control lists or Access Observer logs to build the role list yourself.
 
 -   **[Zero Trust Access default policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/vault-default-policies-configs.md)**
 
 Protect access to data from the start by automatically applying default step-up authentication policies when you install Zero Trust Access with ServiceNow Vault. Review these default policies at any time from Vault Console.
-
--   **[Code signing activity metrics in Vault Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/vault-tools.md)**
-
-Monitor code signing activity across your instance by tracking the create, update, and delete operations applied to code signing enabled records over the past week, and see which tables have the most such records.
 
 -   **[Log Export Service export monitoring widget](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/vault-tools.md)**
 
@@ -3333,6 +3425,17 @@ Discover and install ServiceNow Vault from Admin Home. Instances with a ServiceN
 -   **Vault onboarding email notification**
 
 Receive an email notification when ServiceNow Vault onboarding completes on your instance.
+
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+-   **Conversational product setup and configuration**
+
+Use the conversational interface with Setup Agent to get AI-assisted product setup and configuration guidance, including reviewing and approving proposed configuration changes.
 
 
 </td></tr><tr><td>
@@ -3363,6 +3466,11 @@ With Smart Assessment version 23.0.2, you can review a log of every response, ju
 Software Asset Management
 
 </td><td>
+
+-   **[Identify SaaS software installs without subscriptions using a new predefined report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/installs-without-matching-subs-report.md)**
+
+Address SaaS governance gaps using the new predefined report in the Software Asset Management application to identify SaaS software installs not linked to a user subscription and users with installs but no active subscription. Filter and export the report data to support SaaS governance and inventory cleanup. Refresh report data on demand or on a schedule to keep the results current.
+
 
 -   **[Manage licenses for Zoom Workplace offerings with the expanded Zoom SaaS integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/integrate-with-zoom.md)**
 
@@ -3608,10 +3716,6 @@ Change who an Explicit Block policy blocks, what they're blocked from using, or 
 
 Scope an Explicit Block policy to a department so everyone in that department is blocked from a specific AI agent, model, or domain.
 
--   **[Use new role to contain AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-manage-ai-agents-using-kill-switch-protocol.md)**
-
-Perform AI agent containment \(kill switch\) with the AI Security Operator role. You can deactivate an AI agent without requiring full AI Steward–level access.
-
 -   **[Check whether the Security Analyzer agent is enabled](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/plat-ai-aict-security-analyzer-agent-ai-agent.md)**
 
 Check the status of the Security Analyzer agent which determines security event severity and insights for your top recommendations, data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation metrics. Available on the Security Insights tab in Settings &gt; Rules and templates &gt; Security.
@@ -3620,7 +3724,7 @@ Check the status of the Security Analyzer agent which determines security event 
 
     -   Associate AI systems with business applications whether you use Enterprise Architecture Workspace. The new Enterprise Architecture for AICT plugin stores these associations in its own data model and installs automatically as a dependency of AI Control Tower Core \(app-ai-governance\) application.
     -   Select business applications while creating an AI system in AI Control Tower. View AI adoption across your business application portfolio on the new **Business portfolio** tab in the AI Control Tower workspace homepage.
-For more information, see [AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)&gt;.
+For more information, see [Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)&gt;.
 
 -   **[Cost types and sub-vendor rates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mc-ai-cost-types-and-sub-vendor-rates.md)**
 
@@ -3709,7 +3813,7 @@ Analyze exactly the period you need by specifying an exact start and end date, u
 
 Use AI security posture metrics to identify potential configuration issues in AI agents, tools, MCP servers, and system prompts that could lead to security risk.
 
--   **[AI Inventory Intelligence Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
+-   **[Enriching asset data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/inventory-intelligence-agent.md)**
 
 AI Inventory Intelligence Agent automatically analyzes the AI asset inventory, identifies assets with incomplete metadata, and generates enrichment recommendations to improve data quality and governance readiness.
 
@@ -3717,7 +3821,7 @@ AI Inventory Intelligence Agent automatically analyzes the AI asset inventory, i
     -   The Microsoft connector introduces the A365 agent platform to discover and import AI assets into ServiceNow AI Control Tower.
 -   **[Client registration and AI Gateway setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/client-registration.md)**
     -   The MCP and CIMD registered clients can be edited to update their configuration from the AI Gateway Setup tab.
--   **[Updated playbooks for governing managed assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/dynamic-playbooks-for-governing-managed-assets.md)**
+-   ****
 
 Manage AI assets through structured life cycle workflows using the updated playbooks. These playbooks automate governance tasks, route approvals, and track compliance requirements across onboarding, maintenance, and retirement phases. Use the **Review and switch** button to review the effect on your existing playbooks, flows, and subflows before switching to the new playbook.
 
@@ -3776,6 +3880,17 @@ These fields in the supplier list are available regardless of whether Relish is 
 
 </td></tr><tr><td>
 
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   **[Use Surveys for EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/use-surveys-employeeworks.md)**
+
+Answer the questions in a survey assigned to you, save your progress, and submit your responses.
+
+
+</td></tr><tr><td>
+
 System Localization
 
 </td><td>
@@ -3801,6 +3916,27 @@ Accessing the formula editor in Table Builder now requires the formula\_read rol
 Telecommunication Network Inventory
 
 </td><td>
+
+-   **[IP addresses allocation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/exploring-ip-addresses-allocation.md)**
+
+The IP Address Allocation change request now follows the hierarchy of IP Address Blocks, IP Network Subnets, and Allocated IP addresses. On the change task, you can create an IP Address Block, create an IP Network Subnet under a parent block or subnet, or convert the CIDR of an IP Network Subnet to Allocated IP addresses. Each operation supports IPv4 and IPv6, and the form checks the CIDR, Managed Network, uniqueness, and active state of the parent or subnet before it creates a record.
+
+-   **[Create an IP Network Subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/create-an-ip-subnetwork-by-using-a-change-request.md)**
+
+When you create an IP Network Subnet by using a change request, you can select Create IP Address Record to also create one IP Address record that represents the subnet and is linked to it by a Contains relationship.
+
+-   **[Add or modify multiple equipment in a rack space](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/add-equipment-shelf-rack-slot.md)**
+
+Add a shelf to a rack and place multiple equipment on it in a single change task, or place and remove equipment on a shelf that is already in the rack. A shelf is a horizontal platform or tray mounted inside a server or network rack to hold equipment. Choose the shelf start position and the number of rack units to reserve. The form shows how many contiguous rack units are available and does not let you reserve more than that.
+
+-   **[Visualizing a rack or cabinet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/visualization-of-rack.md)**
+
+Set the numbering direction of rack units for an individual rack or cabinet. Previously, you could set the direction only on the rack model. When you create a rack or cabinet by using a change request, select Bottom to top or Top to bottom in the Rack Slot Sequence field, or leave the field empty to use the direction of the rack model. The rack view then numbers the rack units in that direction.
+
+-   **[Inventory number allocation fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/inventory-number-allocation-fields.md)**
+
+Record the carrier for an individual telephone number, which helps when a ported-in or ported-out number has a different carrier than its block. The Telephone Number Carrier field is optional. It appears as a column in the telephone number list and on the Network Inventory form view. In the Network Inventory Workspace list, the column is not shown by default; you can add it by using Edit List. Telephone numbers that belong to a block have this field empty by default, and their carrier still comes from the block.
+
 
 -   **[Viewing rack or cabinet equipment details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/viewing-rack-or-cabinet-equipment-details.md)**
 
@@ -3829,29 +3965,6 @@ Perform Suspend, Resume, Disconnect, and Modify actions on a child product inven
 -   **[Party Relationship Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/c360-prc-overview.md)**
 
 View the network of entities connected to a consumer or account, including billing accounts, sold products, related parties, and active cases as an interactive node map from any Telecommunications Customer 360 record page.
-
-
-</td></tr><tr><td>
-
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   **[Elastic event pull connectors for MPN](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/configure-mpn-connectors-for-events-and-metrics.md)**
-
-Collect metrics, including latency KPIs, from Nokia Med, Elastic, Prometheus, and Netcool KPI domains using a configurable Mobile Private Network \(MPN\) pull connector. Published metrics feed assurance monitoring and analytics.
-
--   **[MPN Latency Metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/mpn-latency-dashboard.md)**
-
-Monitor UE-to-switch latency and related KPIs across MPN-connected devices with combined and per-KPI trend views, an instance summary table, and a last-recorded-value panel.
-
--   **[Security log collection for MPN](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/configure-security-log-collection-for-mpn.md)**
-
-Collect MPN security logs with an out-of-box Health Log Analytics Elasticsearch data input. Raw logs are converted into structured log records for triage and analysis.
-
--   **[MPN health status collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/configure-mpn-rag-status-collection.md)**
-
-Collect and aggregate red/amber/green health status from MPN Elastic index data at the tower and site level. Customize rules for calculating status based on your requirements.
 
 
 </td></tr><tr><td>
@@ -3913,6 +4026,27 @@ Observables are extracted from STIX indicator pattern values during ingestion, a
 Unified Security Exposure Management \(USEM\)
 
 </td><td>
+
+-   **[Prioritize remediation based on your organization's urgency](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-prioritization-rules.md)**
+
+The Priority Calculator enables Vulnerability Managers to dynamically assign remediation priorities based on configurable prioritization rules that consider multiple risk factors and business context. For example, two findings with High severity may receive different priorities \(P1 and P2\) depending on factors such as internet exposure, Cybersecurity and Infrastructure Security Agency \(CISA\) Known Exploited Vulnerabilities \(KEV\) status, and asset criticality. Prioritization rules help your organization align remediation urgency with business risk and service level agreement \(SLA\) requirements.
+
+-   **[Recalculate remediation target date on assignment group change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-remediation-target-rules.md)**
+
+Vulnerability Managers can now configure the remediation target dates to automatically recalculate when a finding is reassigned to a different assignment group. This ensures that the newly assigned team receives an updated remediation target date based on the applicable SLA, avoiding inherited overdue or unrealistic target dates and providing sufficient time to remediate the finding.
+
+-   **[Retrieve Qualys host detections using the Host Detection V2 integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/c_QualysVulnIntegration.md)**
+
+Host Detection Integration V2 and Comprehensive Host Detection Integration V2 retrieve host vulnerability detections from Qualys through the Qualys VMRS Host List Detection API. They support the same filters and workflows as the original integrations and write the same records, so your downstream rules keep working. V2 continues from the last run of the original integration, so you don't need to run a full pull. Comprehensive V2 retrieves detections of all statuses on a weekly schedule. V2 reduces the page size automatically when a page is too large, and fails a run instead of skipping data. It holds detections for hosts that aren't in your instance yet and applies them in a later run. V2 is optional, and the V2 integrations are inactive after you upgrade, so your existing integrations keep running until you choose to switch.
+
+-   **[Data flow diagram for scanner integrations in the unified exposure pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/review-usem-integrations.md)**
+
+Get a visual insight into your scanner integrations and track the data across multiple ingestion stages. Each scanner is displayed as a node with its findings and asset counts.
+
+-   **[Wiz AI Service Graph Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/wiz-ai-sgc.md)**
+
+This integration imports AI inventory data from Wiz and populates the CMDB in your ServiceNow AI Platform instance. In addition to inventory data, this integration imports critical security metrics related to AI vulnerabilities and configuration issues into AI control tower.
+
 
 -   **[Unified exposure pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/integrating-usem.md)**
 
@@ -3997,6 +4131,11 @@ Vulnerability Response
 
 </td><td>
 
+-   **[Recalculate remediation target date on assignment group change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-remediation-target-rules.md)**
+
+Vulnerability Managers can now configure the remediation target dates to automatically recalculate when a finding is reassigned to a different assignment group. This ensures that the newly assigned team receives an updated remediation target date based on the applicable SLA, avoiding inherited overdue or unrealistic target dates and providing sufficient time to remediate the finding.
+
+
 -   **[Schedule patch deployments through Change Request approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/vr-ws-patch-schedule-change-request.md)**
 
 Route patch deployments scheduled from remediation tasks through Change Request approval for Microsoft SCCM and HCL BigFix integrations. This lets you align patch deployment for critical vulnerabilities with your organization's change management approval process, and optionally deploy the patch automatically once the change is approved.
@@ -4077,5 +4216,5 @@ Improve security for search with Zing's support for column-level query\_range re
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

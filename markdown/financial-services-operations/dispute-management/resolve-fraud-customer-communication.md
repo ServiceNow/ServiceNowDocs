@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Investigation, Resolving disputes without network integration, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Investigate, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage customer communication
@@ -50,15 +52,15 @@ When you select the **Decline dispute transaction** option in the **Detect frien
 
     -   When the customer decision is accepted, provide **Customer feedback** and select **Mark complete**. The dispute is marked as **Closed Complete**.
     -   When the customer decision is denied, provide the **Customer feedback**. In the **Action** section, select one of the following.
-<table id="choicetable_mzh_qdg_w2c"><thead><tr><th align="left" id="d62242e223">
+<table id="choicetable_mzh_qdg_w2c"><thead><tr><th align="left" id="d64090e225">
 
 Final action
 
-</th><th align="left" id="d62242e226">
+</th><th align="left" id="d64090e228">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d62242e232">
+</th></tr></thead><tbody><tr><td id="d64090e234">
 
 **Decline dispute transaction**
 
@@ -69,7 +71,7 @@ Steps
 
 The transaction is marked as**Closed Rejected**.
 
-</td></tr><tr><td id="d62242e261">
+</td></tr><tr><td id="d64090e263">
 
 **Issue credit and write-off**
 
@@ -83,7 +85,7 @@ The **Issue credit** activity is displayed.
 3.  Provide the final credit and select **Close task**. The task is marked as **Closed Complete.**
 
 
-</td></tr><tr><td id="d62242e298">
+</td></tr><tr><td id="d64090e300">
 
 **Proceed with dispute**
 
@@ -99,5 +101,5 @@ The next activity **Report fraud** is displayed.
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Investigating a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-a-dispute.md)
+**Parent Topic:**[Investigate stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-stage.md)
 

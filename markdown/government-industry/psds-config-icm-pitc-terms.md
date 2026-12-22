@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-04-07"
 reading_time_minutes: 1
 breadcrumb: [Evidence Management, Investigative Case Management, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure terms and conditions for sign and submit in Investigative Case Management

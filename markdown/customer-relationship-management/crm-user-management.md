@@ -5,9 +5,10 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-relationship-management/crm-user-management.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
 breadcrumb: [Data foundations, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # User management
@@ -69,7 +70,7 @@ The contributor users feature enables three capabilities: service organizations 
 
 ## Account teams
 
-Account teams bring together employees and customer contacts who fulfill specific roles in supporting a particular account. Teams are built using responsibility definitions, named roles that the administrator creates and assigns to team members. There are two types of responsibility definitions: one for employees \(internal users\) and one for contacts \(external users\).
+Account teams bring together employees and customer contacts who fulfill specific roles in supporting a particular account. Teams are built using responsibility definitions, named roles that the administrator creates and assigns to team members. A responsibility definition's **Type** can be User, Contact, Consumer, Account, or None. For account teams, use User for employees and Contact for customer contacts. For more information, see [Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md).
 
 After responsibility definitions are created, the customer service manager can build an account team by selecting an account, choosing a role, and assigning it to an employee. The manager can also add a contact relationship to an account by selecting a role and assigning it to a contact. Account team members with an account manager responsibility can view information and perform actions on behalf of the account, such as creating or updating cases from the customer portal.
 

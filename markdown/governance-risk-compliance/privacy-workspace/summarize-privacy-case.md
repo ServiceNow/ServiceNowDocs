@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Case summarization for privacy cases, ServiceNow Otto for Privacy Management, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Summarize a privacy case using the GRC case summarization skill
@@ -29,8 +31,6 @@ Role required:
 
 
 ## About this task
-
-**Important:** This skill is turned on by default if you have ServiceNow Otto for Privacy Management installed. The skill is automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
 
 Privacy cases can involve multiple coordinators, complex activity logs, and breach assessments. The GRC case summarization skill generates a concise AI summary of key case details, so assignees and approvers can quickly understand the context and support efficient decision-making.
 
@@ -58,15 +58,15 @@ If the **Summarize** option isn’t visible, an admin has to activate the skill 
 
 7.  Review the summary and complete any of the following options.
 
-<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d73007e224">
+<table id="choicetable_szp_rjg_d2c"><thead><tr><th align="left" id="d73460e213">
 
 Option
 
-</th><th align="left" id="d73007e227">
+</th><th align="left" id="d73460e216">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d73007e233">
+</th></tr></thead><tbody><tr><td id="d73460e222">
 
 **Edit or save the summary**
 
@@ -78,7 +78,7 @@ Description
 
 Once saved to the case record, the summary appears in the **Overview** tab and in the **Activity** stream of the **Details** tab.
 
-</td></tr><tr><td id="d73007e271">
+</td></tr><tr><td id="d73460e260">
 
 **View information about the summary**
 
@@ -88,7 +88,7 @@ Select the information icon \(\[Omitted image "icon-more-info.png"\] Alt text: I
 
  **"AI summarized this using the record details. Check it for accuracy."**
 
-</td></tr><tr><td id="d73007e293">
+</td></tr><tr><td id="d73460e282">
 
 **Expand or collapse the summary card**
 
@@ -98,7 +98,7 @@ Select **View less** to partially collapse the summary, or **View more** to expa
 
  Alternatively, select the **Expand card** icon \(\[Omitted image "fc923297d922f8feecd41ff05633d87503be955b.png"\] Alt text: Expand icon.\) or **Collapse card** icon \(\[Omitted image "0379e068abd4b6e5a7faa8b8b73be389bf9d654d.png"\] Alt text: Collapse icon.\) next to **Share to case summary** to fully expand or collapse the summary.
 
-</td></tr><tr><td id="d73007e335">
+</td></tr><tr><td id="d73460e324">
 
 **Provide feedback**
 
@@ -108,7 +108,7 @@ Select the helpful icon \(\[Omitted image "eb84c9cf841a8106fbaa476934d4c49d0a57b
 
  **Note:** User feedback doesn't affect future LLM outputs. It’s collected by ServiceNow® for internal quality monitoring only.
 
-</td></tr><tr><td id="d73007e367">
+</td></tr><tr><td id="d73460e356">
 
 **Copy the summary**
 
@@ -116,7 +116,7 @@ Select the helpful icon \(\[Omitted image "eb84c9cf841a8106fbaa476934d4c49d0a57b
 
 Select the copy icon \(\[Omitted image "1f1a125241db9fd10a9e3c4a3ac5f93293f2fa74.png"\] Alt text: Copy icon.\) to copy the summary to the clipboard.
 
-</td></tr><tr><td id="d73007e385">
+</td></tr><tr><td id="d73460e374">
 
 **Regenerate the summary**
 

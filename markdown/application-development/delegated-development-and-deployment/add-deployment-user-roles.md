@@ -1,20 +1,20 @@
 ---
 title: Add deployment user roles
-description: A system administrator can assign user roles to specific personnel that allow them to perform first application installations only, or install and upgrade applications in a local instance.
+description: Assign user roles to specific users to perform first application installations only, or install and upgrade applications in a local instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/delegated-development-and-deployment/add-deployment-user-roles.html
 release: brazil
 product: Delegated Development and Deployment
 classification: delegated-development-and-deployment
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [User roles, Configure, Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [User roles, Configure, Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Add deployment user roles
 
-A system administrator can assign user roles to specific personnel that allow them to perform first application installations only, or install and upgrade applications in a local instance.
+Assign user roles to specific users to perform first application installations only, or install and upgrade applications in a local instance.
 
 ## Before you begin
 
@@ -28,11 +28,11 @@ Role required: admin
 
 2.  In the **Roles** related list, select **Edit**.
 
-3.  In the **Collection** list, select the desired deployment roles, and then select **Add**.
+3.  In the **Collection** list, select the deployment roles to assign, and then select **Add**.
 
 <table id="table_rng_dtq_jdb"><thead><tr><th>
 
-User Role
+User role
 
 </th><th>
 
@@ -46,7 +46,7 @@ sn\_appclient.app\_client\_company\_installer
 
 Allows a designated person to perform first-time installations of applications displayed on the Application Client page that contain the same company as the current instance. A user with this role cannot install an application for another company. For example, applications for ABC Company and XYZ Company display on the Application Client page. A user with this role can only install XYZ Company applications when logged in to a XYZ Company instance. The user cannot install applications for ABC Company.
 
- **Note:** While this role does not grant a user the ability to upgrade applications, the system auto-adds a delegated developer upgrade role after the user does a first-time installation. The user can then perform upgrades for the application in the local instance. For more details, see System-managed developer and deployment roles.
+ **Note:** While this role does not allow a user to upgrade applications, the system auto-adds a delegated developer upgrade role after the user does a first-time installation. The user can then perform upgrades for the application in the local instance. For more information, see [System-managed developer and deployment roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/delegated-development-and-deployment/delegated-dev-deploy-user-roles.md).
 
 </td></tr><tr><td>
 

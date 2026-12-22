@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Enable communication channels, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Virtual Agent for Public Sector Digital Services

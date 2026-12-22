@@ -1,16 +1,16 @@
 ---
-title: Plugin information for all Brazil features and products
+title: Plugin information
 description: Cumulative release notes summary on plugin information for Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-plugin-info.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 12
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Plugin information for all Brazil features and products
+# Plugin information
 
 Cumulative release notes summary on plugin information for Brazil features and products.
 
@@ -204,6 +204,14 @@ ServiceNow Arc \(sn\_app\_cowork\): Provides the Arc policy, approval, and confi
 
 </td></tr><tr><td>
 
+ServiceNow Otto for Virtual Agent
+
+</td><td>
+
+ \(\): 
+
+</td></tr><tr><td>
+
 Software Asset Management
 
 </td><td>
@@ -320,6 +328,14 @@ Service Operations Workspace for ITSM
 </td><td>
 
 Migration Utility for Service Operations Workspace \(sn\_sow\_migration\) is deprecated: There is no replacement for this plugin.
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Virtual Agent
+
+</td><td>
+
+ \(\): 
 
 </td></tr><tr><td>
 
@@ -467,6 +483,8 @@ ServiceNow Otto for Virtual Agent
 
 </td><td>
 
+ \(\): Planned for deprecation in . 
+
 Conversational Analytics \(com.sn.conversational.analytics\): Replace with Assistant Analytics.
 
 </td></tr><tr><td>
@@ -546,8 +564,10 @@ ServiceNow Otto for Virtual Agent
 
 </td><td>
 
+ \(\): 
+
 Conversational Integration with Apple Messages for Business \(com.sn.va.abc.adapter\): Deprecation of NLU functionality and migration to LLM support.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

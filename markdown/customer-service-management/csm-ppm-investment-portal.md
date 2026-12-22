@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrating with Customer Project Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Service Investment Portal
@@ -19,5 +21,5 @@ Use the CSM Investment Portal to do the following:
 -   Add CSM-specific columns to investment boards
 -   Add filters to CSM-specific columns on investment boards
 
-You can view both customer projects and IT projects in the IT Investment Portal. For more information, see [Investment Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/investment-portal.md) in the Project Management documentation.
+You can view both customer projects and IT projects in the IT Investment Portal. For more information, see Investment Portal in the Project Management documentation.
 

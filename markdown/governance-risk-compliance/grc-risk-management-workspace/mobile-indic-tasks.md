@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assign Risk Management indicator tasks with the GRC Mobile application
@@ -64,15 +66,15 @@ Assign an Indicator Task from the list of records. Alternatively, view the detai
 
     \[Omitted image "mobile-risk-indc-task-record.jpg"\] Alt text: Indicator task record details.
 
-<table id="choicetable_qrs_kqz_13b"><thead><tr><th align="left" id="d444208e235">
+<table id="choicetable_qrs_kqz_13b"><thead><tr><th align="left" id="d449424e237">
 
 Option
 
-</th><th align="left" id="d444208e238">
+</th><th align="left" id="d449424e240">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d444208e244">
+</th></tr></thead><tbody><tr><td id="d449424e246">
 
 **Details tab**
 
@@ -80,7 +82,7 @@ Description
 
 With the Details tab selected, to assign the record, at the top right of the screen, tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon\). Follow the steps described in the preceding table.
 
-</td></tr><tr><td id="d444208e259">
+</td></tr><tr><td id="d449424e261">
 
 **Activity Stream tab**
 
@@ -90,7 +92,7 @@ With the Activity Stream tab selected, choose one to continue.-   View work note
 -   At the top right of the screen, tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Top menu icon.\). Tap Assign. On the screen that is displayed, tap a user. Alternatively, enter text in the Search field. Tap the send icon \(\[Omitted image "mobile\_instances\_send\_droid.png"\] Alt text: Send icon.\) or **Submit** to save and submit your changes.
 
 
-</td></tr><tr><td id="d444208e298">
+</td></tr><tr><td id="d449424e300">
 
 **Tap a screen icon at the bottom of the screen.**
 

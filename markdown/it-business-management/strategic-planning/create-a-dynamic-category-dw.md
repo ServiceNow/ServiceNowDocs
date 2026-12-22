@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 1
 keywords: [dynamic category, custom fields, demand experience, SPM]
 breadcrumb: [Configuring demand experiences, Demand experiences, Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a dynamic category

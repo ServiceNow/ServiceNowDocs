@@ -1,16 +1,18 @@
 ---
-title: Create a compatibility rule
+title: Create a compatibility rule with source conditions
 description: Create a compatibility rule in the product catalog to define the horizontal relationships between your product, service, and resource specifications.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/create-compatibility-rules.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Configuring compatibility rules, Order management, Configure, Sales Customer Relationship Management]
+last_updated: "2026-11-24"
+reading_time_minutes: 2
+breadcrumb: [Compatibility rules, Specifications and product offerings, Building the technical catalog with specifications, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create a compatibility rule
+# Create a compatibility rule with source conditions
 
 Create a compatibility rule in the product catalog to define the horizontal relationships between your product, service, and resource specifications.
 
@@ -20,11 +22,13 @@ Role required: sn\_prd\_pm.product\_catalog\_manager, sn\_prd\_pm\_adv.catalog\_
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Rules** &gt; **Compatibility Rule**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select **New**, and then fill in the fields.
+3.  Navigate to **Rules** &gt; **Compatibility Rule**.
+
+4.  Select **New**, and then fill in the fields in the Compatibility Rule section.
 
 <table id="table_db1_lb1_stb"><thead><tr><th>
 
@@ -56,7 +60,7 @@ Description
 
 </td><td>
 
-Description of the compatibility rule.
+Optional description of the compatibility rule.
 
 </td></tr><tr><td>
 
@@ -66,7 +70,7 @@ State
 
 State of the compatibility rule:-   **Draft \(Default\)**
 
-Unpublished draft compatibility rule that is created when you fill in the fields and submit the compatibility rule.
+Unpublished draft compatibility rule that is created when you fill in the fields and save the compatibility rule.
 
 -   **Published**
 
@@ -84,25 +88,41 @@ Rule
 
 </td><td>
 
-Name of the compatibility rule based on the source configuration. Displays when the rule is saved.
+Read-only name that is filled in automatically after you save the rule, for example, Compatibility rule for Home Internet.
 
 </td></tr></tbody>
-</table>4.  In the Source Configuration section, select the product specification to be the source of the compatibility rule.
+</table>5.  In the Source Configuration section, in the **Specification** field, select the product, service, or resource specification that is the source of the rule.
 
-5.  In the Available columns section, select the characteristics.
+6.  In the Available columns list, select the characteristics that you want to use in the rule conditions.
 
-    The selected characteristics are displayed in the Selected columns section.
+    The characteristics move to the Selected columns list. Some characteristics might be selected by default. Characteristics of type array aren't supported in conditions.
 
-6.  Select **Save**.
+7.  Select **Save**.
 
-7.  In the Conditions section, use the condition builder to create one or more conditions to specify the characteristic options used in the compatibility rule.
+    The **Rule** field is filled in, the Conditions section appears below the Source Configuration section, and the **Source Characteristics**, **Compatibility Rule Conditions**, and **Compatibles** tabs become available.
 
-8.  Select **Save**.
+    If a Source Configuration tab appears instead of the Conditions section, the specification uses the older configuration. Define the source with characteristic and option pairs instead. For instructions, see [Define the source specifications in the compatibility rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-define-source-specifications.md).
+
+8.  In the Conditions section, build one or more conditions on the selected characteristics.
+
+    **Note:** Starting with the August 2025 release, how compatibility rules are configured can be controlled by the `sn_prd_pm.enable_fulfillment_rules_with_condition_builder` system property. When the property is set to `true`, the condition builder supports characteristics of type object. When the property is enabled, you can't create a compatibility rule with the condition builder for a specification that already has compatibility rules created without it. Delete those existing rule configurations first; otherwise, your save fails and a message appears.
+
+    1.  In the **Select field** list, select a characteristic.
+
+    2.  In the **Select operator** list, select an operator, such as **is**, **is not**, or **is one of**.
+
+    3.  Select one or more characteristic options as the value.
+
+    4.  To add another condition, select **and** or **or**.
+
+    5.  To add a separate group of conditions, select **New condition set**.
+
+9.  Select **Save**.
 
 
 ## What to do next
 
-[Create compatible records in compatibility rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-create-compatibles.md).
+Create one or more compatibles for the rule, and then publish the rule. For instructions, see [Add compatibles and publish a compatibility rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-create-compatibles.md).
 
-**Parent Topic:**[Configuring compatibility rules for horizontal relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-compatibility-management.md)
+**Parent Topic:**[Compatibility rules for horizontal relationships](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-compatibility-management.md)
 

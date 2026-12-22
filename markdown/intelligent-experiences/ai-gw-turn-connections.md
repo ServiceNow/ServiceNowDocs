@@ -1,6 +1,6 @@
 ---
 title: Turn AI Gateway connections on or off
-description: Stop traffic through AI Gateway, for all MCP servers or for one server, while you investigate an issue, and turn it back on when you're done.
+description: Stop traffic through AI Gateway in Super Intelligence Control Tower, for all MCP servers or for one server, while you investigate an issue, and turn it back on when you're done.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-turn-connections.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [AI Gateway, turn off AI Gateway, MCP server connections]
 breadcrumb: [AI Gateway settings, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Turn AI Gateway connections on or off
 
-Stop traffic through AI Gateway, for all MCP servers or for one server, while you investigate an issue, and turn it back on when you're done.
+Stop traffic through AI Gateway in Super Intelligence Control Tower, for all MCP servers or for one server, while you investigate an issue, and turn it back on when you're done.
 
 ## Before you begin
 

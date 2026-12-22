@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Preview Evidence Files, DLP analyst workspace, Data Loss Prevention Incident Response]
 breadcrumb: [Create a Profile for Proofpoint DLP integration, Data Loss Prevention Incident Response Integration with Proofpoint, Integrate, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Preview evidence files

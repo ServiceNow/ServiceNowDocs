@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [GRC notification redirection, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure GRC notification redirection
@@ -32,15 +34,15 @@ Notification routing rules determine which workspace a user is directed to when 
 
 3.  On the form, fill in the fields.
 
-<table id="choicetable_yhj_ymw_h3c"><thead><tr><th align="left" id="d338610e100">
+<table id="choicetable_yhj_ymw_h3c"><thead><tr><th align="left" id="d341997e102">
 
 Field
 
-</th><th align="left" id="d338610e103">
+</th><th align="left" id="d341997e105">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d338610e109">
+</th></tr></thead><tbody><tr><td id="d341997e111">
 
 **Table**
 
@@ -48,7 +50,7 @@ Description
 
 The table for which notification links are redirected to workspace view.
 
-</td></tr><tr><td id="d338610e118">
+</td></tr><tr><td id="d341997e120">
 
 **Target Workspace**
 
@@ -56,7 +58,7 @@ The table for which notification links are redirected to workspace view.
 
 The workspace to which users are redirected when they select notification links.
 
-</td></tr><tr><td id="d338610e127">
+</td></tr><tr><td id="d341997e129">
 
 **Order**
 
@@ -64,7 +66,7 @@ The workspace to which users are redirected when they select notification links.
 
 The evaluation priority for the routing rule. Lower values are evaluated first when multiple rules exist for the same table.
 
-</td></tr><tr><td id="d338610e136">
+</td></tr><tr><td id="d341997e138">
 
 **Active**
 
@@ -74,7 +76,7 @@ Indicates whether the routing rule is active.
 
  Only active rules apply to notification redirection.
 
-</td></tr><tr><td id="d338610e152">
+</td></tr><tr><td id="d341997e154">
 
 **Table filter**
 

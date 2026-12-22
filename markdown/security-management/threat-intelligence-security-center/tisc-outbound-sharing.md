@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [outbound intel sharing controls, outbound sharing configuration, sharing entities]
 breadcrumb: [Exploring Outbound Intel Sharing, Configuring Threat Intelligence External Sharing, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configuring Outbound Intel Sharing Controls

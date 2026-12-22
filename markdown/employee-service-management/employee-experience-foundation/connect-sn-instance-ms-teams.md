@@ -24,11 +24,11 @@ Role required: External admin \(external\_app\_install\_admin\)
 
 1.  Navigate to **All** &gt; **ServiceNow for Microsoft 365** &gt; **Install Azure apps**.
 
-2.  Click **Connect** to install Microsoft Teams in your instance.
+2.  Select **Connect** to install Microsoft Teams in your instance.
 
     \[Omitted image "install-azure-apps-02.png"\] Alt text: Install Azure apps.
 
-3.  Select the **Consent on behalf of your organization** option to provide the consent for all your users, and click **Accept** button to provide the admin consent.
+3.  Select the **Consent on behalf of your organization** option to provide the consent for all your users, and select **Accept** button to provide the admin consent.
 
     \[Omitted image "sso-activity-notification-admin-consent.png"\] Alt text: Admin consent for the app.
 

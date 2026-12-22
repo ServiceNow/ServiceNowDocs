@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-create-and-run-manual-value-jobs.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create and run manual value jobs
@@ -34,7 +36,7 @@ Some AI systems don't have discovery integration but still need to be managed in
 
 3.  Rerun a scheduled value job.
 
-    1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+    1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
     2.  Navigate to **Settings** &gt; **Rules and Templates** &gt; **Templates** &gt; **Scheduled value jobs**.
 

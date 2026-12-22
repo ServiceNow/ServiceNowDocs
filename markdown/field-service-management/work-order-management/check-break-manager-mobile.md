@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [check break, break status, embedded break, Manager Mobile]
 breadcrumb: [Field Service Manager Mobile, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Check a break in Manager Mobile

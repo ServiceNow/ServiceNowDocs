@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Business and Consumer Portal, Configure portals, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a taxonomy on Business and Consumer Portal to define topics relevant to your users
@@ -42,7 +44,7 @@ For example, topics relevant to an e-commerce site can be orders, returns, payme
 
 6.  On the Edit Members page, move the required taxonomy from **Collection** to the **Taxonomy List**.
 
-    You can also create a taxonomy. For more information, see [Create taxonomy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/create-taxonomy-content.md).
+    You can also create a taxonomy. For more information, see .
 
     **Note:** Only one taxonomy can be associated with a portal.
 
@@ -51,10 +53,10 @@ For example, topics relevant to an e-commerce site can be orders, returns, payme
 
 ## What to do next
 
-Create and associate topics to the new taxonomy and associate catalog items and knowledge articles to the topics created. For details, see [Associate connected content to a topic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/associate-content-to-topics.md).
+Create and associate topics to the new taxonomy and associate catalog items and knowledge articles to the topics created. For details, see .
 
 **Related topics**  
 
 
-[Create and associate topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/create-topics-for-taxonomy.md)
+[bundle-emplsm.create-topics-for-taxonomy]
 

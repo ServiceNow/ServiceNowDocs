@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Amazon Athena Workgroup, Amazon Athena, AWS discovery, AWS patterns, Athena Workgroup pattern discovery]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon Athena Workgroup pattern-based discovery

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Zing indexes words, Zing text indexing and search engine, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Change the query mode of an indexed table
@@ -34,7 +36,7 @@ Once a table is indexed, the data within the table can be searched through the g
 
 3.  Use the combo box to select a **Default query mode**.
 
-<table id="choicetable_rjr_4mz_yy"><tbody><tr><td id="d119990e105">
+<table id="choicetable_rjr_4mz_yy"><tbody><tr><td id="d122458e107">
 
 **Default**
 
@@ -42,7 +44,7 @@ Once a table is indexed, the data within the table can be searched through the g
 
 The default query mode for a table is an AND query.
 
-</td></tr><tr><td id="d119990e114">
+</td></tr><tr><td id="d122458e116">
 
 **AND**
 
@@ -50,7 +52,7 @@ The default query mode for a table is an AND query.
 
 Matches all search terms.
 
-</td></tr><tr><td id="d119990e123">
+</td></tr><tr><td id="d122458e125">
 
 **OR**
 
@@ -58,7 +60,7 @@ Matches all search terms.
 
 Matches one or more search terms.
 
-</td></tr><tr><td id="d119990e132">
+</td></tr><tr><td id="d122458e134">
 
 **AND\_OR**
 

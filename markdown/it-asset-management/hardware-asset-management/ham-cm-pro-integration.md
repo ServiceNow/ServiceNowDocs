@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [HAM integrations, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Hardware Asset Management integration with Contract Management Pro
 
 Use the Hardware Asset Management \(HAM\) and Contract Management Pro integration to perform contract and obligation extraction from signed contract documents.
+
+\[Omitted video\] Description: This video shows how Contract Management Pro \(CM Pro\) integrates with Hardware Asset Management \(HAM\) to extract contract and obligation data with AI and to manage ad hoc obligation tasks.
 
 **Important:** This feature is available only with Hardware Asset Management Prime SKU.
 

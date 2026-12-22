@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Cloud Workspace Account Details, Cloud Workspace Ownership]
 breadcrumb: [Managing cloud accounts, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update cloud account details
@@ -52,9 +54,9 @@ Role required: sn\_itom\_cam.cw\_admin
 
         The Account Owner Changed Notification email is sent to the account owner.
 
-    3.  Select the primary teams from the**Primary Teams** drop-down list.
+    3.  Select the primary teams from the **Primary Teams** drop-down list.
 
-    4.  Select the secondary teams from the**Secondary Teams** drop-down list.
+    4.  Select the secondary teams from the **Secondary Teams** drop-down list.
 
 5.  Propagate the name change to associated cloud assets or stop propagation.
 
@@ -68,7 +70,7 @@ Role required: sn\_itom\_cam.cw\_admin
 
     **Note:**
 
-    If you have a large number of CIs, the propagation might take some time and changes might not be reflected immediately. You can check the progress by accessing the sn\_itom\_cam\_subscription\_account\_batch\_job\_list table and checking the status of "owner\_name" jobs listed in the **Parameters** column.
+    If you have a large number of CIs, the propagation might take some time and changes might not be reflected immediately. You can check the progress by accessing the sn\_itom\_cam\_subscription\_account\_batch\_job\_list table and checking the status of owner\_name jobs listed in the **Parameters** column.
 
 6.  Select the Save icon \(\[Omitted image "save-icon-workspace.png"\] Alt text: save icon\).
 

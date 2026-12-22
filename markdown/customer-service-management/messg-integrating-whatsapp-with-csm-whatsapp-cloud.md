@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Integrating with consumer messaging apps, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating WhatsApp with Customer Service Management using the WhatsApp Cloud API
@@ -147,7 +149,5 @@ For configuration information, see [Configure WhatsApp channel](https://raw.gith
 
 [System properties for configuring WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/direct-cloud-api-system-property-configuration.md)
 
-[Configure Conversational Integration with WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-direct-whatsapp-configure.md)
-
-[Using Conversational Integration with WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-direct-whatsapp-using.md)
+[bundle-convint.messg-direct-whatsapp-configure]
 

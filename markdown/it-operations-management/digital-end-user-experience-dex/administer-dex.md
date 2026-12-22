@@ -12,6 +12,9 @@ reading_time_minutes: 1
 keywords: [dex administration, administration tab]
 audience: administrator
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Digital End User Experience
 ---
 
 # Administering Digital End-User Experience

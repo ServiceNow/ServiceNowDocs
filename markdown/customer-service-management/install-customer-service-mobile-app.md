@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile experience for CSM, Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get started with the Customer Service mobile application
@@ -24,7 +26,7 @@ Role required: sn\_customerservice\_agent or sn\_customerservice\_manager
 
 1.  Depending on your device, go to the Apple App Store or the Google Play Store and download the ServiceNow Agent mobile app.
 
-2.  [Log in to an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/login-end-user.md).
+2.  Log in to an instance.
 
 3.  Tap **Customer Service** to open the application and display the applet launcher.
 
@@ -43,5 +45,5 @@ Customer service agents manage cases and real-time notifications help in taking 
 
 [CSM application overview]()
 
-[Agent mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-experience.md)
+[bundle-mobile.mobile-experience]
 

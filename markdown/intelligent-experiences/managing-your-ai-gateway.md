@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with MCP server records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Managing your AI Gateway
@@ -50,7 +52,7 @@ The Tools sub-tab lists the tools exposed by the MCP server through the AI Gatew
 
 Before MCP server tools are activated, the system scans them to determine whether they pose a potential security threat. Threat categories are based on the OWASP MCP Top 10, the ten most critical MCP-related security vulnerabilities as defined by OWASP. For more information, see [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/).
 
-System properties control whether Now Assist Guardian tool scanning and more advanced scanning are enabled. For more information, see [System properties for Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-reference-system-properties.md).
+System properties control whether Now Assist Guardian tool scanning and more advanced scanning are enabled. For more information, see [System properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-reference-system-properties.md).
 
 |Threat category|Description|
 |---------------|-----------|

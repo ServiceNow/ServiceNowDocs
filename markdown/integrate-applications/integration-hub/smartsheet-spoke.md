@@ -11,6 +11,8 @@ last_updated: "2026-08-31"
 reading_time_minutes: 8
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Smartsheet Spoke
@@ -27,7 +29,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Smartsheet spoke v2.8.0 is the latest version. For version history of the spoke, see [Smartsheet spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-smartsheet.html).
+Smartsheet spoke v2.8.2 is the latest version. For version history of the spoke, see [Smartsheet spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-smartsheet.html).
 
 ## Supported versions
 

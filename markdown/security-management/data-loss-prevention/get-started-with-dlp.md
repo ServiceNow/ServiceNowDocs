@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Get started with DLP Incident Response

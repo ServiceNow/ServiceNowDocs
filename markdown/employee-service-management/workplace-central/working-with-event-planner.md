@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with Event planner
@@ -39,6 +41,8 @@ Open and view the location directory portal from the Event planner home page and
 [Creating custom lists on Workplace Central]()
 
 [Working with Space Planning]()
+
+[Working with Workplace Entity]()
 
 [Working with Space Optimization]()
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Safe Workplace for mobile, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Safe Workplace for mobile

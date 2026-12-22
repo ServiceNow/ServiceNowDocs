@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI skill, ServiceNow Otto, Gen AI, Generative AI, SPM, Strategic Portfolio Management, Refine records]
 breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Improve data quality using the refine records skill
@@ -18,8 +20,6 @@ breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Portf
 Use the refine records skill to shorten or elaborate text in demand records, helping demand managers and users improve clarity and completeness before saving.
 
 ## Before you begin
-
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
 
 If custom roles require access to this skill, update the ACLs \(access control lists\) for those roles.
 

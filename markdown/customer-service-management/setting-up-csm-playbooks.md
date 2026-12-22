@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Playbooks in Customer Service Management
@@ -58,7 +60,7 @@ Playbook experience admin\[playbook\_experience.admin\]
 
 </td><td>
 
-Uses the [Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-agents-and-fulfillers.md) application to create playbook experience records. These records define how playbook activities appear within a playbook.
+Uses the  application to create playbook experience records. These records define how playbook activities appear within a playbook.
 
 </td></tr><tr><td>
 
@@ -105,12 +107,12 @@ Tasks
 
 </td><td>
 
-Workflow Studio is the design environment where playbook owners \(users with the playbook.admin role\) build playbooks. For more information, see the following topics:-   [Exploring Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/exploring-workflow-studio.md)
--   [Getting started with Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/getting-started-processes.md)
+Workflow Studio is the design environment where playbook owners \(users with the playbook.admin role\) build playbooks. For more information, see the following topics:-   Exploring Workflow Studio
+-   Getting started with Playbooks
 
 </td></tr><tr><td>
 
-[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-agents-and-fulfillers.md)
+
 
 </td><td>
 
@@ -180,7 +182,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 **Related topics**  
 
 
-[Interact with Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-agents-and-fulfillers.md)
+[bundle-crworkflow.playbook-agents-and-fulfillers]
 
 [Configure Playbooks for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-playbooks-configuring.md)
 

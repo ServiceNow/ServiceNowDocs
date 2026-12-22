@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [grid view, bulk risk assessment, risk assessment project]
 breadcrumb: [Use, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Perform bulk assessment in grid view
@@ -23,7 +25,7 @@ Role required: sn\_risk\_advanced.risk\_asmt\_project\_reader and sn\_risk\_adva
 
 ## About this task
 
-You can perform the bulk risk assessment either from the Employee Center or Control Tower Workspace.
+You can perform the bulk risk assessment either from the Employee Center or Super Intelligence Control Tower Workspace.
 
 ## Procedure
 
@@ -39,7 +41,7 @@ You can perform the bulk risk assessment either from the Employee Center or Cont
 
 2.  To perform bulk risk assessment from the Control Tower Workspace, do the following:
 
-    1.  Navigate to **All** &gt; **AI Control Tower**.
+    1.  Navigate to **All** &gt; **Super Intelligence Control Tower**.
 
     2.  Open the risk assessment project either from the Tasks list or from the AI asset record.
 

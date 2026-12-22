@@ -1,6 +1,6 @@
 ---
 title: Assets list- managed and unmanaged assets
-description: Learn about the AI assets list, managed and unmanaged assets.
+description: Learn about the AI assets list in Super Intelligence Control Tower, managed and unmanaged assets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/assets-list-managing-and-unmanaging-assets.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Assets list- managed and unmanaged assets
 
-Learn about the AI assets list, managed and unmanaged assets.
+Learn about the AI assets list in Super Intelligence Control Tower, managed and unmanaged assets.
 
 ## Assets list
 

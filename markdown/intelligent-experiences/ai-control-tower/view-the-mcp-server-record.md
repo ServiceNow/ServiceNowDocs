@@ -1,6 +1,6 @@
 ---
 title: MCP server record
-description: Explore the MCP server record and its associated tabs.
+description: Explore the MCP server record in Super Intelligence Control Tower and its associated tabs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/view-the-mcp-server-record.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # MCP server record
 
-Explore the MCP server record and its associated tabs.
+Explore the MCP server record in Super Intelligence Control Tower and its associated tabs.
 
 The MCP server record has the following tabs:
 
@@ -23,7 +23,7 @@ The MCP server record has the following tabs:
 
     **Note:**
 
-    When MCP servers are synced to the AI Gateway with the Control Tower Core \(with Now Assist\), an option appears in Control Tower to start the approval process. However, with Control Tower Pro license version, the button doesn’t appear after the synchronization job runs, and the Lifecycle Status is shown as 'None'.
+    When MCP servers are synced to the AI Gateway with the Super Intelligence Control Tower Core \(with Now Assist\), an option appears in Control Tower to start the approval process. However, with Control Tower Pro license version, the button doesn’t appear after the synchronization job runs, and the Lifecycle Status is shown as 'None'.
 
     This is a known behavior. As a workaround, set the lifecycle phase to "New" and the lifecycle status to "AI Steward review" for the relevant sn\_ai\_governance\_asset\_governance\_details record.
 
@@ -47,7 +47,7 @@ The MCP server record has the following tabs:
 
 3.  **KPIs &amp; Metrics**: Displays the MCP tools observability metrics for each server, which is approved and running. In the KPIs &amp; Metrics tab, the AI steward can view different tools, which have been invoked across gateway usage from different hosts. The tab shows the total number of requests sent, the success rate, and any latency observed.
 
-    **Note:** Similarly, at the [AI Gateway tab in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-gateway-tab.md) tab on the landing page of Control Tower, you can view the various servers that have been used, along with the total number of requests or transactions and the corresponding success rate.
+    **Note:** Similarly, at the [AI Gateway tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower/ai-gateway-tab.md) tab on the landing page of Control Tower, you can view the various servers that have been used, along with the total number of requests or transactions and the corresponding success rate.
 
 4.  **AI Gateway setup**: The AI Gateway setup tab appears only after an MCP server request is approved. From the AI Gateway setup tab, you can pause the AI Gateway transaction of the MCP server and add an MCP Client integration. The AI Gateway tab is accessible for all Control Tower workspace users.
 

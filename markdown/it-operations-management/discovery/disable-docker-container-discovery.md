@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Kubernetes discovery, Docker container, ITOM Licensing V4]
 breadcrumb: [Kubernetes discovery using patterns, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Disable Docker container CI discovery
@@ -34,17 +36,19 @@ By default, the property is set to true and both Docker Container \[cmdb\_ci\_do
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** column, search for `sn_itom_pattern.bring_discovery_container`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.bring\_discovery\_container** system property.
+3.  In the **Name** column, search for `sn_itom_pattern.bring_discovery_container`.
 
-4.  In the **Value** field, enter `false`.
+4.  Select the **sn\_itom\_pattern.bring\_discovery\_container** system property.
+
+5.  In the **Value** field, enter `false`.
 
     To discover both Docker container and Docker image CIs, set the value to `true`.
 
-5.  Select **Update**.
+6.  Select **Update**.
 
 
 ## What to do next

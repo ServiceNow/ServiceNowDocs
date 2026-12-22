@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring plugins and skills in AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable voice input for ServiceNow Otto panel

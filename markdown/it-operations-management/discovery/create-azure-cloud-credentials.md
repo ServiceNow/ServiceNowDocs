@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Discovery for Microsoft Azure, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Azure cloud credentials
@@ -94,15 +96,15 @@ Expiration for the key.**Note:** Your organization may apply policies to restric
 
     -   Management group: Use this option to grant Reader access to all subscriptions under the management group
     -   Individual subscription: Use this option to grant Reader access to a specific subscription only
-<table id="choicetable_fwr_vmt_p3c"><thead><tr><th align="left" id="d695285e358">
+<table id="choicetable_fwr_vmt_p3c"><thead><tr><th align="left" id="d717844e360">
 
 Option
 
-</th><th align="left" id="d695285e361">
+</th><th align="left" id="d717844e363">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d695285e367">
+</th></tr></thead><tbody><tr><td id="d717844e369">
 
 **Management group**
 
@@ -120,7 +122,7 @@ Steps
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d695285e439">
+</td></tr><tr><td id="d717844e441">
 
 **Individual subscription**
 

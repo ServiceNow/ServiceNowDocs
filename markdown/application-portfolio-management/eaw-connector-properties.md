@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2026-05-12"
 reading_time_minutes: 2
 keywords: [connector, connector properties, relationship type, ArchiMate]
-breadcrumb: [Exploring Enterprise Modeling and Visualization in the EA Workspace, Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Exploring Enterprise Modeling and Visualization in the EA Workspace, Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Shape connector properties in Enterprise Modeling and Visualization

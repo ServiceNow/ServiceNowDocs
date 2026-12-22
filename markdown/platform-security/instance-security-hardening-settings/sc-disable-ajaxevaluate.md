@@ -22,7 +22,7 @@ Ensure that the **glide.script.allow.ajaxevaluate** system property is set to **
 
 Elevation to the security\_admin role is required to edit the property.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

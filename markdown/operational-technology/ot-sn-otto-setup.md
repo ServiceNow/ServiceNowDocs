@@ -1,6 +1,6 @@
 ---
-title: ServiceNow Otto for Setup in Operational Technology
-description: For Operational Technology \(OT\), ServiceNow Otto for Setup consolidates the setup processes for OT onto a single page, giving administrators a unified view of their configuration state.
+title: Setup Agent in Operational Technology
+description: For Operational Technology \(OT\), Setup Agent consolidates the setup processes for OT onto a single page, giving administrators a unified view of their configuration state.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/ot-sn-otto-setup.html
 release: brazil
@@ -8,15 +8,17 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Operational Technology Setup, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# ServiceNow Otto for Setup in Operational Technology
+# Setup Agent in Operational Technology
 
-For Operational Technology \(OT\), ServiceNow Otto for Setup consolidates the setup processes for OT onto a single page, giving administrators a unified view of their configuration state.
+For Operational Technology \(OT\), Setup Agent consolidates the setup processes for OT onto a single page, giving administrators a unified view of their configuration state.
 
-## Admin use case for ServiceNow Otto for Setup
+## Admin use case for Setup Agent
 
-Configuring users, groups, and roles for your organization traditionally meant navigating between multiple pages to complete your administrative tasks. With ServiceNow Otto for Setup, administrators can create users, create user groups, and assign roles in a consolidated configuration console.
+Configuring users, groups, and roles for your organization traditionally meant navigating between multiple pages to complete your administrative tasks. With Setup Agent, administrators can create users, create user groups, and assign roles in a consolidated configuration console.
 
 By opening the **Operational Technology** card on the Admin Home, administrators can access the Operational Technology Product Hub and Configuration Console to:
 
@@ -45,12 +47,12 @@ Administrator
 
 </td><td>
 
-Can use ServiceNow Otto for Setup to configure OT users, groups, and role assignments.Administrators can access the Admin Home, Operational Technology Product Hub, and Operational Technology Configuration Console.
+Can use Setup Agent to configure OT users, groups, and role assignments.Administrators can access the Admin Home, Operational Technology Product Hub, and Operational Technology Configuration Console.
 
 </td></tr></tbody>
 </table>## OT workflow
 
-The OT workflow for ServiceNow Otto for Setup moves through organized configuration items to complete.
+The OT workflow for Setup Agent moves through organized configuration items to complete.
 
 1.  Add OT users to your system, edit existing users, and assign multiple users to an OT group.
 2.  Add an OT group to organize users and assign roles per group.
@@ -66,9 +68,9 @@ The OT workflow for ServiceNow Otto for Setup moves through organized configurat
 
 ## What to explore next
 
-To learn more about accessing and using ServiceNow Otto for Setup for OT configuration, see:
+To learn more about accessing and using Setup Agent for OT configuration, see:
 
--   [Access ServiceNow Otto for Setup \(OT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/access-sn-otto-setup-ot.md)
+-   [Access Setup Agent \(OT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/access-sn-otto-setup-ot.md)
 -   [Operational Technology Setup configuration items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/ot-modules-in-sn-otto-setup.md)
 -   [Add OT users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/add-users-sn-otto-setup-ot.md)
 -   [Add an OT assignment group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/add-users-assignment-group-sn-otto-setup-ot.md)

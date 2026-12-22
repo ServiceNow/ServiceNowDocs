@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [content pack, sap, zero copy connector for erp, erp content pack, process extension, predefined sap model, copy content pack model, install content pack, servicenow store]
 breadcrumb: [Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Accelerating SAP integrations with Zero Copy Connector for ERP content packs

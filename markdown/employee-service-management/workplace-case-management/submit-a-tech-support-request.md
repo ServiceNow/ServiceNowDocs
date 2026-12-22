@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Requesting a workplace service, Workplace Case Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a tech support request
@@ -28,15 +30,15 @@ Use the **Tech support** workplace service to request technical assistance for m
 
 1.  Navigate to the portal from one of the following locations.
 
-<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d219690e72">
+<table id="choicetable_presence_dashboard"><thead><tr><th align="left" id="d223555e74">
 
 Location
 
-</th><th align="left" id="d219690e75">
+</th><th align="left" id="d223555e77">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d219690e81">
+</th></tr></thead><tbody><tr><td id="d223555e83">
 
 **Workplace Service Portal**
 
@@ -56,7 +58,7 @@ The portal homepage opens.
 3.  Select **Submit a maintenance request**.
 
 
-</td></tr><tr><td id="d219690e151">
+</td></tr><tr><td id="d223555e153">
 
 **Employee Center**
 

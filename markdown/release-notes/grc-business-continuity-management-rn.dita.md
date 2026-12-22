@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Business Continuity Management release notes

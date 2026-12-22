@@ -130,7 +130,7 @@ Reverse if false
 
 </td><td>
 
-Select the check box to reverse the UI policy if the **Catalog Conditions** statement evaluates to false.
+Select the check box to reverse the UI policy if the **Catalog Conditions** statement evaluates to false.**Note:** When a condition evaluates to false and Reverse if false is selected, the policy reverses only the field actions \(Mandatory, Read only, Visible\) and runs the Script if false. It doesn't reverse the Value action or the Clear the variable value action.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 

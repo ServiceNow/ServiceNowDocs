@@ -11,6 +11,8 @@ last_updated: "2026-08-05"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, configuration, connection]
 breadcrumb: [Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuring Zero Copy Connector for ERP
@@ -34,9 +36,11 @@ Before you use ServiceNow Otto in Zero Copy Connector for ERP, confirm that your
 -   **[Install the ServiceNow Otto for Zero Copy Connector plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-install-the-erp-ai-plugin.md)**  
 Install the ServiceNow Otto for Zero Copy Connector plugin \(sn\_erp\_ai\) to add ServiceNow Otto skills, agentic workflows, and AI agents to Zero Copy Connector for ERP.
 -   **[Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md)**  
-Turn on ServiceNow Otto for Virtual Agent and activate the required conversational skills. Confirm an active LLM connection before you use the Explore ERP models agentic workflow or the OData Service Recommender AI agent.
--   **[View and deactivate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)**  
-View the ERP data discovery and ERP data query skills in Otto admin, and deactivate a skill if necessary.
+Turn on ServiceNow Otto for Virtual Agent, activate the required conversational skills, and confirm an active LLM connection. Then activate the Explore ERP models agentic workflow and the AI agents, which are inactive by default.
+-   **[Activate ERP agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-erp-agentic-workflows.md)**  
+Activate the Explore ERP models agentic workflow and the AI agents that you want to use.
+-   **[Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)**  
+Activate the ERP data discovery and ERP data query skills in Otto admin so that users can use them, and deactivate a skill if necessary.
 -   **[Set access controls for ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-set-access-for-erp-skills.md)**  
 Choose whether any authenticated user or only users with specific roles can use the ERP data discovery and ERP data query skills.
 -   **[Connecting Zero Copy Connector for ERP to SAP ECC and SAP S/4HANA](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-connect-to-sap.md)**  

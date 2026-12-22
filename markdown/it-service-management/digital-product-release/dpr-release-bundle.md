@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage releases for digital products and services, Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing multiple releases through release bundles

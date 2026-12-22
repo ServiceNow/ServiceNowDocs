@@ -11,6 +11,8 @@ last_updated: "2026-09-18"
 reading_time_minutes: 3
 keywords: [AI agent, remote task definition, field mapping, Service Bridge]
 breadcrumb: [Remote tasks, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI-assisted remote task

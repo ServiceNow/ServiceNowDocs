@@ -8,8 +8,10 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Problem Management in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a problem in Service Operations Workspace
@@ -24,15 +26,15 @@ Role required: itil or problem\_coordinator
 
 1.  Create a problem from any of the following sources.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d190260e56">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d332449e58">
 
 Option
 
-</th><th align="left" id="d190260e59">
+</th><th align="left" id="d332449e61">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d190260e65">
+</th></tr></thead><tbody><tr><td id="d332449e67">
 
 **From any problem list**
 
@@ -52,7 +54,7 @@ Description
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d190260e112">
+</td></tr><tr><td id="d332449e114">
 
 **From an incident**
 
@@ -63,7 +65,7 @@ Description
 3.  Select **Create problem**.
 
 
-</td></tr><tr><td id="d190260e139">
+</td></tr><tr><td id="d332449e141">
 
 **From a customer interaction regarding an issue with a cause that must be investigated**
 

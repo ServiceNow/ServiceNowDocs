@@ -11,6 +11,8 @@ last_updated: "2026-10-27"
 reading_time_minutes: 2
 keywords: [Java installation using FBD, Java installation using Agent Client Collector for Visibility Content]
 breadcrumb: [ACC Discovery, ACC deployment - servers, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discover Java installation data using Agent Client Collector for Visibility Content File-Based Discovery

@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-keywords: [Create geomap report, Create geomap visualization]
+keywords: [geomap report creation, geomap visualization creation]
 breadcrumb: [Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a geomap data visualization

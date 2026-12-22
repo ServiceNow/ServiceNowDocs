@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate an email response by using ServiceNow Otto for Customer Service Management \(CSM\)
@@ -40,15 +42,15 @@ An agent can do these actions by using the AI icon:
 
 2.  Choose how to compose an email.
 
-<table id="choicetable_tbz_hyv_bcc"><thead><tr><th align="left" id="d196712e126">
+<table id="choicetable_tbz_hyv_bcc"><thead><tr><th align="left" id="d202839e128">
 
 Method
 
-</th><th align="left" id="d196712e129">
+</th><th align="left" id="d202839e131">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d196712e135">
+</th></tr></thead><tbody><tr><td id="d202839e137">
 
 **Compose email from More actions**
 
@@ -61,7 +63,7 @@ Description
 5.  Get a recommendation that is based on the existing context.
 
 
-</td></tr><tr><td id="d196712e180">
+</td></tr><tr><td id="d202839e182">
 
 **Compose an email from Activity stream**
 
@@ -77,15 +79,15 @@ Description
 
     \[Omitted image "now-assist-email-reply-recommendation.png"\] Alt text: Generated email response.
 
-<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d196712e243">
+<table id="choicetable_e5x_3yv_bcc"><thead><tr><th align="left" id="d202839e245">
 
 Email message window
 
-</th><th align="left" id="d196712e246">
+</th><th align="left" id="d202839e248">
 
 AI icon
 
-</th></tr></thead><tbody><tr><td id="d196712e252">
+</th></tr></thead><tbody><tr><td id="d202839e254">
 
 **Typed response**
 
@@ -100,7 +102,7 @@ Provides the option to change your tone:
 -   Sympathetic
 
 
-</td></tr><tr><td id="d196712e282">
+</td></tr><tr><td id="d202839e284">
 
 **Left blank**
 
@@ -108,7 +110,7 @@ Provides the option to change your tone:
 
 Generates a recommended email response that is based on the context of the email up to this point.
 
-</td></tr><tr><td id="d196712e291">
+</td></tr><tr><td id="d202839e293">
 
 **Use template**
 

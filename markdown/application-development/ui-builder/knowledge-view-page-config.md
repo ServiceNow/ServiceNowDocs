@@ -1,6 +1,6 @@
 ---
 title: Knowledge View page template configuration
-description: Knowledge View is a page template that displays the contents of a knowledge article with configurable interactive features, such as user comments and a rating scale. An administrator configures these features using properties in a platform table and not in UI Builder.To configure options on the Knowledge View page, you must create the properties and set their values. These properties are not global and affect only the workspace you specify.Configure these Knowledge View properties for your workspace. The property definitions also show the corresponding global system property, if one exists.
+description: is a page template that displays the contents of a knowledge article with configurable interactive features, such as user comments and a rating scale. An administrator configures these features using properties in a platform table and not in UI Builder.To configure options on the page, you must create the properties and set their values. These properties are not global and affect only the workspace you specify.Configure these properties for your workspace. The property definitions also show the corresponding global system property, if one exists.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/knowledge-view-page-config.html
 release: brazil
@@ -8,15 +8,19 @@ product: UI Builder
 classification: ui-builder
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 3
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Knowledge View page template configuration
 
-Knowledge View is a page template that displays the contents of a knowledge article with configurable interactive features, such as user comments and a rating scale. An administrator configures these features using properties in a platform table and not in UI Builder.
-
-Pages are built in UI Builder using a template. For instructions on accessing UIB and selecting the page template you want, see [Create a page from a template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/reuse-page-definitions.md) or [Create a page from a legacy template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/legacy-templates.md).
+ is a page template that displays the contents of a knowledge article with configurable interactive features, such as user comments and a rating scale. An administrator configures these features using properties in a platform table and not in UI Builder.
 
 ## How to use the template
 
@@ -35,7 +39,7 @@ The ServiceNow platform provides global system properties \(System Properties \[
 
 ## Knowledge View component properties
 
-To configure options on the Knowledge View page, you must create the properties and set their values. These properties are not global and affect only the workspace you specify.
+To configure options on the  page, you must create the properties and set their values. These properties are not global and affect only the workspace you specify.
 
 ### Before you begin
 
@@ -67,12 +71,12 @@ Role required: admin
 
 9.  Select **Submit** to create the property and apply its value to the Knowledge View page.
 
-    \[Omitted image "knowledge-view-property-form.png"\] Alt text: Shows a completed form for creating and configuring the 5 star rating scale for a knowledge article
+    \[Omitted image "image.knowledge-view-property-form"\] Alt text: Shows a completed form for creating and configuring the 5 star rating scale for a knowledge article
 
 
 ## Knowledge view property definitions
 
-Configure these Knowledge View properties for your workspace. The property definitions also show the corresponding global system property, if one exists.
+Configure these  properties for your workspace. The property definitions also show the corresponding global system property, if one exists.
 
 <table id="table_bdm_z14_rpb"><thead><tr><th>
 
@@ -90,7 +94,7 @@ showFlag
 
 Show or hide the menu option enabling users to flag an article that contains incorrect or inappropriate content. By default, this global option is set to **true** by the **glide.knowman.show\_flag** system property.
 
- \[Omitted image "knowledge-view-flag-article.png"\] Alt text: Shows the menu option in a knowledge article that allows users to flag incorrect or inappropriate content
+ \[Omitted image "image.knowledge-view-flag-article"\] Alt text: Shows the menu option in a knowledge article that allows users to flag incorrect or inappropriate content
 
 </td></tr><tr><td>
 
@@ -100,7 +104,7 @@ showHelpful
 
 Show or hide the dialog box enabling users to indicate whether or not an article was helpful.By default, this global option is set to **true** by the **glide.knowman.show\_yn\_rating** system property.
 
- \[Omitted image "knowledge-view-helpful.png"\] Alt text: Shows the dialog box allowing users to indicate if an article has been helpful or not
+ \[Omitted image "image.knowledge-view-helpful"\] Alt text: Shows the dialog box allowing users to indicate if an article has been helpful or not
 
 </td></tr><tr><td>
 
@@ -108,7 +112,7 @@ showRelatedArticles
 
 </td><td>
 
-Show or hide the panel containing knowledge articles related to the current article. The Related Articles panel is displayed by default. There is no corresponding system property.\[Omitted image "knowledge-view-related-articles.png"\] Alt text: Shows the related articles panel that can be configured to display in a knowledge article
+Show or hide the panel containing knowledge articles related to the current article. The Related Articles panel is displayed by default. There is no corresponding system property.\[Omitted image "image.knowledge-view-related-articles"\] Alt text: Shows the related articles panel that can be configured to display in a knowledge article
 
 </td></tr><tr><td>
 
@@ -118,7 +122,7 @@ showRating
 
 Show or hide the rating scale at the bottom of a knowledge article. Users select 1-5 stars to evaluate the article.By default, this global option is set to **true** by the **glide.knowman.show\_star\_rating** system property.
 
- \[Omitted image "knowledge-view-star-rating.png"\] Alt text: Shows the 5 star rating scale for evaluating a knowledge article
+ \[Omitted image "image.knowledge-view-star-rating"\] Alt text: Shows the 5 star rating scale for evaluating a knowledge article
 
 </td></tr><tr><td>
 
@@ -128,7 +132,7 @@ showComments
 
 Show or hide comments about the current article from other users.By default, this global option is set to **true** by the **glide.knowman.show\_user\_feedback** system property.
 
- \[Omitted image "knowledge-view-comments.png"\] Alt text: Shows the container with user comments about the current article
+ \[Omitted image "image.knowledge-view-comments"\] Alt text: Shows the container with user comments about the current article
 
 </td></tr><tr><td>
 

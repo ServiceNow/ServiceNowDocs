@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-08-10"
 reading_time_minutes: 1
 breadcrumb: [Forecasting, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Monitor staffing and volume forecast data

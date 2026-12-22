@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [view RIDAC, RIDAC home page, filter RIDAC, RIDAC records]
 breadcrumb: [Use, RIDAC, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View RIDAC records for planning items, goals, or EAP

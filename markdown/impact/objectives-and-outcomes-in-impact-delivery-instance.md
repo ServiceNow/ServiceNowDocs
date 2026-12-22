@@ -33,7 +33,7 @@ Every outcome belongs to either a standard outcome model or enhanced outcome mod
 -   Track operational performance and value with reports.
 -   Measure a selected business objective under the same product across multiple ServiceNow instances. Use the **Instance** option on the Objectives and Outcomes, and Outcomes Insights to filter objectives and outcomes by the ServiceNow instance.
 
--   **[Manage Objectives and Outcomes in Impact Delivery Instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/manage-objectives-and-outcomes_0.md)**  
+-   **[Manage objectives and outcomes in Impact Delivery Instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/manage-objectives-and-outcomes_0.md)**  
 Use Manage objectives and outcomes to set up which objectives and outcomes you want to track for each product.
 
 **Parent Topic:**[Impact Delivery Instance reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/idi-reference.md)

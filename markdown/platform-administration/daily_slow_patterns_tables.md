@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Daily slow patterns, reference, Discovery]
 breadcrumb: [Daily Slow Patterns, Stats Tools, System Diagnostics, Maintain and monitor, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Daily Slow Patterns tables and fields

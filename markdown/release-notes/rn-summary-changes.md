@@ -1,16 +1,16 @@
 ---
-title: Changes to Brazil features and products
+title: What's changed
 description: Cumulative release notes summary on changes to Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-changes.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 120
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 117
+breadcrumb: [Release summaries]
 ---
 
-# Changes to Brazil features and products
+# What's changed
 
 Cumulative release notes summary on changes to Brazil features and products.
 
@@ -83,11 +83,11 @@ AI Desktop Actions
     -   Adaptive desktop actions now support version 4.6 of Claude Sonnet. It is now the default model for adaptive desktop actions.
     -   Use function keys \(F1–F12\) and combo keys \(cmd+a, alt+F4, ctrl+c\) in desktop automation without manual intervention.
 
--   **Browser startup and tab behavior**
+-   **[Browser startup and tab behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-access-using-nap.md)**
 
 Browser session now opens to an empty page instead of Google's homepage. Automation actions within the same chat window now reuse the existing browser tab instead of opening a new tab for every action. A new tab opens only when a new chat session starts or you close the current tab.
 
--   **Improved security for adaptive desktop actions system properties**
+-   **[Improved security for adaptive desktop actions system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/components-installed-with-agentic-desktop.md)**
 
 Adaptive desktop actions system properties now require appropriate read and write roles. This change prevents unauthorized users from viewing or modifying the configuration settings, while automation continues to work as expected.
 
@@ -98,7 +98,7 @@ AI Risk and Compliance
 
 </td><td>
 
--   **[Domain separation and AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
+-   **[Domain separation and Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
 
 Domain separation is supported for Control Tower. Domain separation enables separation of data, processes, and administrative tasks into logical groupings called domains. Administrators can control several aspects of this separation, including which users can see and access data. For AI Risk and Compliance, domain separation isolates each domain's risk posture while letting administrators at a parent domain see and manage risk across their child domains.
 
@@ -279,6 +279,11 @@ CRM Outlook Add-in
 
 </td><td>
 
+-   **AI assets for AI sales activity association are off by default**
+
+For new installations, the AI skills, agents, and agentic workflows for AI sales activity association are off by default. Activate them, and then the Invoke the Intent to Action promotion rule, to turn on automatic email association. For more information, see [Enable AI auto-association for staged emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-ai-autoassociation-emails.md).
+
+
 -   **[Associate an email with an existing CRM record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/associate-email-crm-outlook.md)**
 
 Reduce user confusion when records can't be displayed or found.
@@ -302,6 +307,11 @@ The Recommendations have been moved from the Operations view to the newly added 
 Collaborative Work Management \(CWM\)
 
 </td><td>
+
+-   **[AI skills in Collaborative Work Management off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/now-assist-for-cwm-explore.md)**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md). This includes the nine generative AI skills available in CWM.
+
 
 -   **[Import tasks entry point](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/import-tasks-cwm-board.md)**
 
@@ -429,6 +439,23 @@ Customer self-service for Sales Customer Relationship Management
 
 </td><td>
 
+-   **[Disputed item in invoice dispute resolution emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-invoice-case-resolution-ep.md)**
+
+See the disputed item in every invoice dispute resolution email \(PRB2114575\). Previously, when an invoice case line had no sold product, the disputed item was empty in the resolution summary email sent when a dispute closed with a replacement order or a credit note. Now, when Order Management is active, the email shows the product offering from the sales order line associated with the invoice line. Sold product remains the first source, and the disputed item shows a hyphen when neither value is available.
+
+-   **[Invoice dispute validation in the invoice support assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-invoice-dispute-assist-agentic-workflow.md)**
+
+Get reliable validation results for invoice disputes \(PRB2115206\). Previously, the invoice support assistant sometimes reported that it could not verify the invoice dispute claim for a valid invoice case.
+
+-   **[Expedite date on the order case line](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/request-order-changes-now-assist.md)**
+
+See the expedite date you requested on the order case line \(PRB2115296\). Previously, when the order contact had no time zone set, the requested expedite date was stored without a time zone conversion, so the order case line could show the date one day earlier than you requested. Now, the date is converted using the system default time zone, and the session time zone when no system default is set, so the order case line matches your request.
+
+-   **[Quote required by time validation in requests for quote](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-rfq-business-portal.md)**
+
+Avoid invalid quote deadlines when you create a request for quote \(PRB2106499\). The **Quote required by** field now accepts only the current time or a later time.
+
+
 -   **[Display values in cart read responses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-cart-api.md)**
 
 Get readable values in cart responses without extra lookups. Previously, retrieving a cart returned display values only for product offerings and characteristics. Now, display values are returned for every attribute on the cart, its line items, and line item characteristics for cart retrieval, line item retrieval, and cart queries. Create and update requests don't return display values.
@@ -458,25 +485,25 @@ Data Catalog
 
 </td><td>
 
--   **ServiceNow collector includes application short descriptions**
+-   **[ServiceNow collector includes application short descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/servicenow-metadata-collector.md)**
 
 The ServiceNow metadata collector harvests the short description field from system application assets. Catalog users get more context when browsing or searching for ServiceNow application metadata.
 
--   **Metadata Enrichment AI Agent display updates**
+-   **[Metadata Enrichment AI Agent display updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ai-metadata-enrichment-overview-dc.md)**
 
 Review enrichment suggestions with a more consistent interface. Labels, fonts, and formats are standardized, asset type is now visible in the enrichment view, and terminology uses "data asset" consistently.
 
 
--   **Graph Explorer performance improvements**
+-   **[Graph Explorer performance improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Lineage views open faster by showing the nearest upstream and downstream connections first instead of waiting for the full diagram to load.
 
--   **ServiceNow collector lineage from Import Set Transform Maps**
+-   **[ServiceNow collector lineage from Import Set Transform Maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/servicenow-metadata-collector.md)**
 
 The ServiceNow collector harvests lineage edges based on the platform's native Import Set Transform Map framework.
 
 
--   **Data assets lineage improvements**
+-   **[Data assets lineage improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/explore-data-assets-lineage-dc.md)**
 
 Transform nodes now display transformations and processing steps in your lineage diagram with enhanced visualizations. Interact with transform nodes to view additional details about what data transformations occur at each step, to help you understand your data flow more clearly. Lineage graphs now load progressively by level, to reduce timeout risk when viewing large graphs. The system displays lineage in stages, allowing you to explore relationships without waiting for the entire graph to load, which improves overall responsiveness and performance.
 
@@ -541,7 +568,7 @@ Developer Sandboxes
 
 -   **[Sandboxes kept during upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-clone-upgrade-info.md)**
 
-Starting with Brazil Patch 3, upgrades keep your sandboxes in Developer Sandboxes instead of deleting them, so you can continue working in a sandbox after an upgrade.
+Starting with Brazil Patch 3, upgrades no longer delete sandboxes, so you can continue working in them after upgrading.
 
 **Note:** A retained sandbox isn't upgraded with the base instance, so it might be out of date or lose some functionality.
 
@@ -632,14 +659,6 @@ Discovery store applications
 
 </td><td>
 
--   **[Amazon Bedrock attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/amazon-bedrock-pattern.md)**
-    -   Version is now populated in the object ID and product instance ID fields.
-    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
-    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
--   **[Microsoft Foundry \(classic\) attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-classic-pattern.md)**
-    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
-    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
-
 -   **[AWS active datacenter discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/exclude-aws-resource-ldc-discovery.md)**
 
 AWS discovery now uses the Resource Explorer API instead of the Config API to determine whether a datacenter region is active or passive. Use the `mid.cloud.discovery.sonar.exclude_resource_types` property to exclude specific resource types when evaluating a region's status.
@@ -652,6 +671,14 @@ The "Oracle OCI - Virtual Machine \(LP\)" pattern now discovers the Windows lice
 
 The **Populate SA and LDC IN CMDB** job supports a full resync to reprocess all configuration item \(CI\) records. Configure the **sn\_itom\_pattern.populate\_saldc\_full\_resync** system property when service accounts or logical datacenters have incorrect or corrupted values for a CI.
 
+
+-   **[Amazon Bedrock attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/amazon-bedrock-pattern.md)**
+    -   Version is now populated in the object ID and product instance ID fields.
+    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
+    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
+-   **[Microsoft Foundry \(classic\) attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-classic-pattern.md)**
+    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
+    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
 
 -   ****
 
@@ -786,55 +813,6 @@ Fixed a cross-application scope error that blocked the **Discover all URLs** tog
 Dispute Rules Content Pack for Mastercard
 
 </td><td>
-
--   **Updated Mastercard chargeback ineligibility decision tables for Colombian reversion of payment claims \(RC 4837, RC 4870, and RC 4871\)**
-
-Review updated chargeback eligibility for Mastercard fraud disputes on Colombian transactions. Eligibility now depends on the dispute agent's answer to the reversion of payment claim question in the dispute questionnaire. The question asks whether the cardholder filed a reversion of payment claim \(RP-Reg\) under Law 1480 of 2011, Article 51, and Decree 587 of 2016. Under the Mastercard guide, RC 4837, RC 4870, and RC 4871 do not apply to a Colombian domestic transaction that the reversion of payments regulation addresses.
-
-The following decision tables each change the ineligibility condition for their Colombia rule:
-
-    -   **Mastercard 4837 - No Cardholder Authorization**
-    -   **Mastercard 4870 - Chip Liability Shift**
-    -   **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud**
-Before this release, each rule decided that a dispute was ineligible from the authorization data alone. A dispute was ineligible when the authorization had a fee collection function code or the original message type identifier 1740, the acceptor country was Colombia, and the cardholder billing currency was Colombian Peso \(170\). A dispute is now ineligible when the answer to the **This dispute is due to \(Mastercard\)** question on the dispute intake record matches the reason code of the decision table and the answer to the reversion of payment claim question is Yes. When the answer is No, this rule does not make the dispute ineligible.
-
-The location and currency checks now apply to the question rather than to the rule. The dispute questionnaire asks the question only for Mastercard disputes with RC 4837, 4870, or 4871 when the acceptor country is Colombia and the cardholder billing currency is Colombian Peso. The dispute questionnaire change is described in the Financial Services Card Operations release notes.
-
--   **Updated Mastercard chargeback ineligibility decision tables for fraud report checks \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
-
-Review updated chargeback eligibility for Mastercard fraud disputes. Eligibility now depends on whether the transaction was reported as fraud before the chargeback. This reflects the Mastercard requirement that the issuer report the transaction as fraud on or before the date of the chargeback. The following decision tables each change the fraud report ID condition:
-
-    -   **Mastercard 4837 - No Cardholder Authorization** for Mainland China domestic transactions and for all other transactions
-    -   **Mastercard 4849 - Questionable Merchant Activity** for Mainland China domestic transactions and for all other transactions
-    -   **Mastercard 4870 - Chip Liability Shift** for Mainland China domestic transactions
-    -   **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** for the fraud report timing rule
-Before this release, the RC 4837 conditions made a dispute ineligible when a fraud report ID was present, and the RC 4849 conditions made a dispute ineligible when both a fraud report ID and a Mastercard fraud type were present. A dispute is now ineligible when the fraud report ID is empty, and the RC 4849 conditions no longer check the fraud type. For RC 4870, a dispute for a Mainland China domestic transaction was ineligible when the fraud type was not 04 and a fraud report ID was present. The dispute is now ineligible when the fraud type is not 04 or the fraud report ID is empty. The chargeback ineligibility reason text for RC 4837 is updated to say that the transaction was not reported on or before initiating a chargeback.
-
-For RC 4871, the rule that makes a dispute ineligible after the fraud report no longer requires a fraud report ID. A dispute is ineligible when the fraud type is 00, 01, or 02 and the dispute is raised more than three days after the fraud report date.
-
--   **Updated Mastercard chargeback ineligibility decision table for Credit Posted as a Purchase \(RC 4853\)**
-
-Review the updated **Mastercard 4853 - Credit Posted as a Purchase** decision table, which changes the ineligibility condition for the **Refund posted as a purchase** dispute reason. Before this release, a dispute was ineligible when the disputed amount was not equal to twice the original transaction amount. A dispute is now ineligible when the disputed amount is more than twice the original transaction amount. The chargeback ineligibility reason text is updated to say that the disputed amount should not exceed twice the original transaction amount.
-
-The decision input for the condition is renamed from **dispute\_amount\_neq\_twice\_transaction\_amount** to **dispute\_amount\_gt\_twice\_transaction\_amount**. If you reference the input in a customization, update the reference.
-
--   **Updated Mastercard chargeback ineligibility decision table for repeat fraud chargebacks and digital goods \(RC 4837\)**
-
-Review two updated ineligibility conditions in the **Mastercard 4837 - No Cardholder Authorization** decision table.
-
-The condition for repeat fraud chargebacks on the same Mastercard card account uses the **Fraud CB count before auth date** input. Before this release, a dispute was ineligible when the **Chargeback transactions count** was three or more, regardless of when the chargebacks were submitted. A dispute is now ineligible when the count is two or more. The new count includes only chargebacks that were submitted before the authorization date of the disputed transaction.
-
-The condition for digital goods purchases of USD 25 or less now evaluates card data input mode S or R and the merchant category codes \(MCCs\) 5815, 5816, 5817, and 5818.
-
--   **Removed Mastercard chargeback ineligibility rules \(RC 4837, RC 4849, and RC 4871\)**
-
-Review the following updated ineligibility rules, which no longer apply. Disputes that previously matched them are no longer ineligible on that basis:
-
-    -   The **Mastercard 4849 - Questionable Merchant Activity** decision table no longer includes the rule that made a dispute ineligible when the cardholder had neither attempted to file a police complaint nor completed a coercion claim affidavit.
-    -   The **Mastercard 4837 - No Cardholder Authorization** decision table no longer includes the rule for transactions with wallet identifier 101 and e-commerce indicator 221, 222, or 225.
-    -   The **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision table no longer includes the rule that made a dispute ineligible when the POS card data terminal input capability was not 2, or when the cardholder authentication method was PIN and the response code was 00. The rule applied to all regions.
-The removals apply to new and existing installations.
-
 
 -   **Updated Mastercard chargeback ineligibility decision tables for fraud \(RC 4870 and RC 4871\)**
 
@@ -1211,6 +1189,11 @@ Impact
 
 </td><td>
 
+-   ****
+
+The Jumpstart Your AI Control Tower: Foundations accelerator is renamed Super Intelligence Control Tower, and its content is updated.
+
+
 -   **[Monitor and manage instance health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/scan-engine-overview.md)**
     -   Assign Scan Engine access with default user groups. Scan Engine now installs with five groups, Scan Engine User, Admin, Read User, Exception Approver, and Code Fix User. You can grant access after installation without creating groups manually.
     -   Grant Otto Code Fix access within a group. The Code Fix User group provides Code Fix capabilities for Scan Engine findings, along with scan execution, rescanning, and viewing scan results and findings.
@@ -1241,7 +1224,7 @@ On-demand definition scans complete in under one minute on average per instance,
     -   View the captured update set data that contains the violating code whenever a full or delta scan runs and produces a finding.
     -   Full-scan scope updates so only definitions explicitly configured for single-finding-per-table scanning are included.
     -   The Scan Engine Properties page now displays a dedicated warning when the company code is unset, with a link to the system property for resolution.
--   **[Value Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
+-   **[Value management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-in-platform-business-outcomes.md)**
 
 Access Hardware Asset Management \(HAM\) and Software Asset Management \(SAM\) functionality through a single, unified ITAM app, grouped under IT Asset Management. All previously collected data and configuration is carried over with no manual reinstallation, reconfiguration, required during the upgrade.
 
@@ -1340,6 +1323,11 @@ Mobile Platform
 -   **Android app build request form**
 
 Meet Google's new Android security requirements for developer verification and app registration using the updated build request form and pipeline. The form now includes a developer verification section where you provide your snippet, and the pipeline automatically embeds it in your APK or generates a verification APK for manual registration.
+
+
+-   **[Tested devices and supported versions for ServiceNow mobile apps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-supported-devices.md)**
+
+Added support for the Zebra TC22 and Zebra TC22R.
 
 
 </td></tr><tr><td>
@@ -1576,6 +1564,17 @@ With GRC: Metrics version 23.1.2, threshold ratings and breach status are recalc
 
 </td></tr><tr><td>
 
+Opportunity Management
+
+</td><td>
+
+-   **AI Assets for Opportunity management are off by default.**
+
+For new installations, all AI assets for opportunity management, including skills, agents, and workflows, are off by default. To turn on generative AI skills, use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on the AI agents, use the [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md)
+
+
+</td></tr><tr><td>
+
 Performance Analytics
 
 </td><td>
@@ -1642,6 +1641,11 @@ The bookmark icon in the Dashboard library page and the Data Visualization libra
 Portfolio Planning
 
 </td><td>
+
+-   **AI skills in Next Experience for Demand Management off by default**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 -   **[Roadmap export range](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/export-portfolio-plan-status-to-ppt-portfolio-planning-workspace.md)**
 
@@ -1780,7 +1784,7 @@ Process Mining
 
 </td><td>
 
--   **[Content packs availability changed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining-content-pack-delivery.md)**
+-   **[Content packs availability changed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining-content-pack-delivery.md)**
 
 Access content packs for the following automatically when the corresponding application plugin is active and the associated table is present:
 
@@ -1903,105 +1907,59 @@ Public Sector Digital Services
 
 </td><td>
 
--   **[Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md)**
+-   ****
 
-Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
 
--   **[Now Assist &gt; ServiceNow Otto® announcement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sn-ai-implementation-landing.md)**
 
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
+-   ** &gt;  announcement**
 
--   **[Enhancements to Grants Management: Program Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-grants-management-playbook.md)**
-    -   [Establish the Grant Program Budget in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-pgr-budget.md)
+
+
+-   **Enhancements to : Program Setup**
+    -   
 
 Use the restructured Program Budget step that is now organized into three sections: Program Budget, Budget Categories, and Award Allocation. Grant Program Managers can select from three award models—Single Award, Multiple Equal Awards, or Multiple Variable Awards—with budgets automatically derived from the Awards category. Real-time calculations update the Budget allocated and Balance left fields as you enter category percentages. This enhancement prevents completion until all of the program budget is allocated across the categories.
 
-    -   [Configure program lifecycle stepper](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-pgr-lifecycle-stepper.md)
+    -   
 
 Disable the six-step grant program lifecycle stepper at the instance level, reducing ambiguity about grant program state. By default, the stepper indicating the Preparing Program, Accepting Proposals, Evaluating, Awarding, Post-Award, and Closed states is hidden in the Grant Program record page. Admins can enable it if required for deployments that follow a batch or competitive grant lifecycle. When turned off, program state is conveyed through existing status fields.
 
--   **[Enhancements to Grants Management: Proposal Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-grants-management-playbook.md)**
-    -   [Screen a grant proposal in the Grants Proposal Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-gmp-grant-proposal-screen.md)
+-   **Enhancements to : Proposal Playbook**
+    -   
 
 Flag and route a document back to the applicant while reviewing the proposal details in the screening step. The document persists in the Flagged section with all metadata intact. Grant program managers and Grant program directors can reverse the flag by selecting the reset status icon to move it back to Requires Verification with no data loss. Select Request Documents at the bottom of the Verify Documents screen to route flagged documents back to applicants automatically. This action creates a case task assigned to the applicant, sends a notification in the applicant portal prompting re-upload, and changes the document status to Pending Resubmission. After the applicant uploads the corrected document, the Upload Additional Documents activity closes and you can continue verification, maintaining a complete audit trail throughout the process.
 
--   **[ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md)**
+-   ****
 
-The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available:
+-   **Updated Coral theme**
 
-    -   Foundation: AI basics to deliver insights
-    -   Advanced: AI to boost productivity across relevant use cases
-    -   Prime: Act autonomously with all AI assets, and create your own
-Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents.
-
-
--   **[Enhancements to Investigative Case Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-explore-inv-case-management.md)**
-    -   Render all entities, evidence, tasks, and related cases as an interactive knowledge graph with Case Link Analysis Data Visualization, and set any node as the home node to re-map relationships. Add ​control and transparency to entity updates with Master Index Versioning, creating an immutable, time-stamped snapshot of that entity that cannot be altered, and a complete audit trail – who changed it, when they changed it, what changed. Update entities across all cases or create a case-specific version for an investigation for a unified, searchable record of every entity across your cases \(Persons, Vehicles, Organizations, Locations, Property, Firearms\).
-
-    -   Manage field operations and view/create investigative tasks directly within the case context using the Tasks tab, found within an ICM investigative case record. Use the `Create Work Order` button to allow a case to be escalated to an Field Service Management work order without leaving the ICM workspace and context-switching between systems.
-
-    -   Added lead management capabilities for lead submission, intake, triage, assignment, tracking, and investigation workflows, including portal experiences for submitting and monitoring leads.
-
--   **[Use Page Patterns with GOV.UK Developer Toolkit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-govuk-dev-tk-portal-patterns.md)**
-    -   The GOV.UK Developer Toolkit has been updated to include three page patterns that confirm to GOV.UK Design System guidelines:
-
-        -   Question pages: forms experience where the questions are surfaced one by one on the UI
-        -   Step by step navigation: Where a user can view all the steps required to complete a task in one view
-        -   Confirmation page: Where a user sees a confirmation page after submitting their answer to the last question
--   **[Identity Provider Integration plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-identity-framework-landing.md)**
-    -   The Identity Provider Integration plugin \(sn\_idp\_integ\) allows provides ServiceNow developers with the data model foundation to develop OpenID Connect \(OIDC\) integrations that authenticate and verify constituent identities through approved government OpenID Connect \(OIDC\) providers — ID.me \(US\), myID \(Australia\), GOV.UK One Login \(UK\) — replacing email-only identification. It standardizes and enhances the identity verification process, delivering a provider-neutral OIDC framework for capturing and storing key identity provider data, including identity provider issuer, identity provider ID, and assurance level from OIDC providers on top of the existing Multi-Provider SSO \(MPSSO\) plugin.
-
-
--   **[Now Assist &gt; ServiceNow Otto® announcement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sn-ai-implementation-landing.md)**
-
-ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
-
-
--   **[Enhancements to Grants Management: Program Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-grants-management-playbook.md)**
-    -   [Establish the Grant Program Budget in Grants Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-pgr-budget.md)
-
-Use the restructured Program Budget step that is now organized into three sections: Program Budget, Budget Categories, and Award Allocation. Grant Program Managers can select from three award models—Single Award, Multiple Equal Awards, or Multiple Variable Awards—with budgets automatically derived from the Awards category. Real-time calculations update the Budget allocated and Balance left fields as you enter category percentages. This enhancement prevents completion until all of the program budget is allocated across the categories.
-
-    -   [Configure program lifecycle stepper](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-gmp-pgr-lifecycle-stepper.md)
-
-Disable the six-step grant program lifecycle stepper at the instance level, reducing ambiguity about grant program state. By default, the stepper indicating the Preparing Program, Accepting Proposals, Evaluating, Awarding, Post-Award, and Closed states is hidden in the Grant Program record page and admins can enable it if required for deployments that follow a batch or competitive grant lifecycle. When turned off, program state is conveyed through existing status fields.
-
--   **[Enhancements to Grants Management: Proposal Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-grants-management-playbook.md)**
-    -   [Screen a grant proposal in the Grants Proposal Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-using-gmp-grant-proposal-screen.md)
-
-Flag and route a document back to the applicant while reviewing the proposal details in the screening step. The document persists in the Flagged section with all metadata intact. Grant program managers and Grant program directors can reverse the flag by selecting the reset status icon to move it back to Requires Verification with no data loss. Select Request Documents at the bottom of the Verify Documents screen to route flagged documents back to applicants automatically; this action creates a case task assigned to the applicant, sends a notification in the applicant portal prompting re-upload, and changes the document status to Pending Resubmission. Once the applicant uploads the corrected document, the Upload Additional Documents activity closes and you can continue verification, maintaining a complete audit trail throughout the process.
-
-
-
--   **[Updated Coral theme](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/next-experience-theming.md)**
-
-The Coral theme has been improved to enhance usability across web, mobile, and portal experiences that use Next Experience and Core UI:
+The Coral theme has been improved to enhance usability across web, mobile, and portal experiences that use  and :
 
     -   A fully overhauled color system for smoother gradients and better contrast.
     -   Softer outlines and more rounded components for a new, accessible look.
     -   A significantly improved dark mode with deeper blue tones for reduced eye strain.
     -   New AI gradient styles and subtle animations to highlight intelligent features.
     -   Smarter focus behavior that reduces visual clutter for mouse users.
--   **[Enhancements to Constituent Service Portals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/portals-psds-exploring.md)**
+-   **Enhancements to Constituent Service Portals**
 
-UI Enhancements have been made to all Public Sector Digital Services constituent portals by replacing legacy widgets \(for example, portal banners, data lists\) with standardized, CSM Configurable Widgets and components. The update verifies backward compatibility, migration guidance, usage analytics, and provide training for admins, and also enables dynamic data rendering, and better filtering across service flows.
+UI Enhancements have been made to all  constituent portals by replacing legacy widgets \(for example, portal banners, data lists\) with standardized,  Configurable Widgets and components. The update verifies backward compatibility, migration guidance, usage analytics, and provide training for admins, and also enables dynamic data rendering, and better filtering across service flows.
 
--   **[Enhancements to Investigative Case Management Configurable Case role-based access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-config-icm-assign-user-roles-responsibilities.md)**
+-   **Enhancements to  Configurable Case role-based access**
 
 Extend write access and restrict read access to cases based on Assigned Office, Assignment Group, or both to allow automatic case access alignment with organizational units without managing the Teams tab manually.
 
--   **[Enhancements to Document Screening](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/government-industry/psds-ai-skill-doc-screening.md)**
+-   **Enhancements to Document Screening**
 
 Applicants can select a specific document type from a pre-configured, category-scoped list during upload, stored on the document record and displayed read-only to internal agents in both portal and Workspace views.
 
 
--   **[Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md)**
+-   ****
 
-Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
+/
 
--   **[ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md)**
+-   ****
 
-The ServiceNow AI Platform now brings you a new AI experience with three licensing tiers available:
+The  now brings you a new AI experience with three licensing tiers available:
 
     -   Foundation: AI basics to deliver insights
     -   Advanced: AI to boost productivity across relevant use cases
@@ -2065,7 +2023,7 @@ Resource Management Workspace
 
 </td><td>
 
--   **[End assignment UI option](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/end-resource-assignment-rmw.md)**
+-   **End assignment UI option**
 
 Added **End assignment** option in row context menu for assignments.
 
@@ -2133,10 +2091,38 @@ Self-service and omnichannel engagement for CSM
 
 </td><td>
 
+-   **[WhatsApp service channel condition and capitalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-direct-whatsapp-live-agent-conv.md)**
+
+Use the new default WhatsApp service channel condition, which matches only the WhatsApp subtype, and see WhatsApp capitalized correctly on related records. If you customized the WhatsApp service channel, change its condition to `Subtype is WhatsApp`.
+
+**Note:** Customized records aren't updated when you upgrade.
+
+
 -   **[Usage calculation of self-service experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-portal-user-sessions-timeouts_2.md)**
 
 Get more accurate portal usage data with an updated analytics definition that eliminates double-counting of guest user sessions.
 
+
+</td></tr><tr><td>
+
+Service Catalog
+
+</td><td>
+
+-   **Emails now appear in the Standard Ticket Page activity stream**
+
+Let requesters view inbound and outbound emails about a ticket directly in the activity stream on the Standard Ticket Page. Such that they no longer have to look elsewhere for the full conversation. Requesters can also filter the activity stream to focus on the activity that matters to them. The activity stream also now shows field changes on the ticket. This gives requesters the complete history of their issue in one place.
+
+    -   Emails appear alongside other activity entries on the ticket.
+    -   Requesters see only the emails and fields they have access to.
+    -   Email content loads when a requester expands an email, and it keeps its original formatting. It also displays any uploaded attachment in the body.
+Requesters can filter the activity stream to focus on the activity they care about.
+
+    -   A filter icon appears in the activity stream for the requester.
+    -   The filter lists only the activity fields that the administrator configured for that ticket type, and only fields the requester can access.
+    -   The filter remembers the requester's selection, whether it was set on the Standard Ticket Page or on the platform.
+    -   Requesters can't change which fields appear in the filter list. Administrators control that.
+    -   Administrators can hide the filter icon with the **Show filter button** option.
 
 </td></tr><tr><td>
 
@@ -2308,6 +2294,16 @@ ServiceNow Otto for Virtual Agent
 
 </td><td>
 
+-   **[Live agent configurability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/live-agent-configurability.md)**
+
+Virtual Agent now uses topic discovery to decide whether a request should trigger the configured live agent topic. This new Virtual Agent behavior pertains only to the enhanced Chat experience and the Standard Chat experiences, and the Premium Chat experience is not impacted by this change.
+
+The impact depends on how your assistants are configured:
+
+    -   ServiceNow base system live agent topic: There is no change in experience.
+    -   Live agent is turned off: Virtual Agent no longer routes queries to live agents on that assistant.
+    -   Custom live agent topics. Virtual Agent triggers custom topics based on their titles and descriptions. Review each custom live agent topic and make sure that it has a clear, accurate name and description that describes when it should run.
+
 -   ****
 
 -   **[Enable additional chat features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/additional-chat-features.md)**
@@ -2337,6 +2333,15 @@ View an updated ServiceNow Otto processing animation.
 ServiceNow Studio
 
 </td><td>
+
+-   **[Create an application in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-an-application-in-servicenow-studio.md)**
+
+The scope name for an application is editable during the app creation process.
+
+-   **[Source control integration in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/source-control-integration.md)**
+
+The source control panel in ServiceNow Studio was updated to address accessibility issues found during accessibility testing.
+
 
 -   **[Managing application and record changes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/managing-application-and-record-changes.md)**
 
@@ -2368,7 +2373,12 @@ ServiceNow Vault
 
 </td><td>
 
--   **Vault onboarding email design**
+-   **Code Signing in Vault Suite**
+
+Starting with Brazil Patch 2 \(Vault Suite version 1.1.2\), installing Vault Suite no longer installs Code Signing, and Vault Console no longer shows code signing activity metrics. Instances that already have Code Signing installed keep it, and it continues to work as before.
+
+
+-   **[Vault onboarding email design](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/vault-email-notifications.md)**
 
 The Vault onboarding email uses an updated template design.
 
@@ -2433,6 +2443,11 @@ The Software Spend Detection feature is no longer available in the Core UI. Soft
 Strategic Planning
 
 </td><td>
+
+-   **AI skills and workflows in Next Experience for Demand Management, product feedback, and EAP off by default**
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 -   **Target import check-in frequencies**
 
@@ -2567,7 +2582,7 @@ Toggle between input and output when viewing trace details.
 
 See only actionable items in your top recommendations on the Security Overview tab. In addition, the recommendations rank AI agent insights by number of critical security events and show the agent name, critical event count, and top threat categories. The security events list now matches the list on the Post-runtime tab. The Access issues detailed view includes a description that explains each access issue in plain language—identifying the agent, the operation, the resource, and the denial count.
 
--   **[Domain separation and AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
+-   **[Domain separation and Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
 
 Review sensitive data metrics for ServiceNow AI systems in a domain-separated instance. Available on the Runtime tab in Security.
 
@@ -2580,7 +2595,7 @@ Control whether Excessive Agency is enabled in Post-runtime configuration in Sec
 To reduce token consumption, screening for data integrity incident detection, system prompt leakage, correctness detection, prompt injection, and agent goal deviation is disabled by default. In addition, the Security Analyzer agent that determines security event severity and insights is disabled by default. The default sampling rate for all metrics is 1%. If you're upgrading, your Detection enabled setting for each metric isn’t affected. After upgrading, check your settings in **Settings** &gt; **Rules and templates** &gt; **Security** and adjust if needed.
 
 
--   **[Domain separation and AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
+-   **[Domain separation and Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-domain-separation.md)**
 
 Use Control Tower on a domain-separated instance. In Security, detail pages for Privileged AI agents, Dormant AI agents, Access issues, Security events detected, Agent map, Post-runtime, and AI asset security score include a Domain column that shows the domain the AI asset belongs to, or shows `global` or is empty if domain separation isn't configured. Your top recommendations is replaced by a Security events detected section on the Security dashboard, and Sensitive data metrics aren't shown for ServiceNow AI systems.
 
@@ -2691,6 +2706,23 @@ Telecommunication Network Inventory
 
 </td><td>
 
+-   **[Change request and change task forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/change_request_forms.md)**
+
+The Operation Type field on the IP Address Allocation change task now offers Create IP Address Block, Create IP Network Subnet, and Convert IP Network Subnet CIDR to Allocated IP. On the subnet form, the Name field is now Subnet name and the IP pool field is now Parent.
+
+-   **[Create an IP Network Subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/create-an-ip-subnetwork-by-using-a-change-request.md)**
+
+Creating an IP Network Subnet by using a change request now requires an active parent. The parent must have Life Cycle Stage = Operational and Life Cycle Stage Status = In Use.
+
+-   **[Create Allocated IPs for a subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/convert-a-subnetwork-cidr-to-allocated-ips-by-using-a-change-request.md)**
+
+Converting an IP Network Subnet CIDR to Allocated IP addresses by using a change request now works on the one subnet you select. The system asks you to confirm the number of IP addresses to create, creates up to 64 addresses \(a /26 subnet for IPv4, a /122 subnet for IPv6\), and stops with a message if the subnet is not active or already has Allocated IP addresses.
+
+-   **[AI in Telecommunication Network Inventory](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/ai-in-telecommunication-network-inventory.md)**
+
+Skills, agentic workflows, and AI agents are inactive by default. To activate a skill, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To activate an AI agent or an agentic workflow, see [Activate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-new.md).
+
+
 -   **[Define a network model relationship](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/create-network-model-relationships.md)**
     -   Hardware models visible in Inventory Template picker: Template Managers can now select hardware models \(cmdb\_hardware\_product\_model\) from the Inventory Model picker when creating or editing an inventory template. Previously, models of this type were not visible in the picker if they were not tagged with a TNI inventory category. Hardware models created anywhere in the model catalog are now always included in the picker.
     -   Parent Model selection retained when relationship type changes: When a Catalog Manager changes the relationship type after already selecting a Parent Model, the selected model value is now retained if it is a valid model type. Previously, changing the relationship type could clear a validly selected Parent Model value.
@@ -2712,17 +2744,6 @@ The Billing card in Customer 360 displays billing accounts of any Billing Accoun
 -   **[Party Relationship Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/c360-prc-overview.md)**
 
 Each node in the Relationship viewer shows its table label as a tagline, so you can identify the record type at a glance.
-
-
-</td></tr><tr><td>
-
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   **[Fortinet discovery with large port counts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecom-discovery-via-fortinet.md)**
-
-Fortinet devices with more than 600 ports no longer fail discovery due to memory constraints. Ports are now processed in batches to prevent out-of-memory errors.
 
 
 </td></tr><tr><td>
@@ -2802,13 +2823,6 @@ After upgrading to version 23.0.7, the **Third party** field is auto-populated w
 After upgrading to version 23.0.7, the SAE default rating scale table is available from the Vendor Management Workspace navigation, under **Assessment Setup**. Previously, this table wasn't accessible from workspace navigation.
 
 
--   **[ServiceNow Otto for Third-party Risk Management \(TPRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/exploring-now-assist-tprm.md) skills are turned off by default**
-
-After upgrading to version 23.0.0, the Third-party Risk Management issue summarization and issue recommendation skills are inactive by default. Previously, these skills were active after installation. To use either skill, an admin must activate it.
-
-Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
-
-
 </td></tr><tr><td>
 
 Threat Intelligence Security Center
@@ -2842,6 +2856,22 @@ Unified Security Exposure Management \(USEM\)
 
 </td><td>
 
+-   **[Unassign a finding or remediation task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-unassign-finding.md)**
+
+Vulnerability Managers and Remediation Owners can now reassign findings and remediation tasks to the correct assignment group when they are incorrectly assigned to them or routed to the wrong group. Reassignment is supported directly from the Findings page and through Bulk Edit, helping ensure findings are routed to the appropriate teams for remediation.
+
+-   **[Unsupported capabilities for unified exposure pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/integrating-usem.md)**
+
+The following capabilities available with direct scanner integrations aren't supported in the unified exposure pipeline. Scanner data is delivered as normalized and deduplicated exports from Unified Security Exposure Management \(USEM\), rather than through direct connections to scanners from the instance.
+
+    -   Rescan: On-demand rescans can't be triggered from the instance because scanner connections are managed upstream by USEM.
+    -   Granularity: Custom detection and vulnerable item keys can't be configured, including for container images. The pipeline uses predefined keys.
+    -   Criticality Mapping: Custom criticality mappings aren't supported. Findings are consolidated by USEM rather than received from individual scanner sources.
+    -   Technologies: The Technologies library is not populated because technology data is not imported through the pipeline.
+    -   Reapply Lookup Rules: You can't re-run CI lookup rules on existing discovered items because they aren't associated with individual scanner integrations. CI lookup rules are applied automatically when assets are imported.
+    -   Simulate CI Lookup Rules: You can't simulate CI matching for individual discovered items because matching is performed automatically during asset import, rather than through scanner-specific integrations.
+    -   Get More Details: Additional details for application vulnerable items can't be fetched from scanners because the instance does not have direct scanner connectivity.
+
 -   **Risk rating options are no longer part of exception or deferral requests**
 
 Changing a risk rating is no longer available from the Request Exception dialog, or from the Bulk Edit dialog by selecting **Mitigating Control in Place** as a deferral reason. Risk rating and compensating control fields have been removed from both. Use **Modify risk** or **Request risk modification**, according to your role, to change a risk rating instead for individual records or in bulk.
@@ -2866,7 +2896,7 @@ Zero Copy Connectors
 
 -   **MySQL connector moved to Primary with Preview label**
 
-The [MySQL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mysql-zcc.md) connector moved from the Community connector list to the Primary connector list. This connector is available with a **Preview** label, indicating that performance enhancements are ongoing.
+The [MySQL \(Preview\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mysql-zcc.md) connector moved from the Community connector list to the Primary connector list. This connector is available with a **Preview** label, indicating that performance enhancements are ongoing.
 
 -   **PostgreSQL connector moved to Primary**
 
@@ -2874,5 +2904,5 @@ The [PostgreSQL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/bra
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

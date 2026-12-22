@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Analytics
@@ -69,4 +71,6 @@ For more information about how to use Workplace Analytics, see [Working with Wor
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

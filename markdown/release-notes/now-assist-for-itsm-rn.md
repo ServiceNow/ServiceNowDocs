@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for IT Service Management \(ITSM\) release notes
-description: The ServiceNow Otto for IT Service Management \(ITSM\) application brings agentic AI to IT Service Management. ServiceNow Otto for IT Service Management \(ITSM\) was enhanced and updated in the Brazil release.Updates and enhancements to ServiceNow Otto for IT Service Management \(ITSM\).Updates and enhancements to ServiceNow Otto for IT Service Management \(ITSM\).
+description: The ServiceNow Otto for IT Service Management \(ITSM\) application brings agentic AI to IT Service Management. ServiceNow Otto for IT Service Management \(ITSM\) was enhanced and updated in the Brazil release.Many skills and AI agents are turned off by default starting with this release.Updates and enhancements to ServiceNow Otto for IT Service Management \(ITSM\).Updates and enhancements to ServiceNow Otto for IT Service Management \(ITSM\).
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/now-assist-for-itsm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for IT Service Management \(ITSM\) release notes
@@ -34,6 +34,21 @@ See [ServiceNow Otto for IT Service Management \(ITSM\)](https://raw.githubuserc
 
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-service-management-rn-landing.md)
+
+## Brazil Patch 4 and Version 21.0
+
+Many skills and AI agents are turned off by default starting with this release.
+
+### What's changed
+
+-   **AI assets turned off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+-   **[Knowledge base selection for drafting knowledge articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/now-assist-itsm-wrap-up-resolve-incident-aw.md)**
+
+    Starting with the December 2026 release, as part of the wrap up and resolve incident agentic workflow, you can select or enter the knowledge base \(KB\) for drafting a knowledge article. A list of KBs are displayed for you to select. You can either select or enter the KB from which you want to create a knowledge article. If the entered KB doesn’t match the name in the list, the KB configured as default in the KB generation skill level is considered.
+
 
 ## Brazil Patch 1 and Version 19.0
 

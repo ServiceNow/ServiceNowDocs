@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Linking parent-child contracts, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Remove a linked contract
@@ -28,15 +30,15 @@ The **Remove linked contract** button is not available when there are no linked 
 
 1.  Open the contract request from workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d470803e65">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d480087e67">
 
 Method
 
-</th><th align="left" id="d470803e68">
+</th><th align="left" id="d480087e70">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d470803e74">
+</th></tr></thead><tbody><tr><td id="d480087e76">
 
 **Contract Workspace listing**
 
@@ -48,7 +50,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d470803e121">
+</td></tr><tr><td id="d480087e123">
 
 **Workspace used by your application**
 

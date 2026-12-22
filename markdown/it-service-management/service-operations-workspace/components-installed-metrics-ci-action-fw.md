@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Incident Management in Service Operations Workspace reference, Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Metrics and CI Actions Framework
@@ -63,7 +65,7 @@ Metrics and CI Action execution admin\[sn\_cimaf.sn\_cimaf\_execution\_admin\]
 
 </td><td>
 
-Enables users with elevated access to the Metrics and CI Actions framework. **Note:** You must add the role on top of the Metrics and CI Actions admin \[sn\_cimaf.sn\_cimaf\_admin\] role to utilize the elevated access to the framework.
+Enables users with elevated access to the Metrics and CI Actions framework. **Note:** You must add the role on top of the Metrics and CI Actions admin \[sn\_cimaf.sn\_cimaf\_admin\] role to use the elevated access to the framework.
 
 </td><td>
 
@@ -110,7 +112,7 @@ Adapter Applicability Rule\[sn\_cimaf\_adapter\_applicability\_rule\]
 
 </td><td>
 
-List of adapter applicability rules that enables you to configure on which CIs, the selected adapter configuration is applicable.
+List of adapter applicability rules that enable you to configure on which CIs, the selected adapter configuration is applicable.
 
 </td></tr><tr><td>
 
@@ -126,7 +128,7 @@ Collection Rule\[sn\_cimaf\_collection\_rule\]
 
 </td><td>
 
-List of collection rules that enables you to configure when the metrics should be auto-collected.
+List of collection rules that enable you to configure when the metrics should be auto-collected.
 
 </td></tr><tr><td>
 

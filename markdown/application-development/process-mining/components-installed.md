@@ -10,6 +10,18 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Reference, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Components installed with Process Mining

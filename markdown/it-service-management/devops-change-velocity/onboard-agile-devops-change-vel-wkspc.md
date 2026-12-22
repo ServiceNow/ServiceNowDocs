@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Agile Development 2.0, Integrate, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Onboard Agile Development 2.0 to DevOps Change Velocity — Workspace
@@ -28,15 +30,15 @@ Role required: sn\_devops.admin or sn\_devops.tool\_owner
 
 1.  Navigate to **Workspaces** &gt; **DevOps Change Workspace** and use one of the following options to open the Playbook to onboard Agile Development 2.0.
 
-<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d386949e108">
+<table id="choicetable_m3t_ky1_fwb"><thead><tr><th align="left" id="d436778e110">
 
 Option
 
-</th><th align="left" id="d386949e111">
+</th><th align="left" id="d436778e113">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d386949e117">
+</th></tr></thead><tbody><tr><td id="d436778e119">
 
 **Homepage**
 
@@ -46,7 +48,7 @@ Steps
 2.  On the  Connect to a tool  modal, select Agile Development 2.0 from the **Plan** category.
 
 
-</td></tr><tr><td id="d386949e144">
+</td></tr><tr><td id="d436778e146">
 
 **Applications module**
 
@@ -58,7 +60,7 @@ Steps
 4.  On the  Connect to a tool  modal, select Agile Development 2.0 from the **Plan** category.
 
 
-</td></tr><tr><td id="d386949e196">
+</td></tr><tr><td id="d436778e198">
 
 **Tools module**
 

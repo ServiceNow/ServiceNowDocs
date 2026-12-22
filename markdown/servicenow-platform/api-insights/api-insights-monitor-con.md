@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage API data connections, API Insights, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Monitor configuration progress of connections in API Insights

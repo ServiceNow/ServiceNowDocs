@@ -1,24 +1,24 @@
 ---
 title: Define restricted downloadable MIME types
-description: Use the glide.ui.attachment.force\_download\_all\_mime\_types property to download MIME types and not to render inline in the browser.
+description: Use the glide.ui.attachment.download\_mime\_types property to specify which MIME types are forced to download rather than render inline in the browser.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-downloadable-mime-types.html
 release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
 # Define restricted downloadable MIME types
 
-Use the **glide.ui.attachment.force\_download\_all\_mime\_types** property to download MIME types and not to render inline in the browser.
+Use the **glide.ui.attachment.download\_mime\_types** property to specify which MIME types are forced to download rather than render inline in the browser.
 
-If the **glide.ui.attachment.download\_mime\_types** property doesn't include dangerous MIME types such as text/html, image/svg, image/svg+xml, application/xml, and application/xhtml+xml, then those dangerous files could be rendered inline in the browser, which could lead to Cross-Site Scripting \(XSS\) attacks.
+If the **glide.ui.attachment.download\_mime\_types** property doesn't include dangerous MIME types such as text/html, image/svg, image/svg+xml, application/xml, and application/xhtml+xml, then those dangerous files could be rendered inline in the browser, which could lead to cross-site scripting \(XSS\) attacks.
 
-This property is a comma-separated list of attachment MIME types that are downloaded to the client and don't render inline in the browser. For example, including text/html forces HTML files to be downloaded to the client as attachments rather than viewed inline in the browser. Maintaining this list properly by including all dangerous MIME types prevents Cross-Site Scripting attacks.
+This property is a comma-separated list of attachment MIME types that are downloaded to the client and don't render inline in the browser. For example, including text/html forces HTML files to be downloaded to the client as attachments rather than viewed inline in the browser. Maintaining this list properly by including all dangerous MIME types prevents cross-site scripting attacks.
 
 **Note:** This property's protection is only relevant when the **glide.ui.attachment.force\_download\_all\_mime\_types** property is set to **false**.
 
@@ -40,7 +40,7 @@ Configuration name
 
 </td><td>
 
-**glide.ui.attachment.force\_download\_all\_mime\_types**
+**glide.ui.attachment.download\_mime\_types**
 
 </td></tr><tr><td>
 
@@ -97,8 +97,16 @@ Security risk
 </td><td>
 
 -   Severity score: 6.3
--   CVSS score: Medium
--   Security Risk: Maintaining this list properly can prevent cross site scripting attacks.
+-   CVSS rating: Medium
+-   Security risk details: If dangerous MIME types such as text/html, image/svg, and application/xml aren't included in this list, those file types can render inline in the browser, which can lead to cross-site scripting attacks.
+
+</td></tr><tr><td>
+
+Functional impact
+
+</td><td>
+
+Attachments with a MIME type listed in this property can't be viewed inline in the browser.
 
 </td></tr><tr><td>
 

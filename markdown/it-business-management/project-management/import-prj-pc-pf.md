@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-13"
 reading_time_minutes: 2
 breadcrumb: [Project import from Microsoft Project, Importing and exporting projects, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update a project using a Microsoft Project file

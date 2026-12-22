@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure or update an On-Call schedule, Managing schedules and shifts, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Specify the sources of contact information for schedule notifications

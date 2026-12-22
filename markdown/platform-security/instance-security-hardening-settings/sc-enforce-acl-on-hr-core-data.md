@@ -1,6 +1,6 @@
 ---
-title: Enforce ACL on HR Core Data \[New in Security Center 2.0\]
-description: Learn how to configure the glide.enforce\_security\_scope.sn\_hr\_core property so that the Human Resources Scoped App: Core \(com.sn\_hr\_core\) plugin does not expose sensitive data to access control lists \(ACLs\) from all other scopes.
+title: Enforce ACL on HR Core data
+description: Use the glide.enforce\_security\_scope.sn\_hr\_core property to prevent the Human Resources Scoped App: Core \(com.sn\_hr\_core\) plugin from exposing sensitive data to access control lists \(ACLs\) from all other scopes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-acl-on-hr-core-data.html
 release: brazil
@@ -12,13 +12,15 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce ACL on HR Core Data \[New in Security Center 2.0\]
+# Enforce ACL on HR Core data
 
-Learn how to configure the **glide.enforce\_security\_scope.sn\_hr\_core** property so that the Human Resources Scoped App: Core \(com.sn\_hr\_core\) plugin does not expose sensitive data to access control lists \(ACLs\) from all other scopes.
+Use the **glide.enforce\_security\_scope.sn\_hr\_core** property to prevent the Human Resources Scoped App: Core \(com.sn\_hr\_core\) plugin from exposing sensitive data to access control lists \(ACLs\) from all other scopes.
 
-The **glide.enforce\_security\_scope.sn\_hr\_core** property restricts the access control lists \(ACLs\) of several global data tables like sys\_attachment and sys\_email to only consider the sn\_hr\_core scope. If this property is not set to the recommended value of true, then data from the Human Resources Scoped App: Core plugin will be exposed to ACLs from all other scopes. For instance, this could result in the IT administrator gaining access to human resources data.
+The **glide.enforce\_security\_scope.sn\_hr\_core** property limits ACL evaluation on global data tables — including sys\_attachment and sys\_email — to the `sn_hr_core` scope. When set to **true**, ACLs from other scopes can't read HR Core data through those shared tables.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+Ensure the property is set to **true** when the Human Resources Scoped App: Core \(com.sn\_hr\_core\) plugin is active.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -102,7 +104,7 @@ References
 
 </td><td>
 
-[Activate Case and Knowledge Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/activate-case-and-knowledge-management-scoped.md)
+
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-access-control.md)

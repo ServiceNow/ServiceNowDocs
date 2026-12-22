@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Archiving records in Core UI, Manage data growth in Core UI, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Archive related records in Core UI
@@ -22,15 +24,15 @@ Role required: admin.
 
 1.  Access the archive rule that you want to configure in one of the following ways.
 
-<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d130674e61">
+<table id="choicetable_cxh_nkk_1bc"><thead><tr><th align="left" id="d133428e63">
 
 Option
 
-</th><th align="left" id="d130674e64">
+</th><th align="left" id="d133428e66">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d130674e70">
+</th></tr></thead><tbody><tr><td id="d133428e72">
 
 **Using a data management policy**
 
@@ -42,7 +44,7 @@ Steps
 4.  In the **Archive Related Records** related list, select **New**.
 
 
-</td></tr><tr><td id="d130674e112">
+</td></tr><tr><td id="d133428e114">
 
 **Using the Archive Rules module**
 

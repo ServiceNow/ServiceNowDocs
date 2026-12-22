@@ -8,6 +8,12 @@ topic_type: concept
 last_updated: "2026-06-02"
 reading_time_minutes: 7
 breadcrumb: [Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure GDS Service Portal Search Widgets

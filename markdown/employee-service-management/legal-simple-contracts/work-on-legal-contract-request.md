@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Non-disclosure agreement requests in Legal Simple Contracts, Requests, Legal Simple Contracts, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on a legal contract request
@@ -36,15 +38,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d374753e122">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d381853e124">
 
 Option
 
-</th><th align="left" id="d374753e125">
+</th><th align="left" id="d381853e127">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d374753e131">
+</th></tr></thead><tbody><tr><td id="d381853e133">
 
 **As an assignee**
 
@@ -56,7 +58,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d374753e160">
+</td></tr><tr><td id="d381853e162">
 
 **As a collaborator**
 

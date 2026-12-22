@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 3
 breadcrumb: [Manage resources for demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign and approve unassigned work
@@ -48,15 +50,15 @@ The assign logic provides you with the flexibility and control for users when as
 
 6.  Assign resources manually or automatically.
 
-<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d205987e145">
+<table id="choicetable_qth_yqy_khc"><thead><tr><th align="left" id="d210947e147">
 
 Assign work choices
 
-</th><th align="left" id="d205987e148">
+</th><th align="left" id="d210947e150">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d205987e154">
+</th></tr></thead><tbody><tr><td id="d210947e156">
 
 **Assign resources manually**
 
@@ -68,7 +70,7 @@ Enables you to choose specific resources and decide how much effort to allocate.
 2.  Partial Effort Equally: Assign only the entered efforts equally among the selected resources.
 
 
-</td></tr><tr><td id="d205987e185">
+</td></tr><tr><td id="d210947e187">
 
 **Assign resources automatically**
 

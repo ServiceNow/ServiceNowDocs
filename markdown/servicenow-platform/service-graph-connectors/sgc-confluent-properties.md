@@ -36,7 +36,7 @@ Page size
 
 </td><td>
 
-Number of records per page. Default is 100. Default value: `100`
+Number of records per page.Default value: `100`
 
 </td></tr><tr><td>
 
@@ -44,7 +44,7 @@ Environments to include
 
 </td><td>
 
-If left empty, all environments are imported. Otherwise, specify a comma-separated list of Confluent environments to import.
+By default, this field is empty and data is imported from all environments. You can specify a comma-separated list of Confluent environments from which data is to be imported.
 
 </td></tr></tbody>
 </table>

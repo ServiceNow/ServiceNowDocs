@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [consumer messaging, WhatsApp, Facebook Messenger, LINE, Apple Messages for Business, omnichannel, messaging integration]
 breadcrumb: [Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Consumer messaging apps
@@ -33,13 +35,13 @@ Omnichannel for ServiceNow supports the following consumer messaging platforms:
 
     Customers start conversations from the Messenger app or from your organization's Facebook page. Each conversation creates an interaction record that links to contact information and case history.
 
-    For integration details, see [Integrating Facebook Messenger with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/messg-integrate-fbm-csm.md) and [Conversational Integration with Facebook Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm.md).
+    For integration details, see [Integrating Facebook Messenger with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/messg-integrate-fbm-csm.md) and .
 
 -   **LINE**
 
     Your organization's LINE Official Account receives messages after customers add it. Conversations support text, images, and stickers.
 
-    For integration details, see [Integrating LINE with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/messg-integrate-line-csm.md) and [Conversational Integration with LINE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line.md).
+    For integration details, see [Integrating LINE with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/messg-integrate-line-csm.md) and .
 
 -   **Apple Messages for Business**
 
@@ -47,7 +49,7 @@ Omnichannel for ServiceNow supports the following consumer messaging platforms:
 
     Agents can send rich messages including list pickers, time pickers, and quick reply buttons to guide customers through common workflows. Conversations support images, documents, and Apple Pay transactions.
 
-    For integration details, see [Integrating Apple Messages for Business with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/integrate-amb-with-csm.md) and [Conversational Integration with Apple Messages for Business](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/integration-apple-mssg.md).
+    For integration details, see [Integrating Apple Messages for Business with Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/integrate-amb-with-csm.md) and .
 
 
 ## Benefits of consumer messaging apps

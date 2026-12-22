@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage portfolio plan goals, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate or update the primary goal for a planning item
@@ -37,15 +39,15 @@ After you associate planning items with goals or targets, you can check these re
 
 1.  Open the required planning item form using one of the following options.
 
-<table id="choicetable_ncp_ty2_fqb"><thead><tr><th align="left" id="d225725e117">
+<table id="choicetable_ncp_ty2_fqb"><thead><tr><th align="left" id="d231312e119">
 
 Option
 
-</th><th align="left" id="d225725e120">
+</th><th align="left" id="d231312e122">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d225725e126">
+</th></tr></thead><tbody><tr><td id="d231312e128">
 
 **From the Portfolio Plans tab**
 
@@ -61,7 +63,7 @@ The side panel opens with the **Details** tab.
 
 Alternatively, you can select **Full details** and open the item's record page. Select the **Details** tab from the record page.
 
-</td></tr><tr><td id="d225725e191">
+</td></tr><tr><td id="d231312e193">
 
 **From the Free-form Roadmaps tab**
 

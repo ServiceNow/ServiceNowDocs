@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Sold products, Configure install base, Configure product data, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate service offerings with sold products
@@ -36,5 +38,5 @@ Ensure that the Customer Service with Service Portfolio Management \(SPM\) plugi
 **Related topics**  
 
 
-[Create a service offering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/create-or-mod-SPM2-service-offerings.md)
+[bundle-itsm.create-or-mod-SPM2-service-offerings]
 

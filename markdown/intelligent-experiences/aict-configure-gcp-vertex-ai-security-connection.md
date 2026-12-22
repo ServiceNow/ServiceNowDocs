@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-configure-gcp-vertex-ai-security-connection.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 6
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring security connections, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Add a Gemini Enterprise Agent Platform connection
@@ -42,7 +44,7 @@ Complete these additional prerequisites before continuing:
     **Important:** AI agent containment is supported only for Gemini Enterprise Agent Platform agents that have a unique agent identity configured this way.
 
 
-Role required: creating the OAuth, JWT, and certificate records in steps 1–8 below typically requires an instance admin or integration admin role. Creating the security connector in steps 9–11 requires sn\_ai\_governance.ai\_steward.
+Role required: creating the OAuth, JWT, and certificate records in steps 1–8 below typically requires an instance admin or integration admin role. Creating the security connector in steps 9–11 requires sn\_ai\_governance.workspace\_admin.
 
 ## About this task
 
@@ -147,7 +149,7 @@ Gemini Enterprise Agent Platform authenticates using OAuth 2.0 with a JWT Bearer
     -   **Host**: `iam.googleapis.com`.
     -   **Connection URL**: `https://iam.googleapis.com`
     -   **Active**: select this option.
-9.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+9.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 10. On the **Available connectors** sub-tab, select **Gemini Enterprise Agent Platform**.
 

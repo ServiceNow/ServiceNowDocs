@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Advanced Risk, risk management, release notes]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Advanced Risk release notes

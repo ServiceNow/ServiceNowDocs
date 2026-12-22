@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [AI agents best practices, Explore, AI Agent Studio \(legacy\), AI agents and agentic workflows, Enable AI Experiences]
+breadcrumb: [AI agents guidelines, Explore, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # AI agents capabilities

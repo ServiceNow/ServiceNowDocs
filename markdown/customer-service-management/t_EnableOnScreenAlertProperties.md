@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure special handling notes, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure special handling notes properties
@@ -24,7 +26,7 @@ Role required: sn\_shn.admin
 
 2.  Configure the following properties.
 
-<table id="choicetable_oj1_stz_55"><tbody><tr><td id="d189763e96">
+<table id="choicetable_oj1_stz_55"><tbody><tr><td id="d195965e98">
 
 **Display special handling notes only once per session**
 
@@ -32,7 +34,7 @@ Role required: sn\_shn.admin
 
 Special handling notes are displayed each time you access a record. Enable this property to display special handling notes only once per session.
 
-</td></tr><tr><td id="d189763e105">
+</td></tr><tr><td id="d195965e107">
 
 **Maximum number of notes displayed in the Special Handling Notes pop-up window**
 
@@ -40,7 +42,7 @@ Special handling notes are displayed each time you access a record. Enable this 
 
 Increase or decrease this number as desired. The default is 20 alerts.
 
-</td></tr><tr><td id="d189763e114">
+</td></tr><tr><td id="d195965e116">
 
 **Width of the Special Handling Notes pop-up window in pixels**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [CCaaS callback requests in the Configurable Workspace, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage a CCaaS callback request using Global Voice Control
@@ -36,15 +38,15 @@ The callback interaction is either routed in the customer-first or agent-first m
     -   Reason for callback
 2.  Perform one of the following in your inbox when you receive a callback interaction request.
 
-<table id="choicetable_xrb_1lf_cgc"><thead><tr><th align="left" id="d170638e122">
+<table id="choicetable_xrb_1lf_cgc"><thead><tr><th align="left" id="d176084e124">
 
 Action
 
-</th><th align="left" id="d170638e125">
+</th><th align="left" id="d176084e127">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d170638e131">
+</th></tr></thead><tbody><tr><td id="d176084e133">
 
 **Accept**
 
@@ -52,7 +54,7 @@ Description
 
 Select this button to accept the callback interaction request.The voice interaction page opens with the Callback Actions component on the top-left corner of the page. For more details on the callback actions component, see [Callback actions component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-native-voice-record-page.md).
 
-</td></tr><tr><td id="d170638e146">
+</td></tr><tr><td id="d176084e148">
 
 **Reject**
 

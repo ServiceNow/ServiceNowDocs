@@ -34,7 +34,7 @@ Role required: TSOM Visibility admin
 
 3.  On the Guided setup home page, create and configure the MID Server or skip based on your environment.
 
-    **Note:** For more information on how to activate and configure a MID Server, see .
+    **Note:** For more information on how to activate and configure a MID Server, see [Configuring MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-mid-server.md).
 
     1.  Select **Get Started**.
 
@@ -62,7 +62,7 @@ Role required: TSOM Visibility admin
         2.  In the **Name** field, specify the alias name.
         3.  In the **API Key** field, enter the API key created in the FortiPortal.
 
-            **Note:** Other authentication fields might be required depending on the authentication methods used in your FortiManager instance. By default, use basic authentication credentials as part of the Guided setup. For more information, see .
+            **Note:** Other authentication fields might be required depending on the authentication methods used in your FortiManager instance. By default, use basic authentication credentials as part of the Guided setup. For more information, see [Basic authentication credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/r_BasicAuthCredentialsForm.md).
 
         4.  Retain the default values in the rest of the fields.
         5.  Select **Submit** and then select **Mark as Complete**.
@@ -101,7 +101,7 @@ Role required: TSOM Visibility admin
             2.  From the **Connection** drop-down list, select the connection alias. For example, sn\_sgc\_fortinet.Fortinet\_Alias.
     4.  Set specific filter criteria for each connection alias.
 
-        1.  Verify that the \[FIELD NAME FOR DATA SOURCE\] field is set to the data source SGC-Fortinet Filtering Discovery.
+        1.  Verify that the data source is set to SGC-Fortinet Filtering Discovery.
         2.  In the **Connection Alias** field, choose a connection alias.
         3.  Set the filtering parameters.
             -   To filter by IP address, in the **Filtered IPs** field, add IP filters in the desired format.

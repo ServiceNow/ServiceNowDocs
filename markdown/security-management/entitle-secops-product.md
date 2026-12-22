@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Download an application from the ServiceNow Store for the first time, Security Operations and the ServiceNow Store, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Get entitlement for a Security Operations product or application

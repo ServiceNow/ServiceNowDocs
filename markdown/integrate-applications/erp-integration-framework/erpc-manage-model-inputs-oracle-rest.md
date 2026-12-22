@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-22"
 reading_time_minutes: 4
 breadcrumb: [Connecting to Oracle EBS, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage input parameters for model operation with Oracle REST entity

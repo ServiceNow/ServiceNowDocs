@@ -9,8 +9,10 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [Data snapshots logs, logs]
+keywords: [source logs, logs]
 breadcrumb: [Data snapshots sources and collection, Data snapshots and multiple breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Data snapshots source
@@ -25,7 +27,7 @@ Role required: pa\_data\_collector or higher
 
 1.  Select the application scope.
 
-    The Data snapshots source inherits your application scope. With this Data snapshots source, you can only create indicators in that application scope. You can only create one Data snapshots source for a fact table, so the choice of application scope is important. For more information, see .
+    The Data snapshots source inherits your application scope. With this Data snapshots source, you can only create indicators in that application scope. You can only create one Data snapshots source for a fact table, so the choice of application scope is important. For more information, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationScope.md).
 
 2.  Navigate to **All** &gt; **Data Snapshots** &gt; **Sources**.
 

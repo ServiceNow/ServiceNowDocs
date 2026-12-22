@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/using-prod-rec
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using product offering recommendations in quotes
@@ -30,11 +32,17 @@ Product recommendation cards display the following information:
 -   Product pricing
 -   Options to accept the recommendation and set the product quantity or dismiss the product offering recommendation.
 
-When multiple cards are displayed, they're arranged in the order value that was set when the recommendation was created by your product catalog admin.
+When multiple cards are displayed, they're grouped by the line item that they're recommended for, starting with the most recently added line item. Within each group, cards are arranged by the order value that your product catalog admin set when creating the recommendation. The type of recommendation doesn't affect the order.
+
+Recommendations are based on all line items in the quote, including the child line items of a bundle. A recommended product offering appears only once, even when several line items recommend it, and doesn't appear when it's already a line item in the quote. Only product offerings that are eligible for the quote appear, and prices come from the quote's price list.
+
+The panel reads up to 20 active recommendations for all line items in the quote before it removes duplicates, product offerings already in the quote, and ineligible product offerings. So the panel can show fewer than 20 cards even when more recommendations exist. You can't change this limit.
 
 ## Recommendation process
 
 When you add a product recommendation, the recommended product offering is added as a line item to your quote. For more information, see [Get additional product offering recommendations for quotes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-get-product-offer.md). After you add or dismiss recommendations, they’re moved to the recommendation history. Use the History \[Omitted image "history-prod-recommendations-icon.png"\] Alt text: icon in the Recommended products panel to view the recommendation history.
+
+When you add an upsell recommendation, the recommended product offering is added as a new line item. The source line item stays in the quote.
 
 -   **[Get additional product offering recommendations for quotes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-get-product-offer.md)**  
 Get product offering recommendations to upsell or cross-sell additional products in quotes.

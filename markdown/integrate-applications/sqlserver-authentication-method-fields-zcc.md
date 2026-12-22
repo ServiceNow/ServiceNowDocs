@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [Microsoft SQL Server, authentication, personal authentication, zero copy connector]
 breadcrumb: [Connection form fields, Reference, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft SQL Server authentication method fields

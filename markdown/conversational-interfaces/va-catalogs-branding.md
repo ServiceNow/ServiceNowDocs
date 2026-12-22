@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Virtual, Theme, Builder, Agent, catalogs, branding, web, client]
 breadcrumb: [Using catalogs and autopilot, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Set up catalog branding for NLU Virtual Agent

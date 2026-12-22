@@ -8,9 +8,11 @@ product: Field Service Scheduling
 classification: field-service-scheduling
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 2
 keywords: [Appointment service configuration mapping, Appointment schedule]
 breadcrumb: [Configure Advanced Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an Appointment service configuration mapping

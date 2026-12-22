@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/create-install-base-item.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 6
 breadcrumb: [Install base items, Configure install base, Configure product data, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an install base item
@@ -62,9 +64,9 @@ Configuration Item
 
 </td><td>
 
-Configuration item that is associated with the install base item.The sn\_customerservice\_manager role must also have the app\_service\_user role to create the install base items for the Application Service configuration item class. For more information, see [Application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/application-services.md).
+Configuration item that is associated with the install base item.The sn\_customerservice\_manager role must also have the app\_service\_user role to create the install base items for the Application Service configuration item class. For more information, see Application services.
 
-Service models have a model category called the Application Service, which links a service model to the Application Service CI class. For more information, see [Models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/c_Models.md) and [Model categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/c_ModelCategories.md).
+Service models have a model category called the Application Service, which links a service model to the Application Service CI class. For more information, see Models and Model categories.
 
 </td></tr><tr><td>
 
@@ -146,7 +148,7 @@ Household
 
 </td><td>
 
-Household that is associated with the install base item.**Note:** This field is available only when the Customer Household Data Model \(com.snc.household\) plugin is installed.
+Household that is associated with the install base item.**Note:** This field is available only when the CRM Household Entities \(com.snc.household\) application is installed. For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 </td></tr><tr><td>
 

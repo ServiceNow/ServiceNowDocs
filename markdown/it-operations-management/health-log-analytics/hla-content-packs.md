@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow, Health Log Analytics, HLA, time to value, content packs, default source types, mapping script templates]
 breadcrumb: [Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Health Log Analytics content packs for quicker time to value
@@ -25,6 +27,8 @@ You can integrate content packs in two different ways:
 -   [Activate a content pack before you configure a data input](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-content-pack-activate.md). When you have configured the data input and you're mapping the raw log data, select the content pack’s mapping script from the **Data Input Mapping** form.
 
 Currently, a content pack is available for streaming logs from Linux using Filebeat.
+
+HLA never deletes source types that a content pack contains when it removes stale source types automatically. For more information, see [Source type life cycle management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-source-type-cleanup.md).
 
 **Note:** All configurations in content packs exist in the global domain. If you're using domain separation, the content pack content is only available for logs in the global domain.
 

@@ -37,7 +37,7 @@ A widget included with the base system, a widget that came from a store app, or 
 
         There's no restriction on scope, you can clone into any application scope, including the base system scope itself.
 
-    3.  Edit the clone freely, as nothing you do to it changes the original.
+    3.  Edit the clone freely; nothing you do to it changes the original.
 
     4.  Publish the clone to make your customized version available.
 
@@ -57,4 +57,6 @@ A widget included with the base system, a widget that came from a store app, or 
 
     \[Omitted image "aiux-builder-upgrade-widget.png"\] Alt text: Upgrade button in the editor toolbar
 
+
+**Parent Topic:**[Lux widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/widgets.md)
 

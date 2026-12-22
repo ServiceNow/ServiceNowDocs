@@ -10,6 +10,10 @@ topic_type: reference
 last_updated: "2026-11-16"
 reading_time_minutes: 11
 breadcrumb: [Configure EVAM display settings for search results, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # List of Search Result EVAM card properties
@@ -164,7 +168,7 @@ Defines the icon you want to show on the Search Result card when **imageType** i
 
 **Note:** To specify literal text for this property, include the property in the `staticValues` object and specify the text as its `key` value. To populate this property with the current search result's value from an AI Search indexed field, include the property in the `mappings` object with the field name as its value. For a list of AI Search indexed field names, see [AI Search index fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/index-fields-list-ais.md).
 
- For the set of available icon names, see the [Icon Gallery](https://horizon.servicenow.com/workspace/components/now-icon) in the Next Experience reference section on the ServiceNow® Developer Site.
+ For the set of available icon names, see the [Icon Gallery](https://horizon.servicenow.com/workspace/components/now-icon) in the Next Experience reference section on the ServiceNow Developer Site.
 
 </td></tr><tr><td>
 

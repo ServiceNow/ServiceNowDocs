@@ -1,6 +1,6 @@
 ---
 title: Cost types and sub-vendor rates
-description: Record what your organization pays each AI vendor so that Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
+description: Record what your organization pays each AI vendor so that Super Intelligence Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mc-ai-cost-types-and-sub-vendor-rates.html
 release: brazil
@@ -9,17 +9,21 @@ last_updated: "2026-09-23"
 reading_time_minutes: 3
 keywords: [AI cost, sub-vendor, subscription, cost type, Control Tower]
 breadcrumb: [Cost, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Cost types and sub-vendor rates
 
-Record what your organization pays each AI vendor so that Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
+Record what your organization pays each AI vendor so that Super Intelligence Control Tower can calculate total Enterprise AI cost and net returns. Choose the cost type that matches each contract, and set sub-vendor rates where a specific service is billed differently from its vendor.
 
 Control Tower estimates the financial value of your AI assets by comparing total savings with total Enterprise AI cost. Total savings come from productivity gains and the hourly rates that you configure. Total Enterprise AI cost is the sum of integrated vendor costs and other vendor costs. Net returns are total savings minus total Enterprise AI cost.
 
 ## Integrated vendors and other vendors
 
 Integrated vendors are vendors that have a trace or SDK integration with Control Tower, such as Microsoft, Google Vertex AI, and Amazon Web Services \(AWS\). Control Tower gets token consumption metrics for these vendors from the traces.
+
+**Note:** Integrated cost tracking for third-party vendors, such as Microsoft, Google, and Amazon, requires observability. If observability isn't available on your instance, for example in regulated markets, ServiceNow is the only integrated vendor available. To track costs for other vendors, add them under Other vendors. For more information, see [Add costs for other vendors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mc-add-and-configure-costs-for-non-integrated-vendors.md).
 
 Other vendors are vendors that don't have a trace or SDK integration with Control Tower. Entering costs for these vendors is optional.
 

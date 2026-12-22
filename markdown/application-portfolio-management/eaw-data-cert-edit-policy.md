@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with data certification, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with data certification, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a certification policy
@@ -38,8 +40,6 @@ You can edit the draft or inactive certification policies.
 
 6.  Select **Save &amp; Exit** to save the policy as draft or select **Publish Policy** to publish the draft policy.
 
-
-**Parent Topic:**[Working with data certification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-data-cert.md)
 
 **Related topics**  
 

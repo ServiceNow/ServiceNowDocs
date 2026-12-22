@@ -7,9 +7,11 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: concept
-last_updated: "2026-03-12"
+last_updated: "2026-12-14"
 reading_time_minutes: 7
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft Exchange Server Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Exchange Server spoke v2.6.0 is the latest version. For version history of the spoke, see [Microsoft Exchange Server spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-exchange-server.html).
+Microsoft Exchange Server spoke v2.6.1 is the latest version. For version history of the spoke, see [Microsoft Exchange Server spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-ms-exchange-server.html).
 
 ## Spoke dependencies
 
@@ -39,17 +41,17 @@ If you’re having trouble installing the app, ensure that these dependent plugi
 
 ## Supported versions
 
--   Exchange Server 2016 installed on Windows Server 2016
+-   Exchange Server 2019 installed on Windows Server 2019
 
-    **Note:** The Create Calendar Event For User and Lookup Room Availability actions are supported only on Exchange Server 2013.
+    **Note:** The Create Calendar Event For User and Look up Room Availability actions are supported only on Exchange Server 2013.
 
 -   Exchange Server 2013 installed on Windows Server 2012 R2
 
-This spoke may be compatible with the earlier versions of Microsoft Exchange Server.
-
 ## Spoke requirements
 
-Powershell remoting must be enabled on the target Exchange Server. For more information about the Microsoft Exchange Server, see [Exchange Server documentation](https://docs.microsoft.com/en-us/exchange/exchange-server?view=exchserver-2019).
+-   Powershell remoting must be enabled on the target Exchange Server. For more information about the Microsoft Exchange Server, see [Exchange Server documentation](https://docs.microsoft.com/en-us/exchange/exchange-server?view=exchserver-2019).
+-   WinRM Basic authentication must be enabled on both the MID Server and the Exchange Server.
+-   The authentication connection attribute is **Basic** by default.
 
 ## Spoke flows
 
@@ -262,7 +264,7 @@ Schedules the auto-reply for a given mailbox in Exchange Server.
 
 </td></tr><tr><td>
 
-Lookup Room Mailboxes
+Look up Room Mailboxes
 
 </td><td>
 
@@ -413,13 +415,13 @@ Two connection and credential aliases are created when the Microsoft Exchange Se
 **Note:**
 
 -   The Exchange\_https alias is supported only on Exchange Server 2013.
--   The Exchange\_https alias is required to use the Create Calendar Event For User and Lookup Room Availability actions.
+-   The Exchange\_https alias is required to use the Create Calendar Event For User and Look up Room Availability actions.
 
 For information about setting up the spoke, see [Set up the Microsoft Exchange Server spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/setup-msexchange.md).
 
 ## MID Server requirements
 
-Your instance must have a MID Server set up and configured to run PowerShell 2.0. Use the connection record associated with the Microsoft Exchange alias to configure where actions run as well as set MID Server selection attributes. For more information, see [MID server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
+Your instance must have a MID Server set up and configured to run PowerShell. Use the connection record associated with the Microsoft Exchange alias to configure where actions run as well as set MID Server selection attributes. For more information, see [MID server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
 
 To set up the MID Server for this spoke, see [Set up MID Server for a spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/integration-hub/config-adv-mid-settings-for-oauth-on-mid.md).
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Sales CRM Mobile Application, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View your day on Sales CRM Mobile
@@ -46,7 +48,7 @@ Role required: **sales\_mobile\_user**
 4.  The Quick Access tab shows the following sections:
 
     -   Tasks: View the list of tasks accessible to you and the status of those tasks. You can select a task to view more details.
-    -   Calendar: You can view the scheduled meetings.
+    -   Calendar: You can view the meetings scheduled by you and the meetings to which you are invited.
     -   Touchpoints: View your touchpoints related to your records on the **My Touchpoints** tab. You can view all the touchpoints in your instance on the **All** tab. Touchpoints track your interactions with contacts, accounts, leads, and opportunities. Each card shows the category, state, touchpoint number, name, associated record, and type. Select a touchpoint to view its details and activities, and go to its associated contact, account, lead, or opportunity.
 
 ## What to do next

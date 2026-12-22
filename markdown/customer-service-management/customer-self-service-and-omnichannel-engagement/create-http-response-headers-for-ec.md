@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set up Engagement Messenger, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create HTTP response headers for Engagement Messenger
@@ -135,5 +137,5 @@ Detailed description for the HTTP response header.
 **Related topics**  
 
 
-[HTTP Response Headers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/http-response-header.md)
+[bundle-platcap.http-response-header]
 

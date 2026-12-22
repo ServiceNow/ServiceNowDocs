@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tracking approval status and history
@@ -66,13 +68,16 @@ Related list for the entity, such as a quote, which displays the approval workfl
 Grouping of approval steps that are run in sequential order, based on the chain order specified for the steps in the approval rules. Each step card represents an approval rule and its associated approvers. A step card provides the following information:
 
 -   Approval step state
--   Approval duration, which reflects the time elapsed for the active step \(no action taken\):
+-   Approval duration, which shows the time elapsed for the active step \(no action taken\):
 
+    -   Less than a minute, shown as &lt; 1m
     -   Number of minutes, for example 43m
     -   Number of hours and minutes, for example 1h 43m
     -   Number of days and hours, for example 2d 4h
-    -   Number of weeks days \(over seven days has elapsed\), for example 1w 2 d
-If the approval step state is escalated, the approval duration is highlighted and shows the elapsed time for the escalated approval.
+    -   Number of weeks and days \(more than seven days elapsed\), for example 1wk 2d
+The duration is yellow while the step is active and red when the step is escalated. When a step is escalated, the duration restarts and shows the time elapsed since the escalation.
+
+The duration labels appear in English.
 
 -   If the request was previously recalled during the approval process, an Auto-approved flag indicates at least one or more previously completed approvals has been automatically reapplied.
 -   For approvers assigned to a step, the card displays the More options \(\[Omitted image "icon-three-dots.png"\] Alt text: \) menu to approve or reject the approval step.

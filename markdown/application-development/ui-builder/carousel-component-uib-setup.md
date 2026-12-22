@@ -1,6 +1,6 @@
 ---
 title: Carousel component setup
-description: The Carousel component shows a horizontal ribbon of other components that users cycle through. Select the components for the Carousel and set how to display them.Configure how Carousel moves the components and the placement of the navigation controls with these properties. Also configure header title and links.Select event handlers to configure the actions \(events\) provided with the Carousel component.
+description: The component shows a horizontal ribbon of other components that users cycle through. Select the components for the and set how to display them.Configure how moves the components and the placement of the navigation controls with these properties. Also configure header title and links.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/carousel-component-uib-setup.html
 release: brazil
@@ -8,57 +8,59 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Carousel component setup
 
-The Carousel component shows a horizontal ribbon of other components that users cycle through. Select the components for the Carousel and set how to display them.
+The  component shows a horizontal ribbon of other components that users cycle through. Select the components for the  and set how to display them.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Carousel that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Add one or more components to the content slot for the Carousel to display.
+2.  Add one or more components to the content slot for the  to display.
 
-    You can put any component into the Carousel, but be aware of the styling when doing so. Each top level component is considered a single component. For example, if you add a container with multiple components, the Carousel treats the container as the main component.
+    You can put any component into the , but be aware of the styling when doing so. Each top level component is considered a single component. For example, if you add a container with multiple components, the  treats the container as the main component.
 
-    **Tip:** Consider using a Carousel inside a Repeater. In this case, do not enable any styling on the Repeater component. Accept its default settings. For more information, see [Add repeaters in UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/repeaters.md).
+    **Tip:** Consider using a  inside a Repeater. In this case, do not enable any styling on the Repeater component. Accept its default settings. For more information, see [Add repeaters in UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/repeaters.md).
 
-    In this example, Carousel 4 has a container with a Heading and a Button.
+    In this example,  4 has a container with a Heading and a Button.
 
-    \[Omitted image "carousel-content-tree.png"\] Alt text: Content tree for 4 Carousel components.
+    \[Omitted image "image.carousel-content-tree"\] Alt text: Content tree for 4 components.
 
     The Heading and the Button are shown together in a single component.
 
-    \[Omitted image "carousel-container-heading-button.png"\] Alt text: Container with heading and button in Carousel, shown in runtime
+    \[Omitted image "image.carousel-container-heading-button"\] Alt text: Container with heading and button in , shown in runtime
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Carousel component properties
 
-Configure how Carousel moves the components and the placement of the navigation controls with these properties. Also configure header title and links.
+Configure how  moves the components and the placement of the navigation controls with these properties. Also configure header title and links.
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ### Title properties
 
-Set the text to display in the Carousel title.
+Set the text to display in the  title.
 
 <table id="table_iq4_rcz_bsb"><thead><tr><th>
 
@@ -197,7 +199,7 @@ Text describing the link.Default: **View all**
 </td></tr></tbody>
 </table>### Navigation and interaction properties
 
-Define how Carousel moves the components and the placement of the navigation controls.
+Define how  moves the components and the placement of the navigation controls.
 
 <table id="table_w4h_bfz_bsb"><thead><tr><th>
 
@@ -213,7 +215,7 @@ Number of items in view\[itemsInView\]
 
 </td><td>
 
-Select whether Carousel shows a horizontal ribbon of multiple items or only a single item at a time.Default: **Multiple content items**
+Select whether  shows a horizontal ribbon of multiple items or only a single item at a time.Default: **Multiple content items**
 
 </td></tr><tr><td>
 
@@ -229,7 +231,7 @@ Auto scroll speed\[autoScrollSpeed\]
 
 </td><td>
 
-Carousel content auto scroll speed interval.
+ content auto scroll speed interval.
 
 </td></tr><tr><td>
 
@@ -237,7 +239,7 @@ Pause auto scroll\[pauseAutoScroll\]
 
 </td><td>
 
-Pauses Carousel content auto scroll when enabled.
+Pauses  content auto scroll when enabled.
 
 </td></tr><tr><td>
 
@@ -253,7 +255,7 @@ Left and right navigation controls location\[navPosition\]
 
 </td><td>
 
-The location of the navigation controls on Carousel. Choices are:
+The location of the navigation controls on . Choices are:
 
 -   center
 -   bottom-left
@@ -324,7 +326,7 @@ Hide dot indicator\[hideDotIndicator\]
 
 </td><td>
 
-When **true**, the dot indicators under the Carousel ribbon are hidden. These dots indicate which set of components along the ribbon the user is viewing. The user can select a dot to move to that set of components.\[Omitted image "carousel-dot-indicators.png"\] Alt text: Carousel dot indicators.
+When **true**, the dot indicators under the  ribbon are hidden. These dots indicate which set of components along the ribbon the user is viewing. The user can select a dot to move to that set of components.\[Omitted image "image.carousel-dot-indicators"\] Alt text: Carousel dot indicators.
 
  Default: **false**
 
@@ -334,12 +336,12 @@ View index\[startingIndex\]
 
 </td><td>
 
-Starts Carousel at the given index position along the components.Default: **0**
+Starts  at the given index position along the components.Default: **0**
 
 </td></tr></tbody>
 </table>### Empty state properties
 
-Define what to show when Carousel is empty.
+Define what to show when  is empty.
 
 <table id="table_emj_dfz_bsb"><thead><tr><th>
 
@@ -355,7 +357,7 @@ Empty state heading\[emptyStateLabel\]
 
 </td><td>
 
-Heading displayed when Carousel is empty.Default: **No content to display**
+Heading displayed when  is empty.Default: **No content to display**
 
 </td></tr><tr><td>
 
@@ -363,7 +365,7 @@ Empty state message\[emptyStateContent\]
 
 </td><td>
 
-The message displayed when Carousel is empty.Default: **Please add components into the carousel**
+The message displayed when  is empty.Default: **Please add components into the carousel**
 
 </td></tr><tr><td>
 
@@ -371,27 +373,25 @@ Empty state illustration\[emptyStateIllustration\]
 
 </td><td>
 
-Illustration shown when Carousel is empty.Type: choice
+Illustration shown when  is empty.Type: choice
 
  Default: **Completed-tasks**
 
 </td></tr></tbody>
 </table>## Carousel component events
 
-Select event handlers to configure the actions \(events\) provided with the Carousel component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Carousel component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Carousel actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 
 |Event|Description|
 |-----|-----------|
-|Link clicked|The user clicks the View All link. This event doesn't have a set payload. Handler and payload depend on what you want to happen when View All is clicked, which in turn depends on the components in Carousel.|
+|Link clicked|The user clicks the View All link. This event doesn't have a set payload. Handler and payload depend on what you want to happen when View All is clicked, which in turn depends on the components in .|
 |Index updated|The user performs a navigation action to change which components are in focus. The payload is the new `indicator` number. You don't need to configure an event handler for navigation to work. Add an event handler only if you want some action other than the default navigation action to occur.|
 

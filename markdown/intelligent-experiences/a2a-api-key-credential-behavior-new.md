@@ -1,6 +1,6 @@
 ---
 title: A2A API Key credential behavior
-description: Starting in Now Assist AI Agents 7.1.x, the API Key credential record determines the header in each A2A request. The flow action no longer adds the header automatically.
+description: Starting in ServiceNow Otto AI Agents 7.1.x, the API Key credential record determines the header in each A2A request. The flow action no longer adds the header automatically.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/a2a-api-key-credential-behavior-new.html
 release: brazil
@@ -12,9 +12,9 @@ breadcrumb: [Integrate external AI agents, AI Agent Studio, AI agents and agenti
 
 # A2A API Key credential behavior
 
-Starting in Now Assist AI Agents 7.1.x, the API Key credential record determines the header in each A2A request. The flow action no longer adds the header automatically.
+Starting in ServiceNow Otto AI Agents 7.1.x, the API Key credential record determines the header in each A2A request. The flow action no longer adds the header automatically.
 
-Starting in Now Assist AI Agents 7.1.x, A2A flow actions no longer inject an `Authorization: Bearer` header automatically. The header included in each request is now driven entirely by the API Key credential record bound to the external agent's Connection &amp; Credential Alias.
+Starting in ServiceNow Otto AI Agents 7.1.x, A2A flow actions no longer inject an `Authorization: Bearer` header automatically. The header included in each request is now driven entirely by the API Key credential record bound to the external agent's Connection &amp; Credential Alias.
 
 OAuth-based external agents, and API Key endpoints whose existing credential record already aligns with the endpoint's expectations, are unaffected. You only need to act if your remote A2A endpoint requires a specific header name or a scheme prefix.
 

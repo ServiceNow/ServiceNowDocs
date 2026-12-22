@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up integrations in Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Setting up Service Desk assisted Password Reset in Service Operations Workspace
@@ -27,7 +29,7 @@ Create a password reset credential store record to configure access to your cred
 -   **[Create a password reset process in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-password-reset-process-sow.md)**  
 Configure credentials, verification methods and settings, and enrollment settings to create a password reset process.
 -   **[Configure the verification methods for service desk process in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configuring-verification-methods-pr-sow.md)**  
-Create and edit verification methods so they align with service desk processes, and map each verification to a specific process. After mapping the processes, integrate them with UXF routes to complete an end-to-end flow for resetting a password in Service Operations Workspace.
+Create and edit verification methods, map them to service desk processes, and integrate them with UXF routes to reset passwords in Service Operations Workspace.
 -   **[Configure the password policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configure-password-policies-pr-sow.md)**  
 Create a password policy to help enforce password strength requirements.
 -   **[Configure the session properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/configure-session-properties-pr-sow.md)**  

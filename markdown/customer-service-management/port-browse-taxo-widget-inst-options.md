@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configurable Portal widgets instance options, Configurable Portal Widgets reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Portal Browse Taxonomy widget instance options form
@@ -121,7 +123,7 @@ Catalog Order Guide Page
 
 </td><td>
 
-The Catalog Order Guide page that opens when the catalog order guide is accessed. For details, see [Order guides](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_ServiceCatalogOrderGuides.md)By default, this field is set to the Order guide \[sc\_cat\_item\_guide\] table.
+The Catalog Order Guide page that opens when the catalog order guide is accessed. For details, see By default, this field is set to the Order guide \[sc\_cat\_item\_guide\] table.
 
 </td></tr></tbody>
 </table>**Related topics**  

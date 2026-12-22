@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configurable Portal widgets instance options, Configurable Portal Widgets reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Portal Quick Links widget instance options form
@@ -46,7 +48,7 @@ Quick Links
 
 Field from which you can select the catalog items, knowledge articles, or URL to show as quick links on the widget.By default, this field is set to the pre-defined Quick Links from the sn\_ex\_sp\_quick\_link table.
 
-You can also create a quick link and add it to the Quick Links \[sn\_ex\_sp\_quick\_link\] table. For more information, see [Create a quick link](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/create-quick-links.md).
+You can also create a quick link and add it to the Quick Links \[sn\_ex\_sp\_quick\_link\] table. For more information, see .
 
 You can display title, short description, background image, and icon fields on the card in the widget.
 

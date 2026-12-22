@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Reference, Telecommunications Network Inventory]
 ---
@@ -40,7 +40,7 @@ CIDR
 
 </td><td>
 
-The Classless Inter-Domain Routing \(CIDR\) notation that defines the address range of this block. Supports IPv4 prefixes /0 to /32 and IPv6 prefixes /0 to /128.
+The Classless Inter-Domain Routing \(CIDR\) notation that defines the address range of this block. Supports IPv4 prefixes /1 to /32 and IPv6 prefixes /1 to /128.
 
 </td></tr><tr><td>
 

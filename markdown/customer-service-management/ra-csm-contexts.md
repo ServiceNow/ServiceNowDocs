@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Contexts in Recommended Actions
@@ -44,6 +46,8 @@ The Context form includes the name and description of the context, the selected 
 -   **Context Inputs**: Displays all the context inputs which can be used in defining rules, recommendations, and resource generators. This related list appears only when a parent context is not defined.
 
 The Contexts list includes an Active column. You can use this column to view and set the Active value for a context record. The Context form includes an **Active** field that you can use to activate or deactivate a context record.
+
+\[Omitted image "ra-context.png"\] Alt text: Context form in Recommended Actions
 
 ## Synchronous and asynchronous modes of evaluation for Recommended Actions
 

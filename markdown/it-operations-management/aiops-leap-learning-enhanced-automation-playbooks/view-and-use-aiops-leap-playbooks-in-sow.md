@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use LEAP playbooks in Service Operations Workspace SOW
@@ -32,7 +34,7 @@ Role required: LEAP admin
 
 5.  Select the required incident, and access the insights' panel.
 
-6.  Select the playbook icon \[Omitted image "playbook-in-sow.png"\] Alt text: playbook icon in SOW insight panel.
+6.  Select the playbook icon \[Omitted image "playbook-in-sow.png"\] Alt text:.
 
 7.  If a LEAP playbook is available for the selected incident, review the AI-filtered resolution steps and use them to resolve the issue.
 

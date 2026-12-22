@@ -16,7 +16,7 @@ Elevated privilege roles require you to manually accept the responsibility of us
 
 By default, you do not have elevated privilege roles upon login. You must manually elevate to the privilege of the role. An elevated privilege role lasts only for the duration of your user session. Session timeout or logout removes the role.
 
-You can designate any role as an elevated privilege role, and then assign that role to one or more users. Do this when you want to restrict users from having access to the rights that the role provides immediately after login. You can designate the privilege role on the Role form. See [Create a role](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateARole.md) for instructions.
+You can designate any role as an elevated privilege role, and then assign that role to one or more users. Do this when you want to restrict users from having access to the rights that the role provides immediately after login. You can designate the privilege role on the Role form. See Create a role for instructions.
 
 To use an elevated role, you must meet these conditions:
 
@@ -35,6 +35,12 @@ To grant the admin role to a user, the granting user must also have the admin ro
 -   A user without the security\_admin role cannot add a user to a group that contains the security\_admin role.
 
 **Warning:** The use of elevated privilege on an admin role is not supported. Instead, require admins to manually elevate, see [Force administrators to manually elevate](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/t_ForceAdmManElev.md)
+
+The admin role overrides role checks for global roles. A script that checks a role with `gs.hasRole()` returns true for a user with the admin role. The admin role doesn't grant scoped application roles, such as `sn_hr_core.admin`, so a check for a scoped role returns false unless the user has that role.
+
+## Internal integration users
+
+Select the **Internal Integration User** check box on a user record to designate the user as a service account. Accounts with this field set to `true` don't populate data in the Machine Identity Console.
 
 ## The security\_admin role
 

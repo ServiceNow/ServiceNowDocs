@@ -8,9 +8,11 @@ product: Dispute Management
 classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [card disputes]
-breadcrumb: [Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Investigate stage
@@ -30,6 +32,10 @@ The dispute agent manages disputed transactions through various tasks in the **D
 
 If the chargeback eligibility rules are evaluated as ineligible and **Pursue chargeback** is set to **Yes**, the system triggers an approval request for the dispute manager. The manager reviews the approval task and can select **Approve** to proceed further or select **Reject** to return to the investigation task. When the manager approves, the dispute agent proceeds with the dispute case.
 
+-   **[Detect friendly fraud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-friendly-fraud.md)**  
+Detect friendly fraud and determine the course of action required depending on the amount being disputed, the customer relationship, and the outcome of the detection logic. When the Friendly fraud AI agent is enabled as part of the Help resolve friendly fraud disputes agentic workflow, the agent recommends an action and helps draft the customer response.
+-   **[Manage customer communication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/resolve-fraud-customer-communication.md)**  
+Provide a response and feedback to the customer for a decision made on a dispute, such as friendly fraud.
 -   **[Issue provisional credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/issue-provisional-credit-visa.md)**  
 Initiate temporary provisional credit to the Visa card holder.
 -   **[Determine recovery option for providing final credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/recovery-option-for-final-credit-visa.md)**  
@@ -41,7 +47,7 @@ Alert the merchant about a Visa card transaction dispute.
 -   **[Investigate Visa transactions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/manually-investigate-disputed-transaction-visa.md)**  
 If a merchant refuses a transaction dispute, the case may move to the manual investigation task.
 
-**Parent Topic:**[Processing a Visa card dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/processing-a-dispute-case.md)
+**Parent Topic:**[Visa transaction processing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-on-a-dispute-case-integrated-with-visa.md)
 
 **Related topics**  
 

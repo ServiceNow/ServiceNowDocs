@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [DLP Incident Access Restrictions, Administer, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create record level restrictions

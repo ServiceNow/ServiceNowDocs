@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Financial Services Operations \(FSO\)]
+breadcrumb: [Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Implementing Platform Analytics solutions
@@ -46,6 +48,8 @@ With the Dispute Management dashboard, you can get an insight into how your team
 With the Group Life Servicing dashboard, you can get an insight into how your team and business are performing for the group policy service requests that were received for your insurance services.
 -   **[Individual Life Servicing dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/individual-life-servicing-dashboard.md)**  
 With the Individual Life Servicing dashboard, you can get an insight into how your team and business are performing for the individual policy service requests that were received for your insurance services.
+-   **[Intelligent Servicing for Fraud dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/intelligent-servicing-for-fraud-dashboard.md)**  
+Intelligent Servicing for Fraud contains a preconfigured dashboard with actionable data visualizations that can help your organization improve your business processes and quantify the value of self-service.
 -   **[Payment Operations dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/payment-operations-dashboard.md)**  
 With the Financial Services Payment Operations dashboard, you can get an insight into how your team and business are performing for payment inquiries, claims, and debits.
 -   **[Personal Deposit Operations dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-personal-deposit-dashboard.md)**  
@@ -61,5 +65,5 @@ With the Financial Services Treasury Operations dashboard, you can get an insigh
 -   **[Process Mining for Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-process-optz-content-pack.md)**  
 The Financial Services Operations Process Mining Content Pack has preconfigured Process Mining models for Financial Services Operations processes that help analysts and process owners analyze how effective their business processes are.
 
-**Parent Topic:**[Financial Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-overview.md)
+**Parent Topic:**[Exploring Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-fso-apps.md)
 

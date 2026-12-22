@@ -6,8 +6,12 @@ canonical_url: https://www.servicenow.com/docs/r/security-management/sem-vuln-ro
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [Prioritizing vulnerabilities and other findings using roll-up calculators, Automating prioritization and triaging, Security Exposure Management workflow, Explore, Unified Security Exposure Management, Security Operations]
+reading_time_minutes: 7
+breadcrumb: [Roll-up calculators, Automating prioritization and triaging, Security Exposure Management workflow, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Vulnerability Response Rollup Calculators
@@ -26,6 +30,7 @@ Use the vulnerability rollup calculators to configure how the cumulative risk sc
 -   **Vulnerability Entry Rollup**: Rolls up the risk scores for all vulnerable items with the same vulnerability entry, to provide an overall risk score for the vulnerability entry.
 -   **Rollup EPSS Scores from NVD to TPEs**: Rolls up the EPSS scores for all vulnerable items/ CVEs listed on the NVD table to existing TPEs, to provide an overall probability of the vulnerability being exploited.
 -   **Remediation Effort Rollup**: Rolls up the risk scores for all the records in a remediation effort, to provide an overall risk score for the remediation effort.
+-   **Priority rating rollup calculators**: Rolls up the highest Priority rating from the findings associated with a remediation task to the remediation task. For more information, see [Priority rating rollup calculators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-vuln-rollup-calculator.md).
 
 Navigate to **All** &gt; **Vulnerability Response** &gt; **Administration** &gt; **Vulnerability Rollup Calculator**.
 
@@ -96,6 +101,35 @@ P(at least one vuln exploited) = 1 - P(no vulns are exploited) = 1 - P(one vuln 
 Which says that the probability of at least one of the vulnerabilities being exploited is 99.4%.
 
 **Important:** To modify the **Rollup EPSS Scores from NVD to TPEs**, you need to switch the Form context menu view to **Rollup Developer View** from the **Default view**.
+
+## Organizational Risk Score Rollup calculations
+
+The Organization Risk Score Rollup feature calculates the overall risk score for an organization in the Unified Dashboard. It rolls up the risk scores for host vulnerable items, application vulnerable items, container vulnerable items, and configuration issues. Previously, the Maximum risk score was determined by averaging the scores for VIT, AVIT, test results, and CVIT. However, starting from version 22 of Vulnerability Response, the maximum risk score is now determined by selecting the highest score among the four.
+
+To calculate the maximum risk score, the highest score among VIT, AVIT, test results, and CVIT is chosen. For example, if VITs have the highest score, that score is considered as the maximum risk score.
+
+Once the counts of VIT, AVIT, CVIT, and test results are obtained, they are added together and normalized using a count method. The resulting risk score is then multiplied by the count weight specified in the configuration.
+
+The same process is followed for calculating the average risk score. The risk scores for AVIT, configuration issues, test results, and other scores are summed up, and then divided by the total count to obtain the average risk score. Finally, all the risk scores are added together to derive the organization risk score.
+
+## Priority rating rollup calculators
+
+Priority rating rollup calculators roll up the **Priority rating** from findings to their associated remediation tasks. As a result, a remediation task shows the urgency of the most urgent finding that it contains.
+
+During priority roll-up, the remediation task receives the highest priority among its associated findings. For example, if a remediation task contains findings with priorities P2, P4, and P5, the remediation task receives P2.
+
+Priority roll-up is performed by priority rating rollup calculators. The base system includes one for each findings table:
+
+-   **Host Remediation Task Priority Rollup**: Rolls up the priority rating for all host findings in a remediation task.
+-   **Application Remediation Task Priority Rollup**: Rolls up the priority rating for all application findings in a remediation task.
+-   **Container Remediation Task Priority Rollup**: Rolls up the priority rating for all container findings in a remediation task.
+-   **Compliance Remediation Task Priority Rollup**: Rolls up the priority rating for all compliance findings in a remediation task.
+
+**Note:** The priority rating rollup calculators ship **Inactive** by default. An admin must activate the calculator for a table before priority rating values roll up to remediation tasks for that table.
+
+The roll-up runs as a scheduled job every 15 minutes. This is the same scheduled job that processes risk roll-ups, so a change to a priority rating doesn't roll up to the remediation task immediately.
+
+When the rollup calculator's **Target field** is set to **Priority rating**, the **Target table** choices are restricted to the four findings tables that support priority rating, and the **Basic** rollup option is hidden. Configure the rollup using the **Script** or **Advanced** option instead.
 
 **Parent Topic:**[Prioritizing vulnerabilities and other findings using roll-up calculators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-prioritizing-vulnerabilities-other-findings.md)
 

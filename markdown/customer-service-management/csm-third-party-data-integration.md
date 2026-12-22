@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Third-party data integration for CSM
@@ -59,7 +61,7 @@ Remote table script definitions are domain separated. If users do not have acces
 
 The data within the remote table is not domain separated.
 
-For more information, see [Domain separation and remote tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/domain-separation-remote-tables.md).
+For more information, see Domain separation and remote tables.
 
 ## Related documentation
 

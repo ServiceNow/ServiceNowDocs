@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-10-08"
 reading_time_minutes: 79
-breadcrumb: [Available patches and hotfixes, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Brazil Patch 1
@@ -18,7 +18,7 @@ The Brazil Patch 1 release contains important problem fixes.
     -   Build date: 10-05-2026\_1244
     -   Build tag: glide-brazil-08-25-2026\_\_patch1-09-21-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -5111,5 +5111,5 @@ Unless any exceptions are noted, you can safely upgrade to this release version 
 -   [Brazil security and notable fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-security-notables.md)
 -   [All other Brazil fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-all-other-fixes.md)
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
 

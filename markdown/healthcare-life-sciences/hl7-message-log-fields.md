@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [message log fields, HL7 message log]
 breadcrumb: [Components installed with HL7 v2.x Integration, HL7 v2.x Integration, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # HL7 message log fields

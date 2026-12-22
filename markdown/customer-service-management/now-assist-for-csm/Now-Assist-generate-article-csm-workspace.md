@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate a knowledge article with ServiceNow Otto
@@ -35,7 +37,7 @@ Your administrator must enable the ServiceNow Otto experience on the Create Arti
     -   The table record and input fields are specified.
     -   The conditions for skill availability are specified from the list of attributes.
     -   The knowledge base generation feature is set to display In-product, the panel, or both.
--   To manage access to knowledge bases and articles, set permissions that define which users or groups can read or contribute. For more information, see [Managing access to knowledge bases and knowledge articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/user-access-knowledge.md).
+-   To manage access to knowledge bases and articles, set permissions that define which users or groups can read or contribute. For more information, see .
 
 Role required: agent
 
@@ -106,5 +108,5 @@ The Create Knowledge UI action is available to customer service agents with assi
 **Related topics**  
 
 
-[ServiceNow Otto in Knowledge Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-knowledge-management.md)
+[bundle-platcap.now-assist-knowledge-management]
 

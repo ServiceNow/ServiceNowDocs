@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure an agent registration key
@@ -24,9 +26,7 @@ Role required: agent\_client\_collector\_admin
 
 ## About this task
 
-The Cleanup Agent Registration Keys scheduled job runs daily and deletes expired registration keys. The length of time for which a registration key is valid is controlled by the **sn\_agent.registration\_key\_validity.days** property, based on when the key was created. The amount of time that the customer is notified prior to upcoming key expiration is controlled by the **sn\_agent.registration\_key\_notification.days** property.
-
-If a key's expiration date is approaching, create a new registration key and enter it into any existing automation jobs to prevent registration outage.
+**Important:** By default, the registration key you generate expires in 90 days. Update the **sn\_agent.registration\_key\_validity.days** property to change the validity duration.
 
 ## Procedure
 
@@ -42,10 +42,6 @@ If a key's expiration date is approaching, create a new registration key and ent
 
 5.  Select **Submit**.
 
-
-## Result
-
-The new agent registration key is ready to use for installation.
 
 **Parent Topic:**[Deploying Agent Client Collector on endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/acc-endpoint-deployment.md)
 

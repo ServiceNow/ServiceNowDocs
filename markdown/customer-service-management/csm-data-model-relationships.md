@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-data-model-relationships.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-28"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
-breadcrumb: [Service Model Foundation overview, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configure Service Model Foundation, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service Model Foundation relationships
@@ -132,7 +134,7 @@ Relationships that you create are added to the following related lists:
 
 ## Deleting relationships
 
-When a relationship definition is deleted, all the relationships that use the definition are also deleted.
+When a responsibility definition is deleted, the relationships that use it remain, but their **Responsibility** field is cleared, and the users lose the access it granted. For more information, see [Create a responsibility definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_CreateAResponsibilityDefinition.md).
 
 When a consumer is deleted, all the relationships to which the consumer belonged are also deleted.
 

@@ -7,9 +7,11 @@ release: brazil
 product: Strategic Planning
 classification: strategic-planning
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Target breakdowns, Manage enterprise goals, Strategy and Goals, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the actual value of a target breakdown
@@ -36,15 +38,15 @@ Updating the actual value of a target breakdown automatically updates the actual
 
 3.  Update the target for your goal using one of the following methods depending on your board type.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d96950e85">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d98623e87">
 
 Option
 
-</th><th align="left" id="d96950e88">
+</th><th align="left" id="d98623e90">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d96950e94">
+</th></tr></thead><tbody><tr><td id="d98623e96">
 
 **From the Goals page**
 
@@ -54,7 +56,7 @@ From the goals and targets list, select the target record that you want to updat
 
 Alternatively, you can select the cell in the Actual column of the target breakdown and enter the actual value on the **Goals and targets** tab.
 
-</td></tr><tr><td id="d96950e122">
+</td></tr><tr><td id="d98623e124">
 
 **From the Strategy page**
 

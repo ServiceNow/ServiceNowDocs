@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Workflow Data Fabric
@@ -56,7 +58,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-[Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/automation-center/automation-center-landing-page.md)
+[Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/automation-center-landing-page.md)
 
 </td><td>
 

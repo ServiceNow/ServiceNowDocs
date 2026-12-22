@@ -1,6 +1,6 @@
 ---
-title: Create ad hoc task-specific crews
-description: Create an ad hoc task-specific crew for a task if existing crews are not available to work on the task or the task requires specific skills.
+title: Create task-specific crews
+description: Create a task-specific crew \(ad hoc crew\) for a task if existing crews are not available to work on the task or the task requires specific skills.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/field-service-management/workforce-optimization-for-field-service/create-adhoc-crew.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Crew Operations, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create ad hoc task-specific crews
+# Create task-specific crews
 
-Create an ad hoc task-specific crew for a task if existing crews are not available to work on the task or the task requires specific skills.
+Create a task-specific crew \(ad hoc crew\) for a task if existing crews are not available to work on the task or the task requires specific skills.
 
 ## Before you begin
 
@@ -127,5 +129,5 @@ Option to indicate whether the crew is available for selection when assigning a 
 
 ## Result
 
-An ad hoc task-specific crew is created along with the related list records, such as Details, Groups, Skills, and Task Assignees.
+A task-specific crew is created along with the related list records, such as Details, Groups, Skills, and Task Assignees.
 

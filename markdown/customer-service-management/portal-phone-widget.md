@@ -9,6 +9,8 @@ last_updated: "2026-08-20"
 reading_time_minutes: 2
 keywords: [voice call widget, voice calls, portal, Engagement Messenger, WebRTC, call management]
 breadcrumb: [Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable WebRTC for Voice calls
@@ -21,14 +23,14 @@ WebRTC \(Web Real-Time Communication\) enables voice communication directly betw
 
 The voice call widget appears at the bottom-left corner of the page when a call is initiated.
 
-To enable the voice call capability on ServiceNow, first create an AI voice assistant to enable natural, conversational voice interactions between users and AI voice agents. For configuration steps, see [Create an AI voice assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-an-ai-voice-service.md).
+To enable the voice call capability on ServiceNow, first create an AI voice assistant to enable natural, conversational voice interactions between users and AI voice agents. For configuration steps, see .
 
 **Note:** The WebRTC application includes out-of-box configurations for client-side WebRTC calling. While manual configuration is optional, the provided setup eliminates the need for additional customization.
 
 Select the **Web Real-Time Communication \(WebRTC\)** tab to connect the voice assistant to mobile, web, and external applications.
 
 1.  Select **Web applications**.
-2.  Follow the on-screen instructions to configure WebRTC for ServiceNow Portal or Engagement Messenger. For detailed configuration steps, see [Create an AI voice assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-an-ai-voice-service.md).
+2.  Follow the on-screen instructions to configure WebRTC for ServiceNow Portal or Engagement Messenger. For detailed configuration steps, see .
 
 Contact your administrator for help configuring and enabling the voice call widget on your selected web application.
 

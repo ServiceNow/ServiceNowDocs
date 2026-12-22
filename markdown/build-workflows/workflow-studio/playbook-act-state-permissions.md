@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Playbook activity state mapping, Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Playbook activity state mapping, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Playbook activity state-mapping permissions
@@ -35,6 +37,4 @@ If the permissions are not valid, users cannot perform that operation. The corre
 \[Omitted image "declarative-action-state-mapping-permissions.png"\] Alt text: Adding Can Complete or Can Skip client conditions to a declarative action
 
 **Note:** If a user does not have read access on the **Experience Status Field** of the **Experience Status Record**, the default activity state will be used instead. The default activity state is the state of the flow powering the activity.
-
-**Parent Topic:**[Playbook activity state mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-activity-state-mapping.md)
 

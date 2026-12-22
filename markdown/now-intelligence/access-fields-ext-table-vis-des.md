@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [extended table]
 breadcrumb: [Dot-walking from reference fields, Configure, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dot walk fields in Visualization Designer

@@ -11,6 +11,8 @@ last_updated: "2026-10-07"
 reading_time_minutes: 2
 keywords: [sap, idoc, zero copy connector for erp, sap idoc, idoc entity, idoc outbound message, idoc status, sap partner profile, create sap business entity]
 breadcrumb: [Connecting Zero Copy Connector for ERP to SAP ECC and SAP S/4HANA, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Creating and changing SAP business entities with IDoc in Zero Copy Connector for ERP

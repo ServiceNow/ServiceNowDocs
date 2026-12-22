@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [remote record producer, service catalog, provider task, consumer request]
 breadcrumb: [Remote catalogs, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Remote record producers in Service Exchange

@@ -8,8 +8,24 @@ product: SaaS License Management
 classification: saas-license-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 33
+reading_time_minutes: 34
 breadcrumb: [Integrating with Salesforce Marketing Cloud, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Salesforce Marketing Cloud using OAuth 2.0
@@ -886,15 +902,15 @@ If you’re using Software Asset Workspace, the option to create the Salesforce 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d330711e2987">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d338534e3001">
 
 Interface
 
-</th><th align="left" id="d330711e2990">
+</th><th align="left" id="d338534e3004">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d330711e2996">
+</th></tr></thead><tbody><tr><td id="d338534e3010">
 
 **Core UI**
 
@@ -905,7 +921,7 @@ Action
 3.  Select **Salesforce Marketing Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d330711e3038">
+</td></tr><tr><td id="d338534e3052">
 
 **Software Asset Workspace**
 
@@ -1075,15 +1091,15 @@ If you’re using Software Asset Workspace, the option to create the Salesforce 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d330711e3880">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d338534e3896">
 
 Interface
 
-</th><th align="left" id="d330711e3883">
+</th><th align="left" id="d338534e3899">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d330711e3889">
+</th></tr></thead><tbody><tr><td id="d338534e3905">
 
 **Core UI**
 
@@ -1094,7 +1110,7 @@ Action
 3.  Select **Salesforce Marketing Cloud Integration Profile**.
 
 
-</td></tr><tr><td id="d330711e3931">
+</td></tr><tr><td id="d338534e3947">
 
 **Software Asset Workspace**
 

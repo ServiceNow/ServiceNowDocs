@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [WhoisXML integration, domain enrichment, IP enrichment]
 breadcrumb: [Configure Observable Enrichment, TISC Enrichment integrations, TISC Integrations, Integrate, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Whois integration

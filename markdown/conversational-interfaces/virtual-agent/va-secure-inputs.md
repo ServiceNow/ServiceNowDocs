@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Virtual Agent, secure, password, inputs, Action utility, conversations]
 breadcrumb: [Integrating Virtual Agent with Workflow Studio workflows, Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Virtual Agent secure password inputs

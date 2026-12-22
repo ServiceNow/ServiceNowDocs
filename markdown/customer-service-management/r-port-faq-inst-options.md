@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configurable Portal widgets instance options, Configurable Portal Widgets reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Portal FAQ widget instance options form
@@ -54,7 +56,7 @@ Query
 
 Query to filter FAQs.If this field is empty, the widget displays all the FAQs.
 
-You can include fields from the provided table only in the encoded filter query. For more information, see [Generate an encoded query string through a filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/t_GenEncodQueryStringFilter.md)
+You can include fields from the provided table only in the encoded filter query. For more information, see 
 
 </td></tr><tr><td>
 

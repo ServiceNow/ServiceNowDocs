@@ -1,6 +1,6 @@
 ---
 title: Components installed with Task-Outage Relationship
-description: The Task Outage table is installed with activation of the Task-Outage Relationship plugin \(com.snc.task\_outage\).
+description: Activating the Task-Outage Relationship plugin \(com.snc.task\_outage\) adds a role and a table for relating tasks to outages.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/task-outage/components-instld-with-task-outage.html
 release: brazil
@@ -9,12 +9,14 @@ classification: task-outage
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Activate Task-Outage Relationship, Task Outage, IT Service Management]
+breadcrumb: [Activate Task-Outage Relationship, Task outages, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Task-Outage Relationship
 
-The Task Outage table is installed with activation of the Task-Outage Relationship plugin \(com.snc.task\_outage\).
+Activating the Task-Outage Relationship plugin \(com.snc.task\_outage\) adds a role and a table for relating tasks to outages.
 
 **Note:** The Application Files table lists the components that are installed with this application. For instructions on how to access this table, see [Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/find-components.md).
 
@@ -22,7 +24,7 @@ The Task Outage table is installed with activation of the Task-Outage Relationsh
 
 |Role title|Description|Contains roles|
 |----------|-----------|--------------|
-|sn\_task\_outage\_admin|Configure all Task Outage features including the mapping between the Task \[task\] table and the Outage \[cmdb\_ci\_outage\] table.| |
+|sn\_task\_outage\_admin|Can configure all Task Outage features, including the mapping between the Task \[task\] table and the Outage \[cmdb\_ci\_outage\] table.|None|
 
 ## Table installed
 

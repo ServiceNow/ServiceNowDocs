@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, agentic AI]
 breadcrumb: [Use agentic AI, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Classifying ServiceNow assets with Vault agents agentic workflow
@@ -27,7 +29,7 @@ To modify the agentic workflow, [duplicate it](https://raw.githubusercontent.com
 
 ## ServiceNow assets and enterprise assets
 
-The Data Catalog in Workflow Data Fabric collects table and column definitions from connected data sources and stores them as data assets. Definitions collected from a ServiceNow source come from the Dictionary Entries \[sys\_dictionary\] table, which defines every table and field in the system. For more information, see [ServiceNow metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/servicenow-metadata-collector.md).
+The Data Catalog in Workflow Data Fabric collects table and column definitions from connected data sources and stores them as data assets. Definitions collected from a ServiceNow source come from the Dictionary Entries \[sys\_dictionary\] table, which defines every table and field in the system. For more information, see .
 
 Data assets are grouped by origin. Assets collected from a ServiceNow source are ServiceNow assets, and assets collected from any other source are enterprise assets. This agentic workflow classifies ServiceNow assets only.
 
@@ -57,7 +59,7 @@ For the procedure, see [Classify ServiceNow assets](https://raw.githubuserconten
 |----|-----------|
 |Classify assets with ServiceNow Vault|Uses various tools to retrieve ServiceNow assets from the Data Catalog, recommend a data class for each column, and apply the recommendations that you confirm.|
 
-There might be AI agents installed on your instance that are not used in agentic workflows. To learn how to see all agents that are available to you, see [Find AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/find-ai-agents.md).
+There might be AI agents installed on your instance that are not used in agentic workflows. To learn how to see all agents that are available to you, see Find AI agents.
 
 -   **[Classify ServiceNow assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/classify-servicenow-assets-now-assist-vault.md)**  
 Run the Classify assets with ServiceNow Vault agent to get a recommended data class for each ServiceNow column in the Data Catalog, review the recommendations, and apply them.

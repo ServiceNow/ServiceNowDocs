@@ -1,6 +1,6 @@
 ---
 title: Top-down discovery schedules
-description: Learn about schedules that trigger top-down discovery of application services.
+description: Learn about schedules that trigger top-down discovery of service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/top-down-discovery-schedules.html
 release: brazil
@@ -8,15 +8,17 @@ product: Service Mapping
 classification: service-mapping
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [Schedule a top-down discovery by Service Mapping, Application service completion, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+reading_time_minutes: 5
+breadcrumb: [Schedule a top-down discovery by Service Mapping, Service instance completion, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Top-down discovery schedules
 
-Learn about schedules that trigger top-down discovery of application services.
+Learn about schedules that trigger top-down discovery of service instances.
 
-When you define a new application service, Service Mapping performs discovery of all CIs that participate in this application service and creates its map. After the initial mapping is complete, Service Mapping regenerates application service maps regularly by rediscovering the CIs making up an application service.
+When you define a new service instance, Service Mapping performs discovery of all CIs that participate in this service instance and creates its map. After the initial mapping is complete, Service Mapping regenerates service maps regularly by rediscovering the CIs making up a service instance.
 
 By default, Service Mapping is preconfigured with these generic schedules:
 
@@ -29,7 +31,7 @@ By default, Service Mapping is preconfigured with these generic schedules:
     This schedule starts the top-down discovery of all CIs of the load balancer service type \[cmdb\_ci\_lb\_service\].
 
 
-The generic schedules trigger discovery of all applications and load balancer services in your organization once a day. Typically, these preconfigured schedules are enough to update information for application services. However, if it is necessary to discover specific CIs or services more frequently, you can create the following custom discovery schedules:
+The generic schedules trigger discovery of all applications and load balancer services in your organization once a day. Typically, these preconfigured schedules are enough to update information for service instances. However, if it is necessary to discover specific CIs or services more frequently, you can create the following custom discovery schedules:
 
 <table id="table_knt_3pl_bhb"><thead><tr><th>
 
@@ -53,9 +55,9 @@ Service Mapping discovers all CIs belonging to certain services that answer filt
 
 </td><td>
 
-In your organization, some application services are more critical than others and it is important for you to rediscover such services with high criticality more frequently. Create a custom discovery schedule to discover all services with the business criticality value set to **most critical**. Alternatively, certain services in your organization are undergoing changes more often than once a day. You may want to create custom schedules to rediscover such services more frequently.
+In your organization, some service instances are more critical than others and it is important for you to rediscover such services with high criticality more frequently. Create a custom discovery schedule to discover all services with the business criticality value set to **most critical**. Alternatively, certain services in your organization are undergoing changes more often than once a day. You may want to create custom schedules to rediscover such services more frequently.
 
- You can also create a schedule of this type to discover application services in a sub-production instance, where services are not in the **operational** state yet.
+ You can also create a schedule of this type to discover service instances in a sub-production instance, where services are not in the **operational** state yet.
 
 </td></tr><tr><td>
 
@@ -79,7 +81,7 @@ For CI types
 
 Service Mapping discovers all application CIs belonging to this application type. Some application CI types are prone to more frequent changes and updates than others, so you can manage the load by adjusting the discovery schedule to match the nature of each CI type. When you define discovery schedules based on application CI types, several schedules may apply to the same CI. To avoid discovering the same CIs more than once, the most specific schedule takes precedence. If you create separate schedules for a parent CI type and its child CI type, CIs belonging to the child type use the child schedule. If no child schedule exists, the parent schedule applies.
 
- This schedule discovers only CIs belonging to application services in the **operational** state.
+ This schedule discovers only CIs belonging to service instances in the **operational** state.
 
 </td><td>
 
@@ -93,7 +95,7 @@ Specific CIs
 
 Service Mapping discovers only one CI that you specified for this schedule.If you define a discovery schedule for a specific CI and a schedule for its CI type, Service Mapping uses the CI-specific schedule. The generic CI type schedule does not apply.
 
- This schedule discovers only CIs belonging to application services in the **operational** state.
+ This schedule discovers only CIs belonging to service instances in the **operational** state.
 
 </td><td>
 

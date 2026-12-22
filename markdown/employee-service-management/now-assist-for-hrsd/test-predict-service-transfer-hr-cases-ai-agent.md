@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 1
 breadcrumb: [Predict service and transfer HR cases AI agent, Use agentic workflows, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Test the Predict service and transfer HR Cases AI agent
@@ -20,11 +22,15 @@ Run a test case in AI Agent Studio to verify that the AI agent predicts an HR se
 
 Role required: admin
 
-Activate the AI agent. You need an HR case number to test with.
+Activate the AI agent. You need an HR case number to test with in the Draft or Ready state.
+
+\[Omitted image "predict-and-transfer-test.png"\] Alt text: AI Agent Studio test panel showing the Predict service and transfer HR Cases AI agent selected with an HR case number entered in the Task field.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Overview**.
+
+    The test page may open automatically after **Save and test** in the earlier screen.
 
 2.  In the **Choose a test type** field, select **AI agent or workflow**.
 

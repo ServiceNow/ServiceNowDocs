@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI Agents, Agentic AI]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Troubleshooting steps identification AI agent
@@ -70,5 +72,5 @@ When fetching text from knowledge articles, this AI agent can fetch only the **a
 
 [AI Agent Studio \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/na-ai-agents.md)
 
-[Install ServiceNow Otto AI Agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-ai-agents-plugins.md)
+[bundle-platai.install-ai-agents-plugins]
 

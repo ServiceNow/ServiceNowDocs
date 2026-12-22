@@ -24,7 +24,7 @@ To design and run AI-powered desktop actions using ServiceNow AI agents, install
 
 ## Licensing requirements
 
-The AI Desktop Actions application requires a ServiceNow Pro Plus or Enterprise Plus license.
+The AI Desktop Actions application requires any AI native SKU's.
 
 ## Application information
 

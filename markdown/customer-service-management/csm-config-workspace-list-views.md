@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-10"
 reading_time_minutes: 3
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace list pages
@@ -35,7 +37,7 @@ From a list page, agents can search, select, and filter records and perform quic
 
 Users with the administrator role can configure [list components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-config-workspace-list-components.md) in UI Builder.
 
-Additional list features are configured using system properties. For more information about setting these properties, see [Administering lists for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-lists-configurable-workspace.md).
+Additional list features are configured using system properties. For more information about setting these properties, see Administering lists for Configurable Workspace.
 
 ## List components
 
@@ -111,7 +113,7 @@ For example, an agent may have the Open Cases list open and receive a link to a 
 
 For more information about working with lists, see the following topics in the [Configurable Workspace UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/workspace-landing-page.md) documentation:
 
--   [Lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/lists-configurable-workspace.md)
--   [Administering lists for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-lists-configurable-workspace.md)
--   [Using lists in Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/using-lists-configurable-workspace.md)
+-   Lists
+-   Administering lists for Configurable Workspace
+-   Using lists in Configurable Workspace
 

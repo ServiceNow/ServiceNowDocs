@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collaborate with stakeholders from Project Workspace
@@ -32,15 +34,15 @@ Browse and upload files from your computer. Add comments and tag stakeholders fo
 
 2.  Attach files to your project or project task.
 
-<table id="choicetable_sj5_5hz_hsb"><thead><tr><th align="left" id="d148232e84">
+<table id="choicetable_sj5_5hz_hsb"><thead><tr><th align="left" id="d151189e86">
 
 Option
 
-</th><th align="left" id="d148232e87">
+</th><th align="left" id="d151189e89">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d148232e93">
+</th></tr></thead><tbody><tr><td id="d151189e95">
 
 **Project**
 
@@ -55,7 +57,7 @@ If you have attachment, select the Add file icon \(\[Omitted image "icon-add-fil
     2.  Browse and upload a file.
 
 
-</td></tr><tr><td id="d148232e137">
+</td></tr><tr><td id="d151189e139">
 
 **Project task**
 
@@ -76,15 +78,15 @@ If you have attachment, select the Add File icon \(\[Omitted image "icon-add-fil
 
     You can add comments directly at the project level or for a project task.
 
-<table id="choicetable_fx3_gjz_hsb"><thead><tr><th align="left" id="d148232e190">
+<table id="choicetable_fx3_gjz_hsb"><thead><tr><th align="left" id="d151189e192">
 
 Option
 
-</th><th align="left" id="d148232e193">
+</th><th align="left" id="d151189e195">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d148232e199">
+</th></tr></thead><tbody><tr><td id="d151189e201">
 
 **Project**
 
@@ -98,7 +100,7 @@ If you want to address your comments to a user, @-mention their name in the comm
 3.  Select **Post Comments**.
 
 
-</td></tr><tr><td id="d148232e232">
+</td></tr><tr><td id="d151189e234">
 
 **Project task**
 

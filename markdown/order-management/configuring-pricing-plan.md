@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/configuring-pricing-plan.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-05"
+last_updated: "2026-11-25"
 reading_time_minutes: 6
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configurable pricing plans
@@ -121,7 +123,7 @@ Custom adjustments
 
 </td><td>
 
-Apply custom adjustments if implemented using the PricingAdjustmentExtensionPoint to fetch adjustments from another system or for adjustments that can't be supported via a pricing matrix.
+Apply custom adjustments if implemented using the PricingAdjustmentsExtensionPoint to fetch adjustments from another system or for adjustments that can't be supported via a pricing matrix.
 
 </td></tr><tr><td>
 
@@ -129,7 +131,7 @@ Floor and Ceiling Calculation
 
 </td><td>
 
-Calculates the price floor, using the minimum price allowed for a product, and the price ceiling, using the maximum price allowed for a product.
+Calculates the price floor, using the minimum price allowed for a product, and the price ceiling, using the maximum price allowed for a product. Applies to every product whose price list line has a floor price or ceiling price, whether or not the product has derived pricing. The result appears as an automatic Price override adjustment, such as Applied floor price of $1,000.00.
 
 </td></tr><tr><td>
 

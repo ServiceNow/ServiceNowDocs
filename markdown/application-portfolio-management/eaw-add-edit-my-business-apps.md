@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Working with your entities, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with your entities, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or edit your business applications
@@ -40,7 +42,7 @@ If you have an Enterprise Architecture user role \(sn\_apm.apm\_user\), use the 
     -   To update the details of an existing business application, select the record and then select **Edit**.
 6.  On the form, fill in the fields.
 
-    For field information, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md).
+    For field information, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md).
 
 7.  Select **Save** or **Update**.
 

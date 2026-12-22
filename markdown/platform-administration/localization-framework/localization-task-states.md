@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Localization Framework reference, Localization Framework, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # States of Localization Framework projects and tasks
@@ -38,5 +40,5 @@ In Localization Framework, the state of a localization project or of a task defi
 **Related topics**  
 
 
-[Localization Workspace Home and translation job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-status-synchronization.md)
+[Language Governance Center Home and translation job status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-workspace/lw-status-synchronization.md)
 

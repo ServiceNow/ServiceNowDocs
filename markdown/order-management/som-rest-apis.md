@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-rest-apis.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-12"
 reading_time_minutes: 1
 breadcrumb: [Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sales Customer Relationship Management REST APIs
@@ -16,6 +18,8 @@ Sales Customer Relationship Management \(Sales CRM\) APIs provide endpoints to c
 
 |REST API|Description|
 |--------|-----------|
+|[Catalog Export API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/catalog-export-api.md)|The Catalog Export Scripted REST API exports a product catalog or pricing record, together with the records under it, as a signed JSON payload.|
+|[Catalog Import API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/catalog-import-api.md)|The Catalog Import Scripted REST API imports a signed payload from the Catalog Export API into the target instance and reports the outcome of each record.|
 |[Entitlement API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/entitlement-api.md)|The Entitlement API provides endpoints to create and retrieve entitlement records from an instance.|
 |[lead API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/lead-api.md)|The lead API provides endpoints that enable you to create, update, and query/retrieve marketing leads and their associated lead line items from an instance.|
 |[Order API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/order_csm-api.md)|The Order API provides endpoints for retrieving and creating orders with order line items for the Customer Service Management application.|

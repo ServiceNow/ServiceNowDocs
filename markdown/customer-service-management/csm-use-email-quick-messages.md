@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Respond to a case using an email quick message
@@ -26,8 +28,8 @@ You can incorporate icons, business logos, pictures, HTML layout, and rich text 
 
 For more information, see the following topics:
 
--   [Composing emails with quick messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/quick-message.md)
--   [Define a quick message](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_QuickMessages.md)
+-   Composing emails with quick messages
+-   Define a quick message
 
 ## Procedure
 
@@ -47,7 +49,7 @@ For more information, see the following topics:
 **Related topics**  
 
 
-[Define a quick message](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_QuickMessages.md)
+[bundle-platadm.t_QuickMessages]
 
-[Composing emails with quick messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/quick-message.md)
+[bundle-platadm.quick-message]
 

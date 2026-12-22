@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [zero, copy, connector, erp, canvas, data hub, integration, rest, api, table]
 breadcrumb: [Field descriptions, Reference, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # REST API connector tables for Zero Copy Connector for ERP

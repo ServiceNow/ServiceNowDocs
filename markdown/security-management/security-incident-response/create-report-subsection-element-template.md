@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Major Security Incident status reports, Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create Report Subsection Element template
@@ -40,15 +44,15 @@ Role required: sn\_msi.workspace\_manager
 
 7.  On the Report subsection elements form, fill in the fields.
 
-<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d506794e138">
+<table id="choicetable_mmr_gym_ysb"><thead><tr><th align="left" id="d525686e142">
 
 Field
 
-</th><th align="left" id="d506794e141">
+</th><th align="left" id="d525686e145">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d506794e147">
+</th></tr></thead><tbody><tr><td id="d525686e151">
 
 **Name**
 
@@ -62,7 +66,7 @@ Name of the Report template subsection element. For example, Scope.**Note:** The
 -   **Active Team Trend:** Depicts the active teams trend in a graphical representation.
 
 
-</td></tr><tr><td id="d506794e181">
+</td></tr><tr><td id="d525686e185">
 
 **Type**
 
@@ -74,7 +78,7 @@ The report subsection element type. The available types are:-   Free Form Text
 -   List
 
 
-</td></tr><tr><td id="d506794e205">
+</td></tr><tr><td id="d525686e209">
 
 **Table**
 
@@ -82,7 +86,7 @@ The report subsection element type. The available types are:-   Free Form Text
 
 Name of the report template table.
 
-</td></tr><tr><td id="d506794e214">
+</td></tr><tr><td id="d525686e218">
 
 **Active**
 
@@ -90,7 +94,7 @@ Name of the report template table.
 
 Select the check box to create a report section for the selected template in the MSIM workspace.**Note:** If the check box is unselected, the MSI Manager can’t create a report section for this template in the MSIM workspace.
 
-</td></tr><tr><td id="d506794e227">
+</td></tr><tr><td id="d525686e231">
 
 **Show by default in the report**
 
@@ -98,7 +102,7 @@ Select the check box to create a report section for the selected template in the
 
 Select this check box if you want to include the section within the report to quickly render the elements.
 
-</td></tr><tr><td id="d506794e236">
+</td></tr><tr><td id="d525686e240">
 
 **MSI Report Template**
 
@@ -106,7 +110,7 @@ Select this check box if you want to include the section within the report to qu
 
 The MSI Report Template name for which you’re dividing the report into sections.
 
-</td></tr><tr><td id="d506794e245">
+</td></tr><tr><td id="d525686e249">
 
 **Order**
 
@@ -114,7 +118,7 @@ The MSI Report Template name for which you’re dividing the report into section
 
 The order in which the report sections will be rendered.
 
-</td></tr><tr><td id="d506794e254">
+</td></tr><tr><td id="d525686e258">
 
 **Description**
 

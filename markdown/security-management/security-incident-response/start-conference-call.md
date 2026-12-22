@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Major Security Incident Management Conference Call Integration, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Start a conference call
@@ -52,7 +56,7 @@ The call participants can include the following:
 
 5.  In the Conference bridge field, choose a **Conference bridge** that you want to connect from.
 
-    For example, Microsoft Team, Zoom, or Cisco Webex.
+    For example, Microsoft Teams, Zoom, or Cisco Webex.
 
 6.  In the Title field, provide a title that describes the reason for the conference call.
 

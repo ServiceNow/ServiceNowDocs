@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Chat Setup configuration form
@@ -68,7 +70,7 @@ Agent Whisper
 
 </td><td>
 
-Option to enable Agent Whisper, which enables agents to message supervisors without the requester knowing.For more information, see [Agent Whisper](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ci-agent-whisper.md).
+Option to enable Agent Whisper, which enables agents to message supervisors without the requester knowing.For more information, see .
 
 </td></tr><tr><td>
 
@@ -76,7 +78,7 @@ Emoji Enabled
 
 </td><td>
 
-Option to enable the ability to include emojis in Agent Chat. For more information, see [Using emojis in Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ci-agent-chat-using.md).
+Option to enable the ability to include emojis in Agent Chat. For more information, see Using emojis in Agent Chat.
 
 </td></tr><tr><td>
 

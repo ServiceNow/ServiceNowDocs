@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Applications in ServiceNow Studio, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Preview an app file in ServiceNow Studio
@@ -24,7 +26,7 @@ Role required: admin or delegated\_developer
 
 Use preview to verify how an app file looks and behaves before it reaches end users. Files with preview capabilities open directly in preview mode in ServiceNow Studio, bypassing the record view.
 
-Begin or continue a conversation with Build Agent to edit previewed files through a conversational interaction. For more information, see [Use Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-build-agent.md).
+Begin or continue a chat with Build Agent to edit previewed files through a conversational interaction. For more information, see [Use Build Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-build-agent.md).
 
 ## Procedure
 
@@ -32,15 +34,15 @@ Begin or continue a conversation with Build Agent to edit previewed files throug
 
 2.  Preview files from the App details page or from within an open file.
 
-<table id="choicetable_e2q_c5z_tfc"><thead><tr><th align="left" id="d344164e138">
+<table id="choicetable_e2q_c5z_tfc"><thead><tr><th align="left" id="d303286e140">
 
 Option
 
-</th><th align="left" id="d344164e141">
+</th><th align="left" id="d303286e143">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d344164e147">
+</th></tr></thead><tbody><tr><td id="d303286e149">
 
 **Preview from App details**
 
@@ -51,7 +53,7 @@ Description
 
 \[Omitted image "sn-studio-preview-app-details.png"\] Alt text: Select the Preview button.
 
-</td></tr><tr><td id="d344164e179">
+</td></tr><tr><td id="d303286e181">
 
 **Preview from an open file**
 

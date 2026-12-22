@@ -8,13 +8,23 @@ product: ServiceNow Studio Classic
 classification: servicenow-studio-classic
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Source control integration in ServiceNow Studio
 
 Link your application to a Git source control repository in ServiceNow Studio to save, manage, and share multiple versions of a global or scoped application from a non-production instance.
+
+## Fluent source control
+
+Fluent source control processes changes in the Fluent source code. A new version of source control is available for use with the ServiceNow IDE merge into ServiceNow Studio. Access upgraded features by using the new version.
+
+**Important:** Only admins can work on apps that have been converted to Fluent. To enable delegated developers to continue working, do not convert the app to Fluent.
+
+For more information, see [Fluent source control in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/fluent-source-control-sn-studio.md).
 
 ## Metadata source control
 

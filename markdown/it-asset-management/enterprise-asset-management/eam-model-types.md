@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Enterprise Asset Management data model, Explore, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Model types in Enterprise Asset Management
@@ -32,7 +34,7 @@ Consumable model
 
 </td><td>
 
-Represents consumable assets that you can track by quantity, such as safety gloves, printer cartridges, and lubricants. Can also represent individual components within a multi-component model.**Note:** The Enterprise Asset Management application does not classify consumable models through the Consumable model \[cmdb\_consumable\_product\_model\] class that is available in the base CMDB class hierarchy. Instead, you can manually designate any enterprise model in any model category as consumable by setting the **Model type** field to **Consumable** on the corresponding enterprise model record.
+Represents consumable assets that you can track by quantity, such as safety gloves, printer cartridges, and lubricants. Can also represent individual components within a multi-component model.**Note:** The Enterprise Asset Management application does not use the Consumable model \[cmdb\_consumable\_product\_model\] class that is available in the base CMDB class hierarchy. Instead, you can designate any enterprise model in any model category as consumable by setting the **Model type** field to **Consumable** on the corresponding enterprise model record.
 
 </td></tr><tr><td>
 

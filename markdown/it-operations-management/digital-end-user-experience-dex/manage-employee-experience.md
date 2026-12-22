@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [manage employee experience, monitor, diagnose, remediate]
 breadcrumb: [Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing employee experience with Digital End-User Experience

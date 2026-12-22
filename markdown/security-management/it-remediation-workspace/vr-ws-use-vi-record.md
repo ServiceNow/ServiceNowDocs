@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, IT Remediation Workspace, Vulnerability Response Workspaces, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use records in the IT Remediation Workspace
@@ -37,15 +41,15 @@ Role required:
 
 3.  Refer to the following table for the UI actions you can perform on the remediation task record.
 
-<table id="choicetable_rrb_qt4_1qb"><thead><tr><th align="left" id="d270115e110">
+<table id="choicetable_rrb_qt4_1qb"><thead><tr><th align="left" id="d278030e114">
 
 Task
 
-</th><th align="left" id="d270115e113">
+</th><th align="left" id="d278030e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d270115e119">
+</th></tr></thead><tbody><tr><td id="d278030e123">
 
 **Click a Related Items link**
 
@@ -58,7 +62,7 @@ Description
 -   Remediation tasks - View the other remediation tasks associated with this vulnerable item.
  Opened records from the VIT remain displayed as tabs under the record tabs until you close them.
 
-</td></tr><tr><td id="d270115e149">
+</td></tr><tr><td id="d278030e153">
 
 **Click a link to open a record**
 
@@ -66,7 +70,7 @@ Description
 
 From list displayed on opened records from the related items links, view more details about the remediation tasks, detections, and impacted services.
 
-</td></tr><tr><td id="d270115e158">
+</td></tr><tr><td id="d278030e162">
 
 **Click a UI action**
 
@@ -80,7 +84,7 @@ From list displayed on opened records from the related items links, view more de
 -   Save - Save any changes and uppdate the record.
 
 
-</td></tr><tr><td id="d270115e189">
+</td></tr><tr><td id="d278030e193">
 
 **Add a work note or attach a file**
 
@@ -88,7 +92,7 @@ From list displayed on opened records from the related items links, view more de
 
 In the far right of the screen, click the **Activity** icon \(lightening icon\) and enter a work note. Click the icon to toggle the panel.You can also upload a file.
 
-</td></tr><tr><td id="d270115e205">
+</td></tr><tr><td id="d278030e209">
 
 **Set filters for a column on a list**
 
@@ -96,7 +100,7 @@ In the far right of the screen, click the **Activity** icon \(lightening icon\) 
 
 Select a column and expand the vertical dots menu to view options that further filter the data in the column. For example, with the Detections related item selected, you might prefer to sort the column so that only detections last found from a certain date are displayed.
 
-</td></tr><tr><td id="d270115e217">
+</td></tr><tr><td id="d278030e221">
 
 **Filter out items or match items from a row in a column**
 

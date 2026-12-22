@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/quote-tm-layou
 release: brazil
 topic_type: concept
 last_updated: "2026-05-07"
-reading_time_minutes: 13
+reading_time_minutes: 14
 breadcrumb: [ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote transaction layouts
@@ -24,7 +26,7 @@ If errors exist in the YAML, the **Save** button is disabled. To identify errors
 
 ## Layout and stage mapping
 
-A layout's variable name maps it to a stage. To associate a layout with a specific stage, use the stage variable name as the layout name. A layout named `layout` maps to any stage that has no specific layout defined. The text `default` is appended to all layout variable names.
+A layout's variable name maps it to a stage. To associate a layout with a specific stage, use the stage variable name as the layout name. A layout named `layout` maps to any stage that has no specific layout defined. The name of the blueprint precedes all layout variable names. For example, if the name of the blueprint is `default`, the name of the layout that maps to any stage is `default_layout`.
 
 The following example shows how stages map to layouts when stages are named Draft, Approved, and Fulfilled, and layouts are named Draft and Layout.
 
@@ -407,6 +409,8 @@ productList:
 
 
 [Create a quote transaction layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-create-layout.md)
+
+[Set the location of a line-level button](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-set-line-button-position.md)
 
 [ServiceNow Quote Experience layout UI effects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-ui-effects.md)
 

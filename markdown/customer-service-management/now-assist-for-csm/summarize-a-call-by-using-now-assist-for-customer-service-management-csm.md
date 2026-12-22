@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize a call by using ServiceNow Otto for Customer Service Management \(CSM\)
@@ -19,7 +21,7 @@ Generate a summary of the call conversation between a live agent and a customer 
 
 ## Before you begin
 
-To make the skill available in the AI Admin Hub console, install [Install ServiceNow Voice applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/install-ccc-apps.md).
+To make the skill available in the AI Admin Hub console, install .
 
 Role required: sn\_customerservice\_agent, sn\_customerservice.consumer\_agent, sn\_csm\_agent
 
@@ -50,7 +52,7 @@ The call summarization skill enables you to do the following actions:
 
 4.  If enabled, transfer a call to another agent after accepting an incoming call and do the following actions:
 
-    You must have Advanced Work Assignment set up for an agent-to-agent transfer. For more information, see [advanced work assignment setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/installing-awa.md).
+    You must have Advanced Work Assignment set up for an agent-to-agent transfer. For more information, see advanced work assignment setup.
 
     1.  From the keypad, select **Quick connects** while you’re still connected to the customer.
 

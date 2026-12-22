@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [scheduled jobs, installed tables, plugin components]
 breadcrumb: [Data snapshots and multiple breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data snapshots jobs and tables

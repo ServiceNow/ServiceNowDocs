@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-12"
 reading_time_minutes: 2
 breadcrumb: [Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Databricks
@@ -47,21 +49,23 @@ The following table lists supported Databricks data types and the default matchi
 
 **Note:** Databricks data types not included in the table aren't supported for data mapping in Zero Copy Connector Hub.
 
-|Databricks|Data fabric table|
-|----------|-----------------|
-|bigint|Long Integer String|
-|int|Long Integer String|
-|smallint|Long Integer String|
-|tinyint|Long Integer String|
-|timestamp\_ntz|Basic Date/Time|
+|Source data type|Data fabric table|
+|----------------|-----------------|
+|bigint|Long|
+|integer|Long|
+|smallint|Long|
+|tinyint|Long|
+|binary|String|
+|varbinary|String|
+|boolean|True/False|
 |char|Char|
-|timestamp|Basic Date/Time|
 |date|Date|
 |decimal|Decimal|
-|string|String|
-|boolean|True/False|
+|numeric|Decimal|
 |double|Floating Point Number|
 |float|Floating Point Number|
+|varchar|String|
+|timestamp|Basic Date/Time|
 
 **Related topics**  
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 2
 keywords: [resource assignment, offset, demand, project schedule, working days, Project Workspace]
 breadcrumb: [Create a project from Project Workspace, Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resource assignment offsets in demand-based projects
@@ -67,4 +69,8 @@ Consider the following when you work with offsets in projects created from a dem
 [Resource assignments in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/resource-assignments-pw.md)
 
 [Assign a project schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/t_UseAProjectSchedule.md)
+
+[Create an entity from a demand](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/strategic-planning/create-artifact-from-demand-from-dw.md)
+
+[Data migrated from a demand to a created project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/strategic-planning/data-migrated-from-demand-to-project-dw.md)
 

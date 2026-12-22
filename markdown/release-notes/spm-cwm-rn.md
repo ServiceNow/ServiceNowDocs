@@ -1,13 +1,13 @@
 ---
 title: Collaborative Work Management \(CWM\) release notes
-description: The ServiceNow Collaborative Work Management application centralizes tasks, documentation, and planning in a single workspace so teams can manage work without switching between applications. See the following sections for release notes by version.The September 2026 release of Collaborative Work Management \(CWM\) includes new features and updates to improve team collaboration and work management.
+description: The ServiceNow Collaborative Work Management application centralizes tasks, documentation, and planning in a single workspace so teams can manage work without switching between applications. See the following sections for release notes by version.The December 2026 release of Collaborative Work Management \(CWM\) includes updates to the default state of the nine generative AI skills.The September 2026 release of Collaborative Work Management \(CWM\) includes new features and updates to improve team collaboration and work management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/spm-cwm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Collaborative Work Management \(CWM\) release notes
@@ -21,7 +21,7 @@ The ServiceNow® Collaborative Work Management application centralizes tasks, do
 -   Run sprints end-to-end with built-in Agile capabilities, including sprint planning, scrum tasks, and cross-team dependency tracking.
 -   Reduce manual overhead with generative AI features that assist with task creation, formula building, and content generation.
 
-See [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/cwm-landing.md) for more information.
+See [Collaborative Work Management \(CWM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/cwm-landing.md) for more information.
 
 ## Activation and other requirements
 
@@ -31,6 +31,17 @@ See [Collaborative Work Management](https://raw.githubusercontent.com/ServiceNow
 
 
 **Parent Topic:**[Strategic Portfolio Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-business-management-rn-landing.md)
+
+## Version 11.0.2
+
+The December 2026 release of Collaborative Work Management \(CWM\) includes updates to the default state of the nine generative AI skills.
+
+### What's changed
+
+-   **[AI skills in Collaborative Work Management off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/now-assist-for-cwm-explore.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md). This includes the nine generative AI skills available in CWM.
+
 
 ## Version 11.0.1
 

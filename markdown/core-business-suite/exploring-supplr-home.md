@@ -52,7 +52,7 @@ Manually assigned to users by the admin who has access to the Supplier Collabora
 
 To learn more about configuring and using Core Business Suite, see:
 
--   
+-   [Configure Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/configure-cbs.md)
 -   [Using Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/cbs-using-parent.md)
 -   [Core Business Suite reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/cbs-reference-parent.md)
 

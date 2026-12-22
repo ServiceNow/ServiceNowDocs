@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using Leader Hub, Leader Hub, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Use the View menu icon in Leader Hub
@@ -34,15 +36,15 @@ Role required: organizational leader \[sn\_egd\_lh.leader\]
 
 4.  Select the View menu icon \(\[Omitted image "viewmenu.png"\] Alt text: View menu icon\) to perform one of the following steps.
 
-<table id="choicetable_czg_2pb_pcc"><thead><tr><th align="left" id="d800667e115">
+<table id="choicetable_czg_2pb_pcc"><thead><tr><th align="left" id="d819129e117">
 
 Action
 
-</th><th align="left" id="d800667e118">
+</th><th align="left" id="d819129e120">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d800667e124">
+</th></tr></thead><tbody><tr><td id="d819129e126">
 
 **View career profile**
 
@@ -50,7 +52,7 @@ Description
 
 View a comprehensive career profile of an employee.
 
-</td></tr><tr><td id="d800667e133">
+</td></tr><tr><td id="d819129e135">
 
 **Create a conversation**
 
@@ -58,7 +60,7 @@ View a comprehensive career profile of an employee.
 
 Create a conversation with an employee.This option is only visible if the Microsoft Outlook integration isn’t enabled for Leader hub. For more information, see [Create a conversation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/create-conversation-lh.md).
 
-</td></tr><tr><td id="d800667e160">
+</td></tr><tr><td id="d819129e162">
 
 **Schedule conversation**
 
@@ -66,7 +68,7 @@ Create a conversation with an employee.This option is only visible if the Micros
 
 Schedule a conversation with an employee.This option is only visible if the Microsoft Outlook integration is enabled for Leader hub. For more information, see [Schedule a conversation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/schedule-conversation-lh.md).
 
-</td></tr><tr><td id="d800667e187">
+</td></tr><tr><td id="d819129e189">
 
 **Send email**
 

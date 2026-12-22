@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [License calculations with the legacy Software Asset Management plugin, Legacy Software Asset Management plugin, ITSM Software Asset Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # License calculation types supported by the legacy Software Asset Management plugin

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Guidewire, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set upFinancial Services Operations Integration with Guidewire
@@ -24,9 +26,9 @@ To set up your integration, complete the following application setup actions.
 
 1.  Install the Personal Lines Claims or Commercial Lines Claims plugins as needed.
 
-    For more information about installing Personal Lines Claims, see [Install Personal Lines Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/install-personal-lines-claims.md).
+    For more information about installing Personal Lines Claims, see [Install Personal Lines Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/install-personal-lines-claims.md).
 
-    For more information about installing Commercial Lines Claims, see [Install Commercial Lines Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/install_commercial_lines_claims.md).
+    For more information about installing Commercial Lines Claims, see [Install Commercial Lines Claims](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/install_commercial_lines_claims.md).
 
 2.  Request an Integration Hub subscription.
 
@@ -36,6 +38,4 @@ To set up your integration, complete the following application setup actions.
 
     For more information on how to integrate and set up a ServiceNow instance with your Guidewire account, see [Guidewire Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/guidewire-spoke.md).
 
-
-**Parent Topic:**[Financial Services Operations Integration with Guidewire](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-guidewire-landing-page.md)
 

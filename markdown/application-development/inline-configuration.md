@@ -1,6 +1,6 @@
 ---
 title: Inline configuration
-description: Inline configuration turns a property a developer declares in code into something a customer admin can change on a live page, without a code change or a redeploy. An author picks one of four modes per property, and the framework stores and reads back the resulting values.
+description: Inline configuration turns a property a developer declares in code into something a customer admin can change on a live page, without a code change or a redeploy. An author picks one of 4 modes per property, and the framework stores and reads back the resulting values.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/inline-configuration.html
 release: brazil
@@ -13,7 +13,7 @@ breadcrumb: [Configure experiences, Lux Development, Building pro-code applicati
 
 # Inline configuration
 
-Inline configuration turns a property a developer declares in code into something a customer admin can change on a live page, without a code change or a redeploy. An author picks one of four modes per property, and the framework stores and reads back the resulting values.
+Inline configuration turns a property a developer declares in code into something a customer admin can change on a live page, without a code change or a redeploy. An author picks one of 4 modes per property, and the framework stores and reads back the resulting values.
 
 The mechanics of declaring a property are in [Configurable properties for Lux experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configurable-properties.md); what the admin sees is in [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/admin-experience.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/admin-experience.md).
 
@@ -28,7 +28,7 @@ An author picks a mode per property, or per widget for self-config, in increasin
 |3|Custom URL|`static configMode = 'inline-simple'`|Pane stays; a button opens an author-supplied URL full-screen in an iframe|Wherever the linked tool saves; not through the framework|
 |4|Self-config|`static configMode = 'inline-auto'`|Nothing framework-drawn; the widget renders its own editor|`sys_aix_configuration`, through the framework's save pipeline|
 
-Mode 1 applies to most properties. Only complex widgets \(list, form, action bar, data visualization\) need one of the others.
+Mode 1 applies to most properties. Only complex widgets \(list, form, action bar, data visualization\) need 1 of the others.
 
 ## External config with @externalConfig
 
@@ -43,7 +43,7 @@ A class-level decorator with no effect on resolution, storage, or the priority s
 class SomeElement extends AIUXElement {}
 ```
 
-Three variants: `list: {table, fixedFilter}`, `record: {table, sysId, view}`, or `link: {url}`.
+3 variants: `list: {table, fixedFilter}`, `record: {table, sysId, view}`, or `link: {url}`.
 
 ## Custom URL with inline-simple
 
@@ -63,7 +63,7 @@ export class MyComponent extends AIUXElement {
 }
 ```
 
-Two requirements: the `configMode` static \(a plain property, not a decorator\) and an override of `provideConfigDeepLinking()`, which is a no-op on `AIUXElement` by default. Return a single `{label, url}`, an array of them for several buttons, or `null` for none. The editor renders one link-icon button per entry on the element's outline.
+2 requirements: the `configMode` static \(a plain property, not a decorator\) and an override of `provideConfigDeepLinking()`, which is a no-op on `AIUXElement` by default. Return a single `{label, url}`, an array of them for several buttons, or `null` for none. The editor renders one link-icon button per entry on the element's outline.
 
 **Warning:** Configuration set inside the opened URL is not returned to the widget. The framework does not receive or store values from the linked tool.
 
@@ -100,7 +100,7 @@ class SnLayoutRenderer extends AIUXElement {
 
 On open, the editor scans the DOM to collect every configurable entry. Self-config widgets are handed their own editor instead of the standard per-property popover everyone else gets.
 
-Self-config does not bypass the priority stack. The framework writes values to the admin layer through the same save path the props pane uses. The widget owns the editing UI, not the storage.
+Self-config doesn't bypass the priority stack. The framework writes values to the admin layer through the same save path the props pane uses. The widget owns the editing UI, not the storage.
 
 ## Custom component in the props pane
 
@@ -132,6 +132,8 @@ No schema changes. User layers use dot-separated keys:
 
 -   Scoped: `aix.config.{pageId}.{tag}.{instanceId}.{name}`
 -   Global: `aix.config-global.{tag}.{name}`
+
+**Parent Topic:**[Configure experiences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-experiences.md)
 
 **Related topics**  
 

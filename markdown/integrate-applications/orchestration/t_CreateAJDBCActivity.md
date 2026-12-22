@@ -10,6 +10,16 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 11
 breadcrumb: [Orchestration custom activity templates, Orchestration activity designer, Classic Orchestration, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a JDBC activity
@@ -42,7 +52,7 @@ The JDBC activity template allows you to execute ANSI SQL statements or stored p
 
 4.  After setting up [general properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/General-Flds-Templates.md) and [creating input variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/CreateInputVariables.md), configure the JDBC Execution Command.
 
-<table id="choicetable_py3_zmj_4y"><tbody><tr><td id="d602090e165">
+<table id="choicetable_py3_zmj_4y"><tbody><tr><td id="d599514e167">
 
 **[JDBC Connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/orchestration/t_CreateAJDBCActivity.md)**
 
@@ -54,7 +64,7 @@ Configure or reference the appropriate JDBC Connection for the database. The con
 -   Database instance name
 
 
-</td></tr><tr><td id="d602090e196">
+</td></tr><tr><td id="d599514e198">
 
 **Credential**
 
@@ -62,7 +72,7 @@ Configure or reference the appropriate JDBC Connection for the database. The con
 
 JDBC credential to use for your JDBC connection.
 
-</td></tr><tr><td id="d602090e205">
+</td></tr><tr><td id="d599514e207">
 
 **SQL statement**
 
@@ -79,7 +89,7 @@ Input the ANSI SQL to execute on the JDBC target database. **Note:** This field 
 -   describe
 For added security measure, a MID Server property controls the operations that this JDBCOrchestrationProbe executes, which restricts the SQL commands used. This property protects against potentially destructive commands, such as drop database. The mid.property.jdbc\_operations contains the MID Server property controls.**Note:** You cannot run multiple statements of different types. For example, you cannot run a select statement and an update statement together, but you can run two insert statements. However, you cannot run multiple select statements in this activity.
 
-</td></tr><tr><td id="d602090e252">
+</td></tr><tr><td id="d599514e254">
 
 **Maximum rows**
 
@@ -87,7 +97,7 @@ For added security measure, a MID Server property controls the operations that t
 
 Maximum number of records to retrieve from database. The default is 1000.
 
-</td></tr><tr><td id="d602090e261">
+</td></tr><tr><td id="d599514e263">
 
 **Maximum payload size \(KB\)**
 
@@ -95,7 +105,7 @@ Maximum number of records to retrieve from database. The default is 1000.
 
 You can set a limit on the maximum payload size of data retrieved from the database. The default is 64 kilobytes.
 
-</td></tr><tr><td id="d602090e271">
+</td></tr><tr><td id="d599514e273">
 
 **Connection timeout**
 
@@ -103,7 +113,7 @@ You can set a limit on the maximum payload size of data retrieved from the datab
 
 How long the activity waits to make the connection. This field is populated automatically from the data source, but can be changed for this activity.
 
-</td></tr><tr><td id="d602090e280">
+</td></tr><tr><td id="d599514e282">
 
 **Query timeout**
 
@@ -111,7 +121,7 @@ How long the activity waits to make the connection. This field is populated auto
 
 Elapsed time to wait after running the query until the data is returned. This field is populated automatically from the data source, but can be changed for this activity.
 
-</td></tr><tr><td id="d602090e289">
+</td></tr><tr><td id="d599514e291">
 
 **Required MID Server capabilities**
 
@@ -119,7 +129,7 @@ Elapsed time to wait after running the query until the data is returned. This fi
 
 MID Server to use for querying JDBC, by capabilities. By default, the system selects a MID Server that has JDBC capability.
 
-</td></tr><tr><td id="d602090e298">
+</td></tr><tr><td id="d599514e300">
 
 **Use stored procedure**
 

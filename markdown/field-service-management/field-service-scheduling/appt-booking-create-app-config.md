@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Appointment Booking, Configuring Appointment Booking, Additional scheduling configuration options, Setting up a Field Service scheduling method, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create or modify an application configuration for Appointment Booking
@@ -19,6 +21,8 @@ Set up an application configuration to manage appointment booking settings acros
 ## Before you begin
 
 Role required: sn\_apptmnt\_booking.appointment\_booking\_admin
+
+[Enable or disable appointment booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/appointment-booking-enable.md)
 
 ## About this task
 
@@ -37,7 +41,7 @@ For example, if you create application configuration for the table Work Order \[
 
     -   Select **New** to create a new configuration.
 
-    -   Click the name of an existing configuration to modify it.
+    -   Select the name of an existing configuration to modify it.
 
 3.  In the Appointment Booking Configuration form, fill in or modify the following fields as needed.
 
@@ -85,7 +89,7 @@ Advanced Calendar view for Portal
 
 </td><td>
 
-Select to activate the configuration and enable appointment booking.
+Select to use the advanced portal calendar widget, which shows the day view only.
 
 </td></tr><tr><td>
 
@@ -122,7 +126,7 @@ Script
 The script used to determine the number of available appointments.
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
 
 ## Result
@@ -132,4 +136,6 @@ The application configuration is created or modified. Appointment booking settin
 ## What to do next
 
 Create service configurations for each of the services available to the customers. For more information, see [Create or modify an application configuration for Appointment Booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/appt-booking-create-app-config.md).
+
+[Configure variables in a record producer for appointment booking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/create-variable-in-catalog-record-producer-for-appoinment-booking.md)
 

@@ -1,6 +1,6 @@
 ---
-title: Group application services
-description: Organize application services by groups to perform actions simultaneously on multiple services, and to control user access to services. You can use Event Management to track service health by service groups.
+title: Group service instances
+description: Organize service instances by groups to perform actions simultaneously on multiple services, and to control user access to services. You can use Event Management to track service health by service groups.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/organizing\_services-into-groups.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Application service completion, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance completion, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Group application services
+# Group service instances
 
-Organize application services by groups to perform actions simultaneously on multiple services, and to control user access to services. You can use Event Management to track service health by service groups.
+Organize service instances by groups to perform actions simultaneously on multiple services, and to control user access to services. You can use Event Management to track service health by service groups.
 
 ## Before you begin
 
@@ -30,7 +32,7 @@ How you group service instances depends on the user and on service provisioning 
 
 You can embed a service group within another service group to create a hierarchy of service groups. If users have access to a parent service group, they automatically have access to all its child groups. By default, all new services are assigned to the **All** service group that lets all users view and manage service instances. When you assign a role to a service group, the users with this role can access service instances in this service group and in the **All** service group. To enable users with this role to access other services, assign this role to the respective service group. Do not assign user roles directly to the **All** service group.
 
-If Service Mapping is activated, service groups can contain a mixture of manually created application services and application services discovered by Service Mapping.
+If Service Mapping is activated, service groups can contain a mixture of manually created service instances and service instances discovered by Service Mapping.
 
 You can use ServiceNow AI Platform Notifications to alert users if the service group severity changes to critical. The overall severity of the group is determined by the highest alert severity within the group.
 
@@ -71,14 +73,14 @@ You can use ServiceNow AI Platform Notifications to alert users if the service g
     6.  Click **Update**.
 
 
-**Parent Topic:**[Application service completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
+**Parent Topic:**[Service instance completion](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/advanced-business-service-definitions.md)
 
 **Related topics**  
 
 
-[Define criticality for application services]()
+[Define service instance criticality]()
 
-[Control user access to application services]()
+[Control access to service instances]()
 
 [Schedule a top-down discovery by Service Mapping]()
 

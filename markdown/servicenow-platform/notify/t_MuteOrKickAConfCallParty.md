@@ -32,7 +32,7 @@ Before starting this procedure, ensure there is an active conference call with o
 
 3.  In the **Notify Conference Call Participants** related list, select a participant.
 
-4.  Click **Mute** or **Kick**.
+4.  Select **Mute** or **Kick**.
 
     **Note:** You can unmute a muted participant. A kicked participant may rejoin the conference call by calling in again.
 

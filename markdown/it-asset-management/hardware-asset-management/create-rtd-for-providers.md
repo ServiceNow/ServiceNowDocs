@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service Exchange configuration for Zero Touch Refresh, Configure Zero Touch Refresh flow, Integrations and advanced configuration, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Trigger the assignment of a remote task

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Playbooks for Portals, Playbooks in Customer Service Management, Agent tools, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable a reflow for your UI Builder pages
@@ -56,6 +58,6 @@ The reflow feature adjusts the properties of the components when you’re resizi
 
 7.  Select **Done**.
 
-    For more details, see [Reflow for playbook components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/reflow-for-playbook-components.md).
+    For more details, see .
 
 

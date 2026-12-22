@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Setting up, Demand Forecast, Scheduling, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define the minimum and maximum number of agents to forecast demand

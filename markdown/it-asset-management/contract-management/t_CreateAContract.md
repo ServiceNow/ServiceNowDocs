@@ -8,7 +8,7 @@ product: Contract Management
 classification: contract-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 11
 breadcrumb: [Contracts, Contract Management use, Contract Management, Common applications, Asset Management]
 ---
 
@@ -57,6 +57,8 @@ Contract model
 </td><td>
 
 Model the contract is assigned to. For example **Lease**, **Maintenance**, **Warranty**, **Service Contract** **Software License**, or **Subscription**.
+
+For more information on contract model types, see [Contract model types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/contract-management/contract-model-types.md).
 
 </td></tr><tr><td>
 

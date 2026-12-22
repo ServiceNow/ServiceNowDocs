@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Export to PowerPoint, project status report, PowerPoint template, strategic portfolio management, Export to PowerPoint, roadmap export, timeline type, range-based logic]
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Export to PowerPoint release notes

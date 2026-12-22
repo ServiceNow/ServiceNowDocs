@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [CTI demo implementation, Integrating with Computer Telephony Integration \(CTI\), Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the CTI demo
@@ -20,13 +22,13 @@ Role required: admin
 
 ## Procedure
 
-1.  [Activate Notify](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ActivateNotify.md) \(com.snc.notify\).
+1.  Activate Notify \(com.snc.notify\).
 
 2.  Set up a Twilio Voice account.
 
     You can create an account at `https://www.twilio.com`.
 
-3.  [Configure Notify with Twilio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ConfigureNotifyWithTwilio.md).
+3.  Configure Notify with Twilio.
 
 4.  Activate the CTI Softphone plugin \(com.snc.cti\).
 

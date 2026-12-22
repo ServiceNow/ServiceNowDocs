@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 12
+reading_time_minutes: 13
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management properties
@@ -219,6 +221,24 @@ Enables machine learning normalization to be performed on discovery models. This
 
 </td></tr><tr><td>
 
+sn\_itam\_samp.software\_component.choice.version\_level
+
+</td><td>
+
+Determines the version level of the software component models that the **SAM - Generate software component model** scheduled job creates and references on discovery models. For details, see [Software Component Model table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/software-component-model-table.md).
+
+ Values \(default is **None**\):
+
+-   **Full**
+-   **Major**
+-   **None**
+
+ Any other value causes the scheduled job to skip generation and complete with errors.
+
+ Users with the admin or sam\_admin role can modify the property.
+
+</td></tr><tr><td>
+
 Enter the threshold period \(in days\) after which billing data pulled from Cloud is considered old. This affects the license type confidence.com.snc.samp.sam\_ci\_billing\_threshold
 
 </td><td>
@@ -245,7 +265,7 @@ Microsoft Windows Server for Datacenter license cost optimization threshold com.
 
 </td><td>
 
-Determines whether it’s more cost-effective to license the physical hosts or virtual machines \(VMs\) within your Microsoft Windows Server clusters based on the cost ratio between Microsoft Windows Server Datacenter Edition licenses and Microsoft Windows Server Standard Edition licenses.
+Determines whether it’s more cost-effective to license the physical hosts or virtual machines \(VMs\) within your Microsoft Windows Server clusters. Determination is based on the cost ratio between Microsoft Windows Server Datacenter Edition licenses and Microsoft Windows Server Standard Edition licenses.
 
  Based on the current list price of each license type, the default cost ratio value is 4.59. If your entitlements contain different pricing for these license types, you can modify this value by dividing the average price of your Microsoft Windows Server Datacenter Edition licenses by the average price of your Microsoft Windows Server Standard Edition licenses.
 
@@ -279,7 +299,7 @@ Ratio of the entitlement cost of a Microsoft SQL Server Standard with Software A
 
 </td><td>
 
-Determines whether it’s more cost-effective to license the physical hosts or virtual machines \(VMs\) within your Microsoft SQL Server clusters based on the cost ratio between Microsoft SQL Server Standard Edition licenses with Software Assurance and Microsoft SQL Server Enterprise Edition licenses with Software Assurance.
+Determines whether it’s more cost-effective to license the physical hosts or virtual machines \(VMs\) within your Microsoft SQL Server clusters. Determination is based on the cost ratio between Microsoft SQL Server Standard Edition licenses with Software Assurance and Microsoft SQL Server Enterprise Edition licenses with Software Assurance.
 
  Based on the current list price of each license type, the default cost ratio value is 0.25. If your entitlements contain different pricing for these license types, you can modify this value by dividing the price of your Microsoft SQL Server Standard Edition licenses with Software Assurance by the price of your Microsoft SQL Server Enterprise Edition licenses with Software Assurance.
 
@@ -293,7 +313,7 @@ Ratio of the entitlement cost of a Microsoft Software Assurance entitlement to t
 
 Determines whether it’s more cost effective to use licenses with or without Microsoft Software Assurance on your Microsoft SQL Server clusters. The Software Asset Management application makes this determination based on the cost ratio between Microsoft SQL Server licenses with Software Assurance and without Software Assurance.
 
- Based on the current list price of each license type, the default cost ratio value is 1.25. If your entitlements contain different pricing for these license types, you can modify this value by dividing the price of your Microsoft SQL Server licenses with Software Assurance by the price of your Microsoft SQL Server licenses without Software Assurance.
+ Based on the current list price of each license type, the default cost ratio value is 1.25. If your entitlements contain different pricing for these license types, modify this value. Divide the price of your Microsoft SQL Server licenses with Software Assurance by the price of your Microsoft SQL Server licenses without Software Assurance.
 
 </td></tr><tr><td>
 

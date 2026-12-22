@@ -1,6 +1,6 @@
 ---
 title: Migration of field decorators from ITSM Agent Workspace to Service Operations Workspace for ITSM
-description: Migration of the field decorators actions from ITSM Agent Workspace to Service Operations Workspace that includes identifying the tables and the migration process.
+description: Migration of the field decorator actions from ITSM Agent Workspace to Service Operations Workspace includes identifying the tables and the migration process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/field-declarative-actions-aw-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migration of field decorators from ITSM Agent Workspace to Service Operations Workspace for ITSM
 
-Migration of the field decorators actions from ITSM Agent Workspace to Service Operations Workspace that includes identifying the tables and the migration process.
+Migration of the field decorator actions from ITSM Agent Workspace to Service Operations Workspace includes identifying the tables and the migration process.
 
 The Declarative Action framework is used to integrate Core UI behaviors such as client actions or server scripts into Workspace forms, fields, lists, and related lists without the need to edit code.
 

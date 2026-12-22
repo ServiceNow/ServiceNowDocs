@@ -7,9 +7,11 @@ release: brazil
 product: UI Builder
 classification: ui-builder
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Manage actions in UI Builder pages, Working in UI Builder, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure an event handler with Now Assist

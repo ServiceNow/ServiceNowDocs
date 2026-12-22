@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Test Board in Test Management 2.0, Testing using Test Management 2.0, Test Management 2.0, Test Management applications, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add and modify test cycles and test execution suites in Test Management 2.0
@@ -36,15 +38,15 @@ Use the **Planning** tab to manage this hierarchy from a single view. For more i
 
 4.  Add or modify test plans and test execution suites in the Test plan work item hierarchy.
 
-<table id="choicetable_lwp_mjz_sfb"><thead><tr><th align="left" id="d336726e113">
+<table id="choicetable_lwp_mjz_sfb"><thead><tr><th align="left" id="d346329e115">
 
 Option
 
-</th><th align="left" id="d336726e116">
+</th><th align="left" id="d346329e118">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d336726e122">
+</th></tr></thead><tbody><tr><td id="d346329e124">
 
 **To add a test cycle**
 
@@ -54,7 +56,7 @@ Description
 2.  Right-click and select **Add Test Cycle**, or click the add icon \(\[Omitted image "add.png"\] Alt text: Add icon\).
 
 
-</td></tr><tr><td id="d336726e149">
+</td></tr><tr><td id="d346329e151">
 
 **To edit a test cycle in a form**
 
@@ -64,7 +66,7 @@ Description
 2.  Right-click and select **Edit**.
 
 
-</td></tr><tr><td id="d336726e170">
+</td></tr><tr><td id="d346329e172">
 
 **To delete a test cycle with its test execution suites**
 
@@ -74,7 +76,7 @@ Description
 2.  Right-click and select **Delete**.
 
 
-</td></tr><tr><td id="d336726e191">
+</td></tr><tr><td id="d346329e193">
 
 **To add a test execution suite**
 
@@ -84,7 +86,7 @@ Description
 2.  Right-click and select **Add Execution Suite**, or click the add icon \( \[Omitted image "add.png"\] Alt text: Add icon\).
 
 
-</td></tr><tr><td id="d336726e219">
+</td></tr><tr><td id="d346329e221">
 
 **To edit a test execution suite in a form**
 
@@ -94,7 +96,7 @@ Description
 2.  Right-click and select **Edit**.
 
 
-</td></tr><tr><td id="d336726e240">
+</td></tr><tr><td id="d346329e242">
 
 **To add tests to a test execution suite**
 
@@ -104,7 +106,7 @@ Description
 2.  Right-click and select **Add tests**.
 
 
-</td></tr><tr><td id="d336726e261">
+</td></tr><tr><td id="d346329e263">
 
 **To add test sets to a test execution suite**
 
@@ -114,7 +116,7 @@ Description
 2.  Right-click and select **Add test sets**.
 
 
-</td></tr><tr><td id="d336726e282">
+</td></tr><tr><td id="d346329e284">
 
 **To hide or display columns**
 
@@ -127,15 +129,15 @@ Description
 </td></tr></tbody>
 </table>5.  View the summary or adjust the duration of a task in the Gantt chart.
 
-<table id="choicetable_kbs_3kz_sfb"><thead><tr><th align="left" id="d336726e315">
+<table id="choicetable_kbs_3kz_sfb"><thead><tr><th align="left" id="d346329e317">
 
 Option
 
-</th><th align="left" id="d336726e318">
+</th><th align="left" id="d346329e320">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d336726e324">
+</th></tr></thead><tbody><tr><td id="d346329e326">
 
 **To view the summary of a task**
 
@@ -143,7 +145,7 @@ Description
 
 Point to a task to see the details of the task in a pop-up.
 
-</td></tr><tr><td id="d336726e345">
+</td></tr><tr><td id="d346329e347">
 
 **To change the planned start or end dates of a task**
 
@@ -151,7 +153,7 @@ Point to a task to see the details of the task in a pop-up.
 
 Click the task, and drag the left or right edge of the task bar to the required date.
 
-</td></tr><tr><td id="d336726e354">
+</td></tr><tr><td id="d346329e356">
 
 **To move a task to a new date**
 
@@ -159,7 +161,7 @@ Click the task, and drag the left or right edge of the task bar to the required 
 
 Click the task, and drag the whole task bar to a new date.
 
-</td></tr><tr><td id="d336726e363">
+</td></tr><tr><td id="d346329e365">
 
 **To zoom the calendar in or out**
 

@@ -16,6 +16,8 @@ This Workflow Data Fabric agent collects asset, time, and scope inputs from the 
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default. To turn on the AI agent, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 1.  Prompt the user for an automation asset they want to analyze. Only six asset types are supported:
     -   ServiceNow Flows
     -   Subflows

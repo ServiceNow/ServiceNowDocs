@@ -1,5 +1,5 @@
 ---
-title: Approval Configuration New Record
+title: New approval configuration form
 description: Use the Approval Configuration New Record form to create an approval configuration record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/approval-config-new-record.html
@@ -9,10 +9,12 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Set up an approval configuration record, Use Approver Configurator for setting up approvals for setting up approvals, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Set up an approval configuration record, Approver Configurator for setting up approvals, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Approval Configuration New Record
+# New approval configuration form
 
 Use the Approval Configuration New Record form to create an approval configuration record.
 

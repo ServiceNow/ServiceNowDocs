@@ -1,18 +1,20 @@
 ---
 title: Install Deal Registration
-description: Install the plugin \(com.snc.deal\_registration\_management\), along with the demo data and installations that are related to ServiceNow Store applications and plugins.
+description: Install the plugin \(sn\_prm\_dr\), along with the demo data and installations that are related to ServiceNow Store applications and plugins.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-deal-registration-management.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Deal Registration, Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+breadcrumb: [Configure Deal Registration, Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Deal Registration
 
-Install the plugin \(com.snc.deal\_registration\_management\), along with the demo data and installations that are related to ServiceNow® Store applications and plugins.
+Install the plugin \(sn\_prm\_dr\), along with the demo data and installations that are related to ServiceNow® Store applications and plugins.
 
 ## Before you begin
 
@@ -37,56 +39,31 @@ For more information on viewing components that are installed with an applicatio
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Deal Registration Management application \(com.snc.deal\_registration\_management\) using the filter criteria and search bar.
+2.  Find the Deal Registration application \(sn\_prm\_dr\) using the filter criteria and search bar.
 
-3.  In the Application installation dialog box, review the application dependencies.
+3.  In the **Review Installation Details** dialog box, review the dependent plugins and applications.
 
-    Dependent plugins and applications appear if they’re installed, or are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Partner Relationship Management.
+    If any dependencies require installation, install them before installing the application. If prompted, follow the links to the ServiceNow Store to get any additional entitlements for dependencies.
 
-4.  If you want to install demo data, do one of the following depending on your entitlements.
+4.  If demo data is available and you want to install it, select the **Load demo data** check box, then select **Install**.
 
-<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d183870e137">
+    Demo data are sample records that describe application features for common use cases. Load demo data when you first install the application on a development or test instance.
 
-Demo data install task
+    **Warning:** If you don't load the demo data during installation, it's unavailable to load later. If the **Load Demo Data** option isn't available but you want demo data, load it after installing Partner Relationship Management.
 
-</th><th align="left" id="d183870e140">
-
-Description
-
-</th></tr></thead><tbody><tr><td id="d183870e146">
-
-**If demo data is available and you want to install it**
-
-</td><td>
-
-1.  Select the **Load Demo Data** option.
-2.  Select **Install**.
- **Important:** If you don't load the demo data during installation, it's unavailable to load later.
-
-</td></tr><tr><td id="d183870e176">
-
-**If the Load Demo Data option isn’t available but you want demo data**
-
-</td><td>
-
-Load the demo data after installing Deal Registration Management.1.  Install Deal Registration Management \(com.snc.deal\_registration\_management\).
-2.  Navigate to the **All** and in the Filter, type `v_plugin.list`.
-3.  In the **System Plugin** list, search for Partner Relationship Management plugin.
-4.  In the System **Plugin Deal Registration Management Data Model** window, under Related Links, select **Install Demo Data Only**.
+5.  Select **Install**.
 
 
-</td></tr></tbody>
-</table>
 ## Result
 
-You have successfully installed the Deal Registration Management \(com.snc.deal\_registration\_management\) application.
+You have successfully installed the Deal Registration \(sn\_prm\_dr\) application.
 
-**Parent Topic:**[Deal Registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/deal-registration-management.md)
+**Parent Topic:**[Configure Deal Registration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-deal-registration.md)
 
 **Related topics**  
 
 
-[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/partner-relationship-management.md)
+[Configuring Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-prm.md)
 
-[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md)
+[Use Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-prm.md)
 

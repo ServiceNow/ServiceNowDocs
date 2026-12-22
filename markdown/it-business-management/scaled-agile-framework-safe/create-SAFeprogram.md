@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [SAFe entities, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define an Agile Release Train
@@ -24,15 +26,15 @@ Role required: safe\_admin
 
 1.  Create an agile release train using either of the following options.
 
-<table id="choicetable_u3p_dtb_kfb"><thead><tr><th align="left" id="d71334e65">
+<table id="choicetable_u3p_dtb_kfb"><thead><tr><th align="left" id="d72127e67">
 
 Option
 
-</th><th align="left" id="d71334e68">
+</th><th align="left" id="d72127e70">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d71334e74">
+</th></tr></thead><tbody><tr><td id="d72127e76">
 
 **From the Agile Release Train module**
 
@@ -42,7 +44,7 @@ Steps
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d71334e104">
+</td></tr><tr><td id="d72127e106">
 
 **From the Portfolio form**
 

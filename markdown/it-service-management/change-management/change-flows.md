@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Workflow Editor, Workflow, Flow]
 breadcrumb: [Reference, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change flows
@@ -25,11 +27,11 @@ You can use ServiceNow® Workflow Studio to create, operate, and troubleshoot fl
 -   Runtime information.
 -   Consolidated configuration.
 
-The provided flows are read-only so that they can be upgraded. To change the behavior of these flows, copy the read-only flow and then deactivate it. You do not need to contact Support to deactivate an base system change flow. After you deactivate the read-only flow, only the copied flow is triggered.
+The provided flows are read-only so that they can be upgraded. To change the behavior of a flow, copy the read-only flow and then directly deactivate the existing one. After you deactivate the read-only flow, only the copied flow runs.
 
-You can deactivate an base system change flow directly after you copy it, without logging a support case. To activate the change flows in the base system, contact Support to request activation. For more information on the plugin activation, see [Activate Change Management - Change Flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/activate-change-flows.md)
+You can directly deactivate the base system change flows. However, to activate a base system change flow, contact Support.
 
-.
+For more information on the plugin activation, see [Activate Change Management - Change Flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/activate-change-flows.md).
 
 The following table lists the default change flows.
 

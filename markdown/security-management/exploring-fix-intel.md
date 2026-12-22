@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Fix Intel, Fix Intelligence, remediation, Armis]
 breadcrumb: [Fix Intelligence for Security Exposure Management, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring Fix Intelligence for Security Exposure Management

@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/sem-integration-with-grc.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
-breadcrumb: [Configure Exception Management for Security Exposure Management, Implement, Unified Security Exposure Management, Security Operations]
+breadcrumb: [Configure Exception Management for Unified Security Exposure Management, Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request an exception using GRC: Policy and Compliance Management

@@ -58,7 +58,7 @@ For more information, see [When to use adaptive vs. defined path desktop actions
 
 </td><td>
 
-[Use \[Omitted image "image.icon-use-nlq"\] Alt text: Use the AI Desktop Actions application to execute automations using AI agents.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-agentic-desktop.md)
+[Use \[Omitted image "icon-user.png"\] Alt text: Use the AI Desktop Actions application to execute automations using AI agents.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-agentic-desktop.md)
 
 </td><td>
 

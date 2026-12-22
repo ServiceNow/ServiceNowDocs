@@ -9,6 +9,8 @@ last_updated: "2026-10-27"
 reading_time_minutes: 1
 keywords: [voice to form, voice input]
 breadcrumb: [Exploring Otto, ServiceNow Otto for Mobile, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Voice to form

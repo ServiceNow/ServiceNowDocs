@@ -1,6 +1,6 @@
 ---
 title: Explore automations
-description: Automation explorer enables you to scan your entire ServiceNow instance and discover relevant automations based on a targeted query. You can filter by automation type, execution time period, and application scope, then onboard high-value automations directly to Automation Center for ROI tracking.
+description: Scan your ServiceNow instance for automations that match a targeted query, and then onboard high-value automations to Automation Center for ROI tracking.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/automation-center/auto-explorer.html
 release: brazil
@@ -8,38 +8,58 @@ product: Automation Center
 classification: automation-center
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 4
 breadcrumb: [Use, ServiceNow Otto for Automation Center, Use, Automation Center, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
 
 # Explore automations
 
-Automation explorer enables you to scan your entire ServiceNow® instance and discover relevant automations based on a targeted query. You can filter by automation type, execution time period, and application scope, then onboard high-value automations directly to Automation Center for ROI tracking.
+Scan your ServiceNow® instance for automations that match a targeted query, and then onboard high-value automations to Automation Center for ROI tracking.
 
 ## Before you begin
 
 Role required: sn\_ac.automation\_technical\_user
 
-Run the fix script to be able to view the results of the Automation explorer. For information, see [Run fix script to view results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/automation-center/run-script.md).
+The fix script must be run to view the results of the Automation explorer. For more information, see [Run fix script to view results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/automation-center/run-script.md).
 
-**Note:** You can control how catalog items are onboarded as automations using the sn\_ac.auto\_onboarding\_catalog\_items system property. Users with sn\_ac.automation\_admin can edit the system property.
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default. To turn on agentic workflow, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
--   True: New catalog items are onboarded automatically and appear on the automation dashboard immediately. However, the time and cost savings aren't displayed.
--   False \(default\): New catalog items are onboarded manually using the Automation Explorer feature. Generating this data takes longer, but the dashboard shows an expanded summary with time and cost savings for each catalog item.
+## About this task
+
+You can control how catalog items are onboarded as automations by using the **sn\_ac.auto\_onboarding\_catalog\_items** system property. Users with the sn\_ac.automation\_admin role can edit the property.
+
+-   True: The Summary Configuration for Catalog item flow onboards catalog items automatically, and they appear on the automation dashboard. The dashboard doesn’t display time and cost savings for these items.
+-   False \(default\): Catalog items aren’t onboarded automatically. Onboard them manually by using Automation explorer, which provides time and cost savings for each item. When you change the value from true to false, the next flow run removes automatically onboarded records that have no savings. Records with savings and records onboarded in Automation explorer are kept.
+
+If the property was true earlier, the Summary Configuration for Catalog item flow created Automation CI and Automation Attribute records for every catalog item, with time and cost savings of 0.
+
+Cleanup of auto-onboarded automations run in batches. The **sn\_ac.onboarding\_cleanup.batch\_size** property sets the number of records in each batch \(default 500\). The **sn\_ac.onboarding\_cleanup.max\_batches** property sets the maximum number of batches in each run \(default 50\).
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Automation Center Workspace**.
+1.  If automatic onboarding was turned on earlier, remove the catalog item records that it created.
 
-2.  Select the **Automation explorer** tab.
+    You need the sn\_ac.automation\_admin role to change the property.
 
-    \[Omitted image "auto-explorer-land.png"\] Alt text: Automation explorer tab
+    1.  Navigate to **All** &gt; **System Properties** &gt; **All properties**.
 
-    You can select the automation type card at the outset or select **Discover automations** button. Both actions launch an agent-driven conversation via the ServiceNow Otto panel, which guides you through defining your search criteria step by step
+    2.  Set the **sn\_ac.auto\_onboarding\_catalog\_items** property to false, and then save the change.
 
-3.  Select your search method.
+    3.  Run the Summary Configuration for Catalog item flow, or wait for the next scheduled run if the flow has a schedule.
 
-<table id="choicetable_rrb_zjf_q3c"><tbody><tr><td id="d53171e123">
+    Cleanup runs only if you change the property after the previous completed run of the flow. It removes the catalog item records that have no time or cost savings. It keeps records that have savings and records that you onboarded by using Automation explorer. If cleanup reaches the maximum number of batches, it stops, and the remaining records aren't reviewed in that run.
+
+2.  Navigate to **Workspaces** &gt; **Automation Center Workspace**.
+
+3.  Select the **Automation explorer** tab.
+
+    \[Omitted image "auto-explorer-land.png"\] Alt text: Automation explorer tab showing automation type cards and the Discover automations button
+
+    You can select an automation type card or select the **Discover automations** button. Both actions launch an agent-driven conversation via the ServiceNow Otto panel, which guides you through defining your search criteria step by step.
+
+4.  Select your search method.
+
+<table id="choicetable_rrb_zjf_q3c"><tbody><tr><td id="d51879e205">
 
 **If you know the automation type**
 
@@ -47,7 +67,7 @@ Run the fix script to be able to view the results of the Automation explorer. Fo
 
 Select the relevant automation type card to begin a focused search.
 
-</td></tr><tr><td id="d53171e132">
+</td></tr><tr><td id="d51879e214">
 
 **If you don't know the automation type**
 
@@ -56,9 +76,9 @@ Select the relevant automation type card to begin a focused search.
 Select the open-ended search button to launch the ServiceNow Otto panel and start an agent-guided conversation.
 
 </td></tr></tbody>
-</table>4.  In the ServiceNow Otto panel, respond to the agent prompts to define your search criteria.
+</table>5.  In the ServiceNow Otto panel, respond to the agent prompts to define your search criteria.
 
-    The agent asks three questions to scope your search:
+    The agent asks the following questions to scope your search:
 
     1.  Select the automation type you want to search for \(for example, Flows\).
 
@@ -70,25 +90,25 @@ Select the open-ended search button to launch the ServiceNow Otto panel and star
 
     The agent scans your instance within the defined scope and retrieves matching automations. This process may take a few minutes depending on the instance size and search scope.
 
-5.  Select **Show** to view the search results.
+6.  Select **Show** to view the search results.
 
-    \[Omitted image "auto-show-result.png"\] Alt text: Show results
+    \[Omitted image "auto-show-result.png"\] Alt text: Search results listing matching automations with their AI-estimated cost saving, time saving, and explanation
 
-    The results display all relevant automations on the instance against the search query, including:
+    The results display the automations on the instance that match the search query and include the following information:
 
     -   AI-estimated cost saving per run.
     -   AI-estimated time saving per run.
     -   An explanation for the AI-generated estimates.
-6.  Select one or more automations to estimate the value \(time and cost saved\) and then onboard.
+7.  Select one or more automations to estimate the time and cost saved, and then onboard them.
 
-    Use the check-boxes next to each automation, and select **Estimate value**, and **Onboard**. Review the cost and time saving estimates and the accompanying AI explanation to make your decision.
+    Select the check boxes next to each automation, select **Estimate value**, and then select **Onboard**. Review the cost and time saving estimates and the accompanying AI explanation to make your decision.
 
     \[Omitted image "auto-esti-onboard.png"\] Alt text: Estimate value of automations and onboard them
 
 
 ## Result
 
-The selected automations are onboarded to Automation Center. Their cost savings and time savings are now tracked and visible in the Automation Center Value dashboard.
+The selected automations are onboarded to Automation Center. Their cost savings and time savings are tracked and visible in the Automation Center Value dashboard.
 
 ## What to do next
 

@@ -17,7 +17,7 @@ Remove a schedule you no longer need so that it stops running.
 
 ## Before you begin
 
-You have at least one schedule. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-scheduled-tasks.md).
+At least one schedule must exist. For more information, see [Create and manage scheduled tasks in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-scheduled-tasks.md).
 
 Role required: sn\_app\_arc.user
 

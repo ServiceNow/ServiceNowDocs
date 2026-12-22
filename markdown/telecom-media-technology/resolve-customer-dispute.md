@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [resolve, dispute analysis, dispute analysis, customer dispute management]
-breadcrumb: [Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Resolve a customer dispute and record the dispute analysis
@@ -84,11 +84,11 @@ The system sends the customer an email that summarizes the dispute, investigatio
 
 [Create a Customer Dispute Management case]()
 
-[Investigate customer disputes]()
+[Investigate disputes]()
 
 [Close a customer dispute]()
 
 [View a Customer Dispute Management case record]()
 
-[Customer Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/alternative-dispute-resolution.md)
+[Customer Dispute Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/cdm-architecture.md)
 

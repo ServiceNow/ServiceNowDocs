@@ -1,5 +1,5 @@
 ---
-title: Disable raw database query execution \[Updated in Security Center 1.3 and removed in 2.0\]
+title: Disable raw database query execution
 description: Control whether a user can perform raw SQL queries on the database.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-operation-level-access-control-requirements.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Disable raw database query execution \[Updated in Security Center 1.3 and removed in 2.0\]
+# Disable raw database query execution
 
 Control whether a user can perform raw SQL queries on the database.
 

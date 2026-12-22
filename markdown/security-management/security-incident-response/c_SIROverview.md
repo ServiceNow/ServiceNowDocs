@@ -9,14 +9,19 @@ classification: security-incident-response
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+keywords: [SIR overview dashboard, security incident trends and reports, security incident dashboard, SIR executive dashboard]
 breadcrumb: [Visual representation of Security Incident Response reporting, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Incident Response Overview dashboard
 
 The Security Incident Response Overview dashboard provides an executive view into security incident activity, providing trends and reports, and drill-downs into specific data.
 
-The Overview module displays security incident information that is tailored to the role of the user. You can point to any part of a chart \(bar, pie, data point, heatmap, and so on\) to view general data specific to that part. See the following image. If you click any part of a report, a list opens to provide detailed information.
+The Overview module displays security incident information that is tailored to the role of the user. You can point to any part of a chart \(bar, pie, data point, heatmap, and so on\) to view general data specific to that part. See the following image. If you select any part of a report, a list opens to provide detailed information.
 
 \[Omitted image "TrendAllSecIncidents.png"\] Alt text: Sample report from Security Incident Manager Overview
 

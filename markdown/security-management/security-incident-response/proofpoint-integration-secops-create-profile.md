@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Proofpoint Integration for Security Operations, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an event profile for the Proofpoint Integration for Security Operations
@@ -22,7 +26,7 @@ You create an event profile by configuring event types, mappings and import sche
 
 ## Before you begin
 
-Role required: sn\_si\_admin
+Role required: sn\_si.admin
 
 ## Procedure
 
@@ -128,15 +132,15 @@ Optional description for this event profile.
 
 11. Select one of the import type and how often you want to import event data.
 
-<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d137434e419">
+<table id="choicetable_ehs_bq4_b2c"><thead><tr><th align="left" id="d139950e423">
 
 Option
 
-</th><th align="left" id="d137434e422">
+</th><th align="left" id="d139950e426">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d137434e428">
+</th></tr></thead><tbody><tr><td id="d139950e432">
 
 **Ongoing Events Ingestion**
 
@@ -147,7 +151,7 @@ Option to import events at a regular interval that is defined with a start date,
 -   **Input initial Ingestion Time**
 
 
-</td></tr><tr><td id="d137434e452">
+</td></tr><tr><td id="d139950e456">
 
 **One Time Retrieval**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Administering Core UI dashboards, Responsive dashboards in the Core UI, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Optimize widget rendering time on responsive dashboards
@@ -30,15 +32,15 @@ Role required: admin
 
 1.  Use these two system properties to optimize dashboard widget rendering.
 
-<table id="choicetable_txm_hjc_wy"><thead><tr><th align="left" id="d141398e80">
+<table id="choicetable_txm_hjc_wy"><thead><tr><th align="left" id="d144682e82">
 
 Name
 
-</th><th align="left" id="d141398e83">
+</th><th align="left" id="d144682e85">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d141398e89">
+</th></tr></thead><tbody><tr><td id="d144682e91">
 
 **glide.canvas.grid.widget\_performance\_threshold**
 
@@ -49,7 +51,7 @@ Defines the maximum number of seconds for a widget to render on a dashboard. Wid
 -   Location: **System Properties** &gt; **Dashboard Properties**
 The default value of -1 disables the threshold and widget performance isn’t evaluated. Widgets are evaluated against any value greater than or equal to 1.
 
-</td></tr><tr><td id="d141398e120">
+</td></tr><tr><td id="d144682e122">
 
 **glide.canvas.grid.widget\_render\_concurrent\_max**
 

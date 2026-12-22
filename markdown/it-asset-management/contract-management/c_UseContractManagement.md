@@ -43,5 +43,7 @@ A contract is a binding agreement between two parties.
 
 [Condition check definitions]()
 
+[Contract model types]()
+
 [Domain separation and Contract Management]()
 

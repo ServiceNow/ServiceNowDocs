@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Working with an application portfolio
@@ -35,13 +37,13 @@ Create a diagram Lucidchart for your business application hierarchy and associat
 -   **[Open business application form in Core UI from EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/view-ba-form-in-coreui.md)**  
 Open the business application form in Core UI from the EA Workspace to view and edit the business application form in the Enterprise Architecture view.
 -   **[Add an existing AI system to a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-add-ai-system-to-ba.md)**  
-Associate an existing AI Control Tower AI system with a business application from the Enterprise Architecture Workspace.
+Associate an existing Super Intelligence Control Tower AI system with a business application from the Enterprise Architecture Workspace.
 -   **[View AI system details from a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-view-ai-system-in-aict-from-ba.md)**  
-You can open an AI system record in the AI Control Tower Workspace directly from the **AI Systems** tab on a business application record in the Enterprise Architecture Workspace.
+You can open an AI system record in the Super Intelligence Control Tower Workspace directly from the **AI Systems** tab on a business application record in the Enterprise Architecture Workspace.
 -   **[Remove an AI system from a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-unassign-ai-system-from-ba.md)**  
 You can remove an AI system from a business application record in the Enterprise Architecture Workspace.
 -   **[Run the Migrate BA Product Model Map job](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-run-migrate-ba-product-model-map-job.md)**  
-Migrate existing AI system-to-business application associations to the new Enterprise Architecture for AICT data model after activating the AI Control Tower and Enterprise Architecture integration.
+Migrate existing AI system-to-business application associations to the new Enterprise Architecture for Super Intelligence Control Tower data model after activating the Super Intelligence Control Tower and Enterprise Architecture integration.
 -   **[View a unified map for a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-open-map-ba.md)**  
 View a unified map for your business applications in the Enterprise Architecture Workspace to understand the current architecture and associated references.
 -   **[View roadmap of a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-view-roadmap-ba.md)**  

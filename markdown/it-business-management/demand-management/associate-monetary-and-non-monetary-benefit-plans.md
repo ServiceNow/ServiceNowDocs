@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate monetary and non-monetary benefit plans
@@ -38,15 +40,15 @@ You can associate a monetary benefit plan with a non-monetary benefit plan and v
 
 5.  Associate a monetary or non-monetary benefit plan.
 
-<table id="choicetable_CreateAnEpic"><thead><tr><th align="left" id="d239967e101">
+<table id="choicetable_CreateAnEpic"><thead><tr><th align="left" id="d246248e103">
 
 Option
 
-</th><th align="left" id="d239967e104">
+</th><th align="left" id="d246248e106">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d239967e110">
+</th></tr></thead><tbody><tr><td id="d246248e112">
 
 **Associate an existing benefit plan**
 
@@ -54,7 +56,7 @@ Action
 
 On the Benefit Plan form, fill in the **Associated benefit** field with the benefit plan that you want to associate.
 
-</td></tr><tr><td id="d239967e122">
+</td></tr><tr><td id="d246248e124">
 
 **Associate a new benefit plan**
 

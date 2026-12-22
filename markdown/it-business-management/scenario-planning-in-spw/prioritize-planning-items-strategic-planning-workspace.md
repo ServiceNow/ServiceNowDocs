@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Prioritize portfolio plan work, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Prioritize work
@@ -36,15 +38,15 @@ Review and prioritize the items in the Prioritization, Kanban, or Hierarchy tab 
 
 3.  From the Prioritization tab or any other tab, mark a planning item as In Review or Prioritized.
 
-<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d84704e136">
+<table id="choicetable_knp_gs5_dwb"><thead><tr><th align="left" id="d85933e138">
 
 Tab
 
-</th><th align="left" id="d84704e139">
+</th><th align="left" id="d85933e141">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d84704e145">
+</th></tr></thead><tbody><tr><td id="d85933e147">
 
 **Prioritization**
 
@@ -54,7 +56,7 @@ Update the **Planning state** field of the item.
 
  \[Omitted image "backlog-planning-state.png"\] Alt text: Planning state update in Prioritization page.
 
-</td></tr><tr><td id="d84704e167">
+</td></tr><tr><td id="d85933e169">
 
 **Kanban**
 
@@ -64,7 +66,7 @@ Move the item card into the **Prioritized** lane.
 
  \[Omitted image "kanban-prioritize-item.png"\] Alt text: Prioritize item in kanban view
 
-</td></tr><tr><td id="d84704e189">
+</td></tr><tr><td id="d85933e191">
 
 **Hierarchy**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configuring the Recommended Actions application, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a context in Recommended Actions
@@ -177,7 +179,7 @@ Limits the number of search results displayed in the AI search tab of Recommende
 
 ## What to do next
 
--   Configure context inputs. For more information, see [Create a context input in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-create-context-inputs.md).
+-   \(Optional\) Configure context inputs. For more information, see [Create a context input in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-create-context-inputs.md).
 -   Use the Rules related list to view or create rules for this context. For more information on how to create a rule, [Create a rule in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-rules-create.md).
 -   Use the Recommendations related list to view the recommendations related to the context rules. You can only create a recommendation from within the rule. For more information on how to create a recommendation within a rule, see [Create a recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-recommendations-create.md).
 -   Use the Search result mapping related list to view or create mappings between AI search outputs and guidance inputs.

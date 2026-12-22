@@ -1,6 +1,6 @@
 ---
 title: Back out a push
-description: Application developers can back out a push to remove unwanted changes.
+description: Back out a push to remove unwanted changes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/team-development/t\_BackOutAPush.html
 release: brazil
@@ -9,12 +9,12 @@ classification: team-development
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Explore, Team Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Explore, Team Development, Application planning, Classic app development, Building applications]
 ---
 
 # Back out a push
 
-Application developers can back out a push to remove unwanted changes.
+Back out a push to remove unwanted changes.
 
 ## Before you begin
 
@@ -26,8 +26,8 @@ Role required: none.
 
 2.  Select the push to back out.
 
-3.  Click **Back Out**.
+3.  Select **Back Out**.
 
-4.  Click **OK** when the confirmation message appears.
+4.  When the confirmation message appears, select **OK**.
 
 

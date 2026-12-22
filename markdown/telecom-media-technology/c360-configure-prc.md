@@ -30,7 +30,7 @@ The Party Relationship Center uses the following configuration tables:
 
 -   **Node variable**
 
-    Defines the display attributes available to node settings — for example, header, subheader, status field, and contextual side panel properties. Variables belong to a node model. The base system ships four variables for the generic node model. Add a variable here only if you need a display attribute that does not already exist.
+    Defines the display attributes available to node settings — for example, header, subheader, status field, color, and contextual side panel properties. Variables belong to a node model. The base system ships four variables for the generic node model. Add a variable here only if you need a display attribute that does not already exist.
 
 -   **Node setting**
 
@@ -61,6 +61,7 @@ The Party Relationship Center uses the following configuration tables:
     |Subheader|The secondary field displayed on the node card. Also used as a search target.|
     |Status field|A value displayed prominently on the node card to indicate the entity's current state.|
     |Contextual side panel properties|Fields shown in the side panel when a node is selected. Any field from the context table can be added.|
+    |Color|The color applied to the node card for this entity type, so that agents can distinguish entity types in the node map. Node settings shipped in the base system have a color assigned.|
 
 6.  If you are adding a new node setting, enter a value in the **Order** field to set its priority relative to other node settings for the same context table.
 

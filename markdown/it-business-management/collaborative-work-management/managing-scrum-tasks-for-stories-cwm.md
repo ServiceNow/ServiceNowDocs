@@ -8,16 +8,18 @@ product: Collaborative Work Management
 classification: collaborative-work-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [scrum tasks, stories, agile, CWM, sprint, Kanban, Now Assist, ServiceNow Otto, AI generation]
-breadcrumb: [Agile in CWM, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Agile in CWM, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Scrum tasks for stories in CWM
 
 Extend your agile workflow in CWM by breaking user stories into scrum tasks. This gives your team the granularity needed to estimate effort, distribute work, and track daily progress through a sprint.
 
-In CWM, scrum tasks represent the individual units of work that make up a user story. While stories capture a feature or requirement from the user's perspective. Scrum tasks break that story into steps that team members can pick up and complete independently during a sprint. Scrum tasks are always associated with a parent story and aren't a standalone work items on the board.
+In CWM, scrum tasks represent the individual units of work that make up a user story. While stories capture a feature or requirement from the user's perspective. Scrum tasks break that story into steps that team members can pick up and complete independently during a sprint. Scrum tasks are always associated with a parent story and aren't a standalone work item on the board.
 
 ## Creating scrum tasks
 
@@ -46,14 +48,25 @@ Quick filters on the Kanban board let teams focus on specific sprints, states, o
     -   When a story is moved from one sprint to another, the child scrum tasks also move to the new sprint.
     -   You can reorder scrum tasks only within its parent story.
     -   Scrum tasks can't be moved \(drag and drop\) or copied outside its parent story.
+-   Scrum tasks can only be created under a parent story.
+    -   You can't create a standalone scrum task from the **Add item** side panel.
+    -   You can't create a scrum task by selecting **Add card** on the Kanban board. This includes in a Scrum task lane or when only Scrum task is selected in the work item type filter. The message `Scrum tasks can only be created under a story` appears.
+    -   To create scrum tasks, open the parent story and use the **Scrum Tasks** tab. For more information, see [Add scrum tasks to a story in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/add-scrum-tasks-to-a-story-cwm.md).
 -   Percent complete isn’t rolled up from scrum tasks to the parent story. Percent complete is tracked only for CWM tasks.
 -   When a story is imported through Connected work, its associated scrum tasks are brought in automatically along with it. Scrum tasks can’t be imported directly through Connected work.
 -   Scrum tasks can’t be assigned to a sprint independently. They inherit the sprint of their parent story. When you change the sprint for a story, all associated scrum tasks move to the new sprint automatically.
 -   Scrum tasks aren’t displayed in the Backlog section of the Sprint planning view. They’re shown only in the sprint section.
 -   Sprint information can't be edited on a scrum task record.
--   Deleting a scrum task in CWM doesn’t delete the underlying record. It's only removed from viewing in CWM.
+-   Deleting a scrum task in CWM deletes the underlying record as well.
+
+    **Note:** If your instance is below Australia patch 5, the underlying record is not deleted on deleting the scrum task.
+
 -   You can't add scrum tasks if the scrum task work type is disabled in your ServiceNow instance.
 -   You can't add scrum tasks if you have just the Viewer access to the CWM Board.
+-   The Scrum task work item type depends on the Story work item type. When you enable Scrum task on a Board, Story is enabled automatically. When you disable Story, Scrum task is also disabled.
+
+    When you upgrade, Story is enabled automatically on existing Boards that have Scrum task enabled without Story.
+
 -   If scrum tasks were previously imported through Connected work before upgrading to v9.0.0. If stories are then imported through Connected work after the upgrade, duplicate scrum tasks may appear on the board. To resolve this, remove the existing configuration for scrum tasks in Connected work for your Board.
 
 -   **[Add scrum tasks to a story in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/add-scrum-tasks-to-a-story-cwm.md)**  

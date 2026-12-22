@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Manage, Workplace Visitor Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use the receptionist portal
@@ -36,15 +38,15 @@ Role required: sn\_wsd\_visitor.staff
 
 5.  Perform any of the following actions based on your preference.
 
-<table id="choicetable_x42_ksz_n3c"><thead><tr><th align="left" id="d571711e116">
+<table id="choicetable_x42_ksz_n3c"><thead><tr><th align="left" id="d583246e118">
 
 Action
 
-</th><th align="left" id="d571711e119">
+</th><th align="left" id="d583246e121">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d571711e125">
+</th></tr></thead><tbody><tr><td id="d583246e127">
 
 **View visitor details**
 
@@ -61,7 +63,7 @@ The following details are displayed on the panel:
 -   Visit details like the date, time, location, and purpose
 **Note:** You can set the visibility of the details panel as persistent by selecting the expand details panel icon \(\[Omitted image "image.visitor-expand-details-icon"\] Alt text: Expand details panel icon.\).
 
-</td></tr><tr><td id="d571711e163">
+</td></tr><tr><td id="d583246e165">
 
 **View other visitor states**
 
@@ -75,7 +77,7 @@ The following details are displayed on the panel:
     -   No Show
 
 
-</td></tr><tr><td id="d571711e198">
+</td></tr><tr><td id="d583246e200">
 
 **Select multiple visitors**
 
@@ -83,7 +85,7 @@ The following details are displayed on the panel:
 
 Use the `Command` or `Ctrl` key to select multiple visitors.You can perform actions like check-in, check-out, or print badges for all the selected visitors.
 
-</td></tr><tr><td id="d571711e215">
+</td></tr><tr><td id="d583246e217">
 
 **Complete pre-check tasks**
 
@@ -104,7 +106,7 @@ The First name and Last name are required.
 
 The visitor might have to provide a signature based on the configuration set by the admin.
 
-</td></tr><tr><td id="d571711e260">
+</td></tr><tr><td id="d583246e262">
 
 **Check-in a visitor**
 
@@ -121,7 +123,7 @@ Alternatively, you can drag the visitor card into the checked in visitors column
 
  You can undo a check-in by selecting **Undo Check-In** from the context menu in the details panel.
 
-</td></tr><tr><td id="d571711e294">
+</td></tr><tr><td id="d583246e296">
 
 **Start a break**
 
@@ -131,7 +133,7 @@ Alternatively, you can drag the visitor card into the checked in visitors column
 2.  On the details panel, from the context menu, select **Start break**.
  Visitors who are on break are displayed in the checked-out column.
 
-</td></tr><tr><td id="d571711e318">
+</td></tr><tr><td id="d583246e320">
 
 **End a break**
 
@@ -141,7 +143,7 @@ Alternatively, you can drag the visitor card into the checked in visitors column
 2.  On the details panel, from the context menu, select **End break**.
  Visitors who end their break are moved to the checked-in column.
 
-</td></tr><tr><td id="d571711e342">
+</td></tr><tr><td id="d583246e344">
 
 **Print visitor badges**
 
@@ -155,7 +157,7 @@ A badge with the visitor details is displayed in a new browser tab.
 3.  Print the badge by using your web browser's print options.
 
 
-</td></tr><tr><td id="d571711e368">
+</td></tr><tr><td id="d583246e370">
 
 **Check-out a visitor**
 
@@ -168,7 +170,7 @@ Alternatively, you can drag the visitor card into the checked out visitors colum
 
  You can undo a check-out by selecting **Undo Check-Out** from the context menu in the details panel.
 
-</td></tr><tr><td id="d571711e397">
+</td></tr><tr><td id="d583246e399">
 
 **Create a visit**
 

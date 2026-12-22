@@ -8,6 +8,24 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 16
 breadcrumb: [Case Routing and Assignment, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Advanced Work Assignment for Public Sector Digital Services
@@ -87,15 +105,15 @@ You can modify the context and attributes for [service channels](https://raw.git
 
 1.  Configure the Social Benefit Requests service channel by modifying the default attributes as needed.
 
-<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d67712e462">
+<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d77909e468">
 
 Options
 
-</th><th align="left" id="d67712e465">
+</th><th align="left" id="d77909e471">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d67712e471">
+</th></tr></thead><tbody><tr><td id="d77909e477">
 
 **Enable the Social Benefit Request service channel**
 
@@ -108,7 +126,7 @@ Steps
 5.  Select **Update**.
 
 
-</td></tr><tr><td id="d67712e528">
+</td></tr><tr><td id="d77909e534">
 
 **Add members \(agents\) to the Public Sector Requests assignment group**
 
@@ -128,7 +146,7 @@ Use the examples to determine the government agents, managers, and their associa
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d67712e610">
+</td></tr><tr><td id="d77909e616">
 
 **Configure the Social Benefit Requests queue**
 
@@ -142,7 +160,7 @@ Use the examples to determine the government agents, managers, and their associa
 4.  Select **Update**.
 For more information on queue settings, see [Create a work item queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-create-queue.md).
 
-</td></tr><tr><td id="d67712e662">
+</td></tr><tr><td id="d77909e668">
 
 **Change Inbox card layouts for Social Benefit request items in CSM Configurable Workspace**
 
@@ -191,15 +209,15 @@ You can modify the context and attributes for [service channels](https://raw.git
 
 1.  Configure the License and Permits Requests service channel by modifying the default attributes as needed.
 
-<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d67712e925">
+<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d77909e935">
 
 Options
 
-</th><th align="left" id="d67712e928">
+</th><th align="left" id="d77909e938">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d67712e934">
+</th></tr></thead><tbody><tr><td id="d77909e944">
 
 **Enable the License and Permit Request service channel**
 
@@ -212,7 +230,7 @@ Steps
 5.  Select **Update**.
 
 
-</td></tr><tr><td id="d67712e991">
+</td></tr><tr><td id="d77909e1001">
 
 **Add members \(agents\) to the Public Sector Requests assignment group**
 
@@ -232,7 +250,7 @@ Use the examples to determine the government agents, managers, and their associa
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d67712e1073">
+</td></tr><tr><td id="d77909e1083">
 
 **Configure the License and Permit Requests queue**
 
@@ -246,7 +264,7 @@ Use the examples to determine the government agents, managers, and their associa
 4.  Select **Update**.
 For more information on queue settings, see [Create a work item queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-create-queue.md).
 
-</td></tr><tr><td id="d67712e1125">
+</td></tr><tr><td id="d77909e1135">
 
 **Change Inbox card layouts for License and Permits request items in CSM Configurable Workspace**
 
@@ -296,15 +314,15 @@ You can modify the context and attributes for [service channels](https://raw.git
 
 1.  Configure the Information Requests service channel by modifying the default attributes as needed.
 
-<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d67712e1397">
+<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d77909e1411">
 
 Options
 
-</th><th align="left" id="d67712e1400">
+</th><th align="left" id="d77909e1414">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d67712e1406">
+</th></tr></thead><tbody><tr><td id="d77909e1420">
 
 **Enable the Information Request service channel**
 
@@ -317,7 +335,7 @@ Steps
 5.  Select **Update**.
 
 
-</td></tr><tr><td id="d67712e1463">
+</td></tr><tr><td id="d77909e1477">
 
 **Add members \(agents\) to the Public Sector Requests assignment group**
 
@@ -337,7 +355,7 @@ Use the examples to determine the government agents, managers, and their associa
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d67712e1541">
+</td></tr><tr><td id="d77909e1555">
 
 **Configure the Information Requests queue**
 
@@ -351,7 +369,7 @@ Use the examples to determine the government agents, managers, and their associa
 4.  Select **Update**.
 For more information on queue settings, see [Create a work item queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-create-queue.md).
 
-</td></tr><tr><td id="d67712e1589">
+</td></tr><tr><td id="d77909e1603">
 
 **Change Inbox card layouts for information request items in CSM Configurable Workspace**
 
@@ -401,15 +419,15 @@ You can modify the context and attributes for [service channels](https://raw.git
 
 1.  Configure the Service Requests service channel by modifying the default attributes as needed.
 
-<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d67712e1862">
+<table id="choicetable_rw4_m3w_s4b"><thead><tr><th align="left" id="d77909e1880">
 
 Options
 
-</th><th align="left" id="d67712e1865">
+</th><th align="left" id="d77909e1883">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d67712e1871">
+</th></tr></thead><tbody><tr><td id="d77909e1889">
 
 **Enable the Service Request service channel**
 
@@ -421,7 +439,7 @@ Steps
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d67712e1922">
+</td></tr><tr><td id="d77909e1940">
 
 **Add members \(agents\) to the Public Sector Requests assignment group**
 
@@ -441,7 +459,7 @@ Use the examples to determine the government agents, managers, and their associa
 7.  Select **Save**.
 
 
-</td></tr><tr><td id="d67712e2000">
+</td></tr><tr><td id="d77909e2018">
 
 **Configure the Public Service Requests queue**
 
@@ -455,7 +473,7 @@ Use the examples to determine the government agents, managers, and their associa
 4.  Select **Update**.
 For more information on queue settings, see [Create a work item queue](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-create-queue.md).
 
-</td></tr><tr><td id="d67712e2048">
+</td></tr><tr><td id="d77909e2066">
 
 **Change Inbox card layouts for service request items in CSM Configurable Workspace**
 

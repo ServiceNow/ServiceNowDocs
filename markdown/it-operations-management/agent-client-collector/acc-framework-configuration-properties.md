@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [ACC-F reference, Agent Client Collector reference, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Agent Client Collector Framework configuration properties
@@ -54,7 +56,11 @@ The current ACC-F release version installed on the instance.Type: String
 
 </td><td>
 
-The characteristics and behaviors for applications during Agent Discovery. When set to **simple**, creates a shell CI. Default: simple
+The characteristics and behaviors for applications during Agent Discovery. -   off: Does not create a shell CI
+-   simple: Creates a shell CI
+-   full: Runs application patterns for CI creation, available when the `com.snc.pattern.designer` plugin is installed
+
+Default: simple
 
 </td></tr><tr><td>
 

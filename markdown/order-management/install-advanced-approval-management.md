@@ -1,6 +1,6 @@
 ---
 title: Install Advanced Approval Management
-description: You can install the Advanced Approval Management application \(sn\_adv\_appr\_mgmt\) if you have the admin role.If the application does NOT include demo data or it does NOT install related applications and plugins, delete or revise the following sentence:The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
+description: You can install the Advanced Approval Management application \(sn\_adv\_appr\_mgmt\) if you have the admin role.The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-advanced-approval-management.html
 release: brazil
@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Advanced Approval Management
@@ -28,6 +30,8 @@ The following items are installed with Advanced Approval Management:
 -   Roles
 -   Tables
 -   Scheduled jobs
+
+Installing the application also installs the Granular Delegation \(com.glide.granular\_service\_delegation\) and Service Level Management \(com.snc.sla\) plugins if they aren't already installed.
 
 For more information, see [Components installed with Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-advanced-approval-management-for-sales.md).
 

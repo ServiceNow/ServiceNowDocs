@@ -1,5 +1,5 @@
 ---
-title: Engagement
+title: Engagements
 description: Engagements can document and track interactions between the service provider and customer accounts throughout the customer success journey.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/account-lifecycle-engagement.html
@@ -8,9 +8,11 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer success, Explore, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Engagement
+# Engagements
 
 Engagements can document and track interactions between the service provider and customer accounts throughout the customer success journey.
 

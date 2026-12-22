@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Platform Analytics Solutions for Communities, Configuring communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View the Communities performance dashboard
@@ -106,5 +108,5 @@ Heat maps display data for **Number of Posts Moved** and **Featured Content**.
 
 [Performance Analytics scorecards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_UsePerformanceAnalyticsScorecards.md)
 
-[Performance Analytics widgets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_Widgets.md)
+[bundle-par.c_Widgets]
 

@@ -77,7 +77,7 @@ For more information, see the [ServiceNow AI documentation](https://raw.githubus
 **Related topics**  
 
 
-[Telecommunications, Media, and Technology \(TMT\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
+[customer dispute managementCDMdispute resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/telecom-media-tech-landing.md)
 
 [ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) configuration prerequisites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-checklist.md)
 

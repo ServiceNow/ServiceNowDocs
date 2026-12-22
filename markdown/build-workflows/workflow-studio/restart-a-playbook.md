@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 2
-breadcrumb: [Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Restart a playbook
@@ -74,5 +76,5 @@ If a stage or activity is not configured to be restartable, you will not see all
         \[Omitted image "restart-activity-pe.png"\] Alt text: Restart button in activity card context menu
 
 
-**Parent Topic:**[Running Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
+**Parent Topic:**[Running playbooks in Playbook Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/playbook-agents-and-fulfillers.md)
 

@@ -9,6 +9,10 @@ last_updated: "2026-10-05"
 reading_time_minutes: 3
 keywords: [AI security, remediation, Employee Center, vulnerability management]
 breadcrumb: [AI Security Exposure Management, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using AI remediation workflows with Employee Center

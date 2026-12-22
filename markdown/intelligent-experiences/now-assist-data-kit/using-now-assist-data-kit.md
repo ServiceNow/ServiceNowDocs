@@ -7,8 +7,8 @@ release: brazil
 product: Now Assist Data Kit
 classification: now-assist-data-kit
 topic_type: concept
-last_updated: "2026-10-06"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 3
 breadcrumb: [AI Data Kit, Managing data for AI, Enable AI Experiences]
 ---
 
@@ -20,13 +20,17 @@ Use AI Data Kit to add or generate datasets, prepare them for evaluation, and pu
 
 Start by adding a dataset or generating synthetic data. The other tasks work on an existing dataset, and you can do them in whatever order suits your evaluation. When the data is ready, package it in a data collection for evaluation.
 
--   ****
+-   **[Add a dataset from an instance table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-instance-table.md)**
 
-    Add records from an instance table, or import a file from your computer. When you add a dataset, you can also choose to scan it for sensitive data.
+    Add records from an instance table. When you add the dataset, you can also choose to recast sensitive data.
+
+-   **[Add a dataset from a file](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-dataset-file.md)**
+
+    Import records from a CSV or Excel file on your computer. When you add the dataset, you can also choose to replace sensitive data with the Vault service.
 
 -   **[Generate synthetic data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/na-data-kit-generate-data.md)**
 
-    Generate synthetic records when you don't have suitable data or can't use it for privacy reasons. If you have records to use as examples, see . Otherwise, see .
+    Generate synthetic records when you don't have suitable data or can't use it for privacy reasons. You can provide sample records as examples to guide the generated data.
 
 -   **[Create a derived dataset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-derived-dataset.md)**
 
@@ -35,6 +39,10 @@ Start by adding a dataset or generating synthetic data. The other tasks work on 
 -   **[Find and cleanse sensitive data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/sensitive-data.md)**
 
     Scan a dataset for sensitive data, such as names and email addresses, and cleanse what the scan finds. Scanning requires the Data Privacy plugins.
+
+-   **[Protecting sensitive data in datasets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/protecting-sensitive-data.md)**
+
+    Compare AI recast and the Vault service, the two options for replacing sensitive data when you create a dataset.
 
 -   **[View data insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/view-data-insights.md)**
 
@@ -47,5 +55,13 @@ Start by adding a dataset or generating synthetic data. The other tasks work on 
 -   **[Create a data collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-data-collection.md)**
 
     Package one or more datasets for evaluation by choosing the columns and records to include. After you publish the collection, you can select it in AI Skill Kit to evaluate a skill.
+
+-   **[Push a dataset to another instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/push-dataset-instance.md)**
+
+    Copy a dataset that you created with AI recast to another instance, such as a sub-production instance.
+
+-   **[Add dataset records to an instance table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-records-to-table.md)**
+
+    Add the records in a dataset to an instance table, such as a table on a sub-production instance.
 
 

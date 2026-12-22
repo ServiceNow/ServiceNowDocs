@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing requests, certifications, and assessments
@@ -262,9 +264,7 @@ Last run
 Shows the time stamp when the custom scheduled job **Populate TRM technical debts in the EA Workspace** is run to update the table with technical debt.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
-
-**Related topics**  
+</table>**Related topics**  
 
 
 [Approve or reject a modeling diagram request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-approve-diagram-req.md)

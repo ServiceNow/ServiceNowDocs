@@ -10,6 +10,26 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Use, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Track collaboration activity via MSIM workspace
@@ -66,7 +86,7 @@ Also, whenever you upload a file to any of the folders, the activity correspondi
 
     |Field|Description|
     |-----|-----------|
-    |Open in SharePoint|Select this option available next to your major security incident. Click on the link to select and view the folder structure in Microsoft SharePoint.|
+    |Open in SharePoint|Select this option available next to your major security incident. Select the link to select and view the folder structure in Microsoft SharePoint.|
     |New Folder|Select this option to create a new folder as required. After you create a new folder, the same new folder is created and associated in your Microsoft SharePoint, by default.|
 
 2.  **Recents**: Displays all the recent activity logs. These logs include both your SharePoint and File Explorer activities. The recent activities are usually your supporting files which are inclusive of the parent folder.
@@ -74,7 +94,7 @@ Also, whenever you upload a file to any of the folders, the activity correspondi
     Following is the procedure to **Locate Log file:**
 
     1.  Select the respective file to view the details.
-    2.  Click **Locate File**.
+    2.  Select **Locate File**.
 
         **Note:** The navigation and details of the parent file and the parent folders are displayed under the **Recents** list view section. You can open the same file in your SharePoint. Whenever you upload the related log files or any activities, all those files and activities are displayed both in SharePoint and File Explorer.
 

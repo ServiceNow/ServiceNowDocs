@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [configure a dashboard, create a dashboard, create a new dashboard, create dashboards, make a dashboard, set up a dashboard, what role do I need to create dashboards, what role do I need to make a dashboard, what role do I need to make a responsive dashboard]
 breadcrumb: [Working with responsive dashboards, Create and use Core UI dashboards, Responsive dashboards in the Core UI, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create or configure a responsive dashboard in Core UI
@@ -43,15 +45,15 @@ Consider creating Platform Analytics dashboards instead of Core UI dashboards. F
 
 4.  Fill in the following fields:
 
-<table id="choicetable_bfl_jhv_yw"><thead><tr><th align="left" id="d62113e218">
+<table id="choicetable_bfl_jhv_yw"><thead><tr><th align="left" id="d63248e220">
 
 Field
 
-</th><th align="left" id="d62113e221">
+</th><th align="left" id="d63248e223">
 
 Description
 
-</th></tr></thead><tbody><tr id="chrow_lxl_nrq_dz"><td id="d62113e227">
+</th></tr></thead><tbody><tr id="chrow_lxl_nrq_dz"><td id="d63248e229">
 
 **Name**
 
@@ -59,7 +61,7 @@ Description
 
 Name the dashboard.
 
-</td></tr><tr id="chrow_lkc_4rq_dz"><td id="d62113e236">
+</td></tr><tr id="chrow_lkc_4rq_dz"><td id="d63248e238">
 
 **Order**
 
@@ -67,7 +69,7 @@ Name the dashboard.
 
 Enter an **Order** number to indicate the order the dashboard appears on the dashboard picker. Dashboards with lower numbers are listed first.
 
-</td></tr><tr id="chrow_hd3_4rq_dz"><td id="d62113e248">
+</td></tr><tr id="chrow_hd3_4rq_dz"><td id="d63248e250">
 
 **Active**
 
@@ -77,7 +79,7 @@ Clear this field to mark the dashboard **inactive**. Inactive dashboards are acc
 
  **Note:** When you activate responsive dashboards, the permissions associated with both active and inactive non-responsive dashboard are carried over to the responsive version.
 
-</td></tr><tr id="chrow_gf4_4rq_dz"><td id="d62113e269">
+</td></tr><tr id="chrow_gf4_4rq_dz"><td id="d63248e271">
 
 **Owner**
 

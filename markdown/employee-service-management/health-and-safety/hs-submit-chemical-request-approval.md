@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 1
 breadcrumb: [Chemical management, Use, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a chemical request for approval
@@ -18,11 +20,11 @@ A chemical manager reviews a chemical request received from the employee and sub
 
 ## Before you begin
 
-Role required: sn\_hs\_chm.manager or approver
+Role required: sn\_hs\_chm.manager
 
 ## About this task
 
-The approver is selected based on the location entered in the chemical request. The approver is assigned for that location in the approval flow configuration. For more information on setting up the approval flow, see [Configure the chemical request approver based on location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-approver-by-location.md). If no configuration exists for the selected location, the approver name defaults to the Chemical manager user for approval.
+The approver is selected from the **Chemical request location approvers** decision table based on the location selected in the chemical request. The approver is the user added for that location in the decision table. If no row in the table matches the request location or when the request contains an empty location, the default approver in the decision table is assigned. For more information on setting up the approval flow, see [Configure the chemical request approver based on location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-approver-by-location.md).
 
 ## Procedure
 
@@ -40,7 +42,7 @@ The approver is selected based on the location entered in the chemical request. 
 
 6.  In the **Assigned to** field, select the approver.
 
-    The names in the **Assigned to** field appears based on the approval flow that is configured for the location in the chemical request.
+    The names in the **Assigned to** field appear based on the approval flow that is configured for the location in the chemical request.
 
 7.  Select **Save**.
 

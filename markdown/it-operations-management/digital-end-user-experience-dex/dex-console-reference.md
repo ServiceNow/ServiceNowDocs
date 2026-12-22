@@ -8,8 +8,10 @@ product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX Application and Device Health reference
@@ -54,6 +56,8 @@ The Summary and Call quality metrics tabs display call quality, call issue, and 
 The **Details** page displays granular call quality metrics for each Zoom call participant.
 -   **[Digital End-User Experience properties and settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/dex-properties-settings.md)**  
 The following Digital End-User Experience properties and settings control behavior such as alert correlation, browser extension metrics collection, and Desktop Assistant notifications. You must have the admin role to update them.
+-   **[ACC plugin reference for custom remedial actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/acc-plugin-reference.md)**  
+Find the script requirements and sample Agent Client Collector \(ACC\) plugin packages that you use to create custom remedial actions for Windows and macOS devices.
 
 **Parent Topic:**[Digital End-User Experience reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/reference-dex.md)
 

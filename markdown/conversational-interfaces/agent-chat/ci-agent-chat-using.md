@@ -11,6 +11,27 @@ last_updated: "2026-09-10"
 reading_time_minutes: 11
 keywords: [Using, Agent Chat, Virtual Agent, live, conversation]
 breadcrumb: [Agent Chat, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using Agent Chat

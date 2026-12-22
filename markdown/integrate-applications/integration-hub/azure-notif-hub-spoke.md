@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Microsoft Azure Notification Hub Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Microsoft Azure Notification Hub spoke v2.0.0 is the latest version. For version history of the spoke, see [Microsoft Azure Notification Hub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-microsoft-azure-notification-hub.html).
+Microsoft Azure Notification Hub spoke v2.0.1 is the latest version. For version history of the spoke, see [Microsoft Azure Notification Hub spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-microsoft-azure-notification-hub.html).
 
 ## Supported versions
 

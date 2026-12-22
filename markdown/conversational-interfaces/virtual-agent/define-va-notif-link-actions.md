@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-03"
+reading_time_minutes: 2
 breadcrumb: [Configuring Virtual Agent notifications, Configure, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Define the Virtual Agent link actions to notification content
@@ -27,11 +30,13 @@ Notification content, with no associated link actions, is delivered as a non-act
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications** and select the notification for which you're defining the link actions.
+1.  Navigate to **All** &gt; **System Notification** &gt; **Provider** &gt; **Notifications**.
 
-2.  In the Link Actions related list, select **New**.
+2.  Select the notification for which you're defining the link actions.
 
-3.  On the form, fill in the fields.
+3.  In the **Link Actions to Content** related list, select **New**.
+
+4.  In the form, fill in the fields.
 
 <table id="table_jbc_wtb_lpb"><thead><tr><th>
 
@@ -106,13 +111,13 @@ Actions listed in event parm2
 Actions listed in an event parameter.Users and actions cannot both be passed into the parameter. For example, if you input a sys\_id of a user in event param2, the user is considered in the output.
 
 </td></tr></tbody>
-</table>4.  Select **Submit**.
+</table>5.  Select **Submit**.
 
-5.  To define another link action for the notification content, repeat steps 3 and 4.
+6.  To define another link action for the notification content, repeat steps 3 and 4.
 
     **Note:** Only a single notification with active content is supported for a provider. However, if the content for the notification is not active, you can define the secondary content for the notification and make that content active.
 
-6.  To remove the **Skip** action from an actionable notification, do the following steps:
+7.  To remove the **Skip** action from an actionable notification, do the following steps:
 
     1.  Select the notification and open the Link Actions to Content related list.
 

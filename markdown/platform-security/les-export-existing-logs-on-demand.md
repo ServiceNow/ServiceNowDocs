@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/les-export-existing-logs-on-demand.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Administer, Log Export Service \(LES\), Platform Security]
 ---
@@ -222,7 +222,7 @@ Reference to the topic record that the **Topic** field resolved to.
 
 When the run finishes, the **Status** field is set to **Completed** and the **Status Detail** field displays a summary such as "Backfill completed: forwarded 12,345 rows from syslog." If the run stops because of an error, the **Status** field is set to **Error** and the **Status Detail** field describes the cause.
 
-You can also verify that logs are published to the topic using the Hermes topic inspector. For more information, see [View a message in a Hermes topic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/view-messages-hermes-topic.md).
+You can also verify that logs are published to the topic using the Hermes topic inspector. For more information, see .
 
 **Parent Topic:**[Administering Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-administer.md)
 

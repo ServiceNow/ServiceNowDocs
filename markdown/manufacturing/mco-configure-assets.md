@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [asset, configure, hardware, license, inventory]
 breadcrumb: [Initial setup, Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure assets
@@ -51,7 +53,7 @@ Role required: admin
 
 5.  Select **Submit**.
 
-    For more information on importing assets, see .
+    For more information on importing assets, see [Import assets with guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/import-csm-assets.md).
 
 
 ## Result

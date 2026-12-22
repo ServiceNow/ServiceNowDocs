@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Plan your CRM Workspace configuration
@@ -323,7 +325,7 @@ Search
 
 </td><td>
 
-Define search sources that your agents can query in a configurable workspace. Agents can use these keywords to search for specific records or knowledge articles.-   [Configuring search in Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/using-search-next-experience.md)
+Define search sources that your agents can query in a configurable workspace. Agents can use these keywords to search for specific records or knowledge articles.-   Configuring search in Next Experience
 -   [AI search in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-ai-search.md)
 
 </td></tr><tr><td>
@@ -340,7 +342,7 @@ Advanced Work Assignment \(AWA\)
 
 </td><td>
 
-Set up [Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-application-landing-page.md) to automatically route tasks and interactions to the right agents.
+Set up  to automatically route tasks and interactions to the right agents.
 
 </td></tr><tr><td>
 
@@ -348,7 +350,7 @@ Configurable Workspace Agent Chat
 
 </td><td>
 
-Configure Agent Chat to enable live agents to chat with customers and manage various conversation features for agents and end users. For more information, see [Setting up Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-agent-chat.md).
+Configure Agent Chat to enable live agents to chat with customers and manage various conversation features for agents and end users. For more information, see Setting up Agent Chat.
 
 </td></tr><tr><td>
 

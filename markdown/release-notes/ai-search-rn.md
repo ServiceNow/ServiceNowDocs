@@ -6,9 +6,9 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/ai-search-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-10-19"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [AI Search, AI Search]
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # AI Search release notes
@@ -69,6 +69,10 @@ The Brazil Early Availability 2 release adds the option to display search sugges
 -   **[Display search result title links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-search-result-links-standard.md-anchors.md)**
 
     Preserve your search state in portal search and global/workspace search by configuring display of search result title links as standard HTML anchors. With this setting configured, you can open search results in new browser tabs using your browser's native right-click or long-press functionality.
+
+-   **[Display Genius Result citation links as standard HTML anchors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/display-genius-result-links-standard.md-anchors.md)**
+
+    Preserve your search state in portal search and global/workspace search by configuring display of Genius Result citation links as standard HTML anchors. With this setting configured, you can open Genius Result citations in new browser tabs using your browser's native right-click or long-press functionality.
 
 
 ### What's changed

@@ -9,6 +9,7 @@ last_updated: "2026-11-03"
 reading_time_minutes: 2
 keywords: [agentic development, prompt writing, context management, compliance validation, development environment, build agent, developer sandboxes, iterative development, vault console]
 breadcrumb: [Explore, Agentic development guide, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: development-guidelines
 ---
 
 # General guidelines for agentic development

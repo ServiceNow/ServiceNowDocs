@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Azure, Discovery, ITOM, Pattern]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Service Endpoint Policy pattern-based discovery
@@ -81,17 +83,20 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 |Resource type \[resource\_type\]|Type of resource. The value is set to **microsoft.network/serviceendpointpolicies**.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Service Endpoint Policy - Extended Inventory\(LP\) pattern creates these relationships to support Azure Service Endpoint Policy discovery.
+The Azure - Service Endpoint Policy - Extended Inventory\(LP\) pattern creates these relationships and references to support Azure Service Endpoint Policy discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
-|Azure Service Endpoint Policy Definition \[cmdb\_azure\_service\_endpoint\_policy\_definition\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Cloud Subnet \[cmdb\_ci\_cloud\_subnet\]|Uses::Used by|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|Azure Datacenter \[cmdb\_ci\_azure\_datacenter\]|
-|Azure Service Endpoint Policy \[cmdb\_azure\_service\_endpoint\_policy\_service\_endpoint\_policy\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Azure Service Endpoint Policy Definition \[cmdb\_azure\_service\_endpoint\_policy\_definition\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+|Azure Service Endpoint Policy \[cmdb\_azure\_service\_endpoint\_policy\_service\_endpoint\_policy\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 
 ## Azure tag discovery
 

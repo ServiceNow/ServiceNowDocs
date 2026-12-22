@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Transfer, Whatsapp, Live agent, Advanced Work Assignment, AWA, Twilio, Service channels, Application picker, Conversational Messaging]
 breadcrumb: [Using, WhatsApp \(powered by Twilio\), Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Transfer WhatsApp chat conversations to live agents
@@ -73,6 +76,18 @@ Role required: admin
     4.  Select **Update**.
 
     For more information, see [Configure agent presence states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/advanced-work-assignment/awa-configure-agent-presence.md).
+
+4.  Add agents to the Agent WhatsApp Group.
+
+    1.  Navigate to **User Administration** &gt; **Groups**.
+
+    2.  Open the **Agent WhatsApp Group** record.
+
+    3.  On the **Group Members** tab, select **Edit**.
+
+    4.  Add the agents who will handle WhatsApp conversations.
+
+    5.  Select **Save**.
 
 
 **Parent Topic:**[Using Conversational Integration with WhatsApp \(powered by Twilio\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-whatsapp-using.md)

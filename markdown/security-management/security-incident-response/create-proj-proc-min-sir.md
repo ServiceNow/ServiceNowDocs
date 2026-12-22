@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Process Mining Workspace for Security Incident Response, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create process mining project for security incidents
@@ -46,7 +50,7 @@ Role required: sn\_process\_optimization\_analyst and sn\_si\_read
 
 9.  Select **Select improvement opportunities** and configure the improvements for your security incidents.
 
-    A list of improvement opportunities displays. For information about configuring improvement opportunities, see [Setting improvement opportunities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/working-with-imp-opp.md).
+    A list of improvement opportunities displays. For information about configuring improvement opportunities, see .
 
 10. Select **Review and mine** and then select **Mine project**.
 

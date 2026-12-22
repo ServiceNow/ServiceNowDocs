@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Explore, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Move Management
@@ -72,4 +74,6 @@ For more information about the Move management workspace, refer to [Move managem
 [Case management]()
 
 [Kiosk Indoor Mapping]()
+
+[Workplace entities in Workplace Central]()
 

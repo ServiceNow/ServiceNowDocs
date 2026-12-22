@@ -1,24 +1,26 @@
 ---
 title: Restrict downloadable MIME types
-description: The glide.ui.attachment.download\_mime\_types property will force the specified list of dangerous file types to be downloaded to the client and not viewed inline in the browser.
+description: Use the glide.ui.attachment.force\_download\_all\_mime\_types property to download all Multipurpose Internet Mail Extensions \(MIME\) types to the client instead of rendering them inline in the browser.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-downloadable-mime-type-denylist.html
 release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
 # Restrict downloadable MIME types
 
-The **glide.ui.attachment.download\_mime\_types** property will force the specified list of dangerous file types to be downloaded to the client and not viewed inline in the browser.
+Use the **glide.ui.attachment.force\_download\_all\_mime\_types** property to download all Multipurpose Internet Mail Extensions \(MIME\) types to the client instead of rendering them inline in the browser.
 
-If the **glide.ui.attachment.force\_download\_all\_mime\_types** system property is set to **true**, then the **glide.ui.attachment.download\_mime\_types** property is overridden so that all MIME types will be downloaded rather than rendered by the browser. For example, downloading text/html forces an HTML file to be downloaded to the client as a file rather than viewed inline in the browser, preventing a XSS attack.
+If the **glide.ui.attachment.force\_download\_all\_mime\_types** property is set to `true`, it overrides the **glide.ui.attachment.download\_mime\_types** property. All MIME types are then downloaded rather than rendered by the browser.
 
-Ensure that the property **glide.ui.attachment.force\_download\_all\_mime\_types** is set to **true**. If the property does not exist in the System Properties \[sys\_properties\] table, the default value is **false**.
+For example, downloading text/html forces a HTML file to download to the client as a file rather than display inline in the browser. This prevents a cross-site scripting \(XSS\) attack.
+
+Ensure that the property **glide.ui.attachment.force\_download\_all\_mime\_types** is set to `true`. If the property doesn't exist in the `sys_properties` table, the default value is `false`.
 
 **Note:** The security\_admin role is required to edit the property.
 
@@ -38,7 +40,7 @@ Configuration name
 
 </td><td>
 
-**glide.ui.attachment.download\_mime\_types**
+**glide.ui.attachment.force\_download\_all\_mime\_types**
 
 </td></tr><tr><td>
 
@@ -94,7 +96,7 @@ Security risk
 
 </td><td>
 
--   Severity score: 6.4
+-   Severity score: 6.4 \(Common Vulnerability Scoring System, CVSS\)
 -   CVSS rating: Medium
 -   Security risk details: XSS can lead to easily attained privilege escalation to higher roles such as admin where more lateral movement can be taken.
 
@@ -104,7 +106,7 @@ Functional impact
 
 </td><td>
 
-This remediation enforces performance of validation checks before performing an action when you click an attachment in a application. There is no potential impact, but the user experience is altered.
+This remediation enforces performance of validation checks before performing an action when you click an attachment in an application. There is no potential impact, but the user experience is altered.
 
 </td></tr><tr><td>
 

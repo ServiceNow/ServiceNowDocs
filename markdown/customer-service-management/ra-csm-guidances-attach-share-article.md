@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Guidances, Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Attach and share article guidance
@@ -244,10 +246,7 @@ Modal
 This action does the following:-   Opens the Compose a work note modal.
 -   Inserts the article link in the **Work notes** field.
 
-The agent can add information to the **Work notes** field and select **Post work notes \(private\)** to post the work note and the link to the activity stream as an internal post.
-
--   The activity stream is updated with the article attachment as an internal post.
--   The guidance is marked as complete and moved to the Recommended Actions History tab.
+The agent can add information to the **Work notes** field and select **Post work notes \(private\)** to post the work note and the link to the activity stream as an internal post. As a result, the activity stream is updated with the article attachment as an internal post.
 
 This action is available as a secondary action in the More actions menu.
 
@@ -262,7 +261,7 @@ Modeless dialog
 This action does the following:-   Opens the Compose a work note modeless dialog.
 -   Inserts the article link in the **Work notes** field.
 
-The agent can add information to the **Work notes** field and select **Post work notes \(private\)** to post the work note and the link to the activity stream as an internal post. The guidance is marked as complete and moved to the History tab.
+The agent can add information to the **Work notes** field and select **Post work notes \(private\)** to post the work note and the link to the activity stream as an internal post.
 
 </td></tr></tbody>
 </table>## Attach and add links in emails

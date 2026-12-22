@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-22"
 reading_time_minutes: 2
-breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Legal Service Delivery release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # Contract Management Pro for Legal Service Delivery

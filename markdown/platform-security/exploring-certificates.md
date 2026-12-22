@@ -19,7 +19,7 @@ Certificates are used for features such as:
 -   [LDAPS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/ldap-integration/r_LDAPIntegrationFAQs.md)
 -   [Outbound web service mutual authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/c_OutboundWebServicesMutualAuth.md)
 -   [Web service security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/c_WebServiceSecurity.md)
--   [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/add-ssl-certificates.md)
+-   MID Server
 
 In order to use a certificate, you must generate or purchase a certificate for the secured server, or client and upload it to an instance.
 

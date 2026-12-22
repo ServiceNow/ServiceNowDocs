@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating with Computer Telephony Integration \(CTI\)
@@ -44,7 +46,7 @@ When using CTI the user must have the OpenFrame user \(sn\_openframe\_user\) rol
 
 For more information, see the following topics:
 
--   [Computer Telephony Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_ComputerTelephonyIntegration.md)
+-   Computer Telephony Integration
 -   [Computer Telephony Integration workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/cti-workflows.md)
 -   [OpenFrame overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_OpenFrameOverview.md)
 -   [Interaction Controls Component \(ICC\) for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/contact-center-integration-with-icc.md)

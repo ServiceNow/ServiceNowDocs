@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/create-crm-tou
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Activity Management reference, Sales automation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create new CRM touchpoint form
@@ -81,7 +83,10 @@ Associated entity
 
 </td><td>
 
-The table name of the CRM entity linked to the touchpoint, such as Opportunity \[sn\_opty\_mgmt\_core\_opportunity\].
+The table name of the CRM entity linked to the touchpoint, such as-   Opportunity \[sn\_opty\_mgmt\_core\_opportunity\]
+-   Account \[customer\_account\]
+-   Lead \[sn\_lead\_mgmt\_core\_lead\]
+-   Contact \[customer\_contact\]
 
 </td></tr><tr><td>
 
@@ -139,7 +144,7 @@ Contact
 
 </td><td>
 
-This field is automatically set to the contact associated with the Account. You can select a contact from the drop-down list if the Associated entity is set to Account.
+Drop-down list of contacts associated with the Account, available when the Account field is not empty. This field is automatically filtered to show the contacts associated with the Account.
 
 </td></tr><tr><td>
 
@@ -173,8 +178,60 @@ Notes \(Private\)
 
 Internal notes visible only to the touchpoint owner and team members with appropriate access.
 
+</td></tr><tr><td colspan="2">
+
+Closure Information
+
+</td></tr><tr><td>
+
+Outcome
+
+</td><td>
+
+Result of the touchpoint, recorded when it’s closed. The available options are: -   None \(default\)
+-   Connected
+-   Engaged
+-   Follow-up Needed
+-   Interested
+-   Declined
+-   Deferred
+-   No-Response.
+
+</td></tr><tr><td>
+
+Started at
+
+</td><td>
+
+Date and time the touchpoint started.
+
+ Must be on or before the completed at value when the touchpoint is saved as **Complete**. If this field is empty, it is automatically set to the current date and time when the touchpoint moves to **In Progress** state.
+
+</td></tr><tr><td>
+
+Completed by
+
+</td><td>
+
+User who completed the touchpoint.
+
+ This field is set automatically when the touchpoint is completed.
+
+</td></tr><tr><td>
+
+Completed at
+
+</td><td>
+
+Date and time the touchpoint was completed.
+
+ Must be on or before the current date and time. If this field is empty, it is automatically set to the current date and time when the touchpoint moves to **Complete** state.
+
 </td></tr></tbody>
-</table>**Note:** The Account and Contact fields become read-only after you save the CRM Touchpoints.
+</table>**Note:**
+
+-   The Account and Contact fields is set to read-only after you save the CRM Touchpoints.
+-   The fields in the **Closure Information** section appear after you save the new CRM touchpoint form.
 
 **Parent Topic:**[Activity Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/activity-management-reference.md)
 

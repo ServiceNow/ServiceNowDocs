@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a threshold for a metric
@@ -48,7 +50,7 @@ Threshold evaluation does not apply to ad hoc metric data tasks. For more inform
     -   If validation errors occur, the system displays error messages indicating the specific field and recommended actions. Review these messages and correct the issues before resubmitting.
     The configured threshold is now active for the metric. When the Enable threshold breach monitoring option is selected, the system monitors metric values and immediately triggers the specified actions when threshold levels are exceeded. Metric values are displayed with the appropriate color indicators in dashboards and reports. Clearing the Enable threshold breach monitoring option hides the threshold justification field on affected metric data tasks.
 
-    **Note:** The threshold applies only to metric data tasks whose interval date falls within the **Valid from** and **Valid until** range.
+    **Note:** The threshold applies only to metric data and metric data tasks whose interval date falls within the **Valid from** and **Valid until** range.
 
 
 ## What to do next

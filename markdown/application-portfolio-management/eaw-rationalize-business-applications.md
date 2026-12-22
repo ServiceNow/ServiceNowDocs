@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Rationalization of business applications
@@ -15,6 +17,8 @@ breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architectur
 As an Enterprise Architect, you can use application rationalization to evaluate your business applications.
 
 ## Application rationalization overview
+
+\[Omitted video\] Description: Application rationalization overview
 
 Rationalize all business applications in a category and decide whether to invest, sustain, migrate, or retire an application.
 
@@ -67,7 +71,7 @@ Bubble charts are interactive graphs that position applications in different qua
 -   **[List view of application rationalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-list-view.md)**  
 As an Enterprise Architect, you can view the list of all business applications. The List view enables you to see high-level information on all your business applications and all the indicator scores that are attached to them.
 
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 
 **Related topics**  
 

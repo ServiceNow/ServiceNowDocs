@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage safety meetings, Use, Health and Safety Core, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add attendees to a safety meeting
@@ -34,15 +36,15 @@ Using the **Attendees** tab of a safety meeting, you can keep track of all atten
 
 4.  In the **Attendees** tab, select **Add** or **New** to add attendees for this meeting.
 
-<table id="choicetable_owg_bw1_1fc"><thead><tr><th align="left" id="d641925e114">
+<table id="choicetable_owg_bw1_1fc"><thead><tr><th align="left" id="d655756e116">
 
 Option
 
-</th><th align="left" id="d641925e117">
+</th><th align="left" id="d655756e119">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d641925e123">
+</th></tr></thead><tbody><tr><td id="d655756e125">
 
 **To add multiple attendees**
 
@@ -53,7 +55,7 @@ Add users with the Health and Safety profile in your organization who are attend
 3.  Select users in the list and then select **Add**.
 For information on Health and Safety profile, see [Health and Safety user profile](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-core/health-and-safety-user-profile.md).
 
-</td></tr><tr><td id="d641925e169">
+</td></tr><tr><td id="d655756e171">
 
 **To add an external attendee or a single internal attendee**
 

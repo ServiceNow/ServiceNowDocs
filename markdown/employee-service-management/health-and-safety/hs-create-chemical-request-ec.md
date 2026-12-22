@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Chemical management, Use, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a chemical request from the Employee Center
@@ -24,12 +26,12 @@ Role required: sn\_hs\_chm.requestor
 
 1.  Navigate to **All** &gt; **Self service** &gt; **Employee Center**.
 
-2.  Select the **Health and Safety** menu.
+2.  Navigate to **Help center** &gt; **Health and Safety**.
 
 3.  To request a chemical,
 
-    -   1.  Select the **Browse Health and Safety** button.
-2.  Select **Request Chemical** card.
+    -   On the **Health and Safety** page, select the **Request Chemical** card.
+
     -   1.  From the **Quick links**, select **View chemical library**.
 2.  Select the **Request Chemical** button.
 4.  On the **Request Chemical** form, fill in the details.
@@ -45,7 +47,7 @@ Role required: sn\_hs\_chm.requestor
 
 ## Result
 
-The chemical request is submitted for approval by the chemical manager.
+The chemical request is submitted for review by the chemical manager. The chemical manager then submits it for approval by the approver for the request location.
 
 ## What to do next
 

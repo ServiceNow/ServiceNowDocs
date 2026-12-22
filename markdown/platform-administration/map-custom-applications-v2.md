@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing custom tables and apps, Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Map a custom application to a product subscription in Subscription Management
@@ -34,15 +36,15 @@ As your developers create and deploy new custom applications and tables on your 
 
     When possible, Subscription Management displays recommendations for product subscriptions with available custom table entitlements in the **Recommended Product** column. Subscription Management can't display product subscription recommendations for some unmapped custom applications, which therefore aren't shown in the **Unmapped custom applications** tab. For more information about mapping missing custom applications to product subscriptions, see [Map a missing custom app to a product subscription in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/map-missing-custom-app-sub-mgt.md).
 
-<table id="choicetable_nbw_q4g_cyb"><thead><tr><th align="left" id="d218132e167">
+<table id="choicetable_nbw_q4g_cyb"><thead><tr><th align="left" id="d222798e169">
 
 Option
 
-</th><th align="left" id="d218132e170">
+</th><th align="left" id="d222798e172">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d218132e176">
+</th></tr></thead><tbody><tr><td id="d222798e178">
 
 **Map to a recommended product**
 
@@ -53,7 +55,7 @@ Description
 3.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d218132e203">
+</td></tr><tr><td id="d222798e205">
 
 **Map to a product of your choice**
 

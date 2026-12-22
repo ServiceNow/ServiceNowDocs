@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Evaluate a grant application, Grants Management Proposal Playbook, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Release result notices to applicants
@@ -18,7 +20,7 @@ After the Grant Program Director approves a Funding Allocation Request, release 
 
 Role required: sn\_svc\_appl\_pgm\_mg.grant\_program\_manager
 
-Grants Management 1.31 introduces rolling grant approvals. The Grant Program Director can release notices for individual proposals in the **Ready to release** state as soon as they are decided. Proposals don't need to wait for the entire program to complete.
+Grants Management 1.31 introduces rolling grant approvals. The Grant Program Manager can release notices for individual proposals in the **Ready to release** state as soon as they are decided. Proposals don't need to wait for the entire program to complete.
 
 ## About this task
 
@@ -40,9 +42,9 @@ Applicants whose result notices have not yet been released see their proposal st
 
     The scored proposals appear.
 
-5.  Select the grant program record for which you want to release the result notice and select **Release Results** to release a result notice for an individual proposal.
+5.  Select the grant proposal record for which you want to release the result notice and select **Release Results** to release a result notice for an individual proposal.
 
-    To Release notices in bulk
+    To release notices in bulk:
 
     1.  Select the check box adjacent to the **Proposal** status filter to select all the proposals that are ready to release.
 
@@ -51,5 +53,5 @@ Applicants whose result notices have not yet been released see their proposal st
 
 ## Result
 
-The result letter is sent to the applicant\(s\) immediately and the status of that grant program record changes to Closed. In the Proposal playbook, once the letters are released the playbook advances to the **Record outcome** activity while awaiting an applicant response. The resolution code is auto-populated after the applicant accepts the letter.
+The result letter is sent to the applicant\(s\) immediately and the Result letters task changes to Closed. In the Proposal playbook, once the letters are released the playbook advances to the **Record outcome** activity while awaiting an applicant response. The resolution code is auto-populated after the applicant accepts the letter.
 

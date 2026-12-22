@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Playbooks in Service Portal, Design Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Playbooks in Service Portal, Customize Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Set up mappings between themes
@@ -32,15 +34,15 @@ The Portal Playbook widget uses a system property **ux\_portal\_theme\_to\_uib\_
 
 3.  Enter values for the following fields.
 
-<table id="choicetable_aw3_gbw_ybc"><thead><tr><th align="left" id="d136862e103">
+<table id="choicetable_aw3_gbw_ybc"><thead><tr><th align="left" id="d138028e105">
 
 Field
 
-</th><th align="left" id="d136862e106">
+</th><th align="left" id="d138028e108">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d136862e112">
+</th></tr></thead><tbody><tr><td id="d138028e114">
 
 **Name**
 
@@ -48,7 +50,7 @@ Description
 
 Specify your Service Portal property in the name. Give your system property the name **ux\_portal\_theme\_to\_uib\_theme\_mapping.\[the sys ID of your service portal theme\]**. For example, if you use the La Jolla theme for your Service Portal, it has a sys ID of a7a6e78277002300a6e592718a10617a​. You would enter **ux\_portal\_theme\_to\_uib\_theme\_mapping.a7a6e78277002300a6e592718a10617a​** as the name.​
 
-</td></tr><tr><td id="d136862e133">
+</td></tr><tr><td id="d138028e135">
 
 **Value**
 

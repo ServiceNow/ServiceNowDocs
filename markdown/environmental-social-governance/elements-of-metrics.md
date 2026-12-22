@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/environmental-social-governance/elements-of-metrics.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-04"
+reading_time_minutes: 4
 breadcrumb: [Exploring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Components of GRC: Metrics
@@ -33,6 +35,14 @@ For a scripted automated metric definition, the values are updated when you exec
 ## Metric definition data
 
 Metric definition data gets automatically created when the metric definition gets executed and aggregated. On the metric definition data page, the field **Variance \(%\)** shows the variation in between the current period and the previous period's metric definition data. This difference is displayed in percentage. The field **Last period data** refers to the previous period's metric definition data.
+
+Metric definition data moves from Pending to the Completed state after the metric data for every active metric is Completed for the same period. Ad hoc metric data isn't included in this check. For a quantitative metric, its metric data is Completed when its metric data task is Closed or Estimated.
+
+The `Aggregate Metric Definitions` completes pending metric definition data when these conditions are met. To aggregate without waiting for the job, a metrics manager can select **Aggregate** on the metric definition.
+
+**Note:** The **Aggregate** button appears only for quantitative metric definitions that have an aggregation method and pending metric definition data.
+
+If the metric definition data stays Pending after you select **Aggregate**, some metric data for that period might still be Pending. Close the associated metric data tasks, and then select **Aggregate** again.
 
 ## Metric data tasks
 

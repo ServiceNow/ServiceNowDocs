@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [import product catalog item]
 breadcrumb: [Product catalog items, Product Catalog, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Import a Product Catalog item
@@ -31,15 +33,15 @@ To import hardware or software product catalog items from one ServiceNow instanc
 
 1.  In the source ServiceNow instance, export the hardware or software product model record XML file.
 
-<table id="choicetable_c1z_jby_3gc"><thead><tr><th align="left" id="d124630e112">
+<table id="choicetable_c1z_jby_3gc"><thead><tr><th align="left" id="d86888e114">
 
 Option
 
-</th><th align="left" id="d124630e115">
+</th><th align="left" id="d86888e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d124630e121">
+</th></tr></thead><tbody><tr><td id="d86888e123">
 
 **To export hardware product model record XML file**
 
@@ -51,7 +53,7 @@ Description
 4.  Save the exported hardware model XML file on your local system.
 
 
-</td></tr><tr><td id="d124630e169">
+</td></tr><tr><td id="d86888e171">
 
 **To export software product model record XML file**
 
@@ -72,15 +74,15 @@ Description
     4.  Save the exported update set XML file on your local system.
 3.  In the target ServiceNow instance, import the hardware or software product model record XML file.
 
-<table id="choicetable_z4t_ldy_3gc"><thead><tr><th align="left" id="d124630e283">
+<table id="choicetable_z4t_ldy_3gc"><thead><tr><th align="left" id="d86888e285">
 
 Option
 
-</th><th align="left" id="d124630e286">
+</th><th align="left" id="d86888e288">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d124630e292">
+</th></tr></thead><tbody><tr><td id="d86888e294">
 
 **To import hardware model record XML file**
 
@@ -93,7 +95,7 @@ Description
 5.  Select **Upload**.
 
 
-</td></tr><tr><td id="d124630e355">
+</td></tr><tr><td id="d86888e357">
 
 **To import software model record XML file**
 

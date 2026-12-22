@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/channels-access-aw-new.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Create an agentic workflow, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
@@ -22,7 +22,7 @@ Role required: sn\_aia.admin
 
 In this section of the agentic workflow guided setup, you configure where the agentic workflow can be invoked.
 
-Once access channels are selected, agentic workflow executions are available in the AI Workflows panel. See [In-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md).
+After access channels are selected, agentic workflow executions are available in the AI Workflows panel. See [In-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md).
 
 ## Procedure
 
@@ -53,7 +53,7 @@ Once access channels are selected, agentic workflow executions are available in 
 
 You have completed the channels section of the guided setup for creating an agentic workflow.
 
-If you added a UI action for your agentic workflow, but the UI action is not appearing on forms, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`.
+If you added a UI action for your agentic workflow, but the UI action is not appearing on forms, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. For more information, see [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
 
 ## What to do next
 

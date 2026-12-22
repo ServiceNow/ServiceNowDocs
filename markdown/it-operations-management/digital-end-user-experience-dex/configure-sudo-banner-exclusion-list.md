@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [sudo banner, sudo banner exclusion list, exclude sudo commands, system properties]
 breadcrumb: [Sudo banner validation, DEX advanced configuration, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure sudo banner exclusion list

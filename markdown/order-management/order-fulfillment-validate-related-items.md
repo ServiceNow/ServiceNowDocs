@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Approving orders, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Validate the related items of a customer order for its compatibility
@@ -48,17 +50,17 @@ Validations occur at two levels:
 
 5.  To validate the related items of the customer order, select the more actions icon \[Omitted image "more-options.png"\] Alt text: and select **Validate Related Items**.
 
-<table id="choicetable_xbn_3v1_c5b"><tbody><tr><td id="d75594e163">
+<table id="choicetable_xbn_3v1_c5b"><tbody><tr><td id="d89351e165">
 
 **If the validation is successful**
 
 </td><td>
 
-The ServiceNow AI Platform displays the following message:Provided related inventory/order line items are compatible.
+The ServiceNow AI Platform displays the following message:Provided related inventory/order line items are compatible at the specification level.
 
 This message confirms that the order information doesn't require any additional input and you can proceed to the next steps of the order fulfillment.
 
-</td></tr><tr><td id="d75594e178">
+</td></tr><tr><td id="d89351e180">
 
 **If the validation is unsuccessful**
 
@@ -75,11 +77,4 @@ The ServiceNow AI Platform displays a message that confirms whether the order in
 [Approve orders in Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-om-approve-product-order.md)
 
 **Note:** Upon approving for the change and disconnect type of order requests with horizontal relationships, the ServiceNow system analyzes its impact on the product inventory relationships and displays a message if it invalidates the existing relationships due to the impact of the requested change by the customer.
-
-**Related topics**  
-
-
-[Configuring Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-configuring.md)
-
-[Order management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-order-management.md)
 

@@ -20,6 +20,8 @@ Use the **glide.security.userpref\_csrf\_check.enable** system property to enfor
 
 Ensure the **glide.security.userpref\_csrf\_check.enable** system property is set to `true`.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ygy_csn_rhc"><thead><tr><th>

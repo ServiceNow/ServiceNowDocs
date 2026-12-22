@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage data fabric tables, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Update data mapping in a data fabric table
@@ -56,7 +58,7 @@ A data steward might need to update the field mapping for a data fabric table in
         For details on creating a record ACL rule, see [Configure an ACL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/t_CreateAnACLRule.md).
 
     -   To see values in a reference column when viewing records in the new data fabric table, you must set the Display attribute to true for the referenced column. You can manage this attribute in the referenced table's definition. See [Select a field as the table display value](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_SelectTheDisplayValue.md).
-<table id="choicetable_mqw_2tf_w2c"><tbody><tr><td id="d674456e199">
+<table id="choicetable_mqw_2tf_w2c"><tbody><tr><td id="d671290e201">
 
 **Add a reference**
 
@@ -69,7 +71,7 @@ A data steward might need to update the field mapping for a data fabric table in
 5.  Select **Set reference**.
 
 
-</td></tr><tr><td id="d674456e235">
+</td></tr><tr><td id="d671290e237">
 
 **Remove a reference**
 

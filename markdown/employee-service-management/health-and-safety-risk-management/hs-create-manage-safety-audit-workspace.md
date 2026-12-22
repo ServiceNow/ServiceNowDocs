@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-06"
 reading_time_minutes: 8
 breadcrumb: [Safety inspections and audits, Use, Health and Safety Risk Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create and manage a safety audit
@@ -34,15 +36,15 @@ You can also set up an audit schedule to generate recurring safety audits. For m
 
 4.  Select **New** and then select an audit creation method.
 
-<table id="choicetable_ll2_jw3_l3c"><thead><tr><th align="left" id="d597655e113">
+<table id="choicetable_ll2_jw3_l3c"><thead><tr><th align="left" id="d609261e115">
 
 Option
 
-</th><th align="left" id="d597655e116">
+</th><th align="left" id="d609261e118">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d597655e122">
+</th></tr></thead><tbody><tr><td id="d609261e124">
 
 **Add to audit schedule**
 
@@ -52,7 +54,7 @@ Select this option to create this audit as part of an existing audit schedule.1.
 2.  Select **Create**.
 
 
-</td></tr><tr><td id="d597655e145">
+</td></tr><tr><td id="d609261e147">
 
 **Standalone audit**
 

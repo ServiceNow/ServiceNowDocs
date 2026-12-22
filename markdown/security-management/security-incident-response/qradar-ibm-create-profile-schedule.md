@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
+keywords: [IBM QRadar, scheduled retrieval, integration profile]
 breadcrumb: [Setup IBM QRadar profile, Set up instance, IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define schedule
@@ -28,7 +33,7 @@ As a user with the sn\_si.admin role, you configure these polling intervals on a
 
 **Pulling new and updated offenses**
 
-When the polling schedule is set, the scheduled job pulls both new and updated offenses that were pulled previously but did not meet the incident filtering criteria. This provides you with the flexibility to create incidents based on criteria that may not be present when a offense is first created but becomes available after an update occurs, for example, during the investigation phase. Once an incident is created for a specific offense, its subsequent updates are ignored since it is expected that the offense is now being treated as an active ServiceNow security incident. However, all other offenses that have been previously ingested but failed to meet the incident generation criteria, will continue to be pulled and checked against the incident generation criteria until they become part of an active incident.
+When the polling schedule is set, the scheduled job pulls both new and updated offenses that were pulled previously but did not meet the incident filtering criteria. This provides you with the flexibility to create incidents based on criteria that may not be present when an offense is first created but becomes available after an update occurs, for example, during the investigation phase. Once an incident is created for a specific offense, its subsequent updates are ignored since it is expected that the offense is now being treated as an active ServiceNow security incident. However, all other offenses that have been previously ingested but failed to meet the incident generation criteria, will continue to be pulled and checked against the incident generation criteria until they become part of an active incident.
 
 ## Procedure
 
@@ -36,15 +41,15 @@ When the polling schedule is set, the scheduled job pulls both new and updated o
 
 2.  Choose one to schedule how and when offenses are pulled from the IBM QRadar console.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d478892e91">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d497184e101">
 
 Option
 
-</th><th align="left" id="d478892e94">
+</th><th align="left" id="d497184e104">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d478892e100">
+</th></tr></thead><tbody><tr><td id="d497184e110">
 
 **__Ongoing offense ingestion field selected__**
 
@@ -52,7 +57,7 @@ Description
 
 On-going OffenseBased on the default setting, the ServiceNow AI Platform instance pulls from the IBM QRadar server for new and updated offenses every five minutes. Security incidents are created if offenses are found and incident generation filtering criteria are matched. To balance ingestion polling overhead desire to get the most current data, five minutes is the default setting. However, this value can be modified to as low as one minute if needed.
 
-</td></tr><tr><td id="d478892e121">
+</td></tr><tr><td id="d497184e131">
 
 **-   Ongoing offense ingestion selected
 -   Set initial offense ingestion time
@@ -72,7 +77,7 @@ Initial ingestion timeIf you want to schedule the initial ingestion at a specifi
 
  The initial ingestion will take place at 4:05 am. The subsequent ingestions will be based on the polling interval. In this case, since the Polling increment is 24 hours, the next ingestion will take place on the next day at 4:05 am.
 
-</td></tr><tr><td id="d478892e174">
+</td></tr><tr><td id="d497184e184">
 
 **One Time Retrieval field selected**
 

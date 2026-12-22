@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Rollup example use case implementation for a Security Case, Rollup Framework for MSIM, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Step 4. Create a view for a new Linked Record Tab for a Security Case
@@ -55,12 +59,12 @@ Role required: admin
 
         \[Omitted image "view-name-expanded-view-step4.png"\] Alt text: Expanded view name.
 
-    3.  Click **Save** to save and create a view.
-6.  The next step is to render the created view within the Major Security Incident Management workspace, you need to create a **List Layout Configuration**.
+    3.  Select **Save** to save and create a view.
+6.  The next step is to render the created view within the Major Security Incident Management workspace, create a **List Layout Configuration**.
 
     1.  Search for the **List Layout Configuration** using the left navigation.
     2.  Select **MSI Administration** &gt; **List Layout configurations**.
-    3.  Select **New** to create a new configuration.
+    3.  Select **New** to create configuration.
     4.  Select the source table from the Table column and select the newly created view from the List View field.
     5.  The **List View** label enables you to control labels when the same source table is rendered in the Major Security Incident Management workspace.
     6.  **Save** the record.

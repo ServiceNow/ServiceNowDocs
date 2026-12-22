@@ -36,15 +36,15 @@ Role required: notify\_setup\_admin, Zoom admin
 
 4.  Use the **Add Events** button to list all the events which Zoom is informing Notify about.
 
-5.  In the categories that appear, select **Meeting** and select all the meeting-related events from the list and click **Done.**
+5.  In the categories that appear, select **Meeting** and select all the meeting-related events from the list and select **Done.**
 
-6.  Under **Recording**, select **All Recordings have completed** and **Recording Transcript files have completed** from the list and click **Done**.
+6.  Under **Recording**, select **All Recordings have completed** and **Recording Transcript files have completed** from the list and select **Done**.
 
-7.  Click **Save**on the Add feature screen.
+7.  Select **Save**on the Add feature screen.
 
     A **Verification Token** appears on the Add Feature screen.
 
-8.  Record the token by clicking **Copy**.
+8.  Record the token by selecting **Copy**.
 
 
 ## What to do next

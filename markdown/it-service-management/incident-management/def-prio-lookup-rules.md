@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring Incident Management, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define priority lookup rules
@@ -22,7 +24,7 @@ Role required: data\_lookup\_admin or admin
 
 ## About this task
 
-Priority lookup rules are organizational configurations set by administrators. These rules define how impact and urgency values combine to determine the priority of each incident. Individual incident responders cannot change the priority lookup rules. If the calculated priority seems incorrect for your organization, contact your administrator to review the configured rules.
+Priority lookup rules are custom organizational configurations set by administrators. If you have the admin roles, you can create your own custom rules using this procedure. These rules define how impact and urgency values combine to determine the priority of each incident. Individual incident responders cannot change the priority lookup rules. If the calculated priority seems incorrect for your organization, contact your administrator to review the configured rules.
 
 ## Procedure
 

@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/e
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 keywords: [explore]
-breadcrumb: [Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Banking, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Agentic Contact Center for Banking
@@ -60,15 +62,4 @@ To learn more about configuring and using Agentic Contact Center for Banking, se
 -   [Customer 360 page for Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/customer-360-agentic-contact-center-for-banking.md)
 -   [Interaction page for Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/interaction-workspace-for-agentic-contact-center-for-banking.md)
 -   [Configuring Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-agentic-contact-center-for-banking.md)
-
--   **[Customer 360 page for Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/customer-360-agentic-contact-center-for-banking.md)**  
-The Customer 360 page provides customer service representatives \(CSRs\) with an AI-enhanced, comprehensive view of a customer's profile, financial standing, account details, transaction history, and service cases.
--   **[Interaction page for Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/interaction-workspace-for-agentic-contact-center-for-banking.md)**  
-The Interaction page provides customer service representatives \(CSRs\) with a consolidated view of customer details, live call transcript analysis, and AI-driven assistance during active customer interactions.
--   **[AI skills in Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/ai-skills-agentic-contact-center-banking.md)**  
-AI skills in Agentic Contact Center for Banking generate customer summaries that help customer service representatives understand customer profiles and call context. These skills combine customer data, product ownership, transaction history, and interaction records to provide comprehensive overviews.
--   **[Agentic Contact Center for Banking AI agents overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/agentic-contact-center-for-banking-agents-overview.md)**  
-Agentic Contact Center for Banking uses AI agents to enhance customer service by providing customer support representatives with intelligent assistance during interactions. The Banking CSR Customer Insights and Banking CSR Support agents help reduce handling time, enable proactive outreach, and deliver personalized customer experiences through AI-driven analysis and contextual insights.
-
-**Parent Topic:**[Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/agentic-contact-center-for-banking-landing.md)
 

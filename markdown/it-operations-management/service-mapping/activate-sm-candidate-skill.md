@@ -1,21 +1,23 @@
 ---
 title: Activate the Service Mapping Candidate skill
-description: The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is active by default. If needed, administrators can activate or deactivate the skill.
+description: The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is inactive by default. Administrators can activate or deactivate the skill.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/activate-sm-candidate-skill.html
 release: brazil
 product: Service Mapping
 classification: service-mapping
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 keywords: [Generate description, Find processes, Classify application service candidates, Now Assist skill, Now Assist, Gen AI, generative AI, ITOM, IT Operations management]
 breadcrumb: [Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate the Service Mapping Candidate skill
 
-The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is active by default. If needed, administrators can activate or deactivate the skill.
+The Service Mapping Candidate skill provides ServiceNow Otto the ability to classify app service candidates and generate a description for them. The skill is inactive by default. Administrators can activate or deactivate the skill.
 
 ## About this task
 
@@ -37,21 +39,6 @@ You must configure the following settings:
 -   Service Mapping Plus \(minimum version 1.16.3\)
 -   ServiceNow Otto for ITSM
 -   ServiceNow Otto®
-
-**Important:** This skill is now turned on by default. The skill will be automatically available to appropriate role users for the application. This change simply activates the skill and does not touch the roles that are needed to use the skill. The new default behavior works as follows:
-
--   **New customers**
-
-    When you install an AI product, designated skills will turn on automatically.
-
--   **Existing customers who are upgrading**
-
-    Any previously unconfigured skill will turn on automatically \(the skill was never turned on, then off again\).
-
-    There is no change to skills that are currently enabled and customized.
-
-    Previously configured skills that were turned on, then off, will remain inactive.
-
 
 Role required: admin
 

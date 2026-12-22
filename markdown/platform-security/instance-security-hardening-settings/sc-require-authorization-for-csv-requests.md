@@ -22,7 +22,7 @@ If the **glide.basicauth.required.csv** system property isn't set to the recomme
 
 Ensure the property **glide.basicauth.required.csv** exists in the System Properties \[sys\_properties\] table and is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -109,7 +109,7 @@ Functional impact
 This remediation enforces a combination of authentication methods, in the form of basic authentication and system level access control.-   It performs this authentication while retrieving data from tables/pages in the form of CSV data on the instance.
 -   It restricts any guest users who are currently accessing this data. If applicable, you may need to create a new account for users who need access to this content, with necessary access control permissions.
 
- To learn more, see [Retrieving data from a CSV formatted file](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/t_RetrieveDataFromACSVFormatFile.md).
+ To learn more, see Retrieving data from a CSV formatted file.
 
 </td></tr><tr><td>
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [alignment planner workspace, portfolio planner, portfolio planning workspace, strategic planner, strategic planning workspace]
 breadcrumb: [Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Prioritizing portfolio plan work in Strategic Planning Workspace

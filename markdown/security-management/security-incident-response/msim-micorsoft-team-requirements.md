@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Establish Microsoft Teams Graph connection on ServiceNow AI Platform
@@ -36,7 +40,7 @@ Role required: admin, Azure admin
 
 4.  Select the **Supported account types** option that applies to your organization.
 
-    For example, select **Accounts in this organizational directory only \(Service Now only - Single tenant\)** option.
+    For example, select **Accounts in this organizational directory only \(ServiceNow only - Single tenant\)** option.
 
     **Note:** For information on supported account types, see [Register an application with the Microsoft identity platform](https://docs.microsoft.com/en-us/graph/auth-register-app-v2).
 

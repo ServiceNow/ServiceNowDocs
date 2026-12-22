@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Benchmarks, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Benchmarks roles
@@ -54,7 +56,6 @@ sn\_bm\_client.benchmark\_data\_viewer
 -   View data visualizations and drill-downs for analyzing trends \(not PA scorecards\)
 -   Download visualizations
 -   View industry category or size comparisons
--   Receive email notification when new aggregate monthly data is available
 
 </td><td>
 

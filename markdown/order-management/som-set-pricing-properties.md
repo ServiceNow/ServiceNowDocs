@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-set-pricing-properties.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-25"
+reading_time_minutes: 2
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set properties to control pricing processing
@@ -25,6 +27,7 @@ You can control the following pricing features using pricing system properties:
 -   Logging of pricing engine requests for debugging.
 -   Multiplier term used when calculating uplifts for contract renewals.
 -   Ramp segment and term basis used when calculating renewal adjustments for products with ramps.
+-   Method used to stack multiple adjustments defined in pricing matrices.
 
 ## Procedure
 
@@ -75,6 +78,18 @@ Select **First Segment** to use the price from the initial ramp segment as the p
 -   The ramp renewal term basis property is set to **Segment** by default, to apply the adjustment to the term of the segment identified in the ramp renewal price segment property \(sn\_csm\_pricing.ramp\_renewal\_price\_segment\).
 
 Select **Total Ramp ** to apply the renewal adjustment across the full ramp duration.
+
+</td></tr><tr><td>
+
+Method used to stack multiple adjustments defined in matrices\(sn\_csm\_pricing.matrix\_multiple\_adjustments\_handling\)
+
+</td><td>
+
+Set how the pricing engine stacks multiple adjustments from pricing matrices when the Product and Pricing Rules application is installed.-   The property is set to **Running Total** by default, which applies each adjustment to the price that results from the previous adjustments.
+-   Select **Starting List Price** to apply each adjustment to the starting list price.
+**Note:** Price Override adjustments always use the running total, regardless of this setting.
+
+Role required to change this property: sn\_csm\_pricing.pricelist\_administrator
 
 </td></tr><tr><td>
 

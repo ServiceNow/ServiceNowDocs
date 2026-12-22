@@ -1,6 +1,6 @@
 ---
 title: Enable or disable the management of an AI asset
-description: Enable or disable the management of an AI asset by designating it as either managed or unmanaged.
+description: Enable or disable the management of an AI asset in Super Intelligence Control Tower by designating it as either managed or unmanaged.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/enable-disable-ai-asset-management.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Enable or disable the management of an AI asset
 
-Enable or disable the management of an AI asset by designating it as either managed or unmanaged.
+Enable or disable the management of an AI asset in Super Intelligence Control Tower by designating it as either managed or unmanaged.
 
 ## Before you begin
 
@@ -28,7 +28,7 @@ If you designate an AI asset as managed, you can perform all life-cycle manageme
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From Control Tower, open the AI assets view.
 

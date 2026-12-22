@@ -1,6 +1,6 @@
 ---
 title: Create status report form
-description: Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a new status report according to your requirement. The following are the heads in a report created using the Default status report template. A report created using the One-page status report template has fewer information heads.
+description: Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a status report according to your requirement.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/project-workspace/create-status-report-form.html
 release: brazil
@@ -10,17 +10,19 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Form field information for Project Workspace, Project Workspace reference, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create status report form
 
-Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a new status report according to your requirement. The following are the heads in a report created using the Default status report template. A report created using the One-page status report template has fewer information heads.
+Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a status report according to your requirement.
 
 |Field|Description|
 |-----|-----------|
 |Status report name|Unique name for the report that describes its purpose clearly.|
 |Status Date|Date of the report.|
-|Overall health|Current overall health and status of the project.|
+|Overall health|Current overall health and status of the project: green, yellow, or red.|
 |Executive summary|Concise summary of the project’s status, highlighting key accomplishments, challenges, and decisions.|
 |Comments|Additional information or observations that are important for tracking.|
 |Last week's achievements|List of key milestones or tasks that were completed in the previous week to show progress.|

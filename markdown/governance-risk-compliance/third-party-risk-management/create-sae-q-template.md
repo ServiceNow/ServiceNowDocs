@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Smart Assessment Engine assessments, Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a TPRM SAE questionnaire or document request template
@@ -38,15 +40,15 @@ To add Third-party Risk Management \(TPRM\) specific information such as third-p
 
 2.  Complete one of the following options to create a new template or copy an existing template and customize.
 
-<table id="choicetable_ctx_vmr_g2c"><thead><tr><th align="left" id="d69257e171">
+<table id="choicetable_ctx_vmr_g2c"><thead><tr><th align="left" id="d69659e173">
 
 Option
 
-</th><th align="left" id="d69257e174">
+</th><th align="left" id="d69659e176">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d69257e180">
+</th></tr></thead><tbody><tr><td id="d69659e182">
 
 **Create a new template**
 
@@ -60,7 +62,7 @@ For more information about the field descriptions, see [Create New TPRM SAE ques
 3.  Select Save.
  **Note:** For Issue-generation rules to work as expected when applied to an SAE assessment template, at least one question with Enable preferred response must be set to true.
 
-</td></tr><tr><td id="d69257e234">
+</td></tr><tr><td id="d69659e236">
 
 **Copy and customize an existing template**
 

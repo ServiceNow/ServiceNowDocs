@@ -9,6 +9,8 @@ last_updated: "2026-10-13"
 reading_time_minutes: 1
 keywords: [vault email notifications, welcome email, vault coverage report, vault onboarding]
 breadcrumb: [Exploring ServiceNow Vault, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Vault email notifications

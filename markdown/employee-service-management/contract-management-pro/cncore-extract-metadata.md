@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Extract contract metadata, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate metadata extraction from a contract
@@ -32,15 +34,15 @@ You can also configure the system properties to automatically initiate the metad
 
 1.  Open a contract repository record where you want to extract information from a contract.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d210017e88">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d213960e90">
 
 Method
 
-</th><th align="left" id="d210017e91">
+</th><th align="left" id="d213960e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d210017e97">
+</th></tr></thead><tbody><tr><td id="d213960e99">
 
 **Contract Workspace**
 
@@ -53,7 +55,7 @@ Steps
 5.  Select the contract repository record.
 
 
-</td></tr><tr><td id="d210017e145">
+</td></tr><tr><td id="d213960e147">
 
 **Workspace used by your application**
 

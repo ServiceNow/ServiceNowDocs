@@ -1,18 +1,20 @@
 ---
 title: Install Segment Management
-description: Install the Segment Management plugin \(com.snc.segment\_mgmt\), along with the demo data and installations that are related to ServiceNow Store applications and plugins.
+description: Install the Segment Management plugin \(sn\_seg\), along with demo data and installations for ServiceNow Store applications and plugins.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/install-segment-management.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 2
-breadcrumb: [Configure Segment Management, Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+last_updated: "2026-12-22"
+reading_time_minutes: 1
+breadcrumb: [Configuring Segment Management, Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Segment Management
 
-Install the Segment Management plugin \(com.snc.segment\_mgmt\), along with the demo data and installations that are related to ServiceNow® Store applications and plugins.
+Install the Segment Management plugin \(sn\_seg\), along with demo data and installations for ServiceNow® Store applications and plugins.
 
 ## Before you begin
 
@@ -24,7 +26,7 @@ Role required: admin
 
 ## About this task
 
-The following items are installed with the Segment Management application \(com.snc.segment\_mgmt\):
+The following items are installed with the Segment Management application \(sn\_seg\):
 
 -   Plugins
 -   Store applications
@@ -37,23 +39,23 @@ For more information on viewing components that are installed with an applicatio
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Segment Management application \(com.snc.segment\_mgmt\) using the filter criteria and search bar.
+2.  Find the Segment Management application \(sn\_seg\) using the filter criteria and search bar.
 
 3.  In the Application installation dialog box, review the application dependencies.
 
-    Dependent plugins and applications appear if they’re installed, or are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Segment Management.
+    Dependent plugins and applications appear if they're installed, or are currently installed, or must be installed. If any plugins or applications require installation, you must install them before you can install Segment Management.
 
 4.  If you want to install demo data, do one of the following depending on your entitlements.
 
-<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d36396e134">
+<table id="choicetable_t11_3lj_21c"><thead><tr><th align="left" id="d38283e156">
 
 Demo data install task
 
-</th><th align="left" id="d36396e137">
+</th><th align="left" id="d38283e159">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d36396e143">
+</th></tr></thead><tbody><tr><td id="d38283e165">
 
 **If demo data is available and you want to install it**
 
@@ -61,32 +63,28 @@ Description
 
 1.  Select the **Load Demo Data** option.
 2.  Select **Install**.
- **Important:** If you don't load the demo data during installation, it's unavailable to load later.
+ **Warning:** If you don't load the demo data during installation, it's unavailable to load later.
 
-</td></tr><tr><td id="d36396e173">
+</td></tr><tr><td id="d38283e195">
 
-**If the Load Demo Data option isn’t available but you want demo data**
+**If the Load Demo Data option isn't available but you want demo data**
 
 </td><td>
 
-Load the demo data after installing Segment Management.1.  Install Segment Management \(com.snc.segment\_mgmt\).
+Load the demo data after installing Segment Management.1.  Install Segment Management \(sn\_seg\).
 2.  Navigate to the **All** and in the Filter, type `v_plugin.list`.
-3.  In the **System Plugin** list, search for Segment Management plugin.
-4.  In the System **Plugin Segment Management data model** window, under Related Links, select **Install Demo Data Only**.
+3.  In the **System Plugin** list, search for the Segment Management plugin.
+4.  In the System Plugin Segment Management data model window, under Related Links, select **Install Demo Data Only**.
 
 
 </td></tr></tbody>
 </table>
-## Result
-
-You have successfully installed the Segment Management \(com.snc.segment\_mgmt\) application. You can now set up the data model and configure different roles.
-
-**Parent Topic:**[Configure Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-segment-management.md)
+**Parent Topic:**[Configuring Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-segment-management.md)
 
 **Related topics**  
 
 
-[Configure Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-segment-management.md)
+[Configuring Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-segment-management.md)
 
 [Data model for Segment Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/data-model-for-segment-management.md)
 

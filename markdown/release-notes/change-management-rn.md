@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/change-management
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Change Management release notes
@@ -79,5 +79,9 @@ The Brazil Early Availability release introduces compliance dynamic schema, chan
 -   **[State field policies for change models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/state-field-policies-change-models.md)**
 
     Use state field policies to make change request fields mandatory or read-only at each state in a change model. Policies are enforced on the form when a change request is created or updated.
+
+-   **[Create approval definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/create-approval-definitions.md)**
+
+    Use a script to determine the approvers in a change approval definition. Select the **Advanced** option to replace the **Approver source** field with a **Script** field that returns user or group sys\_ids based on the change request. Only users with the sn\_chg\_approval\_def\_script\_editor role can create or edit approval definition scripts.
 
 

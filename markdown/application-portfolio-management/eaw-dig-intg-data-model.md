@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Digital integration management data model
@@ -15,8 +17,6 @@ breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architectur
 This section shows the digital integration management data model.
 
 \[Omitted image "dig-integ-mgmt-data-model.png"\] Alt text: Digital integration management data model
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

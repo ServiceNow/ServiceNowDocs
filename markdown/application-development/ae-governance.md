@@ -10,6 +10,7 @@ reading_time_minutes: 5
 keywords: [Autonomous Engineer, governance, AI governance, Build Agent]
 audience: programmer
 breadcrumb: [Overview, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer governance
@@ -57,13 +58,15 @@ The access map visualizes relationships between agents, agentic workflows, and t
 
 If your organization uses AI Risk and Compliance, generated agents can be evaluated against organizational policies and regulatory frameworks. For example, the NIST AI Risk Management Framework and the EU Artificial Intelligence Act. Risk classification and compliance posture are surfaced on the **Risk and Compliance** tab of each AI asset record.
 
-For more information, see [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
+For more information, see [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
 
 For more information on governance, agentic development and other ServiceNow development tools, see [Governance for agentic development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/vc-governance.md).
 
 ## Cross-scope privileges
 
 Build Agent and Autonomous Engineer can create Cross-Scope Privilege records to control which tables, scripts, and resources one scoped application can access from another. If a scoped app needs to read a table or call a script include from a different scope, they generate the appropriate privilege records. Cross-Scope Privileges are also useful for diagnosing and resolving `operation not allowed` errors between scoped apps.
+
+When you ask Build Agent or Autonomous Engineer to update a system property that is in the global scope but belongs to a different package, the agent can update the property.
 
 ## Background script containment
 

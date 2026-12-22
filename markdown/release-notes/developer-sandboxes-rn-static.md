@@ -1,6 +1,6 @@
 ---
 title: Developer Sandboxes release notes
-description: The ServiceNow Developer Sandboxes application enables your administrators and delegated developers to request, access, and manage the individual sandboxes on top of the same underlying development instance. See the following sections for release notes by version.Sandboxes are retained during instance upgrades in Developer Sandboxes, sandboxes are kept during instance upgrades, and installing the com.glide.dsb plugin no longer enables sandboxes automatically.The October 2026 release of Developer Sandboxes includes fully automated self-serve license assignment from App Engine Management Center and four free sandbox licenses available on all non-production instances.The Brazil Early Availability release introduces sandbox pooling for faster provisioning and automatic update set sources between production and sandbox instances.
+description: The ServiceNow Developer Sandboxes application enables your administrators and delegated developers to request, access, and manage the individual sandboxes on top of the same underlying development instance. See the following sections for release notes by version.Sandboxes are retained during instance upgrades in Developer Sandboxes and installing the com.glide.dsb plugin no longer enables sandboxes automatically.The October 2026 release of Developer Sandboxes includes fully automated self-serve license assignment from App Engine Management Center and four free sandbox licenses available on all non-production instances.The Brazil Early Availability release introduces sandbox pooling for faster provisioning and automatic update set sources between production and sandbox instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/developer-sandboxes-rn-static.html
 release: brazil
@@ -9,7 +9,8 @@ last_updated: "2026-10-26"
 reading_time_minutes: 4
 keywords: [developer sandbox, sandbox management, isolated development environment, parallel development, sandbox release notes, com.glide.dsb.licensing, sandbox plugin, source control integration, Git sandbox, delegated developer]
 audience: administrator
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
+category: Release notes
 ---
 
 # Developer Sandboxes release notes
@@ -39,13 +40,13 @@ See [Developer Sandboxes](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
 ## November 2026
 
-Sandboxes are retained during instance upgrades in Developer Sandboxes, sandboxes are kept during instance upgrades, and installing the `com.glide.dsb` plugin no longer enables sandboxes automatically.
+Sandboxes are retained during instance upgrades in Developer Sandboxes and installing the `com.glide.dsb` plugin no longer enables sandboxes automatically.
 
 ### What's changed
 
 -   **[Sandboxes kept during upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-clone-upgrade-info.md)**
 
-    Starting with Brazil Patch 3, upgrades keep your sandboxes in Developer Sandboxes instead of deleting them, so you can continue working in a sandbox after an upgrade.
+    Starting with Brazil Patch 3, upgrades no longer delete sandboxes, so you can continue working in them after upgrading.
 
     **Note:** A retained sandbox isn't upgraded with the base instance, so it might be out of date or lose some functionality.
 
@@ -71,7 +72,11 @@ The October 2026 release of Developer Sandboxes includes fully automated self-se
     -   The new sandbox admin role \(`sn_dsb_commons.sandbox_license_admin`\) lets users distribute sandbox packs to non-production instances without full admin access.
 -   **[Four free sandbox licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/dev-sbx-entitlements.md)**
 
-    All instances now get four free sandboxes per non-production instance to try out Developer Sandboxes. You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
+    All instances now get four free sandboxes that you can use on one non-production instance to try out Developer Sandboxes.
+
+    **Note:** Both the production and the non-production instances must be on Brazil to use the four free sandboxes.
+
+    You can use the four free licenses on the same instance as purchased sandboxes, for a maximum of 34 sandboxes on an instance.
 
 
 ### Plugin information

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/add-consumer-to-household.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring households, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add consumers to a household
@@ -32,14 +34,14 @@ Role required: One of the following roles:
 You can add existing consumers from the Consumer table to a household.
 
 -   A household can have multiple consumers.
--   A consumer can belong to multiple households. One household can be designated as the primary household for that consumer.
+-   A consumer can belong to multiple households. One household can be designated as the primary household for that consumer. To set the primary household, populate the **Household** field on the consumer record.
 
-Household member records are added to the Household Member table. When a consumer is added to a household, the consumer is assigned as a unique household member number that begins with the prefix HM.
+Household member records are added to the Household Member table. When a consumer is added to a household, each household member record gets a unique number that begins with HM.
 
 The Household form includes the following related lists for household members:
 
 -   Current Members: Consumers that belong to the household as of the current date.
--   All Members: Current members and past members. The customer service manager or admin can indicate that a consumer no longer belongs to the household by adding a date to the **End Date** field. A consumer that has left a household can be added back to that household.
+-   All Members: Current members and past members. The customer service manager or admin can indicate that a consumer no longer belongs to the household by adding a date to the **End Date** field. If you set a past end date for the head of household, the Head of household field on the household is cleared. A consumer that has left a household can be added back to that household.
 
 ## Procedure
 
@@ -60,11 +62,5 @@ The Household form includes the following related lists for household members:
 6.  Select **Submit**.
 
     The consumer is added to the Current Members related list.
-
-    On the Consumer form for this consumer, the household is added to the following related lists:
-
-    -   Current Households
-    -   All Households
-    **Note:** You must configure the Consumer form to display these related lists. For more information, see [Configure Service Model Foundation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-industry-data-model.md).
 
 

@@ -52,7 +52,7 @@ Configure specification version updates so that product specification versions c
 
 </td><td>
 
-To configure update specification versions, see [Configure update specification versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-configure-specification-version-update.md).
+To configure update specification versions, see [Enable specification version updates in change orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-configure-specification-version-update.md).
 
 </td></tr></tbody>
 </table>

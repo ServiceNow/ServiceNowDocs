@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [MCP Server, Model Context Protocol, agentic AI, Customer Service Management]
 breadcrumb: [ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CSM MCP Server

@@ -18,7 +18,7 @@ Manage a check for report\_view ACLs of published reports.
 
 The following property is responsible for implementing a check of report\_view ACLs for published reports. If **glide.report.report\_view.check\_published** is not set to the recommended value of **true**, then checking of report\_view ACLs for published reports is turned off.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -94,7 +94,7 @@ Security risk
 
 -   Severity score: High
 -   CVSS score: 7.5
--   Security risk details: If the property is set to **true**, there is a potential risk of sensitive data to unauthenticated users.
+-   Security risk details: If the property is not set to **true**, there is a potential risk of leaking sensitive data to unauthenticated users.
 
 </td></tr><tr><td>
 

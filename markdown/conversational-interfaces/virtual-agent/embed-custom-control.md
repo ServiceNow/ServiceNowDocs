@@ -7,10 +7,13 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-10-24"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
 keywords: [Add, custom control, Virtual Agent, topic, block]
 breadcrumb: [Use custom controls, Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add a custom control to a Virtual Agent topic or topic block
@@ -40,7 +43,7 @@ Role required: virtual\_agent\_admin or admin
 
 5.  Select the custom control node.
 
-6.  On the form, fill in the fields.
+6.  In the form, fill in the fields.
 
 <table id="id_dst_y5v_1tb"><thead><tr><th>
 

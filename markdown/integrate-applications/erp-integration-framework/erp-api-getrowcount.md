@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [erp, canvas, erp canvas, integration, zero, copy, connector, api, row count, scripting]
 breadcrumb: [Data retrieval, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # API – getRowCount\(\)
@@ -32,10 +34,6 @@ The count is protocol-specific:
 |BAPI|Uses the default fallback. SAP provides no native count capability for BAPI calls.|
 |REST|Uses the default fallback.|
 |Default fallback|Counts the items actually returned in the response, which is equivalent to counting the rows that would land in a remote table.|
-
-## Related methods
-
-The same count behavior is available at two lower levels. The query engine exposes a row count method alongside its execute method. The API handler provides count methods that accept either an encoded query or a JSON filter, parallel to its existing query and filter methods.
 
 ## Limitations
 

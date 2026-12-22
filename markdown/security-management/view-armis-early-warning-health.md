@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Armis Early Warning, integration health, ingestion health, integration runs]
 breadcrumb: [Early Warning for Security Exposure Management, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View Early Warning for Security Exposure Management integration health

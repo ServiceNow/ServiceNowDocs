@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [CrowdStrike Premium Feed, Threat feed configuration, Indicator ingestion, Falcon Intelligence feed, Feed filtering, Threat data ingestion, CrowdStrike integration]
 breadcrumb: [View Custom Feed, View Threat Intel Feeds, Threat Intelligence Feeds, Integrate, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Premium Threat Feed for CrowdStrike

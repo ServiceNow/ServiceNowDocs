@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/business-stakeholder-for-csm.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
 breadcrumb: [Roles installed with Customer Service Management, Components installed with Customer Service Management, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Business Stakeholder for Customer Service Management
@@ -404,7 +406,7 @@ This role provides read-only access to all households.**Note:** This role provid
 
 </td><td>
 
-Customer Household Data Model \(com.snc.household\)
+[CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md) \(com.snc.household\)
 
 </td><td>
 
@@ -495,9 +497,9 @@ Internal
 **Related topics**  
 
 
-[Business stakeholder role for PPM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/business-stakeholder-role-ppm.md)
+[bundle-itbm.business-stakeholder-role-ppm]
 
 [bundle-appportman.business-stakeholder-role-apm]
 
-[Installed with Business Stakeholder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/installed-with-business-stakeholder.md)
+[bundle-itsm.installed-with-business-stakeholder]
 

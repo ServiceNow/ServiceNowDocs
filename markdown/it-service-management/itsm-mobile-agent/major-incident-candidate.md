@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Major incident candidates, Managing major incidents using the Major Incident applet, ITSM Mobile Agent, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Review and work on a major incident candidate

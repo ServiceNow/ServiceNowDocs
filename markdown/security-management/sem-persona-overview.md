@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Exposure Management Workspace personas and granular roles
@@ -108,7 +112,13 @@ Assign read access to specific areas in the application by task.
 For example, assign sn\_vul.read\_all so a user can view all VR records. For read access to view remediation task rules, assign sn\_vul.read\_group\_rules. Users and groups with this role do not update records.
 
 </td></tr></tbody>
-</table>## Granular roles and persona roles
+</table>For information about Application Vulnerability Response roles, see [Components installed with Application Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/application-vulnerability-response/installed-with-avm.md).
+
+For information about Container Vulnerability Response roles, see [Components installed with Container Vulnerability Response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/container-vulnerability-response/installed-with-cvr-data.md).
+
+For information about Configuration Compliance roles, see [Components installed with Configuration Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/configuration-compliance/installed-with-config-compliance.md).
+
+## Granular roles and persona roles
 
 One way to think about persona roles is to consider how their descriptions may relate to job descriptions for various IT or vulnerability remediation positions in your organization. The following figure illustrates a possible job description for a remediation specialist in IT, and how the tasks associated with this job relate to the tasks of a remediation owner persona role in the Vulnerability Response application.
 

@@ -65,7 +65,7 @@ Provider
 
 </td><td>
 
-The provider type, either **Twilio** or **Custom**.**Note:** To configure Twilio, see [Configure Notify with Twilio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ConfigureNotifyWithTwilio.md).
+The provider type, either **Twilio** or **Custom**.**Note:** To configure Twilio, see Configure Notify with Twilio.
 
  When choosing **Custom**, you need to specify the following fields:
 

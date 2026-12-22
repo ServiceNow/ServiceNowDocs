@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Contracts and Entitlements, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Record the usage on the entitlement
@@ -28,15 +30,15 @@ When an entitlement moves to the Active state, usage records are created. You ca
 
 1.  Navigate to the ServiceNow AI Platform interface or the CRM Workspace.
 
-<table id="choicetable_m1c_yvj_d1c"><thead><tr><th align="left" id="d184404e74">
+<table id="choicetable_m1c_yvj_d1c"><thead><tr><th align="left" id="d214963e76">
 
 Interface
 
-</th><th align="left" id="d184404e77">
+</th><th align="left" id="d214963e79">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d184404e83">
+</th></tr></thead><tbody><tr><td id="d214963e85">
 
 **Platform interface**
 
@@ -44,7 +46,7 @@ Action
 
 Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements** &gt; **Customer Contracts**.
 
-</td></tr><tr><td id="d184404e107">
+</td></tr><tr><td id="d214963e109">
 
 **CRM Workspace**
 
@@ -57,15 +59,15 @@ Navigate to **All** &gt; **Customer Service** &gt; **Contracts and Entitlements*
 </td></tr></tbody>
 </table>2.  Record the usage on an entitlement.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d184404e160">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d214963e162">
 
 From
 
-</th><th align="left" id="d184404e163">
+</th><th align="left" id="d214963e165">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d184404e169">
+</th></tr></thead><tbody><tr><td id="d214963e171">
 
 **Customer Contracts**
 
@@ -77,7 +79,7 @@ Do this
 4.  From the Entitlement Usages related list, open the usage record.
 
 
-</td></tr><tr><td id="d184404e193">
+</td></tr><tr><td id="d214963e195">
 
 **Entitlements**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-08-04"
 reading_time_minutes: 2
 breadcrumb: [Configure, Learning Core, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Install Learning Core

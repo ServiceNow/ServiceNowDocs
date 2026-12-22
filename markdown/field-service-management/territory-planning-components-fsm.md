@@ -8,6 +8,10 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Components installed with additional plugins, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field Service Territory Planning components

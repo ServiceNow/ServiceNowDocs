@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity Based Access
@@ -51,12 +53,12 @@ The details about the entity-based access security flow are:
 -   For information on how to use Entity Based Access on custom tables, see the steps in [KB1646304](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1646304).
 -   For information about the limitations of Entity Based Access, see [https://support.servicenow.com/kb?id=kb\_article\_view&amp;sysparm\_article=KB2054513](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2054513).
 
--   **[Sample use case scenarios](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/sample-usecases.md)**  
-Use case scenarios offer a clear and comprehensive explanation of why you would use the Entity Based Access application.
+-   **[Sample use cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/sample-usecases.md)**  
+These scenarios show how to give three users access to different parts of the same organizational hierarchy by using the Entity Based Access application.
 -   **[User roles for Entity Based Access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/user-roles-for-entity-based-access.md)**  
 Users with specific user roles have access to read or update the Entity Based Access configuration or the bulk access update configuration.
 -   **[Entity based record access update utility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/entity-based-access-playbook.md)**  
-The entity based record access update utility is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
+You can apply entity-based access restrictions in bulk to existing records using the entity based record access update utility. It is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
 -   **[Entity-based record access rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/continuous-monitoring-of-entity-based-access.md)**  
 The entity-based record access rules let admins apply restrictions automatically to new and changed records. This configuration ensures that access settings stay enforced. No manual updates are needed when records are created, modified, or when users are added to user fields or user group fields.
 -   **[Deactivating entity-based access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/deactivating-entity-based-access.md)**  

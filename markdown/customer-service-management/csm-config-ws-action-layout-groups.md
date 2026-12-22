@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Front-line case page, Record pages, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create action layout group
@@ -22,7 +24,7 @@ Customers can configure these action groups and arrange the order of the actions
 
 Action groups are stored in the UX Form Actions Layout Group table \[sys\_ux\_form\_action\_layout\_group\]. The actions included in a group are displayed in the **Form actions in group** related list on the UX Form Actions Layout Group form. They are stored in the Sys Ux M2m Action Layout Group Actions table \[sys\_ux\_m2m\_action\_layout\_group\_action\].
 
-For more information about form action layout groups, see [Declarative actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/declarative-actions-landing.md) in the [Configurable Workspace UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/workspace-landing-page.md) documentation.
+For more information about form action layout groups, see Declarative actions in the [Configurable Workspace UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/workspace-landing-page.md) documentation.
 
 ## Create action layout group
 

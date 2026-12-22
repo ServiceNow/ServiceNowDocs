@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Reserve a space near your colleague
@@ -26,15 +28,15 @@ Role required: admin
 
 1.  Select any of the following context menu navigation options to make a workplace reservation and reserve a space near your preferred colleague or a team member.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d751275e78">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d768397e80">
 
 Location
 
-</th><th align="left" id="d751275e81">
+</th><th align="left" id="d768397e83">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d751275e87">
+</th></tr></thead><tbody><tr><td id="d768397e89">
 
 **Application navigation filter**
 
@@ -42,7 +44,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d751275e111">
+</td></tr><tr><td id="d768397e113">
 
 **From Employee Center Portal**
 

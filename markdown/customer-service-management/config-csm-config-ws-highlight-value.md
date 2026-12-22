@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-20"
 reading_time_minutes: 1
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a highlighted value in a form header in CRM Workspace
@@ -74,5 +76,5 @@ One highlighted value configuration, **CSM/FSM Configurable Workspace Highlighte
 **Related topics**  
 
 
-[Configure a highlighted value for a form header](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/config-ws-highlight-value.md)
+[bundle-platux.config-ws-highlight-value]
 

@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Cloud Discovery for code-signed instances
@@ -25,7 +27,7 @@ Confirm the following:
     -   Discovery Admin Workspace v1.13.0.
     -   Visibility Content v6.13.10.
     -   Discovery and Service Mapping Patterns v1.30.2.
--   You have Code Signing enabled with the Circle of Trust established. For more information, see .
+-   You have Code Signing enabled with the Circle of Trust established. For more information, see [Configuring Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/config-code-signing.md).
 
 Role required: security\_admin
 
@@ -51,5 +53,5 @@ The **com.glide.codesigning.tracking.unsupported\_script\_tracking.enabled** pro
 
 [Discovery on Code Signing instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/code-sign-disco-probes.md)
 
-[bundle-psec.code-signing-landing]
+[Code Signing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/code-signing-landing.md)
 

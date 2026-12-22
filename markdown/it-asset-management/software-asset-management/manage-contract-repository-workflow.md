@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [manage contract repository workflow in the Software Asset Workspace, Initiate contract extraction]
 breadcrumb: [Using Software Asset Workspace, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use manage contract repository agentic workflow in the Software Asset Workspace

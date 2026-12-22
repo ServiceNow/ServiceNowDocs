@@ -23,6 +23,8 @@ Role required: admin
 
 Because ReleaseOps involves a multi-instance ecosystem, you must complete this procedure on each instance in your ReleaseOps ecosystem \(for example, development, test, and production\).
 
+ReleaseOps uses Mutual Transport Layer Security protocol \(mTLS\) to establish a secure connection between ServiceNow infrastructure and your instances. When you install ReleaseOps, mTLS is automatically enabled and a rolling restart of your instance's application nodes occurs. On some instances, mTLS is turned off, preventing the automatic mTLS activation and rolling restart. If your instance has mTLS turned off, you can submit a catalog item to enable mTLS. For more information, see [Enable Mutual Transport Layer Security protocol \(mTLS\) on an instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops/enable-mtls-on-instance.md).
+
 ## Procedure
 
 1.  Open the [ServiceNow Store](https://store.servicenow.com/store) website.

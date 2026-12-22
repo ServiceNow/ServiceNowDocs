@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Chat summarization
@@ -20,7 +22,7 @@ The system calls the chat summary prediction, which generates the summary from p
 
 An agent can modify and save the information in the **Chat summary** field. To revert the summary to the predicted value, the agent can select the value in the top recommendation.
 
-The chat summarization feature works with or without chat wrap-up enabled. For more information, see [Interaction wrap up](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/interaction-wrap-up-state.md).
+The chat summarization feature works with or without chat wrap-up enabled. For more information, see .
 
 ## AI indicators
 

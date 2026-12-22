@@ -8,8 +8,10 @@ product: Software Asset Management Foundation plugin
 classification: software-asset-management-foundation-plugin
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [ITSM Software Asset Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Basic Software Asset Management
@@ -29,14 +31,6 @@ Feature area
 Description
 
 </th></tr></thead><tbody><tr><td>
-
-Dashboard
-
-</td><td>
-
-The Software Asset Management Foundation dashboard shows software installation results for your environment in the form of statistics and charts.
-
-</td></tr><tr><td>
 
 Licensing
 

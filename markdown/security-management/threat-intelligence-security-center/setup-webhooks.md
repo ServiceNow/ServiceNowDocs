@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [webhooks, configure webhook, webhook subscription]
 breadcrumb: [Working with Webhooks, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure webhooks
@@ -37,15 +39,15 @@ For example, whenever a new observable is added in threat intelligence then a pa
 
 3.  Click **New**.
 
-<table id="choicetable_cfv_dkn_zbc"><thead><tr><th align="left" id="d48234e112">
+<table id="choicetable_cfv_dkn_zbc"><thead><tr><th align="left" id="d48530e114">
 
 Field
 
-</th><th align="left" id="d48234e115">
+</th><th align="left" id="d48530e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d48234e121">
+</th></tr></thead><tbody><tr><td id="d48530e123">
 
 **Name**
 
@@ -53,7 +55,7 @@ Description
 
 Enter a webhook name.
 
-</td></tr><tr><td id="d48234e130">
+</td></tr><tr><td id="d48530e132">
 
 **Description**
 
@@ -61,7 +63,7 @@ Enter a webhook name.
 
 Add the description of the webhook.
 
-</td></tr><tr><td id="d48234e139">
+</td></tr><tr><td id="d48530e141">
 
 **Configuration Details**
 
@@ -69,7 +71,7 @@ Add the description of the webhook.
 
  
 
-</td></tr><tr><td id="d48234e147">
+</td></tr><tr><td id="d48530e149">
 
 **Use REST message**
 
@@ -77,7 +79,7 @@ Add the description of the webhook.
 
 Select **Use REST Message** check box if you need to use REST Message/REST Method functionality that is provided by ServiceNow AI Platform.If this check box is not selected, then the application uses the endpoint provided in Webhook URL to send the event information. For more information, see [Outbound REST web service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/c_OutboundRESTWebService.md) on ServiceNow AI Platform documentation.
 
-</td></tr><tr><td id="d48234e172">
+</td></tr><tr><td id="d48530e174">
 
 **REST message**
 
@@ -87,7 +89,7 @@ Select the REST Message record from the list of REST message records which are a
 
 **Note:** The REST message and REST method fields are mandatory when you select the REST message.
 
-</td></tr><tr><td id="d48234e193">
+</td></tr><tr><td id="d48530e195">
 
 **REST method**
 
@@ -95,7 +97,7 @@ Select the REST Message record from the list of REST message records which are a
 
 Select REST Method from the list of available REST Methods configured for the selected REST Message. For more information, see [Outbound REST web service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/web-services/c_OutboundRESTWebService.md) on the ServiceNow AI Platform documentation.**Note:** Only POST Rest methods are supported for webhooks.
 
-</td></tr><tr><td id="d48234e211">
+</td></tr><tr><td id="d48530e213">
 
 **Webhook URL**
 
@@ -103,7 +105,7 @@ Select REST Method from the list of available REST Methods configured for the se
 
 A webhook endpoint is a URL that receives webhook event notifications.
 
-</td></tr><tr><td id="d48234e220">
+</td></tr><tr><td id="d48530e222">
 
 **Authentication Required**
 
@@ -111,7 +113,7 @@ A webhook endpoint is a URL that receives webhook event notifications.
 
 Select this check box if the authentication is required.**Note:** This is only applicable when Webhook URL is being used to retrieve the data.
 
-</td></tr><tr><td id="d48234e231">
+</td></tr><tr><td id="d48530e233">
 
 **Authentication Type**
 
@@ -119,7 +121,7 @@ Select this check box if the authentication is required.**Note:** This is only a
 
 The authentication type for the webhook.**Note:** As of now, only Basic authentication type is supported.
 
-</td></tr><tr><td id="d48234e242">
+</td></tr><tr><td id="d48530e244">
 
 **Username**
 
@@ -127,7 +129,7 @@ The authentication type for the webhook.**Note:** As of now, only Basic authenti
 
 Provide a username to your authentication type.
 
-</td></tr><tr><td id="d48234e252">
+</td></tr><tr><td id="d48530e254">
 
 **Password**
 
@@ -135,7 +137,7 @@ Provide a username to your authentication type.
 
 Provide a password to your authentication type.
 
-</td></tr><tr><td id="d48234e261">
+</td></tr><tr><td id="d48530e263">
 
 **Headers to be passed with request**
 

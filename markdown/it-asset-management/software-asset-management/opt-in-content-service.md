@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [software spend detection, software asset management content service, content service, Software Asset Management Content Service Program]
 breadcrumb: [Software Spend Detection, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Opt in to Content Service

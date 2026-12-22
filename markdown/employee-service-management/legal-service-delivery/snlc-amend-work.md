@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Contract amendments, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on amendment request
@@ -73,15 +75,15 @@ Identify the legal and contract requests created for amendment using the followi
 
 3.  Modify legal request.
 
-<table id="choicetable_rxb_zfw_fhc"><thead><tr><th align="left" id="d757889e248">
+<table id="choicetable_rxb_zfw_fhc"><thead><tr><th align="left" id="d775543e250">
 
 Options
 
-</th><th align="left" id="d757889e251">
+</th><th align="left" id="d775543e253">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d757889e257">
+</th></tr></thead><tbody><tr><td id="d775543e259">
 
 **Add collaborators**
 
@@ -91,7 +93,7 @@ If you need help from other fulfillers to work on the legal request, add them in
 
 The collaborators are notified via email that they’ve been added as collaborators to a legal request.
 
-</td></tr><tr><td id="d757889e276">
+</td></tr><tr><td id="d775543e278">
 
 **Update the users in watch list and requested for**
 

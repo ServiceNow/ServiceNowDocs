@@ -1,16 +1,16 @@
 ---
-title: Additional requirements for all Brazil features and products
+title: Additional requirements
 description: Cumulative release notes summary on additional requirements for Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-addtl-reqs.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 6
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Additional requirements for all Brazil features and products
+# Additional requirements
 
 Cumulative release notes summary on additional requirements for Brazil features and products.
 
@@ -123,7 +123,7 @@ Clone Admin Console
     -   The `clone_admin` role is required to request, cancel, or schedule clones.
     -   OAuth-based clone target authentication requires Australia Patch 5 or later on both the source and target instances. The `oauth_admin` role is required on the target instance during initial OAuth setup only. See [OAuth 2.0 authentication for clone targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-oauth-authentication.md).
     -   A Now Assist license is required to use the Clone FAQ Agent. If Now Assist is installed after the Clone Admin Console, reinstall the console from the Store to enable the skill.
-    -   Both the source and target instances must be on Australia Patch 5 or later to use Multi-Instance View.
+    -   Both the source and target instances must be on Australia Patch 2 or later to use Multi-Instance View.
 
 </td></tr><tr><td>
 
@@ -339,7 +339,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade.
 
 </td></tr></tbody>
 </table>
@@ -475,7 +475,7 @@ ServiceNow instance
 
 </td><td>
 
-[Prepare your upgrade](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-prepare-landing-page.md)
+Prepare your upgrade
 
 </td></tr></tbody>
 </table>
@@ -494,17 +494,6 @@ ServiceNow Otto for Virtual Agent requires at least one ServiceNow Otto product 
 
 </td></tr><tr><td>
 
-Threat Intelligence Security Center
-
-</td><td>
-
--   ****
-    -   The CrowdStrike vulnerability intelligence feed requires a CrowdStrike subscription that includes vulnerability intelligence, such as Falcon Adversary Intelligence or Falcon Adversary Intelligence Premium.
-    -   Sighting search with CrowdStrike NextGen SIEM requires the CrowdStrike API base URL, a client ID, and a client secret. Which log repositories you can search depends on the Falcon subscriptions enabled on your account.
-    -   The Extract information from documents skill must be enabled for the AI-powered intelligence import.
-
-</td></tr><tr><td>
-
 Unified Security Exposure Management \(USEM\)
 
 </td><td>
@@ -512,6 +501,8 @@ Unified Security Exposure Management \(USEM\)
 -   ****
 
 The Security Support Common plugin is activated automatically when any of the plugins for the main Security Operations applications are activated. These applications include Unified Security Exposure Management \(USEM\), Security Incident Response, Threat Intelligence, and Configuration Compliance.
+
+Depending on your license, you can download and install Unified Security Exposure Management \(USEM\) Foundation, Advanced, or Prime applications from the ServiceNow Store. The ServiceNow Otto for Unified Security Exposure Management application \(sn\_vul\_ai\) is listed in the ServiceNow Store, but installs automatically when you download one of the Unified Security Exposure Management \(USEM\) product tiers: Foundation, Advanced, or Prime. Before the product tiers were introduced, you had to download and install the ServiceNow Otto for Unified Security Exposure Management application from the ServiceNow Store directly. When you update the ServiceNow Otto for Unified Security Exposure Management application, its dependency applications are automatically updated.
 
 
 </td></tr><tr><td>
@@ -544,5 +535,5 @@ Zero Copy Connectors
     -   REST connectors require network connectivity to the target REST-enabled system.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

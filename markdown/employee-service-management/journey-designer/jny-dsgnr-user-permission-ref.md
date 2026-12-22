@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Journey designer user permissions reference
@@ -34,7 +36,7 @@ Description
 
 </td><td>
 
-Allows a user to add mentors to a journey. Adding mentors is helpful if an employee needs guidance from a user with a special skill set.
+Allows a user to add mentors to a journey. Adding mentors is helpful if an employee needs guidance from a user with a special skill set.**Note:** The **Can add mentors** option is available only when **Can edit journey** is enabled.
 
 </td></tr><tr><td>
 

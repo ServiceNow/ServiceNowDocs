@@ -8,8 +8,10 @@ product: Asset Management
 classification: asset-management
 topic_type: concept
 last_updated: "2026-09-24"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Views in AI Cost Management, Explore, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Spend view in the AI Cost Management application
@@ -33,10 +35,12 @@ Use the following tabs to view the corresponding AI spend and usage:
 
 When you view the details for one of the entities \(like Product or Model\), the **Overview tab** shows the aggregated spend across all accounts for the entity. To view the entity's breakdown across accounts, products, or model, select the appropriate tab at the top.
 
+If you have the AICM user role, the Spend view shows the **Product**, **Model**, and **User** tabs, each limited to spend for you and everyone who reports to you. The **User** tab lists you and each direct and indirect report who has spend. When you view the details for a product, model, or user, the details stay limited to your team. For example, a product's model breakdown includes only your team's spend. Subscription information shows only the seats assigned to you and your reports. The **Cost center** and **Department** tabs aren't available to you.
+
 \[Omitted image "aicm\_spend\_detail.png"\] Alt text: Dashboard showing consumption spend of $108,127.26 with daily bar chart, three pie charts for spend by product, model, and token usage, and a table of top 5 consumption spenders.
 
 **Related topics**  
 
 
-[View your AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md)
+[View AI spend and usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/asset-management/view-ai-usage-spend.md)
 

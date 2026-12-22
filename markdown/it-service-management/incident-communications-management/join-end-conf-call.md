@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing incident communications, Incident Communications Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Join or end an incident communication conference call
@@ -35,15 +37,15 @@ Role required:
 
 5.  In the related links, perform any of the following actions.
 
-<table id="choicetable_qdq_fjq_thb"><thead><tr><th align="left" id="d350787e93">
+<table id="choicetable_qdq_fjq_thb"><thead><tr><th align="left" id="d201049e95">
 
 Option
 
-</th><th align="left" id="d350787e96">
+</th><th align="left" id="d201049e98">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d350787e102">
+</th></tr></thead><tbody><tr><td id="d201049e104">
 
 **Join Conference Call**
 
@@ -51,7 +53,7 @@ Description
 
 Join the conference call if you aren't already a participant.
 
-</td></tr><tr><td id="d350787e111">
+</td></tr><tr><td id="d201049e113">
 
 **End Conference Call**
 

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/mcp-mcr-a.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-20"
 reading_time_minutes: 2
 breadcrumb: [Model Context Protocol connectors, Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manual client registration
@@ -28,7 +30,7 @@ Some MCP connectors require you to manually supply OAuth 2.1 credentials instead
 
 1.  Navigate to **All** &gt; **Workflow Data Fabric** &gt; **Connect Hub**.
 
-2.  Click **Create** and select **Model Context Protocol**.
+2.  Select **Create** and select **Model Context Protocol**.
 
     The list of all available MCP connectors is displayed.
 
@@ -47,7 +49,7 @@ Some MCP connectors require you to manually supply OAuth 2.1 credentials instead
 
 5.  Select **Connect**.
 
-    The Authentication dialog opens for the selected connector. The dialog shows the authentication method as **OAuth 2.1** and includes fields for authentication..
+    The Authentication dialog opens for the selected connector. The dialog shows the authentication method as **OAuth 2.1** and includes fields for authentication.
 
 6.  On the form, fill these values.
 

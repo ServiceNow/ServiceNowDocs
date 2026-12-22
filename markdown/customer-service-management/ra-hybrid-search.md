@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Hybrid search, Hybrid search in Recommended Actions, Semantic search, Hybrid search in AI search]
 breadcrumb: [AI search, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Hybrid search in Recommended Actions
@@ -28,7 +30,7 @@ The two methods are combined to rank results, improving relevance without requir
 
 ## Hybrid search results
 
-For example, a search for `My system keeps freezing` now returns relevant KB articles such as titled `Troubleshooting application performance degradation`, even if they do not use the word "freezing" — a query that previously returned no results with keyword-only search. With Hybrid Search, the article is surfaced because the search understands that freezing, lagging, and performance degradation describe the same problem. For more information on hybrid search, see [Hybrid search in AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hybrid-search-ais.md).
+For example, a search for `My system keeps freezing` now returns relevant KB articles such as titled `Troubleshooting application performance degradation`, even if they do not use the word "freezing" — a query that previously returned no results with keyword-only search. With Hybrid Search, the article is surfaced because the search understands that freezing, lagging, and performance degradation describe the same problem. For more information on hybrid search, see .
 
 ## Default behavior
 

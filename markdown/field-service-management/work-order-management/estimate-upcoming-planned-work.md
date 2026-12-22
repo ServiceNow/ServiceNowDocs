@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a work order for the planned work, Manage work orders, Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate work orders for upcoming days
@@ -22,6 +24,8 @@ Ensure that forecasting is enabled and the future time window is defined.
 
 -   Select the **Forecast work orders** check box in the Work Plan form to enable forecasting.
 -   In the planned work schedule specify the **Days in future to create work orders** to control how far ahead work orders are created.
+
+For more information, see [Create a work plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-work-plan.md).
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin
 

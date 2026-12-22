@@ -1,5 +1,5 @@
 ---
-title: Enable glide KMF encrypter \[Removed in Security Center 1.3.2\]
+title: Enable glide KMF encrypter
 description: Manage the encrypters used for Password2 fields on your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-glide-kmf-encrypter.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Stored cryptography, Hardening settings, Platform Security]
 ---
 
-# Enable glide KMF encrypter \[Removed in Security Center 1.3.2\]
+# Enable glide KMF encrypter
 
 Manage the encrypters used for Password2 fields on your instance.
 

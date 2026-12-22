@@ -33,5 +33,5 @@ Complete the following tasks to become familiar with the MFA configurations:
 -   User Communication and Onboarding
 -   Monitoring
 
-To learn more about how to use the Guided Setup, see [Guided Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/guided-setup.md).
+To learn more about how to use the Guided Setup, see .
 

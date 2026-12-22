@@ -1,20 +1,23 @@
 ---
-title: Create a topic form
-description: The Create a topic form is used to set the properties for a new conversational topic for Virtual Agent.
+title: Topic creation form
+description: The Create a topic form defines the properties for a new conversational topic for Virtual Agent.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/conversational-interfaces/virtual-agent/vad-topic-creation-form.html
 release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 5
 breadcrumb: [Assistant Designer interface reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Create a topic form
+# Topic creation form
 
-The Create a topic form is used to set the properties for a new conversational topic for Virtual Agent.
+The Create a topic form defines the properties for a new conversational topic for Virtual Agent.
 
 The Create a topic form layout is similar to the Edit topic properties form layout found in the [Topic Properties tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-properties-tab.md). When you finish creating a topic using this form, the model type and topic types are locked in the Properties tab.
 
@@ -34,7 +37,7 @@ Application scope
 
 </td><td>
 
-Select the application scope where the topic becomes available.**Note:** The application scope cannot be changed once the topic is created.
+Application scope where the topic becomes available.**Note:** The application scope cannot be changed after the topic is created.
 
 </td></tr><tr><td>
 
@@ -42,7 +45,7 @@ Model Type
 
 </td><td>
 
-The **LLM** value is used for topic discovery within LLMs. For more information, see [LLM topic discovery in Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-llm.md).
+The **LLM** value is used for topic discovery within large language models \(LLMs\). For more information, see [LLM topic discovery in Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-llm.md).
 
  **Note:** If this field doesn't appear, verify that both the ServiceNow Otto panel and ServiceNow Otto are turned on. For more information, see [Activate the ServiceNow Otto panel standard chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-now-assist-panel.md) and [Configure assistants overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/configure-now-assist-va.md).
 
@@ -78,9 +81,9 @@ Topic description used for discovery
 
 A detailed explanation of the LLM topic's purpose, which differentiates it from other topics. The description is used for topic discovery, so the more detailed and specific the topic description is, the more likely it will be to find a good match.
 
-A weak example would be: `Help users see how many vacation days they have left.` A stronger example would be `This topic is about a holiday calendar for employees in a company. Users can ask for the holiday list or company holiday for a specific year, specific date, inquire about a specific holiday, or ask if they have a day off for a particular holiday. The topic also covers the availability of a holiday calendar and specific holidays like Freedom Day and wellbeing Day.`
+ A weak example would be: `Help users see how many vacation days they have left.` A stronger example would be `This topic is about a holiday calendar for employees in a company. Users can ask for the holiday list or company holiday for a specific year, specific date, inquire about a specific holiday, or ask if they have a day off for a particular holiday. The topic also covers the availability of a holiday calendar and specific holidays like Freedom Day and wellbeing Day.`
 
-For more information, see[LLM description and instruction guidelines for Virtual Agent topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-llm-instruction-guidelines.md).
+ For more information, see [LLM description and instruction guidelines for Virtual Agent topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-llm-instruction-guidelines.md).
 
 </td></tr><tr><td>
 
@@ -120,7 +123,7 @@ Channels
 
 </td><td>
 
-Chat clients in which the topic or topic block will run.
+Chat clients in which the topic or topic block runs.
 
  These channels are different from the default channels that are natively supported by Virtual Agent. Your instance may have additional channels for [custom chat integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-custom-adapter-framework.md) created for it. For more information about channels, see [Deploying Virtual Agent topics in other channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/va-integrations.md).
 
@@ -159,7 +162,7 @@ Categories
 
 </td><td>
 
-Label used to identify and group-related topics, topic blocks, or custom controls.
+Label used to identify and group related topics, topic blocks, or custom controls.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Assistant Designer interface reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-reference.md)

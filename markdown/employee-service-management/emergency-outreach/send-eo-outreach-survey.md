@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Emergency Outreach, Emergency Response Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Send a readiness survey and view responses
@@ -36,15 +38,15 @@ Role required: sn\_imt\_checkin.checkin\_admin or admin
 
 4.  On the **When to run** tab, specify when the outreach should be sent.
 
-<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d119489e120">
+<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d121717e122">
 
 Option
 
-</th><th align="left" id="d119489e123">
+</th><th align="left" id="d121717e125">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d119489e129">
+</th></tr></thead><tbody><tr><td id="d121717e131">
 
 **To send the notification on demand**
 
@@ -52,7 +54,7 @@ Action
 
 Keep the default **Mode** value of **None**. The outreach is sent when you select **Send Notification**.
 
-</td></tr><tr><td id="d119489e147">
+</td></tr><tr><td id="d121717e149">
 
 **To schedule the notification**
 
@@ -77,15 +79,15 @@ The outreach messages reference a send time based on the time zone of the user s
 
 5.  Identify who will receive the outreach notification through either the Emergency Outreach or Safe Workplace application.
 
-<table id="choicetable_mxq_4sk_jmb"><thead><tr><th align="left" id="d119489e254">
+<table id="choicetable_mxq_4sk_jmb"><thead><tr><th align="left" id="d121717e256">
 
 App
 
-</th><th align="left" id="d119489e257">
+</th><th align="left" id="d121717e259">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d119489e263">
+</th></tr></thead><tbody><tr><td id="d121717e265">
 
 **Emergency Outreach standalone**
 
@@ -93,7 +95,7 @@ Action
 
 On the Select targeted audience tab, select the combination of users to send the outreach notification to. Choose from user lists, groups, departments, locations, or other search filters such as building, cost center, or country code.
 
-</td></tr><tr><td id="d119489e278">
+</td></tr><tr><td id="d121717e280">
 
 **Safe Workplace**
 
@@ -118,15 +120,15 @@ On the Safe Workplace **Audience** tab, select the name of the audience to send 
 
 10. Specify how to send the outreach notification.
 
-<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d119489e372">
+<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d121717e374">
 
 Option
 
-</th><th align="left" id="d119489e375">
+</th><th align="left" id="d121717e377">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d119489e381">
+</th></tr></thead><tbody><tr><td id="d121717e383">
 
 **Disable the email notification**
 
@@ -134,7 +136,7 @@ Action
 
 Clear the **Email** check box.
 
-</td></tr><tr><td id="d119489e393">
+</td></tr><tr><td id="d121717e395">
 
 **Select the survey**
 
@@ -142,7 +144,7 @@ Clear the **Email** check box.
 
 Select the survey to use or keep the default **Employee workplace readiness survey**.
 
-</td></tr><tr><td id="d119489e405">
+</td></tr><tr><td id="d121717e407">
 
 **Select a different notification**
 
@@ -150,7 +152,7 @@ Select the survey to use or keep the default **Employee workplace readiness surv
 
 Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon to look up a notification\) and select the notification to use.
 
-</td></tr><tr><td id="d119489e420">
+</td></tr><tr><td id="d121717e422">
 
 **Review and edit the introductory message**
 
@@ -158,7 +160,7 @@ Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon
 
 Modify the subject and body as desired. The notification includes the survey link that the employee can take in the instance or mobile app.
 
-</td></tr><tr><td id="d119489e433">
+</td></tr><tr><td id="d121717e435">
 
 **Send a mobile push notification**
 
@@ -171,7 +173,7 @@ The check box is active if the ServiceNow NowMobile App Screens and Applet Launc
 2.  Modify the push message text as desired.
  Push notifications use the ServiceNow Request Application notification device. When mobile application is registered to an instance, this notification device is automatically created in the user's notification preferences. Ensure that this device is active for the users that you want to receive the push notification.
 
-</td></tr><tr><td id="d119489e462">
+</td></tr><tr><td id="d121717e464">
 
 **Use a custom notification channel**
 

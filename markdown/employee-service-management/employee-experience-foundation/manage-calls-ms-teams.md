@@ -32,35 +32,35 @@ Role required: notify\_admin, major\_incident\_manager, communications\_manager,
 
 1.  Open the active conference call in Microsoft Teams.
 
-2.  Click the participants icon \(\[Omitted image "participants-icon-ms-teams.png"\] Alt text: Participants icon.\) in the toolbar.
+2.  Select the participants icon \(\[Omitted image "participants-icon-ms-teams.png"\] Alt text: Participants icon.\) in the toolbar.
 
 3.  Mute an individual participant or mute all participants.
 
-<table id="choicetable_ixy_kbr_tnb"><thead><tr><th align="left" id="d258247e129">
+<table id="choicetable_ixy_kbr_tnb"><thead><tr><th align="left" id="d263594e130">
 
 Option
 
-</th><th align="left" id="d258247e132">
+</th><th align="left" id="d263594e133">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d258247e138">
+</th></tr></thead><tbody><tr><td id="d263594e139">
 
 **Mute an individual participant**
 
 </td><td>
 
 1.  Select the participant name.
-2.  Click **Mute**.
+2.  Select **Mute**.
 
 
-</td></tr><tr><td id="d258247e159">
+</td></tr><tr><td id="d263594e160">
 
 **Mute all participants**
 
 </td><td>
 
-Click the **Mute all** button that appears on the top of the participant list.
+Select the **Mute all** button that appears on the top of the participant list.
 
 </td></tr></tbody>
 </table>
@@ -76,11 +76,11 @@ Role required: notify\_admin, major\_incident\_manager, communications\_manager,
 
 1.  Open the active conference call in Microsoft Teams.
 
-2.  Click more options icon \(\[Omitted image "more-options-ms-teams.png"\] Alt text: More options icon.\) in the toolbar.
+2.  Select more options icon \(\[Omitted image "more-options-ms-teams.png"\] Alt text: More options icon.\) in the toolbar.
 
-3.  Click **End meeting**.
+3.  Select **End meeting**.
 
-4.  Click **Confirm** in the dialog box.
+4.  Select **Confirm** in the dialog box.
 
 
 ### Result

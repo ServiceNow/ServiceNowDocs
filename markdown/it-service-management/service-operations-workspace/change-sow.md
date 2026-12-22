@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Change Management in Service Operations Workspace
@@ -48,7 +50,7 @@ Track modifications to a supported configuration item \(CI\) by using a change r
 -   **[Work on a change request in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/work-on-change-sow.md)**  
 Modify a supported configuration item to clear a change request.
 -   **[Standard change catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/standard-change-catalog-sow.md)**  
-Standard changes are pre-approved, low-risk changes with a proven history of success. The standard change catalog contains the changes that have been approved by the Change Management application as standard changes.
+Request pre-approved, low-risk standard changes from the catalog of changes approved by the Change Management application, and propose or review templates.
 -   **[Create a change task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-change-task-sow.md)**  
 When you need to engage another team or agent for help, create and assign a change task. For example, there can be tasks to plan the change, implement the change, test, and review the work.
 -   **[Work on a change task in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/work-on-change-task-sow.md)**  

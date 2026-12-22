@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-g
 release: brazil
 topic_type: concept
 last_updated: "2026-10-22"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use, MCP tools, tool scan, Data Sensitivity Check]
 breadcrumb: [AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Governing MCP server tools and data

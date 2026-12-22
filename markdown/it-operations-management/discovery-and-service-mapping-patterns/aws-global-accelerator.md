@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [AWS, Discovery, ITOM, Pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Global Accelerator pattern-based discovery
@@ -60,14 +62,17 @@ Discovery and Service Mapping Patterns application populates data in the CMDB wh
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 |Operational status \[operational\_status\]|Operational status of the resource. Default value is Operational.|
 
-## CI relationships
+## CI relationships and references
 
-The Amazon AWS - Global Accelerator - Extended Inventory \(LP\) pattern creates these relationships to support AWS Global Accelerator discovery.
+The Amazon AWS - Global Accelerator - Extended Inventory \(LP\) pattern creates these relationships and references to support AWS Global Accelerator discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Cloud Resource \[cmdb\_ci\_cmp\_resource\]|Hosted on::Hosts|Cloud Service Account \[cmdb\_ci\_cloud\_service\_account\]|
-|AWS Global Accelerator \[cmdb\_aws\_global\_accelerator\_accelerator\]|References|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|AWS Global Accelerator \[cmdb\_aws\_global\_accelerator\_accelerator\]|Configuration Item \[configuration\_item\]|Cloud Resource \[cmdb\_ci\_cmp\_resource\]|
 
 ## AWS tag discovery
 

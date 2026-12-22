@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Working with Workplace Analytics, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View Space Optimization metrics
@@ -40,7 +42,7 @@ Allocation type \[sn\_wsd\_core.ALLOCATION\_TYPE\] enables you to specify an all
 
 \[Omitted image "wsd-space-optimize-dashboard-workplace-entity.png"\] Alt text: Filter data by Allocation type on the Space Optimization dashboard.
 
-For more information, see [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+For more information, see [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 
 The Space Optimization dashboard also enables you to visualize data based on the Entity type. Manage space allocations based on the workplace entity to ensure proper space utilization.
 
@@ -132,6 +134,8 @@ As an admin, run the scheduled job **Workplace Analytics Space Management report
 
 **Related topics**  
 
+
+[Analyze space utilization by workplace entity]()
 
 [View Occupancy Dashboard]()
 

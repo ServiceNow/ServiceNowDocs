@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI for IT Operations Management, generative AI for ITOM, create an incident, alert, Express List, Now Assist]
 breadcrumb: [Promote alerts, Express List, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an incident from an alert with ServiceNow Otto in Express List

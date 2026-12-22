@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/list-of-reponsibilities-provided-with-base-system.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Create a responsibility definition, Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # List of responsibilities provided with the base system
@@ -40,7 +42,7 @@ Account Manager
 
 </td><td>
 
-Customer Service Base Extension Entities \[com.snc.cs\_base\_extension\]
+CRM Base Extension Entities \[com.snc.cs\_base\_extension\]
 
 </td><td>
 
@@ -61,7 +63,7 @@ Relationship Manager
 
 </td><td>
 
-Customer Service Base Extension Entities \[com.snc.cs\_base\_extension\]
+CRM Base Extension Entities \[com.snc.cs\_base\_extension\]
 
 </td><td>
 
@@ -400,6 +402,66 @@ Location Support Agent \[sn\_bus\_loc.svc\_location\_support\_agent\]
 </td><td>
 
 No
+
+</td></tr><tr><td>
+
+Billing Authorized Account
+
+</td><td>
+
+Billing Account Core \[com.snc.billing\_account\]
+
+</td><td>
+
+Billing Account Related Party \[sn\_billing\_account\_related\_party\]
+
+</td><td>
+
+Billing Authorized Contact \[sn\_billing\_account.authorized\_contact\]
+
+</td><td>
+
+Yes
+
+</td></tr><tr><td>
+
+Billing Authorized Contact
+
+</td><td>
+
+Billing Account Core \[com.snc.billing\_account\]
+
+</td><td>
+
+Billing Account Related Party \[sn\_billing\_account\_related\_party\]
+
+</td><td>
+
+Billing Authorized Contact \[sn\_billing\_account.authorized\_contact\]
+
+</td><td>
+
+Yes
+
+</td></tr><tr><td>
+
+Billing Authorized Consumer
+
+</td><td>
+
+Billing Account Core \[com.snc.billing\_account\]
+
+</td><td>
+
+Billing Account Related Party \[sn\_billing\_account\_related\_party\]
+
+</td><td>
+
+Billing Authorized Consumer \[sn\_billing\_account.authorized\_consumer\]
+
+</td><td>
+
+Yes
 
 </td></tr></tbody>
 </table>

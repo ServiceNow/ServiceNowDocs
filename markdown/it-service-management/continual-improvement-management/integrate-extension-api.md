@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrated applications, Overview, Continual Improvement Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Continual Improvement Management using extension point

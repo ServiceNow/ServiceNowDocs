@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-01-29"
 reading_time_minutes: 2
-breadcrumb: [Funding programs, Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Funding programs, Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a funding program for Public Sector Digital Services

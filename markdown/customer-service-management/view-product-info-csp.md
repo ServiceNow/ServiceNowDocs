@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Customer Service Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View product information from the Customer Service Portal
@@ -22,7 +24,7 @@ Role required: sn\_customerservice.customer, sn\_customerservice.customer\_admin
 
 You can view a list of products or services that have been sold to your account. You can also view any cases created on the product and all active contracts and entitlements for the product.
 
-**Note:** When the Customer Data Models for B2B2C plugin installed, contacts are able to access the list of sold products belonging to account consumers.
+**Note:** When the CRM B2B2C Entities plugin is installed, contacts are able to access the list of sold products belonging to account consumers.
 
 An entitlement is active if:
 

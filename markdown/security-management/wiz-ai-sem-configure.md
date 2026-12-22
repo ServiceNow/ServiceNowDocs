@@ -9,6 +9,10 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [Wiz, AI Security Exposure Management, posture findings, integration]
 breadcrumb: [Wiz AI Security Exposure Management integration, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the Wiz AI Security Exposure Management integration

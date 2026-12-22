@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Crew operations, Using Dispatcher Workspace, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign work order tasks to crews on Dispatcher Workspace
@@ -69,15 +71,15 @@ When scheduling tasks for multiple days:
 
 6.  Assign the crew task.
 
-<table id="choicetable_tv1_54y_xrb"><thead><tr><th align="left" id="d46527e256">
+<table id="choicetable_tv1_54y_xrb"><thead><tr><th align="left" id="d47273e258">
 
 Option
 
-</th><th align="left" id="d46527e259">
+</th><th align="left" id="d47273e261">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d46527e265">
+</th></tr></thead><tbody><tr><td id="d47273e267">
 
 **To assign a task manually**
 
@@ -88,7 +90,7 @@ Description
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d46527e289">
+</td></tr><tr><td id="d47273e291">
 
 **To manually assign a task from the task panel**
 
@@ -100,7 +102,7 @@ Description
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d46527e328">
+</td></tr><tr><td id="d47273e330">
 
 **To auto-assign the task to a crew from the task panel**
 
@@ -111,7 +113,7 @@ Description
 3.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d46527e361">
+</td></tr><tr><td id="d47273e363">
 
 **To auto-assign the task to a crew from the task record**
 
@@ -122,7 +124,7 @@ Description
 3.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d46527e389">
+</td></tr><tr><td id="d47273e391">
 
 **To auto-assign the task to a crew from a list**
 
@@ -134,7 +136,7 @@ Description
 4.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d46527e428">
+</td></tr><tr><td id="d47273e430">
 
 **To manually assign a task from the contextual side panel**
 
@@ -147,7 +149,7 @@ Description
 5.  Select **Save**.
 
 
-</td></tr><tr><td id="d46527e470">
+</td></tr><tr><td id="d47273e472">
 
 **To auto-assign the task to a crew from the contextual side panel**
 

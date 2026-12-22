@@ -43,11 +43,11 @@ Review your chat log by selecting its title. Use the following procedure if you 
 
 3.  Select the delete icon \[Omitted image "Form\_DeleteIcon.png"\] Alt text: that appears when you hover your cursor over the chat title.
 
-    \[Omitted image "delete-chat-log.png"\] Alt text: In theServiceNow Otto panel, the delete icon is highlighted.
+    \[Omitted image "delete-chat-log.png"\] Alt text: In the ServiceNow Otto panel, the delete icon is highlighted.
 
     A dialog box appears with the question **Delete this chat?**
 
-    \[Omitted image "image.na-ai-wa-delete-chat-log3Z"\] Alt text: The Delete chat log confirmation dialog box.
+    \[Omitted image "na-ai-wa-delete-chat-log3Z.png"\] Alt text: The Delete chat log confirmation dialog box.
 
 4.  Select **Delete** to permanently delete the chat.
 
@@ -55,6 +55,4 @@ Review your chat log by selecting its title. Use the following procedure if you 
 ## Result
 
 The chat history and its screenshots are deleted from the system.
-
-**Parent Topic:**[Trigger an AI agent to execute adaptive path desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/na-ai-wa-access-using-nap.md)
 

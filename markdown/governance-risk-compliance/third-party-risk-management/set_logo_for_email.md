@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update the header and footer for email notifications
@@ -30,15 +32,15 @@ You can update the header and footer images that appear in email notifications. 
 
 2.  Update the header or footer image by completing one of these actions.
 
-<table id="choicetable_ef1_czf_rhc"><thead><tr><th align="left" id="d92439e109">
+<table id="choicetable_ef1_czf_rhc"><thead><tr><th align="left" id="d92932e111">
 
 Action
 
-</th><th align="left" id="d92439e112">
+</th><th align="left" id="d92932e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d92439e118">
+</th></tr></thead><tbody><tr><td id="d92932e120">
 
 **Update the header**
 
@@ -48,7 +50,7 @@ Description
 2.  Update the image by selecting **Update** in the image section of the form and then choose your image file.
 
 
-</td></tr><tr><td id="d92439e142">
+</td></tr><tr><td id="d92932e144">
 
 **Update the footer**
 

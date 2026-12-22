@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Data Loss Prevention Incident Response User Workspace, Manage incidents, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Report or respond to DLP incidents

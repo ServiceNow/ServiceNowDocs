@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 14
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Skill inputs and triggers for ServiceNow Otto for IT Service Management \(ITSM\)
@@ -21,7 +23,7 @@ Get a quick overview of the skill inputs and triggers for ServiceNow Otto for IT
 
 Depending on the selected skill, you can configure the inputs or triggers. These settings determine how and when a skill is used. An input identifies the data that is used for a skill, such as the table and fields that are used to generate an incident summary. A trigger initiates an action, such as when the system generates a chat summary.
 
-You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
+You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
 
 ## Incident sentiment analysis skill
 
@@ -238,6 +240,18 @@ The following table lists the property for the chat summarization skill.
 |Property|Description|
 |--------|-----------|
 |Bulleted list|If selected, the chat summary is displayed as an unordered list.|
+
+**Historical chat summaries**
+
+To generate historical chat summaries, enable the **Activate topic clustering for Now Assist ITSM dashboard** scheduled job and configure the **sn\_itsm\_gen\_ai.historical\_chat\_summary\_max\_records** system property.
+
+By default, the scheduled job logs historical chat summarizations using the summarizeHistoricalChats call with **dryRun** set to `true`. Set this value to `false` to generate historical chat summaries.
+
+To configure how many historical chats you want to summarize:
+
+1.  Navigate to **All** &gt; **System Properties** &gt; **All Properties**.
+2.  Select the **sn\_itsm\_gen\_ai.historical\_chat\_summary\_max\_records** system property.
+3.  In the **Value** field, enter the number of interactions for which to generate chat summaries each time the scheduled job runs. The default value is 500.
 
 ## Chat reply recommendation skill
 

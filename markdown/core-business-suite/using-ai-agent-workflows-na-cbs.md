@@ -1,18 +1,18 @@
 ---
-title: Agentic workflow in Now Assist for Core Business Suite
-description: Agentic workflows in Now Assist for Core Business Suite support the Core Business Suite setup process through a conversational interface.
+title: Agentic workflow in ServiceNow Otto for Core Business Suite
+description: Agentic workflows in ServiceNow Otto Core Business Suite support the Core Business Suite setup process through a conversational interface.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/core-business-suite/using-ai-agent-workflows-na-cbs.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
-# Agentic workflow in Now Assist for Core Business Suite
+# Agentic workflow in ServiceNow Otto for Core Business Suite
 
-Agentic workflows in Now Assist for Core Business Suite support the Core Business Suite setup process through a conversational interface.
+Agentic workflows in ServiceNow Otto Core Business Suite support the Core Business Suite setup process through a conversational interface.
 
 <table id="table_gyx_brq_l2c"><thead><tr><th>
 
@@ -56,6 +56,4 @@ The following AI agents are used to support the conversational setup process for
 |CBS bulk upload agent|Processes bulk data uploads for Workplace Services and Source‑to‑Pay business units by importing records and configuration data.|
 
 For more information on the AI agents, see [AI Agent Studio \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/na-ai-agents.md).
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/now-assist-cbs.md)
 

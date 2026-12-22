@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Public Services Performance Overview dashboard, Public Services Performance metrics, Assess Public Services Performance]
 breadcrumb: [Analytics and Reporting, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Public Services Performance Overview dashboard

@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Asset Management release notes
@@ -33,5 +33,5 @@ The ServiceNow® Software Asset Management application enables you to systematic
 -   **[ServiceNow Otto for Software Asset Management \(SAM\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/servicenow-otto-sam-rn.md)**  
 The ServiceNow Otto for Software Asset Management \(SAM\) application brings agentic AI to Software Asset Management. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

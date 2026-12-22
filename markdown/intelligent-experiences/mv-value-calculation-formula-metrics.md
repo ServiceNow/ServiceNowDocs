@@ -1,18 +1,20 @@
 ---
 title: Value calculation formula and metrics
-description: Control Tower calculates the productivity value of an AI system by multiplying usage, time saved per invocation, and the acceptance rate.
+description: Super Intelligence Control Tower calculates the productivity value of an AI system by multiplying usage, time saved per invocation, and the acceptance rate.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-value-calculation-formula-metrics.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Value calculation formula and metrics
 
-Control Tower calculates the productivity value of an AI system by multiplying usage, time saved per invocation, and the acceptance rate.
+Super Intelligence Control Tower calculates the productivity value of an AI system by multiplying usage, time saved per invocation, and the acceptance rate.
 
 ## Productivity formula
 

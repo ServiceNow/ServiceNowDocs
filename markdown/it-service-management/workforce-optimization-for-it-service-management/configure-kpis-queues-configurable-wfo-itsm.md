@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Setting up Channels, Channels, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure KPIs for queues
@@ -26,15 +28,15 @@ Role required: sn\_channel\_mgmt.admin
 
 1.  Add KPIs to a queue.
 
-<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d196749e75">
+<table id="choicetable_tmd_vh5_tlb"><thead><tr><th align="left" id="d120724e77">
 
 To
 
-</th><th align="left" id="d196749e78">
+</th><th align="left" id="d120724e80">
 
 Do This
 
-</th></tr></thead><tbody><tr><td id="d196749e84">
+</th></tr></thead><tbody><tr><td id="d120724e86">
 
 **Add from a service channel**
 
@@ -46,7 +48,7 @@ Do This
 4.  Select a queue.
 
 
-</td></tr><tr><td id="d196749e122">
+</td></tr><tr><td id="d120724e124">
 
 **Add from a queue**
 

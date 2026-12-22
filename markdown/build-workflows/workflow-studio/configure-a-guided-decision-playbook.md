@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Playbooks patterns, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure a Guided Decision Playbook
@@ -41,7 +43,7 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
         |Type|Select **Guided Decision**.|
         |Playbook name|Enter a unique, user-facing name for your playbook. This name appears to agents and fulfillers during runtime of your playbook.|
         |Now assist input|Enter a short description about your playbook.|
-        |Application|Choose an application scope that you want your playbook to run in. Selecting **Global** lets your playbook run in any application scope. For more information, see [Application scope](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationScope.md).|
+        |Application|Choose an application scope that you want your playbook to run in. Selecting **Global** lets your playbook run in any application scope. For more information, see Application scope.|
         |Execution type|Select **Standalone** if you want to make the Guided Decision Playbook nestable. You can't nest a record-driven playbook inside another playbook.|
         |Allow this playbook to be nestable in another playbook|Select this option to embed this playbook in another playbook.|
 
@@ -55,7 +57,7 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
 
     Guided Decision Playbooks are single-stage playbooks. A typical Guided Decision Playbook is composed of questionnaire activities to gather user input, decisions to branch based on responses, and guidance activities to deliver the recommended outcome at the end of each branch.
 
-    For more information, see [Create a playbook variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-playbook-variant.md) and [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    For more information, see [Create a playbook variant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-playbook-variant.md) and [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 3.  Add a decision from the mini-picker on the canvas to branch the flow based on the user's responses.
 
@@ -89,7 +91,7 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
 
     Unlike the Focused and Stacked layouts, the Guided Layout does not have a matching page template.
 
-    For information on creating a page, see [Create a page from scratch](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-page.md) and [create a page from a Standard record template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/reuse-page-definitions.md).
+    For information on creating a page, see Create a page from scratch and create a page from a Standard record template.
 
     **Note:** All playbooks require a parent table and sysId to be hardcoded on the controller or provided through a URL. You configure these in step 7 when you set up the test URL parameters for the page.
 
@@ -115,21 +117,21 @@ This workflow spans two interfaces. You build the playbook itself in Workflow St
 
     6.  Select **Done** to close the dialog and apply the configuration.
 
-    For more information, see [Bind data to UI Builder pages using controllers \(advanced feature\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/controllers.md).
+    For more information, see .
 
 7.  Configure the Playbook Custom Layout Controller to tell the bundle which playbook to render at runtime.
 
     All playbooks require a parent table and sysId to be hardcoded on the controller or provided through a URL. The configuration depends on the execution type you selected in step 1.
 
-<table id="choicetable_obq_nn3_jjc"><thead><tr><th align="left" id="d74889e577">
+<table id="choicetable_obq_nn3_jjc"><thead><tr><th align="left" id="d75607e578">
 
 Type
 
-</th><th align="left" id="d74889e580">
+</th><th align="left" id="d75607e581">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d74889e586">
+</th></tr></thead><tbody><tr><td id="d75607e587">
 
 **Standalone**
 
@@ -140,7 +142,7 @@ Action
 3.  Select the activated playbook you want to render.
 
 
-</td></tr><tr><td id="d74889e613">
+</td></tr><tr><td id="d75607e614">
 
 **Record-driven**
 
@@ -154,7 +156,7 @@ Action
 The sysId=-1 binding is required for record-driven playbooks. Without it, the controller resets the record to negative 1 on every action and the playbook will never start.
 
 </td></tr></tbody>
-</table>    For more information, see [Bind data to UI Builder pages using controllers \(advanced feature\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/controllers.md).
+</table>    For more information, see .
 
     \[Omitted image "playbook-exp-binding.png"\] Alt text: Bind data to parent table.
 

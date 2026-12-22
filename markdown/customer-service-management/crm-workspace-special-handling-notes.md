@@ -5,18 +5,20 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/crm-workspace-special-handling-notes.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-16"
+last_updated: "2026-12-10"
 reading_time_minutes: 1
 breadcrumb: [Form features, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace special handling notes
 
 Special handling notes bring important information about individual records to the agent's attention.
 
-Special handling notes can be displayed in the following ways:
+The system can display special handling notes in the following ways:
 
--   In a pop-up window when the record is opened in the workspace.
+-   In a pop-up window when the record opens in the workspace.
 -   In an embedded list or a related list on the record form.
 
 The notes are ordered by priority in the pop-up window and in the lists.

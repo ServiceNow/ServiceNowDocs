@@ -1,6 +1,6 @@
 ---
 title: SIR Workspace Related Records
-description: This section consists of the related lists items that are grouped into sections such as associated observables and configuration items.You can add new related lists or new related list groups, and modify existing groups or related lists that appear in the SIR Workspace.Use this section to configure response tasks new related lists that appears on the Security Incident Response application.
+description: This section consists of the related lists items that are grouped into sections such as associated observables and configuration items.You can add new related lists or new related list groups, and modify existing groups or related lists that appear in the SIR Workspace.Use this section to configure response tasks new related lists that appear on the Security Incident Response application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/sir-records.html
 release: brazil
@@ -10,6 +10,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # SIR Workspace Related Records
@@ -18,7 +30,7 @@ This section consists of the related lists items that are grouped into sections 
 
 The following related lists groups that are available as a part of the base system. You can modify these groups or create groups within the application and their respective actions.
 
-You can modify these groups or create new groups. For more information, see [Configure Security Incident Related List](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/sir-records.md) on how to configure and group the related list for security incidents and response tasks. Each related list is fully functional within the SIR Workspace.
+You can modify these groups or create groups. For more information, see [Configure Security Incident Related List](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/sir-records.md) on how to configure and group the related list for security incidents and response tasks. Each related list is fully functional within the SIR Workspace.
 
 <table id="table_dyj_zqv_x5b"><thead><tr><th>
 
@@ -130,7 +142,7 @@ Endpoint Detection and Response \(EDR\)
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 
@@ -162,7 +174,7 @@ You can add new related lists or new related list groups, and modify existing gr
 
 ### Before you begin
 
-The security incident related list are grouped and displayed as group related list items on the **Related Records** tab on the workspace.
+The security incident related list is grouped and displayed as group related list items on the **Related Records** tab on the workspace.
 
 Role required: sn\_si.admin
 
@@ -174,7 +186,7 @@ Role required: sn\_si.admin
 
 2.  Select any incident record.
 
-3.  Right click on the incident context menu.
+3.  Right select the incident context menu.
 
 4.  Go to **Configure** &gt; **Related List**.
 
@@ -194,7 +206,7 @@ Role required: sn\_si.admin
 
     **Note:** If you want to modify anything, select the view and remove or add the items.
 
-8.  Click **Save**.
+8.  Select **Save**.
 
 9.  On the left navigation, navigate to **All** &gt; **Now Experience Framework** &gt; **Experiences**.
 
@@ -212,7 +224,7 @@ Role required: sn\_si.admin
 
 12. Add the newly created view name separated by a comma to an already existing list of values in the **Value** text box under the **sn\_si\_incident.viewsUsedForGrouping** field.
 
-    For example, if you had created a new view name as, **Business Impact** then in the **Value** text box you must specify it as **business\_impact** \(which is separated by underscore within the view name and separated by a comma after an existing value\) under the sn\_si\_incident:groups field.
+    For example, if you had created a new view name as, **Business Impact** then in the **Value** text box you must specify it as **business\_impact** \(which is separated by an underscore within the view name and separated by a comma after an existing value\) under the sn\_si\_incident:groups field.
 
     \[Omitted image "value-text-box-related-list.png"\] Alt text: Related List Layout configuration.
 
@@ -226,7 +238,7 @@ Role required: sn\_si.admin
 
     **Note:** **requiredRolesForGrouping** contains comma separated sys\_user\_role record names. SIR Workspace user should have at least one of these roles, to use the grouped related lists. When a user does not have any of these roles then related lists view configured for the current user role using view rule configuration will be represented vertically without grouping. This property is ignored when **isGrouped** property is set to false. If this property is empty any user can access the grouped related lists.
 
-13. Click **Save**.
+13. Select **Save**.
 
 14. Navigate to **Workspaces** &gt; **Security Incident Response Workspace**.
 
@@ -239,7 +251,7 @@ Role required: sn\_si.admin
 
 ## Configure Response Task Related List
 
-Use this section to configure response tasks new related lists that appears on the Security Incident Response application.
+Use this section to configure response tasks new related lists that appear on the Security Incident Response application.
 
 ### Before you begin
 

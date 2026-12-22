@@ -1,5 +1,5 @@
 ---
-title: Access ServiceNow Otto for Setup \(OT\)
+title: Access Setup Agent \(OT\)
 description: Use the Admin Home to access the Operational Technology \(OT\) card, and start setting up your organization's OT environment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/access-sn-otto-setup-ot.html
@@ -8,9 +8,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Operational Technology Setup, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Access ServiceNow Otto for Setup \(OT\)
+# Access Setup Agent \(OT\)
 
 Use the Admin Home to access the Operational Technology \(OT\) card, and start setting up your organization's OT environment.
 

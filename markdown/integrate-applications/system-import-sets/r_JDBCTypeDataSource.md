@@ -10,6 +10,18 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Data sources, Import sets, Imports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # JDBC type data source

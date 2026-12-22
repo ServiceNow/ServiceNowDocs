@@ -1,13 +1,13 @@
 ---
 title: LEAP release notes
-description: The ServiceNow LEAP application uses AI driven insights to create standard and dynamic playbooks for quick incident resolution management. See the following sections for release notes by version.This release of LEAP includes automation projects, a modal to select knowledge base article locations, and an improved LEAP value dashboard. LEAP skills are now accessible to external clients through MCP tools.This release of LEAP includes new 3P LLM model support.
+description: The ServiceNow LEAP application uses AI driven insights to create standard and dynamic playbooks for quick incident resolution management. See the following sections for release notes by version.This release of LEAP includes automation projects, a modal to select knowledge base article locations, and an improved LEAP value dashboard. LEAP skills are now accessible to external clients through MCP tools.This release of LEAP includes new 3P LLM model support.This release of LEAP turns off AI assets by default and requires consent before they are turned on.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/leap-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # LEAP release notes
@@ -93,5 +93,31 @@ This release of LEAP includes new 3P LLM model support.
 -   **Now LLM models**
 
     Now LLM \(llmgenericlargev2, llmgenericlargev2-lts, llmgenericsmall\_v2-lts\) Gemini large, Gemini small, and Claude Sonnet 4.5 models have been retired and are no longer available in the model catalog. Gemini-3.5-flash and Claude Sonnet 4.6 remains as replacements.
+
+
+## 4.4.3
+
+This release of LEAP turns off AI assets by default and requires consent before they are turned on.
+
+### What's new
+
+-   **[AI assets turned off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/leap-ai-agent.md)**
+
+    Starting with the December 2026 release, all AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade.
+
+
+### What's changed
+
+-   **[AI assets prompt for upgraded instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/activate-aiops-leap.md)**
+
+    After you upgrade an instance that already has the LEAP Installer activated, LEAP AI assets are off until a user with the leap admin role gives consent. On the LEAP home page, select **Activate AI assets button** to turn on the AI assets.
+
+-   **[LEAP Installer activation turns on LEAP AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/activate-aiops-leap.md)**
+
+    Activating the LEAP Installer skill turns on all LEAP AI capabilities.
+
+-   **[Consent to start analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/start-automation-project-job.md)**
+
+    When you start analysis on an Automation Project other than the Default project, the Start analysis dialog box asks for your consent to clone and activate the required AI skills for that project. The Start analysis button is available only when you provide the consent. Start analysis and Restart don't run unless the LEAP Installer skill is active.
 
 

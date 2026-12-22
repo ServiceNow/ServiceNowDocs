@@ -11,6 +11,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 2
 keywords: [mongod DB, MongoDB, Mongo Config Server, pattern discovery]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # mongod DB pattern-based discovery

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Inventory, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Move defective assets through the transfer process
@@ -34,15 +36,15 @@ Role required: wm\_agent or wm\_dispatcher
 
 5.  Do one of the following to move the part to the stockroom where it needs to be returned.
 
-<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d131152e109">
+<table id="choicetable_ijp_w1y_2jb"><thead><tr><th align="left" id="d135770e111">
 
 To
 
-</th><th align="left" id="d131152e112">
+</th><th align="left" id="d135770e114">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d131152e118">
+</th></tr></thead><tbody><tr><td id="d135770e120">
 
 **Drop off**
 
@@ -52,7 +54,7 @@ Do this
 2.  Swipe the part to the left and click **Add to drop-off list**.
 
 
-</td></tr><tr><td id="d131152e139">
+</td></tr><tr><td id="d135770e141">
 
 **View part details and then drop off**
 

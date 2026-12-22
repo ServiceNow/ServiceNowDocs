@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Submit a time card for a demand task
@@ -30,15 +32,15 @@ The resource submits the time card or time sheet to record and track the work pe
 
 2.  Create a time card.
 
-<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d178458e78">
+<table id="choicetable_jfv_4xf_2hb"><thead><tr><th align="left" id="d182086e80">
 
 Demand task assignment
 
-</th><th align="left" id="d178458e81">
+</th><th align="left" id="d182086e83">
 
 To create a time card
 
-</th></tr></thead><tbody><tr><td id="d178458e87">
+</th></tr></thead><tbody><tr><td id="d182086e89">
 
 **If a demand task is assigned to you**
 
@@ -48,7 +50,7 @@ To create a time card
 2.  Select the **Add to Time Sheet** link in the task.
 
 
-</td></tr><tr><td id="d178458e108">
+</td></tr><tr><td id="d182086e110">
 
 **If a demand task is assigned to you as an additional assignee**
 

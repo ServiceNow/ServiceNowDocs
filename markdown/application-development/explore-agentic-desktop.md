@@ -58,6 +58,10 @@ Build desktop automations by transforming task mining observations into producti
 
 To learn more about desktop action creation journey from Task Mining, see [Building desktop automations from Task Mining data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/better-together/creating-desktop-actions-tm-ac.md).
 
+## Automating web tasks in ServiceNow Arc
+
+AI Desktop Actions can automate web-based tasks within ServiceNow Arc. When you ask Arc to complete a task on a website, Arc decides how to handle it and runs the web steps in Arc's in-app browser. You can watch each step, take control at any time, and complete sign-ins, multifactor authentication, and CAPTCHAs yourself. For how the browser panel works, which sites it can open, and its limits, see [Web Automation in Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/in-app-browser-arc.md).
+
 ## Impersonating users
 
 You can trigger AI agents from the ServiceNow Otto panel while impersonating another user, provided the impersonated user has the required roles. The sn\_aia.admin role is required to use AI Agent Studio, and the now\_assist\_panel\_user role is required to trigger AI agents that execute desktop actions in the Execution workspace. For more information, see [Impersonating users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_ImpersonateAUser.md).

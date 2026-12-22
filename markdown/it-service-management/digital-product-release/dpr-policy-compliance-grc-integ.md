@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Digital Product Release and Integrated Release Management, DPR and GRC integration, Release compliance with GRC compliance framework, Policy and compliance management for DPR releases]
 breadcrumb: [Explore, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DPR and GRC integration for release compliance

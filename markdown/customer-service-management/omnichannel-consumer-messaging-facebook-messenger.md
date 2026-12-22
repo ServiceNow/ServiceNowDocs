@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Facebook Messenger, omnichannel, consumer messaging, integration]
 breadcrumb: [Configure consumer messaging apps, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Facebook Messenger
@@ -23,7 +25,7 @@ A customer contacts the router manufacturer through Facebook Messenger because a
 
 ## Facebook Messenger implementation workflow
 
-The following workflow shows how to [Configure Conversational Integration with Facebook Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-configure.md)
+The following workflow shows how to 
 
 <table id="table_n5b_syf_yjc"><thead><tr><th>
 
@@ -47,7 +49,7 @@ Role
 
 </td><td>
 
-[Install Conversational Integration with Facebook Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-install.md)
+
 
 </td><td>
 
@@ -63,7 +65,7 @@ Admin
 
 </td><td>
 
-[Set up Conversational Integration with Facebook Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-setup.md)
+
 
 </td><td>
 
@@ -71,7 +73,7 @@ Integrate  Facebook Messenger with your  ServiceNow  instance using the 
 
  Facebook Messenger settings:
 
-1.  [Set up a Facebook developer account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-setup.md)
+1.  Set up a Facebook developer account
 
 2.  [Create a Facebook app](https://developers.facebook.com/docs/messenger-platform/getting-started/app-setup)
 
@@ -81,7 +83,7 @@ Integrate  Facebook Messenger with your  ServiceNow  instance using the 
 
 5.  [Create a Facebook page within the Facebook app created earlier](https://www.facebook.com/pages/creation/)
 
-6.  [Enable Facebook Messenger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-setup.md)
+6.  Enable Facebook Messenger
 
 
 </td><td>
@@ -94,7 +96,7 @@ Admin
 
 </td><td>
 
-[Integrating Virtual Agent with messaging apps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/va-integration-messaging-apps.md)
+
 
 </td><td>
 
@@ -110,7 +112,7 @@ Admin
 
 </td><td>
 
-[Transfer Facebook Messenger chat conversations to live agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-fbm-live-agent-conv.md)
+
 
 </td><td>
 
@@ -126,7 +128,7 @@ Admin
 
 </td><td>
 
-[Get started with Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/implement-awa.md)
+
 
 </td><td>
 

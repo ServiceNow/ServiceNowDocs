@@ -1,16 +1,16 @@
 ---
-title: Combined product release notes for upgrades from Australia to Brazil
+title: Upgrade from Australia
 description: To help you upgrade from Australia to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/brazil-australia-combined-release-notes.html
 release: brazil
 topic_type: reference
 last_updated: "2020-06-26"
-reading_time_minutes: 6
-breadcrumb: [Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 7
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Australia to Brazil
+# Upgrade from Australia
 
 To help you upgrade from Australia to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -27,6 +27,14 @@ Product
 Combined release notes
 
 </th></tr></thead><tbody><tr><td>
+
+Access Analyzer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-accessanalyzer-release-notes.html)
+
+</td></tr><tr><td>
 
 Access Management
 
@@ -172,11 +180,11 @@ AI Agent Studio
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -185,6 +193,14 @@ AI Desktop Actions
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-aidesktopactions-release-notes.html)
+
+</td></tr><tr><td>
+
+AIOps AI Specialist
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-aiopsaispecialist-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -204,19 +220,19 @@ AI Search
 
 </td></tr><tr><td>
 
+AI Workflow Factory Prime
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-aiworkflowfactoryprime-release-notes.html)
+
+</td></tr><tr><td>
+
 API
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -241,6 +257,14 @@ Application Manager
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-applicationmanager-release-notes.html)
+
+</td></tr><tr><td>
+
+Application Runtime Policy
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-applicationruntimepolicy-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -276,19 +300,27 @@ Authentication
 
 </td></tr><tr><td>
 
+Automated Test Framework
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-automatedtestframework-release-notes.html)
+
+</td></tr><tr><td>
+
+Automation Center
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-automationcenter-release-notes.html)
+
+</td></tr><tr><td>
+
 Autonomous Workforce
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-autonomousworkforce-release-notes.html)
-
-</td></tr><tr><td>
-
-Build Agent
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-buildagent-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -532,14 +564,6 @@ Core Business Suite
 
 </td></tr><tr><td>
 
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-cpq-release-notes.html)
-
-</td></tr><tr><td>
-
 Creator Studio
 
 </td><td>
@@ -652,6 +676,14 @@ Data Privacy
 
 </td></tr><tr><td>
 
+Data Privacy and Discovery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-dataprivacyanddiscovery-release-notes.html)
+
+</td></tr><tr><td>
+
 Data products
 
 </td><td>
@@ -665,6 +697,14 @@ Data Separation
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-dataseparation-release-notes.html)
+
+</td></tr><tr><td>
+
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-decisiontables-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -689,6 +729,14 @@ Digital End-User Experience
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-digitalenduserexperience-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -844,6 +892,14 @@ Event Management
 
 </td></tr><tr><td>
 
+Export to PowerPoint
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-exporttopowerpoint-release-notes.html)
+
+</td></tr><tr><td>
+
 Extended Security for Enterprise-Wide Deployment
 
 </td><td>
@@ -964,6 +1020,14 @@ Healthcare and Life Sciences Service Management Core
 
 </td></tr><tr><td>
 
+Healthcare Operations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-healthcareoperations-release-notes.html)
+
+</td></tr><tr><td>
+
 Healthcare Operations Core
 
 </td><td>
@@ -1033,6 +1097,22 @@ Incident Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-incidentmanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-industrialcenterlines-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1148,14 +1228,6 @@ ITOM Visibility
 
 </td></tr><tr><td>
 
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-itsmemployeeslateformoveworks-release-notes.html)
-
-</td></tr><tr><td>
-
 ITSM MCP Server
 
 </td><td>
@@ -1252,6 +1324,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Live Connect
 
 </td><td>
@@ -1265,6 +1345,30 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Log Export Service
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-logexportservice-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1372,6 +1476,14 @@ Now Assist in Document Intelligence
 
 </td></tr><tr><td>
 
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-oncallonboarding-release-notes.html)
+
+</td></tr><tr><td>
+
 On-Call Scheduling
 
 </td><td>
@@ -1452,6 +1564,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -1500,6 +1620,14 @@ Playbook
 
 </td></tr><tr><td>
 
+Playbooks
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-playbooks-release-notes.html)
+
+</td></tr><tr><td>
+
 Policy and Compliance Management
 
 </td><td>
@@ -1529,6 +1657,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1828,11 +1964,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1865,6 +2017,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1924,6 +2084,14 @@ ServiceNow Otto for FSM
 
 </td></tr><tr><td>
 
+ServiceNow Otto for Hardware Asset Management \(HAM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowottoforhardwareassetmanagementham-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow Otto for HR Service Delivery \(HRSD\)
 
 </td><td>
@@ -1953,6 +2121,14 @@ ServiceNow Otto for Operational Technology \(OT\) Service Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowottoforoperationaltechnologyotservicemanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Platform Analytics
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicenowottoforplatformanalytics-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2060,6 +2236,14 @@ ServiceNow Vault
 
 </td></tr><tr><td>
 
+Service Operations Workspace
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-serviceoperationsworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
 Service Operations Workspace for ITSM
 
 </td><td>
@@ -2073,6 +2257,22 @@ Service Portal
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-serviceportal-release-notes.html)
+
+</td></tr><tr><td>
+
+Service Reliability Management
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicereliabilitymanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Service Test Management
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-servicetestmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2164,11 +2364,27 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-supplierlifecycleoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+Synthetic Monitoring
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-syntheticmonitoring-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2347,4 +2563,5 @@ Zing text indexing and search engine
 [Link](https://www.servicenow.com/docs/r/delta-australia-brazil/brazil-australia-zingtextindexingandsearchengine-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/combined-rn-landing-page.md)
+

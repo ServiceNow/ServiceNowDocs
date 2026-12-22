@@ -1,0 +1,41 @@
+---
+title: Install the Dispute Rules Content Pack for Mastercard
+description: If you have the admin role, you can install the Dispute Rules Content Pack for Mastercard application.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/install-the-dispute-rules-content-pack-for-mastercard.html
+release: brazil
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Mastercard dispute configuration, Dispute Management, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+---
+
+# Install the Dispute Rules Content Pack for Mastercard
+
+If you have the admin role, you can install the Dispute Rules Content Pack for Mastercard application.
+
+## Before you begin
+
+Role required: admin
+
+## Procedure
+
+1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
+
+2.  Find the Dispute Rules Content Pack for Mastercard application \(sn\_bom\_mcard\_cp\) using the filter criteria and search bar.
+
+    You can search for the application by its name or ID. If you can't find the application, you might have to request it from the ServiceNow Store.
+
+    Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+3.  In the Application installation dialog box, review the application.
+
+4.  If demo data is available and you want to install it, select the **Load demo data** check box.
+
+    Demo data are the sample records that describe application features for common use cases. Load the demo data when you first install the application on a development or test instance.
+
+5.  Select **Install**.
+
+

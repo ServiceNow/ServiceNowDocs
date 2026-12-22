@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a non-product attribute pricing adjustment
@@ -26,27 +28,29 @@ However, if you have a non-product attribute that is not available as a default 
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Pricing Matrices list, select Standard Price Adjustment Matrix.
+3.  Navigate to **Pricing** &gt; **Pricing Matrices**.
 
-4.  If you want to remove any of the context variables in the Context variables section In the Rule Matrix Standard Price Adjustment Matrix record, delete the pills that represent context variables for non-product attributes.
+4.  In the Pricing Matrices list, select Standard Price Adjustment Matrix.
 
-5.  If you have a large number of rows in the decision table and you want to optimize rule matrix performance, in **Query optimization variables**, select one or more context variables that the system uses to filter the pricing decision table rows that are evaluated.
+5.  If you want to remove any of the context variables in the Context variables section In the Rule Matrix Standard Price Adjustment Matrix record, delete the pills that represent context variables for non-product attributes.
 
-6.  Select the option in **Rule selection criteria** that indicates whether single or multiple rules are applied in the Standard Adjustment Matrix.
+6.  If you have a large number of rows in the decision table and you want to optimize rule matrix performance, in **Query optimization variables**, select one or more context variables that the system uses to filter the pricing decision table rows that are evaluated.
+
+7.  Select the option in **Rule selection criteria** that indicates whether single or multiple rules are applied in the Standard Adjustment Matrix.
 
     If multiple rules match and the option is marked true, all applicable pricing rules are applied when evaluating adjustments for product offers. If the option isn’t selected, the first rule based on priority is applied for adjustment calculation.
 
-7.  Select **Edit Rule**.
+8.  Select **Edit Rule**.
 
     The Decision Table for the Standard Price Adjustment Matrix opens in Workflow Studio and displays the inputs, which are the default non-product characteristics available, and the decision table section that contains the columns for setting the non-product attribute adjustment rule conditions.
 
-8.  If you have a custom context variable to add as an input, select **+Add** and add the custom variable **Label**, **Type**, **Reference** \(if applicable\), **Mandatory** indicator, and **Add condition column**, which adds the variable to the Conditions section.
+9.  If you have a custom context variable to add as an input, select **+Add** and add the custom variable **Label**, **Type**, **Reference** \(if applicable\), **Mandatory** indicator, and **Add condition column**, which adds the variable to the Conditions section.
 
-9.  In the decision table, set the pricing rule for the non-product attribute:
+10. In the decision table, set the pricing rule for the non-product attribute:
 
     1.  In the Conditions section, select **Add new decision row**.
 

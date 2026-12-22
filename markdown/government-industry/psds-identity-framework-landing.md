@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-10-01"
 reading_time_minutes: 2
 breadcrumb: [Integrate, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Identity Provider Integration plugin

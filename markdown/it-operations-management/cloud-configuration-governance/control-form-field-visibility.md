@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Form configuration with blueprints, Cloud Provisioning Blueprints, Cloud Admin Portal, Cloud Provisioning and Governance administration guide, Cloud Provisioning and Governance, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Control visibility default values for Cloud catalog items
@@ -44,15 +46,15 @@ Role required: admin
 
 6.  In the Cloud Variable form, complete any of the following actions.
 
-<table id="choicetable_fwb_rfm_bfb"><thead><tr><th align="left" id="d504629e116">
+<table id="choicetable_fwb_rfm_bfb"><thead><tr><th align="left" id="d519563e118">
 
 To
 
-</th><th align="left" id="d504629e119">
+</th><th align="left" id="d519563e121">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d504629e125">
+</th></tr></thead><tbody><tr><td id="d519563e127">
 
 **Make the field mandatory**
 
@@ -60,7 +62,7 @@ Action
 
 Select the **Mandatory** check box. Clear the check box to make the field optional.
 
-</td></tr><tr><td id="d504629e137">
+</td></tr><tr><td id="d519563e139">
 
 **Make the field read-only**
 
@@ -68,7 +70,7 @@ Select the **Mandatory** check box. Clear the check box to make the field option
 
 Click the **Availability** tab, and then select the **Read Only** check box. Clear the check box to make the field editable.Use this option to automatically populate a value in the field that the user cannot change.
 
-</td></tr><tr><td id="d504629e155">
+</td></tr><tr><td id="d519563e157">
 
 **Show or hide the field**
 
@@ -76,7 +78,7 @@ Click the **Availability** tab, and then select the **Read Only** check box. Cle
 
 Click the **Availability** tab, and then select or clear the **Visible** check box.
 
-</td></tr><tr><td id="d504629e170">
+</td></tr><tr><td id="d519563e172">
 
 **Move the field to another tab**
 
@@ -84,7 +86,7 @@ Click the **Availability** tab, and then select or clear the **Visible** check b
 
 Select a different **Variable set**. **General Info** and **Provision** are provided in the base system, and you can configure additional form UI groups. To add a new tab for organizing fields in the catalog item, see [Create a variable set for Cloud Provisioning and Governance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-configuration-governance/configure-ui-group.md).
 
-</td></tr><tr><td id="d504629e197">
+</td></tr><tr><td id="d519563e199">
 
 **Set a default value**
 
@@ -92,7 +94,7 @@ Select a different **Variable set**. **General Info** and **Provision** are prov
 
 Click the **Default Value** tab and enter the value in **Default value**. If the field is not read-only, users can change the value on the cloud catalog form.Reference fields must use the Sys ID of the record that represents the default value.
 
-</td></tr><tr><td id="d504629e215">
+</td></tr><tr><td id="d519563e217">
 
 **Add help for the user**
 

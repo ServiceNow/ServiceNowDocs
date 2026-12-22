@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [what are requirements for integration, how to configure microsoft defender for office 365 integration, how to set up phishing simulation]
 breadcrumb: [Security Simulation and Training Integration for Security Operations, Cybersecurity Executive Dashboard, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure Microsoft Defender for Office 365 integration

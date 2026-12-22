@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Data Foundations settings tab, Data Manager ownership policies, reconciliation rules for attribute ownership, CI class manager configuration, principal class settings alignment]
 breadcrumb: [Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Analyze CMDB settings for Data Foundations

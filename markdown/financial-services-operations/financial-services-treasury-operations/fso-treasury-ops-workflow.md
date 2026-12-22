@@ -9,7 +9,9 @@ classification: financial-services-treasury-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Treasury Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage treasury operations, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Financial Services Treasury Operations workflows

@@ -20,7 +20,7 @@ The Management, Instrumentation, and Discovery \(MID\) Server is a Java applicat
 
 The MID Server property **alias\_filtering\_behavior** defines the behavior of Discovery aliases. When the behavior is not `strict`, then all credentials are used regardless of their aliases for Discovery schedules. This behavior might not be desirable in some circumstances, particularly for credentials with elevated privileges. Credential aliases provide more control over which credentials a Discovery schedule is allowed to use and helps prevent the unnecessary exposure of credentials with elevated privileges.
 
-See [MID Server properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/r_MIDServerProperties.md) for more details.
+See  for more details.
 
 **Important:** This property has been deprecated and will be removed from future baselines.
 
@@ -106,7 +106,7 @@ References
 
 </td><td>
 
--   [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md)
+-   
 -   [Credential aliases for Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/connections-and-credentials/discovery-credential-alias.md)
 
 </td></tr></tbody>

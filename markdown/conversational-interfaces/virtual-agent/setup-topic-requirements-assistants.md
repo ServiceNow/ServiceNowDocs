@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: reference
-last_updated: "2026-11-02"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow Otto for Virtual Agent reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Setup topic requirements for assistants
@@ -30,6 +33,8 @@ Make sure your custom topic meets the requirements. The custom topics that the r
 -   Error topic \(legacy experiences only\). Legacy refers to standard and enhanced chat.
 
 The requirements apply to assistants that use standard, enhanced, or premium chat.
+
+**Note:** The Anything else setup topic isn't supported for LLM assistants.
 
 ## What to set
 

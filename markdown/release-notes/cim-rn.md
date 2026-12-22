@@ -1,14 +1,14 @@
 ---
 title: Certificate Inventory and Management release notes
-description: The ServiceNow Certificate Inventory and Management application discovers, inventories, and manages the life cycle of TLS certificates across your infrastructure. See the following sections for release notes by version.The 4.4.0 release extends automated certificate management to DigiCert ACME, Sectigo Universal ACME, Sectigo Public ACME, and custom ACME-compatible certificate authorities \(CAs\), and supports CyberArk PVWA for private key storage and DER and PKCS12 certificate formats.
+description: The ServiceNow Certificate Inventory and Management application discovers, inventories, and manages the life cycle of TLS certificates across your infrastructure. See the following sections for release notes by version.The 4.4.0 release extends automated certificate management to DigiCert ACME, Sectigo Universal ACME, Sectigo Public ACME, and custom ACME-compatible certificate authorities \(CAs\), and supports CyberArk PVWA for private key storage and DER and PKCS12 certificate formats.This release of Certificate Inventory and Management has fixed issue related to generation of CSR in ServiceNow instance for automated certificate requests.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/cim-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-keywords: [Certificate Inventory and Management, CIM, TLS, Certificate discovery, Certificate renewal, Certificate authority, 4.4.0]
-breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 2
+keywords: [Certificate Inventory and Management, CIM, TLS, Certificate discovery, Certificate renewal, Certificate authority, 4.4.0, Certificate Inventory and Management, certificate renewal]
+breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Certificate Inventory and Management release notes
@@ -49,5 +49,16 @@ The 4.4.0 release extends automated certificate management to DigiCert ACME, Sec
 -   **[Certificate format support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/certificate-routing-policy-field-values.md)**
 
     Receive issued certificates in DER binary or PKCS12 format, instead of PEM format.
+
+
+## 4.5.1
+
+This release of Certificate Inventory and Management has fixed issue related to generation of CSR in ServiceNow instance for automated certificate requests.
+
+### What's changed
+
+-   **[Generate CSR widget restored in Service Portal and Employee Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/renew-cert-automated-flow.md)**
+
+    While creating new or renew automated certificate request, the **Generate CSR in ServiceNow** option is available for selection in **Choose how to generate CSR** field.
 
 

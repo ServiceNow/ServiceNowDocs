@@ -10,6 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Analyze and optimize, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Adoption and Engagement page in Assistant analytics
@@ -20,7 +23,7 @@ The Adoption &amp; Engagement dashboard page aggregates metrics related to user 
 
 \[Omitted image "NAinVA-assistant-designer-analytics-adoption-engagement.png"\] Alt text: Adoption &amp; Engagement dashboard page in Assistant analytics.
 
-The visualizations on the Adoption &amp; Engagement page help you with the following.
+The visualizations on the Adoption &amp; Engagement page help you in the following ways:
 
 -   Track user growth and engagement trends to inform strategies for increasing assistant adoption and user retention.
 -   Identify patterns in conversation volume and channel usage, enabling you to optimize assistant deployment.
@@ -46,7 +49,7 @@ The visualizations on the Adoption &amp; Engagement page help you with the follo
 
 -   **Active Assistants**
 
-    This area of the dashboard shows the number of active assistants as on the last date of the selected date range. This metric helps you in identifying the assistants which are currently driving engagement and contributing to adoption.
+    This area of the dashboard shows the number of active assistants as of the last date of the selected date range. This metric helps you identify the assistants that are currently driving engagement and contributing to adoption.
 
     \[Omitted image "NAinVA-assistant-designer-analytics-adoption-engagement-active-assistants.png"\] Alt text: Active Assistants.
 

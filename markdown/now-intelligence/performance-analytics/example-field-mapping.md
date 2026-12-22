@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [category breakdown, choice lists, incident categories]
 breadcrumb: [Create a breakdown mapping on a breakdown record, Automated breakdowns, Indicator breakdowns, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Example: Field mapping

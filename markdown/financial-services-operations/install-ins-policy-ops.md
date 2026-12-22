@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/i
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Personal Lines Servicing, Property and Casualty Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 1
+breadcrumb: [Personal Lines Servicing, Insurance servicing, Insurance, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Install Personal Lines Servicing
@@ -52,6 +54,4 @@ For more information, see [Components installed with Personal Lines Servicing](h
 
 5.  Select **Install**.
 
-
-**Parent Topic:**[Personal Lines Servicing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-ins-personal-policy-ops-landing-page.md)
 

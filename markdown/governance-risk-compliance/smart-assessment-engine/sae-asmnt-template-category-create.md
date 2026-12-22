@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Create an assessment template, Use template designer, Manage, Smart Assessment Engine, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create an assessment template category
@@ -90,7 +94,7 @@ Is AI response enabled
 
 </td><td>
 
-Option to activate automated AI-generated responses for assessments associated with that category. When selected, responders see the **Draft responses with AI** action on assessments triggered from templates in this category. The Smart Assessment Response Assist skill must also be turned on in the AI Admin Hub console for the action to be functional. For more information, see [Activate smart assessment response assist skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/smart-assessment-engine/activate-smart-assessment-response-assist-skill.md).
+Option to activate automated AI-generated responses for assessments associated with that category. When selected, responders see the **Draft responses with AI** action on assessments triggered from templates in this category. For more information, see [Activate smart assessment response assist skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/smart-assessment-engine/activate-smart-assessment-response-assist-skill.md).
 
 </td></tr><tr><td>
 

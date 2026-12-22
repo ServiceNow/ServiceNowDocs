@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ae-test-what-you-built.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-06"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
 keywords: [Autonomous Engineer, Test Agent, ATF, automated testing, work items, root cause analysis]
 breadcrumb: [Use, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
@@ -15,15 +15,17 @@ breadcrumb: [Use, Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic
 
 Test Agent generates test coverage for each work item that Autonomous Engineer builds, executes the tests, and performs root cause analysis \(RCA\) on failures.
 
-Autonomous Engineer runs Test Agent on each work item as part of plan execution. Build Agent provides the underlying execution layer for this testing. Tests are generated and run for each work item, and the results appear directly under the work item in the plan dashboard.
+To enable testing, turn on the ATF settings in the settings panel. For details, see [Configure auto test prompting and UI tests for Autonomous Engineer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ae-config-testing.md).
 
-To enable testing in Autonomous Engineer, see [Configure auto test prompting and UI tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-config-testing.md).
+Autonomous Engineer runs Test Agent on each work item as part of plan execution. Build Agent provides the underlying execution layer for this testing. Tests are generated and run for each work item, and the results appear directly under the work item in the plan dashboard.
 
 For complete documentation on Test Agent, see [Test Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/test-agent-landing-page.md).
 
 \[Omitted image "ae-tests-run.png"\] Alt text: Work item showing description, acceptance criteria, and ATF tests section with 3 of 3 tests passed. For details, refer to the surrounding text.
 
 If a test fails, Test Agent performs an RCA. It then either applies safe fixes autonomously or surfaces actionable guidance in the chat panel so you can resolve the issue without leaving ServiceNow Studio.
+
+**Note:** You can't mark a work item as complete while one of its tests has failed.
 
 ## Test Agent capabilities in Autonomous Engineer
 
@@ -32,6 +34,7 @@ When used with Autonomous Engineer, Test Agent does the following:
 -   Generates tests within the same plan execution, without a separate prompt.
 -   Runs the tests and shows the results under each work item.
 -   Performs root cause analysis on failures and either applies safe fixes or proposes fixes in the chat panel.
+-   Displays Test Agent messages, such as the test run status and pass or fail results, in the **Work item log** tab of the work item as they occur.
 -   Generated ATF tests are stored in the sys\_atf\_tests \[sys\_atf\_tests\] table under the app scope for which they were created. You can schedule regression test runs using the generated tests.
 
 ## Test generation

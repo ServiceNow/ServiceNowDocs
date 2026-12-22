@@ -8,8 +8,10 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use Risk Events
@@ -18,6 +20,8 @@ Report risk events and monitor their workflow to prevent losses in your organiza
 
 -   **[Configure risk event integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/configure-risk-event-integration.md)**  
 Configure risk event integration with other upstream ServiceNow applications. This integration enables all users in an organization to report and track the risk events.
+-   **[Integration of risk events with Financial Services Complaint Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/integrate-risk-events-with-complaint-case-management.md)**  
+Report risk events from the Financial Services Complaint Management to help prevent the organization from incurring losses.
 -   **[Create a risk event response template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/create-risk-event-response-template.md)**  
 Automatically assign the risk event owner, create and assign issues, and route approvers based on entity, event type, category, and impact thresholds in the risk event response template.
 -   **[Define a threshold amount for the risk event response template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/define-threshold-amount-risk-event.md)**  

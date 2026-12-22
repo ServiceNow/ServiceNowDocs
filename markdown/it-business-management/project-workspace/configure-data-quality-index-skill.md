@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 breadcrumb: [Configure AI Admin features, Configuring Project Workspace, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the Project Data Quality Analysis skill

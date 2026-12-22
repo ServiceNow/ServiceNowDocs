@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use for consumers, Service Exchange for Consumers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create remote tasks to sync data
@@ -33,8 +35,10 @@ As a consumer, you can integrate tasks such as incidents, cases, and service req
 
 3.  In the Related Links section, select the **Create Remote Task for Provider** related link.
 
-    **Note:** The **Create Task for Provider** related link appears in this section only if at least one active and valid remote task definition is available for the provider table associated with the task.
+    **Note:** The **Create Remote Task for Provider** related link appears in this section only when both of the conditions are set:
 
+    -   The parent task record is saved.
+    -   At least one active and valid remote task definition is available for the provider table associated with the task.
     The Remote Task page opens. The **Parent** field is populated with the task record and the **Status** field is set to New.
 
 4.  In the **Remote task definition** field, enter or search for a remote task definition.

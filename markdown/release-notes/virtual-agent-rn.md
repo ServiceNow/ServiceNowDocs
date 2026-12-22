@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for Virtual Agent release notes
-description: The ServiceNow Otto for Virtual Agent application uses large language models \(LLMs\) to create a natural-language conversational experience that can improve the success of your self-service workflows. See the following sections for release notes by version.The ServiceNow Virtual Agent application provides user assistance through a conversational interface to help users obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.The ServiceNow Virtual Agent application provides user assistance through a conversational interface to help users quickly obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.The September 2026 release deprecated Virtual Agent for NLU and keywords and added several features including upload file size improvements and embed enhanced chat capabilities.HEIDI BETH FEEL FREE TO UPDATE AS WELL. THIS MIMICS OLD HIGHLIGHTS SECTION.
+description: The ServiceNow Otto for Virtual Agent application uses large language models \(LLMs\) to create a natural-language conversational experience that can improve the success of your self-service workflows. See the following sections for release notes by version.The ServiceNow Virtual Agent application provides user assistance through a conversational interface to help users obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.The ServiceNow Virtual Agent application provides user assistance through a conversational interface to help users obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.The ServiceNow Virtual Agent application provides user assistance through a conversational interface to help users quickly obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.The September 2026 release deprecated Virtual Agent for NLU and keywords and added several features including upload file size improvements and embed enhanced chat capabilities.HEIDI BETH FEEL FREE TO UPDATE AS WELL. THIS MIMICS OLD HIGHLIGHTS SECTION.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/virtual-agent-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 9
-breadcrumb: [Conversational Interfaces release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 11
+breadcrumb: [Conversational Interfaces release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Virtual Agent release notes
@@ -38,7 +38,7 @@ See [Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/
 
 -   **Browser requirements**
 
-    Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/browser-support.md).
+    Virtual Agent supports various browsers, including Google Chrome and Microsoft Edge. For more information, see .
 
 -   **Additional requirements**
 
@@ -53,6 +53,64 @@ See [Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/
 
 
 **Parent Topic:**[Conversational Interfaces release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/conversational-interfaces-rn-landing.md)
+
+## December 2026
+
+The ServiceNow® Virtual Agent application provides user assistance through a conversational interface to help users obtain information and perform common work tasks. Virtual Agent was enhanced and updated in the Brazil release.
+
+### What's new
+
+-   **[Manage the disambiguation attribute and default settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/nava-configure-disambiguation-manually.md)**
+
+    Manage disambiguation through the new attribute for ServiceNow Otto for Virtual Agent for premium chat. For premium chat, disambiguation is now manageable at the assistant level rather than the instance level. The new **disambiguation\_enabled** attribute, found in the Now Assist Deployment Config Attributes \[sys\_now\_assist\_deployment\_config\_attributes\] table, is configurable per assistant and defaults to on for new premium chat customers. For new enhanced or standard chat customers, disambiguation that is still controlled by the **sn\_aia.type\_2\_disamb** property now defaults to `high`. This property is also automatically set to `high` if you uninstall and reinstall the ServiceNow Otto AI Agents plugin.
+
+-   **[Display your assistant on a portal, channel, or mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/display-assistant-portal-channel.md)**
+
+    For new customers, eligible display experiences \(portals, channels, and mobile apps\) default to premium chat. If premium chat isn’t an eligible option for a display experience, such as some legacy portals, the default is enhanced chat.
+
+-   **[Assistant assessment check results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/assistant-health-check-results.md)**
+
+    Evaluate the AI readiness of your assistant. Assessment checks find configuration problems that affect answers, chat display, and upgrades. Each check has a rating \(Critical, Warning, or Passing\), and each check links to the place where you can fix it.
+
+-   **[Test a chat assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/test-assistant.md)**
+
+    When you test a premium chat assistant, the test panel opens in the new Lux UI.
+
+
+### What's changed
+
+-   **[Live agent configurability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/live-agent-configurability.md)**
+
+    Virtual Agent now uses topic discovery to decide whether a request should trigger the configured live agent topic. This new Virtual Agent behavior pertains only to the enhanced Chat experience and the Standard Chat experiences, and the Premium Chat experience is not impacted by this change.
+
+    The impact depends on how your assistants are configured:
+
+    -   ServiceNow base system live agent topic: There is no change in experience.
+    -   Live agent is turned off: Virtual Agent no longer routes queries to live agents on that assistant.
+    -   Custom live agent topics. Virtual Agent triggers custom topics based on their titles and descriptions. Review each custom live agent topic and make sure that it has a clear, accurate name and description that describes when it should run.
+
+### What's deprecated or removed
+
+-   ****
+
+### Plugin information
+
+-   **New plugins**
+
+     \(\): 
+
+-   **Deprecated plugins**
+
+     \(\): 
+
+-   **Plugins planned for deprecation**
+
+     \(\): Planned for deprecation in . 
+
+-   **Renamed or changed plugins**
+
+     \(\): 
+
 
 ## November 2026
 

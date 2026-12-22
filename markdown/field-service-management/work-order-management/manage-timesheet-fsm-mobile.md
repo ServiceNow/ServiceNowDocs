@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time sheets, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage time cards in the time sheet
@@ -30,15 +32,15 @@ Role required: wm\_agent
 
 4.  Manage your time cards.
 
-<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d122878e96">
+<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d127288e98">
 
 Action
 
-</th><th align="left" id="d122878e99">
+</th><th align="left" id="d127288e101">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d122878e105">
+</th></tr></thead><tbody><tr><td id="d127288e107">
 
 **Submit time card**
 
@@ -46,7 +48,7 @@ Steps
 
 Tap **Submit time card**.**Note:** This option is available only when hours are posted for a day against the task.
 
-</td></tr><tr><td id="d122878e120">
+</td></tr><tr><td id="d127288e122">
 
 **View a time card**
 
@@ -54,7 +56,7 @@ Tap **Submit time card**.**Note:** This option is available only when hours are 
 
 Tap **View time card** to view time card details such as task, hours, resource plan, and notes.
 
-</td></tr><tr><td id="d122878e132">
+</td></tr><tr><td id="d127288e134">
 
 **View time card notes**
 
@@ -62,7 +64,7 @@ Tap **View time card** to view time card details such as task, hours, resource p
 
 Tap **Time card notes** to view the notes related to the time card.
 
-</td></tr><tr><td id="d122878e144">
+</td></tr><tr><td id="d127288e146">
 
 **Add time card notes**
 
@@ -70,7 +72,7 @@ Tap **Time card notes** to view the notes related to the time card.
 
 Tap **Add new note** to add a new note.
 
-</td></tr><tr><td id="d122878e157">
+</td></tr><tr><td id="d127288e159">
 
 **Delete a time card**
 

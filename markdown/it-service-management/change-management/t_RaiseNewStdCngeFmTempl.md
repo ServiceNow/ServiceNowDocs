@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a change request, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a standard change request from the catalog
@@ -32,7 +34,7 @@ To create a change request from a pre-approved template, follow this procedure.
 
 2.  Select one of the following options depending on the type of standard change you want to create.
 
-<table id="choicetable_g1t_3h4_rw"><tbody><tr><td id="d98221e87">
+<table id="choicetable_g1t_3h4_rw"><tbody><tr><td id="d283571e89">
 
 **Network Standard Changes**
 
@@ -40,7 +42,7 @@ To create a change request from a pre-approved template, follow this procedure.
 
 Create a standard change request for the network.
 
-</td></tr><tr><td id="d98221e96">
+</td></tr><tr><td id="d283571e98">
 
 **Server Standard Changes**
 

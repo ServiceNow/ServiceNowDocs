@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring billing accounts, Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add related parties to a billing account
@@ -21,7 +23,9 @@ Confirm that the following prerequisites are in place:
 -   A billing account record exists
 -   The contact, consumer, or account record you want to add as a related party exists
 
-Role required: sn\_billing\_account.crm\_b2b\_writer or sn\_billing\_account.crm\_b2c\_writer, or a role that contains them \(sn\_billing\_account.crm\_data\_manager or sn\_billing\_account.crm\_admin\). The unrestricted billing account roles \(sn\_billing\_account.writer, sn\_billing\_account.data\_manager, sn\_billing\_account.admin\) also apply.
+Role required: sn\_billing\_account.crm\_b2b\_writer or sn\_billing\_account.crm\_b2c\_writer, or a role that contains them \(sn\_billing\_account.crm\_data\_manager or sn\_billing\_account.crm\_admin\). To delete a related party, you need sn\_billing\_account.crm\_data\_manager.
+
+**Note:** For an authorized related party to get access, the contact or consumer user must have the sn\_billing\_account.authorized\_contact or sn\_billing\_account.authorized\_consumer role, either directly or through a role that contains it. The Responsibility field must also be set. It’s filled from the related party type on the form, but not when the record is created by import, script, or API.
 
 ## About this task
 
@@ -123,5 +127,5 @@ The **Responsibility** field is left empty for any listed party type, such as li
 
 [Creating a responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/creating-responsibility-access-configuration.md)
 
-[Configure access through the responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/declarative-resposibility-framework.md)
+[Configure access through the responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 

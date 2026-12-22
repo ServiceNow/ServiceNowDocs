@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-11-03"
 reading_time_minutes: 1
 breadcrumb: [Database discovery, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # MongoDB probe-based discovery

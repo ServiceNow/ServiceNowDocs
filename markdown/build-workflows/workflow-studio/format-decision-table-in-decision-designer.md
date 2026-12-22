@@ -10,6 +10,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Decision tables, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modify decision table structure in Workflow Studio
@@ -24,7 +38,7 @@ Modify an input by changing the label, modifying the type and associated propert
 
 ### Before you begin
 
-Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see [Delegate developers using App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-app-dev-workflow.md).
+Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see Delegate developers using App Engine Studio.
 
 ### Procedure
 
@@ -65,15 +79,15 @@ Role required: admin or decision\_table\_admin
 
 4.  Create a filter for an input or result.
 
-<table id="choicetable_mgh_hb1_cyb"><thead><tr><th align="left" id="d51025e277">
+<table id="choicetable_mgh_hb1_cyb"><thead><tr><th align="left" id="d51260e283">
 
 Action
 
-</th><th align="left" id="d51025e280">
+</th><th align="left" id="d51260e286">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d51025e286">
+</th></tr></thead><tbody><tr><td id="d51260e292">
 
 **Create a filter for a Reference type input**
 
@@ -88,7 +102,7 @@ The **Reference** column appears and displays the Reference table.
 4.  In the **Table** field, select the table you want to reference. For example, `sys_user`.
 
 
-</td></tr><tr><td id="d51025e336">
+</td></tr><tr><td id="d51260e342">
 
 **Create a filter for a Reference type result**
 
@@ -153,7 +167,7 @@ Delete inputs that are no longer necessary from your decision table in Workflow 
 
 Deleting an input from a decision table can break a flow, playbook, or script passing data through the input. Because of this possibility, you should know where the decision table is used before deleting anything from it.
 
-Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see [Delegate developers using App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-app-dev-workflow.md).
+Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see Delegate developers using App Engine Studio.
 
 ### Procedure
 
@@ -174,7 +188,7 @@ Modify a condition column by renaming the label, editing the description, or upd
 
 ### Before you begin
 
-Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see [Delegate developers using App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-app-dev-workflow.md).
+Role required: admin, decision\_table\_admin, or delegated developer permissions. For more information, see Delegate developers using App Engine Studio.
 
 ### Procedure
 
@@ -199,7 +213,7 @@ Change the data that a decision evaluates by changing the source table for that 
 
 ### Before you begin
 
-Role required: admin, decision\_table\_admin, delegated developer permissions. For more information, see [Delegate developers using App Engine Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/aes-app-dev-workflow.md).
+Role required: admin, decision\_table\_admin, delegated developer permissions. For more information, see Delegate developers using App Engine Studio.
 
 ### Procedure
 

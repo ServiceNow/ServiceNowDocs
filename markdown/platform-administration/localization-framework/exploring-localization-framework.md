@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Localization Framework, Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Explore Localization Framework
@@ -54,7 +56,7 @@ Localization Framework enables the translation of emails \(notification, templat
 -   **[Localization Framework support for HR Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/lf_support-for-hr.md)**  
 Localization Framework extends its framework capabilities to Document Templates and Document Template Block Contents in HR Service Delivery.
 -   **[Localization Framework Roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/roles-localization-framework.md)**  
-Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Localization Workspace.
+Localization Framework uses different roles to manage different aspects of the application. The roles from Localization Framework are also used in Language Governance Center.
 -   **[Workflows in the Localization Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/localization-framework/workflow-localization-framework.md)**  
 Workflows in the Settings table define the process for a localization task, including steps for approval and methods for translating and publishing.
 

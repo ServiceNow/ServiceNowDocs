@@ -1,6 +1,6 @@
 ---
 title: Email notifications
-description: Email notifications are sent automatically when specific events occur across AI governance workflows, including Control Tower, AI Risk and Compliance, and inherited Risk Management processes.
+description: Email notifications are sent automatically when specific events occur across AI governance workflows, including Super Intelligence Control Tower, AI Risk and Compliance, and inherited Risk Management processes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/ai-risk-management/airc\_email\_notifications.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-22"
 reading_time_minutes: 6
 breadcrumb: [Reference, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Email notifications
 
-Email notifications are sent automatically when specific events occur across AI governance workflows, including Control Tower, AI Risk and Compliance, and inherited Risk Management processes.
+Email notifications are sent automatically when specific events occur across AI governance workflows, including Super Intelligence Control Tower, AI Risk and Compliance, and inherited Risk Management processes.
 
 Email notifications help ensure timely awareness, review, and action across governance, risk, and compliance activities.
 
@@ -39,7 +41,7 @@ The following notification is sent when AI Assessments or Risk Assessments are c
 
 |Notification|Trigger condition|Recipients|
 |------------|-----------------|----------|
-|Bulk assessment cancellation|One or more AI Assessments or Risk Assessments are canceled in bulk from the related list.|AI Analyst and Assigned To \(AI Assessments\); AI Analyst \(Risk Assessments — Assigned To notification handled by Risk Management\)|
+|Bulk assessment cancellation|One or more AI Assessments or Risk Assessments are canceled in bulk from the related list.|AI Analyst and Assigned To \(AI Assessments\); AI Analyst \(Risk Assessments; Assigned To notification handled by Risk Management\)|
 
 ## AI Asset
 
@@ -102,12 +104,12 @@ The following notifications are sent as Risk Assessments progress through their 
 |Reassessment completed|Substate changes from Reassessment Requested to none.|Approver|
 |Assessing group notified|State changes to Ready to Assess for a risk-based assessment.|Assessor Group|
 |Approver changed \(object-based\)|Approver field is updated on an object-based assessment.|Approver|
-|Assessment cancelled – assessor notified|A Risk Assessment record is cancelled.|Assessor|
+|Assessment cancelled – assessor notified|A Risk Assessment record is canceled.|Assessor|
 |Assessor notified – ready to assess|State changes to Ready to Assess.|Assessor|
 |Enterprise assessment – assessor notified|An enterprise-level Risk Assessment is assigned or reaches readiness.|Assessor|
 |Assessment approved / monitoring|State changes to Monitor.|Entity Owner, Assessor|
 |Upcoming due date reminder|A scheduled job detects that the Risk Assessment due date is approaching.|Assessor, Entity Owner|
-|Assessment cancelled – owner notified|A Risk Assessment record is cancelled.|Assessor, Approver|
+|Assessment cancelled – owner notified|A Risk Assessment record is canceled.|Assessor, Approver|
 |Assessor changed \(risk-based\)|Assessor field is updated on a risk-based assessment.|Entity Owner, Assessor|
 |Assessor changed \(object-based\)|Assessor field is updated on an object-based assessment.|Assessor|
 
@@ -149,7 +151,7 @@ The Life cycle Task Reminder notification is distinct from other notifications i
 
 Opening the notification directs recipients to the AI asset's governance details page in the Control Tower. From there, they can view the stalled task and resume completion.
 
-For information about Control Tower plugin dependencies and upgrade considerations, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-ea-common-upgrade-considerations.md) and [Components installed with AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-installed-with.md).
+For information about Control Tower plugin dependencies and upgrade considerations, see [Enterprise Architecture for AICT plugin installation and upgrade considerations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-ea-common-upgrade-considerations.md) and [Components installed with Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-installed-with.md).
 
 **Parent Topic:**[AI Risk and Compliance reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/ai-risk-management/ai-risk-and-compliance-reference.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Add content controls, Create template using Word add-in, Configure contract templates, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure metadata for fields, variables, and variables sets in a contract document
@@ -59,15 +61,15 @@ The following video walks you through the process of adding metadata for fields,
 
 7.  On the Create mapping form in the **Type** field, select either field mapping or variables.
 
-<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d222982e302">
+<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d226887e304">
 
 Type of metadata
 
-</th><th align="left" id="d222982e305">
+</th><th align="left" id="d226887e307">
 
 Fields available
 
-</th></tr></thead><tbody><tr><td id="d222982e311">
+</th></tr></thead><tbody><tr><td id="d226887e313">
 
 **Field mapping**
 
@@ -77,7 +79,7 @@ Fields available
 -   **Field Name**- The field is automatically set to the value of the **Mapping Field**. You can also modify the value.
 
 
-</td></tr><tr><td id="d222982e336">
+</td></tr><tr><td id="d226887e338">
 
 **Variables**
 

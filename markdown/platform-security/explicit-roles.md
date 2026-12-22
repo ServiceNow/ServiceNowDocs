@@ -16,6 +16,8 @@ You can give both internal users and external users access to your instance. How
 
 As of the Paris release, no user can have both of the explicit roles \(snc\_internal and snc\_external\). Groups and role containment cannot include both roles, either, since that would cause any group member or user who is assigned to such a group or such a role to automatically have both roles. The ServiceNow AI Platform aborts any operation that would create such a scenario.
 
+The Explicit Roles plugin \(com.glide.explicit\_roles\) is available only with HR Service Delivery and Customer Service Management applications.
+
 **Note:** You cannot add any other roles as contained roles to the "**snc\_external**" or "**snc\_internal**" roles.
 
 External users must obtain, at minimum, the snc\_external role. The snc\_external role indicates that the user is external to your organization. They should not have any access to resources unless explicitly allowed through ACLs for the snc\_external role or additional roles that inherit the snc\_external role. By default, users with the snc\_external role can't access:
@@ -54,7 +56,7 @@ When the Explicit Roles plugin is activated:
 -   To restrict access to processors to internal users, the plugin automatically assigns the snc\_internal role to the **\*** ACL with a **Type** of **processor**.
 -   External users must obtain, at minimum, the snc\_external role to access the instance. This role must be manually granted to external users. Access to records is granted through ACLs.
 
-Do not move system update sets among instances with and without the Explicit Roles plugin enabled. For more information, see [System update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/system-update-sets.md).
+Do not move system update sets among instances with and without the Explicit Roles plugin enabled. For more information, see System update sets.
 
 **Note:** This plugin also requires the [Contextual Security Manager](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/access-control/r_ContextualSecurity.md) plugin.
 
@@ -73,7 +75,7 @@ To exclude snc\_internal role for certain users, use the `glide.security.explici
 
 ## Providing table access to external users
 
-You can provide external users access to a table by adding a role to the table that inherits the snc\_external role. For more information, see [Provide external users access to a table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/t_ProvideExternalUsersAccessToTables.md).
+You can provide external users access to a table by adding a role to the table that inherits the snc\_external role. For more information, see .
 
 ## The hasRoles\(\) method
 
@@ -360,6 +362,8 @@ Activate Explicit Roles by requesting the Explicit Roles plugin \(com.glide.expl
 ### Before you begin
 
 Role required: admin
+
+The Explicit Roles plugin \(com.glide.explicit\_roles\) is available only with HR Service Delivery and Customer Service Management applications.
 
 **Important:** Activate this plugin during a maintenance window or when few users are logged in. Users currently logged in when the plugin is activated will not be dynamically assigned the snc\_internal role. Rather, users must log out and log back in to be assigned the snc\_internal role. Once the plugin is activated, you can add or remove the snc\_internal and snc\_external roles at any time to change user rights.
 

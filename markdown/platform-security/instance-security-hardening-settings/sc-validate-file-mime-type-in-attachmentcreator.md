@@ -16,9 +16,11 @@ breadcrumb: [File and resources, Hardening settings, Platform Security]
 
 The **glide.attachment.enforce\_security\_validation** property determines whether Multipurpose internet Mail Extensions \(MIME\) files undergo validation.
 
-Ensure that MIME-types are validated for attachments to prevent dangerous files from being uploaded on your instance using wrong file extensions.
+Ensure that Multipurpose Internet Mail Extensions \(MIME\) types are validated for attachments to prevent dangerous files from being uploaded on your instance using wrong file extensions.
 
 Set the **glide.attachment.enforce\_security\_validation** system property to **true**. When set to **true**, files are uploaded with the correct file type extension.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -93,7 +95,7 @@ Security risk
 </td><td>
 
 -   Severity score: 6.7
--   CVSS score: Medium
+-   CVSS rating: Medium
 -   Security risk details: If the property is set to false, there’s no validation for MIME files during uploads. This could enable malicious files to be disguised by changing their file extension.
 
 </td></tr><tr><td>
@@ -118,7 +120,7 @@ Functional impact
 
 </td><td>
 
-Set this hardening setting to true to run mime-type and file extension validations on uploaded file attachments. No validations are run if this property is set to false. This property is set to true by default.
+Set this hardening setting to true to run MIME type and file extension validations on uploaded file attachments. No validations are run if this property is set to false. This property is set to true by default.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[File and resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-file-resources.md)

@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Create product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Relating and bundling product offerings, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Multiple configurations
@@ -18,7 +20,9 @@ As a product catalog manager, when you define a configurable product offering, y
 
 When you use the Create New Product Offering form to define configurable product offerings and child product offerings, select the **Allow multiple configurations** option to enable the creation of multiple child offering configurations. For information on defining product offerings, see [Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md).
 
-**Note:** If the configurable product has an associated product specification, the **Allow multiple configurations** option is enabled automatically and can't be unselected.
+**Note:** If the product offering has an associated product specification, the **Allow multiple configurations** option is enabled automatically and can't be unselected.
+
+For multiple configurations to be available, the child product offering must have characteristics. You can't select both **Allow multiple configurations** and **Enable ramps** for the same product offering.
 
 When agents add configurable products to new opportunities, quotes, and orders, they can create multiple configurations for a child offering. They navigate to a summary page for a selected child offering. From this page, they can do the following:
 
@@ -48,17 +52,17 @@ The following options are available to manage child offering configurations:
 
     For example, if the current child offering quantity is 2, and the agent specifies 2 copies, two identical copies of the child product offering are created. Each clone becomes a separate line item and has a quantity of 1.
 
--   **Split**: Create child offering configurations by splitting the current child offering quantity and distributing the quantity evenly across all the copies. The agent is prompted to enter the number of splits.
+-   **Split**: Create child offering configurations by splitting the current child offering quantity and distributing the quantity evenly across all the copies. The **Split** option isn't available when the quantity is 1. The agent is prompted to enter the number of splits.
 
     For example, if the child offering quantity is 5, and an agent specifies 3 splits, two child offering instances are created. After the split, there are three child offering instances, where the instances have a quantity of 2, 2, and 1, respectively.
 
 -   **Delete**: Removes the child offering instance. If deleting a child offering instance causes the number of child offers to fall below the minimum quantity defined for the product, the **Delete** option isn’t available.
 
-When the child offering configurations are created, each offering name reflects the child product offering name followed by an incremental number. For example, Home Automation Hub configurations are named Home Automation Hub 2, Home Automation Hub 3, and so on. Agents can then select the appropriate offering instance to configure it. If the agent changes the **Quantity** value, the Current Selection pane reflects the new quantity and associated pricing.
+When the child offering configurations are created, each offering name reflects the child product offering name followed by an incremental number. Numbering starts at 1. For example, the original configuration is named Home Automation Hub 1, and the new configurations are named Home Automation Hub 2, Home Automation Hub 3, and so on. Agents can then select the appropriate offering instance to configure it. If the agent changes the **Quantity** value, the Current Selection pane reflects the new quantity and associated pricing.
 
 ## Validation during multiple configuration creation
 
-As your agents create multiple configurations, the system uses the default, minimum, and maximum cardinality rules defined for the product offering to validate the configurations. If there are violations, the system displays the appropriate information and error messages in the product configurator UI.
+As your agents create multiple configurations, the system uses the default, minimum, and maximum cardinality rules defined for the product offering to validate the configurations. If the aggregated quantity of the configurations is outside the minimum and maximum quantity, the product configurator displays a message.
 
 The system also uses the cardinality rules to determine when certain configuration options \(**Split** and **Delete**\) should be enabled or turned off, based on the context. For example, if the minimum child offering quantity is 1 and a child offering has a quantity of 1, the system disables the **Delete** option in the More options menu.
 
@@ -76,10 +80,12 @@ For details on enabling and creating multiple configurations for child offerings
 -   [Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md)
 -   [Create multiple configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-multiple-child-configs.md)
 
+**Parent Topic:**[Relating and bundling product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/relating-bundling-product-offerings.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

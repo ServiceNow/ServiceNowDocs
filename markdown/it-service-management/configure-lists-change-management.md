@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/configure-lists-change-management.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [Change Management, list configuration, admin experience]
-breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure integrations and ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+breadcrumb: [Configuring Simplified Change Management, Configuring the fulfiller experience in Simplified IT Service Management, Configure ITSM experiences in Simplified IT Service Management, Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure lists for Simplified Change Management
@@ -33,7 +35,7 @@ The Lists module in Simplified Change Management allows you to customize the col
 
 3.  On the Product Hub page for IT Service Management, from the Configure your product section, select **Configure**.
 
-4.  On the Configuration Console, from the left navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Lists**. \[Omitted image "simplified-change-lists.png"\] Alt text: Change lists configuration page
+4.  On the Configuration Console, from the navigation panel, select **ITSM fulfiller experience &gt; Change Management &gt; Lists**. \[Omitted image "simplified-change-lists.png"\] Alt text: Change lists configuration page
 
     The Lists configuration page is displayed.
 
@@ -41,8 +43,8 @@ The Lists module in Simplified Change Management allows you to customize the col
 
 6.  View the available and selected columns.
 
-    -   The left panel shows **Available columns** \(columns not currently displayed in the list\).
-    -   The right panel shows **Selected columns** \(columns currently displayed in the list\).
+    -   The Available columns panel shows **Available columns** \(columns not currently displayed in the list\).
+    -   The Selected columns panel shows **Selected columns** \(columns currently displayed in the list\).
 7.  Configure columns for the list view.
 
     -   To add a column: Select a column name from the **Available columns** list to the Selected columns list.

@@ -1,13 +1,13 @@
 ---
 title: L1 IT Service Desk AI Specialist release notes
-description: The ServiceNow L1 IT Service Desk AI Specialist application is an autonomous worker that investigates and resolves incidents end-to-end without human intervention. It's designed to support high-volume, repeatable L1 incidents enabling a live human agent to handle more complex issues. For incidents that come in as requests, it proposes the appropriate request item, such as a software access. See the following sections for release notes by version.Adds performance dashboard enhancements, cross-group reassignment outcome tracking, and requester portal configuration, and removes the routing journey count cards, Research depth, and Pre resolution condition settings.The L1 IT Service Desk AI Specialist has been updated.The L1 IT Service Desk AI Specialist is a new application in ServiceNow Otto for IT Service Management \(ITSM\) in the Brazil release.
+description: The ServiceNow L1 IT Service Desk AI Specialist application is an autonomous worker that investigates and resolves incidents end-to-end without human intervention. It's designed to support high-volume, repeatable L1 incidents enabling a live human agent to handle more complex issues. For incidents that come in as requests, it proposes the appropriate request item, such as a software access. See the following sections for release notes by version.Adds custom field prediction and prediction hooks, and restructures the Settings tab and profile.Adds performance dashboard enhancements, cross-group reassignment outcome tracking, and requester portal configuration, and removes the routing journey count cards, Research depth, and Pre resolution condition settings.The L1 IT Service Desk AI Specialist has been updated.The L1 IT Service Desk AI Specialist is a new application in ServiceNow Otto for IT Service Management \(ITSM\) in the Brazil release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/l1-it-service-desk-ai-specialist-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 5
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # L1 IT Service Desk AI Specialist release notes
@@ -41,6 +41,36 @@ See [L1 IT Service Desk AI Specialist](https://raw.githubusercontent.com/Service
 
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-service-management-rn-landing.md)
+
+## Version 1.4 \| Brazil Patch 0
+
+Adds custom field prediction and prediction hooks, and restructures the Settings tab and profile.
+
+### What's new
+
+-   **[Custom field prediction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/inc-prediction-l1-sd-ai-spec.md)**
+
+    Predict your organization's own choice and reference fields on the Incident and Task tables, along with category, subcategory, service, service offering, and configuration item, so incidents are classified the way you work. Select the fields in **Fields to predict**.
+
+-   **[Field prediction hooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/inc-prediction-l1-sd-ai-spec.md)**
+
+    Tailor how the L1 IT Service Desk AI Specialist predicts fields by implementing the `IncidentL1AISFieldPredictionProvider` extension point. Narrow the allowed values, add instructions to the prediction prompts, or set a custom field yourself.
+
+-   **[Catalog auto submission](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/catalog-variable-collection-slot-fill-l1-sd-ai-spec.md)**
+
+    When the L1 IT Service Desk AI Specialist creates a catalog request from an incident, it sets the request's parent to that incident.
+
+
+### What's changed
+
+-   **[Settings tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/config-tasks-l1-sd-ai-spec-sow.md)**
+
+    Configure the L1 IT Service Desk AI Specialist in the order it works. The Tasks tab is now Settings, with settings grouped under Data sources, Skills, Fallback, Communication style, and Advanced. Cross-group reassignment is now Off, Supervised, or Autonomous.
+
+-   **[Profile fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/config-profile-l1-sd-ai-spec-sow.md)**
+
+    Set up the profile with fewer fields. Title, Department, Roles, and Source are no longer in the profile, and you can now add an image.
+
 
 ## Version 1.3 \| Brazil Patch 0
 

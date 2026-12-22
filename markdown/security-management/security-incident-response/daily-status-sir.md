@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure report templates in Security Incident Response
@@ -22,8 +26,8 @@ The following table explains the report templates that are provisioned within th
 
 |Name|Description|
 |----|-----------|
-|Analyst Status Reporting|Provides a complete information of an security incident for an analyst.|
-|Executive Summary|Provides an overview of the status of an security incident for the management.|
+|Analyst Status Reporting|Provides complete information about a security incident for an analyst.|
+|Executive Summary|Provides an overview of the status of a security incident for the management.|
 
 **Note:** By default, these reports are in the draft state and are in the read-only mode. You have to reuse these default templates to create and publish report templates.
 
@@ -43,7 +47,7 @@ Edit a report template to reuse an existing template to create a new template.
 
 [Setup for the UI Builder]()
 
-[Configuring ServiceNow Otto for Security Incident Response \(SIR\)]()
+[Configuring AI skills and agentic workflows for ServiceNow Otto for Security Incident Response \(SIR\)]()
 
 [Set up view of SIR Records]()
 

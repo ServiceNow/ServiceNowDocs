@@ -8,7 +8,7 @@ product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
@@ -25,6 +25,8 @@ To configure this property:
 1.  Confirm the current user has the admin role or has elevated to that role.
 2.  Navigate to /sys\_properties\_list.do on the instance.
 3.  Confirm the **glide.security.use\_csrf\_token** property exists and is set to `true`.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -111,7 +113,7 @@ Security risk
 -   Security risk details: If this property is not set to `true`, the platform can't distinguish a forged request from one the user actually intended. An attacker can craft a malicious page that causes an authenticated victim's browser to submit a request to the instance without their knowledge. That request executes with the victim's session and privileges.
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 **Parent Topic:**[Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-access-control.md)
 

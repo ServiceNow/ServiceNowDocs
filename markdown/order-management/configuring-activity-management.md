@@ -1,6 +1,6 @@
 ---
-title: Configuring Activity Management
-description: Install and configure the necessary plugins for enabling Activity Management features.
+title: Configure Activity Management
+description: Install and configure the necessary plugins for enabling Activity Management features to help customer-focused teams plan, execute, and track customer interactions across multiple channels.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/configuring-activity-management.html
 release: brazil
@@ -9,13 +9,15 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [configure]
 breadcrumb: [Sales automation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Configuring Activity Management
+# Configure Activity Management
 
-Install and configure the necessary plugins for enabling Activity Management features.
+Install and configure the necessary plugins for enabling Activity Management features to help customer-focused teams plan, execute, and track customer interactions across multiple channels.
 
-**Important:**
+**Warning:**
 
 To use personal email mailbox in Activity Management, you must install the User Mailbox Integration plugin \(com.glide.email.user\_mailbox.integration\) on your ServiceNow instance. For setup instructions, see [Personal corporate mailbox](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/personal-corporate-mailbox.md).
 
@@ -36,7 +38,7 @@ Install and configure the CRM Touchpoints application. It provides a unified sys
 
 ## Configuring CRM Outlook Add-in
 
-Install and configure the CRM Outlook Add-in application to make the ServiceNow CRM for Outlook add-in available to your users.
+Install and configure the CRM Outlook Add-in application to make it available to your users.
 
 1.  [Install CRM Outlook Add-in](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-crm-outlook-add-in.md)
 
@@ -55,7 +57,7 @@ Install and configure the CRM Outlook Add-in application to make the ServiceNow 
 
 Install and configure the AI sales activity association application to automatically link sales-related emails to existing CRM entities such as Lead, Opportunity, Account, or Contact.
 
-**Note:** Installing AI sales activity association also installs CRM Outlook Add-in as a dependency. This is useful when a sales representative wants to manually associate an email to a CRM entity which the agentic workflow missed or ignored for reasons such as missing CRM entity or lower confidence score.
+**Note:** Installing AI sales activity association also installs CRM Outlook Add-in as a dependency. This is useful when a sales representative must manually associate an email to a CRM entity which the agentic workflow missed or ignored for reasons such as missing CRM entity or lower confidence score.
 
 1.  [Install AI sales activity association](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-ai-sales-activity-association.md)
 

@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Assign the Vulnerability Response persona roles using Setup Assistant, Security Exposure Management Workspace personas and granular roles, Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage persona and granular roles for Vulnerability Response
@@ -30,15 +34,15 @@ Role required: admin
 
 1.  To manage granular roles for users and groups, choose one to continue.
 
-<table id="choicetable_m51_vw5_tlb"><thead><tr><th align="left" id="d48987e105">
+<table id="choicetable_m51_vw5_tlb"><thead><tr><th align="left" id="d49299e109">
 
 Option
 
-</th><th align="left" id="d48987e108">
+</th><th align="left" id="d49299e112">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d48987e114">
+</th></tr></thead><tbody><tr><td id="d49299e118">
 
 **Edit the granular roles for a user or group**
 
@@ -46,7 +50,7 @@ Description
 
 Assign or remove granular roles for users or groups, or edit granular roles so that only select users within a group have expanded or limited permissions.An example follows the table.
 
-</td></tr><tr><td id="d48987e126">
+</td></tr><tr><td id="d49299e130">
 
 **Create a new role**
 

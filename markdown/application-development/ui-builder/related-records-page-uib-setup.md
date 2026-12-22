@@ -1,6 +1,6 @@
 ---
 title: Related records page template setup
-description: Related records is a page template that displays records in the contextual side panel related to the content in the main workspace. These records can be searched and filtered dynamically.Configure the properties for the body of the Related records page, which includes data source information for the records to display.Configure the heading component used in the Related records shared page.Configure the various iconic button components used in the Related records shared page.Configure the input component used in the Related records shared page.Configure the filter dropdown component included in the Related records page.Configure the contents of the data set component used to show records in the Related records shared page.Select event handlers to configure the actions \(events\) provided in the Related records page.
+description: is a page template that displays records in the contextual side panel related to the content in the main workspace. These records can be searched and filtered dynamically.Configure the properties for the body of the page, which includes data source information for the records to display.Configure the heading component used in the shared page.Configure the various iconic button components used in the shared page.Configure the input component used in the shared page.Configure the filter dropdown component included in the page.Configure the contents of the data set component used to show records in the shared page.Select event handlers to configure the actions \(events\) provided in the page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/related-records-page-uib-setup.html
 release: brazil
@@ -10,13 +10,29 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 16
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Related records page template setup
 
-Related records is a page template that displays records in the contextual side panel related to the content in the main workspace. These records can be searched and filtered dynamically.
+ is a page template that displays records in the contextual side panel related to the content in the main workspace. These records can be searched and filtered dynamically.
 
-Pages are built in UI Builder using a template. For instructions on accessing UIB and selecting the Related records page template, see [Related records shared page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/related-records-shared-page.md).
+Pages are built in UI Builder using a template. For instructions on accessing UIB and selecting the  page template, see [Related records shared page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/related-records-shared-page.md).
 
 ## How to use the template
 
@@ -37,13 +53,13 @@ For instructions on overriding the page layout using the Layout panel, see [Layo
 
 ## General page properties
 
-Configure the properties for the body of the Related records page, which includes data source information for the records to display.
+Configure the properties for the body of the  page, which includes data source information for the records to display.
 
 ### Selecting the component in the page
 
 You can open the Config panel for the page template by selecting **Body** from the content tree.
 
-\[Omitted image "related-rec-body-tree.png"\] Alt text: Body of the Related records page selected in the content tree for configuration
+\[Omitted image "image.related-rec-body-tree"\] Alt text: Body of the page selected in the content tree for configuration
 
 ### Property definitions
 
@@ -149,14 +165,14 @@ Determines if a parent page handles notifications. When set to **true**, all eve
 </td></tr></tbody>
 </table>## Heading component properties
 
-Configure the heading component used in the Related records shared page.
+Configure the heading component used in the  shared page.
 
 ### Selecting the component in the page
 
 Open the Config panel for the heading component using either of these methods:
 
--   Select **Heading 1** in the content tree.\[Omitted image "related-rec-heading-tree.png"\] Alt text: The heading component selected for configuration in the content tree
--   Select the heading component in the page.\[Omitted image "related-rec-heading.png"\] Alt text: The heading component selected for configuration on the page
+-   Select **Heading 1** in the content tree.\[Omitted image "image.related-rec-heading-tree"\] Alt text: The heading component selected for configuration in the content tree
+-   Select the heading component in the page.\[Omitted image "image.related-rec-heading"\] Alt text: The heading component selected for configuration on the page
 
 ### Property definitions
 
@@ -213,20 +229,20 @@ Removes the bottom margin of the heading when set to **true**.Default: **false**
 </td></tr></tbody>
 </table>## Iconic button properties
 
-Configure the various iconic button components used in the Related records shared page.
+Configure the various iconic button components used in the  shared page.
 
 ### Selecting the iconic button to configure
 
 You can open the Config panel for an iconic button by selecting the component in the page or in the content tree. You can add additional components in the empty slots where indicated. For more information about this component, see [Button iconic](https://developer.servicenow.com/dev.do#!/reference/now-experience/utah/now-components/now-button-iconic/usage).
 
-The Related records page uses iconic buttons to perform these actions:
+The  page uses iconic buttons to perform these actions:
 
 |Action|Icon|Content tree selection|
 |------|----|----------------------|
-|Open a record list|\[Omitted image "related-rec-open-icon.png"\] Alt text: Shows button iconic component in the related records page that creates a new record|\[Omitted image "related-rec-button-iconic-tree.png"\] Alt text: Highlighted name of the iconic button in the content tree that opens a record list|
-|Execute a search|\[Omitted image "related-rec-search-icon.png"\] Alt text: Shows button iconic component in the related records page that executes a search|\[Omitted image "related-rec-search-icon-tree.png"\] Alt text: Highlighted name of the iconic button in the content tree that executes a search|
-|Open the filter dropdown|\[Omitted image "related-rec-filter-icon.png"\] Alt text: Shows the icon used to trigger the filter dropdownThe default trigger is the sliders icon. To replace this icon select the **Add component** link to choose a different icon. Your choice replaces the default icon and the placeholder. The click behavior and other functionality is automatically maintained for your custom trigger.|\[Omitted image "related-rec-filter-add-trigger.png"\] Alt text: Shows the link for adding a filter trigger in the content tree|
-|Create a new record|\[Omitted image "related-rec-add-record-icon.png"\] Alt text: Shows button iconic component in the related records page that adds a record|\[Omitted image "related-rec-add-icon-tree.png"\] Alt text: Highlighted name of the iconic button in the content tree that creates a new record|
+|Open a record list|\[Omitted image "image.related-rec-open-icon"\] Alt text: Shows button iconic component in the related records page that creates a new record|\[Omitted image "image.related-rec-button-iconic-tree"\] Alt text: Highlighted name of the iconic button in the content tree that opens a record list|
+|Execute a search|\[Omitted image "image.related-rec-search-icon"\] Alt text: Shows button iconic component in the related records page that executes a search|\[Omitted image "image.related-rec-search-icon-tree"\] Alt text: Highlighted name of the iconic button in the content tree that executes a search|
+|Open the filter dropdown|\[Omitted image "image.related-rec-filter-icon"\] Alt text: Shows the icon used to trigger the filter dropdownThe default trigger is the sliders icon. To replace this icon select the **Add component** link to choose a different icon. Your choice replaces the default icon and the placeholder. The click behavior and other functionality is automatically maintained for your custom trigger.|\[Omitted image "image.related-rec-filter-add-trigger"\] Alt text: Shows the link for adding a filter trigger in the content tree|
+|Create a new record|\[Omitted image "image.related-rec-add-record-icon"\] Alt text: Shows button iconic component in the related records page that adds a record|\[Omitted image "image.related-rec-add-icon-tree"\] Alt text: Highlighted name of the iconic button in the content tree that creates a new record|
 
 ### Property definitions
 
@@ -315,14 +331,14 @@ For details about ARIA attributes, see [https://www.w3.org/TR/wai-aria-1.1/\#but
 </td></tr></tbody>
 </table>## Input component properties
 
-Configure the input component used in the Related records shared page.
+Configure the input component used in the  shared page.
 
 ### Selecting the component to configure
 
 You can open the Config panel for the input component using either of these methods:
 
--   Select **Input 1** in the content tree.\[Omitted image "related-rec-search-input-tree.png"\] Alt text: Shows the input component selected for configuration in the content tree
--   Select the button iconic component in the page.\[Omitted image "related-rec-search-input.png"\] Alt text: Shows the input component selected for configuration on the page
+-   Select **Input 1** in the content tree.\[Omitted image "image.related-rec-search-input-tree"\] Alt text: Shows the input component selected for configuration in the content tree
+-   Select the button iconic component in the page.\[Omitted image "image.related-rec-search-input"\] Alt text: Shows the input component selected for configuration on the page
 
 ### Property definitions
 
@@ -499,11 +515,11 @@ This property is not intended for use in the related records page, and the value
 </td></tr></tbody>
 </table>## Dropdown filter component properties
 
-Configure the filter dropdown component included in the Related records page.
+Configure the filter dropdown component included in the  page.
 
 ### Selecting the component in the page
 
-You can open the Config panel for the dropdown component that contains filtering options by selecting **Filters** from the content tree. \[Omitted image "related-rec-filter-tree.png"\] Alt text: Filter component selected in the content tree
+You can open the Config panel for the dropdown component that contains filtering options by selecting **Filters** from the content tree. \[Omitted image "image.related-rec-filter-tree"\] Alt text: Filter component selected in the content tree
 
 ### Property definitions
 
@@ -681,14 +697,14 @@ Property inherited from the component that isn't used in this page template.
 </td></tr></tbody>
 </table>## Data set component properties
 
-Configure the contents of the data set component used to show records in the Related records shared page.
+Configure the contents of the data set component used to show records in the  shared page.
 
 ### Selecting the component in the page
 
 You can open the Config panel for the data set component using either of these methods:
 
--   Select **Data set 1** in the content tree.\[Omitted image "related-rec-data-set-tree.png"\] Alt text: Highlights the name of the component in the content tree that contains the record cards in the Related records page
--   Select the data set container in the page.\[Omitted image "related-rec-data-set.png"\] Alt text: Outlines the data set container for the record cards in the Related records page
+-   Select **Data set 1** in the content tree.\[Omitted image "image.related-rec-data-set-tree"\] Alt text: Highlights the name of the component in the content tree that contains the record cards in the page
+-   Select the data set container in the page.\[Omitted image "image.related-rec-data-set"\] Alt text: Outlines the data set container for the record cards in the page
 
 ### Property definitions
 
@@ -821,15 +837,15 @@ Contains the data needed for dynamic declarative action event mapping.
 </td></tr></tbody>
 </table>## Events used in the related records page
 
-Select event handlers to configure the actions \(events\) provided in the Related records page.
+Select event handlers to configure the actions \(events\) provided in the  page.
 
 ### Event handlers
 
-Event handlers work with data resources to link the page template actions to the data you want to display to your users. Expand an event in the list and add one or more event handlers. For information about handlers, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the page template actions to the data you want to display to your users. Expand an event in the list and add one or more event handlers. For information about handlers, see .
 
 ### Body events
 
-These events are triggered at the top level of the page.\[Omitted image "related-rec-body-events.png"\] Alt text: Events for the body of the Related records page template
+These events are triggered at the top level of the page.\[Omitted image "image.related-rec-body-events"\] Alt text: Events for the body of the page template
 
 |Event|Description|
 |-----|-----------|
@@ -844,7 +860,7 @@ The heading component doesn't have configurable events.
 
 ### Button iconic events
 
-\[Omitted image "related-rec-button-iconic-events.png"\] Alt text: Shows events list for iconic buttons in the Related records page
+\[Omitted image "image.related-rec-button-iconic-events"\] Alt text: Shows events list for iconic buttons in the page
 
 |Event|Description|
 |-----|-----------|
@@ -852,7 +868,7 @@ The heading component doesn't have configurable events.
 
 ### Input events
 
-\[Omitted image "related-rec-search-input-events.png"\] Alt text: Displays the events for the search input component in the Related recordspage template
+\[Omitted image "image.related-rec-search-input-events"\] Alt text: Displays the events for the search input component in the page template
 
 <table id="table_vxy_t2g_rpb"><thead><tr><th>
 
@@ -895,7 +911,7 @@ The user enters data in the field by typing or pasting text. The system does not
 </td></tr></tbody>
 </table>### Filter events
 
-\[Omitted image "related-rec-filter-events.png"\] Alt text: Shows events list for the filter dropdown in the Related records page
+\[Omitted image "image.related-rec-filter-events"\] Alt text: Shows events list for the filter dropdown in the page
 
 <table id="table_jtt_yqb_rpb"><thead><tr><th>
 
@@ -933,7 +949,7 @@ The user selects a dropdown item. The event contains a reference to the clicked 
 </td></tr></tbody>
 </table>### Data set events
 
-\[Omitted image "related-rec-data-set-events.png"\] Alt text: Shows events list for the data set component in the Related records page
+\[Omitted image "image.related-rec-data-set-events"\] Alt text: Shows events list for the data set component in the page
 
 <table id="table_ptl_2bg_rpb"><thead><tr><th>
 

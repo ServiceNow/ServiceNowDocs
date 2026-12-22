@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/create-staff-consumer-relationship.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-04"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
-breadcrumb: [Business Organizations, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Business Organizations, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a consumer staff relationship
@@ -48,5 +50,7 @@ Relationships are based on responsibilities. A responsibility definition describ
 7.  Select **Submit**.
 
     The relationship is added to the Consumer Staff Relationships related list.
+
+    **Note:** Saving the relationship doesn't grant access on its own. Access comes from responsibility access configurations whose relationship table is Consumer Team Member. The base system doesn't include one, so an administrator must create it. For more information, see [Creating a responsibility access configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/creating-responsibility-access-configuration.md).
 
 

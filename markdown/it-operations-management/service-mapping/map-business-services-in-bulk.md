@@ -1,6 +1,6 @@
 ---
-title: Map multiple application services suggested by classic Service Mapping
-description: You can map multiple application services identified and suggested by Service Mapping in a single operation. This method suits your organization if you do not have much information about application services.
+title: Map multiple service instances suggested by classic Service Mapping
+description: You can map multiple service instances identified and suggested by Service Mapping in a single operation. This method suits your organization if you do not have much information about service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-business-services-in-bulk.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
-breadcrumb: [Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Map multiple application services suggested by classic Service Mapping
+# Map multiple service instances suggested by classic Service Mapping
 
-You can map multiple application services identified and suggested by Service Mapping in a single operation. This method suits your organization if you do not have much information about application services.
+You can map multiple service instances identified and suggested by Service Mapping in a single operation. This method suits your organization if you do not have much information about service instances.
 
 ## Before you begin
 
@@ -24,7 +26,7 @@ Role required: service\_mapping\_admin
 
 You must have Service Mapping enabled to map or review service instances.
 
-Immediately after you complete the Service Mapping setup, Service Mapping automatically creates potential application services referred to as candidates:
+Immediately after you complete the Service Mapping setup, Service Mapping automatically creates potential service instances referred to as candidates:
 
 1.  Service Mapping extracts entries directly from load balancers on your network.
 
@@ -34,7 +36,7 @@ Immediately after you complete the Service Mapping setup, Service Mapping automa
 
     An entry point is a point where clients access a service instance. Service Mapping starts the mapping process from this point. For example, to map your electronic mailing service instance, define an IP address or host name of the email server as an entry point.
 
-3.  Service Mapping checks that potential entry points created from Netflow and VPC logs are unique and not in use by any existing application services to avoid duplication.
+3.  Service Mapping checks that potential entry points created from Netflow and VPC logs are unique and not in use by any existing service instances to avoid duplication.
 4.  Service Mapping creates a service instance candidate for each entry point.
 
     Not all candidate service instances correlate to actual service instances. Service Mapping filters out unlikely candidates using an algorithm. The algorithm evaluates parameters such as empty IP addresses, port numbers, and load balancer VIP hit counts below 1000. Service Mapping stores candidates in the Candidate Entry Point \[sa\_cand\_entry\_point\] table in the CMDB.
@@ -45,7 +47,7 @@ During the discovery and mapping process, Service Mapping creates a service inst
 You can further filter the list of candidates by selecting specific ones to include in or exclude from discovery. Mapping only selected candidates provides the following advantages:
 
 -   Reduces the discovery time
--   Minimizes the number of potential irrelevant application services
+-   Minimizes the number of potential irrelevant service instances
 
 You can remove the unwanted candidates from the list using these methods either by filtering them out or deleting them from the Candidate Entry Point \[sa\_cand\_entry\_point\] table. In both cases, you can bring hidden or deleted candidates back to the list.
 
@@ -69,9 +71,9 @@ You can remove the unwanted candidates from the list using these methods either 
 
         For example, configure missing credentials.
 
-3.  To map all application services suggested by Service Mapping, click **Discover All** or select them individually under the Action on selected rows button then click **Discover Selected**.
+3.  To map all service instances suggested by Service Mapping, click **Discover All** or select them individually under the Action on selected rows button then click **Discover Selected**.
 
-4.  To map selected application services suggested by Service Mapping:
+4.  To map selected service instances suggested by Service Mapping:
 
     1.  Click **Additional options** under the **Map** tile.
 
@@ -83,13 +85,13 @@ You can remove the unwanted candidates from the list using these methods either 
 
         The candidate list shows candidates with the source attribute **netstat**.
 
-    4.  Review the list of candidates to decide which ones you want to discover as application services.
+    4.  Review the list of candidates to decide which ones you want to discover as service instances.
 
-    5.  Create application services from the relevant candidates:
+    5.  Create service instances from the relevant candidates:
 
 <table id="table_sp1_1cn_j2b"><tbody><tr><td>
 
-If you want to create application services from most of the candidates
+If you want to create service instances from most of the candidates
 
 </td><td>
 
@@ -110,7 +112,7 @@ The irrelevant candidates are removed from the Candidate Entry Point \[sa\_cand\
 
 </td></tr><tr><td>
 
-If you want to create application services only from several candidates
+If you want to create service instances only from several candidates
 
 </td><td>
 
@@ -120,51 +122,51 @@ If you want to create application services only from several candidates
 
 
 </td></tr></tbody>
-</table>    Service Mapping starts discovery of all candidates and creates application services from them. If you have many candidates, the discovery may take some time.
+</table>    Service Mapping starts discovery of all candidates and creates service instances from them. If you have many candidates, the discovery may take some time.
 
-    After the discovery process finishes, application services, which Service Mapping discovered without errors and with at least one discovered CI, appear under the **Approve** tile. application services discovered with errors appear under the **Fix** tile.
+    After the discovery process finishes, service instances, which Service Mapping discovered without errors and with at least one discovered CI, appear under the **Approve** tile. Service instances discovered with errors appear under the **Fix** tile.
 
 
 ## What to do next
 
--   If the connection suggestions feature is enabled, Service Mapping does not automatically add any traffic-based connections to application services, providing suggestions instead. [Manage CI connections in bulk using suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/manipulate-connections-suggestions-in-bulk.md).
--   Fix application services discovered with errors. For more information, see [Fix application service errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md).
--   Review the list of created application services. If Service Mapping did not create some application services during bulk mapping as you expected, create them manually as described in [Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
--   Send application services discovered without errors to their respective owners for approval. For more information, see [Send application service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/send-business-service-for-review.md).
+-   If the connection suggestions feature is enabled, Service Mapping does not automatically add any traffic-based connections to service instances, providing suggestions instead. [Manage CI connections in bulk using suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/manipulate-connections-suggestions-in-bulk.md).
+-   Fix service instances discovered with errors. For more information, see [Fix service instance errors in bulk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/fix-bus-serv-errors-by-category.md).
+-   Review the list of created service instances. If Service Mapping did not create some service instances during bulk mapping as you expected, create them manually as described in [Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md).
+-   Send service instances discovered without errors to their respective owners for approval. For more information, see [Send service maps for review](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/send-business-service-for-review.md).
 -   Make sure that the service instances aren't too large:
 
     -   Service Mapping doesn't offer to view CI list instead of a map for a service instance.
     -   There is no discovery message indicating that the service instance is too large: **The map does not display the entire service, because it is too large. The number of CI connections exceeded the allowed maximum.**
-    If some application services are too large, resolve the service size issue:
+    If some service instances are too large, resolve the service size issue:
 
     -   If you use customized discovery patterns and mapping results in very large service instances, modify the patterns so that they don't map irrelevant CIs.
     -   [Split the service into smaller services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/add-segment-to-business-service-map.md).
 
 -   **[Manage CI connections in bulk using suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/manipulate-connections-suggestions-in-bulk.md)**  
-If the discovery based on Predictive Intelligence is enabled, the newly mapped application services include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered application services to reflect your decisions.
--   **[Add CIs to application services using connection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/add-cis-connection-rules-multiple.md)**  
-Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple application services.
+If the discovery based on Predictive Intelligence is enabled, the newly mapped service instances include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered service instances to reflect your decisions.
+-   **[Add CIs to service instances using connection rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/add-cis-connection-rules-multiple.md)**  
+Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Create rules that add CIs to multiple service instances.
 
-**Parent Topic:**[Application service mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
+**Parent Topic:**[Service instance mapping using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/c_DefineMapBusinessServices.md)
 
 **Related topics**  
 
 
-[Map application services using tags with classic Service Mapping]()
+[Map service instances using tags with classic Service Mapping]()
 
-[Map multiple application services from a CSV file using classic Service Mapping]()
+[Map multiple service instances from a CSV file using classic Service Mapping]()
 
-[Map a single application service using classic Service Mapping]()
+[Map a single service instance using classic Service Mapping]()
 
-[Fix application service errors in bulk]()
+[Fix service instance errors in bulk]()
 
-[Fix errors in individual application service maps]()
+[Fix errors in individual service maps]()
 
-[Review and approval of application service maps]()
+[Review and approval of service maps]()
 
-[Fine-tune application services to implement owner requests]()
+[Fine-tune service instances]()
 
-[Application service completion]()
+[Service instance completion]()
 
-[Application service analysis and maintenance using classic Service Mapping]()
+[Service instance analysis and maintenance using classic Service Mapping]()
 

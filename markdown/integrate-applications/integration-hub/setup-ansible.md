@@ -7,9 +7,15 @@ release: brazil
 product: Integration Hub
 classification: integration-hub
 topic_type: task
-last_updated: "2026-08-03"
-reading_time_minutes: 3
+last_updated: "2026-12-14"
+reading_time_minutes: 4
 breadcrumb: [Ansible Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up the Ansible spoke
@@ -22,7 +28,7 @@ Integrate your ServiceNow instance and Ansible Tower to automate Ansible spoke a
 -   Activate the Ansible spoke.
 -   Role required: admin.
 
-**Note:** Ansible spoke supports MID Server from v2.4.0 onwards. If you are using a previous version of the spoke and want to use MID Server, upgrade to the latest version of Ansible spoke and delete the existing connection and credential record.
+**Note:** Ansible spoke supports MID Server from v2.4.0 onwards. OAuth 2.0 authentication with a MID Server works on Ansible Spoke v2.4.0 onwards. If you are using a previous version of the spoke, upgrade to the latest version of Ansible spoke and delete the existing connection and credential record.
 
 To delete the existing connection and credential record:
 
@@ -130,4 +136,19 @@ Ensure you have set up an OAuth application on the Ansible Tower instance.
 
     The OAuth application authenticates the connection request and provides a temporary token to access the Ansible Tower instance.
 
+
+### What to do next
+
+**Version** under connection **Attributes** is set `v2` by default and this applicable if you are using Ansible AAP versions prior to 2.5.
+
+However, if you are Ansible AAP version 2.5 and above, you must change the **controller/v2**.
+
+1.  Navigate to **All** &gt; **IntegrationHub** &gt; **Connection &amp; Credential Aliases**.
+2.  Locate the default **AnisbleTowerAlias** record and open it.
+3.  Under **Connections** tab, open the default HTTP\(s\) connection.
+4.  Under the **Attributes** tab, update the value of **Version** to `controller/v2`.
+
+    \[Omitted image "ansible-attributes.png"\] Alt text: Edit version.
+
+5.  Right-click the form header and click **Save**.
 

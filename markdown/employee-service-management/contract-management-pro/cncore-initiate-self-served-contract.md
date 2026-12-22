@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-20"
 reading_time_minutes: 2
 breadcrumb: [Parent-linked contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate an own paper contract request
@@ -24,7 +26,7 @@ Before submitting a contract request, verify the following configurations are av
 -   Published contract template
 -   Contract template rule
 
-For more information, see [Create a contract type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-create-contract-type.md), [Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md), and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
+For more information, see [Create a contract type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-create-contract-type.md), [Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md), and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
 
 Role required: sn\_cm\_core.contract\_user or sn\_cm\_core.contract\_fulfiller
 

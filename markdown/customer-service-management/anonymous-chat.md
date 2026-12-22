@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Administer, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Anonymous chat
@@ -24,7 +26,7 @@ Setting up the anonymous chat feature involves the following steps.
 2.  Modify the default anonymous chat record producer or create a new record producer.
 3.  Create one matching rule for each agent queue.
 4.  Configure anonymous chat properties.
-5.  If necessary, modify the Connect actions to provide the desired functionality for consumer service agents in chat conversations. The anonymous chat feature includes these actions: **Create Case for Guest** and **Create Consumer and Case for Guest**. For more information, see [Administer Connect actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_AdministerConnectActions.md).
+5.  If necessary, modify the Connect actions to provide the desired functionality for consumer service agents in chat conversations. The anonymous chat feature includes these actions: **Create Case for Guest** and **Create Consumer and Case for Guest**. For more information, see Administer Connect actions.
 
 ## Anonymous chat plugins
 
@@ -91,7 +93,7 @@ Message shown to user when rate limit for guest conversations is breached. -   T
 
 [Record Producer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_RecordProducer.md)
 
-[Connect Support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_ConnectSupport.md)
+[bundle-platcap.c_ConnectSupport]
 
 [Routing and assigning customer service cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/c_CaseRouting.md)
 

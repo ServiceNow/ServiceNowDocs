@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure Hardware Model Normalization, Integrations and advanced configuration, Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Normalize hardware and consumable models
@@ -30,15 +32,15 @@ Role required: admin, asset, or model\_manager
 
 1.  Create a hardware or consumable model.
 
-<table id="choicetable_k4b_k1j_pdc"><thead><tr><th align="left" id="d135330e78">
+<table id="choicetable_k4b_k1j_pdc"><thead><tr><th align="left" id="d137803e80">
 
 Interface
 
-</th><th align="left" id="d135330e81">
+</th><th align="left" id="d137803e83">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d135330e89">
+</th></tr></thead><tbody><tr><td id="d137803e91">
 
 **Hardware Asset Workspace**
 
@@ -53,7 +55,7 @@ Action
 5.  Select **Save**.
 
 
-</td></tr><tr><td id="d135330e162">
+</td></tr><tr><td id="d137803e164">
 
 **Core UI**
 
@@ -67,7 +69,7 @@ Action
 4.  Select **Save**.
 
 
-</td></tr><tr><td id="d135330e231">
+</td></tr><tr><td id="d137803e233">
 
 ****
 
@@ -80,15 +82,15 @@ Action
 
 2.  If the status is Partially Normalized, Manufacturer Normalized, or Match Not Found, normalize your model manually.
 
-<table id="choicetable_yqq_h2j_pdc"><thead><tr><th align="left" id="d135330e267">
+<table id="choicetable_yqq_h2j_pdc"><thead><tr><th align="left" id="d137803e269">
 
 Interface
 
-</th><th align="left" id="d135330e270">
+</th><th align="left" id="d137803e272">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d135330e278">
+</th></tr></thead><tbody><tr><td id="d137803e280">
 
 **Hardware Asset Workspace**
 
@@ -102,7 +104,7 @@ Action
 4.  Select **Normalize**.
 
 
-</td></tr><tr><td id="d135330e338">
+</td></tr><tr><td id="d137803e340">
 
 **Core UI**
 
@@ -110,7 +112,7 @@ Action
 
 Select the **Normalized** section and **Consumable Model Fields** section to normalize the model manually.
 
-</td></tr><tr><td id="d135330e355">
+</td></tr><tr><td id="d137803e357">
 
 ****
 

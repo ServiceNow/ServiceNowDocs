@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add an issue for a compliance case
@@ -30,15 +32,15 @@ Role required: sn\_compliance\_ws.corporate\_compliance\_analyst
 
 4.  Open the case that you want to add an issue to and then select one of the following options.
 
-<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d225750e101">
+<table id="choicetable_d5s_yl5_yvb"><thead><tr><th align="left" id="d228598e103">
 
 Option
 
-</th><th align="left" id="d225750e104">
+</th><th align="left" id="d228598e106">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d225750e110">
+</th></tr></thead><tbody><tr><td id="d228598e112">
 
 **To add an existing issue**
 
@@ -49,7 +51,7 @@ Action
 3.  Select **Add**.
 
 
-</td></tr><tr><td id="d225750e136">
+</td></tr><tr><td id="d228598e138">
 
 **To create an issue**
 

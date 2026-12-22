@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [SAFe entities, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define a story in SAFe
@@ -24,15 +26,15 @@ Role required: safe\_sprint\_planner, safe\_art\_user, safe\_scrum\_master, safe
 
 1.  Create a story using either of the following options.
 
-<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d105941e63">
+<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d107737e65">
 
 Option
 
-</th><th align="left" id="d105941e66">
+</th><th align="left" id="d107737e68">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d105941e72">
+</th></tr></thead><tbody><tr><td id="d107737e74">
 
 **From the Story module**
 
@@ -42,7 +44,7 @@ Steps
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d105941e102">
+</td></tr><tr><td id="d107737e104">
 
 **From the SAFe stories related list**
 

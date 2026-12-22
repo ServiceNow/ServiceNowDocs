@@ -11,6 +11,8 @@ last_updated: "2025-01-07"
 reading_time_minutes: 2
 keywords: [step-to-job mapping, Ansible jobs, resolution steps, automation mapping]
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Map Ansible jobs to resolution steps

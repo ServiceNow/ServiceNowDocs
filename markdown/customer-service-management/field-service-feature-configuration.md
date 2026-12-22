@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Engagement Messenger reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field service feature configuration
@@ -34,6 +36,6 @@ To enable this functionality, ensure that you meet the following criteria:
 -   Activate the Field Service Management - Customer Experience plugin \(com.snc.fsm\_customer\_experience\).
 -   Enable the **Geolocation tracked** field in the sys\_user table for all your field service agents who would be assigned to the customer work orders.
 
-    For more information, see [Location tracking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/r_LocationTracking.md).
+    For more information, see Location tracking.
 
 

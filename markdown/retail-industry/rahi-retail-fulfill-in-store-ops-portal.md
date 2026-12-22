@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2026-09-30"
 reading_time_minutes: 2
 breadcrumb: [Create and manage store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Fulfill In-store operations cases and tasks on the Retail Portal

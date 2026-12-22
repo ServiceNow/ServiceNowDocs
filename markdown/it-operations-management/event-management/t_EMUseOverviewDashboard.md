@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use the Event Management overview dashboard
@@ -31,5 +33,5 @@ The AIOps dashboards offer comprehensive visualizations of critical operational 
 **Related topics**  
 
 
-[bundle-par.c_performanceAnalyticsAndReporting]
+[Performance Analytics and Reporting](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_performanceAnalyticsAndReporting.md)
 

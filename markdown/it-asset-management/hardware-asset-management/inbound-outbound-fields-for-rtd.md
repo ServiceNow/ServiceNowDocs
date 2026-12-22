@@ -8,8 +8,10 @@ product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Reference, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remote task definition inbound and outbound fields

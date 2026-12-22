@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-19"
 reading_time_minutes: 1
 breadcrumb: [Add a Microsoft Copilot integration, Integrating with AI providers, Configure, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Microsoft Copilot integration
@@ -36,7 +38,7 @@ Create an integration for each Copilot account that you want to monitor.
 
 2.  From the navigation panel of the AI Cost Management application, navigate to **Settings** &gt; **Integrations**.
 
-3.  Select **Add integration** and then select **Copilot**.
+3.  Select **Add integration** and then select **Microsoft Copilot**.
 
 4.  In the Add Microsoft Copilot account window, fill in the fields.
 

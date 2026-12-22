@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Studio release notes
-description: The ServiceNow ServiceNow Studio application provides a unified experience for all ServiceNow development activities, enabling admins and developers to extend base system solutions and create custom apps. See the following sections for release notes by version.ServiceNow Studio was enhanced and updated in the October release with updated tracking for update sets and source control changes and persistent versioning for ServiceNow Studio used without Build Agent.ServiceNow Studio was enhanced and updated in the September release with an agentic-first, simplified interface for development, and a configurable activity bar.
+description: The ServiceNow ServiceNow Studio application provides a unified experience for all ServiceNow development activities, enabling admins and developers to extend base system solutions and create custom apps. See the following sections for release notes by version.ServiceNow Studio was updated with the ability to edit an application scope name and accessibility improvements in the source control menu.ServiceNow Studio was enhanced and updated in the October release with updated tracking for update sets and source control changes and persistent versioning for ServiceNow Studio used without Build Agent.ServiceNow Studio was enhanced and updated in the September release with an agentic-first, simplified interface for development, and a configurable activity bar.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/servicenow-studio-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # ServiceNow Studio release notes
@@ -30,6 +30,21 @@ See [ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowD
 
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/build-automate-rn-landing.md)
+
+## Version 30.2.0
+
+ServiceNow Studio was updated with the ability to edit an application scope name and accessibility improvements in the source control menu.
+
+### What's changed
+
+-   **[Create an application in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-an-application-in-servicenow-studio.md)**
+
+    The scope name for an application is editable during the app creation process.
+
+-   **[Source control integration in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/source-control-integration.md)**
+
+    The source control panel in ServiceNow Studio was updated to address accessibility issues found during accessibility testing.
+
 
 ## Version 30.1.3
 

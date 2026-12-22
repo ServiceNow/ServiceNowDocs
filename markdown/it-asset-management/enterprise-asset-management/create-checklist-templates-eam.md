@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage work orders for your enterprise assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a checklist template for your Enterprise Asset Management work orders
@@ -32,15 +34,15 @@ You can either copy from an existing checklist template and edit and add more ch
 
 3.  In the **Create checklist template** dialog box, fill in the fields.
 
-<table id="choicetable_yjr_z2v_21c"><thead><tr><th align="left" id="d269617e91">
+<table id="choicetable_yjr_z2v_21c"><thead><tr><th align="left" id="d276062e93">
 
 Field
 
-</th><th align="left" id="d269617e94">
+</th><th align="left" id="d276062e96">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d269617e100">
+</th></tr></thead><tbody><tr><td id="d276062e102">
 
 **Name**
 
@@ -48,7 +50,7 @@ Description
 
 Name of the checklist template.
 
-</td></tr><tr><td id="d269617e109">
+</td></tr><tr><td id="d276062e111">
 
 **Copy from template**
 
@@ -56,7 +58,7 @@ Name of the checklist template.
 
 List of existing templates that you can copy from.
 
-</td></tr><tr><td id="d269617e118">
+</td></tr><tr><td id="d276062e120">
 
 **Checklist items**
 

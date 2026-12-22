@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure HR Service Delivery Integration with Magnit, HR Service Delivery Integration with Magnit, Integration of HR Service Delivery with third-party systems, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Map Magnit tasks

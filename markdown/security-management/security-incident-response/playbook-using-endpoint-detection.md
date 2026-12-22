@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Playbook for Endpoint Detection, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the Endpoint Detection playbook
@@ -27,17 +31,17 @@ Make sure you have installed Security Operations Spoke \(`sn_sec_spoke`\).
 
 ## Procedure
 
-1.  When the playbook is triggered and starts executing, in Action 1, you need to verify if the file or hash is malicious by analyzing the Threat lookup results in SIR and gathering intel from VirusTotal, WildFire, ThreatCrowd, etc.
+1.  When the playbook is triggered and starts executing, in Action 1, verify if the file or hash is malicious by analyzing the Threat lookup results in SIR and gathering intel from VirusTotal, WildFire, ThreatCrowd, etc.
 
-2.  In Action 2, you need to check whether the file or hash is malicious or not.
+2.  In Action 2, check whether the file or hash is malicious or not.
 
 3.  In Action 3, if the file or hash is malicious, perform the following actions:
 
-    1.  In Action 4, you need to identify the application or the process being detected as a threat and gather information about the detection reasoning to proceed further on to safe listing.
+    1.  In Action 4, identify the application or the process being detected as a threat and gather information about the detection reasoning to proceed further on to safe listing.
 
-    2.  In Action 5, you need to check whether the application is from a trusted source \(For example, Microsoft, Adobe, or other well-known software vendors\).
+    2.  In Action 5, check whether the application is from a trusted source \(For example, Microsoft, Adobe, or other well-known software vendors\).
 
-    3.  In Action 6, if the application is from a trusted source, then you need to take action on the CrowdStrike Falcon alerts.
+    3.  In Action 6, if the application is from a trusted source, then take action on the CrowdStrike Falcon alerts.
 
     4.  In Action 7, perform the following actions:
 
@@ -48,7 +52,7 @@ Make sure you have installed Security Operations Spoke \(`sn_sec_spoke`\).
 
             **Note:** Choose the **Never Block** option carefully, as only certain hosts may be allowed to use the application with a valid business justification. However, additional alertings may need to be set up for other hosts.
 
-    5.  In Action 8, if the application isn’t from a trusted source, then you need to choose whether you want to waive the file or application from the device locally.
+    5.  In Action 8, if the application isn’t from a trusted source, then choose whether you want to waive the file or application from the device locally.
 
         In Action 10, if you want to waive the file or application from the device locally, perform the following actions:
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request SaaS License Management
@@ -79,8 +81,6 @@ User roles and tables are installed with SaaS License Management. Demo data is a
 
 
 [SaaS License Management setup for large companies]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

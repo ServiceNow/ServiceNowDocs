@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Patterns]
 breadcrumb: [Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Oracle Cloud Infrastructure \(OCI\) discovery
@@ -93,8 +95,10 @@ Discovery and Service Mapping Patterns finds sub accounts \(compartments\) in yo
 Discovery and Service Mapping Patterns finds OCI subnets in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[OCI virtual machine pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-vm-pattern.md)**  
 Discovery and Service Mapping Patterns finds OCI virtual machines \(VMs\) in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+-   **[Oracle Exadata and OCI databases discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-exadata-database-pattern.md)**  
+Discovery and Service Mapping Patterns finds Oracle Exadata databases and OCI databases in your environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 -   **[Oracle Exadata cloud as a service pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/oracle-exadata-pattern.md)**  
-Discovery and Service Mapping Patterns finds Oracle Exadata resources in your OCI environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
+Discovery and Service Mapping Patterns finds Oracle Exadata infrastructures, database \(DB\) servers, clusters, cluster nodes, DB homes, and database instances in your cloud environment. Discovering some of these resources might require updating to the latest version of the Discovery and Service Mapping Patterns application from the ServiceNow Store.
 
 **Parent Topic:**[Available cloud discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns-cloud.md)
 

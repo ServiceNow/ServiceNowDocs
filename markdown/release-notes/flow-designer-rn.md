@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [flows, subflows, actions]
-breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Workflow Studio release notes, App development and low-code release notes, Product release notes]
 ---
 
 # Flows, subflows, and actions release notes
@@ -39,6 +39,8 @@ See [Workflow Studio flows, subflows, and actions](https://raw.githubusercontent
 
 -   **[Brazil Early Availability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/flow-designer-rn-2026-09.md)**  
 The Brazil Early Availability release introduces the flow troubleshooting agent, input modification during flow debugging, and an enhanced Workflow Studio flow designer experience.
+-   **[Brazil Patch 4](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/flow-designer-rn-2026-12.md)**  
+The Brazil Patch 4 release deprecates a workflow action.
 
 **Parent Topic:**[Workflow Studio release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/workflow-studio-rn-landing.md)
 

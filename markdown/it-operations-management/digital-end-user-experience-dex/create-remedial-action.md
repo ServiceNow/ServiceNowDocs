@@ -7,9 +7,11 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-10-23"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a remedial action
@@ -18,24 +20,24 @@ Create custom remedial actions from check definitions to resolve endpoint-relate
 
 ## Before you begin
 
-Role required: admin, dex\_admin
+Role required: sn\_dex.admin
 
 **Note:** To learn more about different remedial actions, see [Digital End-User Experience remedial actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/dex-diff-ra.md).
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Workspaces** &gt; **Services Operations Workspace** &gt; **DEX Administration**.
+1.  Navigate to **All** &gt; **Workspaces** &gt; **Service Operations Workspace** &gt; **DEX Administration**.
 
     \[Omitted video\] Description: Create remedial action
 
 2.  Select **Create new** in the Create Remedial Actions section.
 
-3.  Select **Create new** or **Map to an existing remedial action** according to the requirement.
+3.  Select **Create net new action** or **Map to an existing Remedial Action** according to the requirement.
 
     |Option|Description|
     |------|-----------|
     |**Create net new action**|Select this option to create a new remedial action from a check definition.|
-    |**Map to an existing remedial action**|Select this option when a remedial action exists for a particular operating system \(OS\) and you want to map the same action to another OS by selecting a check definition.|
+    |**Map to an existing Remedial Action**|Select this option when a remedial action exists for a particular operating system \(OS\) and you want to map the same action to another OS by selecting a check definition.|
 
 4.  If you're creating a new action, enter a name in the **Remedial action name** field.
 
@@ -51,11 +53,11 @@ Role required: admin, dex\_admin
 
     This setting indicates where the remedial action should be executed from the device health page or alert details.
 
-9.  Select the **Remedial Action** check box if it’s available for bulk remediation.
+9.  In the **Available for bulk remediation?** field, select **Yes** if the remedial action is available for bulk remediation.
 
 10. Select the operating system of the impacted device from the drop-down menu.
 
-11. Select the base check definition for this remedial action and select **Save**.
+11. In the **Select check definition** field, select the base check definition for this remedial action, and then select **Save**.
 
     **Note:**
 

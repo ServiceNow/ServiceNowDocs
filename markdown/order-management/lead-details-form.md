@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Lead Management reference, Sales automation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Lead details form
@@ -150,6 +152,8 @@ Current stage of the lead in the sales lifecycle. The available options are:-   
 -   Nurturing
 -   Qualified
 -   Disqualified
+
+**Note:** Changing the stage to Qualified does not run lead conversion. To qualify the lead, use Convert Lead in CRM workspace.
 
 </td></tr><tr><td>
 

@@ -1,6 +1,6 @@
 ---
-title: Recalculate previously created application services
-description: Recalculate application services after you refine the default configuration to control which CIs to include during the tag-based discovery process.
+title: Recalculate service instances
+description: Recalculate service instances after you refine the default configuration to control which CIs to include during the tag-based discovery process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/recalculate\_application\_services.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Tag-based discovery configuration, Advanced Service Mapping configuration, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Recalculate previously created application services
+# Recalculate service instances
 
-Recalculate application services after you refine the default configuration to control which CIs to include during the tag-based discovery process.
+Recalculate service instances after you refine the default configuration to control which CIs to include during the tag-based discovery process.
 
 ## Before you begin
 
@@ -28,7 +30,7 @@ Role required: service\_mapping\_admin
 
 1.  Navigate to **Service Mapping** &gt; **Services** &gt; **Application Services**.
 
-2.  Click the relevant application service.
+2.  Click the relevant service instance.
 
 3.  Click **Recalculate Service** under **Related Links**.
 

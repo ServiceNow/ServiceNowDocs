@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI skill, ServiceNow Otto, Gen AI, Generative AI, SPM, Strategic Portfolio Management, Demand summarization]
 breadcrumb: [Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Summarize demands with the demand summarization skill
@@ -20,8 +22,6 @@ Summarize demand records using the demand summarization skill. The skill reviews
 \[Omitted video\] Description: Summarize demands in the AI Overview tab using the demand summarization AI skill.
 
 ## Before you begin
-
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
 
 Role required: it\_demand\_user, it\_demand\_manager, sn\_ppm\_read
 

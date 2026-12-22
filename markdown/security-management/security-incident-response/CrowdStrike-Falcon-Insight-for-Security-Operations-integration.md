@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [CrowdStrike Falcon Insight, integration overview, security incident response]
 breadcrumb: [Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # CrowdStrike Falcon Insight integration
@@ -46,7 +51,7 @@ CrowdStrike Falcon Insight for Security Operations
 
 </td><td>
 
-[Getting started with the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md)
+[Prerequisites for the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md)
 
 </td></tr></tbody>
 </table>

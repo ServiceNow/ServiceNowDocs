@@ -1,5 +1,5 @@
 ---
-title: Configure an auto-populate value for a question in Catalog Builder
+title: Configure auto-populate value for a question in Catalog Builder
 description: Configure the value of a question to populate automatically whenever the value of another question of the reference type changes.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/service-catalog/config-auto-populate-value-for-question-cat-builder.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Create a question for a catalog item in Catalog Builder, Creating or editing catalog item template, Catalog Builder, Service Catalog, Manage service capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Configure an auto-populate value for a question in Catalog Builder
+# Configure auto-populate value for a question in Catalog Builder
 
 Configure the value of a question to populate automatically whenever the value of another question of the reference type changes.
 
@@ -22,7 +22,9 @@ Role required: catalog\_builder\_editor, catalog\_admin, or admin
 
 ## About this task
 
-In a catalog item, for example, you can set up the value of the “Name of the manager” question to auto-populate whenever the value of the “Select the requester” question changes.
+In catalog item, for example, you can set up value of the “Name of the manager” question to auto-populate whenever value of the “Select the requester” question changes.
+
+**Note:** Auto-populate applies only when the source field you select has the attribute present on the referenced record. If the attribute is missing, the question isn't populated.
 
 ## Procedure
 

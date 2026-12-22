@@ -11,6 +11,14 @@ last_updated: "2026-09-10"
 reading_time_minutes: 15
 keywords: [slack, integration profile, saas]
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Slack
@@ -177,15 +185,15 @@ If you’re using Software Asset Workspace, the option to create the Slack integ
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d311036e901">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d318326e909">
 
 Interface
 
-</th><th align="left" id="d311036e904">
+</th><th align="left" id="d318326e912">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d311036e910">
+</th></tr></thead><tbody><tr><td id="d318326e918">
 
 **Core UI**
 
@@ -196,7 +204,7 @@ Action
 3.  Select **Slack Enterprise Integration Profile**.
 
 
-</td></tr><tr><td id="d311036e952">
+</td></tr><tr><td id="d318326e960">
 
 **Software Asset Workspace**
 

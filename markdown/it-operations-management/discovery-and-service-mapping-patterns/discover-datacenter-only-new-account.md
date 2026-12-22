@@ -1,20 +1,22 @@
 ---
 title: Discover datacenters only for new cloud accounts
-description: If you have multiple cloud accounts and datacenters in AWS and Azure, you can discover datacenters for new cloud accounts only, instead of refreshing the entire list.
+description: If you have multiple cloud accounts and datacenters in AWS, Azure, and GCP, you can discover datacenters for new cloud accounts only, instead of refreshing the entire list.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/discovery-and-service-mapping-patterns/discover-datacenter-only-new-account.html
 release: brazil
 product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-26"
+reading_time_minutes: 2
 breadcrumb: [Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discover datacenters only for new cloud accounts
 
-If you have multiple cloud accounts and datacenters in AWS and Azure, you can discover datacenters for new cloud accounts only, instead of refreshing the entire list.
+If you have multiple cloud accounts and datacenters in AWS, Azure, and GCP, you can discover datacenters for new cloud accounts only, instead of refreshing the entire list.
 
 ## Before you begin
 
@@ -22,6 +24,16 @@ If you have multiple cloud accounts and datacenters in AWS and Azure, you can di
 -   Verify that the **glide.discovery.cdu.auto\_refresh\_sub\_accounts\_and\_ldcs** system property is set to true. For more information, see [Create Discovery schedules for cloud resources](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-manager.md).
 
 Role required: discovery\_admin
+
+## About this task
+
+When the `cloud.discovery.refresh_datacenter_for_new_member_account` system property is set to true, Discovery refreshes datacenters only for newly added accounts. If you enable a new region in an existing member account, a Discovery schedule that selects specific datacenters doesn't discover that region for the account. Schedules that include all datacenters and schedules for a single account aren't affected.
+
+To include the missing datacenter, edit and save the Discovery schedule again. For more information on Discovery schedules, see:
+
+-   [Create an AWS Discovery schedule in Discovery Admin Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-AWS-schedule-DAW.md)
+-   [Create an Azure Discovery schedule in Discovery Admin Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-azure-schedule-DAW.md)
+-   [Create a GCP Discovery schedule in Discovery Admin Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/create-gcp-schedule-DAW.md)
 
 ## Procedure
 
@@ -52,4 +64,6 @@ Either execute discovery immediately or wait until the predefined schedule trigg
 [AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 
 [Microsoft Azure Cloud discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/azure-cloud-discovery-patterns.md)
+
+[Google Cloud Platform \(GCP\) Cloud discovery using Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/gcp-cloud-discovery-patterns.md)
 

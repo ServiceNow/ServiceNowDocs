@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for CSM
-description: The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI-powered suite that brings generative and agentic AI to customer service channels- voice, chat, email, and web. Agents resolve issues faster with intelligent recommendations. Managers optimize team performance. Admins configure and govern AI workflows. ServiceNow Otto for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.There is MCP Server support in ServiceNow Otto for Customer Service Management \(CSM\).The Live Agent Assist AI agent is renamed to Live interaction recommendations AI agent. You can now view the live interaction recommendation sources directly in the ServiceNow Otto panel.
+description: The ServiceNow Otto for Customer Service Management \(CSM\) application is an AI-powered suite that brings generative and agentic AI to customer service channels- voice, chat, email, and web. Agents resolve issues faster with intelligent recommendations. Managers optimize team performance. Admins configure and govern AI workflows. ServiceNow Otto for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.AI assets for ServiceNow Otto for CSM are turned off by default.There is MCP Server support in ServiceNow Otto for Customer Service Management \(CSM\).The Live Agent Assist AI agent is renamed to Live interaction recommendations AI agent. You can now view the live interaction recommendation sources directly in the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/servicenow-otto-for-csm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-07"
-reading_time_minutes: 5
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 6
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # ServiceNow Otto for CSM
@@ -84,6 +84,17 @@ See [ServiceNow Otto for Customer Service Management \(CSM\)](https://raw.github
 
 
 **Parent Topic:**[Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/customer-service-mgmt-rn-landing.md)
+
+## Version 10.0
+
+AI assets for ServiceNow Otto for CSM are turned off by default.
+
+### What's changed
+
+-   **[AI assets turned off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-new.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be off by default. If you're actively using AI assets, those will remain on after the upgrade. To turn on generative AI skills, use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## Version 2.0
 

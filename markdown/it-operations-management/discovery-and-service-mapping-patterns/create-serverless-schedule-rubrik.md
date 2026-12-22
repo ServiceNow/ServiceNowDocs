@@ -11,6 +11,8 @@ last_updated: "2026-10-13"
 reading_time_minutes: 2
 keywords: [Rubrik discovery, serverless discovery]
 breadcrumb: [Rubrik Cluster, Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a serverless discovery schedule for Rubrik cluster discovery

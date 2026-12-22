@@ -1,5 +1,5 @@
 ---
-title: Log all outbound http request fields \[Removed in Security Center v1.3.2\]
+title: Log all outbound http request fields
 description: Configure the glide.outbound\_http.security.log.allow.all.fields property to false to prevent sensitive Outbound HTTP fields from being logged in plain text.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-log-all-outbound-http-request-fields.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Error handling and logging, Hardening settings, Platform Security]
 ---
 
-# Log all outbound http request fields \[Removed in Security Center v1.3.2\]
+# Log all outbound http request fields
 
 Configure the **glide.outbound\_http.security.log.allow.all.fields** property to false to prevent sensitive Outbound HTTP fields from being logged in plain text.
 

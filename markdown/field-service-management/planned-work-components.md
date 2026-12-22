@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Components installed with additional plugins, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Planned Work Management components
@@ -359,5 +361,11 @@ Planned Work Management uses the following system properties, which are located 
 **Related topics**  
 
 
+[Configuring Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configuring-planned-work-management.md)
+
 [Extension points in Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/extension-points-field-service.md)
+
+[Create a work order for the planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/creating-work-orders-from-planned-work.md)
+
+[Planned Work Management system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/planned_work_management_sys_properties.md)
 

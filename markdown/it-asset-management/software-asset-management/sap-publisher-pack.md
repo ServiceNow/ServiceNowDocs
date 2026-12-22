@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 13
+keywords: [SAP publisher pack, SAP license compliance, SAP named user, SAP engine measurement, Digital Access license, Full Usage Equivalent, User Subscription, SAP S/4HANA Cloud, SAP license reconciliation]
 breadcrumb: [Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management publisher pack for SAP
@@ -20,11 +23,11 @@ Use the Software Asset Management publisher pack for SAP to manage and optimize 
 
 **Note:** You can use the SAP publisher pack to manage and optimize licensing for SAP NetWeaver 7.4, SAP\_BASIS 740, and later versions.
 
-**Note:** To use the publisher pack, install the Software Asset Management Professional for SAP plugin \(com.sn\_samp\_sap\).
+**Note:** To use the publisher pack, install the Software Asset Management Professional for Software Asset Management Professional for SAP plugin \(com.sn\_samp\_sap\).
 
 ## Supported license types
 
-The SAP publisher pack supports licensing for named users, engine measurement, third-party access, user subscription, and full usage equivalent.
+The SAP publisher pack supports licensing for named users, engine measurement, Digital Access, user subscription, and full usage equivalent.
 
 -   **Named Users**
 
@@ -45,9 +48,9 @@ The SAP publisher pack supports licensing for named users, engine measurement, t
 
     **Important:** You must have an SAP Support Portal account to access the SAP Support Portal.
 
-    The SAP publisher pack supports engine licenses for both SAP ERP Central Component \(ECC\) applications and SAP S/4 HANA applications.
+    The SAP publisher pack supports engine licenses for both SAP ERP Central Component \(ECC\) applications and SAP S/4HANA applications.
 
-    **Note:** Starting with the Brazil release, revenue-based licensing support is enabled for SAP Engine products. You can use higher value revenue-based products for purchased rights and unit cost. For details on enabling the support for revenue-based licensing, see the knowledge base article [KB1641524](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641524).
+    **Note:** Starting with the Brazil release, revenue-based licensing support is enabled for SAP Engine products. You can use higher value revenue-based products for purchased rights and unit cost. For details on enabling the support for revenue-based licensing, see the knowledge base article [ITAM SAP Engines: "purchased rights" in alm\_license is limited by "integer" field max limit 2.1B. \[KB1641524\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641524).
 
 -   **Digital Access**
 
@@ -86,7 +89,7 @@ The SAP publisher pack supports licensing for named users, engine measurement, t
 
     2.  The license consumption is calculated by multiplying the total count of a particular document type by the Document multiplier.
 
-        Based on the scenario mentioned in the preceding step, licenses consumed by Material documents is 2 \(10\*0.2\) and by Sales documents is 10 \(10\*1\). So, the total Digital Access license consumed is 12.
+        Based on the scenario mentioned in the preceding step, licenses consumed by Material documents is 2 \(`10*0.2`\) and by Sales documents is 10 \(`10*1`\). So, the total Digital Access license consumed is 12.
 
     **Note:** The SAP Digital Access software model is installed with the Software Asset Management Professional for SAP \(com.sn\_samp\_sap\) plugin.
 
@@ -106,21 +109,21 @@ The SAP publisher pack supports licensing for named users, engine measurement, t
     -   For SAP S/4HANA Cloud, Private Edition, the metric is named **Full Usage Equivalent**.
     The predefined cloud use types for SAP S/4HANA Cloud, Public Edition are stored in the SAP Cloud Use Types \[samp\_sap\_cloud\_use\_type\] table that’s installed with the SAP S/4HANA Spoke plugin \(sn\_s4\_hana\_cld\_spk\).
 
-    For SAP S/4HANA Cloud, Private Edition, the use type for each user is determined on the SAP system during use collection. Based on this classification during data collection. For details on uploading the license ruleset for Private Edition, see [Upload the license ruleset for SAP S/4HANA Private Cloud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/upload-license-ruleset-sap-private-cloud.md). For details on SAP S/4HANA Cloud, Public Edition, see [Integrating with SAP S/4HANA Cloud Public Edition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/saas-license-management/integrate-with-hana.md).
+    For SAP S/4HANA Cloud, Private Edition, the use type for each user is determined on the SAP system during usage collection, based on this classification. For details on uploading the license ruleset for Private Edition, see [Upload the license ruleset for SAP S/4HANA Cloud, Private Edition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/upload-license-ruleset-sap-private-cloud.md). For details on SAP S/4HANA Cloud, Public Edition, see [Integrating with SAP S/4HANA Cloud Public Edition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/saas-license-management/integrate-with-hana.md).
 
     For descriptions of each cloud use type, the weighting factors, and how FUE licenses are calculated, see [License calculation for SAP cloud use types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/license-calculation-sap-cloud.md).
 
     **Note:** The FUE feature requires the following minimum system requirements:
 
-    -   Environment: ECS
+    -   Environment: Enterprise Cloud Services \(ECS\)
     -   Deployment Type: SAP S/4HANA Cloud Private Edition
     -   SAP S/4HANA Version: 2025
-    -   FPS Level: FPS01 \(02/2026\)
+    -   Feature Pack Stack \(FPS\) level: FPS01 \(02/2026\)
     -   SAP\_BASIS: 816
 
 ## SAP connection with the ServiceNow AI Platform
 
-To start connecting your SAP systems and your ServiceNow instance, see [Set up SAP integration to establish a connection with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md). After completing the configuration, establish an SAP connection using one of the following authentication methods:
+To start connecting your SAP systems and your ServiceNow instance, see [SAP integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md). After completing the configuration, establish an SAP connection using one of the following authentication methods:
 
 -   [Basic Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection.md)
 -   [OAuth 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection-oauth.md)
@@ -137,7 +140,7 @@ When SAP data enters the ServiceNow AI Platform, it’s initially stored in stag
 
 ## View SAP license usage and compliance
 
-View your SAP license costs, usage, and compliance using the [Software Publisher Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-sap.md) \(Software Asset Management classic application\) or [publisher overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-sap.md) \(Software Asset Workspace\). The dashboard and overview also show how you can optimize license consumption by reassigning user roles in your SAP system. You can view the license optimization details in the Software asset analytics view. For more details, see [Publisher optimizations for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/pub-opt-sap.md).
+View your SAP license costs, usage, and compliance using the [publisher overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-sap.md) in the Software Asset Workspace. The publisher overview also shows how you can optimize license consumption by reassigning user roles in your SAP system. You can view the license optimization details in Software asset analytics. For more details, see [Publisher optimizations for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/pub-opt-sap.md).
 
 Reconciliation runs weekly or on demand to determine your license compliance position for all of your SAP products. Reconciliation compares your purchased rights recorded in software entitlements with actual usage data pulled from your SAP systems. You can view reconciliation results for SAP in the License usage view of the Software Asset Workspace. The License usage view shows unlicensed users and engines, digital access licenses available and required, and remediation options to make your license position compliant, potential savings, and more. For more information on the License usage view, see [License usage view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-workspace-workbench.md).
 
@@ -147,10 +150,12 @@ To view Software license compliance position reports for SAP, navigate to **Lice
 The SAP publisher pack integration architecture defines how licensing, user, engine, and database usage data flows from SAP systems to ServiceNow for software reconciliation and compliance reporting.
 -   **[Tables installed with the SAP publisher pack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/component-installed-sap-plugin.md)**  
 Tables are installed with the Software Asset Management Professional for SAP plugin. The tables store data pulled from the SAP systems.
--   **[Set up SAP integration to establish a connection with SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)**  
+-   **[Transform maps for the SAP publisher pack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-transform-maps.md)**  
+When your ServiceNow instance imports SAP data, a transform map processes each import set table into the corresponding ServiceNow SAP table.
+-   **[SAP integration setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/setup-sap-integration.md)**  
 Configure SAP integration to establish a connection between your Software Asset Management application and SAP.
 -   **[Establish an SAP connection using basic authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection.md)**  
-After you have deployed the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
+After you deploy the Advanced Business Application Programming \(ABAP\) program in your SAP system, create a connection profile to establish a connection between your SAP system and your ServiceNow instance using basic authentication.
 -   **[Establish an SAP connection using OAuth 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection-oauth.md)**  
 Create a connection profile to establish a connection between your SAP system and your ServiceNow instance using OAuth 2.0 authentication.
 -   **[Create software models for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-software-model-sap.md)**  
@@ -160,23 +165,21 @@ Create software entitlements to record your license information for SAP products
 -   **[Create a custom SAP named user type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-named-user.md)**  
 Create a custom SAP named user type so that you can track and manage your SAP licenses based on the named user type that is specific to your SAP system.
 -   **[Map a role to a named user type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-named-user-type-role-mapping.md)**  
-You can optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify user that can be given a lower named user type.
+Optimize your SAP licenses by mapping roles to a named user type. During reconciliation, discovered user roles and their assigned named user types are compared against these roles to identify users that can be given a lower named user type.
 -   **[Create custom SAP price lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/create-sap-pricelist.md)**  
 Create custom SAP price lists so that you can track and manage SAP licenses based on the contracts that are specific to your SAP system.
 -   **[Import custom SAP named user types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/import-custom-sap-named-user-type.md)**  
-Import custom SAP named user types into your ServiceNow® instance so that you can track and manage SAP licenses based on the named user types that are specific to your SAP system.
+Import custom SAP named user types into your ServiceNow instance so that you can track and manage SAP licenses based on the named user types that are specific to your SAP system.
 -   **[Import custom SAP price lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/import-custom-sap-price-list.md)**  
 Import custom SAP price lists into your ServiceNow® instance so that you can track and manage SAP licenses based on the contracts that are specific to your SAP system.
 -   **[SAP USMM-based optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/usmm-optimization.md)**  
-Optimize licensing through SAP User License Measurement \(USMM\) rules that map roles to the Named User Type for an SAP client.
+SAP User License Measurement \(USMM\) rules map roles to the named user type for an SAP client, so you can optimize named user licensing.
 -   **[User transaction activity for named user types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-named-user-transaction-activity.md)**  
-Determine license optimizations for your SAP named user types based on your SAP user transaction activity.
+User transaction activity shows the transactions that your SAP users perform, so you can determine license optimizations for named user types.
 -   **[Self-declaring SAP engine license usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/self-declaring-sap-engine-usage.md)**  
-You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Use this information to gain more comprehensive visibility into your SAP license compliance position so that you can optimize your licensing costs.
--   **[Software Publisher Analytics dashboard for SAP in Software Asset Management classic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/dashboard-sap.md)**  
-View your license compliance position for SAP on the Software Publisher Analytics dashboard in the Software Asset Management classic application.
+You can self-declare the license usage for any SAP engines that cannot be measured by the automated SAP engine measurement process. Self-declared usage is included in your SAP license compliance position.
 -   **[Publisher overview for SAP in the Software Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/publisher-overview-sap.md)**  
-View license usage information related to SAP in the publisher overview for SAP in the Software Asset Workspace.
+Use the publisher overview to review SAP license compliance, including true-up cost, savings, unlicensed entities, engine usage, and potential indirect access.
 
 **Parent Topic:**[Supported software publisher licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-publisher-packs.md)
 

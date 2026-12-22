@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [partition verification, impersonate user, partition roles, record visibility, enterprise-wide deployment]
 breadcrumb: [Configure, SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Verify partition configuration

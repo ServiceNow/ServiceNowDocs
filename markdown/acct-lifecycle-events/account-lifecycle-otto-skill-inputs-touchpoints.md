@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 1
 keywords: [skill inputs, touchpoint, meeting]
 breadcrumb: [Skill inputs, Reference, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Skill inputs for touchpoint and meeting skills

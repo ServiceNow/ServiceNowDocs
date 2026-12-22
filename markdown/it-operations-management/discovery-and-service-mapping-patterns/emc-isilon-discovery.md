@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Dell EMC Isilon discovery
@@ -119,25 +121,40 @@ The graphic illustrates CIs that are part of Isilon discovery.
 
 \[Omitted image "Isilon-components.png"\] Alt text: Isilon components
 
-## CI Relationships
+## CI relationships and references
 
-|CI|Relationship/Reference|CI|
-|---|----------------------|---|
+The pattern creates the following relationships and references to support Dell EMC Isilon discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
+
+|CI|Relationship|CI|
+|---|------------|---|
 |cmdb\_ci\_storage\_server|Runs on::Runs|cmdb\_ci\_storage\_cluster|
 |cmdb\_ci\_storage\_server|Allocated to::Allocated from|cmdb\_ci\_storage\_node\_element|
-|cmdb\_ci\_storage\_cluster\_node|Cluster of::Cluster|cmdb\_ci\_storage\_cluster \(reference **cluster**\)|
-|cmdb\_ci\_storage\_cluster\_node|Hosted on::Hosts|cmdb\_ci\_storage\_node\_element \(reference **server**\)|
+|cmdb\_ci\_storage\_cluster\_node|Cluster of::Cluster|cmdb\_ci\_storage\_cluster|
+|cmdb\_ci\_storage\_cluster\_node|Hosted on::Hosts|cmdb\_ci\_storage\_node\_element|
 |cmdb\_ci\_storage\_node\_element|Managed by::Manages|cmdb\_ci\_storage\_cluster|
-|cmdb\_ci\_network\_adapter|Owns::Owned by|cmdb\_ci\_storage\_node\_element \(reference **cmdb\_ci**\)|
-|cmdb\_ci\_network\_adapter|Used by::Uses|cmdb\_ci\_storage\_server \(reference **cmdb\_ci**\)|
+|cmdb\_ci\_network\_adapter|Owns::Owned by|cmdb\_ci\_storage\_node\_element|
+|cmdb\_ci\_network\_adapter|Used by::Uses|cmdb\_ci\_storage\_server|
 |cmdb\_ci\_ip\_address|Owns::Owned by|cmdb\_ci\_storage\_node\_element|
 |cmdb\_ci\_ip\_address|Used by::Uses|cmdb\_ci\_storage\_server|
-|cmdb\_ci\_disk|Contains::Contained by|cmdb\_ci\_storage\_node\_element \(reference **computer**\)|
+|cmdb\_ci\_disk|Contains::Contained by|cmdb\_ci\_storage\_node\_element|
 |cmdb\_ci\_storage\_fileshare|Provided by::Provides|cmdb\_ci\_storage\_server|
 |cmdb\_ci\_storage\_fileshare|Allocated from::Allocated to|cmdb\_ci\_storage\_volume|
 |cmdb\_ci\_storage\_volume|Uses::Used by|cmdb\_ci\_storage\_server|
 |cmdb\_ci\_storage\_volume|Owns::Owned by|cmdb\_ci\_storage\_cluster|
-|cmdb\_ci\_storage\_pool|Owns::Owned by|cmdb\_ci\_storage\_cluster \(reference **hosted\_by**\)|
+|cmdb\_ci\_storage\_pool|Owns::Owned by|cmdb\_ci\_storage\_cluster|
+
+|CI/Table|Field|Referenced CI|
+|--------|-----|-------------|
+|cmdb\_ci\_storage\_cluster\_node|Cluster \[cluster\]|cmdb\_ci\_storage\_cluster|
+|cmdb\_ci\_storage\_cluster\_node|Server \[server\]|cmdb\_ci\_storage\_node\_element|
+|cmdb\_ci\_network\_adapter|Configuration Item \[cmdb\_ci\]|cmdb\_ci\_storage\_node\_element|
+|cmdb\_ci\_ip\_address|Nic \[nic\]|cmdb\_ci\_network\_adapter|
+|cmdb\_ci\_disk|Computer \[computer\]|cmdb\_ci\_storage\_node\_element|
+|cmdb\_ci\_storage\_pool|Hosted by \[hosted\_by\]|cmdb\_ci\_storage\_cluster|
+|cmdb\_ci\_storage\_volume|Provided by \[provided\_by\]|cmdb\_ci\_storage\_pool|
+|cmdb\_ci\_storage\_volume|Computer \[computer\]|cmdb\_ci\_storage\_server|
+|cmdb\_serial\_number|Configuration Item \[cmdb\_ci\]|cmdb\_ci\_storage\_node\_element|
+|cmdb\_serial\_number|Configuration Item \[cmdb\_ci\]|cmdb\_ci\_storage\_server|
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

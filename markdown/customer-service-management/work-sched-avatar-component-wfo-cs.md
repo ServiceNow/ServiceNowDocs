@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a Work scheduler card using the Next Experience UI Builder, Setting up Work scheduler, Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure an avatar component for Work scheduler
@@ -50,15 +52,15 @@ Role required: admin, workspace\_admin, or ui\_builder\_admin​
 
     The Components pop-up screen appears.
 
-<table id="choicetable_jbw_3mm_ntb"><thead><tr><th align="left" id="d119416e238">
+<table id="choicetable_jbw_3mm_ntb"><thead><tr><th align="left" id="d122956e240">
 
 To
 
-</th><th align="left" id="d119416e241">
+</th><th align="left" id="d122956e243">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d119416e247">
+</th></tr></thead><tbody><tr><td id="d122956e249">
 
 **Add the Avatar component**
 
@@ -71,7 +73,7 @@ In the configure tab, set the size, user name, and tooltip.1.  In the **Size** m
 5.  In the **Tooltip text** menu, type **!@state.cardProps.assignedTo**.
 
 
-</td></tr><tr><td id="d119416e310">
+</td></tr><tr><td id="d122956e312">
 
 **Add the Label Value Tabbed component**
 

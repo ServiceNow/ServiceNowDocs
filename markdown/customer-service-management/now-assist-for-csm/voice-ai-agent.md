@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Use agentic AI in CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI voice agents in CSM
@@ -58,7 +60,7 @@ AI voice agents are managed through AI Agent Studio. To configure a new agent:
 2.  Open the **Add** drop-down list.
 3.  Select an AI voice agent to create a voice-enabled agent for case management.
 
-This interface enables admins to [create a AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-a-voice-enabled-ai-agent.md), connect to [supported contact center providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/integrating-voice-service-with-ccaas-providers.md), and deploy fully functional AI voice agents for case management. For deployment and configuration info, see [Deploy AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/deploy-ai-agents-for-voice.md).
+This interface enables admins to create a AI voice agents, connect to supported contact center providers, and deploy fully functional AI voice agents for case management. For deployment and configuration info, see .
 
 **Note:**
 

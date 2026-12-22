@@ -9,6 +9,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 7
 keywords: [Runtime APIs]
 breadcrumb: [API overview and resources, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Runtime APIs

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Task Intelligence for Customer Service, Machine learning solutions, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Language detection
@@ -18,13 +20,13 @@ The language detection feature uses a pre-trained model to detect the language u
 
 Agents can save time by not having to manually select the language for each case or rely on a manual process for case routing. You can use the language skill stored in the Task Skills table to route cases to the assignment groups and agents with the necessary language skills.
 
--   Cases can be routed automatically with [Advanced Work Assignment \(AWA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-overview.md).
+-   Cases can be routed automatically with Advanced Work Assignment \(AWA\).
 -   Cases can be assigned to agents based on language skills using the [assignment workbench](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/case-assignment-workbench.md).
 -   Cases can be assigned based on the value in the **Language** field.
 
 **Note:** Routing based on detected language must be configured separately.
 
-The language detection feature supports 20 different languages. For details, see [Languages supported by Task Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/languages-supported-by-language-detection.md).
+The language detection feature supports 20 different languages. For details, see .
 
 ## Language detection flow
 
@@ -33,7 +35,7 @@ Detecting the language used to create a case is based on a flow, **Task Intellig
 -   Short description
 -   Description
 
-When a case is created, the system calls the Detect Language action in the [Dynamic Translation spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/dynamic-translation-spoke.md) which evaluates the text and returns the detected language.
+When a case is created, the system calls the Detect Language action in the Dynamic Translation spoke which evaluates the text and returns the detected language.
 
 If the returned language confidence is above the defined confidence threshold, the system performs a check to see if the language exists in the Languages \[sys\_language\] table. It performs this check by matching the language code to the value in the ID field.
 

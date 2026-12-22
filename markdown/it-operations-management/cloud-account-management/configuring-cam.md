@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [Configure Cloud Account Management, Configure Cloud Workspace, Configure CAM, setup Cloud Account Management]
 breadcrumb: [Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring Cloud Account Management

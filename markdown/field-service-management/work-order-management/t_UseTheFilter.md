@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing tasks, Execute from the agent map, Execute work order tasks, Updating task status, Completing work orders on the web interface, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customize the display of task information on the agent map
@@ -28,15 +30,15 @@ Role required: wm\_agent
 
 3.  Change the filter settings as needed.
 
-<table id="choicetable_jh3_jhn_kfb"><thead><tr><th align="left" id="d146349e109">
+<table id="choicetable_jh3_jhn_kfb"><thead><tr><th align="left" id="d151263e111">
 
 Option
 
-</th><th align="left" id="d146349e112">
+</th><th align="left" id="d151263e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d146349e118">
+</th></tr></thead><tbody><tr><td id="d151263e120">
 
 **Date**
 
@@ -44,7 +46,7 @@ Description
 
 Displays the current date. Select a different date to view task assignments for that day.
 
-</td></tr><tr><td id="d146349e127">
+</td></tr><tr><td id="d151263e129">
 
 **Show my location**
 
@@ -52,7 +54,7 @@ Displays the current date. Select a different date to view task assignments for 
 
 Displays your current location on the map with an agent location icon. Clear the check box to remove this icon from the map. If the system cannot locate you automatically by mobile device, it uses the location of a continuing task or the home office.
 
-</td></tr><tr><td id="d146349e139">
+</td></tr><tr><td id="d151263e141">
 
 **Show routing numbers**
 
@@ -60,7 +62,7 @@ Displays your current location on the map with an agent location icon. Clear the
 
 Displays the routing numbers for the tasks dispatched for the date selected in the calendar. Clear the check box to hide the routing numbers.
 
-</td></tr><tr><td id="d146349e148">
+</td></tr><tr><td id="d151263e150">
 
 **Assigned**
 
@@ -68,7 +70,7 @@ Displays the routing numbers for the tasks dispatched for the date selected in t
 
 Displays all assigned tasks for the selected date. Clear the checkbox to hide assigned tasks.
 
-</td></tr><tr><td id="d146349e158">
+</td></tr><tr><td id="d151263e160">
 
 **Unassigned**
 

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Process-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Playbook for Failed Login Manual
@@ -33,7 +37,7 @@ Each stage has activities within it.
 
 Once you mark a task complete in a stage, you can move to the next task. You can save a task at any point in time and return to the playbook at a later date and time. After you complete all the tasks in a stage, you can move to the next stage. The status is reflected in the left-hand panel as you keep completing tasks and stages. An Activity log on the right-hand side of the playbook shows all the data that you have entered for each task.
 
-After you complete all the tasks, you’re asked to review the details you entered in all the stages. You can choose to edit any field or click Finish to complete the process of creating the entitlement.
+After you complete all the tasks, you’re asked to review the details you entered in all the stages. You can choose to edit any field or select Finish to complete the process of creating the entitlement.
 
 -   **[Create processes for Failed Login Manual in PAD](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/create-process-failed-login-manual.md)**  
 Use these steps to create processes for Failed Login Manual in the Process Automation Designer \(PAD\).

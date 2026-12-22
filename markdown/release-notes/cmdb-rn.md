@@ -1,13 +1,13 @@
 ---
 title: Configuration Management Database \(CMDB\) release notes
-description: The ServiceNow Configuration Management Database \(CMDB\) application stores data about the infrastructure of your organization. See the following sections for release notes by version.The September 2026 release merges the CMDB Workspace and Service Graph Workspace features, updates several roles, and deprecates Service Graph Workspace as part of this change.
+description: The ServiceNow Configuration Management Database \(CMDB\) application stores data about the infrastructure of your organization. See the following sections for release notes by version.Use the Exposure Dashboard to get security exposure insights in CMDB Workspace, built only from data already in your CMDB.The September 2026 release merges the CMDB Workspace and Service Graph Workspace features, updates several roles, and deprecates Service Graph Workspace as part of this change.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/cmdb-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [ServiceNow AI Platform capabilities release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform capabilities release notes, Product release notes]
 ---
 
 # Configuration Management Database \(CMDB\) release notes
@@ -39,6 +39,17 @@ See [Configuration Management](https://raw.githubusercontent.com/ServiceNow/Serv
 
 
 **Parent Topic:**[ServiceNow AI Platform capabilities release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-capabilities-rn-landing.md)
+
+## December 2026
+
+Use the Exposure Dashboard to get security exposure insights in CMDB Workspace, built only from data already in your CMDB.
+
+### What's new
+
+-   **[Exposure snapshot in Insights view in CMDB Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-workspace-insights-view.md)**
+
+    The Exposure snapshot dashboard provides security exposure insights in CMDB Workspace, built only from data already in your CMDB. The dashboard shows devices with no known or detected managed-endpoint agents, and software running with multiple versions across your estate. It also identifies installed software that matches CVEs with known active exploits.
+
 
 ## Brazil Early Availability
 

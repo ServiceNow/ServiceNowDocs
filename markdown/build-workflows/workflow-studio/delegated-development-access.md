@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing playbook permissions, Configure, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Delegated development access
@@ -18,7 +20,7 @@ Delegated development scopes playbook access to edit Playbook content within a s
 
 Delegated development grants playbook access within one application rather than across the instance. Create an application, assign users as developers on it, and grant them Playbooks permission. Delegated development controls whether playbook authors reach features that are otherwise restricted to admin users.
 
-For general information about delegated development, see [Delegated development and deployment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_DelegatedDevelopment.md) and [Developer and deployment permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/developer-permissions.md).
+For general information about delegated development, see  and .
 
 ## Roles granted
 

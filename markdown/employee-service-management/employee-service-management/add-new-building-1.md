@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a building using Workplace Space Management
@@ -303,9 +305,7 @@ The building is added to the selected region, site, and campus.
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

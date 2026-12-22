@@ -8,8 +8,11 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
+keywords: [SAP publisher pack, Software Asset Management Professional for SAP, SAP tables, SAP license metric, SAP engine usage, SAP named user type, SAP system user, SAP user activity, SAP USMM rules, SAP Digital Access, SAP ABAP program, SAP staging tables]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Tables installed with the SAP publisher pack
@@ -139,7 +142,7 @@ SAP USMM Rules \[samp\_sap\_usmm\_rule\]
 USMM rules information from all connected SAP applications.
 
 </td></tr></tbody>
-</table>**Note:** Staging tables for SAP data are also installed.
+</table>**Note:** Staging tables for SAP data are also installed. For the standard SAP tables that the ABAP program reads, see [SAP objects read by the ABAP program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-abap-objects.md).
 
 Data from SAP is also stored in some additional tables that aren't part of the SAP publisher pack.
 
@@ -201,7 +204,9 @@ SAP Digital Access\[samp\_sap\_digital\_access\]
 
 [SAP publisher pack integration architecture]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -226,8 +231,6 @@ SAP Digital Access\[samp\_sap\_digital\_access\]
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Field Service Management
@@ -103,7 +105,7 @@ Field Service Management provides the following benefits:
 |Automatically capture critical data when creating a work order from a case, incident, problem, change request, or project task record.|[Integrated work order entry](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/Work-order-fsm.md)|Initiator|
 |Empower customers using Field Service Management - Customer Experience to track en-route agent location and arrival time.|[Customer Experience in Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/customer-experience.md)|Initiator|
 |Find and analyze work orders with similar underlying issues using Predictive Intelligence for Field Service Management.|[Work order insights powered by Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/machine-learning-fsm.md)|Manager|
-|Make the most of your resources. Schedule work for technicians dynamically based on capacity and tasks.|[Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md)|Manager|
+|Make the most of your resources. Schedule work for technicians dynamically based on capacity and tasks.|[Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md)|Manager|
 |Give dispatchers everything they need in one place to make smart and fast scheduling decisions.|[Dispatcher Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/dispatcher-activities.md)|Dispatcher|
 |Automatically assign tasks to available field service agents with the right skills and equipment.|[Dynamic scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/dynamic-scheduling.md)|Dispatcher|
 |Improve agent utilization by recommending the best available tasks to fill gaps in the agent's schedule.|[Intelligent Task Recommendation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/fsm-task-recommendation.md)|Dispatcher|

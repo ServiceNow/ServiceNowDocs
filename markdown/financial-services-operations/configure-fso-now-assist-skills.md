@@ -10,6 +10,9 @@ reading_time_minutes: 2
 keywords: [ServiceNow Otto, Financial Services Operations, FSO, AI skills, case summarization, disputes intake, customer profile summarization, Agentic Contact Center, configuration, generative AI]
 audience: administrator
 breadcrumb: [Enable AI capabilities, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+category: AI and automation
 ---
 
 # Configure Financial Services Operations AI skills
@@ -22,7 +25,7 @@ Configure AI skills for Financial Services Operations to enable capabilities suc
 
     Configure case summarization skills for your agents in Financial Services Workspace and Core UI.
 
--   [Configure Disputes intake via Virtual Agent in ServiceNow Otto for Financial Services Operations \(FSO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/configuring-disputes-intake-via-virtual-agent.md)
+-   [Configure Disputes intake via Virtual Agent in ServiceNow Otto for Financial Services Operations \(FSO\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-disputes-intake-via-virtual-agent.md)
 
     Set up Disputes intake via Virtual Agent to provide a conversational chatbot experience for your customers to submit card disputes.
 

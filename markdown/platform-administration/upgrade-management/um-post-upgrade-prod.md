@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Access guided upgrade on a production instance, Configure, Upgrade Console, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Implement post-upgrade activities on a prod instance

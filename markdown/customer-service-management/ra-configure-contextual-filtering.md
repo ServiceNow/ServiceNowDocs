@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring AI search, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure dynamic filters in AI Search for Recommended Actions
@@ -34,7 +36,7 @@ When preprocessing is implemented, AI Search considers the defined filter condit
 
 2.  In the selected search source, select the **Has Dynamic Filters** check box and select **Save**.
 
-    **Note:** There may be multiple search profiles in your instance. Enable contextual filtering only for the search sources in a profile where you need this functionality. For more information on Search source form, see [Search Source form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-source-form-ais.md).
+    **Note:** There may be multiple search profiles in your instance. Enable contextual filtering only for the search sources in a profile where you need this functionality. For more information on Search source form, see Search Source form.
 
 3.  Create the AisDynamicFilter implementation for search sources.
 

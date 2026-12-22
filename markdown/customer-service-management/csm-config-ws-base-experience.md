@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-11-16"
 reading_time_minutes: 2
 breadcrumb: [CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace base experience
@@ -32,7 +34,7 @@ CRM Workspace [record pages](https://raw.githubusercontent.com/ServiceNow/Servic
 
 ## Responsive interface
 
-CRM Workspace enables agents to personalize their workspace interface to suit their workflow. Display, theme, and notification preferences enable agents to control information density \(comfortable or compact modes\), choose color schemes \(light or dark mode\), and manage alerts. Workspace pages automatically adapt their layout for desktop, tablet, and mobile devices. For more information, see [Next Experience preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/set-up-preferences-next-experience.md).
+CRM Workspace enables agents to personalize their workspace interface to suit their workflow. Display, theme, and notification preferences enable agents to control information density \(comfortable or compact modes\), choose color schemes \(light or dark mode\), and manage alerts. Workspace pages automatically adapt their layout for desktop, tablet, and mobile devices. For more information, see Next Experience preferences.
 
 ## Workspace naming
 

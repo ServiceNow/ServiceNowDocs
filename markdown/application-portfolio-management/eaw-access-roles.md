@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: reference
 last_updated: "2026-10-28"
-reading_time_minutes: 16
+reading_time_minutes: 17
 keywords: [access roles, permissions, role capabilities, enterprise architect, application portfolio, business architecture, technology portfolio, data certification, modeling, AI systems]
-breadcrumb: [Install Enterprise Architecture Workspace, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Install Enterprise Architecture Workspace, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enterprise Architecture Workspace access roles
@@ -23,7 +25,7 @@ The following roles are available in Enterprise Architecture Workspace. After ac
 |----|-----------|---------------|
 |sn\_apm.apm\_admin|Full administrative access to configure and manage Enterprise Architecture Workspace settings, including Setup page configuration for all functional areas. Includes all permissions of sn\_apm.apm\_user.|EA administrator, IT architect lead|
 |sn\_apm.apm\_analyst|Create and manage key portfolio records such as business applications and digital integrations. Approve or reject requests when assigned to the Enterprise Architect group. Includes all permissions of sn\_apm.apm\_admin.|Enterprise architect, solution architect|
-|sn\_apm.apm\_user|Create and update portfolio data across business architecture, information portfolio, technology portfolio, modeling, and data certification.|Application owner, business analyst, portfolio manager|
+|sn\_apm.apm\_user|Create and update portfolio data across business architecture, information portfolio, technology portfolio, modeling, and data certification.When ServiceNow Otto for Enterprise Architecture \(EA\) and ServiceNow AI Lens are installed, this role also includes the lens\_user role.|Application owner, business analyst, portfolio manager|
 |sn\_apm.apm\_read|Read-only access to all pages and records in Enterprise Architecture Workspace. Cannot create or update data. For more information, see [Business stakeholder role for Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-stakeholder-role.md).|Business stakeholder, executive, auditor|
 
 **Note:** The global admin role continues to function through role inheritance. However, Enterprise Architecture now uses feature-specific granular admin roles. Use sn\_apm.apm\_admin instead of admin for application-level administration wherever possible. For more information, see [Granular admin role changes in Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-gran-admin-role-changes.md).
@@ -4009,7 +4011,7 @@ Requires sn\_apm.apm\_admin and knowledge\_admin
 
 </td></tr><tr><td>
 
-Publish and republish TRM catalogs to the knowledge base
+Publish and republish TRM catalogs to the knowledge portal
 
 </td><td align="center">
 
@@ -4349,9 +4351,9 @@ View existing explorations
  
 
 </td></tr></tbody>
-</table>## AI systems — AI Control Tower integration
+</table>## AI systems — Super Intelligence Control Tower integration
 
-The AI systems integration surfaces AI governance data from AI Control Tower directly on business application records. Viewing full AI system records in AI Control Tower requires roles from the AI Control Tower application in addition to EA Workspace roles.
+The AI systems integration surfaces AI governance data from Super Intelligence Control Tower directly on business application records. Viewing full AI system records in Super Intelligence Control Tower requires roles from the Super Intelligence Control Tower application and EA Workspace roles.
 
 <table id="table_section_ai_systems"><thead><tr><th>
 
@@ -4439,7 +4441,7 @@ View AI system details including lifecycle phase, state, lifecycle status, and r
 
 </td></tr><tr><td>
 
-Add an existing AI Control Tower AI system to a business application
+Add an existing Super Intelligence Control Tower AI system to a business application
 
 </td><td align="center">
 
@@ -4495,7 +4497,7 @@ Remove an AI system association from a business application
 
 </td></tr><tr><td>
 
-Open and view the full AI system record in the AI Control Tower workspace
+Open and view the full AI system record in the Super Intelligence Control Tower workspace
 
 </td><td align="center">
 
@@ -4519,11 +4521,11 @@ Open and view the full AI system record in the AI Control Tower workspace
 
 </td><td>
 
-Requires sn\_ai\_governance.ai\_governance\_workspace\_user \(AI Control Tower role\)
+Requires sn\_ai\_governance.ai\_governance\_workspace\_user \(Super Intelligence Control Tower role\)
 
 </td></tr><tr><td>
 
-View full AI system governance details in AI Control Tower, including related models, datasets, prompts, approval history, and lifecycle tasks
+View full AI system governance details in Super Intelligence Control Tower, including related models, datasets, prompts, approval history, and lifecycle tasks
 
 </td><td align="center">
 
@@ -4547,11 +4549,11 @@ View full AI system governance details in AI Control Tower, including related mo
 
 </td><td>
 
-Requires sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner \(AI Control Tower roles\)
+Requires sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner \(Super Intelligence Control Tower roles\)
 
 </td></tr><tr><td>
 
-Manage AI system associations with business applications from the AI Control Tower side
+Manage AI system associations with business applications from the Super Intelligence Control Tower side
 
 </td><td align="center">
 
@@ -4575,7 +4577,7 @@ Manage AI system associations with business applications from the AI Control Tow
 
 </td><td>
 
-Requires sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner \(AI Control Tower roles\)
+Requires sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner \(Super Intelligence Control Tower roles\)
 
 </td></tr><tr><td>
 

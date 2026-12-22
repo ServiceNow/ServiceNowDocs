@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [filter modification, filter editing, dashboard edit mode, filter library]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit a Platform Analytics filter on a dashboard

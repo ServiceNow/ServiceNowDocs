@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up Web Embeddables, Configure Web Embeddables, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure CORS \(Cross-Origin Resource Sharing\) rules before embedding ServiceNow components
@@ -27,7 +29,7 @@ Role required: admin
 
 ## About this task
 
-You can use the existing CORS rules to enable secure communication between ServiceNow components and the external website. You can also set up a CORS rule so that ServiceNow components are able to make cross-origin requests to retrieve dynamic translations. For more information on creating and defining CORS rules, see [Define a CORS rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/t_DefineACORSRule.md).
+You can use the existing CORS rules to enable secure communication between ServiceNow components and the external website. You can also set up a CORS rule so that ServiceNow components are able to make cross-origin requests to retrieve dynamic translations. For more information on creating and defining CORS rules, see .
 
 ## Procedure
 
@@ -53,5 +55,5 @@ The domain name that you’ve entered is configured with CORS rules and can be u
 **Related topics**  
 
 
-[Define a CORS rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/t_DefineACORSRule.md)
+[bundle-crapiref.t_DefineACORSRule]
 

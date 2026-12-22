@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [bot process configuration update set rpa hub, update set bot process configuration rpa hub]
 breadcrumb: [Migrate data, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Migrating your data from a lower environment to a higher environment in RPA Hub

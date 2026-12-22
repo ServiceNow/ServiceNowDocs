@@ -1,5 +1,5 @@
 ---
-title: Combined product release notes for upgrades from Zurich to Brazil
+title: Upgrade from Zurich
 description: To help you upgrade from Zurich to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/brazil-zurich-combined-release-notes.html
@@ -7,10 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2020-06-26"
 reading_time_minutes: 9
-breadcrumb: [Release notes for upgrading from Zurich, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Combined release notes]
 ---
 
-# Combined product release notes for upgrades from Zurich to Brazil
+# Upgrade from Zurich
 
 To help you upgrade from Zurich to Brazil, we have combined the cross-family release notes for each product onto one page. Select the products you have to customize the release notes results.
 
@@ -27,6 +27,14 @@ Product
 Combined release notes
 
 </th></tr></thead><tbody><tr><td>
+
+Access Analyzer
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-accessanalyzer-release-notes.html)
+
+</td></tr><tr><td>
 
 Access Management
 
@@ -180,11 +188,11 @@ AI Agent Studio
 
 </td></tr><tr><td>
 
-AI Control Tower
+AI Cost Management
 
 </td><td>
 
-[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-aicontroltower-release-notes.html)
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-aicostmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -193,6 +201,14 @@ AI Desktop Actions
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-aidesktopactions-release-notes.html)
+
+</td></tr><tr><td>
+
+AIOps AI Specialist
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-aiopsaispecialist-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -228,6 +244,14 @@ AI Skill Kit
 
 </td></tr><tr><td>
 
+AI Workflow Factory Prime
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-aiworkflowfactoryprime-release-notes.html)
+
+</td></tr><tr><td>
+
 Alumni Center
 
 </td><td>
@@ -241,14 +265,6 @@ API
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-api-release-notes.html)
-
-</td></tr><tr><td>
-
-App Engine ERP Rapid Deployment Packs
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-appengineerprapiddeploymentpacks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -281,6 +297,14 @@ Application Manager
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-applicationmanager-release-notes.html)
+
+</td></tr><tr><td>
+
+Application Runtime Policy
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-applicationruntimepolicy-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -321,6 +345,14 @@ Automated Test Framework
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-automatedtestframework-release-notes.html)
+
+</td></tr><tr><td>
+
+Automation Center
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-automationcenter-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -636,6 +668,14 @@ Contract Management Pro MCP Server
 
 </td></tr><tr><td>
 
+Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-controltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Conversation Improvement Themes
 
 </td><td>
@@ -657,14 +697,6 @@ Core Business Suite
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-corebusinesssuite-release-notes.html)
-
-</td></tr><tr><td>
-
-CPQ
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-cpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -796,6 +828,14 @@ Data Privacy
 
 </td></tr><tr><td>
 
+Data Privacy and Discovery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-dataprivacyanddiscovery-release-notes.html)
+
+</td></tr><tr><td>
+
 Data products
 
 </td><td>
@@ -809,6 +849,14 @@ Data Separation
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-dataseparation-release-notes.html)
+
+</td></tr><tr><td>
+
+Decision tables
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-decisiontables-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -841,6 +889,14 @@ Digital Portfolio Management \(DPM\)
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-digitalportfoliomanagementdpm-release-notes.html)
+
+</td></tr><tr><td>
+
+Digital Product Release
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-digitalproductrelease-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1020,6 +1076,14 @@ Event Management
 
 </td></tr><tr><td>
 
+Export to PowerPoint
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-exporttopowerpoint-release-notes.html)
+
+</td></tr><tr><td>
+
 Extended Security for Enterprise-Wide Deployment
 
 </td><td>
@@ -1156,6 +1220,14 @@ Healthcare and Life Sciences Service Management Core
 
 </td></tr><tr><td>
 
+Healthcare Operations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-healthcareoperations-release-notes.html)
+
+</td></tr><tr><td>
+
 Healthcare Operations Core
 
 </td><td>
@@ -1265,6 +1337,22 @@ Incident Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-incidentmanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Analytics and Reporting
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-industrialanalyticsandreporting-release-notes.html)
+
+</td></tr><tr><td>
+
+Industrial Centerlines
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-industrialcenterlines-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1385,14 +1473,6 @@ ITOM Visibility
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-itomvisibility-release-notes.html)
-
-</td></tr><tr><td>
-
-ITSM Employee Slate for Moveworks
-
-</td><td>
-
-[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-itsmemployeeslateformoveworks-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1540,6 +1620,14 @@ Legal Request Management
 
 </td></tr><tr><td>
 
+Legal Virtual Agent Conversations
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-legalvirtualagentconversations-release-notes.html)
+
+</td></tr><tr><td>
+
 Lifecycle Events
 
 </td><td>
@@ -1569,6 +1657,30 @@ Localization Workspace
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-localizationworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
+Log Export Service
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-logexportservice-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-lux-release-notes.html)
+
+</td></tr><tr><td>
+
+Lux Lab
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-luxlab-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -1732,6 +1844,14 @@ Now Assist in Virtual Agent
 
 </td></tr><tr><td>
 
+On-Call Onboarding
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-oncallonboarding-release-notes.html)
+
+</td></tr><tr><td>
+
 On-Call Scheduling
 
 </td><td>
@@ -1828,6 +1948,14 @@ Order Management
 
 </td></tr><tr><td>
 
+Partner Passport Portal
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-partnerpassportportal-release-notes.html)
+
+</td></tr><tr><td>
+
 Partner Relationship Management
 
 </td><td>
@@ -1876,6 +2004,14 @@ Playbook
 
 </td></tr><tr><td>
 
+Playbooks
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-playbooks-release-notes.html)
+
+</td></tr><tr><td>
+
 Playbooks in Workflow Studio
 
 </td><td>
@@ -1913,6 +2049,14 @@ Predictive Intelligence
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-predictiveintelligence-release-notes.html)
+
+</td></tr><tr><td>
+
+Predictive intelligence for Legal Service Delivery
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-predictiveintelligenceforlegalservicedelivery-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2276,11 +2420,27 @@ ServiceNow AI Platform core feature
 
 </td></tr><tr><td>
 
+ServiceNow Arc
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicenowarc-release-notes.html)
+
+</td></tr><tr><td>
+
 ServiceNow CLI
 
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicenowcli-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow CPQ
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicenowcpq-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2321,6 +2481,14 @@ ServiceNow Otto for Care Team Operations
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicenowottoforcareteamoperations-release-notes.html)
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Cloud Cost Management \(CCM\)
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicenowottoforcloudcostmanagementccm-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2644,6 +2812,14 @@ Service Observability
 
 </td></tr><tr><td>
 
+Service Operations Workspace
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-serviceoperationsworkspace-release-notes.html)
+
+</td></tr><tr><td>
+
 Service Operations Workspace for ITSM
 
 </td><td>
@@ -2673,6 +2849,14 @@ Service Reliability Management
 </td><td>
 
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicereliabilitymanagement-release-notes.html)
+
+</td></tr><tr><td>
+
+Service Test Management
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-servicetestmanagement-release-notes.html)
 
 </td></tr><tr><td>
 
@@ -2780,6 +2964,14 @@ Subscription Management
 
 </td></tr><tr><td>
 
+Super Intelligence Control Tower
+
+</td><td>
+
+[Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-superintelligencecontroltower-release-notes.html)
+
+</td></tr><tr><td>
+
 Supplier Lifecycle Operations
 
 </td><td>
@@ -2788,7 +2980,7 @@ Supplier Lifecycle Operations
 
 </td></tr><tr><td>
 
-Synthetic monitoring
+Synthetic Monitoring
 
 </td><td>
 
@@ -3011,4 +3203,5 @@ Zing text indexing and search engine
 [Link](https://www.servicenow.com/docs/r/delta-zurich-brazil/brazil-zurich-zingtextindexingandsearchengine-release-notes.html)
 
 </td></tr></tbody>
-</table>
+</table>**Parent Topic:**[Combined release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/combined-rn-landing-page.md)
+

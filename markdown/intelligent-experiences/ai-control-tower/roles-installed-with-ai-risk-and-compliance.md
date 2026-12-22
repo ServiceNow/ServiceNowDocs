@@ -1,6 +1,6 @@
 ---
 title: AI Risk and Compliance roles
-description: The AI Risk and Compliance application installs the essential role to perform respective day-to-day operational tasks for managing AI systems across the enterprise.
+description: The AI Risk and Compliance application installs roles for managing AI systems, risk and impact assessments, and AI cases across the enterprise.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/roles-installed-with-ai-risk-and-compliance.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Reference \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Reference \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # AI Risk and Compliance roles
 
-The AI Risk and Compliance application installs the essential role to perform respective day-to-day operational tasks for managing AI systems across the enterprise.
+The AI Risk and Compliance application installs roles for managing AI systems, risk and impact assessments, and AI cases across the enterprise.
 
 <table id="table_m2t_czq_mqb"><thead><tr><th>
 
@@ -159,7 +159,7 @@ AI System Reader
 
 </td><td>
 
-​The AI System Reader can have read access to the AI systems on Control Tower workspace and AI Risk and Compliance workspace.​
+​The AI System Reader can have read access to the AI systems in Super Intelligence Control Tower and AI Risk and Compliance workspace.​
 
 </td><td>
 

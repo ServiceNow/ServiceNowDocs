@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # REST connectors
@@ -39,7 +41,9 @@ The **Connection Alias** can reference an HTTP connection configured with any of
 **Related topics**  
 
 
-[jira-zcc]
+[Jira \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/jira-zcc.md)
+
+[oracle-hcm-zcc]
 
 [Acumatica \(REST\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/acumatica-zcc.md)
 

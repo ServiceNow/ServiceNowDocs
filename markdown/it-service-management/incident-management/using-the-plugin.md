@@ -9,7 +9,11 @@ classification: incident-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Managing incidents, Incident Management, IT Service Management]
+breadcrumb: [Working with the incident record form, Managing incidents, Incident Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Incident and problem workflow

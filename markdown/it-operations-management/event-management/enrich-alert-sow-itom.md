@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 13
 keywords: [Alert Automation, ITOM, Health, AIOps]
 breadcrumb: [Alert automation in SOW for ITOM, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Enrich automation
@@ -87,15 +89,15 @@ For users familiar with the classic Event Management experience, Enrich automati
     -   **Copy or compose fields**: Merges various alert fields, tags and text to generate a composed alert output.
     -   **Change alert values**: Maps the current value of alert fields to specified new values.
     -   **Improve configuration item \(CI\) identification**: Identifies CIs other than a host for better alert grouping, team assignment, and service health.
-<table id="choicetable_p43_zvd_s1c"><thead><tr><th align="left" id="d235884e340">
+<table id="choicetable_p43_zvd_s1c"><thead><tr><th align="left" id="d241230e342">
 
 Option
 
-</th><th align="left" id="d235884e343">
+</th><th align="left" id="d241230e345">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d235884e349">
+</th></tr></thead><tbody><tr><td id="d241230e351">
 
 **__Extract alert fields__**
 
@@ -126,7 +128,7 @@ To add an alert tag, select the **Set as a tag** check box.
 
  To include additional fields for extraction, select **+ Add fields**.
 
-</td></tr><tr><td id="d235884e460">
+</td></tr><tr><td id="d241230e462">
 
 **__Copy or compose fields__**
 
@@ -144,7 +146,7 @@ For easier grouping, you can select a tag from the menu. To use the new field na
 
  To create additional alert data compositions, select **+ Add fields**.
 
-</td></tr><tr><td id="d235884e521">
+</td></tr><tr><td id="d241230e523">
 
 **__Change alert values__**
 
@@ -159,7 +161,7 @@ To add more field values, select **+ Add value** and to add more fields to map, 
 
 \[Omitted image "sow-change-alert-values.png"\] Alt text: Change values of a field to a format that is easier to read, filter, and group.
 
-</td></tr><tr><td id="d235884e577">
+</td></tr><tr><td id="d241230e579">
 
 **__Improve configuration item \(CI\) identification__**
 

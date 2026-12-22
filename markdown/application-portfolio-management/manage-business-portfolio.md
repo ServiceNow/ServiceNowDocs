@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring a business portfolio
@@ -41,8 +43,6 @@ By default, the first business capability in the hierarchy at level 0 expands to
 You can associate business capabilities with value stream stages to map your organizational capabilities to specific steps in your value streams. Value stream stages represent the discrete steps that make up a value stream, and each stage can be associated with multiple business capabilities.
 
 To view the value stream stages associated with a business capability, open a business capability record and select the **Value Stream Stages** tab. The tab displays a read-only list of associated value stream stages, showing the name, display name, and description of each stage.
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

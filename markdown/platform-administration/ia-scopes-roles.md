@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Reference, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Scopes and roles for console items
@@ -42,5 +44,5 @@ Review the following information regarding the scopes and roles required for con
 |Security Settings|sn\_vsc.security\_center\_viewer, sn\_vsc.se|
 |Assets|admin|
 
-**Parent Topic:**[ServiceNow Otto for Setup references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
+**Parent Topic:**[Setup Agent references](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-reference.md)
 

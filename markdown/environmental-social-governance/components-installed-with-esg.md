@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Operational Sustainability Management \(formerly ESG\) reference, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Components installed with Operational Sustainability Management \(formerly ESG Management\)

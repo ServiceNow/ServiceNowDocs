@@ -7,9 +7,35 @@ release: brazil
 product: Performance Analytics
 classification: performance-analytics
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 14
+last_updated: "2026-11-26"
+reading_time_minutes: 13
 breadcrumb: [Analytics Hub for a specific indicator, \(Legacy\) Analytics Hub, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View scores and statistics
@@ -18,7 +44,7 @@ The Analytics Hub Overview tab shows the score for a time period, statistics, an
 
 \[Omitted image "detailed-scorecard-overview.png"\] Alt text: The overview tab of the Analytics Hub
 
-**Note:** The ability to view formula indicator calculations, which had been available in Detailed Scorecard before Madrid, is not supported on the Analytics Hub. For more information, see the [Performance Analytics: Formula calculation is not shown for scores on Analytics Hub \[KB0783438\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0783438) article in the Now Support Knowledge Base.
+**Note:** The ability to view formula indicator calculations is not supported on the Analytics Hub.
 
 ## Indicator summary
 

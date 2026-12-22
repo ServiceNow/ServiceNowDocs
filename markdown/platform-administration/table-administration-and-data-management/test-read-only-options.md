@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Read-only options, Managing tables and indexes, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Test read-only options
@@ -46,15 +48,15 @@ When a field's **Read only option** is set to Instance Configured, read-only beh
 
     The option that you enter determines how strict the system treats the security of read-only values once they've been entered. Each option displays the field as read-only in the UI.
 
-<table id="choicetable_ic3_bwk_tgc"><thead><tr><th align="left" id="d331036e141">
+<table id="choicetable_ic3_bwk_tgc"><thead><tr><th align="left" id="d340458e143">
 
 Option
 
-</th><th align="left" id="d331036e144">
+</th><th align="left" id="d340458e146">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d331036e150">
+</th></tr></thead><tbody><tr><td id="d340458e152">
 
 **`display_read_only`**
 
@@ -62,7 +64,7 @@ Description
 
 Allows changes to the read-only field through client scripts and server-side operations such as **TableAPI**, **GraphQL**, and **GlideRecordSecure\(\)**.
 
-</td></tr><tr><td id="d331036e172">
+</td></tr><tr><td id="d340458e174">
 
 **`client_script_modifiable`**
 
@@ -70,7 +72,7 @@ Allows changes to the read-only field through client scripts and server-side ope
 
 Allows changes to the read-only field through client scripts but not through background scripts or server-side APIs like **TableAPI**, **GraphQL**, and **GlideRecordSecure\(\)**.
 
-</td></tr><tr><td id="d331036e194">
+</td></tr><tr><td id="d340458e196">
 
 **`strict_read_only`**
 

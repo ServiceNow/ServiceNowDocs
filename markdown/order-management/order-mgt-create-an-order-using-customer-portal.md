@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/order-mgt-create-an-order-using-customer-portal.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 2
 breadcrumb: [Self-service order management, Business Portal, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create orders from the Business Portal
@@ -15,6 +17,8 @@ breadcrumb: [Self-service order management, Business Portal, Use, Sales Customer
 Browse products in a product catalog and create orders in Order Management.
 
 ## Before you begin
+
+Your contact record must be associated with a company.
 
 Role required: sn\_customerservice.customer
 
@@ -38,9 +42,13 @@ The following illustration describes the process to create orders from the Busin
 
     3.  If a product you want to order has specific configurations, select **Customize** and select the product options.
 
+        A configurator opens on the page, with a Current selection panel that shows the prices of the options you select.
+
     4.  Enter the quantity of the item you want to order in the **Quantity** field.
 
     5.  Select **Add** to add products to the cart.
+
+    If the `Sorry, the page you requested was not found.` message appears when you select **Product Catalog**, your user account doesn't have the role needed to view the product catalog. Contact your administrator.
 
 3.  Review the cart contents.
 

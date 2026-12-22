@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 12
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery Admin Workspace, Exploring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery Admin Workspace Settings
@@ -158,14 +160,14 @@ Discovery notifications enable administrators to receive real-time alerts or dai
 
 The URL discovery settings control how Agent Client Collector for Visibility \(ACC-VC\) collects web usage data from managed Windows and macOS devices. You can enable broad URL monitoring and manage targeted URLs to monitor from this page.
 
-**Important:** This feature requires the ServiceNow AI Platform to be running on the Brazil, Australia, Zurich, or the Yokohama release starting with Patch 6. Other app dependencies include:
+**Important:** This feature requires the ServiceNow AI Platform to be running on the Brazil, Australia, or the Zurich release starting with Patch 6. Other dependencies include:
 
 -   Software Asset Management Professional plugin \(com.snc.samp\)
 -   ITOM URL Discovery, starting with v1.1.0
 -   Discovery Admin Workspace, starting with v1.14.0
--   Agent Client Collector for Visibility \(ACC-VC\), starting with v1.8.0
+-   Agent Client Collector for Visibility Content \(ACC-VC\), starting with v1.8.0
 
-The browser extension must be enabled on the host.
+The browser extension version 4.1.0 or later must be enabled on the host. For more information, see [Browser extension discovery and categorization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/agent-client-collector/acc-browser-extension-discovery.md).
 
 -   **Broad URL Discovery**
 
@@ -173,7 +175,7 @@ The browser extension must be enabled on the host.
 
     **Important:** To enable or disable the **Discover all URLs** toggle, the application scope must be set to **ITOM URL Discovery**. If another scope is selected, the toggle doesn't work.
 
-    This feature is inactive by default. Data is captured only for your targeted URLs. When enabled, data is captured for all URLs accessed on Chrome-based browsers across managed devices and any targeted URLs. Data is kept for a maximum of 30 days. Data is deleted if a URL is removed or if the discovery type is changed.
+    This feature is inactive by default. The system captures data only for your targeted URLs. When enabled, the system captures data for all URLs accessed on Chrome-based browsers across managed devices and any targeted URLs. Data is kept for a maximum of 7 days. Data is deleted if a configured URL is removed or if the discovery type is changed.
 
     **Warning:** Enabling this feature captures data for all URLs accessed on managed devices. This method may not be compliant with EU General Data Protection Regulation \(GDPR\) and other privacy regulations. Review your company policies before enabling.
 
@@ -192,20 +194,20 @@ The browser extension must be enabled on the host.
         2.  Add file: Select a `.csv` or `.xlsx` file to upload. Select **+ Add another file** to include additional files. Select **Next** when at least one file is attached.
         3.  Review: Review the parsed URL entries in the snapshot preview table before submitting. The table displays the URL or URL Domain, Internal or External classification, Category, Product, Publisher, and Application Service for each entry, along with a total URL count. Select **Add** to submit all URLs. Or, select **Cancel** at any step to close the dialog without saving.
 
-            **Important:** Beginning with URL Discovery v1.2.1, when you add a URL, the following rules apply:
+            **Important:** Beginning with URL Discovery v1.2.1.2, when you add a URL, the following rules apply:
 
             -   A URL with no application and no product is added as a standalone domain.
             -   A URL with an application but no product creates the application without a SAM product.
-            -   Selecting a **Product** makes the **Application Service** field required.
+            -   Selecting a value in the **Product** field makes the **Application Service** field required.
             -   A product without an application is rejected.
-            -   A duplicate URL \(same normalized host and source\) is rejected.
+            -   A duplicate URL \(with complete URL, host, path, and source\) is rejected. When you add a URL from the ITOM URL Discovery UI, the source is set to `sn_acc_vis_content`. A URL with this source is rejected if an identical entry already exists.
     Edit an individual URL by selecting the URL or URL domain hyperlink.
 
     **Note:**
 
     -   Mapping a SAM product to a URL requires the sam\_user role.
     -   No changes are applied until you select **Save**.
-    To remove a URL from the targeted monitoring list, select the corresponding check box and then select **Remove**. Confirm the removal when prompted. The URL is removed from the list immediately and is no longer actively monitored. Historical monitoring data for the removed URL is retained for 30 days before being deleted.
+    To remove a URL from the targeted monitoring list, select the corresponding check box and then select **Remove**. Confirm the removal when prompted. The URL is removed from the list immediately and is no longer actively monitored. Historical monitoring data for the removed URL is retained for 7 days before being deleted.
 
     Select the filter icon \(\[Omitted image "filter-icon-daw.png"\]\) to apply filters to the table.
 

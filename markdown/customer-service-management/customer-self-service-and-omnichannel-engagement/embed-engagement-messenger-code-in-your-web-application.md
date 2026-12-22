@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Set up Engagement Messenger, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Embed Engagement Messenger in your web application
@@ -47,15 +49,15 @@ Next, depending on the authentication type that you selected for your configured
 
 7.  For a messenger module with OIDC-based or SAMl-based authentication, complete the following configuration.
 
-<table id="choicetable_vhq_vtl_p4b"><thead><tr><th align="left" id="d108028e155">
+<table id="choicetable_vhq_vtl_p4b"><thead><tr><th align="left" id="d110883e157">
 
 Authentication type
 
-</th><th align="left" id="d108028e158">
+</th><th align="left" id="d110883e160">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d108028e164">
+</th></tr></thead><tbody><tr><td id="d110883e166">
 
 **OIDC-based**
 
@@ -70,7 +72,7 @@ This function enables authenticated users to log in to Engagement Messenger seam
 
 This function enables authenticated users to seamlessly log out from Engagement Messenger and your website.
 
-</td></tr><tr><td id="d108028e204">
+</td></tr><tr><td id="d110883e206">
 
 **SAML-based**
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Conversational Appointment Booking
@@ -24,5 +26,5 @@ Customers can complete the following tasks with a Virtual Agent:
 
 ## Conversational Appointment Booking for Agents
 
-Agents can use Autopilot to display Virtual Agent topics during Agent Chat conversations. For more information, see [Conversation Autopilot](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ci-agent-chat-using.md).
+Agents can use Autopilot to display Virtual Agent topics during Agent Chat conversations. For more information, see Conversation Autopilot.
 

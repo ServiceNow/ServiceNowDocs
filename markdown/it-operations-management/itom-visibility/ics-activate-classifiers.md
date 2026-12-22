@@ -7,9 +7,11 @@ release: brazil
 product: ITOM Visibility
 classification: itom-visibility
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-22"
+reading_time_minutes: 2
 breadcrumb: [ITOM Content Service, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable discovery with ITOM Content Service
@@ -26,6 +28,10 @@ Ensure that the following application and plugin are installed:
 Ensure that ITOM Content Service is active. For more information, see [Share data on ITOM Content Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/itom-visibility/share-data-itom-content-service.md).
 
 Role required: discovery\_admin
+
+## About this task
+
+Classifiers delivered by ITOM Content Service are inactive by default. Activate a classifier only for products that you want to discover, because activating it can add or change CI records in the CMDB and application mappings in Service Mapping.
 
 ## Procedure
 

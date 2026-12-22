@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Emergency Outreach, Emergency Response Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Send notifications for an emergency
@@ -58,15 +60,15 @@ The following procedure is applicable to the use of Emergency Outreach as a stan
 
 4.  On the **When to run** tab, specify when the outreach should be sent.
 
-<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d464249e240">
+<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d473321e242">
 
 Option
 
-</th><th align="left" id="d464249e243">
+</th><th align="left" id="d473321e245">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d464249e249">
+</th></tr></thead><tbody><tr><td id="d473321e251">
 
 **To send the notification on demand**
 
@@ -74,7 +76,7 @@ Action
 
 Keep the default **Mode** value of **None**. The outreach is sent when you select **Send Notification**.
 
-</td></tr><tr><td id="d464249e267">
+</td></tr><tr><td id="d473321e269">
 
 **To schedule the notification**
 
@@ -99,15 +101,15 @@ The outreach messages reference a send time based on the time zone of the user s
 
 5.  To identify who will receive the outreach, perform one of the following actions.
 
-<table id="choicetable_cfs_ms2_jmb"><thead><tr><th align="left" id="d464249e368">
+<table id="choicetable_cfs_ms2_jmb"><thead><tr><th align="left" id="d473321e370">
 
 Installed apps
 
-</th><th align="left" id="d464249e371">
+</th><th align="left" id="d473321e373">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d464249e377">
+</th></tr></thead><tbody><tr><td id="d473321e379">
 
 **Emergency Outreach standalone**
 
@@ -115,7 +117,7 @@ Action
 
 On the **Select targeted audience** tab, select the combination of users to send the outreach notification to. Choose from user lists, groups, departments, locations, or other search filters such as building, cost center, or country code.For more information, see [Add a Safe Workplace audience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-readiness-core/add-safe-workplace-audience.md).
 
-</td></tr><tr><td id="d464249e407">
+</td></tr><tr><td id="d473321e409">
 
 **With Safe Workplace**
 
@@ -132,15 +134,15 @@ On the Safe Workplace Audience tab, select the name of the audience to send the 
 
 8.  On the **Content configuration** tab, specify how to send the outreach notification.
 
-<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d464249e459">
+<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d473321e461">
 
 Option
 
-</th><th align="left" id="d464249e462">
+</th><th align="left" id="d473321e464">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d464249e468">
+</th></tr></thead><tbody><tr><td id="d473321e470">
 
 **Disable the email notification**
 
@@ -148,7 +150,7 @@ Action
 
 Clear the **Email** check box.
 
-</td></tr><tr><td id="d464249e480">
+</td></tr><tr><td id="d473321e482">
 
 **Select a different notification**
 
@@ -156,7 +158,7 @@ Clear the **Email** check box.
 
 Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon to look up a notification\) and select the notification to use.
 
-</td></tr><tr><td id="d464249e495">
+</td></tr><tr><td id="d473321e497">
 
 **Review and edit the introductory message**
 
@@ -164,7 +166,7 @@ Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon
 
 Modify the subject and body as desired. The default message template asks users to submit their health status regarding infectious diseases, such as COVID-19. The user selects a response from a list of possible responses.
 
-</td></tr><tr><td id="d464249e507">
+</td></tr><tr><td id="d473321e509">
 
 **Send a mobile push notification**
 
@@ -177,7 +179,7 @@ The check box is active if the ServiceNow NowMobile App Screens and Applet Launc
 2.  Modify the push message text as desired.
  Push notifications use the ServiceNow Request Application notification device. When mobile application is registered to an instance, this notification device is automatically created in the user's notification preferences. Ensure that this device is active for the users that you want to receive the push notification.
 
-</td></tr><tr><td id="d464249e537">
+</td></tr><tr><td id="d473321e539">
 
 **Send an SMS notification**
 
@@ -191,7 +193,7 @@ The check box is active if the ServiceNow NowMobile App Screens and Applet Launc
 3.  Click **Save**.
  SMS reply options are dynamically populated from the Response Options \[sn\_imt\_checkin\_response\_option\] table.
 
-</td></tr><tr><td id="d464249e575">
+</td></tr><tr><td id="d473321e577">
 
 **Use a custom notification channel**
 

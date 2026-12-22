@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Channel Management in Workforce Optimization for Customer Service
@@ -57,7 +59,7 @@ Each help request includes metadata such as agent name, interaction type, and du
 
 Understand how you can monitor important metrics \(or key process indicators\) across different channels and queues. Manage the work being done by your team members \(or agents in your teams\) and collaborate with them to solve complex issues for your end-customers.
 
-The example employee manages Customer Service operations for a large organization and has 12 teams. Each team has anywhere from 8 through 15 agents. The employee must ensure that incoming work gets effectively routed to the right groups across all channels. This can be done by setting up [Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-overview.md) as per the business requirement.
+The example employee manages Customer Service operations for a large organization and has 12 teams. Each team has anywhere from 8 through 15 agents. The employee must ensure that incoming work gets effectively routed to the right groups across all channels. This can be done by setting up Advanced Work Assignment as per the business requirement.
 
 Once the employee has configured Advanced Work Assignment \(AWA\) appropriately, they can add key performance indicators \(KPIs\) to the channels and queues, and monitor the operational performance of the teams in real time.
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a Work scheduler card using the Next Experience UI Builder, Setting up Work scheduler, Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Define event mappings for Work scheduler
@@ -54,15 +56,15 @@ Role required: admin, workspace\_admin, or ui\_builder\_admin​
 
     The **Create an event** popup screen displays.
 
-<table id="choicetable_c2r_hgm_ntb"><thead><tr><th align="left" id="d281967e234">
+<table id="choicetable_c2r_hgm_ntb"><thead><tr><th align="left" id="d292528e236">
 
 To Attach
 
-</th><th align="left" id="d281967e237">
+</th><th align="left" id="d292528e239">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d281967e243">
+</th></tr></thead><tbody><tr><td id="d292528e245">
 
 **The __CARD\_CLICKED__ event**
 
@@ -74,7 +76,7 @@ Do this
 4.  Click **Add**.
 
 
-</td></tr><tr><td id="d281967e290">
+</td></tr><tr><td id="d292528e292">
 
 **The __CARD\_ACTION\_CLICKED \(Work item cards\)__ event**
 
@@ -92,7 +94,7 @@ Do this
 
 ## What to do next
 
-[Configure container components for Work scheduler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/work-sched-card-based-container.md)
+Configure container components for Work scheduler
 
 **Parent Topic:**[Create a Work scheduler card using the Next Experience UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/create-workscheduler-card-wfo-cs.md)
 

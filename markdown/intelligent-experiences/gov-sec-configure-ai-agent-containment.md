@@ -1,23 +1,25 @@
 ---
-title: Configure AI agent containment using kill switch protocol manually
+title: Configure manual AI agent containment using kill switch protocol
 description: Connect identity providers and AI agent platforms to ServiceNow to let you contain and enforce guardrails for AI assets at runtime using kill switch protocol in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-configure-ai-agent-containment.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
-# Configure AI agent containment using kill switch protocol manually
+# Configure manual AI agent containment using kill switch protocol
 
 Connect identity providers and AI agent platforms to ServiceNow to let you contain and enforce guardrails for AI assets at runtime using kill switch protocol in Super Intelligence Control Tower.
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -28,7 +30,10 @@ To deactivate or reinstate an AI agent using kill switch protocol, you must have
     -   AWS Bedrock Agent Core
     -   Gemini Enterprise Agent Platform \(agents with unique identities only\)
     -   Azure AI Foundry
--   A connection between ServiceNow and an identity provider is optional. Okta is supported.
+-   Optionally, a connection between ServiceNow and an identity provider. Okta is supported.
+-   Optionally, an AI Passport associated with the AI agent.
+
+ServiceNow agents are connected automatically, so you don't need to configure a connection for them.
 
 ## Procedure
 
@@ -45,5 +50,5 @@ To deactivate or reinstate an AI agent using kill switch protocol, you must have
 
 You can now deactivate and reinstate AI agents using kill switch protocol. For more information, see [Contain AI agents manually using kill switch protocol](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-manage-ai-agents-using-kill-switch-protocol.md).
 
-**Parent Topic:**[Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
+**Parent Topic:**[Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
 

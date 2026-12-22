@@ -8,8 +8,10 @@ product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [GRC use case accelerators, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Technology Controls Monitoring Accelerator

@@ -1,6 +1,6 @@
 ---
 title: Manage CI connections in bulk using suggestions
-description: If the discovery based on Predictive Intelligence is enabled, the newly mapped application services include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered application services to reflect your decisions.
+description: If the discovery based on Predictive Intelligence is enabled, the newly mapped service instances include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered service instances to reflect your decisions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/manipulate-connections-suggestions-in-bulk.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Map multiple application services suggested by classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map multiple service instances suggested by classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage CI connections in bulk using suggestions
 
-If the discovery based on Predictive Intelligence is enabled, the newly mapped application services include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered application services to reflect your decisions.
+If the discovery based on Predictive Intelligence is enabled, the newly mapped service instances include only CIs and CI connections added by discovery patterns. Use connection suggestions to decide which configuration items \(CIs\) to include or exclude globally. Service Mapping then updates all relevant discovered service instances to reflect your decisions.
 
 ## Before you begin
 
@@ -22,7 +24,7 @@ Confirm that fingerprint-based discovery remains enabled, since it is enabled by
 
 Confirm that discovery based on Predictive Intelligence is enabled. Navigate to the System Property \[sys\_properties\] table and verify that the **sa\_ml.connection\_suggestions.active** property is set to **True**.
 
-You can add or remove CIs using connection suggestions only in application services discovered by Service Mapping.
+You can add or remove CIs using connection suggestions only in service instances discovered by Service Mapping.
 
 Role required: service\_mapping\_admin
 
@@ -30,7 +32,7 @@ Role required: service\_mapping\_admin
 
 If Predictive Intelligence is enabled, Service Mapping automatically adds connections to service instances based on connection rules. These suggestions are generated using traffic-related data from the Configuration Management Database \(CMDB\) and the analysis of application fingerprints, CIs, and processes by Predictive Intelligence. Predictive Intelligence evaluates connections between application fingerprints, CIs, and processes, and ranks their relevancy. Service Mapping uses this information to create connections based on connection rules. It also generates connection suggestions for servers and load balancers for you to decide which connections to add or remove from the service instances. For more information, see [Traffic-based discovery in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/traffic-based-discovery.md).
 
-If you are not sure which traffic-based connections are relevant, identify a group of application services that your organization uses for the same purpose. [Add or remove CI connections for a single application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/add-remove-ci-connections-services.md) in this group. Then use the connections you created for this service as an example of traffic-based connections for multiple application services.
+If you are not sure which traffic-based connections are relevant, identify a group of service instances that your organization uses for the same purpose. [Add or remove CI connections for a single application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/add-remove-ci-connections-services.md) in this group. Then use the connections you created for this service as an example of traffic-based connections for multiple service instances.
 
 ## Procedure
 
@@ -94,7 +96,7 @@ Service Mapping reverses earlier decisions, whether made manually or by rule. Th
 
 ## Result
 
-Service Mapping applies the changes to traffic-based connections to all relevant application services in the background.
+Service Mapping applies the changes to traffic-based connections to all relevant service instances in the background.
 
-**Parent Topic:**[Map multiple application services suggested by classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-business-services-in-bulk.md)
+**Parent Topic:**[Map multiple service instances suggested by classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-business-services-in-bulk.md)
 

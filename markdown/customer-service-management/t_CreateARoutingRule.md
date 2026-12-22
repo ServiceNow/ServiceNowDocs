@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure case routing and assignment, Route and assign cases, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a matching rule for case routing
@@ -151,7 +153,7 @@ For **Scripted** matching. use this field to create a customized script for iden
 
 8.  In the **Use for** field, specify how you want the matching criterion to be used.
 
-<table id="choicetable_wzv_ztm_sx"><tbody><tr><td id="d127239e357">
+<table id="choicetable_wzv_ztm_sx"><tbody><tr><td id="d131450e359">
 
 **Ranking and display**
 
@@ -159,7 +161,7 @@ For **Scripted** matching. use this field to create a customized script for iden
 
 Use the criterion to determine agent ranking and displays it in a column on the workbench.
 
-</td></tr><tr><td id="d127239e366">
+</td></tr><tr><td id="d131450e368">
 
 **Display only**
 
@@ -167,7 +169,7 @@ Use the criterion to determine agent ranking and displays it in a column on the 
 
 Displays the criterion in a column on the workbench but does not use it to determine agent ranking.
 
-</td></tr><tr><td id="d127239e375">
+</td></tr><tr><td id="d131450e377">
 
 **Ranking only**
 
@@ -178,7 +180,7 @@ Uses the criterion to determine agent ranking but does not display it on the wor
 </td></tr></tbody>
 </table>9.  Select a **Ranking Method**.
 
-<table id="choicetable_ccn_j5m_sx"><tbody><tr><td id="d127239e396">
+<table id="choicetable_ccn_j5m_sx"><tbody><tr><td id="d131450e398">
 
 **More is better**
 
@@ -186,7 +188,7 @@ Uses the criterion to determine agent ranking but does not display it on the wor
 
 For example, more availability is better when determining the agent ranking.
 
-</td></tr><tr><td id="d127239e405">
+</td></tr><tr><td id="d131450e407">
 
 **Less is better**
 

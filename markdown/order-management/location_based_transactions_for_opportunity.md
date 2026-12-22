@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/location\_based\_transactions\_for\_opportunity.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Location-based transactions for Opportunity Management

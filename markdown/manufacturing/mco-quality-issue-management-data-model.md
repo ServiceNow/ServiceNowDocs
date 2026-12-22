@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [quality issue management, QIM, non-conformance, root cause analysis, corrective and preventive actions, CAPA]
 breadcrumb: [Data model, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quality issue management data model

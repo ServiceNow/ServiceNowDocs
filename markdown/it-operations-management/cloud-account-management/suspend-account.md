@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing cloud accounts, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Suspend a Cloud account
@@ -18,15 +20,15 @@ Suspend an account when thereâ€™s a budget constraint or the account owner isnâ€
 
 ## Before you begin
 
-To suspend an account, it must have a suspend profile and be managed by CAM. For more information, see [Set up suspension of an AWS account using service control policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/configure-suspension-policy.md).
+To suspend an account, it must have a suspend profile and be managed by Cloud Account Management \(CAM\). For more information, see [Set up suspension of an AWS account using service control policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/configure-suspension-policy.md).
 
 Role required: sn\_itom\_cam.cw\_admin or sn\_itom\_cam.cw\_requester
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Cloud Workspace**.
+1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts**.
 
-2.  Select **Manage and Configure** &gt; **Cloud accounts** &gt; **Accounts** and select the account name.
+2.  Select the account name.
 
     If the account is unmanaged, you must onboard it before you can suspend it. For more information, see [Add an unmanaged cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/add-unmanaged-account-cam.md)
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing schedules and shifts, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set a shift to Draft mode while waiting for info

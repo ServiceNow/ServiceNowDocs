@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Customer service case types, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring customer service case types
@@ -240,7 +242,7 @@ Set Up Portal View for Case Types
 
 </td><td>
 
-Configure the fields that a customer can see when they view a case on the Customer or Consumer Service Portals. Create a new record to configure the fields for each case type.For more information about the Ticket Configuration form, see [Configure the standard ticket page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/configure-st-page.md).
+Configure the fields that a customer can see when they view a case on the Customer or Consumer Service Portals. Create a new record to configure the fields for each case type.For more information about the Ticket Configuration form, see Configure the standard ticket page.
 
 </td></tr></tbody>
 </table>4.  To perform a task, click **Configure**.

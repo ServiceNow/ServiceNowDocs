@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assign Risk Management issues with the GRC Mobile application
@@ -59,15 +61,15 @@ Edit or assign an issue from the list of records. Alternatively, add or work not
 
     \[Omitted image "mobile-risk-issue-uw-record.jpg"\] Alt text: Issue record with tabs highlighted.
 
-<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d421326e247">
+<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d426127e249">
 
 Option
 
-</th><th align="left" id="d421326e250">
+</th><th align="left" id="d426127e252">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d421326e256">
+</th></tr></thead><tbody><tr><td id="d426127e258">
 
 **Details tab**
 
@@ -82,7 +84,7 @@ Tap the **Control/Risk** field to expand it. A list of Risk records is displayed
 -   At the top right of the screen with the Issue screen displayed, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and assign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d421326e297">
+</td></tr><tr><td id="d426127e299">
 
 **Activity Stream tab**
 
@@ -92,7 +94,7 @@ With the Activity Stream tab selected, choose one to continue.-   View work note
 -   At the top right of the screen, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to assign or edit the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d421326e327">
+</td></tr><tr><td id="d426127e329">
 
 **Related List tab**
 
@@ -103,7 +105,7 @@ With the Related List tab selected, follow these steps.1.  Tap **Remediation Tas
 3.  After your review, with navigate back to the issue record and tap the menu \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to assign or edit the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d421326e357">
+</td></tr><tr><td id="d426127e359">
 
 **Tap a screen icon at the bottom of the screen.**
 

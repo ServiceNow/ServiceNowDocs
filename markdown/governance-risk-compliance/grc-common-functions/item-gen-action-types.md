@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Use the item generation process, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Item generation process, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Operational changes in item generation of common controls

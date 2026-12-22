@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Change and offboarding requests, Managing tasks and approvals, Address action items, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Review and approve a change request
@@ -21,7 +23,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Activity Center** &gt; **Work** &gt; **Assigned to you**.
 
 2.  Select the **Requests** sub-tab.
 
@@ -43,15 +45,15 @@ Role required: sn\_ai\_governance.ai\_steward
 
 7.  Approve or reject the change request.
 
-<table><thead><tr><th align="left" id="d234475e160">
+<table><thead><tr><th align="left" id="d249881e162">
 
 Option
 
-</th><th align="left" id="d234475e163">
+</th><th align="left" id="d249881e165">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d234475e169">
+</th></tr></thead><tbody><tr><td id="d249881e171">
 
 **Approve the request**
 
@@ -62,7 +64,7 @@ Description
 3.  Confirm the approval. Control Tower applies the change to the asset and updates the asset record with the new values.
 
 
-</td></tr><tr><td id="d234475e196">
+</td></tr><tr><td id="d249881e198">
 
 **Reject the request**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [AWS Storage Gateway Gateway, AWS Storage Gateway discovery, AWS patterns, Storage Gateway Extended Inventory]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Storage Gateway Gateway pattern-based discovery
@@ -170,7 +172,7 @@ Operational status \[operational\_status\]
 Operational status of the resource. Default value is Operational.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Amazon AWS - Storage Gateway Gateway - Extended Inventory \(LP\) pattern creates the following relationships and references to support AWS Storage Gateway Gateway discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -178,8 +180,8 @@ The Amazon AWS - Storage Gateway Gateway - Extended Inventory \(LP\) pattern cre
 |---|------------|---|
 |Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |AWS Storage Gateway Gateway \[cmdb\_aws\_storage\_gateway\_gateway\]|Configuration Item \[configuration\_item\]|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Gateway \[cmdb\_ci\_cloud\_gateway\]|
 

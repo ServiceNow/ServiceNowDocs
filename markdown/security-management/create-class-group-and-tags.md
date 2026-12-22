@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Security Operations common functionality, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up security tag groups and tags
@@ -114,7 +116,7 @@ Brief description of this group.
 
 
 -   **[Create security tag rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/create-security-tag-rules.md)**  
-Security tag rules provide filtering for security tag access.
+Security tag rules automatically apply a security tag to records that match the rule conditions.
 -   **[Import security tag rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/import-security-tag-rules.md)**  
 You can import security tag rules from other tables in your deployment.
 

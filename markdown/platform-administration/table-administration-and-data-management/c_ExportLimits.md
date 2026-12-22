@@ -7,9 +7,11 @@ release: brazil
 product: Table Administration and Data Management
 classification: table-administration-and-data-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
 breadcrumb: [Data export reference, Exporting data, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Export limits
@@ -265,7 +267,16 @@ Exporting to PDF
 If you export 5,000 records, the number of records returned from the database is 1,000. The number of records returned is limited because the number of records specified for export exceeds the default value in the glide.pdf.max\_rows property.
 
 </td></tr></tbody>
-</table>## Excel export threshold
+</table>## Export set limits
+
+Export sets follow different rules for applying export limits.
+
+-   When **Maximum rows** is set to `0`, the system applies the format-specific property \(**glide.csv.export.limit**, **glide.xlsx.export.limit**, **glide.excel.export.limit**, **glide.xml.export.limit**, **glide.json.export.limit**\), then **glide.ui.export.limit**, then the default of 10,000 records.
+-   When **Maximum rows** is greater than `0`, the export set exports up to that number of records. The format-specific and general export limit properties aren't applied.
+-   For Excel exports in both cases, the cell limits \(**glide.xlsx.max\_cells**, **glide.excel.max\_cells**\) and the rows-per-sheet limits \(**glide.export.xlsx.max.rows.per.sheet**, **glide.export.xls.max.rows.per.sheet**\) still apply.
+-   The following don't apply to export sets: the **sysparm\_record\_count** URL parameter, the warning threshold \(**glide.ui.export.warn.threshold**\), and the PDF limits \(**glide.pdf.max\_rows**, **glide.pdf.max\_columns**, **glide.pdf.max\_detail\_pages**\).
+
+## Excel export threshold
 
 Excel exports are intended for relatively small exports with fewer than 500,000 cells. CSV can handle larger exports.
 

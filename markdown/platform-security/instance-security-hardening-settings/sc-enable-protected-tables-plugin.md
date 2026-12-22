@@ -1,5 +1,5 @@
 ---
-title: Enable protected tables plugin
+title: Enable the Protected Tables plugin
 description: Use the com.glide.security.protected\_table.enabled property to prevent higher privilege users from tampering with log tables.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enable-protected-tables-plugin.html
@@ -12,11 +12,11 @@ reading_time_minutes: 2
 breadcrumb: [Error handling and logging, Hardening settings, Platform Security]
 ---
 
-# Enable protected tables plugin
+# Enable the Protected Tables plugin
 
 Use the **com.glide.security.protected\_table.enabled** property to prevent higher privilege users from tampering with log tables.
 
-When the **com.glide.security.protected\_table.enabled** system property is set to **true**, The Protected Tables plugin is utilized to prevent higher privilege users on an instance from tampering with log tables. The following logging tables will have special protections when this property is set to **true**:
+When the **com.glide.security.protected\_table.enabled** property is set to **true**, the Protected Tables plugin prevents higher-privilege users on an instance from tampering with log tables. The following logging tables have special protections when this property is set to **true**:
 
 -   syslog \(config not modifiable\)
 -   syslog\_transaction
@@ -29,10 +29,10 @@ When the **com.glide.security.protected\_table.enabled** system property is set 
 
 To enable table protection through the guided activation flow:
 
--   Navigate to the Protected Tables plugin's guided activation flow.
--   Complete the activation process to enable table protection. Only users with the security\_admin role can activate this control.
+1.  Navigate to the Protected Tables plugin's guided activation flow.
+2.  Complete the activation process to enable table protection. Only users with the security\_admin role can activate this control.
 
-**Important:** Don't turn on this control by directly editing the **com.glide.security.protected\_table.enabled** property outside that guided activation flow. Default protected tables: syslog, syslog\_transaction, sys\_outbound\_http\_log, sysevent, sys\_audit, sys\_push\_notification, protected\_table\_configuration, syslog\_app\_scope.
+**Warning:** Don't turn on this control by directly editing the **com.glide.security.protected\_table.enabled** property outside the guided activation flow.
 
 To extend protection to additional tables, configure insert, update, and delete protection rules for each additional table and operation in the protected\_table\_configuration list.
 

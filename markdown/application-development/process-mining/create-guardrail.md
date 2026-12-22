@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [process mining, guardrails, admin panel]
 breadcrumb: [Meter-based guardrails and controls, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a table-level guardrail

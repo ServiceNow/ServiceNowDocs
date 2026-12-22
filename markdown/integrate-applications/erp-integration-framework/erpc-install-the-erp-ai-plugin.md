@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 keywords: [erp, zero, copy, connector, ai, otto, plugin, install, sn\_erp\_ai]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Install the ServiceNow Otto for Zero Copy Connector plugin
@@ -32,11 +34,11 @@ Confirm that your instance meets the license and application requirements. For m
 
 ## Result
 
-The ERP data discovery and ERP data query skills are added to your instance.
+The ERP data discovery and ERP data query skills, the Explore ERP models agentic workflow, and the AI agents are added to your instance. All of them are inactive until you activate them.
 
 ## What to do next
 
-Review the skills and set who can use them. For more information, see [View and deactivate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md) and [Set access controls for ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-set-access-for-erp-skills.md).
+Activate the skills and set who can use them. For more information, see [Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md) and [Set access controls for ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-set-access-for-erp-skills.md).
 
 **Parent Topic:**[Configuring Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-integration-configuration-overview.md)
 

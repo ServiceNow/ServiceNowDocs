@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-11-13"
 reading_time_minutes: 5
+keywords: [time series display settings, chart display settings]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Display settings for time series data visualizations

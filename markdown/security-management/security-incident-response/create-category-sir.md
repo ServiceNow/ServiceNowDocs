@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Category management in Security Incident Response, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a security incident category
@@ -19,6 +23,8 @@ Create a security incident category to use to classify security incidents in Sec
 ## Before you begin
 
 Role required: sn\_si.admin
+
+**Note:** Users who hold only the sn\_si.admin role might not see the **New** or edit options in **Category Management**. For a workaround, see [KB3237852](https://support.servicenow.com/kb_view.do?sysparm_article=KB3237852).
 
 ## Procedure
 
@@ -37,7 +43,7 @@ Role required: sn\_si.admin
     |Sequence|Controls the display order of this category within the **Category** field of the security incident's **Details** tab. Lower sequence numbers appear first.|
     |Inactive|Option for making the category inactive.|
     |Label|Name for the category to display in the **Category** field of the security incident's **Details** tab. For example, Confidential personal identity data exposure.|
-    |Value|A integer or string value corresponding to the label field. When you select a label, this value is stored in the database.|
+    |Value|An integer or string value corresponding to the label field. When you select a label, this value is stored in the database.|
     |Dependent value|Any fields on which the category is dependent \(Optional\)|
     |Hint|An optional brief description for this category to identify its usage. For example, `This category is for an security incident with confidential personal identity data exposure.`|
 

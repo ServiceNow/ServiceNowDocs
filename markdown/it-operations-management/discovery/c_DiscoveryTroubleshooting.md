@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [support-video]
 breadcrumb: [Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Discovery monitoring and issue resolution
@@ -58,7 +60,7 @@ Learn how to monitor the progress of your discoveries and how to configure the s
 
     View performance metrics on probe/pattern and sensor processing times. You can use the roll-up data to monitor the performance of specific discoveries or to compare performance between versions after an upgrade.
 
--   ****
+-   **[Daily Slow Patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/daily_slow_patterns.md)**
 
     Monitor day-over-day trend and anomaly signals on platform performance patterns such as slow queries, scripts, and transactions.
 

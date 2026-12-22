@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Personalizing views for prioritization, Prioritize portfolio plan work, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Personalize Prioritization view
@@ -53,15 +55,15 @@ Personalization preferences are saved as the portfolio plan's settings in Portfo
 
     Use one of the following ways to group the planning items. Repeat the action to group the list by multiple attributes.
 
-<table id="choicetable_mwf_cgk_htb"><thead><tr><th align="left" id="d139033e193">
+<table id="choicetable_mwf_cgk_htb"><thead><tr><th align="left" id="d141544e195">
 
 Choice
 
-</th><th align="left" id="d139033e196">
+</th><th align="left" id="d141544e198">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d139033e202">
+</th></tr></thead><tbody><tr><td id="d141544e204">
 
 **Drag and drop**
 
@@ -73,7 +75,7 @@ Drag and drop a column name to the **Grouped by** bar above the list.
 
  \[Omitted image "backlog-grouping-animation.gif"\] Alt text: Animation showing grouping the backlog list by planning item type.
 
-</td></tr><tr><td id="d139033e230">
+</td></tr><tr><td id="d141544e232">
 
 **Use Column actions**
 

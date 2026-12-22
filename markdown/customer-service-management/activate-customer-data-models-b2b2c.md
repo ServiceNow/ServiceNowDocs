@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/activate-customer-data-models-b2b2c.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Configure customer data models for B2B2C, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate customer data models for B2B2C
@@ -25,13 +27,13 @@ The CRM B2B2C Entities plugin provides the following roles:
 -   Account consumer \(sn\_acct\_consumer.consumer\)
 -   Account consumer agent \(sn\_acct\_consumer.agent\)
 
-When the plugin is activated, customer service agents inherit the account consumer agent role. Consumers who are added as account consumers are given as the account consumer role.
+When the plugin is activated, customer service agents inherit the account consumer agent role. When a consumer is added as an active account consumer, the consumer's user gets the account consumer role \(sn\_acct\_consumer.consumer\). If the consumer has no user record, no role is assigned and no message is displayed. The role isn't removed when the link is deactivated.
 
 ## About this task
 
 The following items are installed with CRM B2B2C Entities:
 
--   Business rules: Required account or consumer
+-   Business rules: Validate Responsibility Access, error duplicate account consumer assoc, and Add account consumer role
 -   UI policies
     -   Table: Case
     -   Table: Interaction
@@ -40,7 +42,7 @@ The following items are installed with CRM B2B2C Entities:
 -   Reference qualifiers
     -   Table: Case
     -   Table: Interaction
-    -   Table: Sold Produce
+    -   Table: Sold Product
     -   Table: Install Base Items
 
 ## Procedure

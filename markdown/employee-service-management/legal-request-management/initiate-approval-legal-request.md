@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Work on a legal request, Managing legal requests, Use, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate an ad hoc approval for a legal request or its attachment
@@ -41,15 +43,15 @@ You can assign these approvals to any user or user group in your organization wh
 
 3.  In the **Lists** tab, open a legal request by selecting an option under **Legal Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d740670e135">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d757310e137">
 
 Option
 
-</th><th align="left" id="d740670e138">
+</th><th align="left" id="d757310e140">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d740670e144">
+</th></tr></thead><tbody><tr><td id="d757310e146">
 
 **As an assignee**
 
@@ -61,7 +63,7 @@ Steps
 
 The state of the legal request is Work in progress and the document is Legal review.
 
-</td></tr><tr><td id="d740670e173">
+</td></tr><tr><td id="d757310e175">
 
 **As a collaborator**
 

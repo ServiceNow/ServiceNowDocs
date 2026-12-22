@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+keywords: [boxplot data options, table data source, data configuration]
 breadcrumb: [Boxplot visualization, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Table data options for boxplot visualizations

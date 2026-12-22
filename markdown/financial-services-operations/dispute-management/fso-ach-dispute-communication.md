@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Processing an ACH dispute, Resolving ACH disputes, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [ACH transaction processing, ACH disputes, Non-card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dispute communication initiation
@@ -73,5 +75,5 @@ The dispute communication AI agent can select an appropriate email template base
 
 The email draft, whether AI-generated or manually composed, is sent to the relevant stakeholders, who can agree or disagree with the proposed resolution. Based on their response, the **Merchant response** or **Customer response** field is updated, the task closes, and the case proceeds to the next stage of dispute resolution.
 
-**Parent Topic:**[Processing an ACH dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/process-dispute-ach.md)
+**Parent Topic:**[ACH transaction processing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-ach.md)
 

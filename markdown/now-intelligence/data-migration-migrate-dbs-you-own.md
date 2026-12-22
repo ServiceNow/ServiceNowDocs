@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 2
-keywords: [How to migrate your own dashboards]
+keywords: [owned dashboard migration]
 breadcrumb: [Platform Analytics Migration Center, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Migrate dashboards that you own

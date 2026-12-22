@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer service business models, Configure customer data models for B2B2C, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer data models for B2B2C
@@ -46,5 +48,5 @@ For details on the advantages of using the B2B2C data model application, see the
 
 To get started with this application, see [Configure customer data models for B2B2C](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/configure-customer-data-model-b2b2c.md).
 
-To use this application, see [Using Customer Data Models for B2B2C](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/using-b2b2c.md).
+To use this application, see [Using customer data models for B2B2C](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/using-b2b2c.md).
 

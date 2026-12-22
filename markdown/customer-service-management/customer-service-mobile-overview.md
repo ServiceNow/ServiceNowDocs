@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Mobile experience for CSM, Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CSM application overview
@@ -147,7 +149,7 @@ Agents can receive notifications in the Customer Service mobile application when
 
 [Applet launcher](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/sg-mobile-applet-launcher.md)
 
-[Navigation bar](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/sg-mobile-tab-bar.md)
+[bundle-mobile.sg-mobile-tab-bar]
 
-[Mobile push notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/sg-mobile-push-notifications.md)
+[bundle-mobile.sg-mobile-push-notifications]
 

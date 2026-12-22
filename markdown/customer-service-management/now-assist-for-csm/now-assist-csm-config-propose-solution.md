@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Propose Solution actions
@@ -42,7 +44,7 @@ To use the generative AI functionality, you must deactivate the Propose Solution
 
     2.  Configure the list to show the Application column.
 
-        For more information on how to configure a list, see [Configure the list layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_ConfigureTheListLayout.md).
+        For more information on how to configure a list, see .
 
     3.  Filter the list to display **Propose Solution** in the **Name** field.
 

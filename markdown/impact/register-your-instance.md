@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/register-your-instance.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-27"
+last_updated: "2026-12-01"
 reading_time_minutes: 2
-breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Register your instance in My SN Instances
@@ -18,7 +18,7 @@ Register each participating ServiceNow instance in the My SN Instances table bef
 
 Before registering, gather the following for each instance:
 
--   The exact instance name matching the `instance_name` system property \(typically the subdomain — for example, `companyname` from `companyname.service-now.com`\).
+-   The exact instance name matching the `instance_name` system property \(typically the subdomain, for example, `companyname` from `companyname.service-now.com`\).
 -   The full instance URL in the format `https://instancename.service-now.com`. Omit `www.`, trailing slashes, and any path after the domain.
 -   The environment type: Development, Production, or Test. Only one instance in your stack may be designated Production.
 
@@ -69,9 +69,7 @@ Authentication Type
 </td><td>
 
 -   Basic: See [Configure the Basic authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-basic-auth-method.md)
--   OAuth:
-    -   [Configure the OAuth authentication method development instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md)
-    -   [Configure the OAuth authentication method production instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method-prod.md)
+-   OAuth: [Configure the OAuth authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md)
 
 
 </td></tr><tr><td>
@@ -88,7 +86,7 @@ OAuth Application Registry
 
 </td><td>
 
-Appears when Authentication Type is OAuth. Select the OAuth provider registry record.
+The specific OAuth provider registry record created for the specific instance indicated by the MySNInstance record.**Note:** For example, for instancedev, select the instance dev provider OAuth app registry. For the instanceprod record, select the instanceprod provider OAuth app registry.
 
 </td></tr><tr><td>
 
@@ -96,7 +94,7 @@ OAuth User Profile
 
 </td><td>
 
-Appears when Authentication Type is OAuth. Select the OAuth user profile for the integration account.
+Appears when Authentication Type is OAuth. Select the OAuth user profile that you create by following [Configure the OAuth authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md).
 
 </td></tr></tbody>
 </table>3.  Promote or export the My SN Instances list to all instances that will use Scan Engine integrations.
@@ -110,7 +108,7 @@ Appears when Authentication Type is OAuth. Select the OAuth user profile for the
 
 If validation fails, resolve the root cause before retrying. Repeated failed attempts can trigger the account lockout policy. Refer to [Validate your instance connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/validate-instance-connection.md) for additional information.
 
--   **[Configure the OAuth authentication method development instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md)**  
+-   **[Configure the OAuth authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md)**  
 Set up OAuth authentication for instance-to-instance Scan Engine integrations using several stages, an integration user account, an OAuth2 configuration record, and provider and client application registries.
 -   **[Configure the Basic authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-basic-auth-method.md)**  
 Confirm an integration user, create a Basic authentication record, then connect your instances using basic authentication. Basic authentication is supported but OAuth is recommended for production environments.

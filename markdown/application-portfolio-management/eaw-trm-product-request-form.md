@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request TRM product form
@@ -143,14 +145,6 @@ Owner
 </td><td>
 
 User responsible for the TRM product. Defaults to the logged-in user.
-
-</td></tr><tr><td>
-
-Business Justification
-
-</td><td>
-
-Business justification for the product request.
 
 </td></tr></tbody>
 </table>## TRM product lifecycles tab

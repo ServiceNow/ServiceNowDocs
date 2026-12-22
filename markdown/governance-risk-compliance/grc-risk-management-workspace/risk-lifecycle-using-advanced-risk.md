@@ -8,8 +8,10 @@ product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Manage risks, risk statements, and risk frameworks, Explore, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Workflow of a risk using Advanced Risk
@@ -20,7 +22,7 @@ When your risk administrator enables the **Migrate to Advanced Risk Assessments*
 
 **Note:** After you enable this property, you can't disable it.
 
-Before version 14.0, when the **Migrate to Advanced Risk Assessments** property was enabled, risks were only classified as either active or inactive. Starting with version 14.0, as a risk owner, when you enable Advanced Risk, you can view the following states of your risks.
+The State field has six values: Draft, Assess, Respond, Review, Monitor, and Retired. Active and inactive is a separate field on the risk record. When you enable Advanced Risk, you can view these states of your risks.
 
 1.  Draft
 2.  Assess
@@ -56,9 +58,9 @@ State of a risk when it is created by the second line of defense or identified b
 </td><td>
 
 -   **Save**
--   **Assess**: Pushes the workflow and initiates the risk assessment.
+-   **Assess**: Pushes the workflow and initiates the risk assessment. Available to users with the sn\_risk.user role on classic risk. On advanced risk, the assessment starts from the risk assessment methodology.
 -   **Monitor**: Skips assessment and moves the risk directly to the Monitor state.
--   **Retire**: The risk is retired along with all underlying risk assessment and risk response.
+-   **Retire**: The risk is retired along with all underlying risk assessment and risk response. Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**: Shortcut to risk assessment scope. The primary risk assessment methodology is passed.
 -   **360 degree**: View the complete 360-degree relationships for the risk.
 
@@ -75,8 +77,8 @@ State of a risk when advanced risk assessment is initiated and being performed. 
 -   **Save**
 -   **View assessment**: Navigates to the actual risk assessment form.
 -   **Cancel assessment**: Cancels the current assessment. The respective risk assessor is notified.
--   **Return to draft**: Cancels the current assessments and returns the risk to the previous state.
--   **Retire**
+-   **Return to draft**: Cancels the current assessments and returns the risk to the previous state. Available to users with the sn\_risk.manager role.
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
 
@@ -92,10 +94,10 @@ State of the risk when the risk response task is in progress.After the risk resp
 
 -   **Save**
 -   **Assess**: Returns the risk to the Assess state. The in-progress risk response task is canceled.
--   **Retire**
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
--   **Return to draft**
+-   **Return to draft**: Available to users with the sn\_risk.manager role.
 
 </td></tr><tr><td>
 
@@ -109,8 +111,8 @@ State of a risk after an assessment is submitted for review. A user with the sn\
 
 -   **Monitor**: Available to users with the sn\_risk.manager role.
 -   **Respond**: Available to users with the sn\_risk.manager role.
--   **Return to draft**
--   **Retire**
+-   **Return to draft**: Available to users with the sn\_risk.manager role.
+-   **Retire**: Available to users with the sn\_risk.manager role.
 
 </td></tr><tr><td>
 
@@ -124,10 +126,10 @@ State of the risk when the risk has been assessed and the response task is close
 
 -   **Save**
 -   **Assess**: Moves the risk back to Assess state and initiates the risk assessment.
--   **Retire**
+-   **Retire**: Available to users with the sn\_risk.manager role.
 -   **Navigate to assessment scope**
 -   **360 degree**
--   **Return to draft**
+-   **Return to draft**: Available to users with the sn\_risk.manager role.
 
 </td></tr><tr><td>
 
@@ -140,7 +142,7 @@ State of the risk when the risk is no longer valid but the organization wants to
 </td><td>
 
 -   **360 degree**
--   **Activate**: Reactivates the risk and moves it back to Draft state.
+-   **Activate**: Reactivates the risk and moves it back to Draft state. Available to users with the sn\_risk.user role.
 -   **Navigate to assessment scope**.
 
 </td></tr></tbody>

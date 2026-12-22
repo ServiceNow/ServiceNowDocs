@@ -6,19 +6,21 @@ canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-using-
 release: brazil
 topic_type: concept
 last_updated: "2026-03-17"
-reading_time_minutes: 9
-breadcrumb: [Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+reading_time_minutes: 8
+breadcrumb: [Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using the Grants Proposal Management Playbook in Grants Management
 
 Use the Grants Proposal Playbook to manage the life cycle of grant applications submitted by organizations through the portal.
 
-The Grants Management case, or the Grant Proposal, is designed as a case type which extends the Government Service Case and functions as the primary transactional entity for receiving Grant Applications/Proposals. When proposals are submitted, they are entered into this dedicated table. A workflow is then initiated, which is presented to Grants Program managers and directors as a Proposal Playbook. This structured process ensures the efficient management and review of grant proposals. "Proposal" and "application" are used interchangeably.
+The Grants Management case, or the Grant Proposal, is a case type that extends the Government Service Case. It is the primary transactional entity for receiving grant applications. When proposals are submitted, they are entered into this dedicated table. A workflow is initiated and presented to grants program managers and directors as a Proposal Playbook. "Proposal" and "application" are used interchangeably.
 
-The Grants Management Proposal Playbook includes Application Intake, Proposal Screening, Proposal Evaluation and Scoring, and Decision. It is designed to systematically manage the life cycle of grant applications submitted by organizations through the portal. This workflow is divided into four stages, each with specific objectives and activities that guide the application from initiation to final decision.
+The Grants Management Proposal Playbook includes Application Intake, Proposal Screening, Proposal Evaluation and Scoring, and Decision. It manages the life cycle of grant applications submitted by organizations through the portal. The workflow is divided into four stages. Each stage has specific objectives and activities that guide the application from initiation to final decision.
 
-A grant proposal is the formal submission prepared by an individual, non-profit, or organization seeking funding for a specific project or initiative. The Grants Management workflow provides agents with a playbook that guides them step-by-step through reviewing, scoring, and deciding on proposals submitted by individuals to a specific grant program that is has been made available. Grants **proposal** and grants **application** are used interchangeably.
+A grant proposal is the formal submission prepared by an individual, non-profit, or organization seeking funding for a specific project or initiative. The Grants Management workflow provides agents with a playbook that guides them through reviewing, scoring, and deciding on proposals submitted to a grant program. Grants **proposal** and grants **application** are used interchangeably.
 
 ## Proposal Intake
 
@@ -54,13 +56,13 @@ Once the application is routed to the Grant Program Manager, the intake stage an
 
     \[Omitted image "psds-gmp-ent-prp-info.png"\] Alt text: Enter proposal information view
 
-    Applicants use this step to add the necessary grant proposal information, such as the project title for which they are seeking funding, the project abstract, proposed project funding start date, and proposed funding end date.
+    Applicants use this step to add grant proposal information. Required details include the project title, abstract, proposed funding start date, and proposed funding end date.
 
 -   **Add proposal narrative**
 
     \[Omitted image "psds-gmp-prop-narr.png"\] Alt text: Enter Applicant information view
 
-    Applicants provide the narrative around their proposal according to the narrative requirements set by the Grant Program Manager, which determines the required number of goals, and whether the Objective details field is shown as an upload or a form.
+    Applicants provide the proposal narrative based on requirements set by the Grant Program Manager. These requirements determine the number of goals and whether the **Objective details** field appears as an upload or a form.
 
     \[Omitted image "psds-gmp-prop-narr-deliv.png"\] Alt text: Deliverables and goals view
 
@@ -100,7 +102,7 @@ Once the application is routed to the Grant Program Manager, the intake stage an
 
     \[Omitted image "psds-gmp-compliance.png"\] Alt text: Enter Applicant information view
 
-    Here, the applicant will answer a series of questions that ensure that their proposal is compliant with regulations set forth by both the grant program manager and other regulatory agencies. This activity uses a sub-flow to generate an instance of the smart assessment template selected and used in the compliance requirements activity of Grants Management program setup playbook. The sub-flow only runs once in the lifetime of the activity to create the instance and associate it with the current proposal. Responses can be changed until merit review tasks have been created.
+    The applicant answers a series of questions to confirm that the proposal complies with regulations from the grant program manager and other regulatory agencies. This activity uses a sub-flow to generate an instance of the smart assessment template. The template is selected during the compliance requirements activity of the Grants Management program setup playbook. The sub-flow runs once per activity to create the instance and associate it with the proposal. Responses can be changed until merit review tasks are created.
 
 -   **Confirm proposal details**
 
@@ -119,7 +121,7 @@ Once the application is routed to the Grant Program Manager, the intake stage an
 
 Role required: Grant Program Manager \(sn\_svc\_appl\_pgm\_mg.grant\_program\_manager\).
 
-For grants program managers \(case agents\) and directors, the application screening feature provides visibility across all proposal and submission details related to the grant program, once an applicant submits a proposal for an active grant program created by the grant program manager. Tools for agents to streamline the screening of submissions. The Grants Proposal Workflow in Public Sector Digital Services Grants Management provides a structured process for managing grant proposals from submission for the pre-award phase.
+The application screening feature gives grants program managers \(case agents\) and directors visibility across all proposal and submission details for a grant program. This feature is available after an applicant submits a proposal for an active grant program. Agents can use it to streamline the screening of submissions. The Grants Proposal Workflow in Public Sector Digital Services Grants Management provides a structured process for managing grant proposals from submission through the pre-award phase.
 
 Using the Grants Management Screening feature, managers can:
 
@@ -157,19 +159,19 @@ Using the Grants Management Screening feature, managers can:
 
 Required role: Grant Program Manager \(sn\_svc\_appl\_pgm\_mg.grant\_program\_manager\).
 
-Grant proposals that pass the screening stage enter the evaluation phase, where the grants program manager creates and assigns proposal evaluation tasks to a group of external evaluators known as merit reviewers. Once all evaluation tasks are completed, the application is ready for the funding proposal phase, where certain grant applications will be selected for approval.
+Grant proposals that pass the screening stage enter the evaluation phase. The grants program manager creates and assigns proposal evaluation tasks to external evaluators known as merit reviewers. After all evaluation tasks are completed, the application is ready for the funding proposal phase, where grant applications are selected for approval.
 
 \[Omitted image "psds\_gmp\_proposal-playbook\_evaluation\_view.png"\] Alt text:
 
-The funding proposal workflow involves the assessment of the evaluations conducted by the merit reviewers, and the definition of a proposal which will be sent to the Grant Program Director \(GPD\) for final approval. The funding proposal contains the individual grant applications which the grants program manager has selected for approval, as well as the proposed award amount for each.
+The funding proposal workflow involves assessing merit reviewer evaluations and defining a proposal to send to the Grant Program Director \(GPD\) for final approval. The funding proposal contains the grant applications selected for approval and the proposed award amount for each.
 
-**Note:** A grants program director can only approve or decline the entire funding proposal, not the individual grant proposals \(applications\) contained within it. A decline involves the creation of a new funding proposal which must be submitted again for approval.
+**Note:** A grants program director can only approve or decline the entire funding proposal, not individual grant proposals. A declined proposal requires a new funding proposal to be submitted for approval.
 
 -   **Conduct Merit Review**
 
     \[Omitted image "psds-gmp-cond-mer-rev.png"\] Alt text: create merit review tasks view
 
-    Select a reviewer group from the list of reviewers from the grant program and create merit review tasks for each of the reviewers evaluating the grant proposal. Once these tasks are created, the Grant Program Manager can release them to the external reviewers using the Reviewer Service Portal, where they score proposals against a pre-defined criteria set forth by the Grant Program Manager or Director.
+    Select a reviewer group from the grant program and create merit review tasks for each reviewer evaluating the grant proposal. After creating the tasks, the Grant Program Manager releases them to external reviewers using the Reviewer Service Portal. Reviewers score proposals against criteria defined by the Grant Program Manager or Director.
 
 -   **Build Funding Proposal**
 
@@ -182,18 +184,18 @@ The funding proposal workflow involves the assessment of the evaluations conduct
 
 Required role: Grant Program Manager \(sn\_svc\_appl\_pgm\_mg.grant\_program\_manager\).
 
-The final stage of the workflow is the decision phase. Based on the funding decisions made by the Grant Program Management team, a corresponding result letter is generated for each application. When all result letters across all applications are prepared, they are released, and the process awaits the acceptance of the outcome by the respective applicants. Applicants can access the results letter on the portal and either acknowledge or decline the award, and managers can capture the outcome of the proposal and close the record.
+The final stage of the workflow is the decision phase. Based on the funding decisions made by the Grant Program Management team, a corresponding result letter is generated for each application. When all result letters across all applications are prepared, they are released, and the process awaits the acceptance of the outcome by the respective applicants. Applicants can access the results letter on the portal and either acknowledge or decline the award. Grant program managers can then capture the outcome of the proposal and close the record.
 
 -   **Create Results Letter**
 
     \[Omitted image "psds-gmp-create-res-letter.png"\] Alt text: create results letter
 
-    Manage the release of result letters in a coordinated manner, ensuring that applicants receive results at the same time and that no applicant is notified before all decisions are finalized. Based on the funding decisions made by the Grant Program Management team, a corresponding result letter is generated for each application, and when all result letters across all applications are prepared, are released to applicants by the Grant Program Manager.
+    Manage the release of result letters in a coordinated manner. All applicants receive results at the same time. No applicant is notified before all decisions are finalized. Based on funding decisions, the Grant Program Management team generates a result letter for each application. After all result letters are prepared, the Grant Program Manager releases them to applicants.
 
 -   **Record Outcome**
 
     \[Omitted image "psds-gmp-rec-out.png"\] Alt text: recording outcome view
 
-    Await the acceptance of the outcome by the respective applicants.
+    Await the acceptance of the outcome by the respective applicants. When the applicant acknowledges the result letter, the proposal is ready for award creation. See From an acknowledged result letter to award setup.
 
 

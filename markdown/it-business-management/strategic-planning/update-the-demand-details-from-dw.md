@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [demand details, demand update, scope, priority, capacity]
 breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update demand details
@@ -20,6 +22,8 @@ Update the details of a demand record in Next Experience for Demand Management t
 ## Before you begin
 
 Role required: it\_demand\_user, it\_demand\_manager
+
+**Note:** Users with the it\_demand\_manager role can update the **Name**, **Description**, **Impact**, **Portfolio**, and **Priority** fields of a demand in any state. Users with the it\_demand\_user role can update these fields only when the demand is in the Draft or Incomplete state. The requester and collaborators of a demand can also update these fields, except **Portfolio**, when the demand is in the Draft or Incomplete state.
 
 ## Procedure
 

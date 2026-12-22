@@ -12,6 +12,7 @@ reading_time_minutes: 1
 keywords: [Developer Sandboxes, source control, Git, Git credentials, branching strategy, parallel development, merge conflicts, version control, sandbox environments, ServiceNow Studio, legacy source control, base instance]
 audience: developer
 breadcrumb: [Explore, Developer Sandboxes, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: Source control
 ---
 
 # Source control and Developer Sandboxes

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring billing accounts, Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up payment details for a billing account
@@ -58,7 +60,7 @@ Paying billing account
 
 </td><td>
 
-Lists accounts of the matching billing account type \(for example, Customer account\).
+Billing account that pays the charges. When **Paying party** is Self, this field is set to the current billing account and is read-only. When **Paying party** is Parent or Designated, select the paying account. Only billing accounts of the same billing account type are listed. The field isn't available when **Paying party** is None, and changing **Paying party** clears it.
 
 </td></tr></tbody>
 </table>4.  Select **New** from the Billing Account Payment Profiles related list.

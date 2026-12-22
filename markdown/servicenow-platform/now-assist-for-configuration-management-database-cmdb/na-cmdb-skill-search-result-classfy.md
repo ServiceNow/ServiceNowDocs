@@ -9,7 +9,9 @@ classification: now-assist-for-configuration-management-database-cmdb
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Search the Service Graph database using natural language
@@ -40,15 +42,15 @@ Role required: sn\_cmdb\_user and now\_assist\_panel\_user
 
 4.  Provide feedback, copy the response text to the clipboard, or refresh the response.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d291070e167">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d295777e169">
 
 Option
 
-</th><th align="left" id="d291070e170">
+</th><th align="left" id="d295777e172">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d291070e176">
+</th></tr></thead><tbody><tr><td id="d295777e178">
 
 **Provide feedback for the summary**
 
@@ -56,7 +58,7 @@ Procedure
 
 If you think that the response was helpful, select thumbs-up \[Omitted image "icon-thumbs-up.png"\]. If you think that it wasn’t helpful, select thumbs-down \[Omitted image "icon-thumbs-down.png"\].This feedback improves the agentic AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated response and stores it in the agentic AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d291070e191">
+</td></tr><tr><td id="d295777e193">
 
 **Copy the summary**
 
@@ -64,7 +66,7 @@ If you think that the response was helpful, select thumbs-up \[Omitted image "ic
 
 Select the copy to clipboard icon \[Omitted image "icon-clipboard.png"\] to use the response information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d291070e202">
+</td></tr><tr><td id="d295777e204">
 
 **Refresh the summary**
 
@@ -77,7 +79,7 @@ If you think that data might have changed after you viewed the response, select 
 **Related topics**  
 
 
-[Configure ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-configure-3.0.md)
+[Install ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-install.md)
 
 [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md)
 

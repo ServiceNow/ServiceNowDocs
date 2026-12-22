@@ -1,6 +1,6 @@
 ---
 title: Fine-tune tracking changes for the change history
-description: Define CI fields for which the system reflects changes in the change history for application services. The change history view shows changes to CIs making up application services as well as changes to application services themselves.
+description: Define CI fields for which the system reflects changes in the change history for service instances. The change history view shows changes to CIs making up service instances as well as changes to service instances themselves.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/exclude-changes-from-change-history.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Advanced Service Mapping configuration, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Fine-tune tracking changes for the change history
 
-Define CI fields for which the system reflects changes in the change history for application services. The change history view shows changes to CIs making up application services as well as changes to application services themselves.
+Define CI fields for which the system reflects changes in the change history for service instances. The change history view shows changes to CIs making up service instances as well as changes to service instances themselves.
 
 ## Before you begin
 
@@ -60,5 +62,5 @@ Changes to configuration files are associated with CIs to which these files belo
 
 [View the change history of application services in legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/workspace-view-history-app-service.md)
 
-[View the change history of application services in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_ViewCIChanges.md)
+[View service instance change history in classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_ViewCIChanges.md)
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Repair claim for the dealer, Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a repair claim for warranty
@@ -17,6 +19,8 @@ Create a warranty claim and submit it for approval.
 ## Before you begin
 
 Role required: admin
+
+Your dealership must be operational. Dealer service advisors of a non-operational dealership can't create repair claims in the dealer portal, including from an install base item.
 
 ## Procedure
 

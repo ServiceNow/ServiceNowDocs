@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Control the default cost book on transaction header or header line
@@ -24,17 +26,19 @@ The transaction header is a record that contains general information about an en
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Pricing Matrices list, select **Cost Book Defaulting Matrix**.
+3.  Navigate to **Pricing** &gt; **Pricing Matrices**.
 
-4.  Select **Edit Rule**.
+4.  In the Pricing Matrices list, select **Cost Book Defaulting Matrix**.
+
+5.  Select **Edit Rule**.
 
     The Decision Table for the Cost Book Defaulting Matrix opens in Workflow Studio and shows the inputs and the decision table for setting the conditions to display the default cost book in the header.
 
-5.  In the decision table, set the rule for displaying the default cost book:
+6.  In the decision table, set the rule for displaying the default cost book:
 
     1.  In the **Header Cost Book Type** column in the Results section, select the **Edit** icon to add the cost book that can be applied.
 
@@ -44,7 +48,7 @@ The transaction header is a record that contains general information about an en
 
     4.  In the Results section, select the **Header Price List Type** column and select the cost book to be applied, for example a specific currency-based cost book.
 
-6.  Select **Save**.
+7.  Select **Save**.
 
     Review the **Validation Status** and **Validation Message** columns to see if you're missing mandatory inputs or outputs or required information. If so, enter the appropriate information and select **Save**.
 

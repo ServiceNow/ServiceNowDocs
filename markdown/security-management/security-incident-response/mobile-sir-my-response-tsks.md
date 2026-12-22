@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile Experience for Security Incident Response, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View, edit, and reassign your response tasks with the Security Incident Response Mobile app
@@ -52,15 +56,15 @@ From the list of records, reassign an open response task that is assigned to you
 
 9.  With the fields on the response task displayed, choose one in the following table to continue.
 
-<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d218029e191">
+<table id="choicetable_yfw_cgw_lhb"><thead><tr><th align="left" id="d223674e195">
 
 Option
 
-</th><th align="left" id="d218029e194">
+</th><th align="left" id="d223674e198">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d218029e200">
+</th></tr></thead><tbody><tr><td id="d223674e204">
 
 **Details tab**
 
@@ -70,7 +74,7 @@ With the Details tab selected, review the fields on the response task. To edit f
 -   To reassign the task, tap **Assign to Another**.
  After you complete your edits, tap **Submit** to save your changes and update the record. The Security Incident Response Task on the parent security incident in your ServiceNow AI Platform instance is updated.
 
-</td></tr><tr><td id="d218029e233">
+</td></tr><tr><td id="d223674e237">
 
 **Activity Stream tab**
 
@@ -82,7 +86,7 @@ With the Activity Stream tab selected, choose one to continue.
 -   Tap menu icon to edit or reassign the task.
 
 
-</td></tr><tr><td id="d218029e254">
+</td></tr><tr><td id="d223674e258">
 
 **Tap a screen icon at the bottom of the screen.**
 

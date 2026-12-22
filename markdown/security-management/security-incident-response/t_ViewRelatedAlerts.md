@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View information in a security incident, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View related events and alerts in security incidents
@@ -35,6 +39,6 @@ Role required: si.sn\_agent
     |Related list|Description|
     |------------|-----------|
     |Security Incident CI Alerts|You can view details for alerts received within the previous 24 hours. You have the option of clicking **Acknowledge** to indicate that you are aware of the alert and it is being handled. Use **Close** to indicate that the alert is not important.|
-    |Security Incident CI Events|You can view details for event received within the previous 24 hours.|
+    |Security Incident CI Events|You can view details for events received within the previous 24 hours.|
 
 

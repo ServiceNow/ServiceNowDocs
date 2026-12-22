@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Discovery Hub tables, Tables, Reference, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer business need
@@ -38,7 +40,7 @@ Account
 
 </td><td>
 
-Customer account associated with this record. Auto-derived from lead, opportunity, or engagement.
+Customer account associated with this record. Auto-derived from lead, opportunity, or engagement. At least one of these anchors must be set. The rule applies only to the anchors whose plugin is installed: Lead Management \(lead\), Opportunity Management \(opportunity\), and Account Lifecycle \(engagement\).
 
 </td></tr><tr><td>
 

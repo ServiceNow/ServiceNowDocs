@@ -11,6 +11,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 2
 keywords: [ServiceNow, Health Log Analytics, HLA, data, streaming, data types, guidelines, data input]
 breadcrumb: [Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # General guidelines for streaming data to Health Log Analytics

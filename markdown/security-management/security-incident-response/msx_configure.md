@@ -9,7 +9,12 @@ classification: security-incident-response
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [Microsoft Exchange Online integration, Microsoft Cloud Environment]
 breadcrumb: [Microsoft Exchange Online integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the Microsoft Exchange Online integration
@@ -36,15 +41,15 @@ Role required: sn\_si.admin
 
     \[Omitted image "ms-configure-tile.png"\] Alt text: Configure Exchange Online link highlighted.
 
-<table id="choicetable_erq_lmy_c2b"><thead><tr><th align="left" id="d313507e141">
+<table id="choicetable_erq_lmy_c2b"><thead><tr><th align="left" id="d323421e152">
 
 Option
 
-</th><th align="left" id="d313507e144">
+</th><th align="left" id="d323421e155">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d313507e150">
+</th></tr></thead><tbody><tr><td id="d323421e161">
 
 **__Connection Settings tab__**
 
@@ -52,7 +57,7 @@ Description
 
  
 
-</td></tr><tr><td id="d313507e161">
+</td></tr><tr><td id="d323421e172">
 
 **Tenant**
 
@@ -60,7 +65,18 @@ Description
 
 The Microsoft Exchange Online tenant that you want to perform searches on. This text is the unique name that appears after @ for email addresses for your organization. For this example, `snowsecops.onmicrosoft.com` is the tenant \(domain\).
 
-</td></tr><tr><td id="d313507e176">
+</td></tr><tr><td id="d323421e189">
+
+**Microsoft Cloud Environment**
+
+</td><td>
+
+The Microsoft cloud that your tenant belongs to. Select any one: -   **Commercial \(default\)**
+-   **GCC High**
+-   **DoD**
+The selected environment determines the Entra ID endpoint, the Microsoft Graph endpoint, and the OAuth scope that the integration uses. Changing this value clears the previous validation result.
+
+</td></tr><tr><td id="d323421e216">
 
 **Certificate Thumbprint**
 
@@ -68,7 +84,7 @@ The Microsoft Exchange Online tenant that you want to perform searches on. This 
 
 A certificate thumbprint is a hash of a certificate, computed over all certificate data and its signature. Thumbprints are used as unique identifiers for certificates, in applications when making trust decisions, in configuration files, and displayed in interfaces.
 
-</td></tr><tr><td id="d313507e188">
+</td></tr><tr><td id="d323421e228">
 
 **OAuth Application ID**
 
@@ -76,7 +92,7 @@ A certificate thumbprint is a hash of a certificate, computed over all certifica
 
 The Application \(client\) ID that was generated for the account that you created in the Microsoft Azure portal. For more information, see [Set up your Microsoft Azure account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-azure-account.md).
 
-</td></tr><tr><td id="d313507e217">
+</td></tr><tr><td id="d323421e256">
 
 **OAuth Client Secret**
 
@@ -84,7 +100,7 @@ The Application \(client\) ID that was generated for the account that you create
 
 Password \(client secret\) for the account that you created in the Microsoft Azure portal. For more information, see [Set up your Microsoft Azure account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-azure-account.md).
 
-</td></tr><tr><td id="d313507e245">
+</td></tr><tr><td id="d323421e284">
 
 **__Additional Settings tab__**
 
@@ -92,7 +108,7 @@ Password \(client secret\) for the account that you created in the Microsoft Azu
 
  
 
-</td></tr><tr><td id="d313507e256">
+</td></tr><tr><td id="d323421e295">
 
 **Email Search Window \(days\)**
 
@@ -102,7 +118,7 @@ The email search history range in number of days. The integration searches for e
 
 Before executing the email search, there are no parameters that permit you to change this value for individual searches.
 
-</td></tr><tr><td id="d313507e273">
+</td></tr><tr><td id="d323421e312">
 
 **Maximum Search Duration**
 
@@ -110,7 +126,7 @@ Before executing the email search, there are no parameters that permit you to ch
 
 Use this option to set the search timeout threshold. If the timeout threshold is reached, the search ends and no results are displayed. You can specify a default value of 90 minutes and a maximum value of 240 minutes. By setting this threshold, you can avoid endless search loops that could cause performance issues on the Microsoft Exchange Online tenant and the ServiceNow instance.
 
-</td></tr><tr><td id="d313507e288">
+</td></tr><tr><td id="d323421e328">
 
 **Tagging**
 
@@ -124,7 +140,7 @@ Security tag. Default is selected.
 
  For more information, see [Edit security tags for the Microsoft Exchange Online integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-edit-tags.md).
 
-</td></tr><tr><td id="d313507e323">
+</td></tr><tr><td id="d323421e363">
 
 **Recover Deleted Emails**
 
@@ -136,9 +152,9 @@ If the check box is cleared, the emails that you delete using the workflow of th
 
 If you want users to recover the emails you delete, select this check box.
 
-If this check box is selected, depending on how the user's account is configured in Microsoft Exchange Online, the emails you delete using the workflow of this integration are placed in the Deleted Items folder in the mailbox of the user. If an account is configured so that the user can view the Deleted Items folder in their mailbox, the user can recover the emails you delete from their Microsoft Exchange Online account. For more information, see [Recover deleted items or email in Outlook Web App](https://support.office.com/en-us/article/recover-deleted-items-or-email-in-outlook-web-app-c3d8fc15-eeef-4f1c-81df-e27964b7edd4?ui=en-US&rs=en-US&ad=US).
+If this checkbox is selected, depending on how the user's account is configured in Microsoft Exchange Online, the emails you delete using the workflow of this integration are placed in the Deleted Items folder in the mailbox of the user. If an account is configured so that the user can view the Deleted Items folder in their mailbox, the user can recover the emails you delete from their Microsoft Exchange Online account. For more information, see [Recover deleted items or email in Outlook Web App](https://support.office.com/en-us/article/recover-deleted-items-or-email-in-outlook-web-app-c3d8fc15-eeef-4f1c-81df-e27964b7edd4?ui=en-US&rs=en-US&ad=US).
 
-</td></tr><tr><td id="d313507e352">
+</td></tr><tr><td id="d323421e392">
 
 **Search Completion Notification**
 
@@ -146,7 +162,7 @@ If this check box is selected, depending on how the user's account is configured
 
 Select this option to enable notifications when the search is completed. If the **Enable** check box is selected, you’ll receive notifications if any matching emails are found. If the check box is cleared, search completion notifications aren’t sent.
 
-</td></tr><tr><td id="d313507e367">
+</td></tr><tr><td id="d323421e407">
 
 **Approvals**
 
@@ -162,7 +178,7 @@ Request approval to delete emails. Default is cleared.
 
  After a request is submitted to an approval group, only one approval is required from the group to complete the request. Any member of the approval group has approval authority. Having a group with more than one person with approval permission ensures that these requests are processed in a timely way.
 
-</td></tr><tr><td id="d313507e394">
+</td></tr><tr><td id="d323421e434">
 
 **Failure Notifications**
 
@@ -170,7 +186,7 @@ Request approval to delete emails. Default is cleared.
 
 Select the check box to enable failure notifications when the search or delete action fails due to invalid OAuth credentials. If Enabled, failure notifications are sent through email to each member of the failure notifications group when OAuth credentials are invalid. If the check box is cleared, no failure notifications are sent.
 
-</td></tr><tr><td id="d313507e406">
+</td></tr><tr><td id="d323421e446">
 
 **Email Result Threshold**
 
@@ -183,15 +199,23 @@ If the number of emails being deleted is greater than or equal to the value spec
  From version 10.3 or later, you can specify an email delete threshold for approvals.
 
 </td></tr></tbody>
-</table>5.  Choose one to continue.
+</table>5.  On the **Connection Settings** tab, in Microsoft Cloud Environment, select the cloud that your tenant belongs to.
+
+6.  Choose one to continue.
 
     |Option|Description|
     |------|-----------|
     |**Save**|Save your edits. This action doesn’t verify your connection.|
     |**On the Connection Settings tab, select Validate.**|This action validates your Certificate authentication and OAuth credentials. If your credentials are valid, the **Validate** button and both indicators are green.|
 
+7.  On the **Connection Settings** tab, select **Validate**.
 
-If an error message is displayed, or one or more of the indicators to the right of the Validate button are red, verify that the user account credentials you entered are valid. Enter your credentials and select **Save** again.
+    If you changed the Microsoft Cloud Environment, validate again before you run any searches.
+
+    \[Omitted image "microsoft-exchange-online-sir.png"\] Alt text: Connection settings for Microsoft Cloud Environment.
+
+
+If an error message is displayed, or one or more of the indicators to the right of the **Validate** button are red, verify that the user account credentials you entered are valid. Enter your credentials and select **Save** again.
 
 Refer to the following table for more information about the **Validate** button and the colored icons.
 
@@ -229,9 +253,14 @@ Validate button is light red and one or all of the small colored indicators are 
 -   OAuth credentials indicator is red: Indicates that the OAuth credentials are invalid.
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Microsoft Exchange Online integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-exchange-online-lookups.md)
+</table>For the Entra ID and Graph endpoints used for each cloud environment, see [Microsoft Cloud endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-endpoint-properties.md).
+
+-   **[Microsoft Cloud endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-endpoint-properties.md)**  
+The Exchange Online integration uses the following endpoints for each Microsoft cloud environment.
+
+**Parent Topic:**[Microsoft Exchange Online integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-exchange-online-lookups.md)
 
 **Previous topic:**[Install Microsoft Exchange Online application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/install-and-configure-ms-exchange-online.md)
 
-**Next topic:**[Define email search criteria and request a search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/verify-expected-results-ms-exchange-online.md)
+**Next topic:**[Microsoft Cloud endpoints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/ms-endpoint-properties.md)
 

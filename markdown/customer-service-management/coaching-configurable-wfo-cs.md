@@ -6,8 +6,26 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/coa
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 13
+reading_time_minutes: 14
 breadcrumb: [Coaching, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Coaching in Workforce Optimization for Customer Service
@@ -17,7 +35,7 @@ By using Coaching in Workforce Optimization for Customer Service, you can assess
 With Coaching, you can do the following:
 
 -   Recommend training for your agents to address skill gaps.
--   Use the coaching opportunities that are available by [default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/components-installed-configurable-wfo-cs.md) to coach your agents. You can also create a [coaching opportunity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cf-create-coaching-opportunity.md) using the Coaching application specific to your agent needs.
+-   Use the coaching opportunities that are available by [default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/components-installed-configurable-wfo-cs.md) to coach your agents. You can also create a coaching opportunity using the Coaching application specific to your agent needs.
 -   Use assessments and surveys to apply consistent, measurable scores across teams.
 -   Use Predictive Intelligence to recommend skills for your agents and provide training to address those skill gaps.
 
@@ -166,7 +184,7 @@ Watch this short video to get an overview on coaching, assessments, and training
 
 ### About this task
 
-If the [coaching opportunity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cf-create-coaching-opportunity.md) includes a survey, you can opt to take the survey and the assessment. When you use a survey to [assess a trainee](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cf-assess-trainee.md), the score for the survey is automatically calculated when you complete the survey. The assessment rating is then updated based on that score.
+If the coaching opportunity includes a survey, you can opt to take the survey and the assessment. When you use a survey to assess a trainee, the score for the survey is automatically calculated when you complete the survey. The assessment rating is then updated based on that score.
 
 The Coaching Overview screen displays the average quality of the tasks that were completed in the past 30 days for your assignment groups.
 
@@ -182,15 +200,15 @@ The Coaching Overview screen displays the average quality of the tasks that were
 
 3.  Do any of the following.
 
-<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d166982e650">
+<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d172320e656">
 
 To
 
-</th><th align="left" id="d166982e653">
+</th><th align="left" id="d172320e659">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d166982e659">
+</th></tr></thead><tbody><tr><td id="d172320e665">
 
 **Perform adhoc assessments**
 
@@ -202,7 +220,7 @@ Do this
 4.  Click the plus \(+\) icon.
 
 
-</td></tr><tr><td id="d166982e695">
+</td></tr><tr><td id="d172320e701">
 
 **Use assessments triggered by coaching opportunities**
 
@@ -340,15 +358,15 @@ You can view skills for all users grouped by assignment group and the overall sk
 
 4.  Add a skill or skill level.
 
-<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d166982e1026">
+<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d172320e1034">
 
 To
 
-</th><th align="left" id="d166982e1029">
+</th><th align="left" id="d172320e1037">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d166982e1035">
+</th></tr></thead><tbody><tr><td id="d172320e1043">
 
 **Add a skill**
 
@@ -359,7 +377,7 @@ Do this
 3.  Click **OK**.
 The skill gets automatically added to the agent.
 
-</td></tr><tr><td id="d166982e1065">
+</td></tr><tr><td id="d172320e1073">
 
 **Update a skill level**
 

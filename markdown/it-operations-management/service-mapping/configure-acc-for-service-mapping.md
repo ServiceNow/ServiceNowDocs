@@ -1,6 +1,6 @@
 ---
 title: Configure Agent Client Collector for use with Service Mapping
-description: Configure Agent Client Collector to discover and map application services without having to configure credentials for the MID Server.
+description: Configure Agent Client Collector to discover and map service instances without having to configure credentials for the MID Server.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/configure-acc-for-service-mapping.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Advanced Service Mapping configuration, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Agent Client Collector for use with Service Mapping
 
-Configure Agent Client Collector to discover and map application services without having to configure credentials for the MID Server.
+Configure Agent Client Collector to discover and map service instances without having to configure credentials for the MID Server.
 
 ## Before you begin
 
@@ -28,7 +30,7 @@ Role required: service\_mapping\_admin
 
 ## About this task
 
-Agent Client Collector enables the discovery and mapping of application services without requiring you to set up credentials for the MID Server. You can deploy both top-down and machine learning-based Service Mapping and benefit from a simplified approach to mapping application services.
+Agent Client Collector enables the discovery and mapping of service instances without requiring you to set up credentials for the MID Server. You can deploy both top-down and machine learning-based Service Mapping and benefit from a simplified approach to mapping service instances.
 
 ## Procedure
 

@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-14"
 reading_time_minutes: 9
-breadcrumb: [Using case types and service definitions in FSO, Developer resources, Financial Services Operations \(FSO\)]
+breadcrumb: [Using case types and service definitions in FSO, Developer resources, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Banking &amp; wealth case and task layers by application

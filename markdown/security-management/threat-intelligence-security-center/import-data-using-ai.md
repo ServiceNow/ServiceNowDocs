@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [AI extraction, Import Intelligence, Threat Intelligence Security Center]
 breadcrumb: [Import Intelligence in TISC, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Import data using AI
@@ -19,7 +21,7 @@ Upload an unstructured document and let AI extract the threat observables and ob
 
 ## Before you begin
 
-**Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
 
 AI extraction is available only when the following prerequisites are met:
 
@@ -152,7 +154,7 @@ Select the taxonomy for the imported data. For more information, see [Creating T
     -   Depending on the approval rules configured for your instance, the import record can be routed to an approver before processing.
 12. Select **View Status** to view the status of the record, or select **Done**.
 
-    The record displays the processed status once the submission is successful.
+    The record displays the processed status when the submission is successful.
 
 13. Select **Go back** to return to the previous page, or select **Cancel** to abort the import.
 

@@ -9,7 +9,11 @@ classification: cloud-account-management
 topic_type: concept
 last_updated: "2026-11-11"
 reading_time_minutes: 3
-breadcrumb: [Viewing cloud assets, Viewing the Cloud asset explorer, Viewing Cloud Account Management dashboards, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+breadcrumb: [Viewing cloud assets, Viewing Cloud Account Management dashboards, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing the Cloud Account Management cloud asset details
@@ -75,4 +79,6 @@ This section shows aggregations from the latest CMDB Health test results for the
 **Note:** For more information on each section, see [Manage CI details using CI Form in CMDB Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/ci-form-cmdb-workspace.md).
 
 **Parent Topic:**[Viewing cloud assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/viewing-cloud-assets.md)
+
+**Parent Topic:**[Cloud Account Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/cam-reference.md)
 

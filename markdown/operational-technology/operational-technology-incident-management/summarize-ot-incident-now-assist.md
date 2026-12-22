@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use ServiceNow Otto for OT Service Management, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Summarize an Operational Technology incident by using ServiceNow Otto for Operational Technology \(OT\) Service Management
@@ -48,15 +50,15 @@ An OT incident summary provides you with a concise summary of an incident. The s
 
 6.  Manage the OT incident summary using the available options.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d49930e173">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d50440e175">
 
 Option
 
-</th><th align="left" id="d49930e176">
+</th><th align="left" id="d50440e178">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d49930e182">
+</th></tr></thead><tbody><tr><td id="d50440e184">
 
 **Save the summary information by adding it to the incident work notes**
 
@@ -67,7 +69,7 @@ Procedure
 3.  Select **Save to Work notes**.
 
 
-</td></tr><tr><td id="d49930e209">
+</td></tr><tr><td id="d50440e211">
 
 **Expand or collapse the summary**
 
@@ -75,7 +77,7 @@ Procedure
 
 Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text:\) to view the complete summary or the collapse card icon \(\[Omitted image "icon-collapse.png"\] Alt text:\) to view a collapsed summary.
 
-</td></tr><tr><td id="d49930e228">
+</td></tr><tr><td id="d50440e230">
 
 **Provide feedback for the summary**
 
@@ -83,7 +85,7 @@ Select the expand card icon \(\[Omitted image "icon-expand.png"\] Alt text:\) to
 
 If the summary was helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text:\). If the summary wasn't helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text:\).**Note:** This feedback improves the generative AI model and can help improve future versions of this skill.
 
-</td></tr><tr><td id="d49930e249">
+</td></tr><tr><td id="d50440e251">
 
 **Copy the incident summary**
 
@@ -91,7 +93,7 @@ If the summary was helpful, select the helpful icon \(\[Omitted image "icon-help
 
 To reuse the summary, select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text:\).
 
-</td></tr><tr><td id="d49930e264">
+</td></tr><tr><td id="d50440e266">
 
 **View the information about the incident summary**
 

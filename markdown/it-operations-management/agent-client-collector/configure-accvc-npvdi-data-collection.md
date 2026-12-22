@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 2
 keywords: [Agent Client Collector for Visibility, ACC-VC, non-persistent VDI, NPVDI, system properties]
 breadcrumb: [ACC-VC NPVDI endpoints, ACC deployment - endpoints, Configuring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure ACC-VC data collection for NPVDI endpoints

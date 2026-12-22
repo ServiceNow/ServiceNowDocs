@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate an ad hoc approval for a contract document revision
@@ -38,15 +40,15 @@ You can request for approval of a revision for contract documents from stakehold
 
 3.  In the **Lists** tab, open a request by selecting an option under **Contract Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d88709e108">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d89887e110">
 
 Option
 
-</th><th align="left" id="d88709e111">
+</th><th align="left" id="d89887e113">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d88709e117">
+</th></tr></thead><tbody><tr><td id="d89887e119">
 
 **As an assignee**
 
@@ -58,7 +60,7 @@ Steps
 
 The state of the request is Work in progress and the contract status is also work in progress.
 
-</td></tr><tr><td id="d88709e146">
+</td></tr><tr><td id="d89887e148">
 
 **As a collaborator**
 

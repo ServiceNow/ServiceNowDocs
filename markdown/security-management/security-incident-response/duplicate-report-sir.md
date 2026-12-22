@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure report templates in Security Incident Response, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Duplicate a report template in Security Incident Response
@@ -39,7 +43,7 @@ Role required: sn\_si.admin
 
 ## Result
 
-The contents of the selected template are duplicated and copy of the selected template is available in the list of templates. The duplicate template is in the Draft state. You can customize the contents, and then rename the template as required.
+The contents of the selected template are duplicated and a copy of the selected template is available in the list of templates. The duplicate template is in the Draft state. You can customize the contents, and then rename the template as required.
 
 ## What to do next
 

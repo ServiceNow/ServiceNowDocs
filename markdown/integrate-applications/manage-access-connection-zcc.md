@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-11-11"
 reading_time_minutes: 2
 breadcrumb: [Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage access to an established connection using roles

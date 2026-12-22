@@ -9,6 +9,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 3
 keywords: [zero copy connectors use cases, data fabric use cases, zero copy connection scenarios]
 breadcrumb: [Explore, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Use cases
@@ -63,7 +65,7 @@ Enhance the performance of AI experiences using the Knowledge Graph.
 
 </td><td>
 
-Enhance the performance of Now Assist Virtual Agent, AI agents, and generative AI skills by using data fabric tables in the Knowledge Graph application. For more information, see[Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/knowledge-graph-landing.md).
+Enhance the performance of Now Assist Virtual Agent, AI agents, and generative AI skills by using data fabric tables in the Knowledge Graph application. For more information, see [Knowledge Graph](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/knowledge-graph-landing.md).
 
 </td></tr></tbody>
 </table>

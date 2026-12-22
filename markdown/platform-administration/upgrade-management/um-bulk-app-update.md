@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Bulk application updates, Configure, Upgrade Console, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Update multiple applications at once

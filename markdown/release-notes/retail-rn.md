@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-05"
 reading_time_minutes: 4
 keywords: [SPM-RO Better Together, OCRR, App SPM Retail, Retail MCP Server, MCP, Model Context Protocol, AI assistant, break-fix, store inquiry]
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Retail release notes
@@ -43,7 +43,7 @@ See [Retail](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/
     Install the Retail applications by requesting them from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 
 ## September 2026 store release
 

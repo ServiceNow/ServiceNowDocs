@@ -14,5 +14,7 @@ breadcrumb: [Agentic workflows, Configure, Customer Service Problem Management, 
 
 Duplicate and activate the Customer Service Problem Management agentic workflows, and complete any additional setup a specific workflow requires.
 
+Agentic workflows are inactive when you install the application. Activate each workflow, the AI agents it uses, and its triggers in the AI Agent Studio.
+
 Agentic workflows included with the base system are read-only. Before you use one, duplicate it and activate it, along with any AI agents and triggers it depends on. See [Duplicate an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-aia-usecase.md) and [Activate an agentic workflow template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-use-case.md).
 

@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Disable the org chart
@@ -30,15 +33,15 @@ The org chart displays in the Virtual Agent's interactive view whenever you open
 
 2.  Choose one of the following scenario's and complete the steps.
 
-<table id="choicetable_tpb_mgr_hhc"><thead><tr><th align="left" id="d46635e72">
+<table id="choicetable_tpb_mgr_hhc"><thead><tr><th align="left" id="d46713e74">
 
 Scenario
 
-</th><th align="left" id="d46635e75">
+</th><th align="left" id="d46713e77">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d46635e81">
+</th></tr></thead><tbody><tr><td id="d46713e83">
 
 **Disable the org chart at deployment channel level**
 
@@ -52,7 +55,7 @@ Steps
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d46635e130">
+</td></tr><tr><td id="d46713e132">
 
 **Disable the org chart at the instance level**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing territories and agents, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Change map marker location in the Territory Planning console
@@ -30,15 +32,15 @@ You can move the map marker icons from the current location to the new location 
 
 2.  Edit location for marker overlay data items.
 
-<table id="choicetable_j1m_5b2_2yb"><thead><tr><th align="left" id="d55695e103">
+<table id="choicetable_j1m_5b2_2yb"><thead><tr><th align="left" id="d56981e105">
 
 To
 
-</th><th align="left" id="d55695e106">
+</th><th align="left" id="d56981e108">
 
 Do the following
 
-</th></tr></thead><tbody><tr><td id="d55695e112">
+</th></tr></thead><tbody><tr><td id="d56981e114">
 
 **Edit location of a single icon map marker**
 
@@ -55,7 +57,7 @@ You can move the map marker icon from the current location to the new location o
 -   Drag and drop the map marker to the desired location or enter the address manually in the **New Location** field.
 
 
-</td></tr><tr><td id="d55695e167">
+</td></tr><tr><td id="d56981e169">
 
 **Edit location of all items in a co-located marker data item**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring billing accounts, Billing accounts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a billing schedule for a billing account
@@ -36,7 +38,7 @@ Each billing account uses a single billing schedule. You can reuse the same sche
 
 3.  In the **Billing schedule** field, create a schedule or select an existing one.
 
-    For more information about the fields on the schedule form, see [Schedule fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_ScheduleFields.md).
+    For more information about the fields on the schedule form, see .
 
 <table id="table_ba_bill_sched"><thead><tr><th>
 

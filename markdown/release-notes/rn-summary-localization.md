@@ -1,16 +1,16 @@
 ---
-title: Product localization information in Brazil
+title: Localization information
 description: Cumulative release notes summary on new Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-localization.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 4
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Product localization information in Brazil
+# Localization information
 
 Cumulative release notes summary on new Brazil features and products.
 
@@ -265,17 +265,6 @@ Strings in AI asset security score details, AI agent containment, and configurat
 
 </td></tr><tr><td>
 
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   ****
-
-Telecommunications Service Operations Management does not include dedicated language packs. Language support relies on the base system language plugins active on your instance.
-
-
-</td></tr><tr><td>
-
 Zing text indexing and search engine
 
 </td><td>
@@ -286,5 +275,5 @@ Zing text indexing and search engine supports all languages offered by the Servi
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

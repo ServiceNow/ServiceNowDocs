@@ -8,9 +8,11 @@ product: Legal Request Management
 classification: legal-request-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [Now Assist, ServiceNow Otto, generative AI]
 breadcrumb: [Explore, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # ServiceNow Otto for Legal Service Delivery \(LSD\)
@@ -25,6 +27,10 @@ The following AI capabilities are available in ServiceNow Otto for Legal Service
 -   Q&amp;A Genius Results capability for request fulfillers and legal users to generate concise, actionable answers from knowledge article results in Legal Counsel Center, Employee Center, and global search.
 -   Conversational intake experience allows legal users to initiate Conflict of Interest \(COI\) requests through ServiceNow Otto in Virtual Agent, guiding them with context driven follow‑up questions to capture required details.
 
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+To use the AI capabilities in ServiceNow Otto for Legal Service Delivery \(LSD\), install the required plugin, the skills, agents, and agentic workflows listed in the following table are active. For installation instructions, see [Install Legal Service Delivery - Prime](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/install-lsd-ai-prime.md). To activate skills, see [Activate ServiceNow Otto for Legal Service Delivery \(LSD\) skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/activate-lsd-ai-skills.md). To configure the Triage legal requests agentic workflow, see [Configure Triage legal requests agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/conf-transfer-legal-request-agent.md).
+
 ## Legal Request and Legal Matter summarization
 
 The ServiceNow Otto for Legal Service Delivery \(LSD\) application generates an AI‑powered summary of a legal request or matter. This summary captures key details and the actions taken throughout the lifecycle of the request or matter. Request fulfillers can review the summary to quickly understand context, refresh it as needed, and post it to work notes for reference and collaboration.
@@ -33,7 +39,7 @@ The summary is displayed above the activity stream and includes the information 
 
 For more information on the fields and variables that are considered for summarization, see [Skill inputs for ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-skill-inputs.md) and [Configure variables for AI summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/configure-variables-for-now-assist-summarization.md).
 
-For information on activating the Legal Request summarization skill or the Legal Matter summarization skill, see [Configure ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-configuring.md). For information on how to use the skills on Legal Counsel Center, see [Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-summarize-case.md).
+For information on activating the Legal Request summarization skill or the Legal Matter summarization skill, see [AI capabilities for ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-configuring.md). For information on how to use the skills on Legal Counsel Center, see [Summarize a legal request or matter by using ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-summarize-case.md).
 
 ## Q&amp;A Genius Results
 
@@ -55,7 +61,7 @@ After submission, the system evaluates the COI request to determine risk. Low‑
 
 For more information on COI application and the risk assessment, see [Legal Conflict of Interest](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-conflict-of-interest/legal-conflict-of-interest-landing-page.md) and [Exploring Legal Conflict of Interest](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-conflict-of-interest/conflict-of-interest-overview.md).
 
-You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
+You can use Now LLM Service, Azure OpenAI, Google Gemini or Anthropic Claude as the AI model provider for all generative AI skills and AI agents. Use the Configuration Controls in [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md) to define which options are available, then set the skill-level preferences in the [AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/manage-large-language-models.md). For more information, see [Large language models on the ServiceNow AI Platform](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-large-language-models.md).
 
 ## ServiceNow Otto for Legal Service Delivery \(LSD\) users
 
@@ -107,7 +113,7 @@ You need to install the following applications manually:
 -   Legal Counsel Center \(sn\_lg\_cf\_workspace\) - Version 1.5.1 and later
 -   Legal Matter Management \(sn\_lg\_matter\) – Required for Legal Matter summarization
 
-For more information, see [Configure ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-configuring.md).
+For more information, see [AI capabilities for ServiceNow Otto for Legal Service Delivery \(LSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-request-management/now-assist-lsd-configuring.md).
 
 ## Supported user interfaces
 

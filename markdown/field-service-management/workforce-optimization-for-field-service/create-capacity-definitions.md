@@ -8,8 +8,10 @@ product: Workforce Optimization for Field Service
 classification: workforce-optimization-for-field-service
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 breadcrumb: [Capacity and Reservations Management, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a capacity definition
@@ -44,16 +46,12 @@ You can define capacity and frequency of work to be performed based on the selec
 
     For example, if you define the capacity as 10 tasks per day for a reservation rule that reserves 50% of capacity for breakfix tasks, 5 tasks per day are reserved for break-fix tasks, and the other 5 tasks are reserved for any other tasks. When the capacity is not defined for any reservation rule, all the 10 tasks can be assigned to any type of tasks.
 
--   **Agent Schedule**: The capacity available for task assignments for each day depends on the schedule of the agents available on that day. When you specify reservation rule, the capacity is reserved as per the rule for each agent.
 
-    For example, with 10 agents each having a daily capacity of 10 hours, capacity is reserved based on each agent's schedule. With a reservation rule that reserves 20% for installation tasks and 60% for break-fix tasks, each agent has 2 hours reserved for installation tasks and 6 hours for break-fix tasks. The remaining 2 hours per agent are reserved for any other tasks.
+**Note:**
 
-    **Note:**
+New users using Zurich release version, can’t define capacity by **Agent Schedule**.
 
-    New users using Zurich release version, can’t define capacity by **Agent Schedule**.
-
-    For existing users defining capacity by **Agent Schedule**, ServiceNow® recommends transitioning to alternative available methods for defining capacity.
-
+For existing users defining capacity by **Agent Schedule**, ServiceNow® recommends transitioning to alternative available methods for defining capacity.
 
 ## Procedure
 
@@ -97,7 +95,7 @@ Option to set work capacity at the bucket level, such as morning, noon, or eveni
 
  -   This option is available only when Tasks or Hours is selected from the **Capacity by** field.
 -   This option is available only when Daily is selected from the **Frequency** field.
-
+ For more details, see [Create capacity buckets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/create-capacity-buckets.md).
 
 </td></tr><tr><td>
 
@@ -105,7 +103,7 @@ Capacity by
 
 </td><td>
 
-Source of the capacity definition. Capacity can be defined by the Aggregated Agent Schedule, Tasks, Hours, and Agent Schedule.
+Source of the capacity definition. Capacity can be defined by the Aggregated Agent Schedule, Tasks, and Hours.
 
 </td></tr><tr><td>
 
@@ -131,7 +129,7 @@ Allocation Schedule
 
 </td><td>
 
-The name of the allocation schedule to be associated with the capacity definition. This ensures that the appropriate amount of capacity is allocated for work order tasks up to the last available appointment booking slot.
+The name of the allocation schedule to be associated with the capacity definition. This ensures that the appropriate amount of capacity is allocated for work order tasks up to the last available appointment booking slot. For more details, see [Create capacity allocation schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/allocate-schedule-for-capaity-definition.md).
 
  This field appears only when the **Set capacity by buckets** option is cleared or when you define capacity by aggregated agent schedule.
 
@@ -141,7 +139,7 @@ Reservation name
 
 </td><td>
 
-Name of the capacity reservation rule that applies to the capacity definition. The available capacity is reserved for various work order tasks as per the reservation rule.This field appears only when the Set capacity by buckets option is cleared. For more information, see [Capacity reservation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md).
+Name of the capacity reservation rule that applies to the capacity definition. The available capacity is reserved for various work order tasks as per the reservation rule.This field appears only when the **Set capacity by buckets** option is cleared. For more information, see [Capacity reservation rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/capacity-reservations.md).
 
 </td></tr></tbody>
 </table>4.  Click **Submit**.
@@ -150,4 +148,8 @@ Name of the capacity reservation rule that applies to the capacity definition. T
 ## Result
 
 The capacity definition is created and the work is allocated to each task attribute based on its reserved capacity.
+
+## What to do next
+
+[Create a capacity assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/assign-work-based-on-the-defined-capacity-.md)
 

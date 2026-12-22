@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Case form, Customer Service forms, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Case process flow formatter
@@ -30,5 +32,5 @@ By default, the process flow formatter displays the following states:
 **Related topics**  
 
 
-[Process flow formatter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_ProcessFlowFormatter.md)
+[bundle-platadm.r_ProcessFlowFormatter]
 

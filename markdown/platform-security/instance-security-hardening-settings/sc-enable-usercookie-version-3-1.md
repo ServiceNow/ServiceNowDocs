@@ -18,6 +18,8 @@ Manage the version of UserCookie that is enabled on your instance to secure the 
 
 UserCookie v3 is generated only when property **glide.ui.secure.cookies.use\_kmf is disabled** is disabled. UserCookie v3 is not secure due to storing secret key for HMAC in source code and identical for all customers. By setting the property **glide.ui.secure.cookies.use\_kmf** to **true**, UserCookie v3.1 is used and secret key is stored in security storage such as KMF.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_hhv_dvg_1xb"><thead><tr><th>

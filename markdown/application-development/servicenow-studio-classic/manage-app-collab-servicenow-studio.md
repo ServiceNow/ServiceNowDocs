@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Collaborating on apps using ServiceNow Studio
@@ -49,7 +51,7 @@ To request access to an app that is not visible in ServiceNow Studio, contact yo
 There are two default collaborator roles for working on apps with other developers: owner and editor.
 
 -   If you create an app, you are the owner of that app.
--   If an app is visible in ServiceNow Studio and you have been delegated to work on it, open it and begin working with the collaboration role the owner assigned you. That role is usually editor.
+-   If an app is visible in ServiceNow Studio and you have been delegated to work on it, begin working with the collaboration role the owner assigned you. That role is usually editor.
 
 <table id="table_p2r_v4r_m1c"><thead><tr><th>
 

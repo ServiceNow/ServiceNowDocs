@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Allocation dispute workflow
@@ -58,7 +60,7 @@ Initiates the chargeback process and submits the dispute questionnaire to Visa.
 
 </td></tr><tr><td>
 
-[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-case-filing-appeal.md)
+[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 
 </td><td>
 
@@ -88,8 +90,8 @@ This is a part of the allocation dispute workflow for the **Chargeback** stage. 
 Review and respond to the pre-arbitration request created by the acquirer.
 -   **[Review incoming case filing and appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-incoming-case-filing-and-appeal.md)**  
 Review the incoming case filing created by the acquirer and create an appeal if required.
--   **[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-case-filing-appeal.md)**  
+-   **[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  
  Review a case filing appeal and obtain an acknowledgment from Visa.
 
-**Parent Topic:**[Chargeback stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/chargeback-stage.md)
+**Parent Topic:**[Visa chargeback stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/chargeback-stage.md)
 

@@ -17,7 +17,7 @@ Add tool gates, approval patterns, network rules, sandbox rules, capability over
 
 ## Before you begin
 
-Create the policy. For more information, see [Create a ServiceNow Arc agent policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-cowork-agent-policy.md).
+The policy must already exist. For more information, see [Create a ServiceNow Arc agent policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-cowork-agent-policy.md).
 
 Role required: sn\_app\_arc.admin
 
@@ -33,7 +33,7 @@ You can also manage policies and their rules in Control Tower. For more informat
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policy**.
+1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policies**.
 
 2.  Open the policy you want to configure.
 
@@ -103,7 +103,7 @@ You can also manage policies and their rules in Control Tower. For more informat
 
         The **Active** check box is cleared by default. If you don't select it, the connector scope doesn't take effect.
 
-    4.  Select **Approval gate** to require user approval before each action that uses the scope.
+    4.  To require user approval before each action that uses the scope, select **Approval gate**.
 
     5.  In the **Domain** field, select the domain.
 

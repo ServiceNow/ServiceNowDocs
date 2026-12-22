@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/c
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 4
 keywords: [customer 360, customer profile, financial overview, account details, transaction history, service cases, ai-generated customer summary, total deposit, total available credit, total money owed, view customer accounts, view customer cases, customer 360 page, b2c customer, b2b account]
-breadcrumb: [Explore, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Agentic Contact Center for Banking, Banking, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer 360 page for Agentic Contact Center for Banking
@@ -145,8 +147,6 @@ The following table shows the available actions in the Customer 360 page.
 |----|-----------|
 |Ask Otto|Opens the ServiceNow Otto panel and initiates the Banking CSR customer insights AI agent. This agent uses the customer's profile and financial data to surface insights. See [Agentic Contact Center for Banking AI agents overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/agentic-contact-center-for-banking-agents-overview.md) for more information.|
 |Create case|Opens the **Create new case** window to create a case for the customer.|
-
-**Parent Topic:**[Exploring Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-agentic-contact-center-for-banking.md)
 
 **Related topics**  
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product models, Configure product data, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a product model
@@ -43,7 +45,7 @@ Product models provide customer service agents and customers with a common under
     -   **Software**
 4.  Fill in the fields for the selected product model as appropriate.
 
-    See [Model form fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/r_ModelFormFields.md) for field descriptions.
+    See Model form fields for field descriptions.
 
 5.  Select **Submit**.
 

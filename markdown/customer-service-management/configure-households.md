@@ -5,18 +5,20 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/configure-households.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-10"
+reading_time_minutes: 4
 breadcrumb: [Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring households
 
 The household entity represents a group of consumers that usually share a common address and use services as a group.
 
-A household is made up of consumers who have been added as members of that household.
+A household is made up of consumers who have been added as members of that household. Grouping consumers into a household lets you serve them as one customer: you can create and track cases for the household and its members, keep the sold products, contracts, and entitlements that the members share in one place, and give the head of household access to the household's cases and information.
 
-**Note:** A household has an address and consumers have their own addresses. These addresses don’t need to be the same to add a consumer as a member to a household.
+**Note:** The household address and the consumer address must match to add a consumer to a household.
 
 With the household entity, you can:
 
@@ -35,9 +37,11 @@ The head of household has access to all the cases and information for the househ
 -   The sold products for the household.
 -   The sold products and install base items for household members.
 
+A regular household member can see only their own data. An authorized representative can see the data of the household members they represent. Consumers need the Household Viewer \(sn\_csm\_household.viewer\) role to see any household data.
+
 ## Household information
 
-Households can have multiple members. These members can be either consumers or consumer users. Consumers can also belong to multiple households.
+Households can have multiple members. These members can be either consumers or consumer users. Consumers can also belong to multiple households. Household members are stored in the Household Member \[csm\_household\_member\] table, which can be extended.
 
 Membership in a household is defined by the **Start Date** and **End Date** on the Household Member form. A household member is considered to be a current member if:
 

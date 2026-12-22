@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [VirusTotal integration, threat lookup, VirusTotal API key, enrichment integration]
 breadcrumb: [TISC VirusTotal integration, Threat Lookup, TISC Enrichment integrations, TISC Integrations, Integrate, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure and enable VirusTotal Integration

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile experience for On-Call Scheduling, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Getting started with the On-Call Scheduling mobile app
@@ -28,7 +30,7 @@ Role required: rota\_manager
 
 2.  In the instance address field, enter the instance address in one of two ways.
 
-<table id="choicetable_qkh_sgb_qjb"><tbody><tr><td id="d218451e70">
+<table id="choicetable_qkh_sgb_qjb"><tbody><tr><td id="d349482e72">
 
 **Manual input**
 
@@ -36,7 +38,7 @@ Role required: rota\_manager
 
 Type the instance address in the instance address field.**Note:** You do not need to include `service-now.com` at the end of the instance name.
 
-</td></tr><tr><td id="d218451e85">
+</td></tr><tr><td id="d349482e87">
 
 **Scan QR code**
 

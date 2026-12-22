@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-02"
 reading_time_minutes: 2
 breadcrumb: [Business continuity planning, Explore, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assets and plans related to BCP

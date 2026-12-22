@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-24"
 reading_time_minutes: 1
 breadcrumb: [Configuring DEX for Microsoft 365, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Register a custom application in the Microsoft Azure portal

@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Event Management release notes, ITOM AIOps release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Event Management release notes, ITOM AIOps release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Service Operations Workspace release notes

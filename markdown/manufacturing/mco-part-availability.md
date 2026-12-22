@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [parts availability, recall campaign part availability, recall management, part requirement, RCPPA, quantity allocated]
 breadcrumb: [Generate a part requirement, Corrective actions, Create a campaign, Recall management, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a parts availability

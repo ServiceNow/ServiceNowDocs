@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [View SIR Workspace Dashboards, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View CISO dashboard
@@ -44,7 +48,7 @@ You can visualize the weekly trends using the widgets in the CISO dashboard. The
 
 1.  Navigate to **All** &gt; **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click the **SIR Dashboards** icon on the left side of the workspace home page.
+2.  Select the **SIR Dashboards** icon on the left side of the workspace home page.
 
 3.  Select **CISO Dashboard** from the drop-down list.
 

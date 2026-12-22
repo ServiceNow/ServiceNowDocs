@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Operator responsibilities, Event Management Operator Tutorial, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Operator phase 1: Analyze and acknowledge an alert
@@ -215,7 +217,7 @@ Any existing knowledge base \(KB\) article that is associated with the alert. Wh
 
     Acknowledging an alert does not assign it to you, nor does it create a task like an incident or change request. It simply lets other operators know that you are aware of the issue. After you acknowledge an alert, you will take further action during the triage stage.
 
-<table id="choicetable_w31_kkr_jkb"><tbody><tr><td id="d532412e550">
+<table id="choicetable_w31_kkr_jkb"><tbody><tr><td id="d548784e552">
 
 **Acknowledge a single alert**
 
@@ -225,7 +227,7 @@ With this process, you can acknowledge only the alert that you are viewing.1.  O
 2.  Select the **Acknowledged** check box.
 
 
-</td></tr><tr><td id="d532412e571">
+</td></tr><tr><td id="d548784e573">
 
 **Acknowledge one or more alerts**
 

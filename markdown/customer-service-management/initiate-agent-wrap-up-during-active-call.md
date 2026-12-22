@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [agent-initiated wrap-up, wrap-up, call wrap-up, Interaction Controls Component, ICC, CCaaS, active call, wrap-up codes, summary notes]
 breadcrumb: [Enable ICC for CCaaS calls and callbacks, Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Call Wrap-Up
@@ -27,7 +29,7 @@ Agents handling complex or sensitive calls can use this feature to record contex
 
 Agent-initiated wrap-up is available when the ICC for voice is integrated and the CCaaS administrator has configured and enabled the feature in the ServiceNow instance.
 
-For more information, see [Interaction wrap up](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/interaction-wrap-up-state.md) and [Create an interaction wrap-up configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/create-interaction-wrap-up-config.md).
+For more information, see  and .
 
 ## Benefits
 

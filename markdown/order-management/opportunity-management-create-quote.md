@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Opportunity Management, Sales automation apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a quote from an opportunity
@@ -22,7 +24,7 @@ Role required: sales\_agent
 
 ## Procedure
 
-1.  Navigate to the **Workspaces** &gt; **CRM Workspace**.
+1.  Navigate to the **Workspaces** &gt; **CSM/FSM Configurable Workspace**.
 
 2.  From the **List** view \[Omitted image "list-outline-24.svg"\] Alt text:, select **Opportunity - All**.
 

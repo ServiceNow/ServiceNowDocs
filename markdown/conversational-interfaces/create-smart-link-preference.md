@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Create, smart, link, preference, chat widget, URL Navigation]
 breadcrumb: [URL navigation in NLU, General chat settings, Conversational Interfaces Home for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create a smart link preference

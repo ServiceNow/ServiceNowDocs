@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
-breadcrumb: [Activity definitions, Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Activity definitions, Adding activities, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an activity definition
@@ -27,20 +29,20 @@ Specify the action or subflow you want an activity to run. Configure the inputs 
 1.  To start creating a new activity definition, do one of the following:
 
     -   Navigate to **Process Automation** &gt; **Playbook Administration** &gt; **Activity Definitions**. Then in the context header, click **New**.
-    -   Follow the steps to [Create a playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md). Then in the Playbooks activity design space, click **Add an activity** &gt; **Create a new activity**.
+    -   Follow the steps to [Create a playbook manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/create-process-definition.md). Then in the Playbooks activity design space, click **Add an activity** &gt; **Create a new activity**.
     The Activity Definition form view appears.
 
 2.  Fill in the Activity Definition form fields.
 
-<table id="choicetable_ndc_pgy_5lb"><thead><tr><th align="left" id="d186843e164">
+<table id="choicetable_ndc_pgy_5lb"><thead><tr><th align="left" id="d188538e166">
 
 Field
 
-</th><th align="left" id="d186843e167">
+</th><th align="left" id="d188538e169">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d186843e173">
+</th></tr></thead><tbody><tr><td id="d188538e175">
 
 **Label**
 
@@ -50,7 +52,7 @@ Enter a unique name for your activity.
 
  This name appears in the playbook in both the Workflow Studio Playbooks builder as well as during playbook runtime.
 
-</td></tr><tr><td id="d186843e200">
+</td></tr><tr><td id="d188538e202">
 
 **Table**
 
@@ -58,9 +60,9 @@ Enter a unique name for your activity.
 
 Select a table whose records the activity can access as inputs. When adding inputs to your activity in the Workflow Studio Playbooks builder, you can dot-walk to dynamic record data from this table. See [Dot-walking to data in related tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_DotWalking.md).
 
- **Note:** The table specified for a playbook's triggering input record overrides the activity definition table at design time. See [Triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-triggers.md)
+ **Note:** The table specified for a playbook's triggering input record overrides the activity definition table at design time. See [Defining triggers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-triggers.md)
 
-</td></tr><tr><td id="d186843e244">
+</td></tr><tr><td id="d188538e246">
 
 **Description**
 
@@ -68,7 +70,7 @@ Select a table whose records the activity can access as inputs. When adding inpu
 
 Optionally, enter some descriptive details about your activity.
 
-</td></tr><tr><td id="d186843e253">
+</td></tr><tr><td id="d188538e255">
 
 **Accessible From**
 
@@ -78,7 +80,7 @@ Choose one of the following options:-   **All application scopes** - You can add
 -   **This application scope only** - You can only add this activity to playbooks within the same application scope specified in the **Application** field.
 
 
-</td></tr><tr><td id="d186843e282">
+</td></tr><tr><td id="d188538e284">
 
 **Required Roles**
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Playbook for Automated Phishing, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Run the automated phishing response playbook flow
@@ -18,21 +22,21 @@ Using the flow designer, you can define and automate tasks in the playbook to an
 
 ## Before you begin
 
--   Role required: sn\_si.admin, flow\_designer, and action\_designer
 -   Install and configure the following integrations with the right credentials:
     -   Block Request \(Security Operations Palo Alto Networks NGFW Integration\)
     -   Observable Enrichment
     -   Sighting search
     -   Threat Lookup
     -   Microsoft Office Exchange
+-   Role required: sn\_si.admin, flow\_designer, and action\_designer
 
 ## About this task
 
-When employees receive a suspicious email that contains the common signs of a phishing attack \(as defined by your security policies\), they can send it as an .EML attachment to the phishing email address defined by your organization. Using the tasks defined in the automated phishing playbook flow, you can triage, analyze, contain, and eradicate a phishing threat. These tasks can be invoked as part of different incident states \(for example, Analysis, Contain, and so forth\). When a phishing security incident is created, the automated phishing flow can be automatically triggered. Using flow designer, you can view the details of the various incident response actions as they are invoked.
+When employees receive a suspicious email that contains the common signs of a phishing attack \(as defined by your security policies\), they can send it as an .eml attachment to the phishing email address defined by your organization. Using the tasks defined in the automated phishing playbook flow, you can triage, analyze, contain, and eradicate a phishing threat. These tasks can be invoked as part of different incident states \(for example, Analysis, Contain, and so forth\). When a phishing security incident is created, the automated phishing flow can be automatically triggered. Using flow designer, you can view the details of the various incident response actions as they are invoked.
 
 **Note:** The Security Incident - Automated Phishing Response Template V1 playbook flow is Read Only. You can make a copy of the flow and make changes as required.
 
-The following steps describe how to make a copy of the phishing playbook template and walks you through some of the tasks in the flow.
+The following steps describe how to make a copy of the phishing playbook template and walk you through some of the tasks in the flow.
 
 ## Procedure
 
@@ -62,7 +66,7 @@ The following steps describe how to make a copy of the phishing playbook templat
 
     Notice the **Parent Task \[Security Incident\]** field references the parent record associated with this step. You can pick any reference record by using the data pill picker icon \[Omitted image "cj-sir-flow-datapill-icon.png"\] Alt text: Data pill picker icon or drag the relevant reference item from the right-hand panel. Notice the lock icon \[Omitted image "cj-sir-flow-lock-icon.png"\] Alt text: Lock icon. The lock icon indicates that step does not require any user intervention.
 
-7.  In step 3, the flow collects additional details of the affected user \(typically the user who submitted the incident\) to ensure that it can send a notification successfully.
+7.  In step 3, the flow collects additional details of the affected user \(typically the user who submitted the incident\) to verify that it can send a notification successfully.
 
     You can specify conditions to check if the affected user's status is active and the user is able to receive notifications.
 
@@ -76,7 +80,7 @@ The following steps describe how to make a copy of the phishing playbook templat
 
     Select the action designer icon \[Omitted image "cj-sir-flow-actiondesign-icon.png"\] Alt text: Action designer icon to see a detailed view of the action.
 
-    To view the [Action Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/action-phishing-playbook.md) page, expand a step in the flow and click the action designer icon.
+    To view the [Action Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/action-phishing-playbook.md) page, expand a step in the flow and select the action designer icon.
 
 10. In step 6, an automated response task is created.
 
@@ -84,9 +88,9 @@ The following steps describe how to make a copy of the phishing playbook templat
 
 11. In step 7, two subflows are called:
 
-    -   Run Threat Lookups for Observables: This subflow is used to get the reputation of all observables using threat look up implementations.
-    -   Enrich Observables: This subflow is used perform enrichment of observables with configured implementations.
-    Notice the icons for this task. The parallel operations icon \[Omitted image "cj-sir-flow-paralllelops-icon.png"\] Alt text: Parallel operations icon indicates that both the tasks will be performed in parallel and the subflow icon \[Omitted image "cj-sir-flow-subflow-icon.png"\] Alt text: Subflow icon indicates that the task being performed is a subflow as shown below:
+    -   Run Threat Lookups for Observables: This subflow is used to get the reputation of all observables using threat lookup implementations.
+    -   Enrich Observables: This subflow is used to perform enrichment of observables with configured implementations.
+    Notice the icons for this task. The parallel operations icon \[Omitted image "cj-sir-flow-paralllelops-icon.png"\] indicates that both the tasks will be performed in parallel. The subflow icon \[Omitted image "cj-sir-flow-subflow-icon.png"\] indicates that the task being performed is a subflow.
 
     Notice the number 5 in the observables field. This indicates that the threat lookup will be run on observables retrieved in step 5. This subflow in turn calls existing workflows and actions as shown in the [Subflow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/subflow-phishing-playbook.md).
 

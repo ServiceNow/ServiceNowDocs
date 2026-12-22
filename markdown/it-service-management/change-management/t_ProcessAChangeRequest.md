@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Process a change request
@@ -34,7 +36,7 @@ As part of processing a change request, ensure that you have [detected any chang
 
 4.  You can perform the following actions on a change request based on your role.
 
-<table id="choicetable_yhp_ddv_tt"><tbody><tr><td id="d261867e131">
+<table id="choicetable_yhp_ddv_tt"><tbody><tr><td id="d152188e133">
 
 **Approve or reject a change request**
 
@@ -42,7 +44,7 @@ As part of processing a change request, ensure that you have [detected any chang
 
 Open the approval record from the **Service Desk** &gt; **My Approvals** module or from the **Approvers** related list on the change request or **Reject** to reject it.The change request changes to the **Scheduled** state if it is approved or to **New** state if it is rejected.
 
-</td></tr><tr><td id="d261867e164">
+</td></tr><tr><td id="d152188e166">
 
 **Implement a change request**
 
@@ -56,7 +58,7 @@ The system creates theses tasks when the change request enters to **Implement** 
 
 Tasks remain open until you close or cancel them. Canceling a task does not affect the parent change request.
 
-</td></tr><tr><td id="d261867e208">
+</td></tr><tr><td id="d152188e210">
 
 **Review a change request**
 
@@ -64,7 +66,7 @@ Tasks remain open until you close or cancel them. Canceling a task does not affe
 
 Select **Review** after reviewing the details on the change request. The change request is moved to the **Review** state. All open change tasks are set to **Canceled**.
 
-</td></tr><tr><td id="d261867e229">
+</td></tr><tr><td id="d152188e231">
 
 **Close a change request**
 
@@ -72,7 +74,7 @@ Select **Review** after reviewing the details on the change request. The change 
 
 Select **Close** after entering the **Close code** and **Close notes** in the **Closure Information** section.The change request is closed.
 
-</td></tr><tr><td id="d261867e253">
+</td></tr><tr><td id="d152188e255">
 
 **Cancel a change request**
 

@@ -8,6 +8,14 @@ topic_type: reference
 last_updated: "2026-02-13"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow MCP Registry, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Supported APIs

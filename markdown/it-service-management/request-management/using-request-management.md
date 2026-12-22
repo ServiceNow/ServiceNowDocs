@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using Request Management
@@ -17,7 +19,7 @@ breadcrumb: [Request Management, IT Service Management]
 Request Management allows catalog items to be requested and fulfilled based on defined flows.
 
 -   **[Create a catalog request in Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/create-request-workspace.md)**  
-You can create a catalog request in Agent Workspace to join the Service Catalog flow from a different flow. For example, from an incident flow, you can create a request, and associate the request with the incident. It helps you in tracking the requests associated with an incident and vice versa.
+Create a catalog request in Agent Workspace from another flow, such as an incident, and associate it with the incident to track related requests.
 
 **Parent Topic:**[Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/c_RequestManagement.md)
 

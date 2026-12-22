@@ -1,5 +1,5 @@
 ---
-title: Restrict allowed Java packages \[Updated in Security Center 1.3\]
+title: Restrict allowed Java packages
 description: Configuring these properties protect from dangerous APIs being exposed to the scripting engine.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-java-packages-allowlist.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Restrict allowed Java packages \[Updated in Security Center 1.3\]
+# Restrict allowed Java packages
 
 Configuring these properties protect from dangerous APIs being exposed to the scripting engine.
 
@@ -110,7 +110,7 @@ Security risk rating
 8.2
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 -   **[Packages call removal tool](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-packages-call-removal-tool.md)**  
 Activate and run the Packages Call Removal Tool \(**com.glide.script.packages\_call\_removal**\) plugin, and then consider whether each of the proposed changes should be completed or rejected.

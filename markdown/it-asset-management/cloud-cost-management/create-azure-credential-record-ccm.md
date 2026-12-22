@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up access to Microsoft Azure billing and usage data, Configure Cloud Cost Management for Microsoft Azure, Configure, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a record of Microsoft Azure credentials in Cloud Cost Management
@@ -18,7 +20,7 @@ Securely store your Microsoft Azure credentials in the ServiceNow AI Platform cr
 
 ## Before you begin
 
-Role required: sn\_clin\_core.insights\_admin or admin
+Role required: discovery\_admin
 
 ## Procedure
 

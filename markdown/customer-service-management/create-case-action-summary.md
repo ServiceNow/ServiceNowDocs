@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/create-case-action-summary.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 2
 breadcrumb: [Customer Service case digests, Configure case digests, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a case action summary
@@ -22,7 +24,7 @@ Role required: sn\_customerservice\_agent, sn\_customerservice\_manager, or admi
 
 You can send case action summaries for customer service cases that are in any states other than **New** or **Closed**.
 
-After creating a case action summary, the record is added to the Case form in the Related Records form section. Closing a case automatically closes the corresponding case action summary.
+After creating a case action summary, the record is added to the Case form in the Related Records form section. Closing or canceling a case automatically closes the corresponding case action summary.
 
 ## Procedure
 
@@ -55,15 +57,15 @@ After creating a case action summary, the record is added to the Case form in th
 
 7.  Publish the case action summary using one of the following actions.
 
-<table id="choicetable_dzr_w4v_d3b"><thead><tr><th align="left" id="d80672e240">
+<table id="choicetable_dzr_w4v_d3b"><thead><tr><th align="left" id="d82601e242">
 
 Action
 
-</th><th align="left" id="d80672e243">
+</th><th align="left" id="d82601e245">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d80672e249">
+</th></tr></thead><tbody><tr><td id="d82601e251">
 
 **Publish to Case**
 
@@ -73,7 +75,7 @@ Updates the case with the case action summary. -   Information from the customer
 -   Information from the case action summary is added to the **Work notes** field on the Case form.
 
 
-</td></tr><tr><td id="d80672e273">
+</td></tr><tr><td id="d82601e275">
 
 **Publish to Case &amp; Notify**
 

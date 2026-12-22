@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Creating similar tasks groups, Structured workflows for exercises, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a similar tasks group
@@ -28,15 +30,15 @@ You can create a similar tasks group and add tasks to it only in the **Draft** s
 
 2.  To create a similar event tasks group, use one of these options.
 
-<table id="choicetable_xf2_jyr_shc"><thead><tr><th align="left" id="d139534e95">
+<table id="choicetable_xf2_jyr_shc"><thead><tr><th align="left" id="d141400e97">
 
 Action
 
-</th><th align="left" id="d139534e98">
+</th><th align="left" id="d141400e100">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d139534e104">
+</th></tr></thead><tbody><tr><td id="d141400e106">
 
 **Choose similar event tasks in the __Event tasks__ tab and select the __Create similar tasks group__ UI action.**
 
@@ -46,7 +48,7 @@ Description
 2.  Verify that the group is created and shows up in the Similar tasks groups list.
 \[Omitted image "event-tasks-from-event-task-tab.png"\] Alt text: Event tasks tab.
 
-</td></tr><tr><td id="d139534e134">
+</td></tr><tr><td id="d141400e136">
 
 **Add event tasks from the __Similar tasks groups__ tab.**
 

@@ -1,5 +1,5 @@
 ---
-title: Disallow target cloning \[New in Security Center 1.3\]
+title: Disallow target cloning
 description: Configure the glide.db.clone.allow\_clone\_target property to prevent your instance from being used as a clone target.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-disallow-target-cloning.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Configuration, Hardening settings, Platform Security]
 ---
 
-# Disallow target cloning \[New in Security Center 1.3\]
+# Disallow target cloning
 
 Configure the **glide.db.clone.allow\_clone\_target** property to prevent your instance from being used as a clone target.
 
@@ -103,7 +103,7 @@ References
 </td><td>
 
 -   
--   [Register target instance \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateACloneTarget.md)
+-   
 
 </td></tr><tr><td>
 

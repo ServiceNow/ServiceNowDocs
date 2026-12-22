@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customizing your map configuration for Microsoft Azure DevOps integration, Setting up the integration between Microsoft Azure DevOps and Agile Development 2.0, Microsoft Azure DevOps Integration for Agile Development, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apply a custom table map using a business rule
@@ -17,6 +19,10 @@ breadcrumb: [Customizing your map configuration for Microsoft Azure DevOps integ
 Create a business rule to enable export from your new custom map configuration of an Agile Development 2.0 table to your Azure DevOps projects.
 
 ## Before you begin
+
+Create a Team Integration Settings record that associates an Azure DevOps team with the assignment group of the records that you want to export. See [Associate Azure DevOps projects with assignment groups in Agile Development 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/microsoft-azure-devops-integrations-comm/set-up-import-export-azure-agile.md).
+
+If the assignment group has no Team Integration Settings record, the integration doesn't export new records and shows no error.
 
 Role required: admin
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-08-24"
 reading_time_minutes: 2
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connecting to other ERP systems using REST

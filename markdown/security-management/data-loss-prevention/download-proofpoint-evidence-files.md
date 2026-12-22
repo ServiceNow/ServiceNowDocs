@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-26"
 reading_time_minutes: 1
 breadcrumb: [Create a Profile for Proofpoint DLP integration, Data Loss Prevention Incident Response Integration with Proofpoint, Integrate, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Download DLP incidents evidence files on Proofpoint

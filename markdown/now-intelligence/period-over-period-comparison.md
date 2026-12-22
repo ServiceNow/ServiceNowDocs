@@ -9,6 +9,8 @@ last_updated: "2026-11-09"
 reading_time_minutes: 3
 keywords: [period over period, time series, indicator, compare periods]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Period over period comparison in time series visualizations

@@ -1,5 +1,5 @@
 ---
-title: Managing Validations
+title: Managing validations
 description: Validation enables you to review and manage the imported data in the staging table.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/operational-technology-manager/managing-validations.html
@@ -7,12 +7,15 @@ release: brazil
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
+keywords: [managing validations for OT, Control module parent id, Serial number, Correlation id]
 breadcrumb: [Validate imported staging records, Using the Service Graph Connector for Microsoft Excel through import tasks, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Managing Validations
+# Managing validations
 
 Validation enables you to review and manage the imported data in the staging table.
 
@@ -32,23 +35,25 @@ Validations to be executed:
 
     **Note:** This validation is skipped for control modules.
 
--   Validate duplicates on MAC Address \(check on all MAC Address 1 columns\)
+-   Validate duplicates on MAC Address \(checks for duplicate MAC addresses across MAC Address 1 through MAC Address 9, including matches between different MAC address columns on different record\)
 -   Validate duplicates on Serial number column \(Serial number\)
 -   Validate duplicates on Correlation id column \(Correlation id\)
 -   Validate duplicates on rack and slot numbers
 
     **Note:** This validation is only for control modules.
 
--   Validate Has Module and Control module Parent ID
+-   Validate Has module and Control module parent id
 
     **Note:** This validation is only for PLCs and control modules.
 
--   Validate Invalid types - Compare against the default Excel type to OT device type mapping through the **sn\_otsm\_sgc.SGOTAssetImportExtensionPoint** extension point implementation.
+-   Validate invalid types \(Type\): Compare the value in the Type column with the **Source Class** values of the active records in the Excel SGC Class Mapping \[excel\_sgc\_class\_mapping\] table. If the type doesn't resolve to a specific class, the following message appears: `Missing/Invalid type`. To add a type, create a class mapping for it. For more information, see [Review class mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/review-class-mappings-sgc-excel.md).
 
-    If you have additional mappings, create an extension point implementation for the base system **sn\_otsm\_sgc.SGOTAssetImportExtensionPoint** extension point.
+    The base system implementation of the **sn\_otsm\_sgc.SGOTAssetImportExtensionPoint** extension point performs this lookup. To change how types are classified, see [Add a custom implementation for device classification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/adding-custom-implementation-for-asset-classification.md).
 
 
-For more information about adding a custom implementation for device classification, see [Add a custom implementation for device classification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/adding-custom-implementation-for-asset-classification.md).
+**Note:** If you're validating staging table records for device classes that aren't supported, add a custom implementation for that device classification. Otherwise, those devices are considered invalid and the following message appears: `Please provide Operating system and OS Version information if it is available for this record. Operating system is used for classification.`
+
+For example, an ESX server \(cmdb\_ci\_esx\_server\) classed device may come out as invalid because it's a distinct class with unique identification rules. To successfully validate an ESX service classed device, customizations in the Exact Transform Load \(ETL\) mapping script must be implemented. For more information about adding a custom implementation for device classification, see [Add a custom implementation for device classification](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/adding-custom-implementation-for-asset-classification.md).
 
 **Parent Topic:**[Validate imported staging records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/run-validations.md)
 

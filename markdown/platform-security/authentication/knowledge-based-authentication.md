@@ -36,17 +36,15 @@ When caller data is not stored in ServiceNow AI Platform, admins can configure a
 -   For identification, the script returns the matched record.
 -   For authentication, the script returns a `true` or `false` result.
 
-**Note:** Only `snc_external` users can be authenticated using external source.
+**Note:** Only `snc_external` users can be authenticated using external source. The snc\_external role is provided by the Explicit Roles plugin \(`com.glide.explicit_roles`\), which is available only with HR Service Delivery and Customer Service Management applications.
 
 Script execution is limited to 15 seconds by default. For more information about configuration properties, see [System Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/authentication/create-knowledge-based-answers.md).
 
 ## Context persistence
 
-Starting `"nowassist-aia-voice", version: "5.0.3"` release, answers collected during identification and authentication are persisted as session context and are available to subsequent authentication questions. Only the caller's own answers are kept, for the current session. This means a caller does not have to repeat information they already provided. For example, if a caller provides a booking reference during identification, that value is accessible to authentication scripts without prompting the caller again.
+Answers a caller gives during identification and authentication are saved as session context and stay available for the rest of the call. Later authentication questions and scripts can use them, so the caller is not asked for the same information twice. For example, if a caller gives a booking reference during identification, authentication scripts can use it without prompting again.
 
-Only the caller's own answers are kept, for the current session.
-
-**Note:** Context persistence is available only for scripted answers. It doesn’t capture non-scripted answer responses.
+**Note:** Only the caller's own answers to scripted questions are stored. Answers to non-scripted questions are not captured.
 
 ## Key strengths
 

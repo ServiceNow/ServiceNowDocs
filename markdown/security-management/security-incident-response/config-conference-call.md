@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Incident Response conference call integration, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage Conference Call users and groups
@@ -28,7 +32,7 @@ Role required: sn\_si.admin
 
 3.  From the Call Configurations page, select **Conference Call Config**.
 
-    The configuration page displays to configure predefined list of users and groups.
+    The configuration page displays to configure a predefined list of users and groups.
 
 4.  On the Details form, fill the fields.
 

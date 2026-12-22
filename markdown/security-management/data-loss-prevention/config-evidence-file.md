@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a profile for Symantec DLP integration, Symantec Integration for Data Loss Prevention Incident Response, Integrate, Data Loss Prevention Incident Response, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure evidence file storage
@@ -40,15 +42,15 @@ When DLP analyst performs the Download evidence files for DLP Incidents action f
 
 4.  Select the preferred storage type.
 
-<table id="choicetable_hl4_mjf_jcc"><thead><tr><th align="left" id="d477638e113">
+<table id="choicetable_hl4_mjf_jcc"><thead><tr><th align="left" id="d495906e115">
 
 Type
 
-</th><th align="left" id="d477638e116">
+</th><th align="left" id="d495906e118">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d477638e122">
+</th></tr></thead><tbody><tr><td id="d495906e124">
 
 **Evidence File Storage**
 
@@ -56,7 +58,7 @@ Description
 
 Option to enable the Evidence file storage.
 
-</td></tr><tr><td id="d477638e131">
+</td></tr><tr><td id="d495906e133">
 
 **Storage Type**
 

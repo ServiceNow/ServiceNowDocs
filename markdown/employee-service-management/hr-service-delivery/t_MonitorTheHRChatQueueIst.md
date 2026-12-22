@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [HR chat from lists and forms, HR Administration, Configure, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Monitor the HR chat queue
@@ -44,15 +46,15 @@ By default, all members of the HR group monitor the HR chat queue. When a questi
 
 3.  Accept a conversation in one of the following ways.
 
-<table id="choicetable_qpw_dmt_hcc"><thead><tr><th align="left" id="d543702e153">
+<table id="choicetable_qpw_dmt_hcc"><thead><tr><th align="left" id="d554537e155">
 
 Option
 
-</th><th align="left" id="d543702e156">
+</th><th align="left" id="d554537e158">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d543702e162">
+</th></tr></thead><tbody><tr><td id="d554537e164">
 
 **Accept a conversation from a queue**
 
@@ -60,7 +62,7 @@ Description
 
 Under **Queues**, click **Accept** by the queue.The conversation opens in the conversation pane and an entry appears in the **Cases** section of the sidebar.
 
-</td></tr><tr><td id="d543702e182">
+</td></tr><tr><td id="d554537e184">
 
 **Accept a transfer request**
 

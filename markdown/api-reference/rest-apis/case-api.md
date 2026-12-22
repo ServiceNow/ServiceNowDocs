@@ -7,8 +7,8 @@ release: brazil
 product: REST APIs
 classification: rest-apis
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 163
+last_updated: "2026-12-04"
+reading_time_minutes: 166
 breadcrumb: [REST API reference, API reference, API implementation and reference]
 ---
 
@@ -21,6 +21,10 @@ In addition, you can generate new social media profile records when creating a c
 The Case API requires the Case Management Core plugin \(com.sn\_customerservice\) and is provided within the sn\_customerservice namespace.
 
 Users must have the csm\_ws\_integration role for full API access. External users with the sn\_customerservice.customer or sn\_customerservice.consumer roles can also access the endpoints.
+
+The POST /sn\_customerservice/case and PUT /sn\_customerservice/case/\{id\} endpoints return error status codes based on the **com.snc.cs\_base.api.strict\_api\_validation** system property. When the property is set to true, these endpoints return the status code that matches the error, such as 400 for an incomplete request body. When the property is set to false, is empty, or isn't set, they return 403 for these errors. Only the status code changes. The error message and detail in the response are the same either way.
+
+On new instances, the property is set to true. On upgraded instances, the upgrade sets the property to false one time, so existing integrations continue to receive 403. If you set the property to true after upgrading, later upgrades don't change it back. If your integration checks for a 403 status code, update it before you set the property to true.
 
 **Parent Topic:**[REST API reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/api-rest.md)
 
@@ -11939,13 +11943,58 @@ The following request and response headers apply to this HTTP action only, or ap
 
 The following status codes apply to this HTTP action. For a list of possible status codes used in the REST API, see [REST API HTTP response codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
 
-|Status code|Description|
-|-----------|-----------|
-|201|New case record was successfully created.|
-|401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|500|Internal Server Error. A logic error on the server-side code occurred.|
+<table><thead><tr><th>
 
-### Response body parameters \(JSON or XML\)
+Status code
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+201
+
+</td><td>
+
+New case record was successfully created.
+
+</td></tr><tr><td>
+
+400
+
+</td><td>
+
+Bad Request. A bad request type or malformed request was detected.This code is also returned when the request body is incomplete. A request body is incomplete when it includes any of the **social\_channel**, **social\_handle**, **social\_handle\_type**, **social\_handle\_url**, or **social\_post\_url** parameters, but doesn't include all five of these parameters and one of the **account**, **contact**, or **consumer** parameters. For these errors, 400 is returned only when the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to true. For more information, see [Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/case-api.md).
+
+For an incomplete request body, the response includes the error message `Incomplete Request Body` and the detail `All Required Input paramters not passed in body`, whether 400 or 403 is returned.
+
+</td></tr><tr><td>
+
+401
+
+</td><td id="entry-401-status-code">
+
+Unauthorized. The user credentials are incorrect or have not been passed.
+
+</td></tr><tr><td>
+
+403
+
+</td><td>
+
+Bad request. Returned instead of 400 for the same request errors when the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to false, is empty, or isn't set. For more information, see [Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/case-api.md).
+
+</td></tr><tr><td>
+
+500
+
+</td><td>
+
+Internal Server Error. A logic error on the server-side code occurred.
+
+</td></tr></tbody>
+</table>### Response body parameters \(JSON or XML\)
 
 <table><thead><tr><th>
 
@@ -13166,14 +13215,74 @@ The following request and response headers apply to this HTTP action only, or ap
 
 The following status codes apply to this HTTP action. For a list of possible status codes used in the REST API, see [REST API HTTP response codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-api-explorer/c_RESTAPI.md).
 
-|Status code|Description|
-|-----------|-----------|
-|201|Successful.|
-|400|Bad Request. A bad request type or malformed request was detected.|
-|401|Unauthorized. The user credentials are incorrect or have not been passed.|
-|500|Internal Server Error. A logic error on the server-side code occurred.|
+<table><thead><tr><th>
 
-### Response body parameters \(JSON or XML\)
+Status code
+
+</th><th>
+
+Description
+
+</th></tr></thead><tbody><tr><td>
+
+201
+
+</td><td>
+
+Successful.
+
+</td></tr><tr><td>
+
+400
+
+</td><td>
+
+Bad Request. A bad request type or malformed request was detected.This code is also returned when the request body is incomplete or when the case record couldn't be updated. A request body is incomplete when it includes any of the **social\_channel**, **social\_handle**, **social\_handle\_type**, **social\_handle\_url**, or **social\_post\_url** parameters, but doesn't include all five of these parameters and one of the **account**, **contact**, or **consumer** parameters. For these errors, 400 is returned only when the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to true. For more information, see [Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/case-api.md).
+
+For an incomplete request body, the response includes the error message `Incomplete Request Body` and the detail `All Required Input paramters not passed in body`, whether 400 or 403 is returned.
+
+Example: A user updates a case with a misspelled field name for PUT - Case.
+
+The user wants to set the case's short description to "testing record" and its account to "Testing Account", but enters "acount01" instead of "account"
+
+```
+PUT /api/sn_customerservice/v1/case/{case sys_id}
+{  
+    "short_description": "testing record",
+    "acount01": "{sys_id of Testing Account}"
+} 
+```
+
+When the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to false or not set, the short description is updated to "testing record", and "acount01" is ignored. The API returns 200 OK.
+
+When the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to true, nothing on the case is updated. The whole update is rejected because "acount01" isn't a case field, and the API returns 400 Bad Request with the error message "Update Failed".
+
+</td></tr><tr><td>
+
+401
+
+</td><td id="entry-401-status-code">
+
+Unauthorized. The user credentials are incorrect or have not been passed.
+
+</td></tr><tr><td>
+
+403
+
+</td><td>
+
+Bad request. Returned instead of 400 for the same request errors when the **com.snc.cs\_base.api.strict\_api\_validation** system property is set to false, is empty, or isn't set. For more information, see [Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/case-api.md).
+
+</td></tr><tr><td>
+
+500
+
+</td><td>
+
+Internal Server Error. A logic error on the server-side code occurred.
+
+</td></tr></tbody>
+</table>### Response body parameters \(JSON or XML\)
 
 <table><thead><tr><th>
 
@@ -13788,7 +13897,7 @@ Maximum length: 40
 
 active
 
-</td><td id="d3952e83">
+</td><td id="d4015e83">
 
 Flag that indicates whether the case is open and active.Possible values:
 
@@ -13803,7 +13912,7 @@ Default: true
 
 active\_account\_escalation
 
-</td><td id="d3952e106">
+</td><td id="d4015e106">
 
 Sys\_id of the active account escalation record associated with the case.Data type: String
 
@@ -13813,7 +13922,7 @@ Table: Escalation \[sn\_customerservice\_escalation\]
 
 active\_escalation
 
-</td><td id="d3952e119">
+</td><td id="d4015e119">
 
 Sys\_id of the active escalation record associated with the case.Data type: String
 
@@ -13823,7 +13932,7 @@ Table: Escalation \[sn\_customerservice\_escalation\]
 
 activity\_due
 
-</td><td id="d3952e132">
+</td><td id="d4015e132">
 
 Date for which the associated case is expected to be completed.Data type: String
 
@@ -13831,7 +13940,7 @@ Date for which the associated case is expected to be completed.Data type: String
 
 additional\_assignee\_list
 
-</td><td id="d3952e144">
+</td><td id="d4015e144">
 
 List of the sys\_ids of the additional persons \(other than the primary assignee\) that have been assigned to the account.Data type: Array
 
@@ -13843,7 +13952,7 @@ Table: User \[sys\_user\]
 
 approval
 
-</td><td id="d3952e159">
+</td><td id="d4015e159">
 
 String that describes the type of approval required.Possible values:
 
@@ -13893,7 +14002,7 @@ Table: Asset \[alm\_asset\]
 
 assigned\_to
 
-</td><td id="d3952e254">
+</td><td id="d4015e254">
 
 Sys\_id of the person assigned to the case.
 
@@ -13905,7 +14014,7 @@ Table: User \[sys\_user\]
 
 assignment\_group
 
-</td><td id="d3952e271">
+</td><td id="d4015e271">
 
 Sys\_id of the customer service agent group assigned to the case.Data type: String
 
@@ -13915,7 +14024,7 @@ Table: Group \[sys\_user\_group\]
 
 business\_duration
 
-</td><td id="d3952e307">
+</td><td id="d4015e307">
 
 Length in calendar work hours, work days, and work weeks that it took to complete the case.Data type: String
 
@@ -13923,7 +14032,7 @@ Length in calendar work hours, work days, and work weeks that it took to complet
 
 business\_impact
 
-</td><td id="d3952e318">
+</td><td id="d4015e318">
 
 Impact of the issue on the associated customer.Data type: String
 
@@ -13933,7 +14042,7 @@ Maximum characters: 4,000
 
 business\_service
 
-</td><td id="d3952e331">
+</td><td id="d4015e331">
 
 Sys\_id of the service record associated with the case.Data type: String
 
@@ -13963,7 +14072,7 @@ Table: Case Report \[sn\_customerservice\_case\_report\]
 
 category
 
-</td><td id="d3952e384">
+</td><td id="d4015e384">
 
 Case category.Possible values:
 
@@ -13979,7 +14088,7 @@ Default: 1
 
 cause
 
-</td><td id="d3952e410">
+</td><td id="d4015e410">
 
 Details about the cause of the problem.Data type: String
 
@@ -13989,7 +14098,7 @@ Maximum length: 4,000
 
 caused\_by
 
-</td><td id="d3952e423">
+</td><td id="d4015e423">
 
 Sys\_id of the change request that caused the case to be created.Data type: String
 
@@ -13999,7 +14108,7 @@ Table: Change Request \[change\_request\]
 
 change
 
-</td><td id="d3952e437">
+</td><td id="d4015e437">
 
 Sys\_id of the change request that caused the case to be created.Data type: String
 
@@ -14009,7 +14118,7 @@ Table: Change Request \[change\_request\]
 
 child\_case\_creation\_progress
 
-</td><td id="d3952e450">
+</td><td id="d4015e450">
 
 Flag that indicates whether the case is a child case that was created from a major case.Possible values:
 
@@ -14022,7 +14131,7 @@ Data type: Boolean
 
 closed\_at
 
-</td><td id="d3952e471">
+</td><td id="d4015e471">
 
 Date and time that the case was closed.Data type: String
 
@@ -14030,7 +14139,7 @@ Date and time that the case was closed.Data type: String
 
 closed\_by
 
-</td><td id="d3952e482">
+</td><td id="d4015e482">
 
 Sys\_id of the user that closed the case.Data type: String
 
@@ -14040,7 +14149,7 @@ Table: User \[sys\_user\]
 
 close\_notes
 
-</td><td id="d3952e495">
+</td><td id="d4015e495">
 
 Notes made when the case was closed.Data type: String
 
@@ -14050,7 +14159,7 @@ Maximum length: 4,000
 
 cmdb\_ci
 
-</td><td id="d3952e508">
+</td><td id="d4015e508">
 
 Sys\_id of the configuration item associated with the case.Data type: String
 
@@ -14060,7 +14169,7 @@ Table: Configuration Item \[cmdb\_ci\]
 
 comments
 
-</td><td id="d3952e522">
+</td><td id="d4015e522">
 
 Additional comments about the case.Data type: String
 
@@ -14080,7 +14189,7 @@ Maximum length: 4,000
 
 company
 
-</td><td id="d3952e548">
+</td><td id="d4015e548">
 
 Sys\_id of the company associated with the case.Data type: String
 
@@ -14090,7 +14199,7 @@ Table: Company \[core\_company\]
 
 consumer
 
-</td><td id="d3952e561">
+</td><td id="d4015e561">
 
 Business-to-consumer cases only. Sys\_id of the person to contact with regard to this case.Data type: String
 
@@ -14500,7 +14609,7 @@ Maximum length: 40
 
 contact
 
-</td><td id="d3952e574">
+</td><td id="d4015e574">
 
 Business-to-business based cases only. Sys\_id of the person to contact regarding this case.Data type: String
 
@@ -15232,7 +15341,7 @@ Maximum length: 70
 
 contact\_time\_zone
 
-</td><td id="d3952e601">
+</td><td id="d4015e601">
 
 Time zone of the contact associated with the case.Data type: String
 
@@ -15242,7 +15351,7 @@ Maximum length: 40
 
 contact\_type
 
-</td><td id="d3952e614">
+</td><td id="d4015e614">
 
 Method in which the case was initially reported.Possible values:
 
@@ -15260,7 +15369,7 @@ Maximum length: 40
 
 contract
 
-</td><td id="d3952e646">
+</td><td id="d4015e646">
 
 Sys\_id of the contract associated with the case. This contract contains information about the type of support that is provided to the company associated to the case. A contract can include a company and contact and the specific assets that are covered. A contract can also include multiple service entitlements and SLAs.Data type: String
 
@@ -15270,7 +15379,7 @@ Table: Contract \[ast\_contract\]
 
 correlation\_display
 
-</td><td id="d3952e685">
+</td><td id="d4015e685">
 
 Correlation display.Data type: String
 
@@ -15280,7 +15389,7 @@ Maximum length: 100
 
 correlation\_id
 
-</td><td id="d3952e699">
+</td><td id="d4015e699">
 
 Correlation identifier.Data type: String
 
@@ -15290,7 +15399,7 @@ Maximum length: 100
 
 delivery\_plan
 
-</td><td id="d3952e712">
+</td><td id="d4015e712">
 
 Sys\_id of the parent execution plan for this case.Data type: String
 
@@ -15300,7 +15409,7 @@ Table: Execution Plan \[sc\_cat\_item\_delivery\_plan\]
 
 delivery\_task
 
-</td><td id="d3952e725">
+</td><td id="d4015e725">
 
 Sys\_id of the execution plan task.Data type: String
 
@@ -15310,7 +15419,7 @@ Table: Execution Plan Task \[sc\_cat\_item\_delivery\_task\]
 
 description
 
-</td><td id="d3952e738">
+</td><td id="d4015e738">
 
 Detailed description of the problem associated with the case. Data type: String
 
@@ -15320,7 +15429,7 @@ Maximum length: 4,000
 
 due\_date
 
-</td><td id="d3952e753">
+</td><td id="d4015e753">
 
 Date that the case is due to be closed.Data type: String
 
@@ -15328,7 +15437,7 @@ Date that the case is due to be closed.Data type: String
 
 entitlement
 
-</td><td id="d3952e764">
+</td><td id="d4015e764">
 
 Sys\_id of the entitlement record associated with the case. Entitlements define the type of support that a customer receives as well as the supported communication channels. An entitlement can be associated with a product, an asset, an account, or a contract.Data type: String
 
@@ -15338,7 +15447,7 @@ Table: Entitlement \[service\_entitlement\]
 
 escalation
 
-</td><td id="d3952e778">
+</td><td id="d4015e778">
 
 Current escalation level.Possible values:
 
@@ -15355,7 +15464,7 @@ Default: 0
 
 expected\_start
 
-</td><td id="d3952e807">
+</td><td id="d4015e807">
 
 Date and time when work is scheduled to begin on the case.Data type: String
 
@@ -15363,7 +15472,7 @@ Date and time when work is scheduled to begin on the case.Data type: String
 
 first\_response\_time
 
-</td><td id="d3952e818">
+</td><td id="d4015e818">
 
 Date and time when the first action was taken on the case.Data type: String
 
@@ -15371,7 +15480,7 @@ Date and time when the first action was taken on the case.Data type: String
 
 follow\_the\_sun
 
-</td><td id="d3952e829">
+</td><td id="d4015e829">
 
 Flag that indicates whether the case should be handed-off for global follow-up.If a customer enters additional comments on a Priority 1 - Critical or a Priority 2 - High case, or if the case is escalated, the flag is automatically set to true.
 
@@ -15396,7 +15505,7 @@ Date and time of the next follow-up action.Data type: String
 
 group\_list
 
-</td><td id="d3952e865">
+</td><td id="d4015e865">
 
 List of sys\_ids of the group records associated with the case.Data type: Array
 
@@ -15406,7 +15515,7 @@ Table: Group \[sys\_user\_group\]
 
 impact
 
-</td><td id="d3952e879">
+</td><td id="d4015e879">
 
 Impact on customer.Possible values:
 
@@ -15422,7 +15531,7 @@ Default: 3
 
 knowledge
 
-</td><td id="d3952e941">
+</td><td id="d4015e941">
 
 Flag that indicates if there is a knowledge base article available for the specified issue.Possible values:
 
@@ -15437,7 +15546,7 @@ Default: false
 
 location
 
-</td><td id="d3952e964">
+</td><td id="d4015e964">
 
 Sys\_id of the record describing the company location.Data type: String
 
@@ -15447,7 +15556,7 @@ Table: Location \[cmn\_location\]
 
 made\_sla
 
-</td><td id="d3952e977">
+</td><td id="d4015e977">
 
 Flag that indicates whether the case was resolved in alignment with the associated service level agreement.Possible values:
 
@@ -15462,7 +15571,7 @@ Default: true
 
 major\_case\_state
 
-</td><td id="d3952e1001">
+</td><td id="d4015e1001">
 
 Current state of the major case.Possible values:
 
@@ -15494,7 +15603,7 @@ Default: false
 
 notes\_to\_comments
 
-</td><td id="d3952e1053">
+</td><td id="d4015e1053">
 
 Flag that indicates whether to add the resolution notes to the comments.Possible values:
 
@@ -15507,7 +15616,7 @@ Data type: Boolean
 
 notify
 
-</td><td id="d3952e1074">
+</td><td id="d4015e1074">
 
 Method to use to notify contact/consumer.Possible values:
 
@@ -15523,7 +15632,7 @@ Default: 1
 
 number
 
-</td><td id="d3952e1100">
+</td><td id="d4015e1100">
 
 Case number.Data type: String
 
@@ -15533,7 +15642,7 @@ Maximum length: 40
 
 opened\_at
 
-</td><td id="d3952e1113">
+</td><td id="d4015e1113">
 
 Date and time that the case was opened.Data type: String
 
@@ -15541,7 +15650,7 @@ Date and time that the case was opened.Data type: String
 
 opened\_by
 
-</td><td id="d3952e1125">
+</td><td id="d4015e1125">
 
 Sys\_id of the person that initially opened the case.Data type: String
 
@@ -15551,7 +15660,7 @@ Table: User \[sys\_user\]
 
 order
 
-</td><td id="d3952e1138">
+</td><td id="d4015e1138">
 
 Order of the case.Data type: Number \(Integer\)
 
@@ -15559,7 +15668,7 @@ Order of the case.Data type: Number \(Integer\)
 
 parent
 
-</td><td id="d3952e1149">
+</td><td id="d4015e1149">
 
 Sys\_id of the parent case to which this case \(child\) is associated.Data type: String
 
@@ -15569,7 +15678,7 @@ Table: Task \[task\]
 
 partner
 
-</td><td id="d3952e1162">
+</td><td id="d4015e1162">
 
 Sys\_id of the partner associated with the case.Data type: String
 
@@ -15579,7 +15688,7 @@ Table: Account \[customer\_account\]
 
 partner\_contact
 
-</td><td id="d3952e1175">
+</td><td id="d4015e1175">
 
 Sys\_id of the partner contact associated with the case.Data type: String
 
@@ -15589,7 +15698,7 @@ Table: Contact \[customer\_contact\]
 
 priority
 
-</td><td id="d3952e1188">
+</td><td id="d4015e1188">
 
 Priority of the case. Possible values:
 
@@ -15606,7 +15715,7 @@ Default: 4
 
 probable\_cause
 
-</td><td id="d3952e1243">
+</td><td id="d4015e1243">
 
 Possible cause of the issue associated with the case.Data type: String
 
@@ -15616,7 +15725,7 @@ Maximum length: 4,000
 
 problem
 
-</td><td id="d3952e1256">
+</td><td id="d4015e1256">
 
 Sys\_id of the issue that the customer is encountering.Data type: String
 
@@ -15626,7 +15735,7 @@ Table: Problem \[problem\]
 
 product
 
-</td><td id="d3952e1269">
+</td><td id="d4015e1269">
 
 Sys\_id of the product model of the asset associated to the case. A model is a specific version or configuration of an asset \(for example, Apple Mac Book Pro\).Data type: String
 
@@ -15636,7 +15745,7 @@ Table: Product Model \[cmdb\_model\]
 
 reassignment\_count
 
-</td><td id="d3952e1282">
+</td><td id="d4015e1282">
 
 Number of times that the case was reassigned to a person that is responsible for moving the case forward.Data type: Number \(Integer\)
 
@@ -15646,7 +15755,7 @@ Default: 0
 
 recipient\_list
 
-</td><td id="d3952e1295">
+</td><td id="d4015e1295">
 
 Sys\_id of the record that contains the list of recipients for communications about this case.Data type: String
 
@@ -15656,7 +15765,7 @@ Table: Recipients List \[sn\_publications\_recipients\_list\]
 
 rejection\_goto
 
-</td><td id="d3952e1309">
+</td><td id="d4015e1309">
 
 Sys\_id of the task to execute if the case is rejected.Data type: String
 
@@ -15666,7 +15775,7 @@ Table: Task \[task\]
 
 resolution\_code
 
-</td><td id="d3952e1322">
+</td><td id="d4015e1322">
 
 Resolution state for the case, such as "Solved - Fixed by Support/Guidance provided". Data type: String
 
@@ -15676,7 +15785,7 @@ Maximum length: 40
 
 resolved\_at
 
-</td><td id="d3952e1335">
+</td><td id="d4015e1335">
 
 Date and time that the case was resolved.Data type: String
 
@@ -15684,7 +15793,7 @@ Date and time that the case was resolved.Data type: String
 
 resolved\_by
 
-</td><td id="d3952e1346">
+</td><td id="d4015e1346">
 
 Sys\_id of the person that resolved the case.Data type: String
 
@@ -15727,7 +15836,7 @@ Field value.Data type: String
 
 short\_description
 
-</td><td id="d3952e1378">
+</td><td id="d4015e1378">
 
 Concise description of the case. Data type: String
 
@@ -15737,7 +15846,7 @@ Maximum length: 160
 
 skills
 
-</td><td id="d3952e1393">
+</td><td id="d4015e1393">
 
 List of the unique identifiers \(sys\_id\) of the skills needed to complete the case.Data type: String
 
@@ -15747,7 +15856,7 @@ Table: Skill \[cmn\_skill\]
 
 sla\_due
 
-</td><td id="d3952e1406">
+</td><td id="d4015e1406">
 
 Date/time at which the case must be closed based on the associated service level agreement.Data type: String
 
@@ -17227,7 +17336,7 @@ User that initially created the social media profile.Data type: String
 
 state
 
-</td><td id="d3952e1457">
+</td><td id="d4015e1457">
 
 Current state of the case.Possible values:
 
@@ -17245,7 +17354,7 @@ Default: 1
 
 subcategory
 
-</td><td id="d3952e1489">
+</td><td id="d4015e1489">
 
 Case subcategory.Possible values:
 
@@ -17257,7 +17366,7 @@ Default: 0
 
 support\_manager
 
-</td><td id="d3952e1505">
+</td><td id="d4015e1505">
 
 Sys\_id of the CSM manager assigned to the case.Data type: String
 
@@ -17267,7 +17376,7 @@ Table: User \[sys\_user\]
 
 sync\_driver
 
-</td><td id="d3952e1518">
+</td><td id="d4015e1518">
 
 Flag that indicates whether there's driver synchronization.Possible values:
 
@@ -17320,7 +17429,7 @@ Default: global
 
 sys\_domain\_path
 
-</td><td id="d3952e1592">
+</td><td id="d4015e1592">
 
 Domain path.Data type: String
 
@@ -17376,7 +17485,7 @@ Date and time when the case was last updated.Data type: String
 
 time\_worked
 
-</td><td id="d3952e1661">
+</td><td id="d4015e1661">
 
 Total amount of time worked on the case.Data type: String
 
@@ -17384,7 +17493,7 @@ Total amount of time worked on the case.Data type: String
 
 upon\_approval
 
-</td><td id="d3952e1677">
+</td><td id="d4015e1677">
 
 Action to take if the case is approved.Possible values:
 
@@ -17401,7 +17510,7 @@ Default: proceed
 
 upon\_reject
 
-</td><td id="d3952e1702">
+</td><td id="d4015e1702">
 
 Action to take if the case is rejected.Possible values:
 
@@ -17418,7 +17527,7 @@ Default: cancel
 
 urgency
 
-</td><td id="d3952e1728">
+</td><td id="d4015e1728">
 
 Urgency of the case.Possible values:
 
@@ -17434,7 +17543,7 @@ Default: 3
 
 user\_input
 
-</td><td id="d3952e1754">
+</td><td id="d4015e1754">
 
 Additional user input.Data type: String
 
@@ -17452,7 +17561,7 @@ Grouping of variables.
 
 variables
 
-</td><td id="d3952e1767">
+</td><td id="d4015e1767">
 
 Name-value pairs of variables associated with the case.Data type: String
 
@@ -17462,7 +17571,7 @@ Maximum length: 40
 
 watch\_list
 
-</td><td id="d3952e1780">
+</td><td id="d4015e1780">
 
 List of sys\_ids of the users who receive notifications about this case when additional comments are added or if the state of a case is changed to Resolved or Closed.Data type: Array
 
@@ -17472,7 +17581,7 @@ Table: User \[sys\_user\]
 
 wf\_activity
 
-</td><td id="d3952e1793">
+</td><td id="d4015e1793">
 
 Sys\_id of the workflow activity record associated with the case.Data type: String
 
@@ -17482,7 +17591,7 @@ Table: Workflow Activity \[wf\_activity\]
 
 work\_end
 
-</td><td id="d3952e1806">
+</td><td id="d4015e1806">
 
 Date and time work ended on the case.Data type: String
 
@@ -17500,7 +17609,7 @@ Maximum length: 4,000
 
 work\_notes\_list
 
-</td><td id="d3952e1831">
+</td><td id="d4015e1831">
 
 List of sys\_ids of the internal users who receive notifications about this case when work notes are added.Data type: Array
 
@@ -17510,7 +17619,7 @@ Table: User \[sys\_user\]
 
 work\_start
 
-</td><td id="d3952e1844">
+</td><td id="d4015e1844">
 
 Date and time that work started on the case.Data type: String
 

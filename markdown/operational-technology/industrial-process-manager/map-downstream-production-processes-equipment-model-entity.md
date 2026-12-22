@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Review and update the equipment model details, Managing equipment models, Use, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map the downstream production processes for an equipment model entity
@@ -38,15 +40,15 @@ Users with an assigned cmdb\_ot\_isa\_admin role can view equipment model entiti
 
 5.  Review the downstream production processes for the equipment model, or map a new one.
 
-<table id="choicetable_nnq_bxc_3qb"><thead><tr><th align="left" id="d25308e129">
+<table id="choicetable_nnq_bxc_3qb"><thead><tr><th align="left" id="d25368e131">
 
 Task
 
-</th><th align="left" id="d25308e132">
+</th><th align="left" id="d25368e134">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d25308e138">
+</th></tr></thead><tbody><tr><td id="d25368e140">
 
 **Review the downstream production processes for the selected equipment model entity**
 
@@ -54,7 +56,7 @@ Description
 
 Proceed to the next step and review the Downstream process form.
 
-</td></tr><tr><td id="d25308e147">
+</td></tr><tr><td id="d25368e149">
 
 **Map a downstream production process**
 
@@ -65,7 +67,7 @@ Proceed to the next step and review the Downstream process form.
 3.  Click **Save**.
 
 
-</td></tr><tr><td id="d25308e174">
+</td></tr><tr><td id="d25368e176">
 
 **Remove a downstream process**
 

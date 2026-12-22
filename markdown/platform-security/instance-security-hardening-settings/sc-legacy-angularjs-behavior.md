@@ -1,5 +1,5 @@
 ---
-title: Disable legacy AngularJS behavior \[Removed in Security Center 2.2\]
+title: Disable legacy AngularJS behavior
 description: Use the glide.angular.legacy property to protect from potential security risks arising from attacks on vulnerabilities discovered in outdated AngularJS library versions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-legacy-angularjs-behavior.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Architecture, design, and threat modeling, Hardening settings, Platform Security]
 ---
 
-# Disable legacy AngularJS behavior \[Removed in Security Center 2.2\]
+# Disable legacy AngularJS behavior
 
 Use the **glide.angular.legacy** property to protect from potential security risks arising from attacks on vulnerabilities discovered in outdated AngularJS library versions.
 

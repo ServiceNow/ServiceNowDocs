@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-10-05"
 reading_time_minutes: 1
 keywords: [SPM Retail, Retail Strategic Portfolio Management Suite, store life cycle, retail project management, playbooks, SPM Retail, Employee Slate, My Retail Project Tasks widget, customer project tasks]
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Retail Strategic Portfolio Management Suite release notes

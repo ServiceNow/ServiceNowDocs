@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-30"
 reading_time_minutes: 1
-breadcrumb: [Telecommunications, Media, and Technology release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Telecommunications, Media, and Technology release notes, Product release notes]
 ---
 
 # Service Test Management release notes

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Plan product enhancements into different releases
@@ -52,15 +54,15 @@ When a release is created from a version from one of these planning tools, the p
 
 6.  On the Kanban board, complete your release planning.
 
-<table id="choicetable_y4q_fgr_lyb"><thead><tr><th align="left" id="d320377e197">
+<table id="choicetable_y4q_fgr_lyb"><thead><tr><th align="left" id="d403169e199">
 
 Action
 
-</th><th align="left" id="d320377e200">
+</th><th align="left" id="d403169e202">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d320377e206">
+</th></tr></thead><tbody><tr><td id="d403169e208">
 
 **Move an enhancement into a release**
 
@@ -68,7 +70,7 @@ Steps
 
 Select an enhancement card and drag to move it from backlog to a release or between releases.
 
-</td></tr><tr><td id="d320377e215">
+</td></tr><tr><td id="d403169e217">
 
 **Add an enhancement**
 
@@ -79,7 +81,7 @@ Select an enhancement card and drag to move it from backlog to a release or betw
 
 For more information, see [Add an enhancement to a product or service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/digital-product-release/dpr-create-product-enhancement.md).
 
-</td></tr><tr><td id="d320377e251">
+</td></tr><tr><td id="d403169e253">
 
 **Add an enhancement from work item**
 
@@ -93,7 +95,7 @@ For more information, see [Add an enhancement to a product or service](https://r
 
 For more information, see [Add a product enhancement from a work item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/digital-product-release/dpr-add-product-enhancement-from-epic.md).
 
-</td></tr><tr><td id="d320377e296">
+</td></tr><tr><td id="d403169e298">
 
 **Prioritize enhancements in a release**
 
@@ -101,7 +103,7 @@ For more information, see [Add a product enhancement from a work item](https://r
 
 Rearrange enhancement cards within a release in order of priority. The enhancement card positioned at the top of the release lane is given the highest ranking.
 
-</td></tr><tr><td id="d320377e315">
+</td></tr><tr><td id="d403169e317">
 
 **Create a release**
 
@@ -115,7 +117,7 @@ For more information, see [Create a release with a wizard](https://raw.githubuse
 
 For more information, see [Create a release for a product or service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/digital-product-release/dpr-create-release.md).
 
-</td></tr><tr><td id="d320377e369">
+</td></tr><tr><td id="d403169e371">
 
 **Edit a draft release**
 

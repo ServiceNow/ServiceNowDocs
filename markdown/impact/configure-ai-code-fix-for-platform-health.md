@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/configure-ai-code-fix-for-platform-health.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-11-30"
 reading_time_minutes: 2
-breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Configure Scan Engine properties, Scan Engine properties, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Configure real-time code resolution with AI
@@ -29,7 +29,8 @@ The following are minimum prerequisites:
 -   Install and configure the Impact Store App. See [Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md) for details.
 -   Scan Engine configured: See [Activate Scan Engine and review settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-initial-scan-engine-settings.md) for details.
 -   Now Assist for Impact, version 3.03: See [Activate Now Assist Skills for Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/activate-now-assist-skills-in-now-assist-for-impact.md) for details.
--   Now Assist for Platform, version 11.01
+-   Now Assist for Platform, version 13.1.0
+-   Activate the ServiceNow Otto panel: See [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md) for details. Standard, enhanced, and premium chat are all supported.
 
 ## Procedure
 
@@ -42,27 +43,27 @@ The following are minimum prerequisites:
 
     \[Omitted image "real-time-messaging-enabled.png"\] Alt text: Real time messaging visiblity enabled options.
 
-4.  Activate the ServiceNow Otto for Setup Skill for Fix code in real-time. See [Activate Now Assist Skills for Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/activate-now-assist-skills-in-now-assist-for-impact.md) for additional information.
-5.  Navigate to **All** &gt; **ServiceNow Otto for Setup** &gt; **Skills**.
+4.  Activate the Code Fix AI Skill. See [Activate Now Assist Skills for Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/activate-now-assist-skills-in-now-assist-for-impact.md) for additional information.
+5.  Navigate to **All** &gt; **AI Admin Hub** &gt; **Skills**.
 
-6.  On the Skills tab, select **Impact** from the navigation menu.
+6.  On the **AI Skills** tab, select **Impact** from the navigation menu.
 
-7.  On the Code Fix tile, select **Activate skill.**
+7.  On the **Code Fix** tile, select **Activate skill.**
 
-    The button on the tile updates to **Deactivate skill** when the option has been selected and the status will show **Active**.
+    The button on the tile updates to **Edit Configuration** when the option has been selected and the status will show **Active**.
 
 8.  Select the `sn_impact_gen_ai.ai_fix.enabled` property.
 
     **Note:** Enables the **Generate fixes with AI** button to display on script records.
 
-9.  Navigate to **ALL** &gt; **System Properties** &gt; **sn\_impact\_gen\_ai.ai\_fix.enabled**.
+9.  Navigate to **All** &gt; **sys\_properties.list**.
 
-10. Set the value to `true`.
+10. Locate the `sn_impact_gen_ai.ai_fix.enabled` property in the list and set the value to `true`.
 
-    This value is disabled by default.
+    This value is inactive by default.
 
 11. Assign users to have access to the Fix code in real-time panel. See [Roles installed with Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/impact-roles.md) for details.
-12. Navigate to **All** &gt; **sys\_user\_role.list**.
+12. Navigate to **All** &gt; **System Security** &gt; **Users and Groups** &gt; **Users**.
 
 13. Assign the role to relevant users or groups.
 

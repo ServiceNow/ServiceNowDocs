@@ -9,6 +9,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, arc policies, servicenow arc, arc governance]
 breadcrumb: [Explore, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Arc policies
@@ -29,7 +31,7 @@ Arc policies give you that control. You manage them centrally from Control Tower
 
 Every user starts with the default Arc policy. To change what Arc does for a group, you create a policy for that group and add rules for only the behavior you want to change.
 
-Explicit Block policies can also apply to Arc, but they do a different job. An Explicit Block policy stops a person, or everyone, from using Arc at all. An Arc policy shapes what Arc can do for the people who use it. For details on blocking access, see [Explicit Block policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-explicit-block.md).
+Explicit Block policies can also apply to Arc, but they do a different job. An Explicit Block policy stops a person, or everyone, from using Arc at all. An Arc policy shapes what Arc can do for the people who use it. For details on blocking access, see [Gate policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-explicit-block.md).
 
 For installation, connectors, and everyday use of the desktop application, see [Exploring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-exploring.md).
 

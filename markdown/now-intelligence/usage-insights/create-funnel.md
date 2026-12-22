@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-29"
 reading_time_minutes: 1
 breadcrumb: [Conversion funnels, Using Usage Insights, Usage Insights, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a conversion funnel
@@ -34,7 +36,7 @@ Role required: analytics\_viewer, portal\_analytics\_viewer, mobile\_analytics\_
 
 6.  From the **Step Type** options, select steps you want to measure, and screens, events, or actions as applicable.
 
-<table id="choicetable_fsr_qbg_wjb"><tbody><tr><td id="d87750e123">
+<table id="choicetable_fsr_qbg_wjb"><tbody><tr><td id="d89958e125">
 
 **Event Trigger**
 
@@ -42,7 +44,7 @@ Role required: analytics\_viewer, portal\_analytics\_viewer, mobile\_analytics\_
 
 Select [User Analytics Events KPIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/usage-insights/view-events.md) to measure. To match a selected event by a certain property, select **Filter properties**, select a property from the list, and enter a value for the property.
 
-</td></tr><tr><td id="d87750e149">
+</td></tr><tr><td id="d89958e151">
 
 **Session Start \(1st\)**
 
@@ -50,7 +52,7 @@ Select [User Analytics Events KPIs](https://raw.githubusercontent.com/ServiceNow
 
 Select to measure users' first sessions.
 
-</td></tr><tr><td id="d87750e158">
+</td></tr><tr><td id="d89958e160">
 
 **Session Start \(any\)**
 

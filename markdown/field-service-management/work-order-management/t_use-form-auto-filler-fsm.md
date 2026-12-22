@@ -7,10 +7,12 @@ release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-11-25"
+reading_time_minutes: 3
 keywords: [ServiceNow Lens, Lens Launcher, auto-fill, Form Auto-Filler, Smart Assessment, Input Form, mobile]
 breadcrumb: [ServiceNow AI Lens form auto-filler, Prioritizing on ServiceNow Agent, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Auto-fill a form with ServiceNow AI Lens
@@ -18,6 +20,8 @@ breadcrumb: [ServiceNow AI Lens form auto-filler, Prioritizing on ServiceNow Age
 Use ServiceNow AI Lens to auto-fill form fields by capturing or uploading an image in the ServiceNow Agent mobile app. The Lens Launcher is available on Input Forms and Scripted Input Forms, such as Smart Assessment questionnaires.
 
 ## Before you begin
+
+Make sure that an admin has turned on the ServiceNow AI Lens skill in AI Admin Hub \(**AI Skills** &gt; **Platform** &gt; **Other**\). The skill is inactive after a first install.
 
 Role required: wm\_agent, which inherits the lens\_user role.
 
@@ -51,7 +55,7 @@ These steps cover filling a Smart Assessment questionnaire for a work order task
 
 9.  In the **Add files** section, select the file to scan, such as an image, from your local device.
 
-    You can add multiple files to be scanned at once, but the limit is 10.
+    You can add up to 10 files to be scanned at the same time.
 
 10. Select the Camera icon to capture an image with your device camera and add it for scanning.
 
@@ -66,7 +70,7 @@ After the files are successfully scanned, some of the fields in the questionnair
 
 ## What to do next
 
-If ServiceNow AI Lens cannot process the image, one of the following error messages appears:
+If ServiceNow AI Lens can't process the image, one of the following error messages appears:
 
 <table id="table_lhg_55j_kjc"><thead><tr><th>
 
@@ -82,7 +86,7 @@ The Lens Launcher icon is unavailable in the Smart Assessment questionnaire.
 
 </td><td>
 
-No error message.To resolve this, ensure that all the necessary plugins are active. After activating them, relaunch the questionnaire.
+No error message.To resolve this, make sure that all the necessary plugins are active. After activating them, relaunch the questionnaire.
 
 </td></tr><tr><td>
 
@@ -90,7 +94,7 @@ The Lens Launcher icon is available, but displays an error.
 
 </td><td>
 
-An error message is displayed when the icon is selected.To resolve this, ensure that the ServiceNow AI Lens AI lens skill is enabled by navigating to **AI Admin Hub** &gt; **Skill** &gt; **Platform Skills**, and relaunch the questionnaire.
+An error message is displayed when the icon is selected.To resolve this, navigate to **All** &gt; **AI Admin Hub** &gt; **AI Skills**, select **Platform**, then **Other**, search for `lens`, and ensure that the ServiceNow AI Lens skill is turned on \(the card shows **Active**\). Then relaunch the questionnaire.
 
 </td></tr></tbody>
 </table>**Related topics**  

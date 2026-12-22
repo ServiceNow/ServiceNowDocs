@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Delta Lake, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Delta Lake connection
@@ -48,15 +50,15 @@ Work with your data source admin to create a connection to Delta Lake. For addit
 
 4.  Configure the metastore that you want to use with Delta Lake.
 
-<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d667880e245">
+<table id="choicetable_xqf_z3l_rfc"><thead><tr><th align="left" id="d664692e247">
 
 Option
 
-</th><th align="left" id="d667880e248">
+</th><th align="left" id="d664692e250">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d667880e254">
+</th></tr></thead><tbody><tr><td id="d664692e256">
 
 **Hive Thrift**
 
@@ -72,7 +74,7 @@ Description
 3.  Enter the truststore password.
 
 
-</td></tr><tr><td id="d667880e289">
+</td></tr><tr><td id="d664692e291">
 
 **AWS Glue**
 

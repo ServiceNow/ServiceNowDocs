@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dealer portal, repair claim, recall campaign, sales promotion claim, product non-conformance, asset lookup]
 breadcrumb: [Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using the dealer portal

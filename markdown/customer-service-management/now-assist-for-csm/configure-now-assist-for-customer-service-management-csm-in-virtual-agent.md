@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure ServiceNow Otto for Customer Service Management \(CSM\) in Virtual Agent
@@ -35,7 +37,7 @@ There are 6 main steps to configure ServiceNow Otto for CSM in Virtual Agent:
 2.  [Configure AI in Virtual Agent.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/configure-now-assist-va.md)
 3.  [Install Conversational Appointment Booking.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-self-service-and-omnichannel-engagement/conv_appt_booking_install.md)
 4.  [Enable Walk-up Experience Appointment Booking.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-self-service-and-omnichannel-engagement/csm-walkup-appt-booking.md)
-5.  [Configure API credentials for generative AI capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configuring-api-credentials-for-generative-ai-capabilities.md).
+5.  Configure API credentials for generative AI capabilities.
 6.  Enable Schedule a Walk-up Appointment topic in the Virtual Agent.
 
 ## Procedure

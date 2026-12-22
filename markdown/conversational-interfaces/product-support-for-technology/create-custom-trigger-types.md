@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Proactive Triggers, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create custom trigger types
@@ -124,7 +127,7 @@ Portal for the pages the trigger type applies to.
 
 ## What to do next
 
-After you create the custom trigger type, the **Create new trigger type** button updates to the **Preview this record** button \[Omitted image "workspace-icon-preview.png"\]. Select **Preview this record** to preview the new trigger type that you created and view the system-generated ID. To edit this trigger type, select **Open Record** to manage the parameters of the custom trigger type.
+After you create the custom trigger type, the **Create new trigger type** button updates to the **Preview this record** button \[Omitted image "workspace-icon-preview.png"\] Alt text:. Select **Preview this record** to preview the new trigger type that you created and view the system-generated ID. To edit this trigger type, select **Open Record** to manage the parameters of the custom trigger type.
 
 You can also edit the trigger type by selecting **View All** next to the **Trigger types** field in **Conversational Interfaces** &gt; **Settings** &gt; **General** &gt; **Proactive triggers**.
 

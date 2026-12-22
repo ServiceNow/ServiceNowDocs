@@ -20,11 +20,15 @@ Connect ServiceNow Voice of your ServiceNow instance with the Amazon Connect ins
 -   Review the pricing policies for the services provisioned during this setup. Required services, resources, and roles are set up in your AWS account.
 -   Create a service account in your ServiceNow instance to allow communication from your AWS account to your ServiceNow instance. If you don't have the permissions to create service accounts on your instance, contact your ServiceNow administrator for creating this service account.
 -   If you want to use the **AI Voice Agents** capability, then your Admin would have to enable the feature in your instance.
--   Install the latest versions of the following plugins in the ServiceNow instanceGreaty:
+
+    **Note:** The admin must complete the AI voice agents installation and setup on the instance before enabling and using this feature. For information about setting up AI voice agents, see [Deploy AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/deploy-ai-agents-for-voice.md) and [Install AI voice agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-ai-voice-agents-plugins.md).
+
+-   Install the latest versions of the following plugins in the ServiceNow instance:
     -   ServiceNow Voice UI Components
-    -   ServiceNow Voice for CSM
     -   ServiceNow Voice
     -   ServiceNow Voice with Amazon Connect
+    -   ServiceNow Voice for CSM/ITSM
+-   Add users in Amazon Connect to help administrators complete the setup. See [Amazon Connect documentation](https://docs.aws.amazon.com/connect/latest/adminguide/user-management.html).
 
 Role required: sn\_cti\_amzn\_cct.admin
 
@@ -109,6 +113,10 @@ Auto-generated parameters based on the name of the Amazon Connect instance.For e
 
     You can **Enable AI Voice Agents** for your Amazon Connect instance to use the capability. The Admin would enable the **AI Voice Agents** capability.
 
+    **Note:**
+
+    For AI Voice Agents setup, see [Enable AI Voice Agents for Amazon Connect integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/enable-ai-voice-agents-amazonconnect.md).
+
     \[Omitted image "amazon-connect-home.png"\] Alt text: Amazon Connect integration setup homepage in the ServiceNow instance.
 
     1.  Navigate to **Amazon Connect Integration** &gt; **View Instances**.
@@ -138,6 +146,8 @@ Select an application for which you want to configure the Amazon Connect compone
  To enable AI Voice Agents, select **Enable AI Voice Agents** and enter values in the **Call Context API URL** and **Voice Service ID** fields.
 
 **Note:** Obtain the **Call Context API URL** and **Voice Service ID** field values from the voice service configured in Assistant Designer.
+
+For the complete AI Voice Agents setup, see [Enable AI Voice Agents for Amazon Connect integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/enable-ai-voice-agents-amazonconnect.md).
 
 </td></tr><tr><td>
 
@@ -243,6 +253,8 @@ See [Interaction Controls Component \(ICC\) for voice calls](https://raw.githubu
 
 </td></tr></tbody>
 </table>
+-   **[Enable AI Voice Agents for Amazon Connect integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/enable-ai-voice-agents-amazonconnect.md)**  
+Connect an AI voice assistant to your Amazon Connect instance so that inbound calls are handled by the voice assistant.
 -   **[Amazon Connect SSO integration with ServiceNow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/amazon-connect-sso-integration-with-servicenow.md)**  
 Single Sign-On \(SSO\) integration between Amazon Connect and ServiceNow eliminates duplicate authentication by using a shared identity provider \(IdP\) to authenticate agents automatically when they open the Amazon Connect softphone.
 -   **[Configure a contact flow for an automated caller interaction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/establish-automated-bot-interactions.md)**  

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [create RIDAC, RIDAC for iteration, EAP iteration, new risk, new issue, new decision, new action, new change]
 breadcrumb: [Use, RIDAC, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create RIDAC for an EAP iteration

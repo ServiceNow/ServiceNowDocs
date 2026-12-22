@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/bil
 release: brazil
 topic_type: reference
 last_updated: "2026-09-11"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Customer Data Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Billing account data model
@@ -39,6 +41,18 @@ A billing account is a centralized record that manages payment and invoicing for
 -   A billing account has one or more payment profiles that define the payment method and terms.
 -   A billing account links to a platform schedule through its Billing Schedule field, and each schedule has one or more schedule entries. The schedule is scoped to billing accounts when its Type is Billing Account.
 -   Related parties grant additional users access to a billing account through the responsibility framework and require the CSM plugin. A related party is either authorized, with read access through a responsibility, or listed, which tracks the party without granting access.
+
+## Billing account types
+
+Billing account types are defined through the BillingAccountTypeConfigEP extension point \(sn\_billing\_account.BillingAccountTypeConfigEP\). An implementation can define:
+
+-   getSupportedTypes\(\): Returns the billing account types the implementation supports.
+-   getTypeConfig\(\): Returns, per type, the fields that are required \(visible and mandatory\) and optional \(visible, not mandatory\).
+-   getCreateRoles\(\): Returns the roles that can create billing accounts of the type.
+
+The base system provides BillingAccountTypeConfig\_Core \(Company and User types\). Customer Service Management adds Customer account \(requires Account\) and Consumer \(requires Consumer\). The Validate Billing Account Type Access and Validate Type/Field Consistency business rules use these implementations.
+
+To add or change a type, implement these methods in a script include and register it under System Extension Points &gt; Extension Instances.
 
 **Related topics**  
 

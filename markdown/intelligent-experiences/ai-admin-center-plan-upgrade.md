@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-plan-upgrade.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Increasing AI readiness, AI Admin Center, Getting started with AI, Enable AI Experiences]

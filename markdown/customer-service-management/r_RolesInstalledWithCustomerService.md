@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/r\_RolesInstalledWithCustomerService.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 10
 breadcrumb: [Components installed with Customer Service Management, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles installed with Customer Service Management
@@ -61,7 +63,7 @@ External Roles
 **Business-to-consumer \(B2C\)** sn\_customerservice.consumer
 
 </td></tr></tbody>
-</table>For details about these roles, see [CSM roles and descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/r_RolesInstalledWithCustomerService.md) below.
+</table>The CSM roles and descriptions section later in this topic describes these roles.
 
 ## Internal and external roles
 
@@ -83,9 +85,9 @@ The primary roles available in Customer Service Management are based on the foll
 -   sn\_esm\_user
 -   sn\_esm\_user\_admin
 
-For more information about these roles, see [Roles installed with the Customer Service Base Entities plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/r_RolesInstalledWithCustomerService.md) below.
+The Roles installed with the CRM Base Entities plugin section later in this topic describes these roles.
 
-For more information about the CSM primary role structure and included roles, see [CSM roles and descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/r_RolesInstalledWithCustomerService.md) below.
+The CSM roles and descriptions section later in this topic describes the CSM primary role structure and included roles.
 
 ## Explicit roles
 
@@ -538,11 +540,11 @@ This role provides access to case tasks from the following modules in CSM Agent 
  
 
 </td></tr></tbody>
-</table>For detailed information on the granular admin roles in Custmer Data Foundation \(CDF\) and their associated privileges, see [Platform security granular admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/platsec-granular-roles.md).
+</table>For detailed information on the granular admin roles in Customer Data Foundation \(CDF\) and their associated privileges, see [Platform security granular admin roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/platsec-granular-roles.md).
 
-## Roles installed with the Customer Service Base Entities plugin
+## Roles installed with the CRM Base Entities plugin
 
-The following roles are installed with the Customer Service Base Entities plugin.
+The following roles are installed with the CRM Base Entities \(com.snc.cs\_base\) plugin.
 
 <table id="table__csm_base_entities_plugin_roles"><thead><tr><th>
 

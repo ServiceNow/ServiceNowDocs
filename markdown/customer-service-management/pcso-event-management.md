@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Proactive Customer Service Operations, Configure Proactive Customer Service, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integration with Event Management
@@ -16,7 +18,7 @@ Create cases proactively from alerts either manually or through automation. Trac
 
 Customer Service Management provides an integration with the Event Management console in IT Operations Management, which enables you to improve the customer experience by breaking down the silos that exist between the processes and systems used by front line customer service and back-office operations teams. By monitoring issues and creating cases proactively, you can be one step ahead of your customers and solve issues faster.
 
-Network Operations Center \(NOC\) operators monitor alerts from the Service Operations Workspace. For more information, see [Monitor service health](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/t_EMViewDashboard.md).
+Network Operations Center \(NOC\) operators monitor alerts from the Service Operations Workspace. For more information, see Monitor service health.
 
 When alerted to a service disruption, they can identify the accounts and corresponding install base items affected and create a case for customer service to review. Customer service can view the customers affected and notify  them.
 

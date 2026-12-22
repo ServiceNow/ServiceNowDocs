@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Security Incident Response workflow templates, Understand Security Incident Response Orchestration workflows and workflow templates, Security Incident Response Orchestration, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Incident Phishing workflow template
@@ -22,7 +26,7 @@ Role required: sn\_si.write
 
 ## About this task
 
-The workflow is triggered when the **Category** in a security incident is set to **Spear Phishing**. This action causes a response task to be created for the first activity in the workflow.
+The workflow is triggered when the **Category** in a security incident is set to **Phishing**. This action causes a response task to be created for the first activity in the workflow.
 
 \[Omitted image "spear-phishing-wf-template.png"\] Alt text: Spear phishing workflow template
 

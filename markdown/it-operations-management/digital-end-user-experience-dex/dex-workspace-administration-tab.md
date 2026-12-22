@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [administration tab, dex admin, dex admin role, application management, agent policies, user roles, metric rules, agent health, administrator cards, desktop assistant usage metrics]
 breadcrumb: [Administer, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX Administration

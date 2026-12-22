@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Cancel a resource plan, Resource plans, Resource Management classic, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cancel a resource plan from a project, planning console, or demand record
@@ -35,7 +37,7 @@ A similar message for canceling the resource plans appears on the demand form wh
 
 1.  Open a project, task, or demand record in the Closed state.
 
-<table id="choicetable_en2_dhy_bcb"><tbody><tr><td id="d362091e118">
+<table id="choicetable_en2_dhy_bcb"><tbody><tr><td id="d372275e120">
 
 **Open a Closed project record**
 
@@ -46,7 +48,7 @@ A similar message for canceling the resource plans appears on the demand form wh
 3.  Click the **Details** tab to display the project form.
 
 
-</td></tr><tr><td id="d362091e157">
+</td></tr><tr><td id="d372275e159">
 
 **Open a Closed project task record**
 
@@ -57,7 +59,7 @@ A similar message for canceling the resource plans appears on the demand form wh
 3.  In the **Project Tasks** related list, open the project task record in the Closed state.
 
 
-</td></tr><tr><td id="d362091e196">
+</td></tr><tr><td id="d372275e198">
 
 **Open a Closed project in Planning Console**
 
@@ -68,7 +70,7 @@ A similar message for canceling the resource plans appears on the demand form wh
 3.  Click the **Planning** tab to display the project in planning console.
 
 
-</td></tr><tr><td id="d362091e235">
+</td></tr><tr><td id="d372275e237">
 
 **Open a Closed or Deferred demand record**
 

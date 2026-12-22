@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [process mining, process configuration, ai, now assist]
 breadcrumb: [Creating process configuration, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Generate process configuration with AI
@@ -23,6 +25,8 @@ The following skills must be activated:
 
 -   Generate process configuration skill: For more information, see [Generate process configuration using AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining/activate-pro-config-skill.md).
 -   Generate state responsibility mapping skill: For more information, see [Generate state responsibility mapping using AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining/activate-gen-state-resp.md).
+
+**Note:** These skills are turned ON by default if the subscription is available.
 
 Role required: sn\_process\_mining\_power\_user or sn\_process\_mining\_admin
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [AI Admin Hub, Now Assist Admin Console]
 breadcrumb: [Configure, Dashboard Summary, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboard summary skill
@@ -25,7 +27,7 @@ The ServiceNow Otto context menu has two forms and each form uses AI skills diff
 
 -   **Dashboard Summary**
 
-    The Dashboard Summary is added by default to Platform Analytics experience dashboards. The associated ServiceNow Otto dashboard summarization skill is selected by default.
+    The Dashboard Summary is added by default to Platform Analytics experience dashboards.
 
 -   **ServiceNow Otto context menu dashboard element**
 

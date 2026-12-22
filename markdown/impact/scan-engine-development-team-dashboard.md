@@ -6,13 +6,15 @@ canonical_url: https://www.servicenow.com/docs/r/impact/scan-engine-development-
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Track Platform Health trends, Platform Health, Using Impact, Impact]
 ---
 
 # Scan Engine Developer dashboard
 
 The Developer dashboard includes trend charts and the following overview modules.
+
+The Developer dashboard modules show only findings that are assigned to you or that you updated, and that are eligible for AI fixes. To see all findings, use Open Findings or the Analytics Dashboard.
 
 <table id="table_qcw_zml_fhc"><thead><tr><th>
 

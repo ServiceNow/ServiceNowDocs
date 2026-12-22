@@ -30,13 +30,13 @@ Update users on the latest communication on an incident through selected communi
 
 3.  From the Incident Communication Tasks related list, open the incident communication task for which you want to send updates.
 
-4.  In the related links, click **Start Updates**.
+4.  In the related links, select **Start Updates**.
 
-5.  Fill the required information and click **Send**.
+5.  Fill the required information and select **Send**.
 
     For sending an SMS communication, in the **From** choice list, select a number from which you want to send the communication.
 
-6.  Click **Send**.
+6.  Select **Send**.
 
 
 **Parent Topic:**[Using Notify with Incident Communications Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/notify/c_NotifyWithIncidentAlert.md)

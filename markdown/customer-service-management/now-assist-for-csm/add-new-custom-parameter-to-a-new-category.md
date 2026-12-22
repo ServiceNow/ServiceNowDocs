@@ -1,5 +1,5 @@
 ---
-title: Add custom parameter to a new category
+title: Add custom parameter to a category
 description: Create a custom category and add a custom parameter to it.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/now-assist-for-csm/add-new-custom-parameter-to-a-new-category.html
@@ -10,10 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
-breadcrumb: [Automated quality assurance, Activate ServiceNow Otto Skills, Configure, ServiceNow Otto for CSM, Customer Service Management]
+breadcrumb: [Add a parameter to the skill, Activate the automated quality assurance skill, Use Automated Quality Assurance for CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Add custom parameter to a new category
+# Add custom parameter to a category
 
 Create a custom category and add a custom parameter to it.
 
@@ -41,4 +43,11 @@ Role required: admin
 ## Result
 
 The new parameter is added to the newly created category. You get a confirmation message that a new category and parameter are added.
+
+**Related topics**  
+
+
+[Add custom parameter to an existing custom category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/add-new-custom-parameter-to-an-existing-custom-category.md)
+
+[Edit a custom parameter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/edit-a-custom-parameter.md)
 

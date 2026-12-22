@@ -20,6 +20,8 @@ The scratchpad is an easy way to set information on the server that can be acces
 
 Ensure the property **glide.ui.escape\_scratchpad** is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_hhv_dvg_1xb"><thead><tr><th>
@@ -110,7 +112,7 @@ References
 
 </td><td>
 
-[Workflow administration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_WorkflowAdministration.md)
+
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Service catalog workflows, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a catalog workflow
@@ -28,7 +30,7 @@ This example describes the procedure to set up fulfillment for a laptop request.
 
 1.  Navigate to **All** &gt; **Workflow** &gt; **Workflow Editor**
 
-2.  Click **New Workflow**.
+2.  Select **New Workflow**.
 
     \[Omitted image "image.ServiceCatalogWorkflowForm"\] Alt text: Service catalog workflow form
 
@@ -63,7 +65,7 @@ Table
 **Note:** To enable approval-type workflows to operate smoothly, make sure that the appropriate users have the correct role to access necessary tables in all domains.
 
 -   Use caution when using **before query** business rules, as they can restrict access to the requested item record.
--   Workflows on the Request \[sc\_request\] table always run when a service catalog request is submitted, regardless of what item was ordered. These workflows control the entire request process, which can involve delivering several requested items.
+-   Workflows on the Request \[sc\_request\] table run when a service catalog request is submitted, regardless of what item was ordered. These workflows control the entire request process, which can involve delivering several requested items.
 
 Therefore, Request table workflows are not assigned to a specific item from the maintain item form. If you do use the Request table for service catalog requests, add conditions to the workflow to ensure it runs when the correct item is requested.
 
@@ -73,7 +75,7 @@ Expected time
 
 </td><td>
 
-**Days** `7`, **Hours** `00:00:00`. Workflows cannot calculate the end time because not all the activities within the workflow have defined times. Therefore, the **Expected time** on the workflow becomes the **Delivery Time** on the catalog request.**Note:** When both **Expected time** and **Schedule** are filled in, the catalog delivery time is then calculated based on the combination of both. For example, if you put 2 days as **Expected time**, it is calculated as 48 hours. If you then add a schedule that defines a work day as 8 hours, the delivery time becomes 48 / 8 = 6 days. If your schedule excludes weekends, the calculation also add 2 days for the weekend, making the delivery time 8 days.
+**Days** `7`, **Hours** `00:00:00`. Workflows cannot calculate the end time because not all the activities within the workflow have defined times. Therefore, the **Expected time** on the workflow becomes the **Delivery Time** on the catalog request.**Note:** When both **Expected time** and **Schedule** are filled in, the catalog delivery time is then calculated based on the combination of both. For example, if you put 2 days as **Expected time**, it is calculated as 48 hours. If you then add a schedule that defines a work day as 8 hours, the delivery time becomes 48 / 8 = 6 days. If your schedule excludes weekends, the calculation also adds 2 days for the weekend, making the delivery time 8 days.
 
 </td></tr><tr><td>
 
@@ -100,7 +102,7 @@ Description
 `A workflow for the fulfillment of laptop requests.`
 
 </td></tr></tbody>
-</table>4.  Click **Submit**.
+</table>4.  Select **Submit**.
 
     \[Omitted image "image.ServiceCatalogWorkflowFormActivities"\] Alt text: Service catalog workflow form activities
 

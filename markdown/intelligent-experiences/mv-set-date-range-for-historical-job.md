@@ -1,18 +1,20 @@
 ---
 title: Set look back date range for unmanaged AI systems
-description: Change how many days of missing value data Control Tower fills in when you mark an unmanaged AI system as managed again.
+description: Change how many days of missing value data Super Intelligence Control Tower fills in when you mark an unmanaged AI system as managed again.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-set-date-range-for-historical-job.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Value, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Set look back date range for unmanaged AI systems
 
-Change how many days of missing value data Control Tower fills in when you mark an unmanaged AI system as managed again.
+Change how many days of missing value data Super Intelligence Control Tower fills in when you mark an unmanaged AI system as managed again.
 
 ## Before you begin
 
@@ -28,7 +30,7 @@ This setting applies to all AI systems that you mark as managed again. It also c
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home**.
 
 2.  Navigate to **Settings** &gt; **Rules and Templates** &gt; **Templates** &gt; **Value controls**.
 

@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Personal Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage personal lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Adjuster tasks
@@ -32,4 +34,9 @@ From the claim workspace, an adjuster can also access tabs to view the Fraud sco
 ## Adjuster Claim Workspace - Personal auto claim review
 
 \[Omitted image "claim-workspace-personal-claim-review.png"\] Alt text: Adjuster claim workspace showing Claim details, Claim properties list, Claim participants list, Task details, and Task work list
+
+**Related topics**  
+
+
+[Work on personal claim adjuster tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/work-personal-claims-case.md)
 

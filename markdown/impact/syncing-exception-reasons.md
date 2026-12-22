@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-10-28"
 reading_time_minutes: 1
-breadcrumb: [Exception reason integration, Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Exception reason integration, Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Sync exception reasons

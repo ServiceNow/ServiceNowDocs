@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/government-industry/psds-ai-ski
 release: brazil
 topic_type: task
 last_updated: "2026-03-12"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Activate ServiceNow Otto skills, Configure, ServiceNow Otto for PSDS, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate the Document screening Al skill in ServiceNow Otto for PSDS
@@ -16,26 +18,7 @@ Activate the Document screening AI skill to use ServiceNow Otto for PSDS gen-AI 
 
 ## Before you begin
 
-**Important:** Some generative AI skills, agents, and agentic workflows are turned on by default. The default behavior works as follows:
-
--   **New customers**
-
-    When you install an AI product, designated generative AI skills, AI agents, or agentic workflows are turned on automatically.
-
--   **Existing customers who are upgrading \(starting with Zurich Patch 4\)**
-
-    There is no change to skills, agents, or agentic workflows that are currently enabled and customized.
-
-    An AI asset is turned on if:
-
-    -   The AI plugin is installed, but the asset was never turned on.
-    -   An admin has never adjusted roles for the skill.
-    An AI asset is not turned on if:
-
-    -   The asset was previously turned on, and then turned off again.
-    -   An admin has adjusted roles for the asset.
-
-For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+Beginning with the December 2026 release, AI assets \(including generative AI skills, AI agents, agentic workflows, and AI specialists\) are turned off by default.
 
 -   Confirm that the following applications and plugins are installed:
 

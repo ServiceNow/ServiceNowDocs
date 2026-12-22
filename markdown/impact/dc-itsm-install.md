@@ -16,7 +16,7 @@ To enable the Data Collection Pack, you must activate Data Collection jobs.
 
 ## Before you begin
 
-Role required: Impact users
+Role required: admin or pa\_admin
 
 ## Procedure
 

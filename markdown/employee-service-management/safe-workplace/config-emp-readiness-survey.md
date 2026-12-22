@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Employee Readiness Surveys, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Employee Readiness Surveys
@@ -36,15 +40,15 @@ Users with the sn\_imt\_checkin.checkin\_admin role have the survey\_creator rol
 
 2.  Using the plan that you made for changing the survey, update any of the following survey elements.
 
-<table id="reuse-choicetable_afj_nqk_qlb"><thead><tr><th align="left" id="d215589e116">
+<table id="reuse-choicetable_afj_nqk_qlb"><thead><tr><th align="left" id="d219495e118">
 
 Option
 
-</th><th align="left" id="d215589e119">
+</th><th align="left" id="d219495e121">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d215589e125">
+</th></tr></thead><tbody><tr><td id="d219495e127">
 
 **Add owners**
 
@@ -52,7 +56,7 @@ Description
 
 Select the lock icon \(\[Omitted image "icon-lock.png"\] Alt text: Lock icon\) beside **Owners** to unlock the list of survey owners. Add the user to collaborate with on this survey.
 
-</td></tr><tr><td id="d215589e143">
+</td></tr><tr><td id="d219495e145">
 
 **Update the introductory and ending text**
 
@@ -60,7 +64,7 @@ Select the lock icon \(\[Omitted image "icon-lock.png"\] Alt text: Lock icon\) b
 
 Select the Introduction &amp; End Notes section tab and update the text.
 
-</td></tr><tr><td id="d215589e152">
+</td></tr><tr><td id="d219495e154">
 
 **Work with the questions**
 
@@ -70,7 +74,7 @@ Select the Introduction &amp; End Notes section tab and update the text.
 2.  Select the question to open the Survey Question form. Modify and complete your edits. The answers are listed in the Assessment Metric Definitions related list.
 
 
-</td></tr><tr><td id="d215589e173">
+</td></tr><tr><td id="d219495e175">
 
 **Work with the question responses**
 

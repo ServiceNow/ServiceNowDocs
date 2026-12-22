@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing enterprise asset inventory and contracts, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and manage enterprise asset inventory
@@ -33,7 +35,7 @@ Audit roles determine which stockrooms a user can view and audit. Depending on y
 -   **[Close an enterprise asset remediation task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/close-an-asset-remediation-task-eam.md)**  
 View the open enterprise asset remediation from the **Inventory** view and close the task after updating the **Model category** and **Model** fields value for the asset.
 -   **[Create a disposal order in the Enterprise Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/create-eamdisposal-order.md)**  
-Create a disposal order for an asset that has reached the end of its life cycle or is no longer functional.
+Create a disposal order to dispose of assets that have reached the end of their life cycles or are no longer functional.
 -   **[Create a transfer order in Enterprise Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/create-eam-transferorder.md)**  
 Create a transfer order in Enterprise Asset Management to transfer assets from one location to the other.
 -   **[Request a loaner asset in Enterprise Asset Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/enterprise-asset-management/request-eam-assetloaner-request.md)**  

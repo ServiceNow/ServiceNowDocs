@@ -1,6 +1,6 @@
 ---
 title: Data Management for CSM release notes
-description: The ServiceNow Data Management for Customer Service Management \(CSM\) application enables you to organize and manage the data for both your internal users and external customers. Data Management for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.Order agents can update configurations of a consumer's product inventory one record at a time from the consumer record, with pricing that is updated automatically.Location Support Agents have read-only access to contracts, and entitlements, and write-access to entitlement usage for the organizations their business organization serves. Service organizations can now be added as buyers on install base records to control product inventory access by user role.CSM Data Management unifies billing schedules and payment profiles for clearer visibility into billing accounts. It adds related-party and return merchandise authorization \(RMA\) tracking on sold products directly from the portal. It also auto-proposes major and child cases for business organization outages in the Brazil release.
+description: The ServiceNow Data Management for Customer Service Management \(CSM\) application enables you to organize and manage the data for both your internal users and external customers. Data Management for CSM was enhanced and updated in the Brazil release. See the following sections for release notes by version.The CSM Contributor User plugin has been renamed to CRM Contributor User.Order agents can update configurations of a consumer's product inventory one record at a time from the consumer record, with pricing that is updated automatically.Location Support Agents have read-only access to contracts, and entitlements, and write-access to entitlement usage for the organizations their business organization serves. Service organizations can now be added as buyers on install base records to control product inventory access by user role.CSM Data Management unifies billing schedules and payment profiles for clearer visibility into billing accounts. It adds related-party and return merchandise authorization \(RMA\) tracking on sold products directly from the portal. It also auto-proposes major and child cases for business organization outages in the Brazil release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/data-management-for-csm-rn.html
 release: brazil
@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Data Management for CSM]
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Data Management for CSM release notes
@@ -35,10 +35,21 @@ See [Data management for Customer Service Management](https://raw.githubusercont
 
 -   **Browser requirements**
 
-    Starting with the Brazil release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see [Browser support](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/browser-support.md).
+    Starting with the Brazil release, data management for Customer Service Management doesn't support mobile devices and Internet Explorer. For more information, see .
 
 
 **Parent Topic:**[Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/customer-service-mgmt-rn-landing.md)
+
+## Version 4.0
+
+The CSM Contributor User plugin has been renamed to CRM Contributor User.
+
+### Plugin information
+
+-   **Renamed or changed plugins**
+
+    CSM Contributor User \(com.snc.csm\_contributor\_user\): Renamed to CRM Contributor User \(com.snc.csm\_contributor\_user\) starting with v2.6.
+
 
 ## Version 3.0
 

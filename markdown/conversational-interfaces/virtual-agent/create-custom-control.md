@@ -7,10 +7,13 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-10-24"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
 keywords: [Virtual Agent, custom control, custom input, response control]
 breadcrumb: [Use custom controls, Other Virtual Agent features, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a Virtual Agent custom control
@@ -35,7 +38,9 @@ Role required: virtual\_agent\_admin or admin
 
 3.  In the Asset library, select **Create Asset**.
 
-4.  On the form, fill in the fields.
+4.  Select asset type as Topic.
+
+5.  In the Basic properties form, fill in the fields.
 
 <table id="table_dzy_15h_cmb"><thead><tr><th>
 
@@ -116,17 +121,17 @@ Categories
 List of categories. Categories identify and group related topics, topic blocks, or custom controls. If applicable, choose a category for your control.
 
 </td></tr></tbody>
-</table>5.  Select **Create**.
+</table>6.  Select **Create**.
 
     The **Flow** tab opens and displays an initial flow that contains a custom control node.
 
-6.  Select the **Start** node and define the input parameters to the control.
+7.  Select the **Start** node and define the input parameters to the control.
 
     Topic authors will provide these input parameters and values from the calling topic.
 
     1.  Select **+ Add**.
 
-    2.  On the form, fill in the fields.
+    2.  In the form, fill in the fields.
 
 <table id="id_n4c_4sz_gpb"><thead><tr><th>
 
@@ -197,7 +202,7 @@ Default value for the variable. This value can be used when previewing the block
 
     4.  Repeat these steps for additional parameters.
 
-7.  Select the **End** node and define the output parameters and values returned from the custom control.
+8.  Select the **End** node and define the output parameters and values returned from the custom control.
 
     Topic authors can use the output value in the calling topic.
 
@@ -209,12 +214,12 @@ Default value for the variable. This value can be used when previewing the block
 
     4.  Select **Save**.
 
-8.  Select the custom control node and complete the property sheet as follows:
+9.  Select the custom control node and complete the property sheet as follows:
 
     -   For a custom input control, fill in the [Custom input properties sheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/custom-input-properties-form.md).
     -   For a secure custom input control, fill in the [Secure custom input properties sheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/secure-custom-input-properties-form.md).
     -   For a custom response control, fill in the [Custom output properties sheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/custom-response-properties-form.md).
-9.  To create the control, select **Save** and then **Publish**.
+10. To create the control, select **Save** and then **Publish**.
 
 
 ## Result

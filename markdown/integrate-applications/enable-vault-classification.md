@@ -9,6 +9,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 1
 keywords: [Vault classification, sensitive data classification, metadata collector, Connect Hub, Workflow Data Fabric]
 breadcrumb: [Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Enable Vault classification for a metadata collector

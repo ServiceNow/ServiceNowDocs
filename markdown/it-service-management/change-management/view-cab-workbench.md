@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Working with the CAB Workbench, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View the CAB calendar
@@ -32,7 +34,7 @@ You can view the CAB calendar to view and attend specific meetings.
 
 2.  You can perform the following actions from the CAB calendar.
 
-<table id="choicetable_z5r_pbm_jx"><tbody><tr><td id="d232555e88">
+<table id="choicetable_z5r_pbm_jx"><tbody><tr><td id="d358002e90">
 
 **View the calendar**
 
@@ -40,7 +42,7 @@ You can view the CAB calendar to view and attend specific meetings.
 
 Select the options in the top right of the CAB calendar to display the calendar in daily, weekly, or monthly view.
 
-</td></tr><tr><td id="d232555e97">
+</td></tr><tr><td id="d358002e99">
 
 **View CAB meeting details at a glance**
 
@@ -48,7 +50,7 @@ Select the options in the top right of the CAB calendar to display the calendar 
 
 Select a specific CAB meeting to view details such as the CAB manager, meeting start time, and meeting end time.
 
-</td></tr><tr><td id="d232555e106">
+</td></tr><tr><td id="d358002e108">
 
 **Attend a specific CAB meeting**
 

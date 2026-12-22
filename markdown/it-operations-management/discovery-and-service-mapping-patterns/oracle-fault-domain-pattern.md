@@ -11,6 +11,8 @@ last_updated: "2026-07-12"
 reading_time_minutes: 2
 keywords: [Oracle Fault Domain, Oracle OCI discovery, Oracle patterns, Fault Domain pattern]
 breadcrumb: [OCI discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # OCI fault domain pattern-based discovery

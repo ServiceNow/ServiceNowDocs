@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use bubble chart view, Working with application rationalization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Use bubble chart view, Working with application rationalization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit business application details in bubble chart view
@@ -28,15 +30,15 @@ Role required: sn\_apm.apm\_analyst
 
 4.  Select the business application that you want to edit details for.
 
-<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d28470e92">
+<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d27892e94">
 
 Bubble type
 
-</th><th align="left" id="d28470e95">
+</th><th align="left" id="d27892e97">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d28470e101">
+</th></tr></thead><tbody><tr><td id="d27892e103">
 
 **Single bubble**
 
@@ -46,7 +48,7 @@ Select a single bubble. The side panel appears and the business application deta
 
 If the trigger type of the ServiceNow Otto Business application insights skill is set to **Automatic**, the side panel opens on the **Insights** tab instead. For information on the trigger type, see [Configure ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-now-assist-ea.md).
 
-</td></tr><tr><td id="d28470e145">
+</td></tr><tr><td id="d27892e147">
 
 **Grouped bubble**
 
@@ -64,7 +66,7 @@ For information on the trigger type, see [Configure ServiceNow Otto for Enterpri
 </td></tr></tbody>
 </table>5.  On the Business application form, fill in the fields.
 
-    For a description of the field values, see [Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md).
+    For a description of the field values, see [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md).
 
 6.  Select **Update**.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [AI extraction, Analysis Score, Analysis Reasoning]
 breadcrumb: [Import data using AI, Import Intelligence in TISC, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # AI extraction supported entities and fields

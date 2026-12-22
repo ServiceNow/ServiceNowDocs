@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring automated certificate renewal, Automated certificate renewal, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure MID Server for automatic certificate renewal
@@ -46,9 +48,9 @@ For information about version compatibility and troubleshooting, see the [Renewa
     |Parameter name|Value|
     |--------------|-----|
     |ext.vault.azure.keyvault.name|Name of your Azure Key Vault instance.|
-    |ext.vault.azure.client.id|Application \(client\) ID of your Azure AD registered application.|
-    |ext.vault.azure.tenant.id|Directory \(tenant\) ID of your Azure AD tenant.|
-    |ext.vault.azure.client.secret|Client secret for your Azure AD registered application.|
+    |ext.vault.azure.clientid|Application \(client\) ID of your Azure AD registered application.|
+    |ext.vault.azure.tenantid|Directory \(tenant\) ID of your Azure AD tenant.|
+    |ext.vault.azure.clientsecret|Client secret for your Azure AD registered application.|
 
     **Note:** The system caches the Azure authentication token in memory and refreshes it before expiry to maintain secure access without unnecessary token requests.
 
@@ -58,6 +60,7 @@ For information about version compatibility and troubleshooting, see the [Renewa
     |ext.vault.cyberark.pvwa.username|Username used to authenticate to CyberArk PVWA.|
     |ext.vault.cyberark.pvwa.safe\_name|Name of the CyberArk safe where private keys are stored.|
     |ext.vault.cyberark.pvwa.platform\_id|Platform ID configured in CyberArk PVWA for the stored accounts.|
+    |ext.vault.cyberark.pvwa.account\_address|Optional. Address value set on the account that is created in the CyberArk safe for each stored private key. Default: sn-certmgmt.|
 
 5.  Add the secure credential for your external vault provider to your MID Server configuration file.
 

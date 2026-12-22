@@ -1,5 +1,5 @@
 ---
-title: Plan a project using planning console in classic Project Workspace
+title: Plan a project using the planning console
 description: Perform the project planning such as create project schedule, make resource assignments, create baselines, and view critical path, using planning console in the classic Project Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/project-workspace/plan-project-using-planning-console.html
@@ -10,9 +10,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Project workspace classic - Legacy, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Plan a project using planning console in classic Project Workspace
+# Plan a project using the planning console
 
 Perform the project planning such as create project schedule, make resource assignments, create baselines, and view critical path, using planning console in the classic Project Workspace.
 

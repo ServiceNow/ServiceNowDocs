@@ -7,9 +7,11 @@ release: brazil
 product: Software Asset Management
 classification: software-asset-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-18"
 reading_time_minutes: 8
 breadcrumb: [Virtualization technologies and cloud platforms supported by ASP integrations, CVA integrations, Software Asset Management publisher pack for IBM, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IBM licensing in IBM LPAR infrastructures
@@ -34,6 +36,8 @@ When you run a discovery, your discovered LPAR data is populated and stored in t
 To populate and store this data, you must request and install the CMDB CI Class Models application from the ServiceNow Store. This application adds or updates CMDB classes for the IBM HMC. For more information on IBM HMC CMDB classes, see [IBM Hardware Management Console \(HMC\) extension classes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-ci-class-models-ibm-hmc.md).
 
 The Software Asset Management application supports both full capacity and sub-capacity processor value unit \(PVU\), resource value unit \(RVU\), and virtual processor core \(VPC\) licensing for IBM software products in IBM LPAR infrastructures.
+
+For sub-capacity licensing, the application samples the processor data of your LPARs every 30 minutes. For more information, see [vCPU sampling for IBM sub-capacity licensing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/ibm-vcpu-sampling.md).
 
 ## IBM licensing rules in IBM LPAR infrastructures
 

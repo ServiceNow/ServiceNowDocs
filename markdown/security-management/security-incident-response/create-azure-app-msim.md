@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [azure, app-registration, sharepoint, integration]
 breadcrumb: [Integrate Major Security Incident Management with Microsoft SharePoint, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Register an Azure application for SharePoint connections
@@ -31,7 +35,7 @@ Role required: admin, Azure admin
 
     For example, Microsoft SharePoint graph.
 
-4.  Select **Supported account types: Accounts in this organizational directory only \(Service Now only - Single tenant**\).
+4.  Select **Supported account types: Accounts in this organizational directory only \(ServiceNow only - Single tenant**\).
 
 5.  Select **Web** type from the drop down list under the Redirect URI \(optional\) field.
 

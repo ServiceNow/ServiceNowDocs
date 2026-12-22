@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Installing apps, plugins, and products, Application Manager, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install an application or plugin
@@ -51,15 +53,15 @@ This topic describes how to install an application or plugin. For information ab
 
 6.  Install the application now or schedule installation for a later time.
 
-<table id="choicetable_kkl_v3m_yfc"><thead><tr><th align="left" id="d228073e207">
+<table id="choicetable_kkl_v3m_yfc"><thead><tr><th align="left" id="d232913e209">
 
 Installation option
 
-</th><th align="left" id="d228073e210">
+</th><th align="left" id="d232913e212">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d228073e216">
+</th></tr></thead><tbody><tr><td id="d232913e218">
 
 **Install now**
 
@@ -69,7 +71,7 @@ Procedure
 2.  Select **Install**.
 
 
-</td></tr><tr><td id="d228073e240">
+</td></tr><tr><td id="d232913e242">
 
 **Install later**
 

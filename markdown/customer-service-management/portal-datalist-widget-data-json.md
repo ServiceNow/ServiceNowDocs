@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [JSON parameter in Configurable Portal Widgets, Configurable Portal Widgets reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Portal Data List widget JSON parameters
@@ -62,7 +64,7 @@ list\_view
 
 </td><td>
 
-The name of the view that defines the list of columns or fields to appear on the widget.For more information on these views, see [Create and delete views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-delete-view.md).
+The name of the view that defines the list of columns or fields to appear on the widget.For more information on these views, see .
 
 If no value is provided, all columns are shown.
 

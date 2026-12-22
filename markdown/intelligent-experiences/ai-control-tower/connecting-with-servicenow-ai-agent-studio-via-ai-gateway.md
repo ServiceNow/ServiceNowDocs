@@ -1,6 +1,6 @@
 ---
 title: Connecting with AI Agent Studio Via AI Gateway
-description: Connecting with ServiceNow AI Agent Studio via AI Gateway.
+description: Connecting with ServiceNow AI Agent Studio via AI Gateway in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/connecting-with-servicenow-ai-agent-studio-via-ai-gateway.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Connecting with AI Agent Studio Via AI Gateway
 
-Connecting with ServiceNow AI Agent Studio via AI Gateway.
+Connecting with ServiceNow AI Agent Studio via AI Gateway in Super Intelligence Control Tower.
 
 ## Before you begin
 
@@ -38,7 +38,7 @@ Role required: an\_aia.admin
 
 8.  Select the MCP server from the list.
 
-    **Note:** In AWH for AI Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
+    **Note:** In AWH for Super Intelligence Control Tower \(2.0.0\), unapproved MCP Servers appear in the list but tools can't be fetched until the server is approved in Control Tower.
 
 9.  Select the specific tools from the MCP server that the agent should use.
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Incident Response Overview dashboard, Visual representation of Security Incident Response reporting, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Access Security Incident Response Explorer
@@ -21,7 +25,7 @@ You can access the Security Incident Response Explorer dashboard to view securit
 Roles required:
 
 -   sn\_si.admin \(to write\)
--   sn\_si\_basic \(to read\)
+-   sn\_si.basic \(to read\)
 
 ## Procedure
 

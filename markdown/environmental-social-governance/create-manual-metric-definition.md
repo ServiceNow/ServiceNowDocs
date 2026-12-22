@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a manual metric definition
@@ -26,15 +28,19 @@ In the manual metric definition, the mode of data collection is manual. An optio
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace** &gt; **Metrics** &gt; **Manual metric definitions**.
+1.  Navigate to **All** &gt; **Operational Sustainability Management** &gt; **Operational Sustainability Workspace**.
 
-2.  Click **New**.
+2.  Select the List icon \[Omitted image "image.ListsIcon"\] Alt text:.
 
-3.  On the form, fill in the fields.
+3.  In the Default lists tabs, navigate to **Metrics** &gt; **Manual metric definitions**.
+
+4.  To create a manual metric definition, select **New**.
+
+5.  On the form, fill in the fields.
 
     For information about the fields, refer to [Manual metric definition fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/environmental-social-governance/manual-md-reuse.md).
 
-4.  Click **Save**.
+6.  Select **Save**.
 
 
 ## Result

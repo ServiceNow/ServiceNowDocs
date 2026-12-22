@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Direct Kafka
@@ -37,7 +41,7 @@ Direct Kafka also requires a Kafka connection to connect to your local Kafka env
 
 ## Topic synchronization
 
-After a Direct Kafka Cluster is created, local Kafka topics are added to the External Kafka Topics \[sys\_kafka\_external\_topic\] table. A scheduled job runs every five minutes to synchronize the local Kafka topics with the topics in the External Kafka Topics table.
+After a Direct Kafka Cluster is created, local Kafka topics are added to the Direct Kafka Topics \[sys\_kafka\_direct\_topic\] table. A scheduled job runs every five minutes to synchronize the local Kafka topics with the topics in the Direct Kafka Topics table.
 
 ## Create a Direct Kafka Cluster
 
@@ -68,7 +72,7 @@ Configure a Direct Kafka Cluster for your local Kafka topics.
 
 ### Result
 
-The topics from your local Kafka will be imported to ServiceNow and visible on the External Kafka Topics \[sys\_kafka\_external\_topic\] table. A scheduled job runs every five minutes to synchronize local Kafka topics with the topics in the External Kafka Topics table.
+The topics from your local Kafka will be imported to ServiceNow and visible on the Direct Kafka Topics \[sys\_kafka\_direct\_topic\] table. A scheduled job runs every five minutes to synchronize local Kafka topics with the topics in the Direct Kafka Topics table.
 
 ### What to do next
 

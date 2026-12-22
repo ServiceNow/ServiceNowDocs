@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 6
 breadcrumb: [Integrating with Adobe Experience Manager, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Display ServiceNow cases on an Adobe Experience Manager page
@@ -22,9 +24,9 @@ Role required: AEM author
 
 ## About this task
 
-The Case REST API enables you to create, retrieve, and update customer service case records. For more information, see [Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/case-api.md).
+The Case REST API enables you to create, retrieve, and update customer service case records. For more information, see Case API.
 
-The CSM Attachment API enables you to upload, download, and remove attachments associated with customer service cases and to retrieve attachment metadata. For more information, see [CSM Attachment API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/attachment_csm-api.md).
+The CSM Attachment API enables you to upload, download, and remove attachments associated with customer service cases and to retrieve attachment metadata. For more information, see CSM Attachment API.
 
 ## Procedure
 

@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [Virtual Agent, domain, separation, support]
 breadcrumb: [NLU technical reference, NLU reference, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Domain separation and Virtual Agent for NLU

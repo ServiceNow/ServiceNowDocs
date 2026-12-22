@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Administer Customer Contracts and Entitlements, Administer, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a service contract related list
@@ -28,15 +30,15 @@ To see the contracts associated with Accounts, Consumers, and Households, respec
 
 1.  Add related lists to sold products and install base items.
 
-<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d337800e67">
+<table id="choicetable_zqd_tnc_pzb"><thead><tr><th align="left" id="d351342e69">
 
 Add to
 
-</th><th align="left" id="d337800e70">
+</th><th align="left" id="d351342e72">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d337800e76">
+</th></tr></thead><tbody><tr><td id="d351342e78">
 
 **Accounts**
 
@@ -46,7 +48,7 @@ Procedure
 2.  Select the account.
 
 
-</td></tr><tr><td id="d337800e109">
+</td></tr><tr><td id="d351342e111">
 
 **Consumers**
 
@@ -56,7 +58,7 @@ Procedure
 2.  Select the consumer.
 
 
-</td></tr><tr><td id="d337800e142">
+</td></tr><tr><td id="d351342e144">
 
 **Households**
 

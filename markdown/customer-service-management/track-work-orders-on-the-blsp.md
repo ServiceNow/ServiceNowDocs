@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Business Organization Support Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track work orders on the Business Organization Support Portal
@@ -24,7 +26,7 @@ Role required: admin, sn\_customerservice.service\_organization\_contributor, sn
 
 Work orders are requests for off-site work. Users with the appropriate roles create the work orders and provide the necessary information needed for the work order tasks. These orders include information about the requested services, including customer names and addresses, the work locations, and any related configuration items. Each work order includes one or more tasks that contain specific details about the work to be performed, such as required agent skills or part requirements.
 
-For more information about work orders, see [Manage work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/c_ManageWorkOrders.md).
+For more information about work orders, see .
 
 **Important:** Some table and field labels have been changed across recent releases. For a mapping of former labels to current labels, see [Service Model Foundation renamed Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/renamed-entities.md).
 

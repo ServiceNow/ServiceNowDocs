@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/mcp-mcr-gh-usecase.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Manual client registration, Model Context Protocol connectors, Build integrations with connectors, Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manual client registration use case: GitHub
@@ -30,9 +32,9 @@ Role required: admin
 
 4.  In the Settings page, on the left panel, select **Developer settings**.
 
-5.  Click **OAuth Apps** and click **New OAuth app**.
+5.  Select **OAuth Apps** and select **New OAuth app**.
 
-6.  On the firm, fill these fields.
+6.  On the form, fill these fields.
 
     |Field|Description|
     |-----|-----------|
@@ -40,13 +42,13 @@ Role required: admin
     |Homepage URL|URL of your ServiceNow instance.|
     |Authorization callback URL|Callback URL of your ServiceNow instance in this format: `https://<ServiceNow-Instance-Name>.service-now.com/oauth_redirect.do`.|
 
-7.  Click **Register Application**.
+7.  Select **Register Application**.
 
     \[Omitted image "github-register-app.png"\] Alt text: Register the application.
 
     The developer settings for the application are displayed.
 
-8.  Click **Generate a new client secret**.
+8.  Select **Generate a new client secret**.
 
     Values of **Client ID** and **Client secret** are displayed.
 

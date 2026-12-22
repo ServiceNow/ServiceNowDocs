@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure assignment workbench, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure assignment workbench properties
@@ -24,7 +26,7 @@ Role required: admin
 
 2.  Set the following properties, as needed.
 
-<table id="choicetable_v3v_fd1_cv"><tbody><tr><td id="d70136e87">
+<table id="choicetable_v3v_fd1_cv"><tbody><tr><td id="d71647e89">
 
 **Title for the macro button __assignment\_workbench.find.agents.title__**
 
@@ -32,7 +34,7 @@ Role required: admin
 
 Creates the title for the macro button on the task form. The default is **Find Agents**.
 
-</td></tr><tr><td id="d70136e102">
+</td></tr><tr><td id="d71647e104">
 
 **When enabled opens the assignment workbench in a new window __assignment\_workbench.new.window__**
 
@@ -40,7 +42,7 @@ Creates the title for the macro button on the task form. The default is **Find A
 
 Opens the assignment workbench in a new window. The default is **False**.
 
-</td></tr><tr><td id="d70136e117">
+</td></tr><tr><td id="d71647e119">
 
 **Number of agents per page __assignment\_workbench\_no\_of\_agents__**
 

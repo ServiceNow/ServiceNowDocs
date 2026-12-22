@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage, Workplace Space Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a space type as usable with Workplace Space Management
@@ -20,7 +22,7 @@ Specify if a space type is usable or not by using the Space type configuration f
 
 Ensure that you have the following:
 
--   The space type is configured in the application. Otherwise, refer to [https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md).
+-   The space type is configured in the application. Otherwise, refer to [Add a space type configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md).
 -   Workplace Space Management is installed.
 
 Role required: sn\_wsd\_spcmgmt.manager
@@ -87,9 +89,7 @@ The size of all the spaces that are assigned to this space type is calculated in
 
 [Raise a space assistance request]()
 
-[Create a view-by configuration]()
-
-[]()
+[KPI configuration for Space Planning]()
 
 [Reviewing allocation changes]()
 

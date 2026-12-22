@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using Major Security Incident Management
@@ -17,7 +21,7 @@ breadcrumb: [Major Security Incident Management, Security Incident Response, Ent
 Managers can use Major Security Incident Management workspace to view the proposed, promoted, linked, and rejected incident records and track their related activities.
 
 -   **[Propose, promote, and link incident records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/promoting-sir-to-msim.md)**  
-Propose or promote security incidents as major security incidents when incidents are identified as critical threat to the organization.
+Propose or promote security incidents as major security incidents when incidents are identified as a critical threat to the organization.
 -   **[Using MSI List view in the MSIM workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/list-view-in-msim.md)**  
 With the list view in the MSIM workspace, you can view proposed, promoted, and rejected major security incidents.
 -   **[View Major Security Incident impact metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/viewing-trend-charts-and-progress-of-msi.md)**  

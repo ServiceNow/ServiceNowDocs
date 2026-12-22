@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ITSM Success Dashboard Admin console
@@ -42,7 +44,7 @@ Measure Virtual Agent usage in ITSM Success Dashboard indicators with deflection
 -   **[Update the live agent script include](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/update-live-agent-script-include.md)**  
 Live agent configuration is used in the self-solved deflections \(Deflection using KB articles, Deflection using QnA AIS, Deflection using QnA LLM, and Deflection using ITSM VA\). When you configure these deflections, update the live agent script include. Update the SSADeflectionHelper script to override the *checkInteraction* function.
 -   **[Set fulfillment automation level of catalog item for the Success Dashboard indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/set-fulfillment-automation-level-sdb.md)**  
-
+Set the fulfillment automation level of a catalog item to **Fully automated** to record that the item is fulfilled without manual input. The ITSM Success Dashboard then uses this value for reporting.
 -   **[Activate Performance Analytics jobs for ITSM Success Dashboard indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/activae-pa-indicator-jobs-sdb.md)**  
 Activate the Performance Analytics \(PA\) jobs to collect daily and historical data for the ITSM Success Dashboard indicators.
 -   **[KPI configuration for Success Dashboard indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-success-dashboard-indicators/config-kpis-sdb.md)**  

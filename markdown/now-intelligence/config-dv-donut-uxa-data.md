@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+keywords: [Usage Insights pie and donut data options, Usage Insights data source, data configuration]
 breadcrumb: [Pie and donut visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Usage Insights data options for pie and donut visualizations

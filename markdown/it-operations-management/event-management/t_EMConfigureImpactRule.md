@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Alert impact calculation, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Adjust impact rules for a CI
@@ -30,7 +32,7 @@ You can view and adjust the impact rules of CIs from the application service map
 
 1.  Open the application service map from either the Event Management dashboard or the Application service list.
 
-<table id="choicetable_mbd_wfk_35"><tbody><tr><td id="d642392e133">
+<table id="choicetable_mbd_wfk_35"><tbody><tr><td id="d662973e135">
 
 **From the Event Management dashboard**
 
@@ -40,7 +42,7 @@ You can view and adjust the impact rules of CIs from the application service map
 2.  Double-click the tile of the application services.
 
 
-</td></tr><tr><td id="d642392e163">
+</td></tr><tr><td id="d662973e165">
 
 **From the Application Service list**
 

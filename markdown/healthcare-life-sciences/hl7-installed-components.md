@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 1
 keywords: [installed components, HL7 tables, HL7 roles]
 breadcrumb: [HL7 v2.x Integration, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with HL7 v2.x Integration

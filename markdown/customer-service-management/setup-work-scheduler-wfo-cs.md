@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Setting up Work scheduler, Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up a work configuration
@@ -113,7 +115,7 @@ The route where the card layout is defined for this work item type. The route di
 -   Assignment group field
 -   Start date field
 -   End date field
-If you need additional fields, you must add them in the **Extra fields** field. For information on defining a card layout, see [Create a Work Scheduler card using UI Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/create-workscheduler-card-wfo-itsm.md).
+If you need additional fields, you must add them in the **Extra fields** field. For information on defining a card layout, see Create a Work Scheduler card using UI Builder.
 
 </td></tr><tr><td>
 

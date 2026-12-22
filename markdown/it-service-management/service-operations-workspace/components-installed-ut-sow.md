@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Universal Task in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Universal Task in Service Operations Workspace reference
@@ -58,7 +60,7 @@ Catalog Task Configuration \[sn\_uni\_task\_catalog\_task\_config\]
 
 </td><td>
 
-Stores the catalog items details of the department-specific table.
+Stores the catalog item details of the department-specific table.
 
 </td></tr><tr><td>
 

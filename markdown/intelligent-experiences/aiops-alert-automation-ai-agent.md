@@ -22,6 +22,10 @@ The agent helps users complete tasks related to alert automation.
 2.  Provide links to alert automations that fit the query.
 3.  Create an alert grouping automation record when requested.
 
+**Important:**
+
+The Alert automation AI agent is deployed deactivated. An administrator must activate it before users can create alert automations with it.
+
 <table><thead><tr><th>
 
 Field
@@ -115,6 +119,8 @@ Create alert automation
 
 </td></tr></tbody>
 </table>Learn more about Alert Automation at [Alert automation in Service Operations Workspace for ITOM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/sow-itom-alert-automation.md)
+
+Learn more about the agent in . To activate the agent, see [Activate the Alert automation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/activate-alert-automation-ai-agent.md).
 
 **Parent Topic:**[AIOps and Leap AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aiops-ai-agents-overview.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [remote choice fields, catalog reference field, provider data, foundation data]
 breadcrumb: [Remote catalogs, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using remote choice fields to directly access provider data

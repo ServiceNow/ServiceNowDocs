@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Service Observability, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring Service Observability
@@ -177,7 +179,7 @@ See Service Observability data as part of Incident Management workflows
 
 </td><td>
 
-
+[Digital End-User Experience and Service Observability UI experience on investigate tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/dex-so-metric-views-investigate-tab.md)
 
 </td><td>
 

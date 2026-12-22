@@ -1,6 +1,6 @@
 ---
 title: Learning path and course item discovery in Service Operations Workspace
-description: Browse courses or learning paths and take the ones that interest you. You can also discover them using Predictive Intelligence that provides recommendations based on past activities.
+description: Browse courses or learning paths and take the ones that interest you, or use Predictive Intelligence recommendations based on past activities.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/discovering-learning-sow-wfo-itsm.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Operations Workspace - Learning, Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Learning path and course item discovery in Service Operations Workspace
 
-Browse courses or learning paths and take the ones that interest you. You can also discover them using Predictive Intelligence that provides recommendations based on past activities.
+Browse courses or learning paths and take the ones that interest you, or use Predictive Intelligence recommendations based on past activities.
 
 Service Operations Workspace uses Predictive Intelligence to suggest courses and learning paths based on your team’s learning activities and your own past learning.
 

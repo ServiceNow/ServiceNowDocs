@@ -26,9 +26,9 @@ After adding activities to your workflow, publish it to make it available for us
 
 ## Procedure
 
-1.  Open the workflow actions menu on the left beside the workflow name.
+1.  Open the workflow actions menu beside the workflow name.
 
-2.  Click **Publish** to publish the workflow.
+2.  Select **Publish** to publish the workflow.
 
     \[Omitted image "ServiceCatalogWorkflowFormFullExample.png"\] Alt text: Screenshot for workflow
 

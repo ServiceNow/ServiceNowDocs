@@ -1,33 +1,35 @@
 ---
 title: Integrating Customer Service Problem Management with southbound external systems
-description: If you have a Customer Service Problem Management subscription, you can submit outbound service test run requests to various external systems by integrating the Customer Service Problem Management application with the external southbound systems.
+description: Integrate the Customer Service Problem Management with southbound systems such as external test and diagnostics systems to submit outbound service test run requests and receive their results back.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/cspm-integrate-southbound.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Integrating Customer Service Problem Management with southbound external systems
 
-If you have a Customer Service Problem Management subscription, you can submit outbound service test run requests to various external systems by integrating the Customer Service Problem Management application with the external southbound systems.
+Integrate the Customer Service Problem Management with southbound systems such as external test and diagnostics systems to submit outbound service test run requests and receive their results back.
 
-## Overview of southbound test
-
-When the tests are executed, requests are sent to the southbound test and diagnostics systems. These systems then determine the test outcomes and identify any failures.
+When the tests are executed, requests are sent to the external test and diagnostics systems by using the TeleManagement Forum \(TMF\) 653 Service Test Management Open API. These southbound systems then determine the test outcomes and identify any failures.
 
 Using this integration, a Communications Service Provider \(CSP\) can do the following tasks:
 
--   Trigger outbound requests for one or more service test runs by using the TeleManagement Forum \(TMF\) 653 Open POST order API.
--   Share updates with the external systems about the inflight changes to the existing test runs that have outbound requests.
+-   Trigger outbound requests for one or more service test runs.
+-   Notify the external system when a test run that already has an outbound request is changed while it is still running.
 -   Manage the inbound response of the outbound requests for the test run.
 -   Manage the errors and exceptions for the outbound requests and inbound responses.
 
+**Note:** The outbound diagnostic flow is configured in Service Test Management application, not in Customer Service Problem Management.
+
 ## How the integration works
 
-The integration process for CSPM with the external service test management systems is as follows:
+The ServiceNow AI Platform does not provide a prebuilt connection to any external test and diagnostics system. The Service Test Management application provides a dispatch layer and a flow template, and you build the connection itself as a spoke. A demo adapter is provided for sandbox use, which simulates a test run result without calling an external system.
+
+Configure the following to integrate Customer Service Problem Management with the southbound systems:
 
 1.  As the administrator, you activate the Test Specification Open API to capture the test runs from the service problem case.
 
@@ -49,4 +51,11 @@ The integration process for CSPM with the external service test management syste
 
     **Note:** The customer must fill the id field of the test measures.
 
+
+**Related topics**  
+
+
+[Service Test Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/stm-landing-page.md)
+
+[Diagnose and resolve a service problem case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/work-on-service-problem-case.md)
 

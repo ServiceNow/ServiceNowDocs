@@ -1,6 +1,6 @@
 ---
 title: Automatically generate a Certificate Signing Request
-description: You can generate a Certificate Signing Request \(CSR\) on the instance by providing the required information on the catalog form.
+description: You can generate a Certificate Signing Request \(CSR\) on the MID Server by providing the required information on the catalog form.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/discovery/request-new-csr-automated.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated certificate management for TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Automatically generate a Certificate Signing Request
 
-You can generate a Certificate Signing Request \(CSR\) on the instance by providing the required information on the catalog form.
+You can generate a Certificate Signing Request \(CSR\) on the MID Server by providing the required information on the catalog form.
 
 Creating a CSR manually can be a cumbersome and error-prone process. Automatic CSR generation can be enabled on the **Request New Certificate** and **Request New Ceriticate \(Automated\)** forms. This feature is disabled by default for security.
 

@@ -18,8 +18,6 @@ Allow the agents to work and manage the major incidents from Major Incident Mana
 
 -   **[Use Notify connector for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c-agent-ex-use-nc.md)**  
 Allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Notify connector for Microsoft Teams.
--   **[Use Microsoft Teams Meeting Extensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c-agent-ex-use-meet-ext.md)**  
-Allow the agents to work and manage the major incidents from Major Incident Management \(MIM\) workbench through Microsoft Teams Meeting Extensions.
 
 **Parent Topic:**[Using ServiceNow for Microsoft Teams and Microsoft 365](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c_using_sn_ms_teams.md)
 

@@ -14,7 +14,7 @@ breadcrumb: [Configuring Impact, Impact]
 
 Use Impact Guided Setup to follow a sequence of tasks that help you configure the Impact Store Application on your ServiceNow instance.
 
-**Important:** This is the legacy setup path. The Impact Setup Hub is the current way to install and configure the Impact Store Application. See [Use the Impact Setup Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/use-impact-setup-hub.md). This legacy path remains available for a period of time, but it will not receive new features going forward.
+**Important:** This is the legacy setup path. The Impact Setup Hub is the current way to install and configure the Impact Store Application. See [Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/use-impact-setup-hub.md). This legacy path remains available for a period of time, but it will not receive new features going forward.
 
 Automated registration, the preferred method, initiates the connection and the registration to the Impact Delivery Instance provider instance into combined tasks. You will establish and verify your connection between the Impact Store Application and the Impact Delivery Instance \(IDI\) for data synchronization and migration.
 
@@ -68,10 +68,18 @@ The automated registration process in Guided Setup simplifies the configuration 
 The Impact Value Management Data Collection apps are designed to simplify and optimize the value metrics data collection process using Performance Analytics \(PA\). These applications enable you to efficiently gather, track, and analyze critical success metrics, ensuring data-driven decision-making and improved visibility into key performance trends.
 -   **[Activate Now Assist Skills for Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/activate-now-assist-skills-in-now-assist-for-impact.md)**  
 Activate the Now Assist skill before you can use the generative AI capabilities for Impact.
+-   **[Assign roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/assign-roles.md)**  
+Assign users to the role groups that control access to Impact, Platform Health, and the Now Assist panel.
+-   **[Activate Scan Engine and review settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-initial-scan-engine-settings.md)**  
+Set up the minimum required configuration options to run the first system scan.
+-   **[Register and connect to the data provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/initiate-registration.md)**  
+Automated registration initiates, establishes, and verifies the secure connection to the Impact Delivery Instance, the provider, into one combined task.
+-   **[Grant temporary instance access to your Impact Squad](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/hop-access-impact-squad.md)**  
+Familiarize yourself with your ServiceNow Impact Squad, a dedicated team of experts ready to assist in tackling your team's unique transformation challenges. View or grant your Impact squad 30 day read-only access to your instance to support you with Impact features.
 
 **Parent Topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
 
-**Previous topic:**[Grant temporary instance access to your Impact Squad](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/hop-access-impact-squad.md)
+**Previous topic:**[Complete the advanced setup in Configure Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/advanced-setup-in-configure-impact.md)
 
 **Next topic:**[Install Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/install-impact-innovation-lab.md)
 

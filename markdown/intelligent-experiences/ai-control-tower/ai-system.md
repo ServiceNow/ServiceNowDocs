@@ -1,6 +1,6 @@
 ---
 title: AI systems
-description: Explore AI systems in detail with examples.
+description: Explore AI systems in Super Intelligence Control Tower in detail with examples.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-system.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Definitions of AI asset inventory, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Definitions of AI asset inventory, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # AI systems
 
-Explore AI systems in detail with examples.
+Explore AI systems in Super Intelligence Control Tower in detail with examples.
 
 -   **AI system**
 

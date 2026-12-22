@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/viewing-scan-results-scan-engine.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Prevent and resolve technical debt with AI, Platform Health, Using Impact, Impact]
 ---
@@ -20,9 +20,9 @@ Role required: sn\_se.scan\_engine\_user or sn\_se.scan\_engine\_admin
 
 ## Procedure
 
-1.  To view a completed scan, navigate to **All** &gt; **Impact** &gt; **Platform Health** &gt; **Summary Scans** \(`sn_se_summary_scan` table\), and then select the scan number to view.
+1.  To view a completed scan, navigate to **All** &gt; **Impact** &gt; **Platform Health** &gt; **Summary Scans** \(`sn_se_scan_result` table\), and then select the scan number to view.
 
-2.  To view a scan that is currently running, navigate to **ALL** &gt; **Impact** &gt; **Platform Health** &gt; **Scan Status**\(`sn_se_scan_status` table\).
+2.  To view a scan that is currently running, navigate to **ALL** &gt; **Impact** &gt; **Platform Health** &gt; **Scan Status**.
 
 <table id="table_nqn_vdt_m3c"><thead><tr><th>
 
@@ -91,7 +91,7 @@ An approximate remaining time required to complete the scan.
 
 </td></tr><tr><td>
 
-Percent complete
+Percent completed
 
 </td><td>
 

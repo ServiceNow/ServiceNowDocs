@@ -9,6 +9,8 @@ last_updated: "2026-10-29"
 reading_time_minutes: 4
 keywords: [generative AI, Gen AI, Now Assist, Artificial intelligence, Virtual Agent, LLM]
 breadcrumb: [Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Admin Hub

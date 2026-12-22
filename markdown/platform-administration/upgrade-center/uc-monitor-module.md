@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Exploring Upgrade Center, Upgrade Center, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Upgrade Monitor module
@@ -22,7 +24,7 @@ If you log in with the admin role while an upgrade is underway, the system autom
 
 ## How the Upgrade Monitor fits into the upgrade process
 
-**Note:** For detailed information about the upgrade process, see [Upgrade your instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrades-overview.md).
+**Note:** For detailed information about the upgrade process, see Upgrade your instance.
 
 The Upgrade Monitor concerns only part of the larger upgrade process:
 

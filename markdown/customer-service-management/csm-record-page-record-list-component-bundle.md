@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Components, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Record List component bundle
@@ -21,7 +23,7 @@ Starting with the Zurich release, CRM Workspace record pages use the Record List
 For more information, see the following topics:
 
 -   [Record list](https://horizon.servicenow.com/workspace/components/record-list?release=brazil)
--   Record list bundle
+-   [Record list bundle](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/record-list-bundle-component-setup.md)
 
 ## Upgrade information
 
@@ -55,7 +57,7 @@ This example uses the Customer Service Case Types application, which includes mu
     -   Source Component = Record List Header
     -   Controller = List Controller
     -   Target Event = Open modal
-    For more information, see [Create a UX add-on event mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-a-ux-add-on-event-mapping.md).
+    For more information, see .
 
 6.  Select **Submit**.
 

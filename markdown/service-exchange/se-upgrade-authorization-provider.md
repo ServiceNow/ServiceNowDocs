@@ -9,7 +9,9 @@ classification: service-exchange
 topic_type: task
 last_updated: "2026-09-28"
 reading_time_minutes: 1
-breadcrumb: [Register a consumer, Use for providers, Service Exchange for Providers, Service Exchange]
+breadcrumb: [Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Upgrade authorization on a provider instance
@@ -40,6 +42,4 @@ Role required: admin
 ## Result
 
 The form displays the message `Authorization successfully upgraded to Client Credentials.` Outbound status and Inbound status show Active Replication, and the **Upgrade Auth** option no longer appears in the form header. If a different message appears, see Troubleshooting.
-
-**Parent Topic:**[Register a Service Exchange consumer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-onboarding.md)
 

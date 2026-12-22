@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for Process Mining, Use, Process Mining, Discover, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Generate state responsibility mapping using AI skill
@@ -19,6 +21,8 @@ Map process steps to stakeholder responsibilities using AI, enabling advanced Pr
 ## Before you begin
 
 Role required: admin
+
+**Note:** This skill is turned ON by default if the subscription is available.
 
 ## About this task
 

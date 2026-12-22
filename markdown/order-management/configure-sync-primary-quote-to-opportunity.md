@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Quote Experience, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sync primary Quote to Opportunity
@@ -17,6 +19,8 @@ Designate a quote as primary and sync the quote's lines to the opportunity. When
 ## Before you begin
 
 Role required: admin
+
+**Note:** This feature is available only to implementations that use ServiceNow SFA for Opportunity Management.
 
 Before configuring the sync feature, complete the following instance setup:
 

@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 2
 keywords: [Amazon AWS Key Pair, AWS Key Pair discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Key Pair pattern-based discovery
@@ -65,7 +67,7 @@ Finger Print \[finger\_print\]
 The fingerprint of the key pair.If you used [CreateKeyPair](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateKeyPair.html) to create the key pair, this value is the SHA-1 digest of the DER encoded private key. If you used ImportKeyPair to provide AWS the public key, this value is the MD5 public key fingerprint as specified in section 4 of RFC 4716.
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
 
 The Amazon AWS - Key Pair \(LP\) pattern creates the following relationships and references to support AWS Key Pair discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
@@ -73,8 +75,8 @@ The Amazon AWS - Key Pair \(LP\) pattern creates the following relationships and
 |---|------------|---|
 |Servers \[cmdb\_ci\_server\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
 
-|CI|Field|Referenced CI|
-|---|-----|-------------|
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Cloud Key Pair \[cmdb\_ci\_cloud\_key\_pair\]|
 
 ## AWS Tag discovery

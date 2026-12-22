@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-21"
 reading_time_minutes: 3
 breadcrumb: [Manage team backlog, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Start or complete iterations in EAP

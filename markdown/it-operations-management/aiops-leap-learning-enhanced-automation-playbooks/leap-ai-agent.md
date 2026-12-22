@@ -1,5 +1,5 @@
 ---
-title: AI agent
+title: LEAP AI agent
 description: Enhance IT operations with AI-driven, autonomous artifact creation such as problem records, knowledge base articles, and playbooks using LEAP AI agent.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/leap-ai-agent.html
@@ -11,9 +11,11 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [LEAP AI agent, knowledge base article, problem record, AIOps LEAP]
 breadcrumb: [Explore, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# AI agent
+# LEAP AI agent
 
 Enhance IT operations with AI-driven, autonomous artifact creation such as problem records, knowledge base articles, and playbooks using LEAP AI agent.
 
@@ -27,7 +29,7 @@ Generative AI may produce inaccurate or incomplete information. Always validate 
 |--------|-------------|
 |LEAP AI agent|Uses the automation opportunities created by LEAP analysis, and creates artifacts \(problem records, knowledge base articles, or playbooks\) requested by users.|
 
-**Important:** This AI agent is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, AI skills and AI agents are turned OFF by default. They are turned on when LEAP is activated.
 
 ## What the LEAP AI agent does
 
@@ -49,11 +51,4 @@ An automation opportunity is eligible for knowledge base article and problem rec
 ## Identify AI-created artifacts
 
 Artifacts that the LEAP AI agent creates are marked with an AI indicator on the home page and the automation opportunity details page, so that you can tell AI-created artifacts apart from those created manually. For more information, see [LEAP AI indicators](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/aiops-leap-ai-indicators.md).
-
-## Activate or deactivate the LEAP AI agent
-
-The LEAP AI agent is active by default. To change the activation status, navigate to **All** &gt; **AI Agent Studio** &gt; **Overview**, select the LEAP AI agent, then go to **Agent** &gt; **Select channels and status** and toggle the **activation status** control.
-
--   Active: The agent scans automation opportunities and creates artifacts automatically.
--   Inactive: The agent stops scanning automation opportunities and no longer creates artifacts.
 

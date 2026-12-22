@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Locations, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set the default validation option for service locations
@@ -35,4 +37,12 @@ Role required: admin
     -   **No validation**: The provided location details will not be validated.
 4.  Click **Save**.
 
+
+## Result
+
+Service locations are validated according to the selected option.
+
+## What to do next
+
+[Customize fields for mapping location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/customize-fields-for-mapping-location.md)
 

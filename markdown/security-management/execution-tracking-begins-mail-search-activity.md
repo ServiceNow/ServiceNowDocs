@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Operations Integration - Email Search and Delete flow, Security Operations Integration- Email Search and Delete capability, Integration capabilities, Security Operations Integration Reference, Security Operations common functionality, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Legacy: Execution Tracking Begin \(Mail Search\) action

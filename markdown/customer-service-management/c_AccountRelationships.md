@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/c\_AccountRelationships.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 breadcrumb: [Create customer relationships, Configure accounts and contacts, Customer data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Bi-directional account relationships
@@ -19,7 +21,7 @@ A bi-directional account relationship is based on a defined account relationship
 -   Defining the types of relationships that exist between your partners and customers.
 -   Using these relationship types to create relationship records between selected accounts.
 
-You can view relationship records on the Account form for either account in the relationship. These records are stored in the **Account Relationships** related list.
+You can view relationship records on the Account form for either account in the relationship. These records are stored in the **Account Relationships** related list. When you create, update, or delete a relationship record, the system automatically creates, updates, or deletes the reverse relationship record.
 
 For relationships between a partner account and a customer account, contacts with the Partner or Partner administrator role can create and manage cases for their customer accounts.
 
@@ -37,7 +39,7 @@ When creating an account relationship type, you define the following information
 -   The relationship between the source account and the target account.
 -   The reverse relationship between the source account and the target account.
 
-**Note:** One default account relationship type is provided for partner accounts.
+**Note:** One default account relationship type, Partner Account, is provided for partner accounts. It defines the relationship Is Partner Of and the reverse relationship Is Customer Of.
 
 ## Account relationship records
 

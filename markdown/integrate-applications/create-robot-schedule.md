@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [unattended bot process intervals rpa hub]
 breadcrumb: [Robot calendar, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a schedule on the robot calendar in RPA Hub
@@ -39,15 +43,15 @@ To create a schedule within an unattended bot process, see [Create a schedule wi
 
 3.  View a robot calendar either from a robot or from a bot process.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d341670e188">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d341293e190">
 
 Option
 
-</th><th align="left" id="d341670e191">
+</th><th align="left" id="d341293e193">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d341670e197">
+</th></tr></thead><tbody><tr><td id="d341293e199">
 
 **View a robot calendar from a robot**
 
@@ -58,7 +62,7 @@ Action
 3.  In the form header, select **Robot Calendar**.
 
 
-</td></tr><tr><td id="d341670e230">
+</td></tr><tr><td id="d341293e232">
 
 **View a robot calendar from a bot process**
 

@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/c\_PhoneCommunication.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 6
 keywords: [voice, phone, omnichannel, configure, CTI, OpenFrame, ICC]
 breadcrumb: [Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure voice channel
@@ -131,7 +133,7 @@ CSM admin
 
 </td><td>
 
-[Integrating ServiceNow Voice with CSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/integrating-ccc-csm.md) \(optional\)
+ \(optional\)
 
 </td><td>
 
@@ -163,7 +165,7 @@ CSM admin
 
 </td><td>
 
-[Configure Real Time Transcription for ServiceNow Voice Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-rtt-sn-voice.md) \(optional\)
+ \(optional\)
 
 </td><td>
 

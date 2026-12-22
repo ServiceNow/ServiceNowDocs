@@ -8,6 +8,9 @@ topic_type: task
 last_updated: "2026-05-27"
 reading_time_minutes: 1
 breadcrumb: [Track In-store operations cases and tasks, Create and manage store plans, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track an In-store operations task on Retail mobile app

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [vulnerability assessment, zero day vulnerability, automated flows, flow designer, TISC Tags]
 breadcrumb: [Working with automated flows, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create vulnerability assessment for zero day

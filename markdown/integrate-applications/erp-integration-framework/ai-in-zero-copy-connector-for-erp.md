@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: concept
-last_updated: "2026-11-03"
-reading_time_minutes: 7
+last_updated: "2026-12-04"
+reading_time_minutes: 8
 keywords: [erp, zero, copy, connector, sap, ai, otto, generative, skill, agentic, ai agent]
 breadcrumb: [Exploring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # AI in Zero Copy Connector for ERP
@@ -43,11 +45,10 @@ Every AI-assisted task in Zero Copy Connector for ERP also has a manual path. If
 
 AI capabilities in Zero Copy Connector for ERP depend on an installed Zero Copy Connector for ERP application and a connected ERP system.
 
--   **Skills**: The ERP data discovery and ERP data query skills are available after you install and activate the ServiceNow Otto for Zero Copy Connector plugin. The skills require a Workflow Data Fabric Pro license.
+-   **Skills**: The ERP data discovery and ERP data query skills are added when you install the ServiceNow Otto for Zero Copy Connector plugin, but they're inactive by default. An admin must activate each skill before users can use it. The skills require a Workflow Data Fabric Pro license.
+-   **Agentic workflows and AI agents**: The Explore ERP models agentic workflow and the OData Service Recommender AI agent also require the Knowledge Graph plugin and additional setup. The agentic workflow and all AI agents are inactive by default, and an admin must activate them before users can use them. For more information, see [Requirements for using AI in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prereqs-for-ai.md).
 
-    **Important:** Some generative AI skills, AI agents, and agentic workflows are turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
-
--   **Agentic workflows and AI agents**: The Explore ERP models agentic workflow and the OData Service Recommender AI agent also require the Knowledge Graph plugin and additional setup. For more information, see [Requirements for using AI in Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prereqs-for-ai.md).
+If you upgrade from an earlier version and these skills, the agentic workflow, or the AI agents are already active, they stay active.
 
 The sn\_erp\_integration.erp\_ai\_user role is required to use generative AI and agentic AI in Zero Copy Connector for ERP.
 
@@ -57,7 +58,7 @@ To open the ServiceNow Otto panel, select the Otto icon \(\[Omitted image "bus-a
 
 By default, all skills exist in the global domain. When you use AI in a domain-separated environment, users are only able to access data in their domain. For example, if a user uses the summarization skill, AI only uses material that exists in the user's domain when generating that summary. Additionally, there is no co-mingling of data for domain-separated instances when using generative AI skills. The data resides only on the instance, and the shared services used for generative AI do not persist any requests \(prompts\) and responses. For more information, see [Domain separation in the AI Admin Hub console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/domain-separation-in-the-now-assist-admin-console.md). \(Note that global domain is not the same as global scope. For more information, see [Exploring Next Experience pickers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/next-experience-pickers.md).\)
 
-To install the plugin and activate skills, see [Install the ServiceNow Otto for Zero Copy Connector plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-install-the-erp-ai-plugin.md).
+To install the plugin, see [Install the ServiceNow Otto for Zero Copy Connector plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-install-the-erp-ai-plugin.md). To activate the skills, see [Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md). To activate the agentic workflow and AI agents, see [Prepare ServiceNow Otto for agentic workflows and AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-prepare-otto-for-erp-agentic-workflows.md).
 
 ## Agentic workflow and AI agent records
 

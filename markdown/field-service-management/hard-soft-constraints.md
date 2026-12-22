@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 22
 breadcrumb: [Schedule Optimization components, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Objectives and constraints used with Schedule Optimization
@@ -17,6 +19,8 @@ Objectives and constraints are optimization features that determine how tasks ar
 ## Objectives
 
 Objectives prioritize agent task assignments, and each objective is weighted. Schedule Optimization prioritizes higher-numbered weights. For default settings, apply a weight of 1, and for more important factors, such as maximizing high-priority task assignments, apply a weight of 2. Weight values must be integers greater than 0 and less than 100.
+
+For the fields that Schedule Optimization reads for each objective and constraint see, the [Schedule Optimization Objectives And Constraints Reference \[KB3237909\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237909) article in the Now Support Knowledge Base.
 
 <table id="table_p1j_q3h_fyb"><thead><tr><th>
 
@@ -226,11 +230,13 @@ Maximize SLA compliance buffers
 
 </td><td>
 
-Reward for each hour that a task finishes earlier than its window end. The reward is smaller for tasks with longer SLA windows.
+Reward for each hour that a task finishes earlier than its SLA due time. The reward is smaller for tasks with longer SLA windows.
 
 </td><td>
 
 Shift “A” is scheduled from 9:00 AM to 5:00 PM. Tasks “X” and “Y” each have a 1-hour duration and SLA due times of 12:00 PM and 5:00 PM.**Result:** Applying the objective prioritizes finishing tasks before their SLA due times, with smaller rewards for tasks that have longer SLA windows. Scheduling task “X” to finish at 10:00 AM earns a larger reward than scheduling task “Y” at the same time because task “X” has a shorter SLA window.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -238,11 +244,13 @@ Minimize SLA violation \(fixed\)
 
 </td><td>
 
-Penalty for each task that finishes later than its SLA due date.
+Penalty for each task that finishes later than its SLA due time.
 
 </td><td>
 
 Shift “A” is scheduled from 9:00 AM to 5:00 PM. Tasks “X”, “Y”, and “Z” each have a 2-hour duration and SLA due times of 8:00 AM, 1:00 PM, and 2:00 PM. Assume zero travel time between locations.**Result:** When the objective applies, the assignment prioritizes scheduling tasks before their SLA due times. Tasks “Y” and “Z” can be scheduled to finish at 11:00 AM and 1:00 PM, meeting their SLAs and incurring no penalties. Task “X” can’t meet its SLA because its due time \(8:00 AM\) is before Shift “A” begins \(9:00 AM\), so it incurs a penalty regardless of when it’s scheduled.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -250,11 +258,13 @@ Minimize SLA violation \(hourly\)
 
 </td><td>
 
-Penalty for each hour that a task finishes later than in its SLA due date.
+Penalty for each hour that a task finishes later than its SLA due time.
 
 </td><td>
 
 Shift “A” is scheduled from 9:00 AM to 5:00 PM. Tasks “X”, “Y”, and “Z” each have a 2-hour duration and SLA due times of 8:00 AM, 1:00 PM, and 2:00 PM. Assume zero travel time between locations.**Result:** When the objective applies, the assignment minimizes the total number of hours tasks exceed their SLA due times. Scheduling tasks “X,” “Y,” and “Z” to finish at 11:00 AM \(3-hour violation\), 1:00 PM \(0-hour violation\), and 3:00 PM \(1-hour violation\) results in a total SLA violation of 4 hours, which is the minimum possible when assigning all tasks. Any other task order would lead to more total hours of SLA violation.
+
+**Note:** The SLA objectives use the SLA that applies to each task. By default, the SLA is defined on the work order and applies to all tasks under that work order. You can also define an SLA directly on a work order task.
 
 </td></tr><tr><td>
 
@@ -274,7 +284,7 @@ Minimize task time penalties \(fixed\)
 
 </td><td>
 
-Penalty for each task that finishes later than its penalty time.
+Penalty for each task that finishes later than its penalty time. The penalty amount comes from the Penalty fixed cost field.
 
 </td><td>
 
@@ -286,7 +296,7 @@ Minimize task time penalties \(hourly\)
 
 </td><td>
 
-Penalty for each hour that a task finishes later than its penalty time.
+Penalty for each hour that a task finishes later than its penalty time. The penalty amount comes from the Penalty per minute cost field.
 
 </td><td>
 
@@ -595,5 +605,8 @@ Technicians Alex and Brain belong to territory "X". Alex is associated with dema
 If none of the technicians are available or support the task's demand channel, the task is not scheduled and is shown in the run summary for the optimization run. For more information, see [Reviewing Schedule Optimization results](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-scheduling/viewing-task-assignments-from-so-runs.md).
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/schedule-optimization-components.md)
+</table>-   **[How objective weights affect optimization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/how-objective-weights-affect-optimization.md)**  
+Understand how objective weights influence optimization results when objectives use different measures.
+
+**Parent Topic:**[Schedule Optimization components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/schedule-optimization-components.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ServiceNow, Health Log Analytics, HLA, extract, source type, log message, mapping, AI engine]
 breadcrumb: [Additional data input setup tasks, Set up data inputs manually, Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure source type capabilities in Health Log Analytics
@@ -50,6 +52,8 @@ Learning mode
 </td><td>
 
 Learning mode for the source type is either ongoing or completed. The AI engine must learn the format of log messages in each new log stream. In Learning mode, it learns the format of messages for this source type and extracts properties based on that knowledge.
+
+If a source type stays in learning mode and receives no streaming data for longer than the configured threshold, the system deletes it automatically. For more information, see [Source type life cycle management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/health-log-analytics/hla-source-type-cleanup.md).
 
 </td></tr><tr><td>
 

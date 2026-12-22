@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [predictive intelligence change, change risk prediction, standard change candidates]
 breadcrumb: [Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Predictive Intelligence for Change Management
@@ -22,13 +24,13 @@ Predictive Intelligence for Change Management delivers the following benefits:
 -   Enhanced change risk calculation using machine-learning algorithms to assess change risk.
 -   Uses Predictive Intelligence clustering capability to identify and suggest Standard Change templates to create a change.
 
-Confirm that you have the admin role to configure the intelligent solution definitions and system properties. Users with itil or sn\_change\_write role view the resulting risk predictions and standard change suggestions on the change request. For the full list of roles installed with Change Management, see [Components installed with ITSM Roles - Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md).
+Confirm that you have the admin role to configure the intelligent solution definitions and system properties. Users with itil or sn\_change\_write role view the resulting risk predictions and standard change suggestions on the change request. For the full list of roles installed with Change Management, see [Components installed with ITSM Roles — Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/installed-with-cm-itsm-roles.md).
 
 ## Roles and access for intelligent solutions
 
 Access to the Predictive Intelligence for Change Management capability depends on the action you perform:
 
--   Configure solution definitions and system properties: you must have admin privileges. For the configurable properties, see [Intelligent solutions system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-mgmt-intelligentsoln-properties.md). To train the standard change proposal solution, see [Train the clustering solution for standard change proposal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/train-std-chg-proposal-soln.md).
+-   Configure solution definitions and system properties: you must have admin privileges. For the configurable properties, see [Intelligent solutions system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-mgmt-intelligentsoln-properties.md). To train the standard change proposal solution, see [Configure standard change clustering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/train-std-chg-proposal-soln.md).
 -   View risk predictions and standard change suggestions on a change request: you must have the itil or sn\_change\_write role.
 
 ## Solution definitions for Predictive Intelligence for Change Management
@@ -85,8 +87,8 @@ Administrators can configure the Change Management Intelligent solutions system 
 Create Risk categorization or similarity solution definitions to use the predictive intelligence that helps in accessing change risk.
 -   **[Configure Risk Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/configure-risk-intelligence.md)**  
 Configure the Risk Intelligence properties to control how Predictive Intelligence predicts the risk of a change request and how that prediction is used.
--   **[Train the clustering solution for standard change proposal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/train-std-chg-proposal-soln.md)**  
-Train the Standard change proposal solution definition to use clustering capabilities to identify and suggest Standard Change templates to create a change.
+-   **[Configure standard change clustering](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/train-std-chg-proposal-soln.md)**  
+Configure the standard change clustering solution so that Predictive Intelligence groups similar normal change requests. Each group becomes a standard change proposal that you can review and approve.
 
 **Parent Topic:**[Configuring Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/configure-change-management.md)
 

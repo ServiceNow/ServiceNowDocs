@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Clone Admin Console, Instance Clone, OAuth, Multi-Instance View, Now Assist, authentication, Clone Admin Console, Instance Clone, OAuth, Multi-Instance View, Now Assist, authentication]
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Clone Admin Console release notes
@@ -35,7 +35,7 @@ See [Instance Clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs
     -   The `clone_admin` role is required to request, cancel, or schedule clones.
     -   OAuth-based clone target authentication requires Australia Patch 5 or later on both the source and target instances. The `oauth_admin` role is required on the target instance during initial OAuth setup only. See [OAuth 2.0 authentication for clone targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/clone-oauth-authentication.md).
     -   A Now Assist license is required to use the Clone FAQ Agent. If Now Assist is installed after the Clone Admin Console, reinstall the console from the Store to enable the skill.
-    -   Both the source and target instances must be on Australia Patch 5 or later to use Multi-Instance View.
+    -   Both the source and target instances must be on Australia Patch 2 or later to use Multi-Instance View.
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-admin-rn-landing.md)
 

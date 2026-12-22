@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing custom tables and apps, Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Map custom tables to a product subscription in Subscription Management
@@ -30,15 +32,15 @@ Role required: usage\_admin, sn\_sub\_man.admin, or admin
 
     When possible, Subscription Management displays recommendations for product subscriptions with available custom table entitlements in the **Recommended Product** column. Subscription Management can't display product subscription recommendations for some unmapped custom tables, which therefore aren't shown in the **Unmapped custom applications** tab. For more information about mapping missing custom tables to product subscriptions, see [Map a missing custom table to a product subscription in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/map-missing-custom-table-sub-mgt.md)
 
-<table id="choicetable_iph_zpv_2yb"><thead><tr><th align="left" id="d168196e147">
+<table id="choicetable_iph_zpv_2yb"><thead><tr><th align="left" id="d171708e149">
 
 Option
 
-</th><th align="left" id="d168196e150">
+</th><th align="left" id="d171708e152">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d168196e156">
+</th></tr></thead><tbody><tr><td id="d171708e158">
 
 **Map to a recommended product**
 
@@ -49,7 +51,7 @@ Description
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d168196e183">
+</td></tr><tr><td id="d171708e185">
 
 **Map to a product of your choice**
 
@@ -61,7 +63,7 @@ Description
 4.  Repeat these steps for each remaining unmapped table.
 
 
-</td></tr><tr><td id="d168196e213">
+</td></tr><tr><td id="d171708e215">
 
 **Manually map to a product through the Custom Applications table**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Enabling/selecting options, Location tracking in the Now Mobile Agent app, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring action-based location tracking
@@ -43,15 +45,15 @@ Role required: admin
 
 5.  In the **Location tracking action** field, select one of the following options of the action item.
 
-<table id="choicetable_tqp_sb1_fwb"><thead><tr><th align="left" id="d132100e156">
+<table id="choicetable_tqp_sb1_fwb"><thead><tr><th align="left" id="d134588e158">
 
 Location tracking action
 
-</th><th align="left" id="d132100e159">
+</th><th align="left" id="d134588e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d132100e165">
+</th></tr></thead><tbody><tr><td id="d134588e167">
 
 **None**
 
@@ -59,7 +61,7 @@ Description
 
 This option does not affect any location tracking functionality.
 
-</td></tr><tr><td id="d132100e174">
+</td></tr><tr><td id="d134588e176">
 
 **Stop**
 
@@ -67,7 +69,7 @@ This option does not affect any location tracking functionality.
 
 Ends a location tracking session.
 
-</td></tr><tr><td id="d132100e183">
+</td></tr><tr><td id="d134588e185">
 
 **Start**
 

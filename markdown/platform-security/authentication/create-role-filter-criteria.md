@@ -40,7 +40,7 @@ Role required: adaptive\_auth\_admin
 
 5.  Create a condition for a specific role using the condition builder.
 
-    For example, you can create a condition that allows only users with admin, itil, or snc\_internal roles. For more information about condition builder, see [Create a condition statement using the condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-cond-state-using-cond-build.md).
+    For example, you can create a condition that allows only users with admin, itil, or snc\_internal roles. For more information about condition builder, see Create a condition statement using the condition builder.
 
     **Note:**
 

@@ -11,6 +11,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 2
 keywords: [Amazon AWS Security Group, AWS security group, AWS discovery, AWS patterns, Security Group pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Security Group pattern-based discovery

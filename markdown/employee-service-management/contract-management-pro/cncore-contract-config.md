@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-03-12"
 reading_time_minutes: 4
 breadcrumb: [Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create a contract configuration
@@ -18,7 +20,7 @@ Define the contract repository where the contracts will be stored and map the da
 
 ## Before you begin
 
-A contract template and a template rule that will pick the template when the user submits a contract, amendment, or renewal request must exist. For more information, see [Configure templates for a contract requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md) and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
+A contract template and a template rule that will pick the template when the user submits a contract, amendment, or renewal request must exist. For more information, see [Contract templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-document-templates.md) and [Configure contract template rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-config-template-rules.md).
 
 You can distinguish configurations for a new contract, amendment and renewal requests from the **Request type** selection. You can add multiple request types, so a single configuration is applicable to more than one request type, such as New Contract and Renewal together.
 
@@ -63,15 +65,15 @@ Third party contracts already have a default contract configuration in the base 
 
     The fields on the form change depending on the selection.
 
-<table id="choicetable_grz_dw5_yxb"><thead><tr><th align="left" id="d84885e221">
+<table id="choicetable_grz_dw5_yxb"><thead><tr><th align="left" id="d86025e223">
 
 Mapping type
 
-</th><th align="left" id="d84885e224">
+</th><th align="left" id="d86025e226">
 
 Fields available
 
-</th></tr></thead><tbody><tr><td id="d84885e230">
+</th></tr></thead><tbody><tr><td id="d86025e232">
 
 **Field mapping - Map fields from the request table to the fields in the contract repository table.**
 
@@ -85,7 +87,7 @@ Fields available
 
 **Note:** This option is available only when the **Request type** is set to Amendment in the contract configuration and it isn’t selected by default.
 
-</td></tr><tr><td id="d84885e278">
+</td></tr><tr><td id="d86025e280">
 
 **Template mapping- Map the template mappings of a contract template to the fields in the contract repository.**
 
@@ -98,7 +100,7 @@ Fields available
 
 **Note:** This option is available only when the **Request type** is set to Amendment in the contract configuration and it isn’t selected by default.
 
-</td></tr><tr><td id="d84885e318">
+</td></tr><tr><td id="d86025e320">
 
 **Template mapping- Map variables of record producer to the fields in the contract repository table.**
 

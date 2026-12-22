@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/exploring-quer
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
+keywords: [Query Generation, exploration, natural language query, executable query]
 breadcrumb: [Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Exploring Query Generation
@@ -61,6 +64,9 @@ Query Generation resolves entities and dimensions through examining the followin
 -   Prefix-matching
 -   Existing semantic similarity followed by semantic score to rank the matches
 -   Existing reference and dimension resolution
+-   NLQ Synonyms
+
+NLQ Synonyms were added to Query Generation processing to match customer terminology to platform metadata. For example, NLQ Synonyms could already map `CI` to `cmdb_ci`, but if Query Generation did not explicitly resolve NLQ Synonyms, a query like `Show me open CI records` might still not be resolved. If you have the required roles, you can create NLQ synonyms; for more information, see [Create an NLQ synonym](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-nlq-synonym.md).
 
 ## Query Generation users
 

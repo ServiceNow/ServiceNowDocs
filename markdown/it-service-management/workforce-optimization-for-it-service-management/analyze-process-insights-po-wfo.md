@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Analyzing team performance, Teams, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Get insights into performance of your team
@@ -42,7 +44,7 @@ You get the process insights and variation analysis for a parent or a child KPI.
 
     The Teams page shows the KPIs that are mapped to an assignment group and the KPI groups that you selected in the KPI group list. You can change the KPI group using this list. You see the KPIs belonging to the KPI group for the same assignment group. But if only one KPI group is associated with the selected assignment group, the **KPI group** list is displayed as inactive.
 
-    If you further drill down into a specific user in an assignment group, the user details page shows the assignment group that the user belongs to and the KPI group that the assignment group belongs to.
+    If you further drill down into a specific user in an assignment group, the user details page shows the assignment group that the user belongs to. It also shows the KPI group that the assignment group belongs to.
 
 4.  Drill down into a KPI, for example, Closed incidents.
 
@@ -52,7 +54,7 @@ You get the process insights and variation analysis for a parent or a child KPI.
 
 6.  Select the **Process analysis** tab and perform process insights and variation analysis.
 
-    You can analyze the process insights for the date range for which you’ve mined the data. For more information on business insights, see [View business insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/view-business-findings.md).
+    You can analyze the process insights for the date range for which you’ve mined the data. For more information on business insights, see [View business insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/view-business-findings.md).
 
 
 **Parent Topic:**[Analyzing team performance using Teams in Workforce Optimization for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/workforce-optimization-for-it-service-management/teams-workforce-optimization-configurable-wfo-itsm.md)
@@ -60,5 +62,5 @@ You get the process insights and variation analysis for a parent or a child KPI.
 **Related topics**  
 
 
-[Analyze and get process insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/analyze-get-process-insights.md)
+[Analyze and get process insights](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/analyze-get-process-insights.md)
 

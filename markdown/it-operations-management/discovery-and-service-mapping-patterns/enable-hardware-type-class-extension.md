@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable the Cloud Hardware Type class extension
@@ -54,15 +56,17 @@ The Cloud Hardware Type \[cmdb\_ci\_cloud\_hardware\_type\] table uses the objec
 
 ## Procedure
 
-1.  In the navigation filter, enter `sys_properties.list`.
+1.  Select **All**.
 
-2.  In the **Name** field, search for `sn_itom_pattern.use a single hardware type for cloud data centers`.
+2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-3.  Select the **sn\_itom\_pattern.use a single hardware type for cloud data centers** property.
+3.  In the **Name** field, search for `sn_itom_pattern.use a single hardware type for cloud data centers`.
 
-4.  In the **Value** field, enter `true`.
+4.  Select the **sn\_itom\_pattern.use a single hardware type for cloud data centers** property.
 
-5.  Select **Update**.
+5.  In the **Value** field, enter `true`.
+
+6.  Select **Update**.
 
 
 ## What to do next

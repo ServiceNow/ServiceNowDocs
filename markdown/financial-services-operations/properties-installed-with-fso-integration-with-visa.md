@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/properties-installed-with-fso-integration-with-visa.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-05"
 reading_time_minutes: 1
-breadcrumb: [Reference, Visa, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Visa disputes reference, Dispute Management, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Properties installed with Financial Services Operations Integration with Visa
@@ -28,6 +30,17 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
+Enable Visa integration
+
+</td><td>
+
+Enables or disables Financial Services Operations Integration with Visa. While this property is false, the Visa card dispute playbook doesn't call Visa APIs, and agents work Visa disputes without the integration. Set this property to true after you install and set up the integration.-   **Type**: true \| false
+-   **Default value**: False
+-   **Location**: **All** &gt; **Card Operations** &gt; **Administration** &gt; **Properties**
+-   **Role required**: sn\_bom\_credit\_card.admin
+
+</td></tr><tr><td>
+
 Enable cardholder purchase inquiry
 
 </td><td>
@@ -38,5 +51,5 @@ Enables or disables integration with the Cardholder Purchase Inquiry API in the 
 -   **Role required**: sn\_bom\_credit\_card.admin
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Financial Services Operations Integration with Visa reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/FSO-integration-with-visa-reference.md)
+</table>**Parent Topic:**[Visa disputes reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/visa-disputes-reference.md)
 

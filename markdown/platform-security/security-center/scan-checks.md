@@ -26,10 +26,10 @@ Checks are divided into four classes to identify issues and implement security r
 
 |Check class|Description|
 |-----------|-----------|
-|[Table checks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hs-create-table-health-check.md)|Use this check class when you know the specific tables and checks you want to test.|
-|[Column checks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hs-create-column-health-check.md)|Use this check class to implement the rule you created to iterate all records matching the target column field type.|
-|[Script checks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hs-create-script-health-check.md)|Use this check class to verify meta data, configurations, and execute complex checks by writing your own checks.|
-|[Linter checks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/hc-linter-check.md)|Use this check class to identify any issues in a script. When you run a linter check on a record, the check generates an abstract syntax tree for the code in the record, which you can use to analyze issues with the code.|
+|Table checks|Use this check class when you know the specific tables and checks you want to test.|
+|Column checks|Use this check class to implement the rule you created to iterate all records matching the target column field type.|
+|Script checks|Use this check class to verify meta data, configurations, and execute complex checks by writing your own checks.|
+|Linter checks|Use this check class to identify any issues in a script. When you run a linter check on a record, the check generates an abstract syntax tree for the code in the record, which you can use to analyze issues with the code.|
 
 **Parent Topic:**[Security scanner](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/security-center/sc-scanning.md)
 

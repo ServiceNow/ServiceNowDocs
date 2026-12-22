@@ -7,9 +7,13 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 5
 breadcrumb: [Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Microsoft Just Enough Administration \(JEA\) for Discovery
@@ -20,17 +24,18 @@ Microsoft JEA enables role-based administration through PowerShell Remoting, whi
 
 ## Requirements for Discovery with JEA
 
--   A ServiceNow instance running on the Rome release or later.
 -   The MID Server and target server must be part of a Windows domain.
 -   The JEA credentials with non-administrator rights must be domain level credentials.
 -   PowerShell 5.0 or Windows Management Framework 5.1 must be installed on the target Windows machines.
 -   PowerShell Remoting must be enabled on the target Windows machines.
 
-**Note:** For security enhancement, starting from Rome there’s a new profile called JEA v2. Microsoft doesn’t recommend specifying any other language mode than **NoLanguage** in the JEA profile. JEA v2 explicitly sets the session type to **RestrictedRemoteServer** and the language mode to **NoLanguage** to help prevent users running arbitrary scripts at the endpoint and bypassing security restrictions. ServiceNow no longer supports the existing sample profile in KB0782125. Follow the instructions in [KB0965705](https://support.servicenow.com/kb_view.do?sysparm_article=KB0965705) to set up and deploy JEA v2 profiles.
+**Note:** For security, use JEA v2 profiles. Microsoft doesn’t recommend specifying any other language mode than **NoLanguage** in the JEA profile. JEA v2 explicitly sets the session type to **RestrictedRemoteServer** and the language mode to **NoLanguage** to help prevent users running arbitrary scripts at the endpoint and bypassing security restrictions. ServiceNow no longer supports the existing sample profile in KB0782125. Follow the instructions in [KB0965705](https://support.servicenow.com/kb_view.do?sysparm_article=KB0965705) to set up and deploy JEA v2 profiles.
 
 ## JEA Profiles
 
 Discovery with JEA requires profiles composed of a PowerShell Sessions Configuration and one or more PowerShell Role Capabilities files. You can create multiple PowerShell Role Capability files and multiple user groups to assign the roles to different groups as necessary. A sample profile is provided in [KB0965705](https://support.servicenow.com/kb_view.do?sysparm_article=KB0965705) as a reference implementation and to serve as a starting point. The configuration file in the KB supports all out-of-the-box horizontal Windows patterns at the time that it was created. ServiceNow isn’t responsible for the JEA profile deployment and setup on remote machines.
+
+To customize a role capability file, see [PowerShell commands run by Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/powershell-cmdlets-run-by-discovery.md) for the PowerShell cmdlets that Discovery runs, and [Discovery commands for probes and patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-command-probe-pattern.md) for the commands and permissions that probes and patterns require.
 
 The following sample profile improves security by blocking attackers if a Windows service account becomes compromised. It restricts the MID Server user to execute only scripts signed by a trusted MID Server. After the profile is deployed, the connection between a MID Server and a Windows target is secured by script and parameter signatures created by the MID Server. This provides one layer of security; but monitoring on the ServiceNow instance and the MID Server itself is also essential to promoting a secure deployment.
 

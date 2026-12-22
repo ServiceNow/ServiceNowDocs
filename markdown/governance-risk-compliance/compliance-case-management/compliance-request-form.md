@@ -8,8 +8,10 @@ product: Compliance Case Management
 classification: compliance-case-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Compliance workspace, Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+reading_time_minutes: 2
+breadcrumb: [Raise through Compliance Workspace, Raise compliance request, Use, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Compliance request form
@@ -85,7 +87,7 @@ Requested by
 
 </td><td>
 
-Name of the person who raised the request.
+Name of the person who raised the request. The requester can view and update the request.
 
 </td></tr><tr><td>
 
@@ -93,7 +95,7 @@ Requested on behalf of
 
 </td><td>
 
-Name of the person that you created the request for.
+Name of the person that you created the request for. This person can also view and update the request.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -113,7 +115,7 @@ Approvers
 
 </td><td>
 
-Person who should approve the request.
+Person who approves or rejects the request. This field must have at least one user before you can send the request for approval. This field is read-only after the request is sent for approval. Approvers can view the request.
 
 </td></tr><tr><td>
 
@@ -121,7 +123,7 @@ Assigned to
 
 </td><td>
 
-Person who is assigned to this request.
+Person who is assigned to this request. This person can view and update the request and change its state.
 
 </td></tr><tr><td>
 
@@ -169,7 +171,15 @@ Approved on
 
 </td><td>
 
-Date when the request was approved.
+Date when the request was approved. The field appears on the Details tab of a request after the request is approved and the analyst changes the state from Awaiting approval to Closed.
+
+</td></tr><tr><td>
+
+Rejected on
+
+</td><td>
+
+Date when the request was rejected. The field appears on the Details tab of a request after the request is rejected and the analyst changes the state from Awaiting approval to Closed.
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -191,14 +201,6 @@ Additional comments \(Customer visible\)
 
 Additional information about the request that you want to share with your customers.
 
-</td></tr><tr><td>
-
-Save
-
-</td><td>
-
-Save the details of the compliance case.
-
 </td></tr></tbody>
-</table>**Parent Topic:**[Create a compliance request in the Compliance Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-compliance-request.md)
+</table>**Parent Topic:**[Raise a compliance request in the Compliance Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/compliance-case-management/create-compliance-request.md)
 

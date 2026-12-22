@@ -12,6 +12,7 @@ reading_time_minutes: 2
 keywords: [data model, application development, tutorial, tables, employee travel request]
 audience: developer
 breadcrumb: [App creation tutorial, Build, App Engine Studio, Developing your application, Classic app development, Building applications]
+category: tutorial
 ---
 
 # Building a data model

@@ -7,10 +7,12 @@ release: brazil
 product: Search Administration
 classification: search-administration
 topic_type: task
-last_updated: "2026-09-15"
-reading_time_minutes: 6
+last_updated: "2026-12-15"
+reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Fluid Topics external content connector, Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a Fluid Topics external content connector
@@ -74,9 +76,9 @@ API key used to authenticate requests to your Fluid Topics tenant.If you don't h
 
 7.  After your connection settings are validated, select **Next**.
 
-8.  On the Crawl settings page, modify any default crawl settings that you want to override for this connector, then select **Next**.
+8.  On the Crawl settings page, select **Next**.
 
-    If you want to skip this step for now, select **Skip** instead of **Next**. You can modify the crawl settings for this connector from the External Content Admin Home page. For details on this procedure and the available crawl settings, see [Configure crawl settings for a Fluid Topics external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-fluid-topics-external-content-connector.md).
+    The Fluid Topics external content connector has no configurable crawl settings.
 
 9.  On the User mapping settings page, modify any default user mapping settings that you want to override for this connector.
 
@@ -101,7 +103,7 @@ Your new external content connector appears in the Connectors list on the Extern
 
 To retrieve searchable content and security principals with your new connector, you must configure and run content and user permissions crawls for it. You can modify your new connector's crawl settings and create crawls for it from the External Content Admin Home page even if you skipped these steps during connector creation.
 
--   To learn how to configure your new connector's crawl settings, see [Configure crawl settings for a Fluid Topics external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-fluid-topics-external-content-connector.md).
+-   To learn how to configure your new connector's crawl settings, see .
 -   For details on creating crawls for your new connector, see [Create a content crawl for an external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/create-content-crawl-external-content-connector.md) and [Create a user permissions crawl for an external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/create-user-mapping-crawl-external-content-connector.md).
 
 To make content crawled by your new connector searchable in portals and search applications, you must link one of its search sources to the search profile used by each portal or search application. You can use the connector's default search source or create your own custom search sources.

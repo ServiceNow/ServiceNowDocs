@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Affected assets, Add assets, Remove assets, Move assets to cloned work order task]
 breadcrumb: [Create a work order for an enterprise asset, Manage work orders for your enterprise assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage assets in a work order task
@@ -44,15 +46,15 @@ Role required: sn\_eam.asset\_manager
 
 5.  Perform the required asset action.
 
-<table id="choicetable_qfw_xxr_33c"><thead><tr><th align="left" id="d303849e143">
+<table id="choicetable_qfw_xxr_33c"><thead><tr><th align="left" id="d310906e145">
 
 Asset action
 
-</th><th align="left" id="d303849e146">
+</th><th align="left" id="d310906e148">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d303849e152">
+</th></tr></thead><tbody><tr><td id="d310906e154">
 
 **Add assets to the work order task**
 
@@ -68,7 +70,7 @@ Steps
 3.  Select **Add**.
 
 
-</td></tr><tr><td id="d303849e189">
+</td></tr><tr><td id="d310906e191">
 
 **Remove assets from the work order task**
 
@@ -79,7 +81,7 @@ Steps
 3.  In the Delete dialog box, select **Delete all** to confirm.
 
 
-</td></tr><tr><td id="d303849e216">
+</td></tr><tr><td id="d310906e218">
 
 **Move assets to another work order task**
 

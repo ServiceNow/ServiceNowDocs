@@ -5,9 +5,9 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-agent-dashboard.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 18
-breadcrumb: [Reference, AI Agent Studio \(legacy\), AI agents and agentic workflows, Enable AI Experiences]
+last_updated: "2026-12-11"
+reading_time_minutes: 19
+breadcrumb: [Reference, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
 # AI Agent Analytics dashboard
@@ -20,7 +20,7 @@ Track the AI agent use and efficiency gain on your instance through the AI Agent
 
 To use the AI Agent Analytics dashboard, you must have either the sn\_aia.viewer or the sn\_aia.admin role.
 
-If you want to change the dashboard, you must duplicate it and apply changes to the copy. You can redirect the Analytics page in AI Agent Studio to the new dashboard by replacing the dashboard sys\_id in the system property **sn\_aia.analytics\_dashboard\_sysid**.
+To change the dashboard, duplicate it and apply changes to the copy. You can redirect the Analytics page in AI Agent Studio to the new dashboard by replacing the dashboard sys\_id in the system property **sn\_aia.analytics\_dashboard\_sysid**.
 
 ## Accessing the AI Agent Analytics dashboard
 
@@ -32,7 +32,7 @@ You can also access the dashboard from the AI Agent Studio overview page. Go to 
 
 Most indicators are updated daily. The latency indicators are updated every 15 minutes.
 
-Once you have installed AI agents, you can collect initial data by running the \[Now Assist AI Agents\] Historical Data Collection job. The other data collection jobs, \[Now Assist AI Agents\] Daily Data Collection and \[Now Assist AI Agents\] Periodic Data Collection, update the indicators.
+After you have installed AI agents, you can collect initial data by running the \[Now Assist AI Agents\] Historical Data Collection job. The other data collection jobs, \[Now Assist AI Agents\] Daily Data Collection and \[Now Assist AI Agents\] Periodic Data Collection, update the indicators.
 
 <table><thead><tr><th>
 
@@ -64,7 +64,7 @@ AI agent execution plan P95 latency
 
 </td><td>
 
-Time taken for 95% of AI agent executions plans in a system to be processed.
+Time taken for 95% of AI agent execution plans in a system to be processed.
 
 </td></tr><tr><td>
 
@@ -112,7 +112,7 @@ LLM P90 latency
 
 </td><td>
 
-Time taken for 90% of LLM requests in a system to be processed.
+Time taken for 90% of large language model \(LLM\) requests in a system to be processed.
 
 </td></tr><tr><td>
 
@@ -265,7 +265,7 @@ Description
 
 </td><td>
 
-Number of conversations in ServiceNow Otto panel or Virtual Agent with a defined AI agentic or agentic workflow divided by the total number of conversations.
+Number of conversations in ServiceNow Otto panel or Virtual Agent with a defined AI agent or agentic workflow divided by the total number of conversations.
 
 </td></tr><tr><td>
 
@@ -396,11 +396,11 @@ Average inferred CSAT for AI agents in last 7 days
 
 </td><td>
 
-Score card
+Gauge
 
 </td><td>
 
-AI-generated score estimating what a customer would rate the AI response. 1 being the user is extremely dissatisfied and 5 being the user is extremely satisfied with the interaction.
+AI-generated score estimating what a customer would rate the AI response. A score of 1 means the user is extremely dissatisfied with the interaction, and a score of 5 means the user is extremely satisfied.
 
 </td></tr><tr><td>
 
@@ -412,7 +412,7 @@ Pie chart
 
 </td><td>
 
-Execution tasks divided by status \(Success, Ongoing, Cancelled, Queued\).
+Execution tasks divided by status \(Success, Ongoing, Cancelled, Queued, Error\).
 
 </td></tr><tr><td>
 
@@ -424,7 +424,7 @@ Line graph
 
 </td><td>
 
-Number of errors seen by AI agents within the last 90 days broken down by week.
+Number of AI agent errors within the last 90 days, broken down by week.
 
 </td></tr><tr><td>
 
@@ -460,7 +460,7 @@ Pie chart
 
 </td><td>
 
-Execution plans divided by status \(Completed, Terminated, Wrap Up, or In Progress\)
+Execution plans divided by status \(Completed, Terminated, Wrap Up, or In Progress\).
 
 </td></tr><tr><td>
 
@@ -569,7 +569,7 @@ List
 
 </td><td>
 
-List of AI agent and tool executions. The list is broken down by AI agent and tool, and there are columns for each status \(Cancelled, Ongoing, Queued, and Success\).
+List of AI agent and tool executions. The list is broken down by type and target document, and there are columns for each status \(Cancelled, Error, Ongoing, Queued, and Success\) and the total count.
 
 </td></tr></tbody>
 </table><table><thead><tr><th>
@@ -622,15 +622,15 @@ Average time taken for a task to go from creation to closure with the involvemen
 
 </td></tr><tr><td>
 
-Inferred CSAT of AI agents
+Inferred CSAT for AI agents
 
 </td><td>
 
-Score card
+Gauge
 
 </td><td>
 
-Estimated CSAT score calculated using AI based on the subjective quality of the AI agents' responses. 1 being the user is extremely dissatisfied and 5 being the user is extremely satisfied with the interaction.
+Estimated customer satisfaction \(CSAT\) score calculated using AI based on the subjective quality of the AI agents' responses. A score of 1 means the user is extremely dissatisfied with the interaction, and a score of 5 means the user is extremely satisfied.
 
 </td></tr><tr><td>
 
@@ -638,11 +638,11 @@ Inferred Session CSAT
 
 </td><td>
 
-Score card
+Gauge
 
 </td><td>
 
-Estimated CSAT score calculated using AI based on the overall session interactions of a user. 1 being the user is extremely dissatisfied and 5 being the user is extremely satisfied with the interaction.
+Estimated CSAT score calculated using AI based on the overall session interactions of a user. A score of 1 means the user is extremely dissatisfied with the interaction, and a score of 5 means the user is extremely satisfied.
 
 </td></tr><tr><td>
 
@@ -658,7 +658,7 @@ Most common user intents as interpreted by the LLM. Intents are grouped by [Grou
 
 </td></tr><tr><td>
 
-Average AI agent CSAT by intent
+Average AI agent CSAT by intent when using agentic solutions
 
 </td><td>
 
@@ -710,7 +710,7 @@ AI agent resolved the users request
 
 </td><td>
 
-Score card
+Bar chart
 
 </td><td>
 
@@ -734,7 +734,7 @@ AI agent empathy
 
 </td><td>
 
-Score card
+Bar chart
 
 </td><td>
 
@@ -766,7 +766,7 @@ Top 10 agentic workflows by highest CSAT score.
 
 </td></tr><tr><td>
 
-Bottom 10 agentic workflows with highest session CSAT
+Bottom 10 agentic workflows with lowest session CSAT
 
 </td><td>
 
@@ -790,7 +790,7 @@ Top 10 AI agents by highest CSAT score.
 
 </td></tr><tr><td>
 
-Bottom 10 AI agents with highest session CSAT
+Bottom 10 AI agents with lowest session CSAT
 
 </td><td>
 
@@ -851,7 +851,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Sum of AI agent assists
+Sum of AI agents assists
 
 </td><td>
 
@@ -875,7 +875,7 @@ Totals and percentages of assists divided by tier. An assist is marked as small 
 
 </td></tr><tr><td>
 
-Count of AI agent executions per assist tier.
+Count of AI agent executions per assist tier
 
 </td><td>
 
@@ -903,7 +903,7 @@ Sum of AI agents assists
 
 </td><td>
 
-Bar chart
+Line chart
 
 </td><td>
 
@@ -923,7 +923,7 @@ Count of assists used by AI agents broken down by assist tier and day.
 
 </td></tr><tr><td>
 
-Count of AI agent executions per agentic workflow
+Sum of AI agent assists per agentic workflow
 
 </td><td>
 
@@ -1072,7 +1072,7 @@ Agentic workflow latency \(daily average\)
 
 </td><td>
 
-Table
+Heat map
 
 </td><td>
 
@@ -1168,7 +1168,7 @@ AI agent latency \(daily average\)
 
 </td><td>
 
-Table
+Heat map
 
 </td><td>
 
@@ -1212,7 +1212,7 @@ Time in seconds of 99% of tool executions in a system to be processed.
 
 </td></tr><tr><td>
 
-Total tools executed per hour
+Total tool executions per hour
 
 </td><td>
 
@@ -1264,7 +1264,7 @@ Tool latency \(daily average\)
 
 </td><td>
 
-Table
+Heat map
 
 </td><td>
 
@@ -1316,7 +1316,7 @@ Line chart
 
 </td><td>
 
-Tool latency within the time filter. Uses 3 different indicators: P90 tracks the fastest 90% of executions, P95 tracks the fastest 95% of executions, and P99 tracks the fastest 99% of executions.
+LLM latency within the time filter. Uses 3 different indicators: P90 tracks the fastest 90% of executions, P95 tracks the fastest 95% of executions, and P99 tracks the fastest 99% of executions.
 
 </td></tr><tr><td>
 
@@ -1328,7 +1328,7 @@ Line chart
 
 </td><td>
 
-Tool latency over time by week. Uses 3 different indicators: P90 tracks the fastest 90% of executions, P95 tracks the fastest 95% of executions, and P99 tracks the fastest 99% of executions.
+LLM latency over time by week. Uses 3 different indicators: P90 tracks the fastest 90% of executions, P95 tracks the fastest 95% of executions, and P99 tracks the fastest 99% of executions.
 
 </td></tr><tr><td>
 
@@ -1353,31 +1353,6 @@ Bar chart
 </td><td>
 
 Visualization of what time of day LLM calls have been made and experienced an error by hour.
-
-</td></tr></tbody>
-</table><table><thead><tr><th>
-
-Name
-
-</th><th>
-
-Type
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Agentic workflow errors
-
-</td><td>
-
-List
-
-</td><td>
-
-List of agentic workflow errors.
 
 </td></tr></tbody>
 </table>For more information on security controls for agentic AI, see [Security for AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-security-implementation.md).
@@ -1412,11 +1387,11 @@ Total blocked executions
 
 </td><td>
 
-List
+Bar chart
 
 </td><td>
 
-List of executions blocked.
+Number of blocked executions over time.
 
 </td></tr><tr><td>
 
@@ -1424,11 +1399,11 @@ Top agentic workflows with blocked executions
 
 </td><td>
 
-List
+Bar chart
 
 </td><td>
 
-List of agentic workflows with the most blocked executions.
+Agentic workflows with the most blocked executions.
 
 </td></tr><tr><td>
 
@@ -1436,11 +1411,11 @@ Top AI agents with blocked executions
 
 </td><td>
 
-List
+Bar chart
 
 </td><td>
 
-List of AI agents with the most blocked executions.
+AI agents with the most blocked executions.
 
 </td></tr><tr><td>
 
@@ -1452,7 +1427,7 @@ Score card
 
 </td><td>
 
-Total number of agentic workflows missing an ACL for user access.
+Total number of agentic workflows missing an access control list \(ACL\) for user access.
 
 </td></tr><tr><td>
 
@@ -1492,7 +1467,7 @@ Total number of AI agents missing an ACL for user access.
 
 </td></tr><tr><td>
 
-AI agent ACLs
+AI Agents ACLs
 
 </td><td>
 
@@ -1540,7 +1515,7 @@ List of agentic workflows without roles identified for role masking and data acc
 
 </td></tr><tr><td>
 
-AI agents without role masking
+AI Agents without role masking
 
 </td><td>
 
@@ -1552,7 +1527,7 @@ Total number of AI agents without roles identified for role masking and data acc
 
 </td></tr><tr><td>
 
-AI agents without role masking
+AI Agents without role masking
 
 </td><td>
 

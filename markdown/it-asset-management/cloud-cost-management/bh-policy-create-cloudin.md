@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Improve resource usage with Business hours, Use, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define or update a Business hours policy
@@ -18,11 +20,13 @@ A Business hours job applies policies to identify resources running outside the 
 
 ## Before you begin
 
-**Important:** Starting with Cloud Cost Management v11.0.0, the `sn_change_write` role is no longer inherited by the insights\_admin and insights\_owner roles. Both roles now inherit the `sn_change_read` role instead. As a result, users with these roles can view change requests that are created when a recommendation is scheduled, but they can't create change requests directly. To schedule recommendations, configure a change creator user before using the Recommendations module. For more information, see [Configure a change creator user for Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/cloud-cost-management/configure-change-creator-ccm.md).
+**Important:** Starting with Cloud Cost Management v11.0.0, the `sn_change_write` role is no longer inherited by the insights\_admin and insights\_owner roles. Both roles now inherit the `sn_change_read` role instead. As a result, users with these roles can view change requests that are created when a recommendation is scheduled, but they can't create change requests directly. To schedule recommendations, configure a change creator user before using the Recommendations module. For more information, see [Create or migrate a change creator role for Cloud Cost Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/cloud-cost-management/configure-change-creator-ccm.md).
 
-Required: A cloud account \(parent account\) that has at least one service account or project that has associated datacenters.
+You must check the following conditions:
 
-A Billing Download Job must be defined.
+-   You must have a cloud account \(parent account\) that has at least one service account or project that has associated datacenters.
+-   Run Discovery for the cloud account before you create or activate a Business hours policy. If Discovery hasn't run, Business hours actions, such as stopping and starting VMs, fail.
+-   A Billing Download Job must be defined.
 
 Role required: insights\_admin \(sn\_clin\_core.insights\_admin\) or insights\_owner \(sn\_clin\_core.insights\_owner\) for owned service accounts.
 
@@ -170,7 +174,7 @@ The action to take on each resource that matches the policy. Business Hours oper
 
 -   Generate a recommendation to apply the specified business hours.
 -   Add the resource to the Business hours reports.
-
+ **Important:** You must configure the Change Management application for the Auto-approval and Manual approval policies to work. If it isn't set up, the schedule fails at the time of execution, and the policy doesn't take effect.
 
 </td></tr><tr><td>
 
@@ -191,7 +195,7 @@ The schedule that specifies the days of the week and times of day that the resou
 
 ## What to do next
 
-After you create or update a policy, select **Apply policies** to apply the created policy to a resource. This action also notifies you if enough recent billing data for AWS, Azure, or Google doesn't exist to apply the policy.
+After a Business hours policy is refreshed, check the status of the run on the Job executions page. The page shows whether or not the run succeeded. After you create or update a policy, select **Apply policies** to apply the created policy to a resource. This action also notifies you if enough recent billing data for AWS, Azure, or Google doesn't exist to apply the policy.
 
 **Parent Topic:**[Improve resource usage with Business hours](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/cloud-cost-management/improve-res-use-business.md)
 

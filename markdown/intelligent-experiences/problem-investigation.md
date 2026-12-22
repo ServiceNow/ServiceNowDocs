@@ -36,7 +36,7 @@ Because this agentic workflow analyzes problems and incidents related to those p
 
 ## Role filtering
 
-Required role: sn\_uxc\_gen\_ai.platform\_ai\_problem\_investigator
+Role required: sn\_uxc\_gen\_ai.platform\_ai\_problem\_investigator
 
 Agentic workflows and their AI agents use [role masking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-role-masking.md) to determine which users can access them. Ones installed with your applications have specific roles that come included with the application. If you select **Users with specific roles** for user access, you must configure the security controls to include these roles. For the instructions to change the security controls, see [Define security controls for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-controls-aw.md).
 
@@ -59,11 +59,11 @@ The first step of the guided setup includes a complete list of included AI agent
 
 ## In-product agentic AI and UI actions
 
-Agentic workflows can be accessed in the Core UI and in workspaces in the AI Activity panel. From there, you can track their progress, provide or review input, and see the results of the work performed. For more information, see [In-product agentic AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/in-product-agentic-ai.md) for more details about the AI Activity panel.
+By default, after the agentic workflow is activated, it is accessible in the ServiceNow Otto panel.
 
-To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow
+To enable users to access agentic workflows with UI actions, you can open the agentic workflow in AI Agent Studio and navigate to the **Select channels and access** step. You can select a UI action as a possible way to access the workflow.
 
-If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
+If you don't see your UI actions after configuring it in AI Agent Studio, ensure that the property **com.glide.agentic\_processes\_view.enabled** is set to `true`. See [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md).
 
 ## Testing the Investigate problems agentic workflow
 
@@ -83,7 +83,7 @@ The following table lists the agents that are used in the Investigate problems a
 
 **Important:** In the Define availability step of each AI agent's guided setup, make sure that the Status toggle is enabled to activate the AI agent.
 
-|AI agent name|AI agent description|Required role|
+|AI agent name|AI agent description|Role required|
 |-------------|--------------------|-------------|
 |Problem investigation AI agent|Identifies the root causes, performs an impact assessment, and plans resolutions.|sn\_uxc\_gen\_ai.platform\_ai\_problem\_investigator, itil|
 

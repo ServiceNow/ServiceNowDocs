@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-16"
 reading_time_minutes: 4
 breadcrumb: [Playbooks patterns, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Nested Playbooks

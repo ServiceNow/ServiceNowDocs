@@ -5,9 +5,13 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-business-management/components-installed-with-ewd.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Reference, SPM Enterprise-Wide Deployment, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Enterprise-Wide Deployment
@@ -21,6 +25,7 @@ The following roles are installed with Enterprise-Wide Deployment and govern par
 |Role title \[name\]|Description|
 |-------------------|-----------|
 |EWD Admin \[sn\_spm\_ewd.ewd\_admin\]|Can create and configure partitions. Users with this role can define partition criteria, associate a role with the partition, and manage all partition settings.|
+|EWD Read \[sn\_spm\_ewd.ewd\_read\]|Provides read access to partition-protected data. Included in the EWD Admin role and the IT demand user role. This role doesn't allow users to personalize forms, dictionaries, or choice lists.|
 |EWD PMO \[sn\_spm\_ewd.ewd\_pmo\]|Grants visibility across all partitions regardless of the assigned partition role. This role is intended for PMO users who require enterprise-wide visibility.|
 
 ## Tables installed

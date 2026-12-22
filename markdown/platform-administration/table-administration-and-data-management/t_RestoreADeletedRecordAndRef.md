@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Roll back and delete recovery, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Use the Deleted Records module to restore a deleted record
@@ -39,7 +41,7 @@ The instance can track deletions on any table, and references on audited tables,
 
 3.  Do one of the following to restore the record.
 
-<table id="choicetable_rxr_mx3_jdb"><tbody><tr><td id="d258010e128">
+<table id="choicetable_rxr_mx3_jdb"><tbody><tr><td id="d265213e130">
 
 **Undelete With Related**
 
@@ -47,7 +49,7 @@ The instance can track deletions on any table, and references on audited tables,
 
 Recovers the record and all cascaded deletes and other database actions that resulted from the delete.This option appears when a rollback context is available for the delete.
 
-</td></tr><tr><td id="d258010e140">
+</td></tr><tr><td id="d265213e142">
 
 **Recover entire operation**
 
@@ -55,7 +57,7 @@ Recovers the record and all cascaded deletes and other database actions that res
 
 If this record was deleted as part of another delete, all records from the parent delete are recovered including all cascaded deletes and other database actions that resulted from the parent delete. If this is the top level delete, then this is the same as **Undelete with Related**.This option appears when a rollback context is available for the delete.
 
-</td></tr><tr><td id="d258010e155">
+</td></tr><tr><td id="d265213e157">
 
 **Undelete Record**
 

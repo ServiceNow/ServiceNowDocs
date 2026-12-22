@@ -9,7 +9,10 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [record weights, weight assignment, conditions]
 breadcrumb: [Setting up Spotlight, Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create Spotlight criteria
@@ -54,7 +57,7 @@ Messages appear to inform you of the domain situation when you create Spotlight 
 
 3.  Select the **Criteria Type** to determine which records are assigned the specified weight.
 
-<table id="choicetable_gw3_tvp_bx"><tbody><tr><td id="d109778e159">
+<table id="choicetable_gw3_tvp_bx"><tbody><tr><td id="d112664e167">
 
 **Indicator**
 
@@ -62,7 +65,7 @@ Messages appear to inform you of the domain situation when you create Spotlight 
 
 Select an **Indicator** to assign the weight to all records included in that indicator. Optionally, select one or two breakdowns and elements to limit the records to only those records with the specified breakdown element values.
 
-</td></tr><tr><td id="d109778e171">
+</td></tr><tr><td id="d112664e179">
 
 **Query**
 

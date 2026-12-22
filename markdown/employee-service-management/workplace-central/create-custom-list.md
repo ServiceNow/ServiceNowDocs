@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating custom lists on Workplace Central, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom list based on a system table
@@ -75,15 +77,15 @@ Columns that are picked from the selected system table and displayed on the cust
 </td></tr></tbody>
 </table>6.  In the Add filters section, use the following options to filter and sort the records in your custom list.
 
-<table id="choicetable_gj5_lfs_z2c"><thead><tr><th align="left" id="d344701e211">
+<table id="choicetable_gj5_lfs_z2c"><thead><tr><th align="left" id="d351320e213">
 
 Option
 
-</th><th align="left" id="d344701e214">
+</th><th align="left" id="d351320e216">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d344701e220">
+</th></tr></thead><tbody><tr><td id="d351320e222">
 
 **Use existing filter**
 
@@ -91,7 +93,7 @@ Description
 
 Use an existing filter that is available with the selected Workplace Central list.
 
-</td></tr><tr><td id="d344701e232">
+</td></tr><tr><td id="d351320e234">
 
 **Save filter**
 
@@ -99,7 +101,7 @@ Use an existing filter that is available with the selected Workplace Central lis
 
 Save the current filter criteria.You can use saved filters for other custom lists. You can also grant permissions to other users to use the filter for their custom lists.
 
-</td></tr><tr><td id="d344701e243">
+</td></tr><tr><td id="d351320e245">
 
 **Refresh \(Update count\)**
 
@@ -107,7 +109,7 @@ Save the current filter criteria.You can use saved filters for other custom list
 
 Update the number of records based on the current filter criteria.
 
-</td></tr><tr><td id="d344701e252">
+</td></tr><tr><td id="d351320e254">
 
 **Editor**
 
@@ -115,7 +117,7 @@ Update the number of records based on the current filter criteria.
 
 Create condition sets for the filter criteria.
 
-</td></tr><tr><td id="d344701e262">
+</td></tr><tr><td id="d351320e264">
 
 **Sort by**
 

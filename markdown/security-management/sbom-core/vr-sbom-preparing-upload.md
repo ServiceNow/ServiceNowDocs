@@ -7,9 +7,13 @@ release: brazil
 product: SBOM Core
 classification: sbom-core
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-06-25"
 reading_time_minutes: 5
 breadcrumb: [Uploading and viewing your SBOM files in the SBOM Workspace, Software Bill of Materials, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Uploading Software Bill of Materials files using a REST API
@@ -26,7 +30,7 @@ This API is used for uploading and ingesting an SBOM file \(CycloneDX/SPDX\) int
 
 Version 4.0 of SBOM Core supports:
 
--   XML and JSON in CycloneDx \(versions 1.5 - 1.6\).
+-   XML and JSON in CycloneDx \(versions 1.4 - 1.6\).
 -   JSON in SPDX \(versions 2.2-2.3\)
 -   **Note:** Files over 32 MB might not load properly.
 
@@ -68,12 +72,12 @@ All the following request parameters are optional; the request body is the SBOM 
 -   buildId
 -   lifecycleStage
 
-In addition, if 'requestedBy' is 'devops', data for fetchVulenrabilityInfo, and fetchPackageInfo is included.
+In addition, if 'requestedBy' is 'devops', data for fetchVulnerabilityInfo, and fetchPackageInfo is included.
 
 -   buildId- string you send
 -   lifecycleStage- two values, production or pre\_production
--   fetchVulenrabilityInfo- t/f
--   fetchPackageInfo-t/f
+-   fetchVulnerabilityInfo- true or false
+-   fetchPackageInfo- true or false
 
 |Request parameters|Possible values|Description|
 |------------------|---------------|-----------|
@@ -84,8 +88,8 @@ In addition, if 'requestedBy' is 'devops', data for fetchVulenrabilityInfo, and 
 |requestedBy|A tool, or name of a methodology, Jenkins. If you use "devops", buildId and lifecycleStage are mandatory.|Upload requested by|
 |buildId|A string requester sends.|Build ID of the SBOM build.|
 |lifecycleStage|production or pre\_production|Life cycle stage of the entity.|
-|fetchVulenrabilityInfo|t/f|If true, triggers vulnerability intelligence integration.|
-|fetchPackage Info|t/f|If true, triggers package intelligence integration.|
+|fetchVulnerabilityInfo|true or false|If true, triggers vulnerability intelligence integration.|
+|fetchPackageInfo|true or false|If true, triggers package intelligence integration.|
 
 Upload API Response: included 'status' success/fail, 'message' \(string\), 'bomRecordId' \(this is the sys id of the SBOM that is returned through the upload API for a successful SBOM upload\).
 
@@ -136,7 +140,7 @@ Status API default response example.
 }
 ```
 
-Status API response with additional parameters example. If you requested fetchVulenrabilityInfo for that SBOM, you get the vulnerability breakdown as part of the response.
+Status API response with additional parameters example. If you requested fetchVulnerabilityInfo for that SBOM, you get the vulnerability breakdown as part of the response.
 
 ```
 
@@ -195,19 +199,19 @@ After an SBOM is successfully processed, where you view the uploaded records dep
 
 Version 4.0 of SBOM Core supports:
 
--   XML and JSON in CycloneDx \(versions 1.5 - 1.6\).
+-   XML and JSON in CycloneDx \(versions 1.4 - 1.6\).
 -   JSON in SPDX \(versions 2.2-2.3\)
 -   **Note:** Files over 32 MB might not load properly.
 
 
-Starting with v4.0 of SBOM Core, the following enhancements were made to support CycloneDx standards for versions 1.5 - 1.6:
+Starting with v4.0 of SBOM Core, the following enhancements were made to support CycloneDx standards for versions 1.4 - 1.6:
 
 -   Import additional information in CycloneDX SBOM files with the \(sn\_sbom\_core.collect\_properties\) property. This property is deactivated by default. Activate the property to import information that is generally not supported. Any information imported from these properties is uploaded to the SBOM Component Property \[sn\_sbom\_comp\_property\] table for the following:
     -   Uploaded SBOM files
     -   Metadata
     -   Individual vulnerabilities
     -   Components
--   View imported component data for declared and concluded licenses for SBOM files in versions 1.5 and later of CycloneDX in two new license fields:
+-   View imported component data for declared and concluded licenses for SBOM files in versions 1.4 and later of CycloneDX in two new license fields:
     -   **Declared**
     -   **Concluded**
 -   SBOM parsing support is extended for the following CycloneDX component types:
@@ -216,7 +220,7 @@ Starting with v4.0 of SBOM Core, the following enhancements were made to support
 
 Version 3.0 of SBOM Core supports:
 
--   XML and JSON in CycloneDx \(version 1.5 and later\).
+-   XML and JSON in CycloneDx \(up to and including version 1.4\).
 -   JSON in SPDX \(up to and including v2.3\).
 
 If the calling user is successfully authenticated and has the sn\_sbom\_core.sbom\_ingest role in your ServiceNow instance, you can access the API from outside of your instance to upload the SBOM data.

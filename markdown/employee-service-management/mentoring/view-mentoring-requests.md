@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Mentoring, Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # View mentoring requests
@@ -28,15 +30,15 @@ Role required: none
 
 2.  In the **Mentoring requests** section, you can choose to view information from the following information.
 
-<table id="choicetable_r4r_sx1_d1c"><thead><tr><th align="left" id="d662576e90">
+<table id="choicetable_r4r_sx1_d1c"><thead><tr><th align="left" id="d677361e92">
 
 Option
 
-</th><th align="left" id="d662576e93">
+</th><th align="left" id="d677361e95">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d662576e99">
+</th></tr></thead><tbody><tr><td id="d677361e101">
 
 **Requests from others**
 
@@ -49,7 +51,7 @@ View a list of requests you have received from others. You can use the **Viewing
 -   All
 
 
-</td></tr><tr><td id="d662576e128">
+</td></tr><tr><td id="d677361e130">
 
 **Your requests**
 

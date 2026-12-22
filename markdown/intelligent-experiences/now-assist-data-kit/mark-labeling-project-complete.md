@@ -25,7 +25,7 @@ Role required: sn\_data\_kit.admin
 
 When you mark a project complete, every task is published, including tasks that labelers haven't finished. The results are added to a new dataset and a new data collection, and the collection is published so that it's ready for evaluation. After you mark a project complete, you can't change it.
 
-**Important:**
+**Warning:**
 
 Mark the project complete only after labelers finish their tasks. Unfinished tasks are added to the new data collection without ground truth values.
 

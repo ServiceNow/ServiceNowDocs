@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 9
+keywords: [ArcSight ESM, field mapping, integration profile]
 breadcrumb: [Map event fields, Use, Set up instance, ArcSight ESM Event Ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create mappings for ArcSight ESM event ingestion integration
@@ -129,15 +134,15 @@ Create custom mappings by adding or removing the fields on the mapping grid on t
 
 10. Choose one to continue with the profile configuration.
 
-<table id="choicetable_ov3_gbq_nkb"><thead><tr><th align="left" id="d191964e444">
+<table id="choicetable_ov3_gbq_nkb"><thead><tr><th align="left" id="d196871e454">
 
 Option
 
-</th><th align="left" id="d191964e447">
+</th><th align="left" id="d196871e457">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d191964e453">
+</th></tr></thead><tbody><tr><td id="d196871e463">
 
 ** **
 
@@ -145,7 +150,7 @@ Description
 
  
 
-</td></tr><tr><td id="d191964e460">
+</td></tr><tr><td id="d196871e470">
 
 **Continue**
 
@@ -153,7 +158,7 @@ Description
 
 The Mapping form is displayed. **Preview** is selected on the progress bar. The next step is to preview the fields you mapped on a SIR security incident.
 
-</td></tr><tr><td id="d191964e477">
+</td></tr><tr><td id="d196871e487">
 
 **Update**
 
@@ -161,7 +166,7 @@ The Mapping form is displayed. **Preview** is selected on the progress bar. The 
 
 Your data is saved and the ArcSight ESM Event Profiles list is displayed.
 
-</td></tr><tr><td id="d191964e489">
+</td></tr><tr><td id="d196871e499">
 
 **Previous**
 
@@ -169,7 +174,7 @@ Your data is saved and the ArcSight ESM Event Profiles list is displayed.
 
 The Correlation Event Selection form is displayed.
 
-</td></tr><tr><td id="d191964e499">
+</td></tr><tr><td id="d196871e509">
 
 **Delete**
 

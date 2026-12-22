@@ -1,16 +1,16 @@
 ---
-title: Deprecation information for all Brazil features and products
+title: What's deprecated
 description: Cumulative release notes summary on deprecation information for Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-deprecated-info.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-15"
 reading_time_minutes: 27
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Release summaries]
 ---
 
-# Deprecation information for all Brazil features and products
+# What's deprecated
 
 Cumulative release notes summary on deprecation information for Brazil features and products.
 
@@ -288,6 +288,17 @@ There are no deprecated or removed features in this release.
 
 </td></tr><tr><td>
 
+Flows, subflows, and actions
+
+</td><td>
+
+-   **Pull Traceloop Guardrail Spans deprecated**
+
+The Flow Designer action Pull Traceloop Guardrail Spans is deprecated. In Flow Designer, the action appears inactive. It isn't deleted, so existing flows that reference it still find it.
+
+
+</td></tr><tr><td>
+
 Goal Framework for SPM
 
 </td><td>
@@ -339,6 +350,11 @@ Starting with the Brazil release, User Registration Request plugin \(com.snc.use
 Impact
 
 </td><td>
+
+-   **Accelerators retired in this release**
+
+The CoEI Maturity Assessment and Jumpstart Your ServiceNow Otto for Document Intelligence accelerators are retired.
+
 
 -   **Accelerators retired in this release**
 
@@ -444,7 +460,7 @@ Starting with the September 2026 release, Gemma 4 joins our growing portfolio of
 
 -   **Process Mining**
 
-Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) documentation.
+Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md) documentation.
 
 
 </td></tr><tr><td>
@@ -494,7 +510,7 @@ Starting Brazil release, Planning console is deprecated and is no longer support
 
 -   **Process Mining**
 
-Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) documentation.
+Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md) documentation.
 
 -   **Now LLM Service**
 
@@ -636,6 +652,8 @@ ServiceNow Otto for Virtual Agent
 
 </td><td>
 
+-   ****
+
 -   **Agentic support page**
 
 The **Agentic support** page has been deprecated for ServiceNow Otto for Virtual Agent and ServiceNow Otto panel - Platform. There is no loss of functionality previously provided by the **Agentic support** page. By default, all existing assistants operate in agentic mode. The **Prioritize AI agents during skills discovery** option is available when configuring [additional chat features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/additional-chat-features.md).
@@ -693,11 +711,6 @@ ServiceNow Vault
 
 </td><td>
 
--   **Code Signing in Vault Suite**
-
-Code Signing is no longer included in Vault Suite. Installing Vault Suite doesn't install Code Signing. On instances that already have Code Signing, it no longer appears in Vault Console.
-
-
 -   **Now LLM Service**
 
 Starting with the September 2026 release, Gemma 4 joins our growing portfolio of open-weight models available through Now LLM Service. The latest industry advancements are available alongside sovereignty-focused options. All models are hosted and governed by ServiceNow with the same infrastructure and data protections. Older models will remain available for existing published AI skills, agents, and agentic workflows, but will no longer be available for new development or configuration. For details, see the [KB3066214: ServiceNow Otto Model Upgrades](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214) article in the Now Support Knowledge Base.
@@ -715,7 +728,7 @@ Starting with the September 2026 release, Gemma 4 joins our growing portfolio of
 
 -   **Process Mining**
 
-Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) documentation.
+Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md) documentation.
 
 
 </td></tr><tr><td>
@@ -828,5 +841,5 @@ Starting with the Brazil release, the Vulnerability Response Integration with Cl
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

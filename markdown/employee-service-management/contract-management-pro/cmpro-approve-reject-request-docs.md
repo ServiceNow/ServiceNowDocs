@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Initiate ad hoc approval, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Approve or reject a contract document
@@ -26,15 +28,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 1.  Open the approval record from the email notification, Self-Service, or Employee Center portal.
 
-<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d209274e56">
+<table id="choicetable_ix4_gbl_trb"><thead><tr><th align="left" id="d213255e58">
 
 Options
 
-</th><th align="left" id="d209274e59">
+</th><th align="left" id="d213255e61">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d209274e65">
+</th></tr></thead><tbody><tr><td id="d213255e67">
 
 **From the email notification**
 
@@ -42,7 +44,7 @@ Steps
 
 Click the link in the email to open the record that needs approval.
 
-</td></tr><tr><td id="d209274e74">
+</td></tr><tr><td id="d213255e76">
 
 **From Self-Service**
 
@@ -52,7 +54,7 @@ Click the link in the email to open the record that needs approval.
 2.  In the My Approvals list, click a record to open for approval.
 
 
-</td></tr><tr><td id="d209274e104">
+</td></tr><tr><td id="d213255e106">
 
 **From Employee Center**
 

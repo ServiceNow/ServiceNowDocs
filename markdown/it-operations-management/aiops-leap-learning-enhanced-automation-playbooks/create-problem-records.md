@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create LEAP problem records
@@ -54,8 +56,8 @@ The automated data transfer is characterized with:
 
 4.  Select **Actions** &gt; ******Create problem record** button to create a record for further in-depth analysis.
 
-    \[Omitted image "create-leap-problem-record-updated.png"\] Alt text: Create problem records
+    \[Omitted image "create-leap-problem-record-updated.png"\] Alt text: Create problem record using Actions button
 
-    Another option is to invoke the LEAP AI agent by selecting the \[Omitted image "ask-Otto-button.png"\] Alt text: Ask Otto Ask Otto button and creating problem record.
+    Another option is to invoke the LEAP AI agent by selecting the \[Omitted image "ask-Otto-button.png"\] Ask Otto button and creating problem record.
 
 

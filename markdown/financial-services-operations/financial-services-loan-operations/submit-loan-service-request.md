@@ -9,7 +9,9 @@ classification: financial-services-loan-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Submitting a loan service request, Use, Loan Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Submitting a loan service request, Manage loan service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a loan service request as a requester
@@ -37,15 +39,15 @@ Business customers and consumers can also submit loan service requests from the 
 
 3.  Create a loan request from the customer record or an interaction record.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d107495e117">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d109870e119">
 
 Option
 
-</th><th align="left" id="d107495e120">
+</th><th align="left" id="d109870e122">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d107495e126">
+</th></tr></thead><tbody><tr><td id="d109870e128">
 
 **Personal loan service request for a consumer**
 
@@ -55,7 +57,7 @@ Steps
 2.  Click the customer record that you want to open.
 
 
-</td></tr><tr><td id="d107495e153">
+</td></tr><tr><td id="d109870e155">
 
 **Business loan service request for a business customer**
 
@@ -65,7 +67,7 @@ Steps
 2.  Click the customer record that you want to open.
 
 
-</td></tr><tr><td id="d107495e183">
+</td></tr><tr><td id="d109870e185">
 
 **Loan service request from an interaction record**
 

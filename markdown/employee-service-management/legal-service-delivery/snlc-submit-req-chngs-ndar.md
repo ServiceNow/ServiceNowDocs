@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reviewing and finalizing a self-served contract document, Work on NDA legal requests, Non-disclosure agreement requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review a contract document in Employee Center
@@ -40,15 +42,15 @@ Role required: sn\_cm\_core.contract\_user and sn\_lg\_ops.legal\_user
 
 5.  Access the contract document.
 
-<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d161602e133">
+<table id="choicetable_vxh_nwf_t1c"><thead><tr><th align="left" id="d164740e135">
 
 Location
 
-</th><th align="left" id="d161602e136">
+</th><th align="left" id="d164740e138">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d161602e142">
+</th></tr></thead><tbody><tr><td id="d164740e144">
 
 **From internal storage**
 
@@ -59,7 +61,7 @@ Action
 3.  Select **Preview** to view the document.
 
 
-</td></tr><tr><td id="d161602e169">
+</td></tr><tr><td id="d164740e171">
 
 **From external storage**
 
@@ -70,15 +72,15 @@ Select the link in the **URL** column. The document opens from the external stor
 </td></tr></tbody>
 </table>6.  Review the contract document.
 
-<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d161602e193">
+<table id="choicetable_h24_1ps_2bc"><thead><tr><th align="left" id="d164740e195">
 
 Review result
 
-</th><th align="left" id="d161602e196">
+</th><th align="left" id="d164740e198">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d161602e202">
+</th></tr></thead><tbody><tr><td id="d164740e204">
 
 **No change is required**
 
@@ -86,7 +88,7 @@ Action
 
 Send the document for signature. For more information, see [Send a non-disclosure agreement document for signature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/legal-service-delivery/snlc-send-doc-sign-nda.md).
 
-</td></tr><tr><td id="d161602e220">
+</td></tr><tr><td id="d164740e222">
 
 **Changes are required**
 

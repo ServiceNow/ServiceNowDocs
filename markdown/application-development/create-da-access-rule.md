@@ -156,5 +156,3 @@ Execute adaptive desktop actions on your desktop. For more information, see [Exe
 
 Take manual control of automation during execution. For more information, see [Take control of AI Desktop Actions execution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/control_ai_desktop_actions_execution_adaptive.md).
 
-**Parent Topic:**[Controlling what AI Desktop Actions can access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/security_policy_governance_concept.md)
-

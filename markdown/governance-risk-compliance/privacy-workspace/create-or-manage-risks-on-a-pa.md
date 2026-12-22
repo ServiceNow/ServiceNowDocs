@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create or manage risks on a processing activity
@@ -39,15 +41,15 @@ You can add or manage risks to a processing activity in the following ways:
 
 4.  To add a risk to the processing activity, do one of the following.
 
-<table id="choicetable_ijw_qcj_qpb"><thead><tr><th align="left" id="d188548e109">
+<table id="choicetable_ijw_qcj_qpb"><thead><tr><th align="left" id="d190722e111">
 
 Option
 
-</th><th align="left" id="d188548e112">
+</th><th align="left" id="d190722e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d188548e118">
+</th></tr></thead><tbody><tr><td id="d190722e120">
 
 **To create a risk**
 
@@ -55,7 +57,7 @@ Description
 
 Click **New** and fill in the form.For details see, [Create a risk](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/t_CreateRisk.md).
 
-</td></tr><tr><td id="d188548e140">
+</td></tr><tr><td id="d190722e142">
 
 **To add a risk by using the existing risk statement**
 
@@ -66,7 +68,7 @@ Click **New** and fill in the form.For details see, [Create a risk](https://raw.
 3.  Click **Add**.
 
 
-</td></tr><tr><td id="d188548e167">
+</td></tr><tr><td id="d190722e169">
 
 **To select a risk from the list of recommended risks**
 

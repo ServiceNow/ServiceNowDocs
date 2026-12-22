@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloud Account Management ACL groups, roles, and responsibilities
@@ -38,8 +40,8 @@ ITOM Cloud Account Management requester group
 
 </td><td>
 
--   Initiates cloud account requests: Triggers the process for creating cloud accounts and provides the information for creating the account.
--   Manages account status: Requests suspension or reactivation of cloud accounts.
+-   Triggers the process for creating cloud accounts and provides the information for creating the account.
+-   Requests suspension or reactivation of cloud accounts.
 
 </td></tr><tr><td>
 
@@ -105,9 +107,9 @@ ITOM Cloud Account Management admin group
 
 -   Verifies that Cloud Account Management configurations are consistent and aligned with both cloud provider configurations and Terraform configurations.
 -   Provisions cloud accounts.
--   Troubleshoots provisioning issues: Diagnoses and resolves any problems encountered during cloud account provisioning.
+-   Diagnoses and resolves any problems encountered during cloud account provisioning.
 -   Customizes data certification policies to meet specific organizational requirements.
--   Oversees all cloud accounts, including CW-managed and on-boarded accounts, guaranteeing centralized control and visibility.
+-   Oversees all cloud accounts, including CW-managed and on-boarded accounts, for centralized control and visibility.
 
 </td></tr></tbody>
 </table>To return to the main topic, see [Exploring Cloud Account Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/exploring-cam.md).

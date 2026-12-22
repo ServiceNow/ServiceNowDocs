@@ -1,6 +1,6 @@
 ---
-title: Microsoft Core License Optimization Reports fields
-description: Field descriptions for the Microsoft Core License Optimization Reports \[samp\_ms\_optimization\_report\] table.
+title: Microsoft core license optimization reports
+description: Compares current Microsoft core-based license consumption and costs with recommended and conservative scenarios to identify potential savings.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.html
 release: brazil
@@ -8,13 +8,20 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
+keywords: [Microsoft Core License Optimization Report, Microsoft licensing, core-based licensing, license optimization, license consumption layer, physical host, cluster, standalone host, virtual machines, host affinity, conservative license consumption, recommended license consumption, potential savings, realized savings]
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Microsoft Core License Optimization Reports fields
+# Microsoft core license optimization reports
 
-Field descriptions for the Microsoft Core License Optimization Reports \[samp\_ms\_optimization\_report\] table.
+Compares current Microsoft core-based license consumption and costs with recommended and conservative scenarios to identify potential savings.
+
+**Note:** To view this report, activate the Software Asset Management Professional plugin \(com.snc.samp\). The Microsoft licensing optimization is automatically included in this plugin.
+
+The Microsoft Core License Optimization Report is available only in the Software Asset Workspace. To view this report, navigate to **Workspaces** &gt; **Software Asset Workspace**. From the Software Asset Workspace, navigate to **License usage** &gt; **Reports** &gt; **Microsoft Core License Optimization Report**.
 
 <table id="table_aly_wb4_gbc"><thead><tr><th>
 
@@ -38,7 +45,7 @@ Cluster/Host Type
 
 </td><td>
 
-Indicates whether the recommended licensing optimization applies to a cluster or a standalone physical host.
+Whether the recommended licensing optimization applies to a cluster or a standalone physical host.
 
 </td></tr><tr><td>
 
@@ -62,7 +69,7 @@ Host Affinity Configured
 
 </td><td>
 
-Indicates if host affinity rules are configured for the cluster.**Note:** Host affinity rules are applicable to clusters only. If the **Cluster/Host Type** field is set to **Cluster**, this field can be set to either **true** or **false**. If the **Cluster/Host Type** field is set to **Standalone Host**, this field is automatically set to **false**.
+Whether host affinity rules are configured for the cluster.**Note:** Host affinity rules are applicable to clusters only. If the **Cluster/Host Type** field is set to **Cluster**, this field can be set to either **true** or **false**. If the **Cluster/Host Type** field is set to **Standalone Host**, this field is automatically set to **false**.
 
 </td></tr><tr><td>
 
@@ -70,7 +77,8 @@ Number of Hosts
 
 </td><td>
 
-Number of physical hosts. If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to **1**. If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the total number of physical hosts within the cluster.
+Number of physical hosts.-   If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to **1**.
+-   If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the total number of physical hosts within the cluster.
 
 </td></tr><tr><td>
 
@@ -78,7 +86,8 @@ Host Cores
 
 </td><td>
 
-Number of cores within each CPU that is assigned to your physical hosts. If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to the number of cores within each CPU that is assigned to the standalone physical host. If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the number of cores within each CPU that is assigned to a physical host within the cluster.
+Number of cores within each CPU that is assigned to your physical hosts.-   If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to the number of cores within each CPU that is assigned to the standalone physical host.
+-   If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the number of cores within each CPU that is assigned to a physical host within the cluster.
 
 </td></tr><tr><td>
 
@@ -94,7 +103,8 @@ VM Cores
 
 </td><td>
 
-Number of virtual cores within each virtual CPU \(vCPU\) that is assigned to your VMs. If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to the number of virtual cores within each vCPU that is assigned to the VMs on the standalone physical host. If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the number of virtual cores within each vCPU that is assigned to the VMs within the cluster.
+Number of virtual cores within each virtual CPU \(vCPU\) that is assigned to your VMs.-   If the **Cluster/Host Type** field is set to **Standalone Host**, this field is set to the number of virtual cores within each vCPU that is assigned to the VMs on the standalone physical host.
+-   If the **Cluster/Host Type** field is set to **Cluster**, this field is set to the number of virtual cores within each vCPU that is assigned to the VMs within the cluster.
 
 </td></tr><tr><td>
 
@@ -190,7 +200,7 @@ Recommended License Applied
 
 </td><td>
 
-Indicates if the recommended licensing optimization has been implemented on the cluster or standalone physical host.
+Whether the recommended licensing optimization has been implemented on the cluster or standalone physical host.
 
 </td></tr><tr><td>
 
@@ -206,7 +216,7 @@ Has Allocation
 
 </td><td>
 
-Indicates if you have enough rights to allocate to the cluster or standalone physical host.
+Whether you have enough rights to allocate to the cluster or standalone physical host.
 
 </td></tr><tr><td>
 
@@ -230,7 +240,7 @@ Savings Achieved
 
 </td><td>
 
-Indicates if you have saved money by implementing the recommended licensing optimization.
+Whether you have saved money by implementing the recommended licensing optimization.
 
 </td></tr><tr><td>
 

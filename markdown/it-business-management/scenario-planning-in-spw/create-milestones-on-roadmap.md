@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add milestones for a roadmap
@@ -29,15 +31,15 @@ For the timeline of your portfolio plan or free-form roadmap, create milestones 
 
 1.  Navigate to **Workspaces** &gt; **Strategic Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d339009e98">
+<table id="choicetable_vwv_t4z_5wb"><thead><tr><th align="left" id="d348644e100">
 
 Roadmap type
 
-</th><th align="left" id="d339009e101">
+</th><th align="left" id="d348644e103">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d339009e107">
+</th></tr></thead><tbody><tr><td id="d348644e109">
 
 **Portfolio plan roadmap**
 
@@ -47,7 +49,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d339009e128">
+</td></tr><tr><td id="d348644e130">
 
 **Free-form roadmap**
 

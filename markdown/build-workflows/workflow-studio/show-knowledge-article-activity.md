@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2025-07-31"
 reading_time_minutes: 2
 breadcrumb: [Interactive activities, Playbooks reference, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Knowledge Article activity

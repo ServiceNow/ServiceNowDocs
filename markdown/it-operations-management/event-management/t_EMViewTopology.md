@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Alert impact calculation, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View an alert impact on CIs in a service map
@@ -35,15 +37,15 @@ You can open a service map from these places:
     2.  Next to the service, click **View Map**.
 2.  Do one or more of the following.
 
-<table><thead><tr><th align="left" id="d774140e130">
+<table><thead><tr><th align="left" id="d799346e132">
 
 Option
 
-</th><th align="left" id="d774140e133">
+</th><th align="left" id="d799346e135">
 
 action
 
-</th></tr></thead><tbody><tr><td id="d774140e139">
+</th></tr></thead><tbody><tr><td id="d799346e141">
 
 **View alerts for a CI by type and severity**
 
@@ -53,7 +55,7 @@ In the service map:1.  Click a CI tile.
 2.  Below the map, click the **Alerts** tab and review the listed alerts.
 
 
-</td></tr><tr><td id="d774140e160">
+</td></tr><tr><td id="d799346e162">
 
 **View changes to a CI in a discovered service**
 
@@ -63,7 +65,7 @@ In the service map:1.  Click a CI tile.
 2.  Below the map, click the **Changes** tab.
 
 
-</td></tr><tr><td id="d774140e181">
+</td></tr><tr><td id="d799346e183">
 
 **Show alert bindings to CIs**
 
@@ -74,7 +76,7 @@ In the service map:1.  Click a CI tile.
 3.  Below the map, click the **Affected CIs** tab.
 
 
-</td></tr><tr><td id="d774140e214">
+</td></tr><tr><td id="d799346e216">
 
 **View CI properties**
 
@@ -85,7 +87,7 @@ In the service map:1.  Click a CI tile.
 3.  If you want to view more detailed information, scroll to the end of the pane and click **Detailed Properties**.
 
 
-</td></tr><tr><td id="d774140e242">
+</td></tr><tr><td id="d799346e244">
 
 **Show the impact rules for a CI**
 
@@ -95,7 +97,7 @@ In the service map:1.  Click a CI that has a severity.
 2.  Below the service map, click the **Impact** tab and review the listed impact rules.
 
 
-</td></tr><tr><td id="d774140e263">
+</td></tr><tr><td id="d799346e265">
 
 **Show alert details for networks or storage for a service**
 
@@ -105,7 +107,7 @@ In the service map: 1.  Right-click a path between CIs.
 2.  Select **Show network path**or **Show storage path**.
 
 
-</td></tr><tr><td id="d774140e287">
+</td></tr><tr><td id="d799346e289">
 
 **Display additional information for CIs**
 
@@ -115,7 +117,7 @@ In the service map header: 1.  Click the additional actions menu icon \[Omitted 
 2.  You can select the **Map Indicators** for additional information that you want to view.
 
 
-</td></tr><tr><td id="d774140e313">
+</td></tr><tr><td id="d799346e315">
 
 **Remediate a CI**
 

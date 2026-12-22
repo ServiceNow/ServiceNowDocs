@@ -20,7 +20,7 @@ Role required: antivirus\_admin or admin
 
 ## About this task
 
-Antivirus Scanning is active by default in your instance, where it automatically scans attachments to identify any files that are infected by viruses. Configure the feature by ensuring the scan is enabled across your instance, and by identifying any tables that you want to exclude from the scan.
+Antivirus Scanning is active by default in your instance, where it automatically scans attachments to identify any files that are infected by viruses. Antivirus scanning can't be turned off on commercial instances. Configure the feature by identifying any tables that you want to exclude from the scan.
 
 ## Procedure
 
@@ -28,15 +28,15 @@ Antivirus Scanning is active by default in your instance, where it automatically
 
 2.  As you configure the feature, consider the following.
 
-<table id="choicetable_ezd_bvf_2gb"><thead><tr><th align="left" id="d127353e80">
+<table id="choicetable_ezd_bvf_2gb"><thead><tr><th align="left" id="d132214e82">
 
 Option
 
-</th><th align="left" id="d127353e83">
+</th><th align="left" id="d132214e85">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d127353e89">
+</th></tr></thead><tbody><tr><td id="d132214e91">
 
 **Enable Antivirus scanning**
 
@@ -44,7 +44,7 @@ Description
 
 Antivirus scanning is active and enabled on the instance by default, its toggle is set to the on position and appears green. **Note:** To set the property to be `false` contact customer support.
 
-</td></tr><tr><td id="d127353e106">
+</td></tr><tr><td id="d132214e105">
 
 **Allow attachments to be downloaded when Antivirus scanner is unavailable**
 
@@ -52,7 +52,7 @@ Antivirus scanning is active and enabled on the instance by default, its toggle 
 
 If this option is set to the on position, antivirus scanning is bypassed if the scanner times out, and a response can’t be obtained. In this situation, the file download proceeds without completing the scan. If the option is set to off, the file download is prohibited until the scan can complete successfully.
 
-</td></tr><tr><td id="d127353e115">
+</td></tr><tr><td id="d132214e114">
 
 **List of Tables Excluded**
 
@@ -71,12 +71,12 @@ Any file attachments associated with a table in this list are excluded from anti
 
     3.  In the **Attributes** tab, select **New**.
 
-    4.  Add `Exclude_from_antivirus_scan` in the Attributes field and enter `True` in the **Value** field.
+    4.  Add `exclude_from_antivirus_scan` in the Attributes field and enter `true` in the **Value** field.
 
     5.  Select **Submit**.
 
 
 ## Result
 
-Antivirus Scanning is enabled in your instance, and the **List of Tables Excluded** on the Antivirus Configuration page is populated with all the tables that you excluded from the scan.
+The **List of Tables Excluded** on the Antivirus Configuration page is populated with all the tables that you excluded from the scan.
 

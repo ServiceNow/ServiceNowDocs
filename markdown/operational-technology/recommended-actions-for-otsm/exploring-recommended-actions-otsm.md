@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Recommended Actions for OTSM, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Exploring Recommended Actions for Operational Technology Service Management \(OTSM\)
@@ -28,6 +30,8 @@ The workflow for Recommended Actions for OTSM includes the Use Context. Use the 
 
 -   **[Recommended Actions for Operational Technology Service Management \(OTSM\) overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/recommended-actions-for-otsm-overview.md)**  
 Recommended Actions for Operational Technology Service Management \(OTSM\) includes the following context components used to configure Recommended Actions for various records in the Industrial Workspace, including Operational Technology \(OT\) incidents.
+-   **[AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/exploring-ai-enhanced-ra-otsm.md)**  
+The AI Enhanced Recommended Actions for Operational Technology Service Management \(OTSM\) feature accesses external sources related to an Operational Technology \(OT\) incident, and contextualizes how the document is relevant to the incident.
 
 **Parent Topic:**[Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/recommended-actions-for-otsm.md)
 

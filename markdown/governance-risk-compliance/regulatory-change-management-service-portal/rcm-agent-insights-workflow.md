@@ -11,6 +11,8 @@ last_updated: "2025-11-10"
 reading_time_minutes: 6
 keywords: [Now Assist, regulatory analysis, agentic workflow, Integrated Risk Management]
 breadcrumb: [AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Get regulatory analysis agentic workflow
@@ -42,7 +44,7 @@ You can activate it by selecting **Get analysis** from the **Ask ServiceNow Otto
 
 By reducing manual research and supporting decision-making, the workflow helps organizations address compliance requirements across multiple regulatory frameworks while providing a structured approach for accuracy, scalability, and operational efficiency.
 
-For more information, see [Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/use-agentic-ai-in-risk-sustainability.md), [Activate the get regulatory analysis agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/activate-rcm-agent-workflow.md), and [Analyze and enrich regulatory alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/get-rcm-reg-insight.md).
+For more information, see [Use agentic AI in ServiceNow Otto for Integrated Risk Management \(IRM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/using-agentic-ai-workflows.md), [Activate the get regulatory analysis agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/activate-rcm-agent-workflow.md), and [Analyze and enrich regulatory alerts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/regulatory-change-management-service-portal/get-rcm-reg-insight.md).
 
 ## Benefits of the workflow
 

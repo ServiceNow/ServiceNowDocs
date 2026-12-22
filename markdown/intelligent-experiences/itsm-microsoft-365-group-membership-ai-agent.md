@@ -16,6 +16,8 @@ The agent helps users add or remove members of Microsoft 365 distribution list g
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 The agent helps the user add or remove members of a Microsoft 365 distribution list group.
 
 1.  Enter a query in natural language such as "Add Abel to ITSM group" to retrieve the details and understand the request.

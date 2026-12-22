@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Change owner of a scenario
@@ -47,15 +49,15 @@ Change the ownership of a published scenario to enable other space planners to i
 
     Follow any one of the following paths.
 
-<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d424022e159">
+<table id="choicetable_vtv_5nj_3vb"><thead><tr><th align="left" id="d432329e161">
 
 Path
 
-</th><th align="left" id="d424022e162">
+</th><th align="left" id="d432329e164">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d424022e168">
+</th></tr></thead><tbody><tr><td id="d432329e170">
 
 **From the Scenarios list section**
 
@@ -69,7 +71,7 @@ A list of all the scenarios created in the application are displayed.
 
 You can use the search and filter options on the list.
 
-</td></tr><tr><td id="d424022e193">
+</td></tr><tr><td id="d432329e195">
 
 **From the Buildings list section**
 

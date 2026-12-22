@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dex self service, device health check, check device health, device health check unavailable, device offline, employee center device health, virtual agent device health]
 breadcrumb: [Solve issues, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Using Digital End-user Experience Self-service

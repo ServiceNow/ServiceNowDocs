@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-11"
 reading_time_minutes: 2
-keywords: [How to bookmark a dashboard, How to favorite a dashboard]
+keywords: [dashboard bookmark, favorite dashboard]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Bookmark a Platform Analytics dashboard

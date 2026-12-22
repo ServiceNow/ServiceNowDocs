@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure a Case form view, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add the Internal User field to the Case form
@@ -38,5 +40,5 @@ With the Case Management Core plugin \(com.sn\_customerservice\), agents can cre
 **Related topics**  
 
 
-[Create and delete views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-delete-view.md)
+[bundle-platux.create-delete-view]
 

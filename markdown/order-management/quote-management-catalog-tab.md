@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/quote-management-catalog-tab.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add products to a quote
@@ -16,7 +18,7 @@ Use the Catalog tab in Quote Management to add products to your quote.
 
 ## Before you begin
 
-Role required: sales\_agent
+Role required: sn\_sales\_common.sales\_agent
 
 ## About this task
 

@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 2
 breadcrumb: [Manage anonymous safety concerns, Manage, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit an anonymous safety concern
@@ -20,27 +22,26 @@ Report a safety concern or observation without revealing your identity.
 
 Role required:
 
--   For **Employee Center**: sn\_ohs\_im.requestor
+-   For **Employee Center**: sn\_ohs\_im.reporter
 -   For **Anonymous Report Center**: None/Anonymous reporter
 
 ## About this task
 
-The **Anonymous report center** \[com.sn\_anonymous\_report\_center\] plugin must be installed to enable reporting a safety concern anonymously. For more information, see [Activate the Anonymous Report Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/arc-activate.md).
+The **Anonymous report center** \(com.sn\_anonymous\_report\_center\) plugin must be installed to enable reporting a safety concern anonymously. For more information, see [Activate the Anonymous Report Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/arc-activate.md).
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Self service** &gt; **Employee Center**.
 
-2.  In the Health and Safety tab
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety**, and then use one of the following options:
 
     -   Select the **Anonymously report a safety concern** quick link.
-    -   Select **Health and safety observations** and then select the **Anonymously report a safety concern** card.
-    -   Select the **Browse health and safety** button and then select the **Anonymously report a safety concern** card.
+    -   Select **Health and Safety Observations** and then select the **Anonymously report a safety concern** card.
 3.  Select **Continue** on the modal dialogue.
 
-    You are signed out of the Employee Center and signed into the **Anonymous Report Center** as a guest user.
+    You're signed out of the Employee Center and signed into the **Anonymous Report Center** as a guest user.
 
-4.  Select the **Submit an Anonymous Report** card and then select the **Health and safety concern** card.
+4.  Select the **Submit a report anonymously** card and then select the **Health and Safety Concern** card.
 
 5.  On the form, fill in the details.
 

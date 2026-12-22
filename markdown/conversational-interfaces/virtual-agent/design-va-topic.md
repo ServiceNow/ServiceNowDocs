@@ -11,6 +11,9 @@ last_updated: "2026-09-21"
 reading_time_minutes: 10
 keywords: [Virtual Agent, designer, design, topic, control, node, ServiceNow Otto, NLU, LLM, conversation]
 breadcrumb: [Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Designing a Virtual Agent topic

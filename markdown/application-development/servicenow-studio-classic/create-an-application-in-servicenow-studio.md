@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Applications in ServiceNow Studio, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an application in ServiceNow Studio
@@ -24,7 +28,7 @@ Role required: adminor Guided Application Creator roles
 
 ## About this task
 
-Use the following steps to create an app manually, or use Build Agent to create your app through conversational interaction. For more information, see [Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/build-agent-in-servicenow-studio.md).
+Use the following steps to create an app manually, or chat with Build Agent to create your app. For more information, see [Build Agent in ServiceNow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-studio-classic/build-agent-in-servicenow-studio.md).
 
 ## Procedure
 
@@ -32,7 +36,7 @@ Use the following steps to create an app manually, or use Build Agent to create 
 
 2.  Select either the create icon \[Omitted image "sn-studio-create-icon.png"\] Alt text: next to the Navigator panel or select **Create an app** under the Build Agent chat panel.
 
-    \[Omitted image "sn-studio-create-button-bs1.png"\] Alt text: Select Create in the activity bar to create an app manually, or start a conversation with Build Agent to create it using AI.
+    \[Omitted image "sn-studio-create-button-bs1.png"\] Alt text: Select Create in the activity bar to create an app manually, or start a chat with Build Agent to create it using AI.
 
 3.  Select **App** from the options that appear.
 
@@ -42,15 +46,15 @@ Use the following steps to create an app manually, or use Build Agent to create 
 
     **Note:** To browse completed apps for reference, select **Explore the App Gallery**. After signing in with your ServiceNow credentials, you can access a library of apps and app files.
 
-<table id="choicetable_tgq_ryl_m3c"><thead><tr><th align="left" id="d543807e197">
+<table id="choicetable_tgq_ryl_m3c"><thead><tr><th align="left" id="d500639e199">
 
 How to create
 
-</th><th align="left" id="d543807e200">
+</th><th align="left" id="d500639e202">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d543807e206">
+</th></tr></thead><tbody><tr><td id="d500639e208">
 
 **On your own**
 
@@ -58,17 +62,17 @@ Description
 
 Create the application independently, adding content and files of your choosing.Select **On your own** &gt; **Continue** and continue with step 5 in this procedure.
 
-</td></tr><tr><td id="d543807e226">
+</td></tr><tr><td id="d500639e228">
 
 **With ServiceNow Otto, which opens Build Agent**
 
 </td><td>
 
-Begin a conversation with Build Agent to create your application.Select **With ServiceNow Otto** &gt; **Start a chat**. The Build Agent chat panel opens. Select **Create an application** or describe what you want to build.
+Begin a chat with Build Agent to create your application.Select **With ServiceNow Otto** &gt; **Start a chat**. The Build Agent chat panel opens. Select **Create an application** or describe what you want to build.
 
 For more information, see [Create an application using Build Agent default mode](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-a-new-application-using-build-agent.md).
 
-</td></tr><tr><td id="d543807e275">
+</td></tr><tr><td id="d500639e277">
 
 **With Creator Studio**
 

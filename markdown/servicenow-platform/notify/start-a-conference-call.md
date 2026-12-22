@@ -34,7 +34,7 @@ Call participants can include:
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Initiate Conference Call** related link.
+3.  Select the **Initiate Conference Call** related link.
 
 4.  From the dialog box that appears, choose the **Conference Bridge** that you want to dial from.
 
@@ -50,28 +50,28 @@ Call participants can include:
 
 6.  To select ad-hoc participants,
 
-<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d174241e151">
+<table id="choicetable_b2f_p4c_lq"><tbody><tr><td id="d176631e151">
 
-**Click the reference lookup icon, and select the relevant user.**
+**Select the reference lookup icon, and select the relevant user.**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
-</td></tr><tr><td id="d174241e163">
+</td></tr><tr><td id="d176631e163">
 
 **Enter the participant's phone number**
 
 </td><td>
 
-Click **Add to selected**.
+Select **Add to selected**.
 
 </td></tr></tbody>
-</table>7.  After the participant list is finalized, click **Start Call**.
+</table>7.  After the participant list is finalized, select **Start Call**.
 
     The conference call starts and a **Conference call initiated** message is displayed at the top of the incident communication plan form. Each user is called and can accept the call to join the conference.
 
-8.  Click the **Conference call initiated** message to see details of that conference call.
+8.  Select the **Conference call initiated** message to see details of that conference call.
 
     When the final participant leaves the conference, the conference call closes.
 

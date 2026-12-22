@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Create or manage a control on a processing activity, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Delete a control from a processing activity
@@ -43,5 +45,5 @@ You can delete controls if the control objectives associated with those controls
 
 The selected controls are deleted from the processing activity.
 
-**Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
+**Parent Topic:**[Create or manage a control on a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/create-controls.md)
 

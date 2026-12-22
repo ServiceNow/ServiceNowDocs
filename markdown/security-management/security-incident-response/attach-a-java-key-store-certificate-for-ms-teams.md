@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use certificate for authentication, Establish Microsoft Teams Graph connection on ServiceNow AI Platform, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Attach a Java Key Store certificate for MS Teams
@@ -18,7 +22,7 @@ Enable the JWT Bearer Grant token authentication by attaching a valid Java Key S
 
 ## Before you begin
 
-Login to your ServiceNow instance to perform the following procedure.
+Log in to your ServiceNow instance to perform the following procedure.
 
 -   Valid Java Key Store certificate
 -   Role required: admin
@@ -37,9 +41,9 @@ Login to your ServiceNow instance to perform the following procedure.
 
     For more information, see [Configure OAuth application in Microsoft Azure](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/configure-oauth-application-in-microsoft-azure.md).
 
-5.  Click **Validate Stores/Certificates**.
+5.  Select **Validate Stores/Certificates**.
 
-6.  Click **Update**.
+6.  Select **Update**.
 
 
 **Parent Topic:**[Use certificate for authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/using-certificates-for-authentication.md)

@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 2
-breadcrumb: [Create product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+breadcrumb: [Create product offerings, Creating product offerings, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add related contracts to product offerings
@@ -20,22 +22,24 @@ Role required: sn\_prd\_pm.product\_catalog\_admin and sn\_prd\_pm.product\_cata
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** icon.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering that you’re working with.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the **Related Contracts** tab.
+3.  Navigate to **Offerings** &gt; **Product Offerings** and select the product offering that you’re working with.
 
-4.  Select **New**.
+4.  Select the **Related Contracts** tab.
 
-5.  On the form, fill in the fields.
+5.  Select **New**.
+
+6.  On the form, fill in the fields.
 
     |Field|Description|
     |-----|-----------|
     |Contract|Contract to add to the product offering. Select the contract from the list of contracts.|
     |Product offering|System-generated entry reflecting the product offering you’re working with.|
 
-6.  Select **Save**.
+7.  Select **Save**.
 
     The contract appears in the product offering under the **Related Contracts** tab. You can select the contract record to make further changes to the contract details.
 
@@ -49,10 +53,12 @@ Role required: sn\_prd\_pm.product\_catalog\_admin and sn\_prd\_pm.product\_cata
 -   [Create a product offering version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-create-new-version.md)
 -   [Create product offering relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-product-config-relationship-groups.md)
 
+**Parent Topic:**[Create product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-product-offering.md)
+
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

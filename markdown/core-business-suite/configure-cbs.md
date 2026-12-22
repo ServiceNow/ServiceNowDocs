@@ -45,8 +45,6 @@ Core Business Suite \(CBS\) is available in three subscription tiers. Depending 
 Core Business Suite provides two setup options for configuring Employee Slate as the default employee support portal. You can select any one according to your organizational requirement.
 -   **[Configure Core Business Suite using guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/config-cbs-using-guided-setup.md)**  
 Configure Core Business Suite business units using guided setup in the Configuration Console.
--   **[Configure Core Business Suite using Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/configure-cbs-using-now-assist.md)**  
-Configure Core Business Suite using a conversational interface provided by Now Assist.
 -   **[Groups in Core Business Suite module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/groups-cbs.md)**  
 Groups enable you to organize people for tasks and projects across Core Business Suite. Assign team members to access, create, and manage shared settings for one or more business units.
 -   **[Knowledge Base in Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/kb-cbs.md)**  

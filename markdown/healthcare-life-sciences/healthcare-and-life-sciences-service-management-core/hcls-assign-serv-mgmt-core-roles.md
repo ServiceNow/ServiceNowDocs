@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2023-08-03"
 reading_time_minutes: 3
 breadcrumb: [Configure, Healthcare and Life Sciences Service Management Core, Healthcare and Life Sciences Service Management, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign roles for Healthcare and Life Sciences Service Management Core users

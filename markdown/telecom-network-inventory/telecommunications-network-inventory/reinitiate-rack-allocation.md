@@ -7,8 +7,8 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Data center infrastructure rack allocation, Using Design &amp; Assign Network, Use, Telecommunications Network Inventory]
 ---
 
@@ -19,6 +19,8 @@ Re-initiate the **Find Allocation** action on a change request to find new racks
 ## Before you begin
 
 Role required: sn\_ni\_core.dc\_ops\_agent or sn\_ni\_core.inventory\_agent
+
+An administrator must activate the rack placement AI agent and the Racks Allocation Workflow. To activate them, see [Configure the rack allocation workflow for TNI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/configure-rack-allocation-workflow-tmt.md).
 
 ## About this task
 

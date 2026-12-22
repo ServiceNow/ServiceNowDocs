@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring a contact as a consumer, Configuring a Unified User, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting up a contact as a consumer
@@ -23,8 +25,9 @@ The following table describes the setup procedure for activating a unified consu
 |Task|Description|
 |----|-----------|
 |Update system property|Update the sn\_customerservice.consumer.allowed\_user\_types system property to display the customer\_contact extension records in the reference list. For more information, see [Activate Unified Consumer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-unified-consumer.md).|
-|Create and associate consumer user|Create and associate a contact with the consumer user. For more information, see [Create and associate a consumer user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/create-and-link-a-unified-consumer-user.md).|
-|Assign role to a contact|Assign role \(sn\_customerservice.consumer\) to a contact. For more information, see [Assign the consumer role to a contact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/assign-the-unified-consumer-role-to-a-contact.md).|
+|Create a contact|Create the contact record. For more information, see [Create customer contacts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/import-create-csm-contacts.md).|
+|Assign role to a contact|Assign the Consumer \(sn\_customerservice.consumer\) role to a contact. For more information, see [Assign the consumer role to a contact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/assign-the-unified-consumer-role-to-a-contact.md).|
+|Associate the contact with a consumer|Link the contact to an existing consumer record. For more information, see [Associate an existing contact user with a consumer record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-an-existing-contact-user-with-a-consumer-record.md).|
 
 **Related topics**  
 

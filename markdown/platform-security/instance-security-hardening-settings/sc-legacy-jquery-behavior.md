@@ -20,6 +20,8 @@ If **glide.jquery.legacy** is not set to the recommended value of **false**, the
 
 Ensure the property **glide.jquery.legacy** is set to **false**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

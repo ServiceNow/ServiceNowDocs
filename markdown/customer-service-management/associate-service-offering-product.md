@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Product models, Configure product data, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate services with product models
@@ -30,7 +32,7 @@ One product model can have multiple associated services.
 
 3.  Configure the form to display the Services related list.
 
-    For more information, see [Add a related list to a form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configure-form-layout.md).
+    For more information, see Add a related list to a form.
 
 4.  On the Services related list, click **New** or **Edit** to add an existing service offering to the product model.
 

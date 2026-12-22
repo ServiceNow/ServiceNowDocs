@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Importing historical metric data
@@ -16,11 +18,11 @@ Import historical metric data by using a pre-defined import template with instru
 
 ## Importing data and task creation
 
-The metric import process involves you downloading a template, filling it out with required data per the instructions, and you importing it back to the system. As shown in the following example, you can download the template by navigating to the list of Metric import templates, selecting the Metric data template, and then selecting the download icon \[Omitted image "download-icon.png"\] Alt text: Download icon. to download the Metric data upload template.xlsx file.
+The metric import process involves you downloading a template, filling it out with required data per the instructions, and you importing it back to the system. As shown in the following example, you can download the template by navigating to the list of Metric import templates, selecting the Manual or the Automated metric data template, and then selecting the download icon \[Omitted image "download-icon.png"\] Alt text: Download icon. to download the metric data template.xlsx file.
 
 \[Omitted image "metric-download-template.png"\] Alt text: Downloading the template. For the text description, refer to the text that preceded this example.
 
-You can import the completed template by navigating to the Metric import jobs list, selecting **New**, providing a name and description for the job, attaching the completed template by selecting the attachment icon \[Omitted image "attachment-icon.png"\] Alt text: Attachment icon., and then selecting the .xlsx file from your file browser. The following example shows an import job and how to attach the completed template.
+To import the completed template, you can navigate to the Metric import jobs list, select **New**, provide a name and description for the job, select the job type \(Manual or Automated\) that matches your template, and attach the completed template. You then upload the file and save the job. The following example shows an import job and how to attach the completed template.
 
 \[Omitted image "metric-import.png"\] Alt text: Importing the template. For the text description, refer to the text that preceded this example.
 

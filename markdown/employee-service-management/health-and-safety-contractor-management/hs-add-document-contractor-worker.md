@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage contractors, Health and Safety Contractor Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a document to a contractor worker
@@ -26,15 +28,15 @@ Role required: sn\_hs\_crm.contractor\_coordinator or sn\_ohs\_im.document\_writ
 
 2.  Open a contractor worker record to add the document to.
 
-<table id="choicetable_v4f_5dw_bdc"><thead><tr><th align="left" id="d450825e75">
+<table id="choicetable_v4f_5dw_bdc"><thead><tr><th align="left" id="d459755e77">
 
 Option
 
-</th><th align="left" id="d450825e78">
+</th><th align="left" id="d459755e80">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d450825e84">
+</th></tr></thead><tbody><tr><td id="d459755e86">
 
 **From a contractor company record**
 
@@ -46,7 +48,7 @@ Steps
 4.  In the **Workers** tab, select the worker from the list to add the document to.
 
 
-</td></tr><tr><td id="d450825e129">
+</td></tr><tr><td id="d459755e131">
 
 **From Health and Safety user profile list**
 

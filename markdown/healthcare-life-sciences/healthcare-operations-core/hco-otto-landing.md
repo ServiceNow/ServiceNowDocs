@@ -11,6 +11,8 @@ last_updated: "2026-10-02"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, Care Team Operations, agentic workflows]
 breadcrumb: [Explore, Healthcare Operations Core, Healthcare Operations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI in Care Team Operations

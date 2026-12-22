@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-04"
+reading_time_minutes: 2
+keywords: [Secureworks, installation, configuration]
 breadcrumb: [Setup instance, Secureworks CTP Ticket Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install and configure the ServiceNow application for the Secureworks CTP ticket ingestion integration
@@ -32,15 +37,15 @@ Role required: sn\_si.admin
 
 5.  In the dialog that is displayed, fill in the fields.
 
-<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d291399e148">
+<table id="choicetable_rrp_bwk_kdb"><thead><tr><th align="left" id="d300823e158">
 
 Field
 
-</th><th align="left" id="d291399e151">
+</th><th align="left" id="d300823e161">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d291399e157">
+</th></tr></thead><tbody><tr><td id="d300823e167">
 
 **Name**
 
@@ -48,7 +53,7 @@ Description
 
 Name of the Secureworks CTP instance used for the integration. You can enter only alphanumeric values and hyphens \(-\) in this field.
 
-</td></tr><tr><td id="d291399e172">
+</td></tr><tr><td id="d300823e182">
 
 **Description**
 
@@ -56,7 +61,7 @@ Name of the Secureworks CTP instance used for the integration. You can enter onl
 
 Enter a description for the user account.
 
-</td></tr><tr><td id="d291399e181">
+</td></tr><tr><td id="d300823e191">
 
 **Username**
 
@@ -64,11 +69,11 @@ Enter a description for the user account.
 
 Enter the username for the Secureworks CTP API account. Note that the username is case sensitive. To find the username, follow these steps:
 
--   Login to the Secureworks CTP portal.
+-   Log in to the Secureworks CTP portal.
 -   Navigate to **Account** &gt; **Account Management** &gt; **API Credentials**. The username is displayed on the API Credential page.
 
 
-</td></tr><tr><td id="d291399e219">
+</td></tr><tr><td id="d300823e229">
 
 **API Password**
 
@@ -76,7 +81,7 @@ Enter the username for the Secureworks CTP API account. Note that the username i
 
 Enter the Secureworks CTP API Password. To find the API Password, follow these steps:
 
--   Login to the Secureworks CTP portal.
+-   Log in to the Secureworks CTP portal.
 -   Navigate to **Account** &gt; **Account Management** &gt; **API Credentials**. The API Password is displayed on the API Credential page.
 For more information on how to obtain the username and API password, follow the steps in the Generating a Persistent API Key section of the Secureworks Ticketing API Guide.
 

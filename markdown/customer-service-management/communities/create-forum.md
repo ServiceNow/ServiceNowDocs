@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure community forums, Configuring communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a forum
@@ -79,7 +81,7 @@ The forum title is visible to registered community users. Community users must r
         -   **Permission**: **Question &amp; Answer Read**.
     3.  In the **Approval Flow for Membership** field, perform one of the following options.
 
-<table id="choicetable_qcd_dlc_t1b"><tbody><tr><td id="d175168e273">
+<table id="choicetable_qcd_dlc_t1b"><tbody><tr><td id="d180895e275">
 
 **Leave the __Approval Flow for Membership__ field blank.**
 
@@ -87,7 +89,7 @@ The forum title is visible to registered community users. Community users must r
 
 Membership requests to the forum are automatically approved.
 
-</td></tr><tr><td id="d175168e285">
+</td></tr><tr><td id="d180895e287">
 
 **Select the preconfigured approval flow __Forum Membership Approval__.**
 
@@ -95,7 +97,7 @@ Membership requests to the forum are automatically approved.
 
 A task is created and sent to the community or forum administrator for approval.
 
-</td></tr><tr><td id="d175168e297">
+</td></tr><tr><td id="d180895e299">
 
 **Select a flow that you have created.**
 

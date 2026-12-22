@@ -9,7 +9,24 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 13
+keywords: [external sources, remote records, score storage, JDBC drivers, data source types, external source compatibility, SQL statements, score queries, table definitions, element limits, external elements table, element capacity, score collection mapping, pairing, association setup]
 breadcrumb: [Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Using Performance Analytics with external data
@@ -31,7 +48,7 @@ Performance Analytics external data collection uses three types of configuration
 **Related topics**  
 
 
-[bundle-crint.r_JDBCTypeDataSource]
+[JDBC type data source](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/r_JDBCTypeDataSource.md)
 
 ## Supported database formats for external data
 
@@ -46,7 +63,7 @@ Performance Analytics supports only the database formats that ServiceNow support
 **Related topics**  
 
 
-[bundle-crint.r_JDBCTypeDataSource]
+[JDBC type data source](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/r_JDBCTypeDataSource.md)
 
 ## Create an indicator for external data
 
@@ -249,7 +266,7 @@ If you want to collect breakdown scores for the indicator, define an external br
 **Related topics**  
 
 
-[bundle-crint.r_JDBCTypeDataSource]
+[JDBC type data source](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/r_JDBCTypeDataSource.md)
 
 ## Create a breakdown using external data
 

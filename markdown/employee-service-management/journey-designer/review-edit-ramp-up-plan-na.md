@@ -9,7 +9,9 @@ classification: journey-designer
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+breadcrumb: [Generate onboarding ramp-up plan agentic workflow, AI in Journey designer, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Review and edit onboarding ramp-up plans using ServiceNow Otto
@@ -63,15 +65,15 @@ A manager receives a notification from ServiceNow Otto after they access the Emp
 
 4.  Converse with ServiceNow Otto to convey the changes you want made to the ramp-up plan.
 
-<table id="choicetable_m1q_hjj_cfc"><thead><tr><th align="left" id="d210589e287">
+<table id="choicetable_m1q_hjj_cfc"><thead><tr><th align="left" id="d214538e289">
 
 Option
 
-</th><th align="left" id="d210589e290">
+</th><th align="left" id="d214538e292">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d210589e296">
+</th></tr></thead><tbody><tr><td id="d214538e298">
 
 **Create a stage**
 
@@ -79,7 +81,7 @@ Description
 
 Tell ServiceNow Otto to add a stage with a title of your choice. You can also add courses or tasks to the stage you’re creating in a single request. For example, type `Create a stage named Data Science` to create a stage titled, "Data Science."
 
-</td></tr><tr><td id="d210589e313">
+</td></tr><tr><td id="d214538e315">
 
 **Delete a stage**
 
@@ -87,7 +89,7 @@ Tell ServiceNow Otto to add a stage with a title of your choice. You can also ad
 
 Tell ServiceNow Otto to delete a stage that you want removed from the ramp-up plan. Deleting a stage also deletes the courses or tasks that are nested in that stage.
 
-</td></tr><tr><td id="d210589e325">
+</td></tr><tr><td id="d214538e327">
 
 **Add a course or task**
 
@@ -95,7 +97,7 @@ Tell ServiceNow Otto to delete a stage that you want removed from the ramp-up pl
 
 Tell ServiceNow Otto to add a course or task to an existing or new stage. For example, type `Add a task named "Knowledge transfer from Adam Clark" to the Data Science stage` to add a task to the new hire's onboarding journey that appears in the Data Science stage.
 
-</td></tr><tr><td id="d210589e342">
+</td></tr><tr><td id="d214538e344">
 
 **Delete a course or task**
 
@@ -103,7 +105,7 @@ Tell ServiceNow Otto to add a course or task to an existing or new stage. For ex
 
 Tell ServiceNow Otto to delete a course or task that you want removed from a stage in the ramp-up plan.
 
-</td></tr><tr><td id="d210589e355">
+</td></tr><tr><td id="d214538e357">
 
 **Create a one-on-one meeting**
 
@@ -111,7 +113,7 @@ Tell ServiceNow Otto to delete a course or task that you want removed from a sta
 
 Tell ServiceNow Otto to create a one-on-one meeting for the new hire with the employee you specify.For example, type `Add 1:1 meeting with Abel Tuter` to schedule a one-on-one meeting between the new hire and Abel Tuter as part of the ramp-up plan.
 
-</td></tr><tr><td id="d210589e372">
+</td></tr><tr><td id="d214538e374">
 
 **Delete a one-on-one meeting**
 
@@ -119,7 +121,7 @@ Tell ServiceNow Otto to create a one-on-one meeting for the new hire with the em
 
 Tell ServiceNow Otto to delete a one-on-one meeting that you want removed from the ramp-up plan.For example, type `Delete 1:1 meeting with Abel Tuter` to remove a scheduled one-on-one meeting between the new hire and Abel Tuter from the ramp-up plan.
 
-</td></tr><tr><td id="d210589e389">
+</td></tr><tr><td id="d214538e391">
 
 **Update a field in the Journey Accelerator Plan record**
 
@@ -127,7 +129,7 @@ Tell ServiceNow Otto to delete a one-on-one meeting that you want removed from t
 
 Tell ServiceNow Otto to update a field in the Journey Accelerator Plan record to a value that you specify.
 
-</td></tr><tr><td id="d210589e407">
+</td></tr><tr><td id="d214538e409">
 
 **Create a task**
 
@@ -153,6 +155,4 @@ Tell ServiceNow Otto in to create a task in the Journey Accelerator Plan record.
 ## What to do next
 
 You must publish the stages in the ramp-up plan that were added to the employee's onboarding journey. After you publish the stages that were added, the employee can view and complete the courses and tasks nested in the added stages.
-
-**Parent Topic:**[Generate onboarding ramp-up plan agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/journey-designer/onboarding-ramp-up-plan-agentic-wf.md)
 

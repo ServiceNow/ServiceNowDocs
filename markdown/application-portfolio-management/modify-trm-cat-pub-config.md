@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Working with the publishing center, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 1
+breadcrumb: [Working with the publishing center, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Edit a published TRM catalog configuration
@@ -51,8 +53,6 @@ The publishing configuration is updated based on your changes.
 ## What to do next
 
 You must republish to apply changes to the published knowledge base output. Use the Run logs to monitor the publishing job and confirm completion.
-
-**Parent Topic:**[Working with the publishing center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/working-with-publishing-center.md)
 
 **Related topics**  
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Exploring ServiceNow Otto for HR Service Delivery \(HRSD\)
@@ -88,7 +90,7 @@ The admin activates the filters or creates custom filters to enable the Virtual 
 
 For more information on the out-of-the-box filters and how they are mapped to chat queues and HR case services, see [Sensitive topics filters mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/reference-sd-info-values.md).
 
-For information on setting up sensitivity detection, see [Configure AI guardrails for HR Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/config-na-sd-filters.md).
+For information on setting up sensitivity detection, see [Configure sensitive topic filters for HR Service Delivery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/config-na-sd-filters.md).
 
 ## Sentiment Analysis
 

@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 3
-breadcrumb: [Entity scoping, Explore entities, Common GRC features, Governance, Risk, and Compliance]
+last_updated: "2026-12-07"
+reading_time_minutes: 5
+breadcrumb: [Entity scoping, Entities, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create independent entities
@@ -21,7 +23,7 @@ Entities can be created manually, rather than generating them from the entity ty
 Role required:
 
 -   sn\_compliance.admin or sn\_compliance.manager,
--   n\_risk.admin or sn\_risk.manager
+-   sn\_risk.admin or sn\_risk.manager
 -   sn\_audit.admin or sn\_audit.manager
 
 ## Procedure
@@ -31,17 +33,17 @@ Role required:
     -   **Policy and Compliance** &gt; **Scoping** &gt; **All Entities**.
     -   **Risk** &gt; **Scoping** &gt; **All Entities**.
     -   **Audit** &gt; **Scoping** &gt; **All Entities**.
-2.  Do one of the following actions
+2.  Perform one of the following actions
 
-<table id="choicetable_wn5_ds3_4w"><tbody><tr><td id="d440398e125">
+<table id="choicetable_wn5_ds3_4w"><tbody><tr><td id="d445464e132">
 
 **To create a new entity**
 
 </td><td>
 
-Click **New**.
+Select **New**.
 
-</td></tr><tr><td id="d440398e137">
+</td></tr><tr><td id="d445464e148">
 
 **To edit an entity**
 
@@ -66,7 +68,7 @@ Refers to existing record
 
 </td><td>
 
-Select this checkbox if the entity is already part of a ServiceNow® table record. Clear this check box to create a stand-alone entity.
+Option that links the entity to an existing record. Select this option if the entity is already part of a ServiceNow® table record. Clear this check box to create a standalone entity.
 
 </td></tr><tr><td>
 
@@ -74,7 +76,7 @@ Applies to record
 
 </td><td>
 
-Select the table name and the corresponding document. This field is visible only when the **Refer to existing record**check box is selected.
+Record that the entity represents, such as a business application or a business process. Use the search option to select a table, and then a record from that table that the entity applies to. This field is displayed only when **Refers to existing record** is selected. See [Create an entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-new-entity-ws.md).
 
 </td></tr><tr><td>
 
@@ -82,7 +84,7 @@ Active
 
 </td><td>
 
-Check box to activate the entity.
+Option that makes the entity active. It is selected by default.
 
 </td></tr><tr><td>
 
@@ -90,7 +92,15 @@ Name
 
 </td><td>
 
-The name of the entity.
+Name of the entity. If you select a record in **Applies to record** and leave this field empty, the name is filled in from the source record.
+
+</td></tr><tr><td>
+
+Auto sync entity name
+
+</td><td>
+
+Option that keeps the entity name the same as the name of the source record. This option is displayed and selected automatically after you fill the **Applies to record** field. When this option is selected, the **Name** field is read-only. Each record can have only one entity. If an entity already exists for the record, the system doesn't save the new one.
 
 </td></tr><tr><td>
 
@@ -102,11 +112,27 @@ Compliance percentage derived from Downstream controls.
 
 </td></tr><tr><td>
 
-Owned by
+Owner
 
 </td><td>
 
-Select the control owner for this entity. Notifications are automatically sent to entity owners and risk managers in the event of a breach.**Note:** The control owner must be a valid, active user. If an entity is assigned to an inactive user, the entity will be neglected, unless it is observed in reports.
+User who owns the entity. Notifications are automatically sent to entity owners and risk managers in the event of a breach.**Note:** The owner must be a valid, active user. If an entity is assigned to an inactive user, the entity will be neglected, unless it is observed in reports.
+
+</td></tr><tr><td>
+
+Auto update owner and class
+
+</td><td>
+
+Option that keeps the entity owner current with the source record. When this option is selected, the **Owner** field is read-only. For more information, see [Entities in GRC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/what-is-an-entity.md).
+
+</td></tr><tr><td>
+
+Source field for owner
+
+</td><td>
+
+Field on the source record that supplies the entity owner. This field appears when you select the **Auto update owner and class** option.
 
 </td></tr><tr><td>
 
@@ -114,7 +140,7 @@ Class
 
 </td><td>
 
-Entity class to which the application belongs.
+Entity class to which the entity belongs.
 
 </td></tr><tr><td>
 
@@ -122,14 +148,30 @@ Generate target
 
 </td><td>
 
-Select this check box if you want to create a target. Every time an entity is created in the system, a target record is also created. This field is only visible if at least one of the use case accelerator applications is installed.
+Select this option if you want to create a target. Every time an entity is created in the system, a target record is also created. This field is only visible if at least one of the use case accelerator applications is installed.
+
+</td></tr><tr><td>
+
+Location
+
+</td><td>
+
+Location of the entity.
+
+</td></tr><tr><td>
+
+Department
+
+</td><td>
+
+Department that the entity belongs to.
 
 </td></tr></tbody>
 </table>4.  In the Compliance related list, in the **Attestation frequency** field select the appropriate option.
 
     This field refers to the frequency with which the attestations are sent out to the attestation respondents. The value here defaults the control frequency. If the control owner wants to have a different frequency at the control level, it can be overwritten.
 
-5.  Click Risk Rollup and Tolerance related list and fill in the form as appropriate.
+5.  To set the risk rollup and tolerance values, select the **Risk Rollup and Tolerance** related list and fill in the form.
 
     This related list is visible only when Advanced Risk has been downloaded.
 
@@ -198,7 +240,7 @@ Tolerance Status
 Automatically calculated based on tolerance values. -   If the **Calculated ALE** is less than or equal to the **Expected ALE** = Acceptable in green
 -   If the **Calculated ALE** is greater than the **Expected ALE**, but less than or equal to the **Max acceptable ALE** = Needs Attention in orange
 -   If the **Calculated ALE** is greater than the **Maximum acceptable ALE** = Unacceptable in red
- **Note:** If the Tolerance Status changes to Needs Attention or Unacceptable, emails are automatically sent to the entity owner and risk manager to investigate.
+**Note:** If the Tolerance Status changes to Needs Attention or Unacceptable, emails are automatically sent to the entity owner and risk manager to investigate.
 
 </td></tr><tr><td>
 
@@ -214,9 +256,9 @@ The corresponding score for the calculated ALE:-   Low
 </td></tr></tbody>
 </table>6.  In the Basel Business Line related list, in the **Basel business lines** field, map your entity to the Basel lines of business.
 
-7.  Click **Update downstream entities business line** if you want all the downstream entities to inherit the Basel business line that you have selected.
+7.  To make all the downstream entities inherit the Basel business line that you selected, select **Update downstream entities business line**.
 
-8.  Click **Submit** or **Update**.
+8.  To save the entity, select **Submit** or **Update**.
 
 
 **Parent Topic:**[Entity scoping in GRC](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/c_Scoping.md)

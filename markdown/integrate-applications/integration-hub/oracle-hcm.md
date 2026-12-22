@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle HCM Cloud spoke v4.5.0 is the latest version. For version history of the spoke, see [Oracle HCM Cloud spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-hcm-cloud-spoke.html).
+Oracle HCM Cloud spoke v4.5.3 is the latest version. For version history of the spoke, see [Oracle HCM Cloud spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-hcm-cloud-spoke.html).
 
 ## Supported versions
 

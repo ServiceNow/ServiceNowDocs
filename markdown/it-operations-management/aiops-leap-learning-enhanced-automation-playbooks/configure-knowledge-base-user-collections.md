@@ -11,6 +11,8 @@ last_updated: "2026-11-06"
 reading_time_minutes: 1
 keywords: [knowledge base permissions, Can Contribute, KB routing, knowledge base user collections]
 breadcrumb: [Configure, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure knowledge base permissions for LEAP

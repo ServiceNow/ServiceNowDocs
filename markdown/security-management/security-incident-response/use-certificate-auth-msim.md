@@ -11,6 +11,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [certificate, authentication, azure-ad, thumbprint]
 breadcrumb: [Integrate Major Security Incident Management with Microsoft SharePoint, Integrate, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use certificates for authentication
@@ -36,7 +40,7 @@ Role required: admin
 
 2.  Select **Certificates &amp; secrets** from the **Manage** section.
 
-3.  In the **Certificates** tab, click **Upload Certificate**.
+3.  In the **Certificates** tab, select **Upload Certificate**.
 
 4.  On the form, fill these values.
 

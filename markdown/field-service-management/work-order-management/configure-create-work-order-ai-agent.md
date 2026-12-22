@@ -7,9 +7,11 @@ release: brazil
 product: Work Order Management
 classification: work-order-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
-breadcrumb: [Configure, Set up work orders and tasks, Configure, Field Service Management]
+breadcrumb: [Configure ServiceNow Otto for Field Service Management \(FSM\), Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Create Work Order AI Agent for the ServiceNow Otto Virtual Agent
@@ -18,25 +20,29 @@ Configure the Create Work Order AI agent to appear in the ServiceNow Otto® Virt
 
 ## Before you begin
 
-Role required: wm\_admin
+The ServiceNow Otto Virtual Agent for FSM assistant must be active. It is inactive after a first install and does not appear in the Otto chat assistants list until it is active. Verify that it shows **Active** under **All** &gt; **Assistant Designer** &gt; **Assistants**. For more information, see [Create an Assistant for Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/mobile-experience-for-field-service-management-glide-family/activate-virtual-agent-for-field-service-management.md).
+
+Role required: wm\_admin and sn\_aia.admin
 
 ## About this task
 
-The Create Work Order AI agent allows users to create work orders in the ServiceNow Agent mobile application using ServiceNow Otto® Virtual Agent. The Create Work Order AI agent is not activated by default, and must be configured to appear in the ServiceNow Agent mobile application.
+The Create Work Order AI agent allows users to create work orders in the ServiceNow Agent mobile application using ServiceNow Otto® Virtual Agent. The Create Work Order AI agent must be configured to appear in the ServiceNow Agent mobile application.
+
+The Create work order AI agent is inactive after a first install. Upgraded instances keep their current settings. In the ServiceNow Otto® panel, users reach the agent through the Create a work order agentic workflow instead. For more information, see [Configure the Create work order AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-the-create-work-order-agentic-workflow.md).
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Create and manage** &gt; **AI Agent**.
+1.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Home**.
 
-2.  Select **Create work order**.
+2.  Select **Agentic solutions**, select **AI Agents**, then select **Create work order**.
 
-3.  Select **Select channels and status**.
+3.  Select **Activate**.
 
-4.  Toggle the **Allow** slider for the Virtual Agent assistants so that it's turned on.
+4.  In **Channels**, turn on **Otto chat assistants**.
 
-5.  In the **Chat assistants** field, select **ServiceNow Otto Virtual Agent for FSM**.
+5.  Select **ServiceNow Otto Virtual Agent for FSM**.
 
-6.  Select **Save and test**.
+6.  Select **Save**.
 
 
 ## Result

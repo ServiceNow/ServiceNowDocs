@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage contractors, Health and Safety Contractor Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Register a contractor company through Employee Center
@@ -28,7 +30,7 @@ A safety contractor coordinator can also directly add a contractor company from 
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  In the Employee Center, under the **Health and Safety** menu, select **Contractor management** and then select **Register a contractor company**.
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety** &gt; **Contractor management**, and then select the **Register a contractor company** card.
 
 3.  On the form, fill in the fields.
 

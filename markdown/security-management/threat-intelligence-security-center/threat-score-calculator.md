@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [threat score calculator, define threat score, scoring rule]
 breadcrumb: [Custom Threat Score Calculator in TISC, About Rules Engine in TISC, Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define Threat Score Calculator
@@ -81,7 +83,7 @@ Indicates the scoring criteria for an observable.Following are the two available
 
 Use this option to add, edit, or remove, and enable and disable criteria that contributes to threat score calculation and ensure that the total aggregated weightage is 100%.
 
--   **Use Script \(Advanced\)**: The scripting feature is an advanced feature to build a custom script that should return the threat score within the range of 0-100.
+-   **Use Script \(Advanced\)**: The scripting feature is an advanced feature to build a custom script that should return the threat score within the range of 0-100. Users with the sn\_sec\_tisc.admin or sn\_sec\_tisc.rules\_write role can add or edit the script. Scripts run on your instance, so assign these roles only to trusted users.
 
 
 </td></tr></tbody>

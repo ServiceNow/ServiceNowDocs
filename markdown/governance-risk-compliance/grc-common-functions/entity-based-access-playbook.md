@@ -1,6 +1,6 @@
 ---
 title: Entity based record access update utility
-description: The entity based record access update utility is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
+description: You can apply entity-based access restrictions in bulk to existing records using the entity based record access update utility. It is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/entity-based-access-playbook.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity based record access update utility
 
-The entity based record access update utility is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
+You can apply entity-based access restrictions in bulk to existing records using the entity based record access update utility. It is a guided assistance, designed to simplify the application of enabling or disabling access restrictions across large volumes of records.
 
 The guided assistance provides a user-friendly, step-by-step interface that enables authorized users to configure and execute bulk updates in a consistent and auditable manner. It supports dynamic scoping, conditional filtering, and real-time feedback, promoting a controlled and transparent update process. This utility helps scale access management efforts efficiently. It improves overall operational efficiency and strengthens governance.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 13
 keywords: [agentic AI, generative AI, Gen AI]
 breadcrumb: [Change Management, Use agentic AI in IT Service Management, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # IT Service Management AI agent collection assess quality of a change request agentic workflow

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [custom redirection, on-click redirection, dashboard component]
 breadcrumb: [Creating Platform Analytics pages, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure custom redirection from a dashboard component

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Create a manual metric definition, Configuring metrics, GRC: Metrics in Integrated Risk Management, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create New Metric Definition form
@@ -146,7 +148,7 @@ Data owner assignment type
 </td><td>
 
 Type of the data owner assignment for the metrics within the metric definition. The choices are as follows:-   **Simple**: The system assigns the specified Data owner or Data owner group to the Metric.
--   **Advanced**: The system assigns a Data owner based on the assignment configuration. Risk admins \[sn\_risk.admin\] can set assignment configurations to dynamically assign data owners. For more information on creating assignment configurations, see [Create an assignment configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/create-assign-config-mmd-irm.md) and [Assignment Configuration New Record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/assignment-configuration-new-record.md).
+-   **Advanced**: The system assigns a Data owner based on the assignment configuration. Risk admins \[sn\_risk.admin\] can set assignment configurations to dynamically assign data owners. For more information on creating assignment configurations, see [Create an assignment configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/create-assign-config-mmd-irm.md) and [Create assignment configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/assignment-configuration-new-record.md).
 
 **Note:** This is available if you have the GRC: Approver Configurator application installed. For more information see, [Using Approver Configurator for setting up approvals](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/approval-configuration.md).
 

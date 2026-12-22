@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Demand Forecast in Workforce Optimization for Customer Service
@@ -74,7 +76,7 @@ Use the Data Collection Definitions module to define the data that you want to c
 
 -   Use the **Collect daily data for automated forecast configurations** scheduled job to gather data for the metrics defined in the data collection definitions. The scheduled job fetches the records from the previous day for every 15-minute interval for all assignment groups and stores it in the MetricBase.
 
-    You can access the time series for the collected data using the MetricBase `list` in the Group \[sys\_user\_group\] table. For more information on accessing MetricBase data, see [Access MetricBase data using the list command](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/view-time-series-data.md).
+    You can access the time series for the collected data using the MetricBase `list` in the Group \[sys\_user\_group\] table. For more information on accessing MetricBase data, see Access MetricBase data using the list command.
 
 -   Use the **Collect historical data for automated forecast configurations** on-demand job to collect historical data at 15-minute intervals. This job collects data for the past three years.
 -   Use the **Forecast resources for future** scheduled job to forecast the resources based on the collected data and stores the data in the Agent Forecast metric in MetricBase. See [Forecast properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/components-installed-configurable-wfo-cs.md) to set the collection frequency such as the number of days that you must collect the data to calculate the forecast or the time period that you want to store the data for.

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Container image scanning for software decomposition, Kubernetes discovery using patterns, Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure the SBOM generation
@@ -33,11 +35,13 @@ Role required: discovery\_admin
 
 1.  Select the SBOM format.
 
-    1.  In the navigation filter, enter `sys_properties.list`.
+    1.  Select **All**.
 
-    2.  On the **System Properties** list, search for the `sn_itom_pattern.sbom_format` and select the record.
+    2.  In the navigation filter, enter `sys_properties.list` and press Enter.
 
-    3.  Set the **Value** field to your desired format.
+    3.  On the **System Properties** list, search for the `sn_itom_pattern.sbom_format` and select the record.
+
+    4.  Set the **Value** field to your desired format.
 
         The available formats are:
 

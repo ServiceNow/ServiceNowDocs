@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage Predictive Intelligence for User Reported Phishing, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Required components and plugins
@@ -45,7 +49,7 @@ To use the new enhancements, you must upgrade the following applications:
     -   Prediction result
     -   Confidence score
 -   **Script includes**
-    -   URPMLUtil: Retrieves configuration, run prediction job, and track prediction process.
+    -   URPMLUtil: Retrieves configuration, runs prediction jobs, and tracks prediction process.
     -   URPMLProcessor: Extracts and processes data from the sn\_si\_phishing\_email table.
     -   URPMLAction: Executes flow to accept prediction result.
 

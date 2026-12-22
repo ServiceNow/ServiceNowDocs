@@ -24,7 +24,7 @@ Role required: notify\_view, or itil
 
 1.  Navigate to **All** &gt; **On Call scheduling** &gt; **On Call calendars**.
 
-2.  In the calendar that opens, click the name of the user you want to call.
+2.  In the calendar that opens, select the name of the user you want to call.
 
 3.  Choose **Call** to call the user.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [foundation data sync, FDS subscription, validate subscription, field mapping, provider inbound]
 breadcrumb: [Configure inbound FDS as providers, Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Validate FDS subscriptions items as a provider
@@ -64,15 +66,15 @@ After the consumer sends the sample, the system creates a subscription for each 
 
     Some non-CMDB tables have names that start with cmdb\_, such as Product Model \[cmdb\_model\], Hardware Model \[cmdb\_hardware\_product\_model\], and Consumable Model \[cmdb\_consumable\_product\_model\]. Configure these tables using the non-CMDB table option. Refer to the following table for detailed steps.
 
-<table id="choicetable_msz_gll_sfc"><thead><tr><th align="left" id="d38474e208">
+<table id="choicetable_msz_gll_sfc"><thead><tr><th align="left" id="d38576e210">
 
 Option
 
-</th><th align="left" id="d38474e211">
+</th><th align="left" id="d38576e213">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d38474e217">
+</th></tr></thead><tbody><tr><td id="d38576e219">
 
 **Configure data integration for CMDB CI tables**
 
@@ -92,7 +94,7 @@ The system creates a basic field mappings based on matching field names. Review 
 4.  Close the browser tab to return to the Subscription Item page.
 
 
-</td></tr><tr><td id="d38474e263">
+</td></tr><tr><td id="d38576e265">
 
 **Configure data integration for CMDB CI tables \(__Maintain sysID__ enabled by the provider\)**
 
@@ -107,7 +109,7 @@ A message is displayed stating that you're about to navigate to the Transform Ma
 4.  Close the browser tab to return to the Subscription Item page.
 
 
-</td></tr><tr><td id="d38474e305">
+</td></tr><tr><td id="d38576e307">
 
 **Configure data integration for non-CMDB table and CMDB non-CI table**
 

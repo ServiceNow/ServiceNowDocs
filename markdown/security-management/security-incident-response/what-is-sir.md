@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Understanding Security Incident Response
@@ -73,7 +77,7 @@ The following terms are used in Security Incident Response.
 
 |Term|Definition|
 |----|----------|
-|Active|Any security incident not in the closed or cancelled state.|
+|Active|Any security incident not in the closed or canceled state.|
 |[Administrator lockdown](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/t_ConfigureSIM.md)|The ability to restrict Security Incident Response access to personnel with security-related roles and ACLs.|
 |[Inbound security requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/manage-si-details.md)|Requests submitted for low-impact security demands, such as requesting a new electronic badge.|
 |[Manage post incident activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/c_PostIncidentReview.md)|A review of the origins and handling of a security incident. The final product is a post incident report, which documents all actions performed and the reasons for doing them.|

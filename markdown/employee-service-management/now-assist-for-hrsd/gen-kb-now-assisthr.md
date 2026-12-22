@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Use generative AI skills, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Generate a knowledge article from HR Agent Workspace with ServiceNow Otto for HRSD
@@ -60,15 +62,15 @@ You can make a copy of this skill to configure it to meet your business needs. F
 
 7.  Select one of the following in the **Use AI to draft this article?** modal.
 
-<table id="choicetable_cql_m25_vcc"><thead><tr><th align="left" id="d394384e241">
+<table id="choicetable_cql_m25_vcc"><thead><tr><th align="left" id="d401833e243">
 
 Option
 
-</th><th align="left" id="d394384e244">
+</th><th align="left" id="d401833e246">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d394384e250">
+</th></tr></thead><tbody><tr><td id="d401833e252">
 
 **Yes, draft with ServiceNow Otto**
 
@@ -76,7 +78,7 @@ Description
 
 Use ServiceNow Otto to draft an article based on task details.You can review and edit the article before it is published.
 
-</td></tr><tr><td id="d394384e266">
+</td></tr><tr><td id="d401833e268">
 
 **No, write it myself**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Recommended Actions for OTSM, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up Recommended Actions for Operational Technology Service Management \(OTSM\)
@@ -36,7 +38,7 @@ Role required: admin
 
 4.  Create Guidance and field recommendations.
 
-    OTSM enables you to configure or create guidance and field recommendations. For more information, see [Creating guidance and field recommendation in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
+    OTSM enables you to configure or create guidance and field recommendations. For more information, see [Creating guidance in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-config-recommendations.md).
 
 
 **Parent Topic:**[Configuring Recommended Actions for Operational Technology Service Management \(OTSM\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/recommended-actions-for-otsm/configuring-recommended-actions-otsm.md)

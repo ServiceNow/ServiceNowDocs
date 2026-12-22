@@ -9,6 +9,7 @@ last_updated: "2026-11-03"
 reading_time_minutes: 6
 keywords: [vibe coding, AI-assisted development, deployment, workflow, collaborative design, AI-driven app development, review and testing, deployment approval, autonomous checks, Git-based source control, update sets, application packaging, scoped applications, CI/CD]
 breadcrumb: [Develop, Agentic development guide, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: Application Development
 ---
 
 # Agentic development and deployment

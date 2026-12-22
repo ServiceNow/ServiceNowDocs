@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Order case pages, Order Operations Case Management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Order case record page
@@ -161,7 +163,7 @@ The contextual side panel component includes different tools that agents can use
 
  For more information about related lists, see the [Order case record page related lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-order-ops-order-case-record-page.md) section below.
 
- **Note:** The Order Operations Case Management application does not include response templates. To configure a response template, see [Create or modify a response template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/create-modify-templated-snippet.md).
+ **Note:** The Order Operations Case Management application does not include response templates. To configure a response template, see Create or modify a response template.
 
 </td></tr></tbody>
 </table>## Order case record page settings

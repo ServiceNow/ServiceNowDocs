@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-21"
 reading_time_minutes: 2
 breadcrumb: [Configure ServiceNow Otto for CSM Major Issue Management, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Major case detect AI agent

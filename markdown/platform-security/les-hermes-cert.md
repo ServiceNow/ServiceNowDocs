@@ -20,7 +20,7 @@ Setting up the Hermes Messaging Service requires coordination with your network 
 
 Make sure the following setup is in place:
 
--   The Hermes Messaging Service is activated. See [Activating the Hermes Messaging Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/hermes-messaging-service-activation.md).
+-   The Hermes Messaging Service is activated. See .
 -   The Key Management Framework plugin \(com.glide.kmf.global\) is activated.
 -   The Certificates \[sys\_kmf\_certificate\] table contains a ServiceNow instance root CA certificate.
 -   The instance isn't configured with a Custom URL. Custom URLs are not supported with the Instance PKI Certificate Generator.
@@ -35,15 +35,15 @@ For details on assigning KMF roles, see [Roles installed with Key Management Fra
 
 2.  Control access to topics by configuring Access Control Lists \(ACLs\) at the namespace or topic-level.
 
-<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d131689e135">
+<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d137448e134">
 
 Option
 
-</th><th align="left" id="d131689e138">
+</th><th align="left" id="d137448e137">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d131689e144">
+</th></tr></thead><tbody><tr><td id="d137448e143">
 
 **Apply ACLs to namespaces**
 
@@ -56,7 +56,7 @@ Description
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d131689e186">
+</td></tr><tr><td id="d137448e185">
 
 **Apply ACLs to defined topics**
 
@@ -99,12 +99,14 @@ You can now create a secure connection to the Hermes Messaging Service.
 
 ## What to do next
 
-[Check the status of and connection to the Hermes Kafka cluster](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/run-hermes-messaging-service-diagnostics.md).
+.
 
 **Parent Topic:**[Configuring Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-configure.md)
 
 **Related topics**  
 
+
+[Log Export Service guided setup]()
 
 [Kafka consumer]()
 

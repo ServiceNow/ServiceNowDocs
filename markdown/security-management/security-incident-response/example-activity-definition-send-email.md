@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Activity Definitions, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Example Activity Definition: Send email
@@ -103,7 +107,7 @@ For example, if you would want to map the response task status to the activity c
 
     \[Omitted image "new-status-mapp.png"\] Alt text: Playbook experience Status Mapping
 
-6.  Click **Submit**. The record is created.
+6.  Select **Submit**. The record is created.
 
     \[Omitted image "status-mapping.png"\] Alt text: Experience Status to Activity State
 
@@ -140,7 +144,7 @@ For example, if you would want to map the response task status to the activity c
 -   Form View: collect\_data
 -   Form Fields:
 
-This example uses collect\_data view to show the fields that must be presented to the user to enter inputs. Collect\_data view is a platform provided view corresponding to flow data table. Alternatively, you could leave Form View as empty, and select Vars from the list of values available against Form Fields. \(click the lock icon to open the list of available values\).
+This example uses collect\_data view to show the fields that must be presented to the user to enter inputs. Collect\_data view is a platform provided view corresponding to flow data table. Alternatively, you could leave Form View as empty, and select Vars from the list of values available against Form Fields. \(select the lock icon to open the list of available values\).
 
 \[Omitted image "form.png"\] Alt text: Form
 

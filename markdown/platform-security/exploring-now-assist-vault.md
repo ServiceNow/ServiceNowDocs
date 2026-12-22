@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Exploring ServiceNow Vault, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI in ServiceNow Vault
@@ -16,7 +18,7 @@ With the ServiceNow Otto for Vault application, you can automate many tasks in V
 
 ## ServiceNow Otto panel in ServiceNow Vault console
 
-The ServiceNow Otto panel in ServiceNow Vault console lists common security tasks. Selecting a task opens a conversational interface that lets you accomplish the task through prompts. For more information about the ServiceNow Otto conversational interface, see [ServiceNow Otto panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-panel-overview.md).
+The ServiceNow Otto panel in ServiceNow Vault console lists common security tasks. Selecting a task opens a conversational interface that lets you accomplish the task through prompts. For more information about the ServiceNow Otto conversational interface, see .
 
 \[Omitted image "ask-otto.png"\] Alt text: ServiceNow Otto panel with three skills shown.
 

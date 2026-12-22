@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/conversational-interfaces/virtu
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 14
+reading_time_minutes: 15
 breadcrumb: [Explore, Virtual Agent API, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Supported features in Virtual Agent API

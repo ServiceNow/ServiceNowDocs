@@ -1,6 +1,6 @@
 ---
 title: Node Map component setup
-description: The Node Map provides an interactive graph with nodes and edges. This component is available only on the ServiceNow Store.Specify the nodes and edges that the Node Map component displays. Configure the style, persisted state, context menus, and other aspects of how the nodes and edges are displayed.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.The Node Map requires a node macro component to render the nodes view. You can use the default node macro component or select a custom macro component.
+description: The provides an interactive graph with nodes and edges. This component is available only on the ServiceNow Store.Specify the nodes and edges that the component displays. Configure the style, persisted state, context menus, and other aspects of how the nodes and edges are displayed.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.The requires a node macro component to render the nodes view. You can use the default node macro component or select a custom macro component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/node-map-component-uib-setup.html
 release: brazil
@@ -8,54 +8,50 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 27
+reading_time_minutes: 24
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Node Map component setup
 
-The Node Map provides an interactive graph with nodes and edges. This component is available only on the ServiceNow Store.
+The  provides an interactive graph with nodes and edges. This component is available only on the ServiceNow Store.
 
 ## Before you begin
-
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Node Map that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "node-map-content-tree.png"\] Alt text: Node map component in the page content tree.
+    \[Omitted image "image.node-map-content-tree"\] Alt text: Node map component in the page content tree.
 
-2.  Select the Node Map component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Node Map label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The configuration options appear in the setup panel on the right.
 
-    \[Omitted image "node-map-config-tab.png"\] Alt text: Shows the config panel for node map
+    \[Omitted image "image.node-map-config-tab"\] Alt text: Shows the config panel for node map
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Node Map component properties
 
-Specify the nodes and edges that the Node Map component displays. Configure the style, persisted state, context menus, and other aspects of how the nodes and edges are displayed.
+Specify the nodes and edges that the  component displays. Configure the style, persisted state, context menus, and other aspects of how the nodes and edges are displayed.
 
 ### Available presets
-
-Presets are intended to suit a specific use case. However, you can override a property that has a preset value with a custom configuration if necessary for your design. For details on overriding and resetting presets, see [Override a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-**Important:** Preset values that you override aren't updated automatically when you upgrade the instance.
 
 -   **__Unified map__**
 
@@ -336,8 +332,8 @@ The default size for nodes. Can be overridden in the node configuration.
 
 -   Automatic sizing can only be used if nodes have their own size derived from the inner content. If the node macro component has a layout that stretches it to fit the container size, use the fixed size mode instead.
 -   When the automatic node size is enabled, individual nodes can still be set to fixed size. To do that, set both `nodes[*].width` and `nodes[*].height` in pixel units for each fixed size node.
--   When the automatic node size is enabled, Node Map takes more time to render the entire graph. All node macro components have to finish rendering before Node Map can adjust the overall layout of the graph. This takes an amount of time proportional to the number of visible nodes.
--   Upon the initial loading, a temporary graph preview appears, which rearranges the nodes after they all have finished rendering. Similar behavior is expected when new nodes are added to a Node Map dynamically in the runtime.
+-   When the automatic node size is enabled,  takes more time to render the entire graph. All node macro components have to finish rendering before  can adjust the overall layout of the graph. This takes an amount of time proportional to the number of visible nodes.
+-   Upon the initial loading, a temporary graph preview appears, which rearranges the nodes after they all have finished rendering. Similar behavior is expected when new nodes are added to a  dynamically in the runtime.
 
 <table id="table_eg4_wdn_fsb"><thead><tr><th>
 
@@ -488,16 +484,7 @@ Contextual menu items\[contextualActions\]
 
 </td><td>
 
-Array of DropdownItems in the **More actions** contextual menu in the action bar. The array follows anyOf logic and can contain any number of items with or without children. Items without children have the following properties:-   `id` \(string \| number\): Unique identifier for the item.
--   `label` \{string\}: Text that describes the item.
--   `count` \{number\}: Numeric indicator displayed next to the item.
--   `icon` \{string\}: Name of the icon to display next to the item. See the `now-icon` API and icon gallery for the list of valid names. Cannot be used with `presence`.
--   `presence` enum: \["available" \| "away" \| "busy" \| "offline"\]: Online status of a user to display in a list of users or statuses. Cannot be used with `icon`.
--   `disabled` \{Boolean\}: When true, the item is visible but not selectable by the user.
--   `keepMenuOpen` \{Boolean\}: Option for a menu item to stay open after selecting it to display a multi-level menu.
--   `type` \{string\} enum: \["node" \| "edge"\]: Whether the item is a node or an edge.
--   `behavior` \{string\} enum: \["default" \| "connection" \| "mousePosition"\]: A predefined behavior for the action. The default behavior is to dispatch an event when an item is clicked. The connection behavior is specific to type="node" and starts the process of adding connections between nodes. The mousePosition behavior is to use the last known open map menu position for adding new nodes.
-
+Array of DropdownItems in the **More actions** contextual menu in the action bar. The array follows anyOf logic and can contain any number of items with or without children. Items without children have the following properties:-   
 Items with children have only the `id` and `label`properties from this list directly in their subschema. They also contain a `children` array of items with the following properties:
 
 -   `id`
@@ -709,8 +696,8 @@ When turned on, reveals all invisible controls inside the component. When off, s
 
 To configure the properties manually, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ### Node items and edge items
 
@@ -791,17 +778,17 @@ The following JSON data defines a set of edges that connect these nodes.
 
 When these node and edge items use the **Node map default node** macro component, the Node map resolves in runtime as shown in the following image.
 
-\[Omitted image "node-map-runtime1.png"\] Alt text: Simple five-node map in runtime
+\[Omitted image "image.node-map-runtime1"\] Alt text: Simple five-node map in runtime
 
 ## Node Map component events
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-The Events tab shows the events used by the Node Map component.
+The Events tab shows the events used by the  component.
 
 To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
-\[Omitted image "node-map-events.png"\] Alt text: Shows some of the events available with node map
+\[Omitted image "image.node-map-events"\] Alt text: Shows some of the events available with node map
 
 ### Preset events
 
@@ -821,13 +808,11 @@ To view the available events, select **+ Add event mapping**. Select the event i
     -   Control panel custom action clicked
     -   Find on map requested
 
-\[Omitted image "node-map-preset-events.png"\] Alt text: Events with event handlers from the Unified Map preset
+\[Omitted image "image.node-map-preset-events"\] Alt text: Events with event handlers from the Unified Map preset
 
 ### Event handlers
 
-Event handlers work with data resources to link the Node Map actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 **Important:** The action bar buttons each throw an event. To implement functionality for a button, you must configure a handler to catch its event.
 
@@ -1045,23 +1030,23 @@ function handler({api, event, helpers, imports}) {
 
 The `setHome` script is selected as the event handler for the Home node requested event.
 
-\[Omitted image "node-map-home-node-req-handler.png"\] Alt text: Home node requested event showing setHome client script as handler.
+\[Omitted image "image.node-map-home-node-req-handler"\] Alt text: Home node requested event showing setHome client script as handler.
 
 In the configuration properties, the **@state.homeNodeId** parameter is used to define the Home node.
 
-\[Omitted image "node-map-homeNodeId.png"\] Alt text: Configuration properties showing @State.homeNodeId for the Home node property.
+\[Omitted image "image.node-map-homeNodeId"\] Alt text: Configuration properties showing @State.homeNodeId for the Home node property.
 
 ## Choosing the node macro component
 
-The Node Map requires a node macro component to render the nodes view. You can use the default node macro component or select a custom macro component.
+The  requires a node macro component to render the nodes view. You can use the default node macro component or select a custom macro component.
 
-A node macro component defines the styles to apply to nodes on the Node Map for various property values. Each node on the Node Map has its own instance of the macro component, with its own property values. For example, when a user selects a node, the map sets the property `isSelected=true` for that node. The Node Map notifies the node macro component of this property change. \(The macro component must have **isSelected** as an input parameter for it to receive the notification.\) The macro component applies the style defined for `isSelected=true` to the selected node. For all the other nodes, `isSelected=false`. Because each node has its own instance of the macro component, those nodes do not have the `isSelected=true` style applied. If no style is defined for either value of **isSelected**, there is no difference in the appearance of the nodes whether they are selected or not.
+A node macro component defines the styles to apply to nodes on the  for various property values. Each node on the  has its own instance of the macro component, with its own property values. For example, when a user selects a node, the map sets the property `isSelected=true` for that node. The  notifies the node macro component of this property change. \(The macro component must have **isSelected** as an input parameter for it to receive the notification.\) The macro component applies the style defined for `isSelected=true` to the selected node. For all the other nodes, `isSelected=false`. Because each node has its own instance of the macro component, those nodes do not have the `isSelected=true` style applied. If no style is defined for either value of **isSelected**, there is no difference in the appearance of the nodes whether they are selected or not.
 
 ### Node Map default node
 
 If you don't select a value in the **Node view macro component** \(**nodeMacroponent**\) property, the **Node map default node** macro component is used. The sizing properties are set to a predetermined, optimal fixed width and height for this macro component.
 
-You can define the following properties on the Node Map `nodes[*].viewData` object for individual nodes from the default macro component:
+You can define the following properties on the  `nodes[*].viewData` object for individual nodes from the default macro component:
 
 -   **__icon__**
 
@@ -1119,8 +1104,8 @@ None of the `viewData` properties are required for **Node map default node**. Th
 In the **Node view macrocomponent** \(**nodeMacroponent**\) field, you can choose any UI Builder component or page. The list is populated from the UX Macroponents Definitions \[sys\_ux\_macroponent\] table. The choice should be consistent with the expected node component API and functionality. The node must also fulfill these minimal requirements:
 
 -   All the necessary component functionality has to be supported with the component properties. Slots inside the node macro component are not currently supported.
--   A node macro component cannot use internally any kind of floating popover component, such as dropdown, tooltip, popover, modal, or similar. This restriction exists because each node appearance on Node Map is strictly limited inside a container of an optimal size.
--   The node macro component's internal logic must not depend on any of the following reserved properties. The internal logic of Node Map overrides these properties. Adding any of these properties to `nodes[*].viewData` has no effect:
+-   A node macro component cannot use internally any kind of floating popover component, such as dropdown, tooltip, popover, modal, or similar. This restriction exists because each node appearance on  is strictly limited inside a container of an optimal size.
+-   The node macro component's internal logic must not depend on any of the following reserved properties. The internal logic of  overrides these properties. Adding any of these properties to `nodes[*].viewData` has no effect:
     -   **isFocused**
     -   **isGroup**
     -   **isSelected**
@@ -1129,9 +1114,9 @@ In the **Node view macrocomponent** \(**nodeMacroponent**\) field, you can choos
 
 ### Requirements for the full support of a node macro component
 
-Beyond the minimal requirements for a macro component to serve as a node macro component, these requirements enable full Node Map functionality:
+Beyond the minimal requirements for a macro component to serve as a node macro component, these requirements enable full  functionality:
 
--   Because a Node Map notifies each node macro component on visual state changes, a node macro component should implement visualizations for each of these states:
+-   Because a  notifies each node macro component on visual state changes, a node macro component should implement visualizations for each of these states:
     -   **__isFocused__**
 
         When `true`, the node should apply a CSS style for the 'focused' state. This focused state doesn't cover the mouse ':hover' event. It's triggered during keyboard navigation over the map elements.
@@ -1156,8 +1141,8 @@ Beyond the minimal requirements for a macro component to serve as a node macro c
 
 ### Tips for working with a custom node macro component
 
--   Consider reducing any internal interactions of the node macro component with the server side. Move data fetching/updates to the level of the page that contains the Node Map. Consider using only visual non-connected components for the node macro component.
--   To notify the parent page about an update on any of the nodes, use the `SN_NODE_MAP#COMPONENT_NODE_EVENT` action. On the Node Map, configure a handler for the **Wrapped node event** \(SN\_NODE\_MAP\#WRAPPED\_NODE\_EVENT\) action to encapsulate the original COMPONENT\_NODE\_EVENT and the data object for the node that triggered the action.
+-   Consider reducing any internal interactions of the node macro component with the server side. Move data fetching/updates to the level of the page that contains the . Consider using only visual non-connected components for the node macro component.
+-   To notify the parent page about an update on any of the nodes, use the `SN_NODE_MAP#COMPONENT_NODE_EVENT` action. On the , configure a handler for the **Wrapped node event** \(SN\_NODE\_MAP\#WRAPPED\_NODE\_EVENT\) action to encapsulate the original COMPONENT\_NODE\_EVENT and the data object for the node that triggered the action.
 -   For compliance with WCAG accessibility standards, to allow screen readers to read out all the relevant internal states and labels inside the custom node macro component, add the attribute **aria-label** or **aria-labelledby** on the first element inside the **shadowRoot** of the custom node component.
 -   Be certain to select appropriate **Width** \(**nodeWidthMode**\) and **Height** \(**nodeHeightMode**\) properties and any associated value properties.
 

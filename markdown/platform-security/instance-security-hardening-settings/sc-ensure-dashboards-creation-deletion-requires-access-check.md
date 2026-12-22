@@ -1,5 +1,5 @@
 ---
-title: Ensure dashboards creation/deletion requires access check \[New in Security Center 1.3 and updated in 2.0\]
+title: Ensure dashboards creation/deletion requires access check
 description: The glide.processors.check\_access\_before\_process system property enables access control list \(ACL\) enforcement for creating or deleting dashboards when a user is logged in.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-ensure-dashboards-creation-deletion-requires-access-check.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Ensure dashboards creation/deletion requires access check \[New in Security Center 1.3 and updated in 2.0\]
+# Ensure dashboards creation/deletion requires access check
 
 The **glide.processors.check\_access\_before\_process** system property enables access control list \(ACL\) enforcement for creating or deleting dashboards when a user is logged in.
 

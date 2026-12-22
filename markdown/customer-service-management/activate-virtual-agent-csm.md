@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [activate virtual agent csm, customer service virtual agent, csm chatbot conversations, virtual agent plugin]
 breadcrumb: [Configure chat, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate Virtual Agent for Customer Service Management
@@ -47,7 +49,7 @@ The predefined Virtual Agent topics are now available in your instance. Publish 
 **Related topics**  
 
 
-[Publish a Virtual Agent topic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/publish-virtual-agent-topic.md)
+[bundle-convint.publish-virtual-agent-topic]
 
 [Customer Service Virtual Agent conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-virtual-agent-chatbot.md)
 

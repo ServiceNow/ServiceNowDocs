@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing agents and agent groups, Using the team calendar, Managing agents and tasks from Workforce, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Update an agent's profile
@@ -196,7 +198,7 @@ Pre shift max travel time
 
 </td><td>
 
-The maximum travel time allowed before the agent starts the scheduled shift.**Note:** Dynamic Scheduling doesn't consider this field when scheduling tasks.
+The maximum travel time allowed before the agent starts the scheduled shift.**Note:** Dynamic Scheduling only supports boolean configuration for travel outside of work hours. It doesn't use this value when scheduling tasks.
 
 </td></tr><tr><td>
 
@@ -214,7 +216,7 @@ Post shift max travel time
 
 </td><td>
 
-The maximum travel time allowed after the agent ends the scheduled shift.**Note:** Dynamic Scheduling doesn't consider this field when scheduling tasks.
+The maximum travel time allowed after the agent ends the scheduled shift.**Note:** Dynamic Scheduling only supports boolean configuration for travel outside of work hours. It doesn't use this value when scheduling tasks.
 
 </td></tr><tr><td>
 

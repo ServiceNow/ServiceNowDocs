@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up MCO, Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Modify product model
@@ -46,5 +48,5 @@ The product model is updated with the latest information.
 **Related topics**  
 
 
-[bundle-csm.product-data]
+[Product data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/product-data.md)
 

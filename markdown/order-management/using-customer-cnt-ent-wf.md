@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Customer Contracts and Entitlements, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Contracts and Entitlements Workflows
@@ -52,6 +54,8 @@ If you do not select this option and approve the quote, the contract end date re
 You can assign the same start and end dates to multiple quote lines while creating or renewing a quote. On the **Line items** tab on the quote details page, select multiple quote lines and then select **Co-terminate**. All the selected quote lines have the same start and end date.
 
 \[Omitted image "co-terminate-quotes.png"\] Alt text: Co-terminate option.
+
+**Note:** During co-terminate, the operation is aborted if a child line's end date extends beyond the parent line's end date. It is also aborted if the parent line's end date falls before a child line's end date.
 
 ## Viewing price ramps
 

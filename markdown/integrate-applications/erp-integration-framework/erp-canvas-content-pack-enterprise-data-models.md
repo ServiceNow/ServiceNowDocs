@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, content, pack, content pack, enterprise, data, model, integration, data hub, zero, copy, connector, sap]
 breadcrumb: [Enterprise Data Foundation, Available SAP content packs, Content packs, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Zero Copy Connector for ERP Enterprise Data Foundation content pack models

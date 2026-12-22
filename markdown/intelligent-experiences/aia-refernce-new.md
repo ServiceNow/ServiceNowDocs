@@ -370,6 +370,14 @@ sys\_generative\_ai\_prompt\_config
 
 References a config record via the generative AI Config field.
 
+</td></tr><tr><td>
+
+glide.cs.runtime.user\_input\_max\_length
+
+</td><td>
+
+Controls the maximum length of user input processed at runtime. **Note:** If set too low, hybrid search retrieval tools can fail with a `Failed to execute async FDIH tool` error.
+
 </td></tr></tbody>
 </table><table id="table_zsw_hkd_m3c"><thead><tr><th>
 

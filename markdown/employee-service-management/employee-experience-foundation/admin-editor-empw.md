@@ -10,7 +10,7 @@ topic_type: concept
 last_updated: "2026-10-01"
 reading_time_minutes: 1
 keywords: [admin editor, EmployeeWorks Web App, Explore page, widget customization, translations]
-breadcrumb: [Browse and topic experience, Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
+breadcrumb: [Working with EmployeeWorks capabilities, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
 ---
 
 # Admin editor in EmployeeWorks Web App
@@ -40,5 +40,9 @@ Using Admin editor, you can customize the following areas.
 -   **Widget head**
 
     Title and label text displayed in the header area of individual widgets on topic pages.
+
+-   **Tasks and requests page**
+
+    Opt in to automatically toggle between the tasks and requests tabs when one tab is empty.
 
 

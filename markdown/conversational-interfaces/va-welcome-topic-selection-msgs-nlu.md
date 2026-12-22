@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [getgreetingmessage, define greeting, live chat automated greetings, greeting message for customers, live chat greetings, greeting words, servicenow virtual agent greeting message, facebook messenger greeting examples, custom greetings and setup servicenow]
 breadcrumb: [Working with NLU setup topics, Customizing an NLU chat experience, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Change the Virtual Agent greeting messages in the Greeting setup topic for NLU

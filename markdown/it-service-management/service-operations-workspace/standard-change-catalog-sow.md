@@ -1,6 +1,6 @@
 ---
 title: Standard change catalog
-description: Standard changes are pre-approved, low-risk changes with a proven history of success. The standard change catalog contains the changes that have been approved by the Change Management application as standard changes.
+description: Request pre-approved, low-risk standard changes from the catalog of changes approved by the Change Management application, and propose or review templates.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/standard-change-catalog-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Change Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Standard change catalog
 
-Standard changes are pre-approved, low-risk changes with a proven history of success. The standard change catalog contains the changes that have been approved by the Change Management application as standard changes.
+Request pre-approved, low-risk standard changes from the catalog of changes approved by the Change Management application, and propose or review templates.
 
 The standard change catalog enables you to perform the following activities:
 

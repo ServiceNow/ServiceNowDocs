@@ -7,7 +7,7 @@ release: brazil
 product: Service Graph Connectors
 classification: service-graph-connectors
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-03"
 reading_time_minutes: 11
 breadcrumb: [Reference, AWS, Service Graph Connectors, Integrating third-party data into CMDB, Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
@@ -318,7 +318,7 @@ sn\_aws\_integ.eks\_document\_processing\_time
 </td><td>
 
 Enter the time \(in milliseconds\) required to process the EKS SendCommand document, during which time the data source thread waits.-   Type: integer
--   Default value: `100`
+-   Default value: `180`
 -   Location: System Property \[sys\_properties\] table
 
 </td></tr><tr><td>
@@ -365,8 +365,11 @@ sn\_aws\_integ.load\_all\_images
 
 </td><td>
 
-Set the property to `true` to run the DescribeImages API for all images that are included in the SG-AWS-Image-Id data source. Set the property to `false` to run the DescribeImages API only for images without names.-   Type: true \| false
--   Default value: `false`
+Set the property to `true` to run the DescribeImages API for all images that are included in the SG-AWS-Image-Id data source. Set the property to `false` to run the DescribeImages API only for images without names.**Note:** The initial value of the property is `true`. After the initial run, the default value is reset to `false`.
+
+-   Type: true \| false
+-   Initial value: `true`
+-   Default value \(after initial run\): `false`
 -   Location: System Property \[sys\_properties\] table
 
 </td></tr><tr><td>
@@ -376,7 +379,7 @@ sn\_aws\_integ.save\_payload\_as\_attachment
 </td><td>
 
 Option to save the REST responses as attachments. Set this property to `true` if the payload size is greater than 10 MB.-   Type: true \| false
--   Default value: `false`
+-   Default value: `true`
 -   Location: System Property \[sys\_properties\] table
 
 </td></tr><tr><td>

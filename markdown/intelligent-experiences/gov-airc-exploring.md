@@ -1,19 +1,21 @@
 ---
 title: Exploring Risk and Compliance
-description: Risk and Compliance in Control Tower provides a summary of regulatory classification, compliance, and risk across your AI portfolio and individual AI assets.
+description: Risk and Compliance in Super Intelligence Control Tower provides a summary of regulatory classification, compliance, and risk across your AI portfolio and individual AI assets.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-airc-exploring.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-30"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [explore]
 breadcrumb: [Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Exploring Risk and Compliance
 
-Risk and Compliance in Control Tower provides a summary of regulatory classification, compliance, and risk across your AI portfolio and individual AI assets.
+Risk and Compliance in Super Intelligence Control Tower provides a summary of regulatory classification, compliance, and risk across your AI portfolio and individual AI assets.
 
 ## Risk and Compliance overview
 
@@ -53,7 +55,7 @@ For more information about Risk and Compliance in Control Tower, see:
 -   [AI risk score calculation reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-ref-risk-score-calculation.md)
 -   [Compliance score calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-compliance-score-calculation.md)
 -   [AI system compliance score calculation reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-ref-compliance-score.md)
--   [Configuring Risk and Compliance in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-configuring.md)
+-   [Configuring Risk and Compliance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-configuring.md)
 -   [Reviewing AI governance posture and compliance status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-using.md)
 -   [Reviewing regulatory classification and compliance status](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-regulatory-status.md)
 -   [Reviewing AI risk posture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-airc-risk-posture.md)

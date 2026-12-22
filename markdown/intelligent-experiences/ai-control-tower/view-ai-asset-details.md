@@ -1,6 +1,6 @@
 ---
 title: View AI asset details
-description: View the AI asset governance details to track the lifecycle's status, phase, and the install status.
+description: View the AI asset governance details in Super Intelligence Control Tower to track the lifecycle's status, phase, and the install status.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/view-ai-asset-details.html
 release: brazil
@@ -9,12 +9,12 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [AI asset inventory, AI assets, Control Tower dashboard, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI asset inventory, AI assets, Dashboard, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # View AI asset details
 
-View the AI asset governance details to track the lifecycle's status, phase, and the install status.
+View the AI asset governance details in Super Intelligence Control Tower to track the lifecycle's status, phase, and the install status.
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Role required: AI steward
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **Control Tower**.
+1.  Navigate to **Workspaces** &gt; **Super Intelligence Control Tower \(Legacy\)**.
 
 2.  From the Control Tower, open the AI assets view.
 
@@ -32,15 +32,15 @@ Role required: AI steward
 
 4.  On the page, review the AI asset details.
 
-<table id="choicetable_pq3_wwl_ngc"><thead><tr><th align="left" id="d222603e84">
+<table id="choicetable_pq3_wwl_ngc"><thead><tr><th align="left" id="d236595e87">
 
 Field
 
-</th><th align="left" id="d222603e87">
+</th><th align="left" id="d236595e90">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d222603e93">
+</th></tr></thead><tbody><tr><td id="d236595e96">
 
 **Version**
 
@@ -48,7 +48,7 @@ Description
 
 Version number of the asset
 
-</td></tr><tr><td id="d222603e102">
+</td></tr><tr><td id="d236595e105">
 
 **Asset type**
 
@@ -63,7 +63,7 @@ Type of assets:-   Generative AI
 -   AI datasets
 
 
-</td></tr><tr><td id="d222603e135">
+</td></tr><tr><td id="d236595e138">
 
 **Provider**
 
@@ -71,7 +71,7 @@ Type of assets:-   Generative AI
 
 who has built the asset
 
-</td></tr><tr><td id="d222603e144">
+</td></tr><tr><td id="d236595e147">
 
 **Vendor**
 
@@ -79,7 +79,7 @@ who has built the asset
 
 Who has sold the Asset
 
-</td></tr><tr><td id="d222603e154">
+</td></tr><tr><td id="d236595e157">
 
 **Department**
 
@@ -87,7 +87,7 @@ Who has sold the Asset
 
 Department where the asset is allocated
 
-</td></tr><tr><td id="d222603e163">
+</td></tr><tr><td id="d236595e166">
 
 **Managed by**
 
@@ -95,7 +95,7 @@ Department where the asset is allocated
 
 Managed by the user who owns the asset
 
-</td></tr><tr><td id="d222603e172">
+</td></tr><tr><td id="d236595e175">
 
 **License details**
 
@@ -103,7 +103,7 @@ Managed by the user who owns the asset
 
 License details of the asset
 
-</td></tr><tr><td id="d222603e181">
+</td></tr><tr><td id="d236595e184">
 
 **Supported locations**
 
@@ -111,7 +111,7 @@ License details of the asset
 
 Shows the locations supported for the AI asset.
 
-</td></tr><tr><td id="d222603e193">
+</td></tr><tr><td id="d236595e196">
 
 **Lifecycle phase**
 
@@ -126,7 +126,7 @@ Shows the asset's lifecycle phase.
 -   Offboarding
 
 
-</td></tr><tr><td id="d222603e222">
+</td></tr><tr><td id="d236595e225">
 
 **State**
 
@@ -139,7 +139,7 @@ The state of the asset.-   Deployed
 -   N/A
 
 
-</td></tr><tr><td id="d222603e249">
+</td></tr><tr><td id="d236595e252">
 
 **Lifecycle status**
 
@@ -156,7 +156,7 @@ The lifecycle status of the asset.-   In review
 -   Canceled
 
 
-</td></tr><tr><td id="d222603e288">
+</td></tr><tr><td id="d236595e291">
 
 **Risk classification**
 
@@ -164,7 +164,7 @@ The lifecycle status of the asset.-   In review
 
 Risk classification of the asset
 
-</td></tr><tr><td id="d222603e297">
+</td></tr><tr><td id="d236595e300">
 
 **Created**
 
@@ -172,7 +172,7 @@ Risk classification of the asset
 
 Creation date
 
-</td></tr><tr><td id="d222603e306">
+</td></tr><tr><td id="d236595e309">
 
 **Updated**
 

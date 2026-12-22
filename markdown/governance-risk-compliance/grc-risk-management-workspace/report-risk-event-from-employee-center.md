@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Risk Events, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Report a risk event from Employee Center
@@ -76,7 +78,7 @@ Other entities affected
 
 </td><td>
 
-Select other entities affected by this event. These are in addition to the entity that absorbs the loss.**Note:** You can select more than one entity.
+Select other related entities that are affected by the event.**Note:** You can select more than one entity.
 
 </td></tr><tr><td>
 

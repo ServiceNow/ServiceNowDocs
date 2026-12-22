@@ -10,6 +10,22 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Activate SLA Breakdown definitions, Service Level Management plugins, Configuring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Installed with SLA breakdown definitions

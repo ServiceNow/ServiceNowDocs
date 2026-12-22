@@ -5,8 +5,8 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-lux-implement-automation-opportunity.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
-reading_time_minutes: 3
+last_updated: "2026-12-11"
+reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Agent Advisor]
 breadcrumb: [AI Agent Advisor in AI Admin Center, Use, AI Agent Advisor, AI Admin Center, Getting started with AI, Enable AI Experiences]
 ---
@@ -29,7 +29,7 @@ Role required: sn\_na\_center.nac\_admin
 
 Follow these steps to implement an automation opportunity with AI Agent Advisor.
 
-Each automation opportunity includes a set of recommended resolution steps that describe how to automate the identified opportunity. AI Agent Advisor also maps each resolution step to an existing AI agent on your platform when a match is available. Review the details of an opportunity before deciding whether to deploy an agent for it.
+Each automation opportunity in the list of top recurring issuesincludes a set of recommended resolution steps that describe how to automate the identified opportunity. AI Agent Advisor also maps each resolution step to an existing AI tool on your platform when a match is available. Review the details of an opportunity before deciding whether to deploy an agent for it.
 
 **Note:** This topic describes the AI Admin Center feature based on the Lux user interface \(UI\). If you're using the Next Experience UI for AI Admin Center, see the Next Experience UI version of this topic.
 
@@ -37,17 +37,11 @@ Each automation opportunity includes a set of recommended resolution steps that 
 
 1.  Navigate to **All** &gt; **AI Admin Center** &gt; **Home** or **Admin** &gt; **AI Admin Center**.
 
-2.  In the **Automation opportunities** section of the home page or on the Automation opportunities page, select an automation opportunity to view its details.
+2.  In the **Automation opportunities** section of the home page or on the Automation opportunities pagein the **Top recurring issues** tab, select an automation opportunity to view its details.
 
-    The opportunity opens in a side panel showing the opportunity details. The panel displays summary information for the opportunity along with any resolution steps, example records, and matching agents, depending on the opportunity.
+    The opportunity opens in a side panel showing the opportunity details. The panel displays summary information for the opportunity along with any resolution steps, example records, and matching tools, depending on the opportunity.
 
     \[Omitted image "ai-admin-center-lux-advisor-details-panel-1.png"\] Alt text: Side panel showing resolution steps and example records for an opportunity.
-
-    For an opportunity that has a matching prebuilt AI agent, the panel displays the agent description and the matched automation opportunities that the AI agent can support. You can select a matched opportunity to view its description.
-
-    \[Omitted image "ai-admin-center-lux-advisor-details-match.png"\] Alt text: Side panel showing a matching prebuilt AI agent and its matched opportunities.
-
-    For more information on finding an automation opportunity, see [View your automation opportunities \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-admin-center-lux-view-automation-opportunities.md).
 
 3.  Select **View sample issues** to review records from the source table.
 
@@ -57,13 +51,13 @@ Each automation opportunity includes a set of recommended resolution steps that 
 
     1.  Choose whether the AI agent will communicate as a **Chat Agent** or **Voice Agent**.
 
-    2.  Select **View all steps and tools** to see all the resolution steps.
+    2.  Select **View matched tools** to see all the tools matched to theresolution steps.
 
         The **Resolution steps** screen shows the implementation steps and the matched AI tools for each step.
 
-5.  When the steps are ready to implement for a custom AI agent, select **Build in AI Agent Studio**.
+    3.  Turn on the Include tools not available on instance option to match resolution steps with AI tools from plugins that aren’t installed on the instance.
 
-    For an opportunity that has a matching prebuilt AI agent, select **Manage in AI Agent Studio**.
+5.  When the steps are ready to implement for a custom AI agent, select **Build in AI Agent Studio**.
 
     AI Agent Studio opens.
 

@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Testing support, Running Playbook Experience, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Testing support, Run playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Run an automated test on a playbook
@@ -42,7 +44,7 @@ If you get the error "The test timed out because the max execution time \(600 se
 
 6.  When the tests have finished running, select **Go to Result** to view the test results.
 
-    For more information, see [Run an automated test](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/atf-run-test.md).
+    For more information, see .
 
 
 **Parent Topic:**[Testing support for playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/testing-support-playbooks.md)

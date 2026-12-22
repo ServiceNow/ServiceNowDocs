@@ -1,5 +1,5 @@
 ---
-title: ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) Support renewals and expansion
+title: Support renewals and expansion agentic workflow
 description: Assess engagements and contracts due for renewal, analyze trends, and recommend renewal strategies.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/acct-lifecycle-events/now-assist-tmt-renewal-analyzer.html
@@ -8,9 +8,11 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) Support renewals and expansion
+# Support renewals and expansion agentic workflow
 
 Assess engagements and contracts due for renewal, analyze trends, and recommend renewal strategies.
 

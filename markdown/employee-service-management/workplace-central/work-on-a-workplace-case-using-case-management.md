@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Working with Case management, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a workplace case using Case management
@@ -66,15 +68,15 @@ For more information about the features and actions that you can perform in the 
 
 6.  Make your changes.
 
-<table id="choicetable_g2k_xbt_v1c"><thead><tr><th align="left" id="d369290e234">
+<table id="choicetable_g2k_xbt_v1c"><thead><tr><th align="left" id="d376270e236">
 
 Action
 
-</th><th align="left" id="d369290e237">
+</th><th align="left" id="d376270e239">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d369290e243">
+</th></tr></thead><tbody><tr><td id="d376270e245">
 
 **Edit the case form fields**
 
@@ -89,7 +91,7 @@ You can edit details like the **Workplace service** using the case that was requ
 2.  Select **Save** to update the case.
 
 
-</td></tr><tr><td id="d369290e303">
+</td></tr><tr><td id="d376270e305">
 
 **Add a comment or work notes**
 
@@ -102,7 +104,7 @@ In the **Details** tab, do the following:1.  Go to the **Compose &amp; Activity*
 5.  Select **Save** to update the changes.
 
 
-</td></tr><tr><td id="d369290e347">
+</td></tr><tr><td id="d376270e349">
 
 **View the activities performed on the case**
 
@@ -110,7 +112,7 @@ In the **Details** tab, do the following:1.  Go to the **Compose &amp; Activity*
 
 In the **Details** tab, go to the **Activity** panel.
 
-</td></tr><tr><td id="d369290e362">
+</td></tr><tr><td id="d376270e364">
 
 **View the __Requested for__ employee details or send an email to the employee**
 
@@ -128,7 +130,7 @@ If no employee is specified in the **Requested for** field, the employee details
     3.  To send the email, select **Send email**.
 You can also view draft emails using the **View drafts** option.
 
-</td></tr><tr><td id="d369290e420">
+</td></tr><tr><td id="d376270e422">
 
 **View knowledge base articles related to the case**
 
@@ -140,7 +142,7 @@ Select the Knowledge Articles icon \[Omitted image "casemgmt-knowledgeicon.png"\
 -   To mark the article as useful, select **Helpful**.
 
 
-</td></tr><tr><td id="d369290e460">
+</td></tr><tr><td id="d376270e462">
 
 **View or upload attachments to the case**
 
@@ -150,7 +152,7 @@ Select the Attachment icon \[Omitted image "casemgmt-attachementicon.png"\] Alt 
 -   To upload a file, select **Select**.
 
 
-</td></tr><tr><td id="d369290e488">
+</td></tr><tr><td id="d376270e490">
 
 **View the template of the case or add a template**
 
@@ -165,7 +167,7 @@ To create a template, see:
 -   [Create a Workplace task template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/wsd-task-template.md)
 
 
-</td></tr><tr><td id="d369290e547">
+</td></tr><tr><td id="d376270e549">
 
 **View the workplace location specified in the case, view the From and To location of a move case, or view the asset location of a maintenance case**
 
@@ -179,7 +181,7 @@ Select the Location icon \[Omitted image "casemgmt-locationicon.png"\] Alt text:
 -   For a maintenance case, the **Workplace location** panel displays the location of the asset specified in the case. If an asset isn’t specified, then the workplace location selected in the case is specified.
 
 
-</td></tr><tr><td id="d369290e604">
+</td></tr><tr><td id="d376270e606">
 
 **View the fulfillment instructions**
 
@@ -187,7 +189,7 @@ Select the Location icon \[Omitted image "casemgmt-locationicon.png"\] Alt text:
 
 Select the fulfillment Instructions icon \[Omitted image "casemgmt-fulfimenticon.png"\] Alt text:.To add fulfillment instructions, see [Add Fulfillment instructions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/add-fulfillment-instructions.md).
 
-</td></tr><tr><td id="d369290e627">
+</td></tr><tr><td id="d376270e629">
 
 **View or add checklist items**
 
@@ -198,7 +200,7 @@ Select the Checklist icon \[Omitted image "casemgmt-checklisticon.png"\] Alt tex
 -   Add a checklist item if necessary. If there are no checklist items, you can add them.
 
 
-</td></tr><tr><td id="d369290e653">
+</td></tr><tr><td id="d376270e655">
 
 **View the child cases or add a child case**
 
@@ -208,7 +210,7 @@ Go to the **Child Cases** tab.1.  View the child cases created with the case. Pe
 2.  To create a child case, select **New**. For more information, see [Create a child case and a child task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/create-a-child-case-and-a-child-task-casemgmtworkspace.md).
 
 
-</td></tr><tr><td id="d369290e683">
+</td></tr><tr><td id="d376270e685">
 
 **View the child tasks or add a child task**
 
@@ -218,7 +220,7 @@ Go to the **Child Tasks** tab.-   View the child tasks created with the case. Pe
 -   To create a child case, select **New**, see [Create a child case and a child task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/create-a-child-case-and-a-child-task-casemgmtworkspace.md).
 
 
-</td></tr><tr><td id="d369290e713">
+</td></tr><tr><td id="d376270e715">
 
 **View the details of approvers**
 
@@ -226,7 +228,7 @@ Go to the **Child Tasks** tab.-   View the child tasks created with the case. Pe
 
 Go to the **Approvers** tab.
 
-</td></tr><tr><td id="d369290e725">
+</td></tr><tr><td id="d376270e727">
 
 **View the case SLAs and add an SLA**
 
@@ -236,7 +238,7 @@ Go to the **Case SLAs** tab.-   View the SLA details associated with the case.
 -   Select **New** to add an SLA.
 To create the SLA definition, see [Create an SLA Definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-case-management/create-sla-defn-case-mgmt.md).
 
-</td></tr><tr><td id="d369290e757">
+</td></tr><tr><td id="d376270e759">
 
 **View the attached knowledge base articles**
 
@@ -244,7 +246,7 @@ To create the SLA definition, see [Create an SLA Definition](https://raw.githubu
 
 Go to the **Attached Knowledge** tab. View or add articles.
 
-</td></tr><tr><td id="d369290e769">
+</td></tr><tr><td id="d376270e771">
 
 **View the knowledge base articles viewed by the user**
 
@@ -252,7 +254,7 @@ Go to the **Attached Knowledge** tab. View or add articles.
 
 Go to the **KB Articles Read by User** tab. View or add articles.
 
-</td></tr><tr><td id="d369290e782">
+</td></tr><tr><td id="d376270e784">
 
 **View the related cases**
 
@@ -260,7 +262,7 @@ Go to the **KB Articles Read by User** tab. View or add articles.
 
 Go to the **Related cases** tab. View the cases or add a case if necessary. For more information, see [Create a child case and a child task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/create-a-child-case-and-a-child-task-casemgmtworkspace.md).
 
-</td></tr><tr><td id="d369290e801">
+</td></tr><tr><td id="d376270e803">
 
 **For a maintenance case, view the associated workplace cases**
 
@@ -268,7 +270,7 @@ Go to the **Related cases** tab. View the cases or add a case if necessary. For 
 
 Go to the **Workplace Cases** tab. View the cases or add a case if necessary. For more information, see [Create a child case and a child task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/create-a-child-case-and-a-child-task-casemgmtworkspace.md).
 
-</td></tr><tr><td id="d369290e820">
+</td></tr><tr><td id="d376270e822">
 
 **View the workplace service items requested with the case**
 
@@ -300,4 +302,10 @@ The workplace case is updated or modified based on your changes. To cancel or de
 [Managing print case]()
 
 [Cancel or delete a case]()
+
+[Manage workplace cases in calendar view in Workplace Central]()
+
+[Workplace cases in List view in Workplace Central]()
+
+[View facility assets in Workplace Central]()
 

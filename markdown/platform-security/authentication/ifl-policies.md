@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [identifier-first login policies, authentication policy conditions]
 breadcrumb: [Policy-based login experience, Authentication Console, Authentication, Access Management]
@@ -25,7 +25,7 @@ Identifier-first login policies are part of the policy-based login experience \(
 
 ## Identifier-first login policies for Service Portal
 
-When a user signs in through a Service Portal, the Service Portal uses an identifier-first login authentication method where the authentication path is determined by the username or email entered. The path is evaluated against configured identifier-first login policies. Identifier-first login takes precedence over any identity provider or local login options configured for the portal. To know more, see [Enable identifier-first login in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/identifier-first-login-service-portal.md).
+When a user signs in through a Service Portal, the Service Portal uses an identifier-first login authentication method where the authentication path is determined by the username or email entered. The path is evaluated against configured identifier-first login policies. Identifier-first login takes precedence over any identity provider or local login options configured for the portal. To know more, see .
 
 ## Identifier-first login policies for Now Mobile
 

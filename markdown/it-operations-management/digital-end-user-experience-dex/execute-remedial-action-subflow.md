@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 2
 keywords: [remedial action, subflow, Workflow Studio, device remediation]
 breadcrumb: [Triggering remedial actions from flows, Creating DEX remedial actions, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Execute remedial action subflow

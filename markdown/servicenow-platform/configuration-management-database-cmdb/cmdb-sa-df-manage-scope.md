@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 2
 keywords: [manage principal classes, Data Foundations advisor scope, add or remove CI classes, Set principal classes dialog box, principal class selection]
 breadcrumb: [Manage advisor scope, Advisor setup, Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage principal classes in the Data Foundations advisor

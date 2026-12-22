@@ -9,6 +9,10 @@ last_updated: "2026-09-15"
 reading_time_minutes: 1
 keywords: [Palo Alto Prisma AIRS, data mapping, field mapping, AI models, vulnerability scans, red teaming]
 breadcrumb: [AI Service Graph Connector for Palo Alto Prisma AIRS, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Palo Alto Prisma AIRS to ServiceNow data mapping

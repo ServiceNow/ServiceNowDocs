@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign ad-hoc Service Locations
@@ -42,4 +44,6 @@ For more information, see [Set the default validation option for service locatio
 [Set the default location on a map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/set-default-location-while-using-map.md)
 
 [Setting ad-hoc locations in work orders and work order tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/service-locations-work-orders.md)
+
+[Assign ad-hoc Service Locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/field-service-with-service-locations.md)
 

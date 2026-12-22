@@ -9,7 +9,9 @@ classification: now-assist-for-configuration-management-database-cmdb
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Using agentic workflows, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [Service Graph Connector, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Recommend service graph connector agentic workflow
@@ -17,6 +19,12 @@ breadcrumb: [Using agentic workflows, ServiceNow Otto for Configuration Manageme
 Sometimes you're not sure which integration to use to capture CI data. When you provide ServiceNow Otto with the name of a particular CI class, it can recommend the data sources or Service Graph Connectors and ingestion sources that can best populate CMDB data.
 
 ## Before you begin
+
+**Important:** Beginning with the December 2026 release, generative AI skills, AI agents, agentic workflows, and AI specialists are turned OFF by default.
+
+You must activate both in AI Agent Studio. For instructions, see [Activate an AI agent or agentic workflow in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-agent-workflow.md).
+
+After you upgrade, the skills, agents, and workflows that you haven't modified are inactive. Assets that you modified keep their current state.
 
 Role required: sn\_cmdb\_admin or cmdb\_inst\_admin
 
@@ -54,15 +62,15 @@ Incomplete CI data can lead to poor business outcomes and loss of trust in busin
 
 3.  Provide feedback, copy the response text to the clipboard, or refresh the response.
 
-<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d514946e273">
+<table id="choicetable_md1_nyf_xyb"><thead><tr><th align="left" id="d522093e300">
 
 Option
 
-</th><th align="left" id="d514946e276">
+</th><th align="left" id="d522093e303">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d514946e282">
+</th></tr></thead><tbody><tr><td id="d522093e309">
 
 **Provide feedback for the summary**
 
@@ -70,7 +78,7 @@ Procedure
 
 If you think that the response was helpful, select thumbs-up \[Omitted image "icon-thumbs-up.png"\]. If you think that it wasn’t helpful, select thumbs-down \[Omitted image "icon-thumbs-down.png"\].This feedback improves the agentic AI model and can help to improve the future versions of this skill. The system gathers the feedback on each generated response and stores it in the agentic AI logs \(sys\_generative\_ai\_log\_list.do\).
 
-</td></tr><tr><td id="d514946e297">
+</td></tr><tr><td id="d522093e324">
 
 **Copy the summary**
 
@@ -78,7 +86,7 @@ If you think that the response was helpful, select thumbs-up \[Omitted image "ic
 
 Select the copy to clipboard icon \[Omitted image "icon-clipboard.png"\] to use the response information for another purpose, such as pasting into an email.
 
-</td></tr><tr><td id="d514946e308">
+</td></tr><tr><td id="d522093e335">
 
 **Refresh the summary**
 
@@ -88,7 +96,7 @@ If you think that data might have changed after you viewed the response, select 
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Using agentic workflows in ServiceNow Otto for CMDB](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-using.md)
+**Parent Topic:**[AI assets for Service Graph Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-sgc.md)
 
 **Related topics**  
 

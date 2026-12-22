@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Portal Polaris Footer widget, Set up Configurable Portal widgets, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure social media links in the Portal Polaris Footer widget
@@ -38,7 +40,7 @@ Role required: sp\_admin
 
 5.  On the Menu item form, fill in the fields.
 
-    For a description of the field values, see [Menu Item form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/menu-item-form.md).
+    For a description of the field values, see .
 
     If a message appears about the application scope, select **here** to be able to edit the record.
 

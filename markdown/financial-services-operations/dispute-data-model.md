@@ -7,7 +7,9 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Data Models, Explore, Financial Services Operations \(FSO\)]
+breadcrumb: [Dispute Management, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Card Disputes data model
@@ -503,8 +505,4 @@ Task
 Track work progress related to case management.
 
 </td></tr></tbody>
-</table>-   **[Dispute decision tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-decision-tables.md)**  
-Decision tables in Dispute Management provide decision logic for card dispute processing.
-
-**Parent Topic:**[Data Models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/data-models.md)
-
+</table>

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 15
 keywords: [assessment templates, smart assessment engine, post assessment actions, AI Risk and Compliance]
 breadcrumb: [AI governance life cycle, Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assessment templates

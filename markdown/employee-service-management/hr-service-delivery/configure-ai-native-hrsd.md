@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # AI-Native HR Service Delivery Implementation
@@ -24,7 +26,7 @@ The HR Service Delivery Implementation agent cuts through deployment friction an
 
 ## Configuration overview
 
-1.  Verify that the ServiceNow Otto for Setup application is installed your ServiceNow instance. See [Set up ServiceNow Otto with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-setup-now-assist.md).
+1.  Verify that the Setup Agent application is installed your ServiceNow instance. See [Set up ServiceNow Otto with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-setup-now-assist.md).
 2.  Verify that you're licensed for HR Service Delivery Foundation or above. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 3.  Install the HR Service Delivery Implementation agent and HR Service Delivery applications: [Install HR Service Delivery apps in the AI-Native workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/install-native-ai-hrsd.md).
 4.  Index the HR Service Delivery AI Search: [Index AI search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/hr-service-delivery/native-ai-index-ai-search.md)

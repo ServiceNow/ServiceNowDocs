@@ -9,6 +9,8 @@ last_updated: "2026-09-24"
 reading_time_minutes: 1
 keywords: [Workflow Data Fabric, installer, deployment, configuration, setup]
 breadcrumb: [Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Workflow Data Fabric installers

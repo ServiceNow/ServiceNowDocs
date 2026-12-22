@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Automating vaccine response reviews with the Azure Form Recognizer service, Automating vaccine response reviews, Vaccination Status, Safe Workplace, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Azure Form Recognizer integration for automatic vaccine response reviews
@@ -52,15 +54,15 @@ When you add your credentials to connect to the Azure Form Recognizer service, y
 
 3.  Add your connection credentials and trained model to the Azure Form Recognizer validator service.
 
-<table id="choicetable_gy1_qhr_4sb"><thead><tr><th align="left" id="d707021e221">
+<table id="choicetable_gy1_qhr_4sb"><thead><tr><th align="left" id="d723065e223">
 
 Trained model
 
-</th><th align="left" id="d707021e224">
+</th><th align="left" id="d723065e226">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d707021e230">
+</th></tr></thead><tbody><tr><td id="d723065e232">
 
 **ServiceNow model**
 
@@ -79,7 +81,7 @@ Steps
 
 **Note:** Contact ServiceNow Customer Service and Support or your account management team for "Vaccination Status – Azure Integration setup support". ServiceNow Customer Service and Support and your account management team can complete the steps required to add the trained model with you. Model copy authorizations only last for an hour.
 
-</td></tr><tr><td id="d707021e326">
+</td></tr><tr><td id="d723065e328">
 
 **Customer-trained model**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Investment Portal, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Track your key investments
@@ -28,15 +30,15 @@ Role required: it\_project\_manager or it\_project\_user
 
 3.  Use the following banner icons.
 
-<table id="choicetable_o5m_qtt_jdb"><thead><tr><th align="left" id="d195661e89">
+<table id="choicetable_o5m_qtt_jdb"><thead><tr><th align="left" id="d200199e91">
 
 Icon
 
-</th><th align="left" id="d195661e92">
+</th><th align="left" id="d200199e94">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d195661e98">
+</th></tr></thead><tbody><tr><td id="d200199e100">
 
 **Home \[Omitted image "HomeIcon.png"\] Alt text: Icon to return to the My Investment Views page**
 
@@ -44,7 +46,7 @@ Description
 
 Return to the My Investment Views page.
 
-</td></tr><tr><td id="d195661e113">
+</td></tr><tr><td id="d200199e115">
 
 **\[Omitted image "investment-portal-dropdown.png"\] Alt text: Investment Portal list**
 
@@ -52,7 +54,7 @@ Return to the My Investment Views page.
 
 Select another board to view its details on Investment Portal.
 
-</td></tr><tr><td id="d195661e128">
+</td></tr><tr><td id="d200199e130">
 
 **Save \[Omitted image "save\_icon.png"\] Alt text: Icon to save the board preferences.**
 
@@ -60,7 +62,7 @@ Select another board to view its details on Investment Portal.
 
 Save your board preferences.
 
-</td></tr><tr><td id="d195661e143">
+</td></tr><tr><td id="d200199e145">
 
 **Bookmark \[Omitted image "bookmark.png"\] Alt text: Icon to bookmark a board**
 
@@ -68,7 +70,7 @@ Save your board preferences.
 
 Add the board to the **Bookmarked** tab on the My Investment Views page.
 
-</td></tr><tr><td id="d195661e162">
+</td></tr><tr><td id="d200199e164">
 
 **Edit \[Omitted image "edit\_investment.png"\] Alt text: Icon to edit the filter criteria of the board**
 
@@ -76,7 +78,7 @@ Add the board to the **Bookmarked** tab on the My Investment Views page.
 
 Edit filter criteria of the board to further refine your list. This option is available to you only if you are the owner of the board.
 
-</td></tr><tr><td id="d195661e177">
+</td></tr><tr><td id="d200199e179">
 
 **Copy \[Omitted image "copy\_investment.png"\] Alt text: Icon to copy the filter criteria of the board**
 
@@ -84,7 +86,7 @@ Edit filter criteria of the board to further refine your list. This option is av
 
 Copy the filter criteria of the board to create another investment board.
 
-</td></tr><tr><td id="d195661e192">
+</td></tr><tr><td id="d200199e194">
 
 **Delete \[Omitted image "delete\_investment.png"\] Alt text: Icon to delete a board**
 
@@ -92,7 +94,7 @@ Copy the filter criteria of the board to create another investment board.
 
 Delete the board if it is no longer needed. This option is available to you only if you are the owner of the board.
 
-</td></tr><tr><td id="d195661e207">
+</td></tr><tr><td id="d200199e209">
 
 **Users/Groups \[Omitted image "share\_users.png"\] Alt text: Icon used to share board with other users and groups**
 
@@ -108,7 +110,7 @@ To share the board with other groups:
 2.  Click **Add groups**.
  **Note:** When you share your board with a group, the only people who can view it are users with the roles it\_project\_user or it\_project\_manager.
 
-</td></tr><tr><td id="d195661e258">
+</td></tr><tr><td id="d200199e260">
 
 **Widget Configuration \[Omitted image "configuration\_investment.png"\] Alt text: Icon used to configure widgets on the investment board**
 
@@ -121,15 +123,15 @@ Configure widgets on the investment board. You can:-   Show or hide widgets on t
 </td></tr></tbody>
 </table>4.  Perform the following actions in the **Overview**, **Timeline**, and **Financials** tabs.
 
-<table id="choicetable_ich_t5v_fdb"><thead><tr><th align="left" id="d195661e306">
+<table id="choicetable_ich_t5v_fdb"><thead><tr><th align="left" id="d200199e308">
 
 Option
 
-</th><th align="left" id="d195661e309">
+</th><th align="left" id="d200199e311">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d195661e315">
+</th></tr></thead><tbody><tr><td id="d200199e317">
 
 **To segregate data based on a group-level column**
 
@@ -137,7 +139,7 @@ Action
 
 Drag the column heading to this location\[Omitted image "drag\_area.png"\] Alt text: Icon to segregate data based on a group-level column. This option is available in both the **Overview** and **Financials** tabs.
 
-</td></tr><tr><td id="d195661e336">
+</td></tr><tr><td id="d200199e338">
 
 **To view details of a project**
 
@@ -145,7 +147,7 @@ Drag the column heading to this location\[Omitted image "drag\_area.png"\] Alt t
 
 Right-click the name of the project and select **View Project**. This option is available in the **Overview** tab only.
 
-</td></tr><tr><td id="d195661e351">
+</td></tr><tr><td id="d200199e353">
 
 **To view details of a demand**
 
@@ -153,7 +155,7 @@ Right-click the name of the project and select **View Project**. This option is 
 
 Right-click the name of the demand and select **View Demand**. This option is available in the **Timeline** tab only.
 
-</td></tr><tr><td id="d195661e366">
+</td></tr><tr><td id="d200199e368">
 
 **To view details of a cost plan**
 
@@ -161,7 +163,7 @@ Right-click the name of the demand and select **View Demand**. This option is av
 
 Right-click the name of the cost plan and select **View Cost Plan**. This option is available in the **Financials** tab only.
 
-</td></tr><tr><td id="d195661e382">
+</td></tr><tr><td id="d200199e384">
 
 **To view Planning tab on the Project Workbench**
 
@@ -169,7 +171,7 @@ Right-click the name of the cost plan and select **View Cost Plan**. This option
 
 Right-click the name of the project and select **View Planning Console**. This option is available in the **Timeline** tab only.
 
-</td></tr><tr><td id="d195661e397">
+</td></tr><tr><td id="d200199e399">
 
 **To sort records**
 
@@ -177,7 +179,7 @@ Right-click the name of the project and select **View Planning Console**. This o
 
 Select the name of the column header. This option is available in both the **Overview** and **Financials** tabs.
 
-</td></tr><tr><td id="d195661e412">
+</td></tr><tr><td id="d200199e414">
 
 **To pin or apply filter on a column**
 
@@ -185,7 +187,7 @@ Select the name of the column header. This option is available in both the **Ove
 
 Use the **Menu** icon over the column. This option is available in both the **Overview** and **Financials** tabs.
 
-</td></tr><tr><td id="d195661e430">
+</td></tr><tr><td id="d200199e432">
 
 **To view details of the grid in a yearly, quarterly, and monthly format**
 
@@ -193,7 +195,7 @@ Use the **Menu** icon over the column. This option is available in both the **Ov
 
 Select the**Year/Quarter/Month** option, which is available in both the **Timeline** and **Financials** tabs.
 
-</td></tr><tr><td id="d195661e448">
+</td></tr><tr><td id="d200199e450">
 
 **To add a column in any tab**
 
@@ -211,7 +213,7 @@ Select the **Configuration** \[Omitted image "configuration\_investment.png"\] A
     5.  In **Cost Plan**, specify the value to be rendered. This option appears only in the **Financial** tab.
 
 
-</td></tr><tr><td id="d195661e530">
+</td></tr><tr><td id="d200199e532">
 
 **To hide a column from any tab**
 
@@ -221,7 +223,7 @@ Select the **Configuration** \[Omitted image "configuration\_investment.png"\] A
 2.  Deselect the check box of the column to be hidden.
  **Note:** You can view a CSM column in an Investment Portal board, but you cannot add such columns in the board.
 
-</td></tr><tr><td id="d195661e561">
+</td></tr><tr><td id="d200199e563">
 
 **To reset to the default grid layout**
 
@@ -231,7 +233,7 @@ Select the **Configuration** \[Omitted image "configuration\_investment.png"\] A
 2.  Select **Reset to defaults**.
 
 
-</td></tr><tr><td id="d195661e591">
+</td></tr><tr><td id="d200199e593">
 
 **To generate an excel report of the investment board**
 

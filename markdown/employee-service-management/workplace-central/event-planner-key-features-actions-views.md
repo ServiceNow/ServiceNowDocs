@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 12
+reading_time_minutes: 13
 breadcrumb: [Reference, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Workplace Central Event planner
@@ -281,4 +283,10 @@ As a reservation planner, you can cancel a reservation if necessary using the **
 [Neighborhood User Assignment Rule form]()
 
 [User Workplace Profile form]()
+
+[Workplace entity features in Workplace Central]()
+
+[Open and restricted neighborhoods]()
+
+[Resolving custom variant issues in Workplace Central]()
 

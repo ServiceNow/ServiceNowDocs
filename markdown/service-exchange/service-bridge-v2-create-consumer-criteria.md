@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create remote catalogs, Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a consumer criteria
@@ -26,15 +28,15 @@ Role required: admin
 
 2.  In the **Condition** field, select the Lookup using list icon, and then either select an existing condition or create a new condition\[Omitted image "List\_SearchIcon.png"\] Alt text: Lookup using list icon.
 
-<table id="choicetable_yhh_n4d_5fc"><thead><tr><th align="left" id="d22812e77">
+<table id="choicetable_yhh_n4d_5fc"><thead><tr><th align="left" id="d22855e79">
 
 Option
 
-</th><th align="left" id="d22812e80">
+</th><th align="left" id="d22855e82">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d22812e86">
+</th></tr></thead><tbody><tr><td id="d22855e88">
 
 **Select existing condition**
 
@@ -42,7 +44,7 @@ Action
 
 From the list, select an existing condition.
 
-</td></tr><tr><td id="d22812e95">
+</td></tr><tr><td id="d22855e97">
 
 **Create a new condition**
 

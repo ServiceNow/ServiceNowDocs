@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [IBM QRadar, configuration, security incident response]
 breadcrumb: [IBM QRadar Offense Ingestion Integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configuration settings
@@ -43,7 +48,7 @@ Enforce a limit on number of offenses that can be aggregated to a single inciden
 
 </td><td>
 
-The offense aggregation limit for a security incident. For example, if there are 102 offenses, the first 100 offense are aggregated to security incident\_1 and the remaining 2 to security incident\_2.
+The offense aggregation limit for a security incident. For example, if there are 102 offenses, the first 100 offenses are aggregated to security incident\_1 and the remaining 2 to security incident\_2.
 
 -   Type: integer
 -   Default value: 100

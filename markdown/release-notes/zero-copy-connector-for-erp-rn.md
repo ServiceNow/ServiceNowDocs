@@ -1,14 +1,14 @@
 ---
 title: Zero Copy Connector for ERP release notes
-description: The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.
+description: The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.The ServiceNow Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/zero-copy-connector-for-erp-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-10-20"
-reading_time_minutes: 2
+reading_time_minutes: 4
 keywords: [erp, canvas, erp canvas, model, integration, data hub, zero, copy, connector, sap, erp data, connect]
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Zero Copy Connector for ERP release notes
@@ -36,6 +36,55 @@ See [Zero Copy Connector for ERP](https://raw.githubusercontent.com/ServiceNow/S
 
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/build-automate-rn-landing.md)
+
+## Brazil Patch 4 \(10.8.1, December 2026\)
+
+The ServiceNow® Zero Copy Connector for ERP application enables you to connect to an Enterprise Resource Planning \(ERP\) system of record, query remote tables, and build data models to use ERP data. Zero Copy Connector for ERP was enhanced and updated in the Brazil release.
+
+### What's new
+
+-   **[Operation-level permissions for models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-canvas-set-operation-level-security-on-a-model.md)**
+
+    Control who can run each model operation by assigning user roles and user groups to it. Roles and groups are checked each time the operation runs, for example when a remote table is queried, an extraction runs, or a flow uses the Use ERP Data action. They don't control who can view, edit, or clone the operation. Existing operations are assigned the admin and erp\_user roles so current access isn't interrupted.
+
+-   **[Timeout for RFC extractions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erpc-create-a-scheduled-extraction.md)**
+
+    RFC extractions that never get a response from the MID Server are now set to Error after a timeout, instead of staying in progress. Set the timeout with the `sn_erp_integration.etl.rfc_response_timeout_minutes` system property. The default is 30 minutes, and a value of 0 or less turns it off. A MID Server response that arrives after the extraction is set to Error is ignored. OData and REST extractions aren't affected.
+
+
+### What's changed
+
+-   **[AI capabilities inactive by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ai-in-zero-copy-connector-for-erp.md)**
+
+    On new installations of the ServiceNow Otto for Zero Copy Connector plugin, the ERP data discovery and ERP data query skills, the Explore ERP models agentic workflow, and the AI agents are inactive. An admin must activate each one before users can use it. If you upgrade and these capabilities are already active, they stay active.
+
+-   **[Run now for scheduled extractions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erpc-create-a-scheduled-extraction.md)**
+
+    The **Run now** button on scheduled extractions appears only for users with the sn\_erp\_integration.erp\_admin or maint role. Users with only the platform admin role no longer see it.
+
+-   **[Export models as an ERP admin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erpc-export-and-import-custom-models.md)**
+
+    Users with the sn\_erp\_integration.erp\_admin role can export models again, including internal models. The exported update set includes the application name, scope, and version.
+
+-   **[Clone content pack models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-canvas-clone-data-model.md)**
+
+    Cloning a model from a content pack now copies all of its operations, with their entities and fields, even when operations are restricted by roles or groups. Previously, the cloned model had blank model entities and entity fields.
+
+
+### What's deprecated or removed
+
+-   **[erp\_data\_pill role removed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-canvas-roles.md)**
+
+    The erp\_data\_pill role was removed. The sn\_erp\_integration.erp\_user role replaces it, and users keep the same access.
+
+-   **[Ask AI for adding a model entity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/ai-in-zero-copy-connector-for-erp.md)**
+
+    The capability to add an entity to a model by using Ask AI is no longer available in the product.
+
+-   **[Scheduled extractions list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erpc-create-a-scheduled-extraction.md)**
+
+    The **Edit** button no longer appears on the Scheduled Extractions list. To edit a scheduled extraction, select its name.
+
 
 ## Brazil Early Availability 2 \(10.7.1, October 2026\)
 

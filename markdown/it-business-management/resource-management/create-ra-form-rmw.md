@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Resource Management Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # New Resource Assignment form
@@ -94,7 +96,7 @@ Name
 
 </td><td>
 
-Enter a custom name for resource assignment.
+Enter a custom name for resource assignment. If you leave this field empty, the system populates it with the resource assignment number and its attributes.
 
 </td></tr><tr><td>
 

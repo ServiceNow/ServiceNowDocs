@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/configure-ai-s
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+reading_time_minutes: 7
+breadcrumb: [Maintaining and scaling the product catalog, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring AI Search for the product catalog
@@ -87,12 +89,23 @@ Users with the admin role perform the following steps to implement AI Search for
     Skip this step if you're a new customer using the Brazil release or if your instance was zBooted in the Brazil release. The Product Offering Indexed Source is reindexed automatically.
 
 
-After AI Search has been implemented, product catalog admins can manage and customize various AI Search features if needed. Product catalog admins inherit the ais\_admin role, which allows them to create, read, update, and delete content indexing and search settings for AI Search\[var.ai-search\].
+After AI Search has been implemented, product catalog admins can manage and customize various AI Search features if needed. Product catalog admins inherit the ais\_admin role, which allows them to create, read, update, and delete content indexing and search settings for AI Search.
+
+-   **[Run scheduled job to populate product offering categories](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/run-scheduled-job-prod-offer-categories.md)**  
+After upgrading to the Zurich release and the ServiceNow Otto for Sales Automation plugin is installed, run a scheduled job that generates the product offering categories for pre-existing product offerings in the product catalog with AI Search.
+-   **[Run scheduled job to publish stop words dictionary, search profiles, and index tables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/run-sched-job-index-stopwords-profile.md)**  
+After upgrading to the Brazil release and the ServiceNow Otto for Sales Automation plugin has been installed, run a scheduled job that publishes the stop word dictionary, search profiles, and index tables for using AI Search in the product catalog.
+-   **[Enable AI Search in product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-ai-search-catalog.md)**  
+Use the sn\_prd\_pm.enable\_ai\_search\_in\_catalog property to enable AI Search in the product catalog interface for Sales Customer Relationship Management.
+-   **[Reindex the product offering search index](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/reindex-product-offering-search.md)**  
+Reindex the Product Offering Indexed Source so that AI Search considers the product offering display name, in addition to product characteristics, when ranking search results in the product catalog.
+
+**Parent Topic:**[Maintaining and scaling the product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/maintaining-scaling-product-catalog.md)
 
 **Related topics**  
 
 
 [Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
 
-[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+[Exploring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
 

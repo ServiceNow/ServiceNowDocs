@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/mobile/reference-fields-offline
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Input forms in offline, Offline mode setup options, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Reference field attributes for input form screens in offline mode
@@ -19,6 +21,25 @@ Configure the fields that you want to use and the data you want to display in of
 ## Reference inputs
 
 Use reference inputs for inputs that reference a field on a table. These inputs work like [reference fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_ReferenceField.md) in the forms on your instance. You can configure your reference input with conditions, reference qualifiers, and a search option to help your users find what they need quickly.
+
+-   **Offline fetch script and offline conditions for reference inputs**
+
+    A reference input on a input form screen lets users select a record from a list. For this list to work offline, the records must first be downloaded to the user's device. Two settings control this: Offline fetch script and Offline conditions. They work at different stages.
+
+-   **Offline fetch script**
+
+    A fetch script determines which records are downloaded to the device. It runs only when the offline data is prepared for download, not on the device, so it has no effect on the list that users see while offline. The script returns a list of record IDs, and only those records are downloaded.
+
+    Use a fetch script when a table has more records than can be downloaded in a single input, which is limited to 1,000 records. The script ensures that the right records are included, rather than an arbitrary set. Because it returns a fixed list of existing records, it cannot include records that users create on the device while offline. Do not use a fetch script to filter the list that users see.
+
+-   **Offline conditions**
+
+    Offline conditions filter the records in the list. At download, the conditions decide which records are downloaded to the device. On the device, the same conditions are applied every time a user opens the list, so users see only the records that match, even without a connection. Records created on the device that match the conditions also appear in the list. If you leave Offline conditions empty, the input's regular conditions are used instead.
+
+-   **Offline fetch scripts and conditions working together**
+
+    If an offline fetch script returns records, those records are downloaded, and the offline conditions are not used to choose what to download. The conditions still filter the list on the device. If the script returns no records or fails, the download falls back to the offline conditions. In both cases, no more than 1,000 records are downloaded per input.
+
 
 You can use these attributes with reference inputs.
 

@@ -10,17 +10,19 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SLA duration and schedules
 
 Schedules have an impact on the duration specified in an SLA definition.
 
-This impact is reflected in the timings that are taken into consideration while calculating an SLA.
+This impact is reflected in the timings considered while calculating an SLA.
 
-**Note:** If a schedule is not selected for an SLA, the SLA will run 24X7.
+**Note:** If a schedule is not selected for an SLA, the SLA runs 24X7.
 
-Consider a scenario where you select a duration of one day, which is 24 hours, and a schedule of 9 am to 5 pm, which is 8 hours. The SLA calculation will distribute the 24 hours across three working days of 8 hours each. So a team working on a task associated with this SLA has 3 days to complete the task before the SLA is breached.
+Consider a scenario where you select a duration of one day, which is 24 hours, and a schedule of 9 a.m. to 5 p.m., which is 8 hours. The SLA calculation distributes the 24 hours across three working days of 8 hours each. A team working on a task associated with this SLA has 3 days to complete the task before the SLA is breached.
 
 \[Omitted image "SLM\_SchDur.png"\] Alt text: Time distribution
 

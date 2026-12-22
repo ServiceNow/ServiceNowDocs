@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create customer projects
@@ -36,7 +38,7 @@ A customer project can be initiated by applying templates, or by importing and e
 
 3.  On the form, fill in the fields.
 
-    The following table outlines the unique fields of the form. To learn more about other fields, refer [Starting a project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/t_CreateAProject.md).
+    The following table outlines the unique fields of the form. To learn more about other fields, refer .
 
     |Field|Description|
     |-----|-----------|
@@ -126,7 +128,7 @@ Reports of the project
 </td></tr></tbody>
 </table>6.  Under the **Details** tab, fill in the other fields.
 
-    The following table outlines the unique fields of the customer project. To learn more about other fields, see [Starting a project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/t_CreateAProject.md).
+    The following table outlines the unique fields of the customer project. To learn more about other fields, see .
 
 <table id="table_h33_rpn_tdc"><thead><tr><th>
 
@@ -164,5 +166,5 @@ Service organization for the project. Select an Internal Organization \(formerly
 </table>
 ## What to do next
 
-[Create a project task from a project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/t_CreateATaskFromAProject.md)
+
 

@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 11
+keywords: [Splunk Enterprise, field mapping, event ingestion]
 breadcrumb: [Create an event profile, Splunk Enterprise Event Ingestion integration for Security Operations by ServiceNow, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map alerts for the Splunk Enterprise Event Ingestion integration
@@ -180,15 +185,15 @@ Create custom maps by adding or removing the fields on the mapping grid on the r
 
 12. Choose one to continue with the profile configuration.
 
-<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d293888e670">
+<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d303368e680">
 
 Option
 
-</th><th align="left" id="d293888e673">
+</th><th align="left" id="d303368e683">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d293888e679">
+</th></tr></thead><tbody><tr><td id="d303368e689">
 
 ** **
 
@@ -196,7 +201,7 @@ Description
 
  
 
-</td></tr><tr><td id="d293888e686">
+</td></tr><tr><td id="d303368e696">
 
 **Continue**
 
@@ -204,7 +209,7 @@ Description
 
 The Mapping form is displayed. **Preview** is selected on the progress bar. The next step is to preview the fields you mapped on a SIR security incident.
 
-</td></tr><tr><td id="d293888e703">
+</td></tr><tr><td id="d303368e713">
 
 **Update**
 
@@ -212,7 +217,7 @@ The Mapping form is displayed. **Preview** is selected on the progress bar. The 
 
 Your data is saved and the Splunk Event Profiles list is displayed.
 
-</td></tr><tr><td id="d293888e715">
+</td></tr><tr><td id="d303368e725">
 
 **Previous**
 
@@ -220,7 +225,7 @@ Your data is saved and the Splunk Event Profiles list is displayed.
 
 The Alert Selection form is displayed.
 
-</td></tr><tr><td id="d293888e725">
+</td></tr><tr><td id="d303368e735">
 
 **Delete**
 

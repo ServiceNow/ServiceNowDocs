@@ -23,7 +23,7 @@ For an overview of data classification features, see [data classification](https
 -   **Classifiable data**: Tables or columns that can be classified.
 -   **Classified data**: Dictionary entries, tables, or columns that are classified.
 
-The data is graphically displayed in a customizable chart that provides detailed analysis such as setting targets, thresholds, trends, statistics, or forecasts. The data is also organized as records in a table. For details on analyzing this data with Performance Analytics scorecards, see [\(Legacy\) Analytics Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_UsePerformanceAnalyticsScorecards.md).
+The data is graphically displayed in a customizable chart that provides detailed analysis such as setting targets, thresholds, trends, statistics, or forecasts. The data is also organized as records in a table. For details on analyzing this data with Performance Analytics scorecards, see .
 
 Select the cards to view the individual metrics page with additional details.
 

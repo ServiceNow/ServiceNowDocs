@@ -10,6 +10,7 @@ reading_time_minutes: 4
 keywords: [agentic development, tool comparison, development tools, artificial intelligence, application development, workflow comparison, development workflow, AI agents, code generation]
 audience: developer
 breadcrumb: [Explore, Agentic development guide, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: comparison
 ---
 
 # Tool comparison for agentic development

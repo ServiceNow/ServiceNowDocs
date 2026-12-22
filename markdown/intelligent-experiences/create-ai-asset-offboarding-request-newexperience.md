@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing your AI asset lifecycle, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create offboarding requests for AI assets
@@ -16,9 +18,9 @@ Create an offboarding request to retire AI assets that are no longer needed.
 
 ## Before you begin
 
-Role required: AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\]
+**Note:** Users with the sn\_ai\_asset\_mgmt.ai\_asset\_owner role can create offboarding requests for the AI assets that they're assigned to manage and submit them for review. Approving or rejecting a request and completing its offboarding tasks requires the sn\_ai\_governance.ai\_steward role.
 
-**Note:** Users with the AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role can create offboarding requests only for the AI assets that they are assigned to manage. In addition, they can only create offboarding requests and submit them for review. They can't approve or reject requests or complete any corresponding offboarding tasks.
+Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -33,14 +35,14 @@ You can create offboarding requests for the following AI asset types:
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory**.
 
 2.  From the list of available assets, open an asset record with a state of **Deployed** and a status of **Approved**.
 
 3.  Initiate the offboarding request by using one of the following navigation options.
 
     -   Open the asset record, select the **Actions** menu and select **Create offboarding request**.
-    -   In the Lifecycle tab, go to the Retire stage and select **Create offboarding request**
+    -   In the **Lifecycle** tab, go to the **Retire** phase and select **Create offboarding request**.
 4.  On the Offboarding form, fill in the fields.
 
 <table id="table_cj4_x5x_g3c"><thead><tr><th>
@@ -76,7 +78,9 @@ Justification
 Justification for creating the request.
 
 </td></tr></tbody>
-</table>5.  Select **Save**, the **Actions** menu and, then select **Submit for review**.
+</table>    You can't enter a past date as the due date. Enter today's date or a future date.
+
+5.  Select **Save**, the **Actions** menu and, then select **Submit for review**.
 
 6.  In the Submit offboarding request dialog box, select **Submit request**.
 

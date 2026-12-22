@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 7
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 6
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Application indicator score calculation in Enterprise Architecture Workspace
@@ -153,8 +155,6 @@ The capability heat map translates numeric scores into color-coded gap ratings. 
 |–1 or empty|Gray|Not assessed|
 
 **Note:** The **No gap threshold** and **Mid gap threshold** values are configurable per widget in the Capability map widget instance \[apm\_capability\_map\_instance\] table.
-
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
 
 **Related topics**  
 

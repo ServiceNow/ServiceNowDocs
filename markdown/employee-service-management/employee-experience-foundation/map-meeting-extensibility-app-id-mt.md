@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Integrate Meeting Extensions pre-published app with Microsoft Teams, Integration for Agent Experience, Setup for integrating pre-published apps, Setup the Servicenow instance, Integrating ServiceNow with Microsoft Teams and Microsoft 365, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Integrate Meeting Extensions pre-published app with Microsoft Teams, Meeting Extensions for Microsoft Teams, Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Map ServiceNow Meeting Extensions app ID in ServiceNow
@@ -56,6 +56,4 @@ Role required: sn\_notify\_msteams.admin and Microsoft Teams admin
 ## What to do next
 
 After completing Meeting Extensions integration with Microsoft Teams, see the section [Meeting Extensions for Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/meeting-extensibility-ms-teams.md).
-
-**Parent Topic:**[Integrate Meeting Extensions pre-published app with Microsoft Teams](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/setup-meeting-extensibility-multi-tenant.md)
 

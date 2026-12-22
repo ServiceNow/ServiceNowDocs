@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage the third-party portal, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage access for your third-party contacts
@@ -42,15 +44,15 @@ Your third-party contacts are external users at the third-party organization. Th
 
 3.  Manage the access to the portal for your third-party contacts.
 
-<table id="choicetable_x4v_zdv_2bc"><thead><tr><th align="left" id="d261782e121">
+<table id="choicetable_x4v_zdv_2bc"><thead><tr><th align="left" id="d264055e123">
 
 Option
 
-</th><th align="left" id="d261782e124">
+</th><th align="left" id="d264055e126">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d261782e130">
+</th></tr></thead><tbody><tr><td id="d264055e132">
 
 **Deactivate the account**
 
@@ -60,7 +62,7 @@ Deactivate the account by clearing the **Active** check box.
 
  After you deactivate the account, the third-party contact can't log in or appear in the list of associated contacts.
 
-</td></tr><tr><td id="d261782e148">
+</td></tr><tr><td id="d264055e150">
 
 **Resend Invite**
 
@@ -70,7 +72,7 @@ Resend an email invitation for accessing the third-party contact portal by selec
 
  The email contains a link to the third-party portal and login credentials.
 
-</td></tr><tr><td id="d261782e166">
+</td></tr><tr><td id="d264055e168">
 
 **Delete Contact**
 
@@ -78,7 +80,7 @@ Resend an email invitation for accessing the third-party contact portal by selec
 
 Remove the snc\_external role from the third-party contact and deactivate the third-party contact by selecting the **Delete Contact** related link.
 
-</td></tr><tr><td id="d261782e178">
+</td></tr><tr><td id="d264055e180">
 
 **Locked out**
 
@@ -88,7 +90,7 @@ Lock out the third-party contact by selecting the **Locked out** option.
 
  After you lock out the third-party contact, that person can't log in. The contact record remains active, but portal access is blocked.
 
-</td></tr><tr><td id="d261782e197">
+</td></tr><tr><td id="d264055e199">
 
 **Set password**
 
@@ -96,7 +98,7 @@ Lock out the third-party contact by selecting the **Locked out** option.
 
 Generate a new password and send it to the third-party contact by selecting **Set Password**.
 
-</td></tr><tr><td id="d261782e209">
+</td></tr><tr><td id="d264055e211">
 
 **Reset a password**
 

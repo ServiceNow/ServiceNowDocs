@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Accelerate your DevOps change process, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage Pull Requests \(PR\) or Merge Requests
@@ -46,15 +48,15 @@ For ADO pipelines, pull requests can be managed for ADO coding source.
 
 2.  Perform the following steps based on your orchestration tool.
 
-<table id="choicetable_khj_xzd_vyb"><thead><tr><th align="left" id="d302302e224">
+<table id="choicetable_khj_xzd_vyb"><thead><tr><th align="left" id="d394889e226">
 
 Orchestration tool
 
-</th><th align="left" id="d302302e227">
+</th><th align="left" id="d394889e229">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d302302e233">
+</th></tr></thead><tbody><tr><td id="d394889e235">
 
 **Jenkins**
 
@@ -64,7 +66,7 @@ Steps
 2.  Select the **Pull Request Pipeline Tracking Check** option.
 
 
-</td></tr><tr><td id="d302302e260">
+</td></tr><tr><td id="d394889e262">
 
 **GitHub Actions**
 
@@ -75,7 +77,7 @@ Steps
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d302302e293">
+</td></tr><tr><td id="d394889e295">
 
 **ADO**
 

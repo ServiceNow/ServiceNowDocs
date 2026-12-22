@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/components-installed-with-pricing-management.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-05"
+last_updated: "2026-12-03"
 reading_time_minutes: 4
 breadcrumb: [Pricing Management reference, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Pricing Management
@@ -264,6 +266,16 @@ Stores the pricing context that the pricing engine builds for a request.
 
 </td></tr><tr><td>
 
+Archive Pricing Context Data
+
+ \[ar\_sn\_csm\_pricing\_context\_data\]
+
+</td><td>
+
+Stores records archived from the Pricing Context Data \[sn\_csm\_pricing\_context\_data\] table. The platform creates this table as a copy of the source table, so it has the same columns.
+
+</td></tr><tr><td>
+
 Pricing Engine Cache
 
  \[sn\_csm\_pricing\_engine\_cache\]
@@ -271,6 +283,16 @@ Pricing Engine Cache
 </td><td>
 
 Caches the pricing engine response for each pricing line item, so that unchanged lines aren't recalculated.
+
+</td></tr><tr><td>
+
+Archive Pricing Engine Cache
+
+ \[ar\_sn\_csm\_pricing\_engine\_cache\]
+
+</td><td>
+
+Stores records archived from the Pricing Engine Cache \[sn\_csm\_pricing\_engine\_cache\] table. The platform creates this table as a copy of the source table, so it has the same columns.
 
 </td></tr><tr><td>
 

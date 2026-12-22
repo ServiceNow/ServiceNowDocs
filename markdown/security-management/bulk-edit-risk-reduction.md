@@ -8,7 +8,11 @@ topic_type: concept
 last_updated: "2026-09-30"
 reading_time_minutes: 1
 keywords: [bulk edit, risk modification, compensating controls, vulnerable items, Security Exposure Management]
-breadcrumb: [Using bulk edit in the Security Exposure Management Workspace, Bulk edit in the Security Exposure Management Workspace, Use, Unified Security Exposure Management, Security Operations]
+breadcrumb: [Using bulk edit, Bulk edit in the Security Exposure Management Workspace, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Bulk edit risk modification

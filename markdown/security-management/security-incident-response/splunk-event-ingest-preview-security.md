@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 3
+keywords: [Splunk Enterprise, event ingestion, security incident response]
 breadcrumb: [Set up a profile for scheduled notable event ingestion, Create an event profile, Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Preview security incident
@@ -56,19 +61,23 @@ Preview a security incident and edit the mapping again as required to fix fields
 
     \[Omitted image "previewsplunk\_es\_worknote\_security.png"\] Alt text: Work note and Description fields on the security incident preview
 
-    **Note:** The Profile Preview section displays related items for **Unmatched Affected User** and **Unmatched Configuration Item** when matching CMDB or identity records are not found. After ingestion, Security Incident records show **Unmatched CI** in the **Configuration Items** related list and **Unmatched Affected Users** in a dedicated related list, ensuring complete visibility of affected entities throughout the incident life-cycle.
+    **Note:**
+
+    The Profile Preview section displays related items for **Unmatched Affected User** and **Unmatched Configuration Item** when matching CMDB or identity records are not found. After ingestion, Security Incident records show **Unmatched CI** in the **Configuration Items** related list and **Unmatched Affected Users** in a dedicated related list, ensuring complete visibility of affected entities throughout the incident life-cycle.
+
+    If the only CIs that match an event are decommissioned, the Configuration Item field is left empty and no unmatched CI is created. This is the default behavior of the `sn_sec_cmn.filterRetiredCIForSIEM` system property.
 
 9.  After you have fixed any errors and verified that the fields are the way you want them, choose one option to continue.
 
-<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d348644e209">
+<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d360354e231">
 
 Option
 
-</th><th align="left" id="d348644e212">
+</th><th align="left" id="d360354e234">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d348644e218">
+</th></tr></thead><tbody><tr><td id="d360354e240">
 
 **Continue**
 
@@ -76,7 +85,7 @@ Description
 
 The Scheduling form is displayed for profiles with scheduled notable events. **Scheduling** is selected on the progress bar.
 
-</td></tr><tr><td id="d348644e232">
+</td></tr><tr><td id="d360354e254">
 
 **Finish**
 
@@ -84,7 +93,7 @@ The Scheduling form is displayed for profiles with scheduled notable events. **S
 
 For profiles with configured for manual event forwarding, click **Finish**. There is no scheduling step for profiles with event data that are exported on-demand directly from the Splunk Enterprise Security console.
 
-</td></tr><tr><td id="d348644e247">
+</td></tr><tr><td id="d360354e269">
 
 **Update**
 
@@ -92,7 +101,7 @@ For profiles with configured for manual event forwarding, click **Finish**. Ther
 
 Your data is saved, and you are returned to the Splunk Event Profiles list.
 
-</td></tr><tr><td id="d348644e259">
+</td></tr><tr><td id="d360354e281">
 
 **Previous**
 
@@ -100,7 +109,7 @@ Your data is saved, and you are returned to the Splunk Event Profiles list.
 
 The Mapping step on the progress bar is displayed.
 
-</td></tr><tr><td id="d348644e269">
+</td></tr><tr><td id="d360354e291">
 
 **Delete**
 

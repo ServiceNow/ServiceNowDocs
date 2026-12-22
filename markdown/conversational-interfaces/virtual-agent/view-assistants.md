@@ -11,6 +11,9 @@ last_updated: "2025-09-10"
 reading_time_minutes: 6
 keywords: [Now Assist, Virtual Agent, LLM, Large language model]
 breadcrumb: [Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # View assistants

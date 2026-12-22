@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 11
 keywords: [Virtual Agent, scripts, context, topics, user input, record, variables, vaSystem, methods]
 breadcrumb: [Virtual Agent technical reference, Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Virtual Agent scripts

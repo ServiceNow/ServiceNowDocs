@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [Work an HR case, Use, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Adding an HR task to an HR case
@@ -432,15 +434,15 @@ Enter notes about the case to correspond with other HR agents. These notes are n
     -   Click **View Responses** to view the feedback submitted by an employee via the form sent through the HR task of type **Collect Employee Input**.
 5.  Perform any of the following actions.
 
-<table id="choicetable_fp3_2wv_rr"><thead><tr><th align="left" id="d206672e1004">
+<table id="choicetable_fp3_2wv_rr"><thead><tr><th align="left" id="d210565e1006">
 
 Action
 
-</th><th align="left" id="d206672e1007">
+</th><th align="left" id="d210565e1009">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d206672e1013">
+</th></tr></thead><tbody><tr><td id="d210565e1015">
 
 **Assign to me**
 
@@ -448,7 +450,7 @@ Description
 
 Click
 
-</td></tr><tr><td id="d206672e1022">
+</td></tr><tr><td id="d210565e1024">
 
 **Close a task**
 
@@ -456,7 +458,7 @@ Click
 
 Enter information in the **Work notes** field and other fields as needed, and change the **State** to **Closed Complete**.**Note:** All HR tasks must be closed before the parent HR case can be closed.
 
-</td></tr><tr><td id="d206672e1043">
+</td></tr><tr><td id="d210565e1045">
 
 **Clone task**
 
@@ -464,7 +466,7 @@ Enter information in the **Work notes** field and other fields as needed, and ch
 
 Click the **Clone Task** related link. Enter the new task information in the task form and click **Update**.
 
-</td></tr><tr><td id="d206672e1058">
+</td></tr><tr><td id="d210565e1060">
 
 **Cancel the task**
 
@@ -472,7 +474,7 @@ Click the **Clone Task** related link. Enter the new task information in the tas
 
 Click **Cancel Task** in the form header.
 
-</td></tr><tr><td id="d206672e1071">
+</td></tr><tr><td id="d210565e1073">
 
 **Review the progress of sibling tasks**
 
@@ -480,7 +482,7 @@ Click **Cancel Task** in the form header.
 
 The **Sibling Tasks** tab shows all tasks under the same case. Click a task number to see the details.
 
-</td></tr><tr><td id="d206672e1083">
+</td></tr><tr><td id="d210565e1085">
 
 **HR Document Acknowledgement**
 

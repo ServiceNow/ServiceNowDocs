@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Fulfilling hardware asset requests, Procurement and fulfillment, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Fulfill hardware asset requests manually by using the Standard Hardware Asset Request flow

@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-11-06"
 reading_time_minutes: 1
 keywords: [Service Portal release notes Brazil, Service Portal, Service Portal release notes Brazil Patch 2, Brazil Patch 2, Service Portal release notes Brazil Early Availability, Brazil Early Availability in Service Portal]
-breadcrumb: [ServiceNow AI Platform user interface release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ServiceNow AI Platform user interface release notes, Product release notes]
 ---
 
 # Service Portal release notes

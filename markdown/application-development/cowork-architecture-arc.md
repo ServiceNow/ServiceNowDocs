@@ -23,7 +23,7 @@ The architecture has three layers: the ServiceNow instance, which governs Arc th
 
 The ServiceNow instance governs Arc, logs its activity, and provides access to your data.
 
-Control Tower manages policy and auditing, for Arc when needed. It syncs policies to Arc and registers each Arc installation. Each installation sends Control Tower a periodic heartbeat, so Control Tower can show which installations are active and healthy. Administrators can use the kill switch in Control Tower to stop Arc from taking further actions. For more information, see [AI Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
+Control Tower manages policy and auditing, for Arc when needed. It syncs policies to Arc and registers each Arc installation. Each installation sends Control Tower a periodic heartbeat, so Control Tower can show which installations are active and healthy. Administrators can use the kill switch in Control Tower to stop Arc from taking further actions. For more information, see [Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-landing.md).
 
 Generative AI Controller \(GAIC\) logs every LLM \(large language model\) call that Arc makes. User initiated requests consume assists and are recorded in the Generative AI Log under the feature name ServiceNow Arc Execution. Requests that Arc makes on its own, such as evaluating actions in Auto mode, don't consume assists. For more information, see [Exploring Generative AI Controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-generative-ai-controller.md).
 
@@ -39,7 +39,7 @@ The secure sandbox is an isolated environment on the device where tool execution
 
 ## Connected systems
 
-Users provide a task to Arc through chat. Arc uses its connectors to gather context and take action in connected systems, including Slack, Microsoft 365, GitHub, Model Context Protocol \(MCP\) endpoints, and the ServiceNow instance. The same policy managed connectors handle both incoming work and outgoing actions.
+Users provide a task to Arc through chat. Arc uses its connectors to gather context and take action in connected systems, including Microsoft 365, GitHub, Model Context Protocol \(MCP\) endpoints, and the ServiceNow instance. The same policy managed connectors handle both incoming work and outgoing actions.
 
 Arc runs tasks on the user's desktop. The Arc runtime, memory, and tool execution stay on the device. Some data leaves the device:
 

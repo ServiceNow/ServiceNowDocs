@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 2
 breadcrumb: [Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace
@@ -64,7 +66,5 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 **Related topics**  
 
 
-[List of workspaces](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/list-of-workspaces.md)
-
-[Configurable Workspace glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/configurable-workspace-glossary.md)
+[bundle-platux.list-of-workspaces]
 

@@ -1,5 +1,5 @@
 ---
-title: Set OTP lifetime for password reset to 1 hour \[Updated in Security Center 2.0\]
+title: Set OTP lifetime for password reset to 1 hour
 description: Control the time duration of the link in the password reset email.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-set-otp-lifetime-for-password-reset-to-12-hours-or-less.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Set OTP lifetime for password reset to 1 hour \[Updated in Security Center 2.0\]
+# Set OTP lifetime for password reset to 1 hour
 
 Control the time duration of the link in the password reset email.
 

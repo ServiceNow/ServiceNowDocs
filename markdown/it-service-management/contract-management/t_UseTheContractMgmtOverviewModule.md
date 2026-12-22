@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Use the Asset Contract Overview module
@@ -47,6 +49,8 @@ Because the Contract Management Overview module is a type of homepage, you can a
 [Contract Management use]()
 
 [Condition check definitions]()
+
+[Contract model types]()
 
 [Domain separation and Contract Management]()
 

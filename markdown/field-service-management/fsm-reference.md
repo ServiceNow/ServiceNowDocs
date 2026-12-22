@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field Service Management reference
@@ -18,6 +20,8 @@ Reference topics provide additional information about Field Service Management c
 Several types of components are installed with Field Service Management.
 -   **[Roles required for Field Service Guided Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/roles-required-for-field-service-guided-setup.md)**  
 Different roles are required to perform various steps in Field Service Guided Setup.
+-   **[Deprecated features in Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/fsm-deprecated-features.md)**  
+Review the Field Service Management features that are deprecated or no longer supported.
 -   **[Section 508 compliance features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/section-508-complaince-feature.md)**  
 You can view and interact with the certain Field Service features using Section 508 compliance features.
 -   **[Work order task fields in the Field Service Contractor application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/fields-wot-field-service-contractor.md)**  
@@ -50,6 +54,8 @@ Settings in the application configuration determine how the appointment booking 
 The application configuration works with the Field Service Management configuration for task assignment.
 -   **[Learn about triggers for work schedules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/schedule-trigger-types.md)**  
 Trigger types determine the initiation of the execution of the work plan.
+-   **[Preserve calculated interval and Preserve calculated meter behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/pci-pcm-behavior.md)**  
+The **Preserve calculated interval** \(PCI\) and **Preserve calculated meter** \(PCM\) settings on a planned work schedule determine how upcoming schedule occurrences are calculated: PCI from work order completion dates, and PCM from meter readings.
 -   **[Field Service Management script includes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/fsm-script-includes.md)**  
 Script includes used in Field Service Management help configure agent scheduling, dispatch operations, part management, integrations, and more.
 -   **[Field Service Management questionnaires](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-management-questionnaires.md)**  

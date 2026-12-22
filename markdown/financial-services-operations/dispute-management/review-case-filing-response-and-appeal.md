@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Collaboration workflow, Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Collaboration workflow, Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review a case filing response and appeal the decision
@@ -54,7 +56,7 @@ After reviewing the case filing response, Visa issues a decision letter that sup
     -   To appeal the outcome, select **Unresolved**.
 9.  In the **Create appeal** drop-down list, select **Yes**.
 
-    **Note:** Certain conditions must be met to create an appeal. For more information, see [Collaboration workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/collaboration-workflow.md).
+    **Note:** Certain conditions must be met to create an appeal. For more information, see [Collaboration workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/collaboration-workflow.md).
 
 10. In the **Appeal amount** field, enter the amount for the appeal.
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configuring Contracts and Entitlement Workflows, Configure Customer Contracts and Entitlements, Product data, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Creating contracts and entitlements using workflows
@@ -94,6 +96,6 @@ If the user selects an opportunity and a quote as target entities, a renewal opp
 
 For any target entity, select one of the following options in the Auto Renewal Initiation column to indicate when you want to automatically renew the contract: 90, 60, 30 days before contract end date or on the contract creation date. For target entity as opportunity and quote together, you can also select the following options to create the renewed opportunity and quote on separate dates:
 
--   With contract, 12 months before end date respectively: Opportunity is auto renewed on the contract creation date and the quote is renewed 12 months before the contract expiry date.
--   90, 90 days before end date respectively: Opportunity and quote both are renewed 90 days before the contract expiry date.
+-   With contract, 12 months before end date respectively: If you select this option, the opportunity is automatically renewed on the contract creation date, and the quote is renewed 12 months before the contract end date.
+-   90, 90 days before end date respectively: If you select this option, the opportunity and quote are both renewed 90 days before the contract end date.
 

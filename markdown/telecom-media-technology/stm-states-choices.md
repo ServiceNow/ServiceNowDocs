@@ -26,6 +26,7 @@ For what moves a test group run or a test run from one state to the next, see [T
 |Test run state|Draft, Pending for Input, New, Acknowledged, Rejected, Pending, In progress, Cancelled, Completed, Failed|
 |Test run result|Pass, Fail, Inconclusive, Timed out|
 |Test group run state|Draft, New, Pending for input, Scheduled, In progress, Cancelled, Completed|
+|Test group run result|Pass, Fail, Inconclusive, Timed out|
 
 ## Choice values
 

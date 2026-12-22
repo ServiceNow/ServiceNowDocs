@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a release for a productor service
@@ -39,15 +41,15 @@ For creating a release for multiple products using the wizard, see [Create a rel
 
 2.  Create a release for a product version from the Release planning page or the Releases list view.
 
-<table id="choicetable_mxj_fsr_lyb"><thead><tr><th align="left" id="d160784e168">
+<table id="choicetable_mxj_fsr_lyb"><thead><tr><th align="left" id="d102604e170">
 
 Option
 
-</th><th align="left" id="d160784e171">
+</th><th align="left" id="d102604e173">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d160784e177">
+</th></tr></thead><tbody><tr><td id="d102604e179">
 
 **From the Release planning page of a product**
 
@@ -59,7 +61,7 @@ Steps
 4.  Select the sub menu icon \(\[Omitted image "dpr-icon-menu.png"\] Alt text: Sub menu icon.\) on a version lane and select the **Create release** menu option.
 
 
-</td></tr><tr><td id="d160784e228">
+</td></tr><tr><td id="d102604e230">
 
 **From the Releases list view**
 

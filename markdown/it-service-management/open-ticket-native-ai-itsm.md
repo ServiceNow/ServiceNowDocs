@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Employee experience in Employee Center, Employee experience, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Open an IT ticket in Employee Center
@@ -38,15 +40,15 @@ Role required: none
 
 6.  Perform one of the following actions.
 
-<table id="choicetable_mky_ybb_xhc"><thead><tr><th align="left" id="d440759e126">
+<table id="choicetable_mky_ybb_xhc"><thead><tr><th align="left" id="d245996e128">
 
 Choice
 
-</th><th align="left" id="d440759e129">
+</th><th align="left" id="d245996e131">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d440759e135">
+</th></tr></thead><tbody><tr><td id="d245996e137">
 
 **If the related content is relevant**
 
@@ -54,7 +56,7 @@ Description
 
 Select **Solution found**.
 
-</td></tr><tr><td id="d440759e147">
+</td></tr><tr><td id="d245996e149">
 
 **If the related content is not relevant**
 

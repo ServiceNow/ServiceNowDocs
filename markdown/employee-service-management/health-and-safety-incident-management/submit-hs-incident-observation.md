@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-12"
 reading_time_minutes: 4
 breadcrumb: [Submit, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a safety incident as an employee
@@ -18,17 +20,19 @@ Submit a safety incident through the Employee Center to report it to the safety 
 
 ## Before you begin
 
+Role required: sn\_ohs\_im.reporter
+
 ## About this task
 
-If there's an emergency, you can use the Health and Safety contacts knowledge article to access the emergency contact list. This knowledge article includes the local health and safety team contact numbers, emergency response numbers, or any other contacts that employees can use if there’s a health and safety incident or emergency.
+If there's an emergency, you can use the Health and Safety contacts knowledge article to access the emergency contact list. This knowledge article includes local health and safety team contact numbers and emergency response numbers. Employees can use these contacts to report a health and safety incident or emergency.
 
-To open the emergency contacts knowledge article from the Employee Center, navigate to **Health and Safety** &gt; **Policy and procedures** &gt; **Health and Safety contacts**.
+To open the emergency contacts knowledge article from the Employee Center, navigate to **Help center** &gt; **Health and Safety** &gt; **Policies and procedures** &gt; **Health and Safety Contacts**.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  In the Employee Center, select the **Health and Safety** menu and then select **Health and Safety Incidents**.
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety** &gt; **Health and Safety Incidents**.
 
     -   Select **Report Health and Safety Incident - Basic** to report an incident with basic information.
     -   Select **Report Health and Safety Incident - Advanced** to report an incident that includes its detailed information such as injured people, injury details, hazards, and assets involved in the incident.
@@ -74,7 +78,9 @@ Select a body part in the visual injury picker, then select **Severity** and **A
 To add multiple injury types to the same body part, select **Add New Injury** and fill in the fields.
 
 4.  Select **Save**.
+If there are more than one affected persons in this incident, add each. You can add each person only once per incident.
 
+When you submit the form, one injury and illness record is created for each injured person, and one injury record is created for each injured body part.
 
 </td></tr><tr><td>
 
@@ -93,6 +99,8 @@ Select hazards
 </td><td>
 
 If there's a hazard identified during this incident, add it using the **Select hazards** button. Select all the hazards identified for this incident.
+
+Only active hazards that have an active risk category appear in the Select hazards window. For more information, see [Define Health and Safety hazards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/hs-define-hazards.md).
 
 If there are other hazards that are identified and not available in the **Select hazards** window, enter them manually in the **Other hazards** field.
 

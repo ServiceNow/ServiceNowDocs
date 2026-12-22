@@ -1,5 +1,5 @@
 ---
-title: Activate Now Assist for CSM Major Issue Management
+title: Activate ServiceNow Otto for CSM Major Issue Management
 description: Activate the AI skill, test it against your data, then activate the agentic workflow to begin AI-assisted major case detection on new cases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/activate-na-csm-major-issue-management.html
@@ -8,9 +8,11 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure ServiceNow Otto for CSM Major Issue Management, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Activate Now Assist for CSM Major Issue Management
+# Activate ServiceNow Otto for CSM Major Issue Management
 
 Activate the AI skill, test it against your data, then activate the agentic workflow to begin AI-assisted major case detection on new cases.
 
@@ -27,9 +29,9 @@ This procedure has three stages. Complete all three before AI detection takes ef
 
 ## Procedure
 
-1.  Activate the **Major Cases Similarity Search** Now Assist skill.
+1.  Activate the **Major Cases Similarity Search** skill.
 
-    1.  Navigate to **Now Assist Admin** &gt; **Now Assist Skills** &gt; **Customer** &gt; **CSM** &gt; **Major Cases Similarity Search**.
+    1.  Navigate to **AI Admin Hub** &gt; **Skills** &gt; **Customer** &gt; **CSM** &gt; **Major Cases Similarity Search**.
 
     2.  Select **Activate Skill**.
 
@@ -47,7 +49,7 @@ This procedure has three stages. Complete all three before AI detection takes ef
         -   `sn_customerservice.customer`
 2.  Test the skill with your data before activating the workflow.
 
-    1.  In the **Now Assist for CSM Major Issue Management** scope, navigate to **Now Assist Skill Kit** &gt; **Home** &gt; **ServiceNow skills** &gt; **Major Cases Similarity Search**.
+    1.  In the **ServiceNow Otto for CSM Major Issue Management** scope, navigate to **AI Skill Kit** &gt; **Home** &gt; **ServiceNow skills** &gt; **Major Cases Similarity Search**.
 
     2.  Select **Run Test**.
 
@@ -82,5 +84,5 @@ The AI detection runs automatically on each newly created case that matches the 
 
 ## What to do next
 
-[Now Assist for CSM Major Issue Management Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/na-for-csm-mim-properties.md)
+[ServiceNow Otto for CSM Major Issue Management Properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/na-for-csm-mim-properties.md)
 

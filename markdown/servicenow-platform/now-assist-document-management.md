@@ -1,32 +1,32 @@
 ---
 title: ServiceNow Otto in Document Management
-description: Use ServiceNow Otto in Document Management to get key insights from the document through interactive Q&amp;A, and auto- generated common questions. You can enable your agents to understand the documents so that they can give quick insights.
+description: Use ServiceNow Otto in Document Management to get key insights from the document through interactive Q&amp;A, and auto- generated common questions. You can enable your agents to understand the documents so that they can give quick insights. You can also use smart redaction to identify and redact sensitive information in documents.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/now-assist-document-management.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 breadcrumb: [Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
 
 # ServiceNow Otto in Document Management
 
-Use ServiceNow Otto in Document Management to get key insights from the document through interactive Q&amp;A, and auto- generated common questions. You can enable your agents to understand the documents so that they can give quick insights.
+Use ServiceNow Otto in Document Management to get key insights from the document through interactive Q&amp;A, and auto- generated common questions. You can enable your agents to understand the documents so that they can give quick insights.You can also use smart redaction to identify and redact sensitive information in documents.
 
 ## Get started
 
 <table id="table_n4l_lqg_ggc" class="nav-card presentation"><tbody><tr><td>
 
-[Explore\[Omitted image "bus-explore.svg"\] Alt text:Learn more about ServiceNow Otto for Document Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/explore-now-assist-in-document-management.md)
+[Explore\[Omitted image "bus-explore.svg"\] Alt text:Learn more about ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/explore-now-assist-in-document-management.md)
 
 </td><td>
 
-[Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Configure ServiceNow Otto for Document Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-now-assist-document-management.md)
+[Configure\[Omitted image "bus-sdlc.svg"\] Alt text:Configure ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-now-assist-document-management.md)
 
 </td><td>
 
-[Use\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Use ServiceNow Otto for Document Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/use-now-assist-document-management.md)
+[Use\[Omitted image "bus-integration-and-apis.svg"\] Alt text:Use ServiceNow Otto in Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/use-now-assist-document-management.md)
 
 </td></tr></tbody>
 </table>## Troubleshoot and get help

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for SAE, Smart Assessment Engine, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate smart assessment response assist skill
@@ -24,7 +26,7 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 
 ## About this task
 
-**Note:** The **Smart Assessment Response Assist** is on by default. If you turned it off, follow the steps in this task to turn it on.
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 

@@ -26,6 +26,8 @@ Use the **glide.image\_provider.security\_enabled** property restrict unauthenti
 
 Ensure that the property **glide.image\_provider.security\_enabled** is set to `true`. If the property does not exist on the System Properties \[sys\_properties\] table, the default value is `false`.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>
@@ -111,10 +113,10 @@ References
 
 </td><td>
 
-[Administering attachments](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AdministeringAttachments.md) [Available system properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_AvailableSystemProperties.md)
+Administering attachments Available system properties
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 **Parent Topic:**[Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-access-control.md)
 

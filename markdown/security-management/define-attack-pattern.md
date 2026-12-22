@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Attack patterns, IoC Repository, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define an attack pattern
@@ -26,15 +28,15 @@ Role required: sn\_ti.admin
 
 3.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d250666e82">
+<table id="choicetable_sq4_yvf_wmb"><thead><tr><th align="left" id="d257935e84">
 
 Field
 
-</th><th align="left" id="d250666e85">
+</th><th align="left" id="d257935e87">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d250666e91">
+</th></tr></thead><tbody><tr><td id="d257935e93">
 
 **Name**
 
@@ -42,7 +44,7 @@ Description
 
 Enter a descriptive name for this attack pattern.
 
-</td></tr><tr><td id="d250666e100">
+</td></tr><tr><td id="d257935e102">
 
 **Spec Version**
 
@@ -50,7 +52,7 @@ Enter a descriptive name for this attack pattern.
 
 The version of the STIX specification used to represent this object.The value of this property must be 2.1 for STIX Objects defined according to this specification.
 
-</td></tr><tr><td id="d250666e112">
+</td></tr><tr><td id="d257935e114">
 
 **Source**
 
@@ -58,7 +60,7 @@ The version of the STIX specification used to represent this object.The value of
 
 Specifies the threat source from which this record is created.
 
-</td></tr><tr><td id="d250666e121">
+</td></tr><tr><td id="d257935e123">
 
 **Description**
 
@@ -66,7 +68,7 @@ Specifies the threat source from which this record is created.
 
 Enter a description of the attack pattern.
 
-</td></tr><tr><td id="d250666e131">
+</td></tr><tr><td id="d257935e133">
 
 **Aliases**
 
@@ -74,7 +76,7 @@ Enter a description of the attack pattern.
 
 Alternative names to identify this attack pattern.
 
-</td></tr><tr><td id="d250666e140">
+</td></tr><tr><td id="d257935e142">
 
 **Source ID**
 
@@ -82,7 +84,7 @@ Alternative names to identify this attack pattern.
 
 Unique identifier for this object in the threat source.
 
-</td></tr><tr><td id="d250666e149">
+</td></tr><tr><td id="d257935e151">
 
 **Created Time in Source**
 
@@ -90,7 +92,7 @@ Unique identifier for this object in the threat source.
 
 Specifies the time the object is created in the source.
 
-</td></tr><tr><td id="d250666e158">
+</td></tr><tr><td id="d257935e160">
 
 **Modified Time in Source**
 

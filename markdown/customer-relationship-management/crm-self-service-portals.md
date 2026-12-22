@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Self service, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Self-service portals

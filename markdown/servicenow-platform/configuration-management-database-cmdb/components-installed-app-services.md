@@ -240,7 +240,7 @@ The sys\_id of the default relation type to be added between source and target w
 
 -   Type: string
 -   Default value: 5599a965c0a8010e00da3b58b113d70e \(Depends on::Used by\)
--   Learn more: [Manually add CIs to an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md)
+-   Learn more: [Manually add CIs to a service instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.md)
 
 </td></tr><tr><td>
 

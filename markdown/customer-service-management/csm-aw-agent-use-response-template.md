@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using CRM Workspace in Customer Service Management, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use response templates to add information to cases and case tasks
@@ -40,5 +42,5 @@ The contextual side panel in CRM Workspace gives you access to information that 
 **Related topics**  
 
 
-[Response templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/response-templates-templated-snippets.md)
+[bundle-platcap.response-templates-templated-snippets]
 

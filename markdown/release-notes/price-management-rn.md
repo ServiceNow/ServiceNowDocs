@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 9
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Pricing Management release notes
@@ -50,7 +50,9 @@ Define pricing rules for individual consumers with a new context variable and re
 
 -   **[Deselected lines in the pricing response](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/sales-crm-pricing-api.md)**
 
-    Keep a complete view of the transaction in pricing responses by returning deselected lines. When the **price\_all\_lines** request setting is true, lines sent with **selected** set to false are included in the response. Deselected lines don't contribute to derived prices.
+    Include deselected, non-derived lines in pricing responses by setting `settings.price_all_lines: true` in the pricing request. These lines are priced and returned with the same price fields as selected lines, including list price, base price, one-time and recurring prices, and a status. Deselected lines are excluded from line rollups and header totals, such as total\_amount, total\_new\_amount, and total\_acv. If no lines are selected, the totals are 0.
+
+    This setting doesn't apply to derived lines, and deselected derived lines remain excluded from the response. By default, the setting is turned off, and only selected lines are returned.
 
 
 ### What's changed

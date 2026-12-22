@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Bot interconnect, Google Dialogflow, Microsoft, Power, Pro, unified, chat, experience, multiple, channels]
 breadcrumb: [Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using Virtual Agent Bot Interconnect in your configuration

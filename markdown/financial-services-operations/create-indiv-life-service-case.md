@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Individual Life Servicing, Life Insurance Servicing, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Individual Life Servicing, Insurance servicing, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an individual life service case
@@ -34,15 +36,15 @@ Contributors and processors can submit individual policy service requests for cu
 
 3.  Create a case from the individual life service case list or an interaction record.
 
-<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d59084e126">
+<table id="choicetable_z4t_j3h_gmb"><thead><tr><th align="left" id="d60366e128">
 
 Option
 
-</th><th align="left" id="d59084e129">
+</th><th align="left" id="d60366e131">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d59084e135">
+</th></tr></thead><tbody><tr><td id="d60366e137">
 
 **Individual life case from the individual life case list**
 
@@ -52,7 +54,7 @@ Steps
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d59084e165">
+</td></tr><tr><td id="d60366e167">
 
 **Individual life case from an interaction record**
 

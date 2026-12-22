@@ -1,42 +1,50 @@
 ---
-title: Dispute Management
-description: Dispute management helps agents create dispute cases for both personal and business debit and credit card accounts, as well as non-card \(ACH\) transactions, and automate the process of dispute routing and fraud-related activities.
+title: Process card and non-card disputes
+description: Resolve card and non-card ACH \(Automated Clearing House\) transaction disputes from intake through closure using workflows that apply your payment network's rules. Find setup and case processing information for your network and role.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/dispute-management/dispute-management.html
 release: brazil
 product: Dispute Management
 classification: dispute-management
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Banking applications, Financial Services Operations \(FSO\)]
+last_updated: "2026-11-02"
+reading_time_minutes: 2
+keywords: [dispute management, Visa disputes, Mastercard disputes, ACH disputes]
+breadcrumb: [Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Dispute Management
+# Process card and non-card disputes
 
-Dispute management helps agents create dispute cases for both personal and business debit and credit card accounts, as well as non-card \(ACH\) transactions, and automate the process of dispute routing and fraud-related activities.
+Resolve card and non-card ACH \(Automated Clearing House\) transaction disputes from intake through closure using workflows that apply your payment network's rules. Find setup and case processing information for your network and role.
 
--   **[Set up Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/setting-up-disputes-management.md)**  
-Configure Dispute Management to process card payment network and ACH disputes. Installation requirements vary by network provider.
--   **[Managing dispute service requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-card-disputes.md)**  
-Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, as well as non-card ACH transactions, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
+Case processing and chargeback rules differ by payment network, so this content is organized by network. Start with the path that matches your goal.
+
+|Goal|See|
+|----|---|
+|Process Visa disputes through the Visa integration|[Visa disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/visa-disputes.md)|
+|Process Mastercard disputes through the Mastercard integration|[Mastercard disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/mastercard-disputes.md)|
+|Process card disputes when no network integration is installed|[Card disputes without network integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-case.md)|
+|Process non-card ACH disputes|[ACH disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/ach-disputes.md)|
+|Resolve card disputes before they become chargebacks|[Pre-dispute resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/pre-dispute-resolution.md)|
+|Look up information on installed components, domain separation, and unsupported features|[Dispute Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management-reference.md)|
+
+-   **[Managing card disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-card-disputes.md)**  
+Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
+-   **[Non-card disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-non-card-disputes.md)**  
+Resolve disputes on non-card transactions, such as ACH \(automated clearing house\) debits, by applying the payment system's return rules instead of card network chargeback rules.
 -   **[Card Data Security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/card-data-security.md)**  
 The Card data security application embeds a tokenization service that enables Financial Services Operations \(FSO\) customers to configure the data that is tokenized and detokenized for Dispute Cases and Dispute Transactions to meet Payment Card Industry \(PCI\) requirements \("Card Data Security"\).
--   **[Dispute Rules Content Pack for Visa](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-rules-content-pack-for-visa-landing-page-1.md)**  
-The ServiceNow® Dispute Rules Content Pack for Visa provides questionnaires for the intake of dispute related information under various dispute categories as per Visa guidelines.
--   **[Dispute Rules Content Pack for Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-rules-content-pack-for-mastercard-landing-page.md)**  
-The ServiceNow® Dispute Rules Content Pack for Mastercard application provides your agents with questionnaires that they can use to intake dispute-related information for various dispute categories as per the Mastercard guidelines.
--   **[Dispute Rules Content Pack for Nacha](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-rules-content-pack-for-nacha.md)**  
-The ServiceNow® Dispute Rules Content Pack for Nacha application provides your agents with a central reference for automated clearing house \(ACH\) return reason codes and the logic used to determine them, based on Nacha operating guidelines.
--   **[Dispute Content Pack for US Regulations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-content-pack-for-us-regulation-landing-page.md)**  
-The ServiceNow® Dispute Content Pack for US Regulations enables issuers in the United States \(US\) to track dispute cases and conform with regulatory guidelines.
--   **[Dispute management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management-reference.md)**  
-Learn about managing the archive dispute service case and the retention policy of inactive cases.
+-   **[Pre-dispute resolution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/pre-dispute-resolution.md)**  
+Pre-dispute resolution gives an enrolled merchant the opportunity to resolve a cardholder's card dispute, typically by issuing a credit or canceling a recurring charge, before the issuer files a formal chargeback.
 
-**Parent Topic:**[Financial Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-overview.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 
 **Related topics**  
 
 
-[Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management.md)
+[Dispute Management capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-dispute-management.md)
+
+[Dispute Management setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/setting-up-disputes-management.md)
 

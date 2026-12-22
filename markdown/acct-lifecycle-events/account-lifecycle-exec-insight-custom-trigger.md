@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [custom trigger, Executive Insight Generator, Activity Subscription Framework, activity type, engagement signals]
 breadcrumb: [Engagement brief, Engagement home page, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a custom trigger

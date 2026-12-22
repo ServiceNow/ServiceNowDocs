@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Change instances on mobile devices, Working with mobile instances, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Working with multiple ServiceNow instances on a single mobile device
@@ -30,15 +32,15 @@ Role required: user
 
     **Note:** You can't rename or remove preconfigured instances. Preconfigured instances are defined by your administrator and are identified by the following icon \(\[Omitted image "preconfigured-instance-icon.png"\] Alt text: Preconfigured instance icon.\).
 
-<table id="choicetable_i2c_cbg_fwb"><thead><tr><th align="left" id="d107457e109">
+<table id="choicetable_i2c_cbg_fwb"><thead><tr><th align="left" id="d109230e111">
 
 Action
 
-</th><th align="left" id="d107457e112">
+</th><th align="left" id="d109230e114">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d107457e118">
+</th></tr></thead><tbody><tr><td id="d109230e120">
 
 **Adding a new instance**
 
@@ -54,7 +56,7 @@ Procedure
 7.  Tap **Log in** to display the landing page of your instance.
 
 
-</td></tr><tr><td id="d107457e172">
+</td></tr><tr><td id="d109230e174">
 
 **Logging in to an instance**
 
@@ -69,7 +71,7 @@ For iOS, you can do one of the following:-   In the Instances page, tap on the i
 2.  From the bottom menu option, select **Log in**.
 
 
-</td></tr><tr><td id="d107457e220">
+</td></tr><tr><td id="d109230e222">
 
 **Logging out of an instance**
 
@@ -83,7 +85,7 @@ For iOS:1.  In the Instances page, swipe to the left on the instance you want to
 2.  From the bottom menu option, select **Log out**.
 
 
-</td></tr><tr><td id="d107457e261">
+</td></tr><tr><td id="d109230e263">
 
 **Removing or renaming an instance**
 

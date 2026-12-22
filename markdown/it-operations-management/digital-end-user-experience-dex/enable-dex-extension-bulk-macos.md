@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [deploy browser extension macos, jamf browser extension, bulk extension mac, configuration profile, force installed extension]
 breadcrumb: [Deploying DEX to employees, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable the DEX browser extension on multiple macOS devices
@@ -50,12 +52,12 @@ Your organization might have a different method to accomplish this task.
           <dict>
             <key>ExtensionSettings</key>
             <dict>
-              <key>egjklpkeefoaknigleepliepdbonpbehc</key>
+              <key>egjklpkeefoaknigleepliepdbonpbec</key>
               <dict>
               <key>installation_mode</key>
               <string>force_installed</string>
               <key>update_url</key>
-              <string>http://clients2.google.com/service/update2/crx%22</string>
+              <string>https://clients2.google.com/service/update2/crx</string>
               <key>toolbar_pin</key>
               <string>force_pinned</string>
               </dict>

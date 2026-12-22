@@ -1,6 +1,6 @@
 ---
-title: Manually add CIs to an application service
-description: Add configuration items to manually created application services or to services discovered by Service Mapping.
+title: Manually add CIs to a service instance
+description: Add configuration items to manually created service instances or to services discovered by Service Mapping.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/manually-add-ci-to-business-service.html
 release: brazil
@@ -12,9 +12,9 @@ reading_time_minutes: 6
 breadcrumb: [Service instances \(Application services\), Configuration Management, Extend ServiceNow AI Platform capabilities]
 ---
 
-# Manually add CIs to an application service
+# Manually add CIs to a service instance
 
-Add configuration items to manually created application services or to services discovered by Service Mapping.
+Add configuration items to manually created service instances or to services discovered by Service Mapping.
 
 ## Before you begin
 
@@ -25,24 +25,24 @@ Role required: app\_service\_admin or service\_mapping\_admin
 
 ## About this task
 
-Adding a CI to an application service requires creating a relationship between the new CI and a CI in the application service. You can add CIs to an application service that was created manually, by either:
+Adding a CI to a service instance requires creating a relationship between the new CI and a CI in the service instance. You can add CIs to a service instance that was created manually, by either:
 
--   Adding a method to populate the application service.
+-   Adding a method to populate the service instance.
 
-    Navigate to **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**. Select an application service and then use the **Populate the Application Service** tab to choose a method to populate the application service. For more details, see [Create an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
+    Navigate to **CSDM** &gt; **Manage Technology Management Services** &gt; **Application Service**. Select a service instance and then use the **Populate the Application Service** tab to choose a method to populate the service instance. For more details, see [Create an application service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/create-it-services.md).
 
--   Using the application service service map as described in the steps below.
+-   Using the service instance service map as described in the steps below.
 
     The default relationship type of the added connection in this case is **Depends on::Used by**. You can modify this default relationship type by changing the value of the **sa.it\_service.manual\_ci\_rel\_type** property. See [Components installed with application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/components-installed-app-services.md) for more information.
 
 
 **Important:** You cannot fine-tune or edit tag-based and dynamic services from the map.
 
-Manually adding a new CI to an existing CI in a service instance prompts the CMDB to update the information about both CIs, including their relationship type. If other application services use the same applicative flow, the CMDB recognizes the new CI and automatically adds it to those services as well.
+Manually adding a new CI to an existing CI in a service instance prompts the CMDB to update the information about both CIs, including their relationship type. If other service instances use the same applicative flow, the CMDB recognizes the new CI and automatically adds it to those services as well.
 
-For example, you manually add an IBM WebSphere Message Broker to an IBM WebSphere HTTP Listener in the Bank Customer Portal service. The system also adds this IBM WebSphere Message Broker to the same HTTP Listener in the Bank Internal Portal service, because it uses this HTTP Listener. Similarly, when you remove a CI you added manually, the system removes it from all application services. This includes services where you manually added it and services where it was automatically added by analogy.
+For example, you manually add an IBM WebSphere Message Broker to an IBM WebSphere HTTP Listener in the Bank Customer Portal service. The system also adds this IBM WebSphere Message Broker to the same HTTP Listener in the Bank Internal Portal service, because it uses this HTTP Listener. Similarly, when you remove a CI you added manually, the system removes it from all service instances. This includes services where you manually added it and services where it was automatically added by analogy.
 
-You can manually connect a CI only to actual CIs existing in the CMDB, not to a visualization of other items on the map such as clusters or boundaries. Also, you cannot add CIs of these CI types to an application service:
+You can manually connect a CI only to actual CIs existing in the CMDB, not to a visualization of other items on the map such as clusters or boundaries. Also, you cannot add CIs of these CI types to a service instance:
 
 -   NAT \[cmdb\_ci\_translation\_rule\]
 -   Endpoint \[cmdb\_ci\_endpoint\]
@@ -120,7 +120,7 @@ Select the CI from the list of CIs of the selected CI type.**Note:** To eliminat
 
     2.  Select **Manually add a connection**.
 
-        **Note:** If you do not see the **Manually add a connection** option in the right-click menu, check that you are logged in with the user that belongs to the same domain as the application service.
+        **Note:** If you do not see the **Manually add a connection** option in the right-click menu, check that you are logged in with the user that belongs to the same domain as the service instance.
 
     3.  Configure attributes for the entry point as described in [Entry points attributes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/r_EntryPointsforBizSvcDef.md).
 
@@ -154,7 +154,7 @@ Select the CI from the list of CIs of the selected CI type.**Note:** To eliminat
 **Related topics**  
 
 
-[Link application services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/link-services-to-services.md)
+[Link service instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configuration-management-database-cmdb/link-services-to-services.md)
 
 [addCI\(\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/server-api-reference/BusinessServiceManagerAPI.md)
 

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [servicenow store, store, app store, application store, app store user documentation, servicenow app store, spoke store, integration store]
 breadcrumb: [ServiceNow Store, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Getting apps and trials from the ServiceNow Store

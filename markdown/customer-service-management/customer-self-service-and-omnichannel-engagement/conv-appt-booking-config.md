@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Conversational Appointment Booking
@@ -41,11 +43,11 @@ This procedure provides general steps to set up the Conversational Appointment B
     -   Walk-up Appointment Scheduling - LLM
     -   Reschedule a Walk-up Appointment
     -   Cancel a Walk-up Appointment
-    For more information, see [Publish a Virtual Agent topic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/publish-virtual-agent-topic.md).
+    For more information, see Publish a Virtual Agent topic.
 
     These topics are read-only by default. To add custom controls.
 
-    [duplicate the topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/duplicate-virtual-agent-topic.md).
+    duplicate the topics.
 
     **Note:** Translation for custom controls is currently unavailable. You can manually add the translation in the ServiceNow® Walk-up Experience appointment booking application. See [Walk-up Experience appointment booking configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-self-service-and-omnichannel-engagement/csm-walkup-appt-booking-config.md) for more information.
 
@@ -55,6 +57,6 @@ This procedure provides general steps to set up the Conversational Appointment B
 
 6.  Test the topics.
 
-    See [Test Virtual Agent topics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/va-designer-testing.md) for more information.
+    See Test Virtual Agent topics for more information.
 
 

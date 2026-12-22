@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Routing and assigning customer service cases
@@ -48,5 +50,5 @@ Alternately, you can create a script to further customize the assignment rule.
 **Related topics**  
 
 
-[Assignment rules module](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_AssignmentRulesModule.md)
+[bundle-platadm.c_AssignmentRulesModule]
 

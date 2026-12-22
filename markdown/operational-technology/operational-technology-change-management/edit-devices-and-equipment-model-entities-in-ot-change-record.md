@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Operational Technology Change Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Edit the related devices and equipment model entities in a change record
@@ -32,15 +34,15 @@ Role required: sn\_ot\_change\_write or sn\_ot\_change\_admin
 
 5.  Add or remove a related OT device.
 
-<table id="choicetable_x1v_mk5_g1c"><thead><tr><th align="left" id="d43934e115">
+<table id="choicetable_x1v_mk5_g1c"><thead><tr><th align="left" id="d44442e117">
 
 Action
 
-</th><th align="left" id="d43934e118">
+</th><th align="left" id="d44442e120">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d43934e124">
+</th></tr></thead><tbody><tr><td id="d44442e126">
 
 **Add a related OT device from the change record**
 
@@ -52,7 +54,7 @@ Description
 4.  Select **Add**.
 
 
-</td></tr><tr><td id="d43934e154">
+</td></tr><tr><td id="d44442e156">
 
 **Remove a related OT device from the change record**
 

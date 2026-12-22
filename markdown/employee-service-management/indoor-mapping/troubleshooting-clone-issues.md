@@ -10,6 +10,8 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Indoor Mapping, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolving cloning issues in Indoor Mapping instances
@@ -97,5 +99,5 @@ Enter the following table information as required:-   **\[sn\_map\_core\_font\]*
 
 **Previous topic:**[Bulk upload Excel columns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/bulk-template-columns.md)
 
-**Next topic:**[Places display on the wrong floor in Manage Directions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/indoor-mapping/troubleshooting-floors-overlap-manage-directions.md)
+**Next topic:**[Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/workplace-central-feat.md)
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable users to self-register to a community
@@ -24,8 +26,8 @@ Community administrators perform the following tasks to configure external user 
 
 -   Configure the [external user registration properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/communities/communities-properties.md).
 -   [Configure moderation filters](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/communities/configure-moderation-filters.md) to enter banned words for the user name.
--   [Configure the required strength for passwords](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/config-pwd-strength-rqmts.md).
--   [Create an email template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateAnEmailTemplate.md) and content. The email template that you can change is **communities.ext.regn.confirm**.
+-   Configure the required strength for passwords.
+-   Create an email template and content. The email template that you can change is **communities.ext.regn.confirm**.
 -   If not already configured, [create community terms and conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/communities/create-terms-conditions.md) that each community user must review and accept. Communities delivers preconfigured Terms and Conditions that you can modify according to your needs.
 -   To enable external users to update their time zone when registering, add ACLs to external users in the User table \[sys\_user\].
 

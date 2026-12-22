@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [LEI validation, GLEIF, DORA, Level 4 LEI Validation Report]
 breadcrumb: [Validate LEI codes, Validation framework for RoI, Use digital resilience third-party registers, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Level 4 LEI Validation Report columns

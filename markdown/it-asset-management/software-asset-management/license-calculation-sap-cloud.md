@@ -9,7 +9,10 @@ classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [SAP cloud use types, FUE license calculation, Full Usage Equivalent, FUE, weighting factors, SAP S/4HANA Cloud, Self-Service Use, Core Use, Advanced Use, Developer Use, SAP Private Cloud licensing, SAP license compliance]
 breadcrumb: [Software Asset Management references, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # License calculation for SAP cloud use types
@@ -25,7 +28,7 @@ A single FUE license can be distributed across these four cloud use types:
 -   Self-Service Use: This use type applies to users who access SAP S/4HANA Cloud self-service portals to view data, run reports, and perform basic business processes. It supports lightweight administrative tasks like monitoring data consumption and managing use rights.
 -   Core Use: This use type includes all Self-Service rights and provides restricted access to SAP S/4HANA Cloud. Core users can view data, run reports, and perform basic business processes for routine tasks and targeted information access.
 -   Advanced Use: This use type includes all Core Use rights and grants full access to SAP S/4HANA Cloud. Users can create and edit data, run reports, and use all available business processes to manage key business operations.
--   Developer Use: This use type grants authorized users access to the development tools provided with the SAP S/4HANA Cloud ABAP environment.
+-   Developer Use: This use type grants authorized users access to the development tools provided with the SAP S/4HANA Cloud Advanced Business Application Programming \(ABAP\) environment.
 
 ## Weighting factors
 
@@ -33,7 +36,7 @@ The following table lists the weighting factor for each cloud use type.
 
 |SAP cloud use type|SAP cloud use type name|Weighting factor|
 |------------------|-----------------------|----------------|
-|Self-service|Cloud for Self-Service Use|30|
+|Self-Service|Cloud for Self-Service Use|30|
 |Core|Cloud for Core Use|5|
 |Advanced|Cloud for Advanced Use|1|
 |Developer|Cloud, Developer Access|0.5|

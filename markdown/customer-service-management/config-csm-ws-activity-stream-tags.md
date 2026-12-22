@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Filter activities in the activity stream
@@ -18,7 +20,7 @@ Tags enable you to filter your activities in the activity stream by dynamic and 
 
 \[Omitted image "filter-activity-stream-tags.png"\] Alt text: Filter the activity stream by selecting tags from the Tags dropdown menu
 
-Tags are enabled and created by your system administrator. To enable and add tags for agents as a system administrator, see [Create tags for the activity stream](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/tags-activity-stream-admin.md).
+Tags are enabled and created by your system administrator. To enable and add tags for agents as a system administrator, see Create tags for the activity stream.
 
-To use tags to filter activities in the activity stream, see [Filter activities with tags](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/tags-activity-stream-agent.md).
+To use tags to filter activities in the activity stream, see Filter activities with tags.
 

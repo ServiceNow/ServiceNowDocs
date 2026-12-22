@@ -361,6 +361,7 @@ Properties control the behavior of all MID Servers or a particular MID Server.
 
     -   Type: integer \(characters\)
     -   Default value: 5000
+    -   Maximum value: 20000
 -   **mid.snmp.use\_getbulk**
 
     Specifies whether to use GETBULK to receive a large amount of data in batches. This can be used to globally configure all MID servers.

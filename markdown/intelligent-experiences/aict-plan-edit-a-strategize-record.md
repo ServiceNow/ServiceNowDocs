@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [PLACEHOLDER: Add keywords for search]
 breadcrumb: [Strategize AI plan, Use, Plan AI strategy, prioritize, and execute, Plan your AI strategy, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Edit a strategize record
@@ -21,7 +23,7 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home 2.0**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home 2.0**.
 
 2.  Expand the **Plan** menu and **Strategize**.
 

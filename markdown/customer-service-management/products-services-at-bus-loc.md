@@ -1,18 +1,20 @@
 ---
-title: Setting up products and available services at a business location
-description: By setting up the relationships between organizations and users in the Customer Service Management \(CSM\) application, your organization can associate the products and services with the service organization \(SO\). The SO staff can address the customer queries about the products and services at a business location and even raise a case on the behalf of their customers.
+title: Setting up products and available services at a business organization
+description: By setting up the relationships between organizations and users in the Customer Service Management \(CSM\) application, your organization can associate the products and services with the service organization \(SO\). The SO staff can address the customer queries about the products and services at a business organization \(formerly business location\) and even raise a case on the behalf of their customers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/products-services-at-bus-loc.html
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Setting up products and available services at a business location
+# Setting up products and available services at a business organization
 
-By setting up the relationships between organizations and users in the Customer Service Management \(CSM\) application, your organization can associate the products and services with the service organization \(SO\). The SO staff can address the customer queries about the products and services at a business location and even raise a case on the behalf of their customers.
+By setting up the relationships between organizations and users in the Customer Service Management \(CSM\) application, your organization can associate the products and services with the service organization \(SO\). The SO staff can address the customer queries about the products and services at a business organization \(formerly business location\) and even raise a case on the behalf of their customers.
 
 **Important:** Some table and field labels have been changed across recent releases. For a mapping of former labels to current labels, see [Service Model Foundation renamed Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/renamed-entities.md).
 
@@ -57,5 +59,5 @@ Associate one or more products with a service definition.
 Establish an association between products and available services to service organizations. This association can be done by defining the organization criteria.
 
 </td></tr></tbody>
-</table>**Note:** The service-related capabilities are available only after activating the Customer Service Case Types \(sn\_csm\_case\_types\) plugin. The plugin is optional and must be enabled if you want to use these capabilities with business locations.
+</table>**Note:** The service-related capabilities are available only after activating the Customer Service Case Types \(sn\_csm\_case\_types\) plugin. The plugin is optional and must be enabled if you want to use these capabilities with business organizations.
 

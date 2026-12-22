@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using DevOps Config, DevOps Config, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Changesets and version control in CDM

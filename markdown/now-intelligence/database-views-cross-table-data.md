@@ -9,6 +9,8 @@ last_updated: "2026-03-25"
 reading_time_minutes: 1
 keywords: [database views, cross-table data, semantic layer, table configuration]
 breadcrumb: [Tuning the semantic layer, Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Database views for cross-table data

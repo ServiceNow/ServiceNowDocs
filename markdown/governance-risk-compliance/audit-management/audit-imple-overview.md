@@ -7,9 +7,11 @@ release: brazil
 product: Audit Management
 classification: audit-management
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-21"
 reading_time_minutes: 1
 breadcrumb: [Audit Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configuring Audit Management
@@ -23,6 +25,24 @@ The flow of mandatory steps in the checklist is as follows:
 ## Download Audit Management
 
 Before you run GRC: Audit Management \(com.sn\_audit\) in your instance, you must download it from the ServiceNow Store.
+
+## Roles for Audit Management
+
+Assign these roles to give users access to Audit Management. A role that contains other roles also has their access.
+
+|Role|Description|Roles included|
+|----|-----------|--------------|
+|`sn_audit.admin`|Audit administrator. Deletes engagements, tasks, procedures, tests, test plans, and test templates, and updates engagements.|`sn_audit.manager`|
+|`sn_audit.manager`|Audit manager. Creates and updates engagements, creates tasks and activities, and manages the links between engagements and controls, risks, profiles, and test plans.|`sn_audit.user`|
+|`sn_audit.user`|Audit user. Creates and updates procedures, tests, test plans, and test templates. Updates engagements, tasks, and activities.|None|
+|`sn_audit.reader`|Audit reader. Views audit records, such as engagements, tasks, activities, tests, test plans, and report templates.|None|
+|`sn_audit.approver`|Audit approver. Includes the access of the audit reader.|`sn_audit.reader`|
+|`sn_audit.external_auditor`|External auditor. Views engagements and tests, and updates tasks and activities.|None|
+|`sn_audit.developer`|Creates, updates, and deletes audit report templates. Includes the access of the audit administrator.|`sn_audit.admin`|
+|`sn_audit_advanced.engagement_project_manager`|Engagement project manager. The `it_project_manager` and `resource_manager` roles apply when the financial planning plugin is present.|`sn_audit.manager`, `it_project_manager`, `resource_manager`|
+|`sn_audit_ws.auditor`|Auditor|`sn_audit.user`|
+|`sn_audit_ws.supervisor`|Audit supervisor|`sn_audit_ws.auditor`, `sn_audit.manager`|
+|`sn_audit_ws.third_line_manager`|Third line manager for audit entries|None|
 
 ## Setup checklist for the GRC Audit Management application
 

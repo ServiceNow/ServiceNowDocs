@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Azure - Private DNS Zone \(LP\), Azure Private DNS Zones, Azure discovery, Azure patterns]
 breadcrumb: [Microsoft Azure discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Azure Private DNS Zone pattern-based discovery
@@ -33,15 +35,18 @@ Discovery populates the data in the CMDB when running the Azure - Private DNS Zo
 |Number Of RecordSets \[number\_of\_recordsets\]|The number of DNS record sets within the Private DNS Zone.|
 |Install Status \[install\_status\]|Install status of the resource. Default value is Installed.|
 
-## CI relationships
+## CI relationships and references
 
-The Azure - Private DNS Zone \(LP\) pattern creates these relationships to support Azure Private DNS Zone discovery.
+The Azure - Private DNS Zone \(LP\) pattern creates these relationships and references to support Azure Private DNS Zone discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Resource Group \[cmdb\_ci\_resource\_group\]|Contains::Contained by|DNS Zone \[cmdb\_ci\_dns\_zone\]|
 |DNS Zone \[cmdb\_ci\_dns\_zone\]|Connected by::Connects|Cloud Network \[cmdb\_ci\_network\]|
-|Key Value \[cmdb\_key\_value\]|References|DNS Zone \[cmdb\_ci\_dns\_zone\]|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|DNS Zone \[cmdb\_ci\_dns\_zone\]|
 
 ## Azure Tag discovery
 

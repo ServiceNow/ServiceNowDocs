@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing RMA response orders for defective DaaS assets, Enterprise Asset Management for Providers, Industry-specific EAM solutions, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Return Merchandise Authorization \(RMA\) response order line for a defective Device as a Service \(DaaS\) asset
@@ -26,15 +28,15 @@ Role required: sn\_eam\_provider.provider\_asset\_manager
 
 2.  Open the RMA response order lines list.
 
-<table id="choicetable_my1_vjg_bhc"><thead><tr><th align="left" id="d133889e80">
+<table id="choicetable_my1_vjg_bhc"><thead><tr><th align="left" id="d136346e82">
 
 Navigation option
 
-</th><th align="left" id="d133889e83">
+</th><th align="left" id="d136346e85">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d133889e89">
+</th></tr></thead><tbody><tr><td id="d136346e91">
 
 **Provider RMA response order**
 
@@ -45,7 +47,7 @@ Procedure
 3.  On the RMA response order record, select the **RMA response order lines** tab.
 
 
-</td></tr><tr><td id="d133889e122">
+</td></tr><tr><td id="d136346e124">
 
 **Provider RMA response order line**
 

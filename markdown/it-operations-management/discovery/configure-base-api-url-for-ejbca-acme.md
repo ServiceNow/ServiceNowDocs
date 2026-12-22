@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integration with KeyFactor EJBCA, Automated certificate management with ACME, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure base API URL for EJBCA ACME
@@ -28,11 +30,11 @@ Role required: discovery\_admin, Public Key infrastructure \(PKI\) admin, admin
 
 3.  Edit the text in one of the following ways:
 
-    -   Select **edit** text.
-    -   Double-click \(or use the keyboard shortcut\)" the **Base URL** field.
-    **Note:** If a warning message appears, you might be in the “Global” application. Select the link that appears to edit the record.
+    -   Select the **Edit** button.
+    -   Double-click the **Base URL** field.
+    **Note:** If a warning message appears, you might be in the Global application. Select the link that appears to edit the record.
 
-4.  Paste your own API URL over the `[ejbca_url]` text inside the URL.
+4.  Paste your own API URL over the `<ejbca_url>` text inside the URL.
 
 5.  Make sure that the ACME option is selected.
 

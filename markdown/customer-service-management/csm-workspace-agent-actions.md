@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-11-17"
 reading_time_minutes: 1
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace form features
@@ -27,6 +29,6 @@ Use features available on CRM Workspace forms to highlight information, edit the
 
 For more information about working with forms, see the following topics in the [Configurable Workspace UI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/workspace-landing-page.md) documentation:
 
--   [Administering forms for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-forms-configurable-workspace.md)
--   [Using forms in Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/using-forms-configurable-workspace.md)
+-   Administering forms for Configurable Workspace
+-   Using forms in Configurable Workspace
 

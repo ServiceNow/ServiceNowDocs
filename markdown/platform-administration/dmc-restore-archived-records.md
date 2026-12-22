@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/dmc-restore-archived-records.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 1
 breadcrumb: [Manage data growth in Data Management, Data Management, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Restore archived records and related records
@@ -17,6 +19,12 @@ Restore one or more archive records and any related records back into the primar
 ## Before you begin
 
 Role required: admin
+
+## About this task
+
+A bulk restore has no defined size limit. Restores can resume after an interruption, and related records restore with their parent record.
+
+**Warning:** Restored records remain subject to your archive rules. A restored record that still matches an archive rule is archived again automatically. To keep restored records on primary storage, update the archive rule before you restore.
 
 ## Procedure
 

@@ -7,8 +7,8 @@ release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 3
+last_updated: "2026-12-22"
+reading_time_minutes: 4
 breadcrumb: [Manage IP addresses, Inventory number allocation, Define inventory records, Use, Telecommunications Network Inventory]
 ---
 
@@ -24,7 +24,7 @@ The IP Subnetwork must be in an active state \(Life Cycle Stage = Operational an
 
 The IP Subnetwork must not have any existing IP Address records created from allocated IPs. If it does, delete those records first, or use this method on a different subnetwork.
 
-Role required: core.dc\_ops\_agent, sn\_ni\_core.inventory\_agent
+Role required: sn\_ni\_core.dc\_ops\_agent, sn\_ni\_core.inventory\_agent
 
 ## About this task
 
@@ -33,6 +33,8 @@ This task is the at-subnet-level allocation method. The system creates one IP Ad
 The two IP allocation methods \(from allocated IPs and at subnet level\) are mutually exclusive on a given subnetwork. After the first IP Address record is created by either method, the other method is locked for that subnetwork until all IP Address records are deleted. For more information, see [CMDB relationships for IP address records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/cmdb-relationships-for-ip-address-records.md).
 
 This method does not require the subnetwork's allocated IP records to be created first. The IP Address record is bound directly to the subnetwork, not to any individual address slot.
+
+You can also create this IP Address record while you create an IP Network Subnet by using an IP Address Allocation change request. The form includes the **Create IP Address Record** option. For the steps, see [Create an IP Network Subnet by using a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/create-an-ip-subnetwork-by-using-a-change-request.md).
 
 ## Procedure
 

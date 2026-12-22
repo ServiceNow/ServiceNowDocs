@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 1
 keywords: [dex devices, device list, all devices, devices by acc status, device status, agents table, device overview, inactive devices]
 breadcrumb: [Administer, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Devices

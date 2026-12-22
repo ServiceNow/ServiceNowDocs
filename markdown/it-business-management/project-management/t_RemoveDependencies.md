@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a dependency from the planning console, Using Planning console - Legacy, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Remove a dependency
@@ -30,7 +32,7 @@ Removing the dependency also deletes the dependency record in the Planned Task R
 
 2.  Do either of the following.
 
-<table id="choicetable_pjv_3lx_ft"><tbody><tr><td id="d114347e73">
+<table id="choicetable_pjv_3lx_ft"><tbody><tr><td id="d116308e75">
 
 **On the Gantt chart**
 
@@ -40,7 +42,7 @@ Removing the dependency also deletes the dependency record in the Planned Task R
 -   Double-click the relationship and then select **Delete** on the **Planned Task Relationship** form that appears.
 
 
-</td></tr><tr><td id="d114347e100">
+</td></tr><tr><td id="d116308e102">
 
 **On the WBS list**
 

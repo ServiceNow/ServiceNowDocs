@@ -1,5 +1,5 @@
 ---
-title: Configure Control Tower
+title: Configure Super Intelligence Control Tower
 description: Configuring the Control Tower for Now Assist from the Configurations page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/configuring-ai-governance.html
@@ -10,10 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Gen AI, Generative AI, AI Governance, Now LLM, large language model]
-breadcrumb: [Configuring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Configuring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
-# Configure Control Tower
+# Configure Super Intelligence Control Tower
 
 Configuring the Control Tower for Now Assist from the **Configurations** page.
 

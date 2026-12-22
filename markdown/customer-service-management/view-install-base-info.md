@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Customer Service Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View install base information from the Customer Service Portal
@@ -22,7 +24,7 @@ Role required: sn\_customerservice.customer, sn\_customerservice.customer\_admin
 
 You can view all cases and the service status from the last 30 days as well as all active, past, and planned outages. You can also view any active entitlements for the install base. An entitlement is active when its end date isn’t in the past or it has no end date. If it’s linked to a contract, the contract must also be active.
 
-**Note:** When the Customer Data Models for B2B2C plugin installed, contacts are able to access the list of install base items belonging to account consumers.
+**Note:** When the CRM B2B2C Entities plugin is installed, contacts are able to access the list of install base items belonging to account consumers.
 
 **Note:** You can modify the **Active Entitlements** widget to define your own filters for active entitlements.
 

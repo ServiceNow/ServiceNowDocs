@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Capacity Planning, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate resource capacity
@@ -33,15 +35,15 @@ Role required: sn\_align\_ws.spw\_capacity\_user
 
 3.  Use one the following options to view and regenerate the capacity details.
 
-<table id="choicetable_gk4_244_byb"><thead><tr><th align="left" id="d231951e122">
+<table id="choicetable_gk4_244_byb"><thead><tr><th align="left" id="d237795e124">
 
 Choice
 
-</th><th align="left" id="d231951e125">
+</th><th align="left" id="d237795e127">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d231951e131">
+</th></tr></thead><tbody><tr><td id="d237795e133">
 
 **Generate capacity details**
 
@@ -59,7 +61,7 @@ The resource capacity details for the selected combination of primary attributes
 
 **Note:** Capacity generation is an asynchronous process. You can generate capacity for multiple combination of dates and attributes.
 
-</td></tr><tr><td id="d231951e187">
+</td></tr><tr><td id="d237795e189">
 
 **Regenerate capacity details**
 
@@ -69,7 +71,7 @@ The resource capacity details for the selected combination of primary attributes
 2.  In the Regenerate capacity window, filter the date range, if needed, and select **Regenerate**.
 
 
-</td></tr><tr><td id="d231951e217">
+</td></tr><tr><td id="d237795e219">
 
 **Scheduled job**
 

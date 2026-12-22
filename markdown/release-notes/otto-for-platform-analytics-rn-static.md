@@ -1,13 +1,13 @@
 ---
 title: ServiceNow Otto for Platform Analytics Release Notes
-description: ServiceNow Otto for Platform Analytics consists of several skills and applications that let you generate and work with Platform Analytics objects through generative AI. These skills let you analyze your business data through conversational interactions, without a technical knowledge of Platform Analytics.Query information that is available in formula indicators, not only in automated indicators and tables.Support returns for ACL Assessments.
+description: ServiceNow Otto for Platform Analytics consists of several skills and applications that let you generate and work with Platform Analytics objects through generative AI. These skills let you analyze your business data through conversational interactions, without a technical knowledge of Platform Analytics.Get query responses that match your organization's terminology.Query information that is available in formula indicators, not only in automated indicators and tables.Support returns for ACL Assessments.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/otto-for-platform-analytics-rn-static.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # ServiceNow Otto for Platform Analytics Release Notes
@@ -35,6 +35,27 @@ See [ServiceNow Otto for Platform Analytics](https://raw.githubusercontent.com/S
 
 
 **Parent Topic:**[Platform Analytics release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/analytics-intel-report-rn-landing.md)
+
+## December 2026 AI Data Explorer, Dashboard Summary, and Query Generation release notes
+
+Get query responses that match your organization's terminology.
+
+### What's changed
+
+-   **[Query Generation uses NLQ Synonyms to resolve entities and dimensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-nlq-synonym.md)**
+
+    Because you might use terminology in your queries that does not match platform metadata, Query Generation now untilizes NLQ Synonyms to resolve entities and dimensions. The application continues to use platform metadata and existing rules. A Platform or NLQ administrator can add synonyms to the list.
+
+-   **[AI Data Explorer skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/activate-aide-explorer.md) and [Dashboard Summary skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/dashboard-summary-skill.md) are no longer active by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+-   **[Query Generation skills hidden](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/configuring-query-generation.md)**
+
+    Query Generation skills are activated by default. The skills are not available in the AI Admin Hub. As a consequence, Query Generation uses the model provider that is set for the instance. You can no longer set a provider for the skill group or for individual Query Generation skills.
+
+    If you disable Query Generation skills in AI Admin Hub before the December release, you can no longer enable them there because the skills are hidden. To enable the skills, contact support and ask them to update the associated metadata records.
+
 
 ## October 2026 AI Data Explorer release notes
 

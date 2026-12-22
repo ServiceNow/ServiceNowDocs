@@ -10,6 +10,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 25
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Salesforce CRM
@@ -390,15 +402,15 @@ If you’re using Software Asset Workspace, use SaaS Playbook for integrating yo
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d199326e1253">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d203335e1261">
 
 Interface
 
-</th><th align="left" id="d199326e1256">
+</th><th align="left" id="d203335e1264">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d199326e1262">
+</th></tr></thead><tbody><tr><td id="d203335e1270">
 
 **Core UI**
 
@@ -409,7 +421,7 @@ Action
 3.  Select **Salesforce CRM Integration Profile**.
 
 
-</td></tr><tr><td id="d199326e1305">
+</td></tr><tr><td id="d203335e1313">
 
 **Software Asset Workspace**
 
@@ -639,15 +651,15 @@ If you’re using Software Asset Workspace, the option to create the Salesforce 
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d199326e2208">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d203335e2218">
 
 Interface
 
-</th><th align="left" id="d199326e2211">
+</th><th align="left" id="d203335e2221">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d199326e2217">
+</th></tr></thead><tbody><tr><td id="d203335e2227">
 
 **Core UI**
 
@@ -658,7 +670,7 @@ Action
 3.  Select **Salesforce CRM Integration Profile**.
 
 
-</td></tr><tr><td id="d199326e2260">
+</td></tr><tr><td id="d203335e2270">
 
 **Software Asset Workspace**
 

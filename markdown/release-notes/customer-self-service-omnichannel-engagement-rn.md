@@ -1,14 +1,14 @@
 ---
 title: Self-service and omnichannel engagement for CSM release notes
-description: The ServiceNow Customer Service Management \(CSM\) application enables customers to connect with your organization through chat on self-service portals, consumer messaging apps, email, phone calls, and WebRTC voice widgets. See the following sections for release notes by version.The ServiceNow Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds a dial pad to the voice call widget and extends portal voice calls to guest users.The ServiceNow Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds work order visibility in the Consumer Portal and WebRTC voice calling from portal pages and the Engagement Messenger. It also includes AI Voice Agent integration with Amazon Connect for inbound call routing.
+description: The ServiceNow Customer Service Management \(CSM\) application enables customers to connect with your organization through chat on self-service portals, consumer messaging apps, email, phone calls, and WebRTC voice widgets. See the following sections for release notes by version.The ServiceNow Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds an authenticated user flow and shortened source links for WhatsApp, and updates the WhatsApp service channel.The ServiceNow Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds a dial pad to the voice call widget and extends portal voice calls to guest users.The ServiceNow Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds work order visibility in the Consumer Portal and WebRTC voice calling from portal pages and the Engagement Messenger. It also includes AI Voice Agent integration with Amazon Connect for inbound call routing.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/customer-self-service-omnichannel-engagement-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-keywords: [voice call widget, dial pad, DTMF, guest user, WebRTC, consumer portal, work orders, portal analytics, communities deprecation, customer self-service]
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 5
+keywords: [WhatsApp, account linking, authenticated user flow, shortened links, service channel, voice call widget, dial pad, DTMF, guest user, WebRTC, consumer portal, work orders, portal analytics, communities deprecation, customer self-service]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Self-service and omnichannel engagement for CSM release notes
@@ -45,13 +45,42 @@ See [Self-service for Customer Service Management](https://raw.githubusercontent
 
 **Parent Topic:**[Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/customer-service-mgmt-rn-landing.md)
 
+## Version 3.0
+
+The ServiceNow® Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds an authenticated user flow and shortened source links for WhatsApp, and updates the WhatsApp service channel.
+
+### What's new
+
+-   **[Enable the authenticated user flow for WhatsApp](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/enable-direct-whatsapp-authenticated-flow.md)**
+
+    Enable requesters to sign in with their ServiceNow account directly from a WhatsApp conversation by using the authenticated user flow:
+
+    -   Receive a link to the ServiceNow login page, log in, and then confirm the account link.
+    -   Enable the authenticated user flow by selecting the **Allow account linking** check box on the provider channel record. The flow is disabled by default.
+    -   Control who can open the account linking page with the `account_linking_confirmation` access control. By default, only users with the **snc\_internal** role can open the page.
+-   **[Shortened source links in WhatsApp synthesized responses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/whatsapp-cloud-api-provider-properties.md)**
+
+    View shortened source links in the Sources block of synthesized responses in the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application:
+
+    -   Control shortened links with the new **shorten\_citation\_links** provider property. This property is `true` by default.
+    -   Set the **shorten\_citation\_links** property to `false` to show the original tracked links and get link click metrics. Virtual Agent analytics doesn't record clicks on shortened links.
+
+### What's changed
+
+-   **[WhatsApp service channel condition and capitalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-direct-whatsapp-live-agent-conv.md)**
+
+    Use the new default WhatsApp service channel condition, which matches only the WhatsApp subtype, and see WhatsApp capitalized correctly on related records. If you customized the WhatsApp service channel, change its condition to `Subtype is WhatsApp`.
+
+    **Note:** Customized records aren't updated when you upgrade.
+
+
 ## Version 2.0
 
 The ServiceNow® Customer Self-Service and Omnichannel Engagement application helps customers resolve issues through self-service portals and omnichannel interactions. This release adds a dial pad to the voice call widget and extends portal voice calls to guest users.
 
 ### What's new
 
--   **[Enable WebRTC for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
+-   **[Enable WebRTC for Voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
 
     Use the voice call widget to send digits during a call and to call without signing in:
 
@@ -69,7 +98,7 @@ The ServiceNow® Customer Self-Service and Omnichannel Engagement application he
 
     View and track work orders directly in the Consumer Portal \(B2C\) using the new Work Orders page.
 
--   **[Enable WebRTC for voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
+-   **[Enable WebRTC for Voice calls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/portal-phone-widget.md)**
 
     Customers can now make voice calls directly from portal pages or the Engagement Messenger. Call context stays intact as customers navigate between pages. These calls connect to AI Voice Agents to deliver conversational voice experiences without relying on contact center platforms.
 

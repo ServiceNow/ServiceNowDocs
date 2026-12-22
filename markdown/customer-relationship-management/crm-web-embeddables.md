@@ -8,6 +8,7 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Self service, Customer Relationship Management]
+category: translation-type:source
 ---
 
 # Web embeddables

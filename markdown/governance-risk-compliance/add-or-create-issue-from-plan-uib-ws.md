@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [BCM, issues, plan]
 breadcrumb: [Structured workflows for BCPs, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add or create an issue from a plan
@@ -31,15 +33,15 @@ The **Issues** related list appears on a plan record when GRC: Profiles is insta
 
 2.  Complete the following steps to create or manage an issue from a plan record.
 
-<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d163752e111">
+<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d165836e113">
 
 Step
 
-</th><th align="left" id="d163752e114">
+</th><th align="left" id="d165836e116">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d163752e120">
+</th></tr></thead><tbody><tr><td id="d165836e122">
 
 **Create or add an issue from the plan record**
 
@@ -72,7 +74,7 @@ Use this option when you want to associate an existing issue with the plan as an
 
 The issue association is removed from the plan; the issue record isn't deleted from the instance.
 
-</td></tr><tr><td id="d163752e195">
+</td></tr><tr><td id="d165836e197">
 
 **Link a plan from the issue record**
 

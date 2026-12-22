@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-28"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a customized list of records

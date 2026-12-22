@@ -7,9 +7,11 @@ release: brazil
 product: Cloud Account Management
 classification: cloud-account-management
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Viewing Cloud Account Management dashboards, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Viewing the cloud accounts page
@@ -18,9 +20,9 @@ The Cloud accounts page displays information used to access and manage the life 
 
 ## Access the dashboard
 
-As a Cloud Account Management \(CAM\) admin, you can access the Accounts page by selecting **Workspaces** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Cloud Accounts** &gt; **Accounts**
+As a Cloud Account Management \(CAM\) admin, you can access the Accounts page by navigating to **Workspaces** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Cloud Accounts** &gt; **Accounts**
 
-\[Omitted image "cloud-accounts-page-new.png"\] Alt text:
+\[Omitted image "cloud-accounts-page-new.png"\] Alt text: Cloud Workspace Cloud accounts
 
 **Note:** The configuration violations data is populated only if the user is a CAM admin or account manager and the Cloud Configuration Governance content pack is installed.
 

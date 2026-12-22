@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Service Management and the CSDM guidelines
@@ -31,7 +33,7 @@ Understand the tables within the CSDM framework that are needed to support the f
 
 The following sections include details of the activities needed for the use case.
 
-See [Applying CSDM guidelines to your product — product views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/use-cases.md) for more information on Common Service Data Model use cases.
+See  for more information on Common Service Data Model use cases.
 
 ## CSM data model
 

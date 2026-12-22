@@ -7,10 +7,12 @@ release: brazil
 product: Regulatory Change Management Service Portal
 classification: regulatory-change-management-service-portal
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI, GenAI, ServiceNow AI Platform]
 breadcrumb: [Regulatory alert summarization skill, AI in Regulatory Change Management, Regulatory Change Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate the Regulatory alert summarization skill
@@ -26,6 +28,8 @@ Role required: sn\_nowassist\_admin.nsa\_admin
 ## About this task
 
 **Important:** After installing ServiceNow Otto for IRM, all ServiceNow Otto for IRM skills and agentic workflows are activated by default.
+
+**Important:** Starting with IRM Compliance GenAI application version 12.0.0, the regulatory change management skills are inactive by default on new installations of ServiceNow Otto for IRM. An administrator must activate each skill before users can use it. On instances upgraded from an earlier release, the skills keep their existing activation state.
 
 To summarize a regulatory alert, you must specify the fields from which the summary must obtain information. For example, while choosing the input data for the summary, you can specify the following fields from which data must be obtained:
 

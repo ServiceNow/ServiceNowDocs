@@ -1,5 +1,5 @@
 ---
-title: Escape HTML in list views \[Updated in Security Center 1.3 and 1.5\]
+title: Escape HTML in list views
 description: Use the glide.ui.escape\_html\_list\_field property to force HTML escapes for HTML fields in a list view.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-escape-html.html
@@ -12,13 +12,13 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Escape HTML in list views \[Updated in Security Center 1.3 and 1.5\]
+# Escape HTML in list views
 
 Use the **glide.ui.escape\_html\_list\_field** property to force HTML escapes for HTML fields in a list view.
 
 Set **glide.ui.escape\_html\_list\_field** to **true** to prevent HTML from being rendered in HTML fields in list view. Leaving HTML sanitization inactive platform wide \(via system property\) or by field \(via a schema attribute\), may lead to XSS style attacks. XSS attacks may allow a low privileged user to hijack the session of a high privileged user or interfere in standard web application behaviors, including redirects or defacement.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It’s non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -111,7 +111,7 @@ References
 [High Security Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_HighSecuritySettings.md)
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 **Parent Topic:**[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)
 

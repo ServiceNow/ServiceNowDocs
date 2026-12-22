@@ -6,8 +6,8 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/now-platform-capa
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 2
+breadcrumb: [Product release notes]
 ---
 
 # ServiceNow AI Platform capabilities release notes
@@ -16,6 +16,8 @@ ServiceNow AI Platform® capabilities were enhancements and updates in the Brazi
 
 Expand the services your system of action delivers with ServiceNow AI Platform capabilities. Activate and configure these optional features to create custom business logic, manage and secure data, and build alternate user interfaces.
 
+-   **[Automated Test Framework release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/automated-test-framework-rn.md)**  
+The ServiceNow® Automated Test Framework enables you to create and run automated tests to confirm that your modified instance works correctly. Use it after an upgrade, during application development, or when deploying instance configurations with update sets. Review failed test results to identify the changes that caused the failure and the changes that you should review. Automated Test Framework was enhanced and updated in the Brazil release.
 -   **[Configuration Management Database \(CMDB\) release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/cmdb-rn.md)**  
 The ServiceNow® Configuration Management Database \(CMDB\) application stores data about the infrastructure of your organization. See the following sections for release notes by version.
 -   **[Knowledge Center release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/knowledge-center-rn-static.md)**  
@@ -30,6 +32,8 @@ The ServiceNow® Notify application provides support for SMS and voice channels 
 The ServiceNow® Hermes application delivers asynchronous event streaming and messaging capabilities for enterprise workflows. See the following sections for release notes by version.
 -   **[Live Connect release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/live-connect-rn-static.md)**  
 Live Connect \(formerly SQL API\) provides read-only SQL access to your ServiceNow® tables through ODBC and JDBC drivers. You can write queries, build reports, and analyze data in your existing tools while your security controls continue to apply. See the following sections for release notes by version.
+-   **[Document Services release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/document-services-rn.md)**  
+The ServiceNow® Document Services application supports document management, including creating, maintaining, converting, and integrating documents with third parties like Microsoft SharePoint. Document Services was updated in the Brazil release.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

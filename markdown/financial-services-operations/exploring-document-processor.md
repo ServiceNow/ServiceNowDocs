@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Document Processor, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Document Processor
@@ -24,4 +26,6 @@ Admins can also integrate documents with 3rd party e-signature providers like Do
 
 -   [Financial Services Operations Integration with Document Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/integration-with-document-intelligence.md)
 -   [Configuring Financial Services Document Processor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-fso-document-processor.md)
+
+**Parent Topic:**[Exploring FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
 

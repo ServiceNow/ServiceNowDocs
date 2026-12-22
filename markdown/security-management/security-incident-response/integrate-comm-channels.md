@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Incident Response conference call integration, Configure, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Integrate SIR with third-party communication channels
@@ -42,7 +46,7 @@ For more information, see [Request Integration Hub](https://raw.githubuserconten
 
 ## Configuration
 
-Perform the following configuration for the communication channels you want use:
+Perform the following configuration for the communication channels you want to use:
 
 -   To configure the Conference Call Cisco Webex integration using the Notify communication channel, see [Configure Notify Cisco Webex Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/setup-cisco-webex-notify.md).
 

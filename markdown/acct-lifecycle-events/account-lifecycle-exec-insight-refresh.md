@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [refresh engagement brief, Executive Insight Generator, engagement updates]
 breadcrumb: [Engagement brief, Engagement home page, Manage engagements, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Refresh the engagement insights

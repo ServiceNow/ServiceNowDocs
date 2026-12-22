@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-18"
 reading_time_minutes: 5
 breadcrumb: [Teradata metadata collector, Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Teradata metadata collector

@@ -9,6 +9,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 1
 keywords: [data fabric tables vs remote tables, remote tables comparison]
 breadcrumb: [Explore, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Differences between data fabric tables and remote tables

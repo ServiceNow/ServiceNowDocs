@@ -1,13 +1,13 @@
 ---
 title: Portfolio Planning release notes
-description: The ServiceNow Portfolio Planning application helps you enhance traditional product and portfolio management by visualizing the alignment of work with organizational objectives. See the following sections for release notes by version.Version 8.19.0 introduces Enterprise-Wide Deployment partitioning for demands, demand experiences, and resource planning for demands. Roadmap exports to PowerPoint now support a 3-year date range. Program portfolio plans also include updates to program details, the Goals tab, and the default Prioritization layout.The version 8.18.0 release consolidates governance in dedicated RIDAC pages within portfolio plans to reduce context-switching and improve portfolio visibility. Programs enhanced experience provides automatic dedicated planning views for every program with zero setup required. Additional enhancements include scenario approval email notifications, automated cost recalculation with exchange rate detection, and in-context financial field explanations.
+description: The ServiceNow Portfolio Planning application helps you enhance traditional product and portfolio management by visualizing the alignment of work with organizational objectives. See the following sections for release notes by version.Version 8.20.0 turns off the generative AI skills in Next Experience for Demand Management by default.Version 8.19.0 introduces Enterprise-Wide Deployment partitioning for demands, demand experiences, and resource planning for demands. Roadmap exports to PowerPoint now support a 3-year date range. Program portfolio plans also include updates to program details, the Goals tab, and the default Prioritization layout.The version 8.18.0 release consolidates governance in dedicated RIDAC pages within portfolio plans to reduce context-switching and improve portfolio visibility. Programs enhanced experience provides automatic dedicated planning views for every program with zero setup required. Additional enhancements include scenario approval email notifications, automated cost recalculation with exchange rate detection, and in-context financial field explanations.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/portfolio-planning-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 8
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Portfolio Planning release notes
@@ -32,13 +32,24 @@ See [Portfolio Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 **Parent Topic:**[Strategic Portfolio Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-business-management-rn-landing.md)
 
+## Version 8.20.0
+
+Version 8.20.0 turns off the generative AI skills in Next Experience for Demand Management by default.
+
+### What's changed
+
+-   **AI skills in Next Experience for Demand Management off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+
 ## Version 8.19.0
 
 Version 8.19.0 introduces Enterprise-Wide Deployment partitioning for demands, demand experiences, and resource planning for demands. Roadmap exports to PowerPoint now support a 3-year date range. Program portfolio plans also include updates to program details, the Goals tab, and the default Prioritization layout.
 
 ### What's new
 
--   **[Enterprise-Wide Deployment for demands](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-for-demands-ppw.md)**
+-   **[Partitions and data access for demands](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/ewd-for-demands-ppw.md)**
 
     Partition demand data by any criteria, such as department or business unit, using Enterprise-Wide Deployment \(EWD\) partitioning on the Demand table and related entities. Demands are stamped with a matching partition, and users see only the demands, list views, search results, and dashboards for the partitions their role grants them.
 
@@ -136,6 +147,6 @@ The version 8.18.0 release consolidates governance in dedicated RIDAC pages with
 
 -   **Process Mining**
 
-    Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) documentation.
+    Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md) documentation.
 
 

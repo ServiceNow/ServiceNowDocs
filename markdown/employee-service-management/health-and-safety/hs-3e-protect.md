@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [3E, Integration with third-party services, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # 3E Protect
@@ -25,7 +27,7 @@ Configure 3E integration with Health and Safety Environmental Management to retr
 -   **[Configure OAuth authentication for the 3E Protect API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-3e-protect-credentials.md)**  
 Configures the 3E Credentials record and obtains the OAuth access token required to authenticate with the 3E Protect API.
 -   **[Sync chemical information with the 3E database](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-sync-chemical-data-with-3E.md)**  
-You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to ensure that current information is accessible.
+You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to verify that current information is accessible.
 
 **Parent Topic:**[Integration of 3E with Health and Safety Environmental Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-integration.md)
 

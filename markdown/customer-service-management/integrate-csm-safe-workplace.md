@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrating with Safe Workplace applications, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up Customer Service Management integration with Safe Workplace applications
@@ -24,7 +26,7 @@ Role required: admin
 
 ## Procedure
 
-1.  [Install Employee Health Screening](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/install-emp-health-screening.md).
+1.  Install Employee Health Screening.
 
 2.  Give external users access to the Health Verification form.
 

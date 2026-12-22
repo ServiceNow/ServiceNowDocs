@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Graph Security API, integration profile, event ingestion]
 breadcrumb: [Map alert fields, Create a profile, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Ingest sample Microsoft Graph Security API alerts
@@ -37,5 +42,5 @@ Role required: sn\_si.admin
 
 ## What to do next
 
-After you have fetched the sample data, the next step is map the alert fields to the security incident.
+After you have fetched the sample data, the next step is to map the alert fields to the security incident.
 

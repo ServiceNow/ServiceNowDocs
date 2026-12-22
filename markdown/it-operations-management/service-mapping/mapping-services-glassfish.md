@@ -1,6 +1,6 @@
 ---
-title: Application services with Oracle GlassFish Servers
-description: Service Mapping can discover application services containing Oracle GlassFish Servers.Map an service instance containing an Oracle GlassFish Server correctly.
+title: Service instances with Oracle GlassFish Servers
+description: Service Mapping can discover service instances containing Oracle GlassFish Servers.Map an service instance containing an Oracle GlassFish Server correctly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/mapping-services-glassfish.html
 release: brazil
@@ -9,12 +9,16 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Application services with Oracle GlassFish Servers
+# Service instances with Oracle GlassFish Servers
 
-Service Mapping can discover application services containing Oracle GlassFish Servers.
+Service Mapping can discover service instances containing Oracle GlassFish Servers.
 
 ## Discovered components
 
@@ -103,9 +107,9 @@ Horizontal and top-down
 GlassFish WAR
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+</table>**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 
-## Map application services containing Oracle GlassFish Servers
+## Map service instances containing Oracle GlassFish Servers
 
 Map an service instance containing an Oracle GlassFish Server correctly.
 
@@ -129,7 +133,7 @@ Role required: service\_mapping\_admin
 
     3.  In the **Name** field, enter a descriptive name for the service instance.
 
-2.  Define the entry point for this application service:
+2.  Define the entry point for this service instance:
 
     1.  Select the **Other Application** tile.
 
@@ -219,7 +223,7 @@ Free text comment to provide information on the endpoint.This field appears when
 
         It may take a few minutes.
 
-    2.  Review the application service map and make sure that the service layout is as in the following example.
+    2.  Review the service map and make sure that the service layout is as in the following example.
 
         \[Omitted image "GlassFish-components.png"\] Alt text: Application service including a GlassFish server.
 

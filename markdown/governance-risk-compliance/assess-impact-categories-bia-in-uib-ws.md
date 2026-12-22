@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/assess-impact-categories-bia-in-uib-ws.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-12"
 reading_time_minutes: 10
 breadcrumb: [Structured workflows for BIAs, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Assess impact categories and dependencies
@@ -55,15 +57,15 @@ Beginning with the Xanadu release, these new columns are added to the BIA depend
 
 8.  To add an item to a dependency group, select one of the options.
 
-<table id="choicetable_fjs_hqz_dyb"><thead><tr><th align="left" id="d48995e261">
+<table id="choicetable_fjs_hqz_dyb"><thead><tr><th align="left" id="d49067e263">
 
 Step
 
-</th><th align="left" id="d48995e264">
+</th><th align="left" id="d49067e266">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d48995e270">
+</th></tr></thead><tbody><tr><td id="d49067e272">
 
 **__Add__**
 
@@ -80,7 +82,7 @@ Add an item from all the records. The relationship source is BCM. All items from
 -   **Additional details - Comment**
  A sample assessment is shown in the example.\[Omitted image "update-dependencies.png"\] Alt text: Update the dependencies.
 
-</td></tr><tr><td id="d48995e333">
+</td></tr><tr><td id="d49067e335">
 
 **__Add first level CMDB dependencies__**
 
@@ -92,7 +94,7 @@ Add dependencies for which the relationships are identified in CMDB.
 
  A sample assessment is shown in the example.\[Omitted image "first-level-of-dependencies.png"\] Alt text: Add first level CMDB dependencies.
 
-</td></tr><tr><td id="d48995e378">
+</td></tr><tr><td id="d49067e380">
 
 **__Update dependencies__**
 
@@ -100,7 +102,7 @@ Add dependencies for which the relationships are identified in CMDB.
 
 Import all CMDB relationships manually in the respective categories that are defined in the instance.
 
-</td></tr><tr><td id="d48995e391">
+</td></tr><tr><td id="d49067e393">
 
 **Edit __Required Recovery Timeframe__ \(RTO\) for one dependency**
 
@@ -108,7 +110,7 @@ Import all CMDB relationships manually in the respective categories that are def
 
 If you have one dependency in the **Pending** state, you can update its RTO by updating the inline value in the **Required Recovery Timeframe** field as shown in the example.\[Omitted image "req-recovery-timeframe-inline.png"\] Alt text: Updating RTO for one dependency at a time.
 
-</td></tr><tr><td id="d48995e418">
+</td></tr><tr><td id="d49067e420">
 
 **Edit __Required Recovery Timeframe__ for multiple dependencies**
 
@@ -132,11 +134,9 @@ If you edit the RTO for one dependency, the dependency assessment moves to the *
 
 **Note:**
 
-If the administrator has set the **Required Recovery Timeframe** field in the dependency assessment as mandatory, the BIA user can update the required recovery timeframe for the dependency assessment. If the administrator has set the **Required Recovery Timeframe** field in the dependency assessment as optional, the BIA user can complete the dependency assessment without updating the **Required Recovery Timeframe** field.
-
  Data from the Required Recovery Timeframe and Required Data Backup columns is now pulled into the BCP record.
 
-</td></tr><tr><td id="d48995e512">
+</td></tr><tr><td id="d49067e502">
 
 **Select __Complete__**
 

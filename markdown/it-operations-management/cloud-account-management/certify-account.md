@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certify an account
@@ -18,9 +20,9 @@ A certification task represents the work of verifying and certifying the data as
 
 ## Before you begin
 
-Make sure that the admin has reviewed the Cloud Account Management default policy. Optionally, the admin can customize or add new policies based on the organization requirement. For more information, see [Review default Cloud Account Management certification policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/policy-setup.md). The ITOM CW Certifier Group must contain at least one user.
+Make sure that the admin has reviewed the Cloud Account Management default policy. Optionally, the admin can customize or add new policies based on the organization requirement. For more information, see [Review default Cloud Account Management certification policy](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/policy-setup.md).
 
-**Note:** Cloud Account Management admin can add users to the ITOM CW Certifier Group by navigating to **All** &gt; **Account Certification** &gt; **ITOM CW Certifier Group** &gt; **Group Members**.
+**Note:** The ITOM CW Certifier Group must contain at least one user. Cloud Account Management admins can add users to the ITOM CW Certifier Group by navigating to **All** &gt; **Account Certification** &gt; **ITOM CW Certifier Group** &gt; **Group Members**.
 
 Role required: sn\_itom\_cam.cw\_certifier
 
@@ -30,11 +32,11 @@ Role required: sn\_itom\_cam.cw\_certifier
 
 1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Policy center** &gt; **Account certification**.
 
-    It opens the CMDB Workspace where you can access and update your certificate tasks.
+    Opens the CMDB Workspace where you can access and update your certificate tasks.
 
-2.  In the **My Work** section select the **Certification tasks tab**.
+2.  In the **My Work** section, select the **Certification tasks tab**.
 
-3.  Select the certification task that you want to review.
+3.  Select the certification task to review.
 
 4.  Review the details of the certification task, then select **Review records to certify**.
 
@@ -50,9 +52,7 @@ Role required: sn\_itom\_cam.cw\_certifier
 
     The **Submit** button isn't available until all the records in the task are reviewed and the task is complete.
 
-8.  Assign owners \(if they’re empty\) by select and hold \(or right-click\) on the **Owned By** entry and selecting the name from the lookup.
-
-    **Note:**
+8.  Assign owners \(if they’re empty\) by selecting and holding \(or right-click\) the **Owned By** entry and selecting the name from the lookup.
 
     The account certification state changes to pending if it meets the admin's policy conditions for recertification.
 

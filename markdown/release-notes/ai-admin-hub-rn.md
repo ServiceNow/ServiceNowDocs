@@ -1,14 +1,14 @@
 ---
 title: AI Admin Hub release notes
-description: With the ServiceNow AI Admin Hub application \(formerly Now Assist Admin Console\) you can activate, manage, and monitor AI skills and capabilities. See the following sections for release notes by version.AI Admin Hub is being prepared for future deprecation and is replaced by AI Admin Center.With the October release, AI Admin Hub provides optional one-step activation for AI skills. You can also work more easily with generated files and interactive views in the ServiceNow Otto panel premium chat. Preview, download, and brand your files, and ask follow-up questions about any part of a response. AI Admin Hub was enhanced and updated in the Brazil release.
+description: With the ServiceNow AI Admin Hub application \(formerly Now Assist Admin Console\) you can activate, manage, and monitor AI skills and capabilities. See the following sections for release notes by version.AI Admin Hub is being prepared for future deprecation and is replaced by AI Admin Center.AI Admin Hub is being prepared for future deprecation and is replaced by AI Admin Center.With the October release, AI Admin Hub provides optional one-step activation for AI skills. You can also work more easily with generated files and interactive views in the ServiceNow Otto panel premium chat. Preview, download, and brand your files, and ask follow-up questions about any part of a response. AI Admin Hub was enhanced and updated in the Brazil release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/ai-admin-hub-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-11-02"
-reading_time_minutes: 3
+reading_time_minutes: 4
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
-breadcrumb: [AI Experiences release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [AI Experiences release notes, Product release notes]
 ---
 
 # AI Admin Hub release notes
@@ -31,6 +31,31 @@ See the following sections and [AI Admin Hub](https://raw.githubusercontent.com/
 
 
 **Parent Topic:**[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/intelligent-experiences-rn-landing.md)
+
+## December 2026
+
+AI Admin Hub is being prepared for future deprecation and is replaced by AI Admin Center.
+
+### What's new
+
+-   **[Manage the disambiguation attribute and default settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/nava-configure-disambiguation-manually.md)**
+
+    Manage disambiguation through the new attribute for ServiceNow Otto panel premium chat. For premium chat, disambiguation is now manageable at the assistant level rather than the instance level. The new **disambiguation\_enabled** attribute, found in the Now Assist Deployment Config Attributes \[sys\_now\_assist\_deployment\_config\_attributes\] table, is configurable per assistant and defaults to on for new premium chat customers. For new enhanced or standard chat customers, disambiguation that is still controlled by the **sn\_aia.type\_2\_disamb** property now defaults to `high`. This property is also automatically set to `high` if you uninstall and reinstall the ServiceNow Otto AI Agents plugin.
+
+
+### What's deprecated or removed
+
+-   **AI Admin Hub**
+
+    AI Admin Hub is being prepared for deprecation and replacement by [AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-center-landing-page.md). Everything you manage here is available in AI Admin Center, plus more tools to manage and get the most from AI. You can continue to use AI Admin Hub for a limited time during the transition.
+
+
+### Plugin information
+
+-   **Plugins planned for deprecation**
+
+    AI Admin Hub, formerly Now Assist Admin Console \(sn\_nowassist\_admin\): Planned for future deprecation. This plugin's functions are relocated to [AI Admin Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-center-landing-page.md).
+
 
 ## November 2026
 

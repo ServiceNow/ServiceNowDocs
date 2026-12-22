@@ -7,27 +7,28 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 17
+last_updated: "2026-12-11"
+reading_time_minutes: 18
 breadcrumb: [Analyze and optimize, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Voice page in assistant analytics
 
 Monitor the performance of voice assistants from the Voice page of Assistant analytics in Assistant Designer.
 
-The Voice page shows performance metrics for your voice assistants, organised across four tabs: **Overview**, **Performance**, **Insights**, and **Assist consumption**. Use these tabs to monitor conversation volume, resolution rates, tool execution, authentication performance, conversation quality signals, and AI agent assist usage.
+The Voice page shows performance metrics for your voice assistants, organized across four tabs: **Overview**, **Performance**, **Insights**, and **Assist consumption**. Use these tabs to monitor conversation volume, resolution rates, tool execution, authentication performance, conversation quality signals, and AI agent assist usage.The dashboard is refreshed daily, so the most recent conversations might not appear yet.
 
 \[Omitted image "aiv-voice-assistant-analytics-dashboard.png"\] Alt text: Voice assistants analytics page in Assistant Designer showing the Overview tab with four sub-tabs, filters, and performance widgets including total conversations and resolution rate.
 
 You can filter the data on all tabs using the following options:
 
 -   Filter by voice assistant: View metrics for specific voice assistants.
--   Filter by language: View metrics by conversation language, such as English, German, Spanish, and so on.
--   Filter by communication channel type: View metrics by channel, such as phone, mobile app - iOS, mobile app - Android, or web browser.
 -   Filter by date range: View metrics for a predefined period, such as last 7 days or last 30 days, or select a custom start and end date using the date picker.
 
-Scorecard widgets display a trend indicator below the metric value, showing the change in value compared to the equivalent previous period. The indicator includes the absolute change, the percentage change, and the comparison date range.
+Scorecard widgets display a trend indicator with the metric value, showing the change in value compared to the equivalent previous period. The indicator includes the absolute change, the percentage change, and the comparison date range.
 
 **Note:**
 
@@ -39,7 +40,7 @@ Metrics marked with the **AI Inferred** tag are calculated through large languag
 
 You need the sn\_voice\_aia.admin role to view all the data on the Voice page.
 
-If you want to view the records behind the **Related records** links, you also need the interaction\_agent role. Without this role, the list of records is empty.
+To view the records behind the **Related records** links, you also need the interaction\_agent role. Without this role, the list of records is empty.
 
 If a widget shows **Access Restricted** instead of a value, you do not have reporting access to the data source for that widget. Ask your administrator to review your roles.
 
@@ -65,7 +66,7 @@ The **Overview** tab shows high-level conversation volume, resolution performanc
 
 -   **Live agent transfer rate \(%\)**
 
-    This area of the dashboard shows the percentage of conversations transferred from the voice assistant to a live agent in the selected date range. Use this metric to identify common escalation triggers and optimise assistant workflows to reduce unnecessary transfers. Select the chart view to see how the transfer rate has changed over the selected date range. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the percentage of conversations transferred from the voice assistant to a live agent in the selected date range. Use this metric to identify common escalation triggers and optimize assistant workflows to reduce unnecessary transfers. Select the chart view to see how the transfer rate has changed over the selected date range. Select **Related records** to view the underlying records.
 
     \[Omitted image "aiv-live-agent-transfer-rate.png"\] Alt text: Scorecard showing the live agent transfer rate as a percentage of conversations transferred to a human agent, with a chart toggle to view the rate over time.
 
@@ -134,26 +135,28 @@ Time from when a user finishes speaking to when the voice assistant responds.
 
 -   **Response time \(50th percentile\)**
 
-    Response time within which 50% of voice assistant responses were completed. This is measured from when the user finishes speaking to when the voice assistant responds. Only 50% of responses took longer than this time. Select **Related records** to view the underlying records.
+    Response time within which 50% of voice assistant responses were completed. This is measured from when the user finishes speaking to when the voice assistant responds. Only 50% of responses took longer than this time.The value shown is the average of each day's 50th percentile response time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Response time \(90th percentile\)**
 
-    This area of the dashboard shows the response time within which 90% of voice assistant responses were completed. Only 10% of responses took longer than this time. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the response time within which 90% of voice assistant responses were completed. Only 10% of responses took longer than this time.The value shown is the average of each day's 90th percentile response time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Response time \(99th percentile\)**
 
-    This area of the dashboard shows the response time within which 99% of voice assistant responses were completed. Only 1% of responses took longer than this time. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the response time within which 99% of voice assistant responses were completed. Only 1% of responses took longer than this time.The value shown is the average of each day's 99th percentile response time in the selected date range. Select **Related records** to view the underlying records.
 
 
-**Guest authentication**
+**Caller verification**
 
-Number of interactions with successful and failed guest authentication. Successful means the caller was authenticated at any point in the interaction. Failed means every authentication attempt was unsuccessful.
+How many interactions had a caller verification attempt and how often the caller passed. Successful means the caller was authenticated at any point in the interaction. Failed means every attempt was unsuccessful.
 
--   **Guest authentication**
+-   **Caller verification attempts**
 
-    This area of the dashboard shows guest authentication outcomes as a donut chart. A daily bar chart shows how successful and failed authentication attempts trended over the selected date range. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the number of caller verification attempts in the selected date range. It also shows the change since the previous period.
 
-    \[Omitted image "aiv-guest-authentication-outcomes.png"\] Alt text: Donut chart showing guest authentication outcomes with a breakdown of successful and failed attempts, alongside a daily bar chart showing authentication trends over time.
+-   **Caller verification success rate**
+
+    This area of the dashboard shows the percentage of caller verification attempts in which the caller passed verification. The rate is the number of calls where the caller passed verification divided by the number of caller verification attempts.
 
 
 **Guest authentication time**
@@ -164,15 +167,15 @@ Time from the first voice AI identification question until the authentication AP
 
 -   **Guest authentication time \(50th percentile\)**
 
-    This area of the dashboard shows the time within which 50% of guest authentication sequences were completed. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the time within which 50% of guest authentication sequences were completed. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts.The value shown is the average of each day's 50th percentile guest authentication time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Guest authentication time \(90th percentile\)**
 
-    This area of the dashboard shows the time within which 90% of guest authentication sequences were completed. Only 10% took longer than this time. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the time within which 90% of guest authentication sequences were completed. Only 10% took longer than this time. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts.The value shown is the average of each day's 90th percentile guest authentication time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Guest authentication time \(99th percentile\)**
 
-    This area of the dashboard shows the time within which 99% of guest authentication sequences were completed. Only 1% took longer than this time. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the time within which 99% of guest authentication sequences were completed. Only 1% took longer than this time. Use the outcome selector to filter results by Successful, Failed, or all authentication attempts.The value shown is the average of each day's 99th percentile guest authentication time in the selected date range. Select **Related records** to view the underlying records.
 
 
 **Tool executions**
@@ -181,7 +184,7 @@ How many times each type of tool was used.
 
 -   **Execution count by tool type**
 
-    This area of the dashboard shows the total number of tool executions across voice conversations, broken down by tool type. Select the chart view to see how execution counts have changed over the selected date range. Use this metric to understand which tools are most frequently invoked during voice conversations. See [Add tools and information to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-tool-aia.md) for information on tool types.
+    This area of the dashboard shows the total number of tool executions across voice conversations, broken down by tool type.The tool types are Flow actions, Scripts, Subflows, RAG-based search, Knowledge graphs, MCP tools, and Record operations. Select the chart view to see how execution counts have changed over the selected date range. Use this metric to understand which tools are most frequently invoked during voice conversations. See [Add tools and information to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-tool-aia.md) for information on tool types.
 
     \[Omitted image "aiv-execution-count-by-tool-type.png"\] Alt text: Donut chart showing total tool executions broken down by tool type, with a chart toggle to view execution counts over time.
 
@@ -194,28 +197,26 @@ Time required for the voice assistant to complete actions using tools.
 
 -   **Tool execution time \(50th percentile\)**
 
-    This area of the dashboard shows the tool execution time within which 50% of tool executions were completed. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the tool execution time within which 50% of tool executions were completed.The value shown is the average of each day's 50th percentile tool execution time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Tool execution time \(90th percentile\)**
 
-    This area of the dashboard shows the tool execution time within which 90% of tool executions were completed. Only 10% of executions took longer than this time. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the tool execution time within which 90% of tool executions were completed. Only 10% of executions took longer than this time.The value shown is the average of each day's 90th percentile tool execution time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Tool execution time \(99th percentile\)**
 
-    This area of the dashboard shows the tool execution time within which 99% of tool executions were completed. Only 1% of executions took longer than this time. Select **Related records** to view the underlying records.
+    This area of the dashboard shows the tool execution time within which 99% of tool executions were completed. Only 1% of executions took longer than this time.The value shown is the average of each day's 99th percentile tool execution time in the selected date range. Select **Related records** to view the underlying records.
 
 -   **Tool Performance**
 
-    This area of the dashboard shows performance broken down by individual tool. Success % reflects the share of executions that completed without error. P50, P90, and P99 represent execution time percentiles in seconds.
+    This area of the dashboard shows performance broken down by individual tool. Success % reflects the share of executions that completed without error.Avg time is the average execution time, and Max time is the slowest single execution in the selected date range.
 
     The table includes the following columns:
 
-    -   **Type**: the tool type. Supported types are Flow actions, Scripts, Subflows, and RAG-based search.
     -   **Tool**: the name of the specific tool invoked.
     -   **Success rate**: the percentage of executions that completed without error.
-    -   **P50 Time \(s\)**: median execution time in seconds.
-    -   **P90 Time \(s\)**: 90th percentile execution time in seconds.
-    -   **P99 Time \(s\)**: 99th percentile execution time in seconds.
+    -   **Avg time \(s\)**: average execution time in seconds.
+    -   **Max time \(s\)**: execution time of the slowest single execution in seconds.
     \[Omitted image "aiv-tool-performance.png"\] Alt text: Tool performance table showing success rate and execution time percentiles for each tool, grouped by tool type including Flow actions, Scripts, Subflows, and RAG-based search.
 
 
@@ -238,9 +239,9 @@ What customers are calling about and how each intent performs. Displayed metrics
     -   **Intent name**: the intent detected during the conversation. Select **View source records** to view the underlying records for a specific intent.
     -   **Detected count**: the number of times this intent was detected.
     -   **Intent resolution rate**: the percentage of detections where this intent was resolved.
-    -   **% Resolved by AI**: the percentage of detections resolved by the AI agent with no human involvement. This percentage uses total detections as the denominator, not resolved detections. It is always less than or equal to the intent resolution rate for the same intent.
+    -   **% Resolved by AI**: the percentage of detections resolved by the AI agent with no human involvement. This percentage uses total detections as the denominator, not resolved detections. It is less than or equal to the intent resolution rate for the same intent.
     -   **Live Agent Transfer**: the percentage of detections that resulted in a transfer to a live agent.
-    You can search the table by intent name and sort by any column. Detections with no matching intent reference are grouped into a single row labelled **No intent detected**.
+    You can search the table by intent name and sort by any column. Detections with no matching intent reference are grouped into a single row labeled **No intent detected**.
 
     **Note:** Resolution rate in this table is measured at the intent level. A session with two intents where only one was resolved counts as unresolved on the **Resolution rate** scorecard on the Overview tab, but contributes to the resolution rate for the completed intent in this table.
 
@@ -248,13 +249,13 @@ What customers are calling about and how each intent performs. Displayed metrics
 
 -   **Percent of conversations with multiple intents \(%\)**
 
-    This area of the dashboard shows the percentage of voice conversations in which more than one intent was detected. Use this metric to understand how often callers raise multiple issues in a single call and whether your assistant handles multi-intent conversations effectively. Select **Source records** to view the underlying records.
+    This area of the dashboard shows the percentage of voice conversations in which more than one intent was detected. Use this metric to understand how often callers raise multiple issues in a single call and whether your assistant handles multi-intent conversations effectively. Select **Source records** to view the underlying records.The percentage is calculated against all voice conversations in the selected date range, including conversations in which no intent was detected.
 
     \[Omitted image "aiv-percent-conversations-multiple-intents.png"\] Alt text: Scorecard showing the percentage of voice conversations in which more than one intent was detected.
 
 -   **Percent of conversations with no intents detected \(%\)**
 
-    This area of the dashboard shows the percentage of voice conversations in which no intent was detected. These sessions are excluded from resolution rate calculations. Use this metric to identify whether callers are reaching the assistant without a recognised intent, which may indicate gaps in intent coverage or issues with intent detection. Select **Source records** to view the underlying records.
+    This area of the dashboard shows the percentage of voice conversations in which no intent was detected. These sessions are excluded from resolution rate calculations. Use this metric to identify whether callers are reaching the assistant without a recognized intent, which may indicate gaps in intent coverage or issues with intent detection. Select **Source records** to view the underlying records.
 
     \[Omitted image "aiv-percent-conversations-no-intents.png"\] Alt text: Scorecard showing the percentage of voice conversations in which no intent was detected.
 
@@ -277,7 +278,7 @@ Key sentiment signals from voice conversations, measured through large language 
 
 -   **User / AI agent confusion**
 
-    This area of the dashboard indicates whether the agent misunderstood or failed to interpret the user's intent at any point in the conversation. Scored as Yes or No. This is measured through large language model \(LLM\) transcript analysis. Select **Related records** to view the underlying records.
+    This area of the dashboard indicates whether the agent failed to interpret the user's intent at any point in the conversation. Scored as Yes or No. This is measured through large language model \(LLM\) transcript analysis. Select **Related records** to view the underlying records.
 
     \[Omitted image "aiv-user-ai-agent-confusion.png"\] Alt text: Donut chart showing whether confusion was detected in conversations with Yes and No categories, and a chart toggle to view the distribution over time.
 
@@ -292,7 +293,7 @@ Key sentiment signals from voice conversations, measured through large language 
 
 **Note:** The data on this tab is for informational purposes only and should not be relied upon as a definitive statement of your AI usage for billing purposes.
 
-The **Assist consumption** tab shows AI agent assist usage metrics for the selected date range. An assist is recorded each time an AI voice agent completes an action during a conversation. Assists are categorised into three tiers based on the number of actions taken by the voice agent: Small, Medium, and Large.
+The **Assist consumption** tab shows AI agent assist usage metrics for the selected date range. An assist is recorded each time an AI voice agent completes an action during a conversation. Assists are categorized into three tiers based on the number of actions taken by the voice agent: Small, Medium, and Large.
 
 -   **Total assists consumed**
 

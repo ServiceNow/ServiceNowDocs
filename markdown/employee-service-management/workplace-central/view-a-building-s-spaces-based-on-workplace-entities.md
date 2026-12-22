@@ -7,9 +7,11 @@ release: brazil
 product: Workplace Central
 classification: workplace-central
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 5
 breadcrumb: [View or edit space allocations of a building, Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit or view a building's spaces based on workplace entities
@@ -19,8 +21,6 @@ View the spaces in a building based on their entity types. On the floor map, dir
 ## Before you begin
 
 [View or edit space allocations of a building](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/view-or-edit-space-alloctions-of-a-building.md)
-
-**Important:** You can view spaces based on their workplace entities only for a building. You cannot create or view a scenario based on workplace entities.
 
 Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reader \(read-only; to view a building\)
 
@@ -129,4 +129,9 @@ You can also perform changes on a building using a floor map directly. Refer to 
 
 
 **Parent Topic:**[View or edit space allocations of a building](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/view-or-edit-space-alloctions-of-a-building.md)
+
+**Related topics**  
+
+
+[Workplace entities in Workplace Central](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-central/workplace-entities-in-workplace-central.md)
 

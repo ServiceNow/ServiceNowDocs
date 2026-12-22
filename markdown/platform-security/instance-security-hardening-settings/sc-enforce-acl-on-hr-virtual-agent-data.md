@@ -1,5 +1,5 @@
 ---
-title: Enforce ACL on HR Virtual Agent Data \[New in Security Center 2.0\]
+title: Enforce ACL on HR Virtual Agent Data
 description: Discover how to set the glide.enforce\_security\_scope.sn\_hr\_va property to a secure value, preventing data leakage from the Virtual Agent Conversations scoped application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-acl-on-hr-virtual-agent-data.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Access control, Hardening settings, Platform Security]
 ---
 
-# Enforce ACL on HR Virtual Agent Data \[New in Security Center 2.0\]
+# Enforce ACL on HR Virtual Agent Data
 
 Discover how to set the **glide.enforce\_security\_scope.sn\_hr\_va** property to a secure value, preventing data leakage from the Virtual Agent Conversations scoped application.
 

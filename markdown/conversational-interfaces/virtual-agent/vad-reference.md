@@ -10,6 +10,9 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Assistant Designer interface reference
@@ -20,8 +23,8 @@ Assistant Designer provides the following views. Some tabs may not be available,
 
 -   **[Assistant Designer Asset library](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topics-page.md)**  
 The Assistant Designer Asset library page lists all LLM assets and NLU/Keyword topics for Virtual Agent conversations. You can also create more topics, subflows, actions, custom skills, AI agents, and agentic workflows.
--   **[Create a topic form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md)**  
-The Create a topic form is used to set the properties for a new conversational topic for Virtual Agent.
+-   **[Topic creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-creation-form.md)**  
+The Create a topic form defines the properties for a new conversational topic for Virtual Agent.
 -   **[Topic Properties tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-properties-tab.md)**  
 Use the **Topic Properties** tab to identify a topic and how it's used. You can control who uses the topic and what channels it can run in.
 -   **[Topic Flow tab](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/vad-topic-flow-tab.md)**  

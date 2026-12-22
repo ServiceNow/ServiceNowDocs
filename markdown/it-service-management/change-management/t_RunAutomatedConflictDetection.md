@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Conflict detection, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable automatic change conflict detection
@@ -41,7 +43,7 @@ Role required: change\_manager or admin
 
 2.  Select one of the following options.
 
-<table id="choicetable_kz3_j3d_3t"><tbody><tr><td id="d94417e114">
+<table id="choicetable_kz3_j3d_3t"><tbody><tr><td id="d70179e116">
 
 **Run conflict detection automatically after changes to Configuration item, Planned start date, Planned end date, or State when a change request is updated**
 
@@ -53,7 +55,7 @@ When selected, runs conflict detection automatically when a change to one or mor
 -   **State**
 
 
-</td></tr><tr><td id="d94417e142">
+</td></tr><tr><td id="d70179e144">
 
 **Enable the scheduled change conflict checker**
 

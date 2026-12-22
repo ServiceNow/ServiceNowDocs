@@ -11,6 +11,8 @@ last_updated: "2026-10-29"
 reading_time_minutes: 2
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, model, create, new, build]
 breadcrumb: [ERP models, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a model
@@ -33,7 +35,7 @@ A model functions as a staging area that contains all potential fields you can a
 
 1.  Navigate to **All** &gt; **Zero Copy Connector for ERP** &gt; **Zero Copy Connector for ERP Home**.
 
-2.  Open the ERP Models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\] Alt text: in the side panel.
+2.  Open the ERP Models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\] in the side panel.
 
 3.  Select **New**.
 
@@ -43,7 +45,7 @@ A model functions as a staging area that contains all potential fields you can a
 
 5.  Select **Save**.
 
-6.  Open the ERP models page again by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\] Alt text:.
+6.  Open the ERP models page again by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\].
 
 7.  Update the page by selecting the refresh list icon.
 

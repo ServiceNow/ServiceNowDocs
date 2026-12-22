@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Testing using Test Management 2.0, Test Management 2.0, Test Management applications, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a test in Test Management 2.0
@@ -24,15 +26,15 @@ Role required: sn\_test\_management.tester or sn\_test\_management.test\_manager
 
 1.  Create a test using either of the following options.
 
-<table id="choicetable_fmy_53j_5cb"><thead><tr><th align="left" id="d315761e63">
+<table id="choicetable_fmy_53j_5cb"><thead><tr><th align="left" id="d324711e65">
 
 Option
 
-</th><th align="left" id="d315761e66">
+</th><th align="left" id="d324711e68">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d315761e72">
+</th></tr></thead><tbody><tr><td id="d324711e74">
 
 **From Test Management 2.0**
 
@@ -42,7 +44,7 @@ Description
 2.  To create a test, click **New**.
 
 
-</td></tr><tr><td id="d315761e102">
+</td></tr><tr><td id="d324711e104">
 
 **From Agile Development 2.0**
 

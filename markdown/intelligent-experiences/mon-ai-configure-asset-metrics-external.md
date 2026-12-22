@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mon-ai-
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure evaluation scoring for external AI systems, Configure, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure asset-specific metrics for external AI systems
@@ -17,9 +19,9 @@ Add or remove metrics for one or more external AI systems without changing the g
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
-
 **Note:** The AI system must have evaluation enabled. See [Enable evaluation for an AI system](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-enable-evaluation.md).
+
+Role required: sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin
 
 ## About this task
 
@@ -27,7 +29,7 @@ You can optionally override which metrics are evaluated for specific external AI
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**.
 
 2.  On the **AI evaluations** sub-tab, select **External AI systems**.
 
@@ -35,15 +37,15 @@ You can optionally override which metrics are evaluated for specific external AI
 
     **Important:** Adding more metrics increases the visibility you gain into each session, but also increases assist usage to evaluate it. Select the metrics that give you the insight you need.
 
-<table id="choicetable_asset_metric_actions"><thead><tr><th align="left" id="d363625e140">
+<table id="choicetable_asset_metric_actions"><thead><tr><th align="left" id="d388665e142">
 
 Option
 
-</th><th align="left" id="d363625e143">
+</th><th align="left" id="d388665e145">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d363625e149">
+</th></tr></thead><tbody><tr><td id="d388665e151">
 
 **Add one or more AI systems and selected metrics**
 
@@ -56,7 +58,7 @@ Steps
 5.  Select **Add metrics**.
 
 
-</td></tr><tr><td id="d363625e185">
+</td></tr><tr><td id="d388665e187">
 
 **Remove one or more metrics**
 

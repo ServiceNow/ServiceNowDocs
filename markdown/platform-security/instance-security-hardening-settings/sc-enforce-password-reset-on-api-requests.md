@@ -20,6 +20,8 @@ When a user is marked for Password needs reset they must provide a new password 
 
 Ensure the property **glide.authenticate.api.user.reset\_password.mandatory** is set to **true**.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_hhv_dvg_1xb"><thead><tr><th>

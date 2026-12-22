@@ -24,6 +24,8 @@ This AI agent handles lead disqualification and opt-out requests for sales agent
 This AI agent analyzes the latest email that a lead sends in response to outreach and helps sales agents decide how to move forward. It classifies the response and then books a demo, disqualifies the lead, cancels the appointment, or drafts answers to the lead's questions.
 -   **[Opportunity AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sfa-opportunity-ai-agent.md)**  
 This AI agent helps the user read, create, update, and summarize opportunities and their related records, such as accounts, contacts, touchpoints, opportunity tasks, line items, and meetings. It previews changes to opportunities, accounts, contacts, and line items and makes them only after the user approves.
+-   **[Meeting preparation AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sfa-meeting-preparation-ai-agent.md)**  
+This AI agent prepares the user for their own upcoming customer meetings and calls. It produces a six-section brief for a single opportunity. It is read-only and it retrieves data and never creates or updates records.
 
 **Parent Topic:**[Sales CRM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/sales-crm-ai-agents-overview.md)
 

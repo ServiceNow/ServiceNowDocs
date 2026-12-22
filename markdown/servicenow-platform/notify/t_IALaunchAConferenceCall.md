@@ -26,9 +26,9 @@ Role required: notify\_view, or notify\_setup\_admin
 
 2.  Open the relevant incident communication plan.
 
-3.  Click the **Conference** tab.
+3.  Select the **Conference** tab.
 
-4.  For the relevant incident communications task, under **Actions**, click **Start Conference Call**.
+4.  For the relevant incident communications task, under **Actions**, select **Start Conference Call**.
 
 5.  Select the conference bridge and the participants for the conference call.
 

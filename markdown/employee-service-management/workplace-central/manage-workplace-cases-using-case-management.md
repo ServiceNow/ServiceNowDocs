@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Working with Case management, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage workplace cases using Case management
@@ -85,4 +87,10 @@ Configure a custom list to view workplace cases. You can view the workplace case
 [Managing print case]()
 
 [Cancel or delete a case]()
+
+[Manage workplace cases in calendar view in Workplace Central]()
+
+[Workplace cases in List view in Workplace Central]()
+
+[View facility assets in Workplace Central]()
 

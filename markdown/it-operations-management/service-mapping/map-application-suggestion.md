@@ -1,32 +1,36 @@
 ---
-title: Map application services based on Automated Service Suggestions
-description: Map a new application service based on automatically generated suggestions. Use the Automated Service Suggestions or Service Fingerprints features to create an application service or add to an existing service.
+title: Map service instances based on Automated Service Suggestions
+description: Map a new service instance based on automatically generated suggestions. Use the Automated Service Suggestions or Service Fingerprints features to create a service instance or add to an existing service.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-application-suggestion.html
 release: brazil
 product: Service Mapping
 classification: service-mapping
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-10-23"
 reading_time_minutes: 3
 breadcrumb: [Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Map application services based on Automated Service Suggestions
+# Map service instances based on Automated Service Suggestions
 
-Map a new application service based on automatically generated suggestions. Use the Automated Service Suggestions or Service Fingerprints features to create an application service or add to an existing service.
+Map a new service instance based on automatically generated suggestions. Use the Automated Service Suggestions or Service Fingerprints features to create a service instance or add to an existing service.
 
 ## Before you begin
 
 -   Service Mapping Plus must be installed. For more information, see [Install Service Mapping Plus](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/install-service-mapping-plus.md).
--   Confirm that the application is ready to discover and map application services. See [Application service readiness dashboard in configurable workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/readiness-dashboard-ml.md).
--   In domain-separated environments, switch to a leaf domain before you map an application service. A leaf domain is a child domain of the lowest level, meaning it does not have any child domains itself.
+-   Confirm that the application is ready to discover and map service instances. See [Application service readiness dashboard in configurable workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/readiness-dashboard-ml.md).
+-   In domain-separated environments, switch to a leaf domain before you map a service instance. A leaf domain is a child domain of the lowest level, meaning it does not have any child domains itself.
 
 Role required: service\_mapping\_admin
 
 ## About this task
 
-Along with automatically generated suggestions, you can identify and choose an application service by using Service Fingerprints suggestions. These suggestions include information about the components in the application service candidates. For more information, see [Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/auto-serv-suggest.md).
+Along with automatically generated suggestions, you can identify and choose a service instance by using Service Fingerprints suggestions. These suggestions include information about the components in the application service candidates. For more information, see [Automated Service Suggestions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/auto-serv-suggest.md).
+
+After discovery finishes, application service candidates can take time to appear in the list, depending on how much data was discovered.
 
 ## Procedure
 
@@ -36,17 +40,19 @@ Along with automatically generated suggestions, you can identify and choose an a
 
     **Note:** Starting with Service Mapping Plus version 1.16.3, the filtering process has been updated to include only the most relevant candidates, excluding any ignored or irrelevant ones. This enhancement requires the installation of ITOM Content Service.
 
-3.  Select an application service either based on candidate suggestions or identify services with desired component.
+    If the list is empty or doesn't show a candidate that you expect, see [Application service candidates not appearing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/application-service-candidates-not-appearing.md).
 
-<table id="sm-auto-sug"><thead><tr><th align="left" id="d544167e167">
+3.  Select a service instance either based on candidate suggestions or identify services with desired component.
+
+<table id="sm-auto-sug"><thead><tr><th align="left" id="d560965e209">
 
 Search method
 
-</th><th align="left" id="d544167e170">
+</th><th align="left" id="d560965e212">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d544167e176">
+</th></tr></thead><tbody><tr><td id="d560965e218">
 
 **Select from candidates based on a desired component**
 
@@ -57,14 +63,14 @@ Actions
 3.  Select your preferred application service candidate.
 
 
-</td></tr><tr><td id="d544167e203">
+</td></tr><tr><td id="d560965e245">
 
 **Select the candidate using basic details**
 
 </td><td>
 
 1.  Select the **Application Service Suggestions** tab.
-2.  Review the list of suggested application services.
+2.  Review the list of suggested service instances.
 3.  Select your preferred candidate.
 
 
@@ -73,7 +79,7 @@ Actions
 
     1.  Select **Preview map**.
 
-    2.  Review the components of the proposed application service map.
+    2.  Review the components of the proposed service map.
 
         **Note:** This preview map might appear different from the candidate because it doesn’t show absent connections. For more information, see the [Automated Service Suggestions Troubleshooting \[KB1205971\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1205971) article in the ServiceNow Support Knowledge Base.
 
@@ -81,65 +87,15 @@ Actions
 
 5.  Select **Map application service**.
 
-6.  Either create an application service with the suggested candidate or add the suggested candidate to an existing application service.
+6.  Either create a service instance with the suggested candidate or add the suggested candidate to an existing service instance.
 
-7.  -   Select **Create new service**. On the form, fill in the fields.
+7.  To create a new service, select **Create new service**. On the Map application service form, fill in the fields. For a description of each field, see [Map application service form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/map-application-service-form.md).
 
-<table id="table_xrh_ftl_wkc"><thead><tr><th>
+    To add the suggested candidate to an existing service instance, select **Add to existing service**. Start typing the name of an existing service and select the desired service from the list.
 
-Field
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Name
-
-</td><td>
-
-Pre-populated, unique name suggested for the new application service.
-
- Use this name. Enter a unique name, or select **Other name suggestions** for additional options. For more information, see [Name suggestions for application service candidates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/app-services-name-suggestions.md).
-
-</td></tr><tr><td>
-
-Number
-
-</td><td>
-
-Pre-populated unique ID for the application service.
-
-</td></tr><tr><td>
-
-Description
-
-</td><td>
-
-Description of the new application service.
-
-</td></tr><tr><td>
-
-Service owner
-
-</td><td>
-
-The user who approves of or rejects any change to the mapped application service.
-
-</td></tr><tr><td>
-
-Service group
-
-</td><td>
-
-A specific application services group to which you want to add this service. The default All setting means the application service is available to all groups.
-
-</td></tr></tbody>
-</table>-   Alternatively, to add the suggested candidate to an existing application service, select **Add to existing service**. Start typing the name of an existing service and select the desired service from the list.
 8.  Select **Map service**.
 
-9.  Select **View map** to view the new or modified application service.
+9.  Select **View map** to view the new or modified service instance.
 
 
 **Parent Topic:**[Using Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/using-service-mapping.md)

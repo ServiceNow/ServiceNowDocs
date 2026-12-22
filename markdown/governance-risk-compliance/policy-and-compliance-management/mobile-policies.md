@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing mobile experience for GRC Policy and Compliance, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Process pending Policy and Compliance Management approval requests with the GRC Mobile application
@@ -59,15 +61,15 @@ Approve or reject a pending Policy and Compliance Management request from the li
 
     \[Omitted image "mobile-policy-compl-policy-rcd.png"\] Alt text: Policy record details.
 
-<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d147807e244">
+<table id="choicetable_sgf_5fd_xhb"><thead><tr><th align="left" id="d149440e246">
 
 Option
 
-</th><th align="left" id="d147807e247">
+</th><th align="left" id="d149440e249">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d147807e253">
+</th></tr></thead><tbody><tr><td id="d149440e255">
 
 **Details tab**
 
@@ -79,7 +81,7 @@ Choose one to continue.
 -   At the top right of the screen, tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon\) to approve or reject the policy approval request. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d147807e280">
+</td></tr><tr><td id="d149440e282">
 
 **Related List tab**
 
@@ -92,7 +94,7 @@ View the related lists.
 3.  After you review the details, navigate back to the Policy screen and tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon\) to approve or reject the policy approval request. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d147807e323">
+</td></tr><tr><td id="d149440e325">
 
 **Screen icons at the bottom of the screen.**
 

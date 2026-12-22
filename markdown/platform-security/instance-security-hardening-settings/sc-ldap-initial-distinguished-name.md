@@ -1,5 +1,5 @@
 ---
-title: Unset LDAP Initial distinguished name \[Updated in Security Center 1.3 and removed in 2.0\]
+title: Unset LDAP Initial distinguished name
 description: Use this property to manage the distinguished name of a LDAP Server record.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-ldap-initial-distinguished-name.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Unset LDAP Initial distinguished name \[Updated in Security Center 1.3 and removed in 2.0\]
+# Unset LDAP Initial distinguished name
 
 Use this property to manage the distinguished name of a LDAP Server record.
 

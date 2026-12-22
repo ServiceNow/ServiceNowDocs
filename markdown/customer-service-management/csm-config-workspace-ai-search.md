@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/csm-config-workspace-ai-search.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 3
+last_updated: "2026-12-08"
+reading_time_minutes: 4
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using AI Search with CRM Workspace
@@ -18,7 +20,7 @@ Starting with the Utah release, the [AI Search](https://raw.githubusercontent.co
 
 Use the Unified Navigation search field in CRM Workspace to search for information. You can switch between global search results and results from the CRM Workspace application. The different search configurations are based on different tables.
 
-For more information about using AI Search with CRM Workspace, see [AI Search for Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ais-next-experience-app.md).
+For more information about using AI Search with CRM Workspace, see AI Search for Next Experience.
 
 ## Search application configurations
 
@@ -38,6 +40,10 @@ Indexed sources reflect what content users are able to search on. The CRM Worksp
 -   Order \[csm\_order\]
 -   Catalog item \[sc\_cat\_item\]
 
+The CSM Configurable Workspace Bundle v10.3.1 \(Brazil Patch !\) store app includes changes to the Contact, Account, and Consumer tables that reduce indexing and improve AI Search performance. Most of the fields in these tables have an attribute that is set to **no\_text\_index**. This attribute setting removes the fields from AI Search indexing, reducing system event queue load and indexing overhead.
+
+To include one or more of these fields in AI Search, you can remove the field entry from the Indexed Sources list for the selected table. For more information, see [Remove fields from the Indexed Source list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/config-csm-ai-search-index-attributes.md).
+
 ## Navigation tabs
 
 Navigation tabs appear at the top of the search results page and are static filter options that you can use to filter the results by indexed source. The **\[CSM AIS\] Configurable Workspace Search Config** search application configuration includes the following navigation tabs:
@@ -51,7 +57,7 @@ Navigation tabs appear at the top of the search results page and are static filt
 -   Order Line Items
 -   Locations
 
-For information about creating navigation tabs, see [Configure navigation tabs in an AI Search application configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/config-nav-tabs-ais.md).
+For information about creating navigation tabs, see Configure navigation tabs in an AI Search application configuration.
 
 ## Facets
 
@@ -69,13 +75,13 @@ Facets are dynamic filter options that you can use to refine the search results 
 -   Channel
 -   Active Escalation
 
-For information about creating facets, see [Create a facet in an AI Search application configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/create-facet-ais.md).
+For information about creating facets, see Create a facet in an AI Search application configuration.
 
 ## Guided setup
 
 Guided setup provides a sequence of tasks that helps you configure search application settings. To access guided setup, navigate to **All** &gt; **AI Search** &gt; **AI Search for Next Experience** &gt; **Guided Setup for Zing to AI Search Migration**.
 
-This guided setup tool assists with the migration of Next Experience applications from Zing to AI Search. For more information about using guided setup, see [Configuring AI Search for Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configuring-ais-next-experience.md).
+This guided setup tool assists with the migration of Next Experience applications from Zing to AI Search. For more information about using guided setup, see Configuring AI Search for Next Experience.
 
 Depending on your release, you may need to perform only some of the tasks within the guided setup to use AI Search with CRM Workspace. For Utah zBoot instances, AI Search is the default search application for global search and the CRM Workspace application.
 
@@ -119,7 +125,7 @@ After fuzzy matching is enabled, the system adminisrator needs to re-index the t
 **Related topics**  
 
 
-[Exploring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/explore-ais.md)
+[bundle-platadm.explore-ais]
 
-[Configuring AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configuring-ais.md)
+[bundle-platadm.configuring-ais]
 

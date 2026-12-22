@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Overview tab, Component-based alerts, identified issue, anomaly card, anomaly detection, baseline, meaningful log properties, impacted services, configuration items, surrounding logs]
 breadcrumb: [Information on the alert Overview tab, Health Log Analytics reference, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Overview tab sections for Component-based alerts

@@ -9,6 +9,9 @@ last_updated: "2026-10-05"
 reading_time_minutes: 4
 keywords: [reference, field descriptions, roles, permissions, state transitions, ACL]
 breadcrumb: [Quick case and task creation for in-store issues, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Case and task field and role reference

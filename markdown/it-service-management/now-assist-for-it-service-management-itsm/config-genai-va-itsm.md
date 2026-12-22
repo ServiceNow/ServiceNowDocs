@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Otto for Virtual Agent in ITSM
@@ -27,6 +29,8 @@ Detect and mask sensitive data using the Sensitive Data Handler so it is not vie
 -   [\(Legacy\) Configuring sensitive data handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-sensitive-data-handling.md)
 
 ## About this task
+
+**Important:** Beginning with the December 2026 release, these generative AI skills are turned OFF by default.
 
 The generative AI capabilities can provide a human-like catalog request experience over the Virtual Agent conversational interface. By using the generative AI capabilities with Virtual Agent, your organization can provide a conversational experience for request submissions.
 

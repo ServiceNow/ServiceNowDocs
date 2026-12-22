@@ -9,6 +9,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [relay properties, Reverse Tunnel, private relay]
 breadcrumb: [Configure, Reverse Tunnel, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure relay behavior
@@ -17,7 +19,7 @@ Configure relay behavior by setting properties in the Relay Property \[sn\_zc\_t
 
 ## Before you begin
 
--   The Reverse Tunnel store app must be installed.
+-   The Reverse Tunnel app must be installed from the [ServiceNow Store](https://store.servicenow.com/store).
 -   The private relay must be deployed and registered. For more information, see [Connect a private relay to the Reverse Tunnel gateway](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/connect-customer-relay.md).
 
 Role required: sn\_zc\_tunnel.relay\_manager

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create and assign project tasks from Project Workspace, Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update a project task from the Project Workspace
@@ -32,8 +34,14 @@ Role required: it\_project\_manager, it\_project\_user
 
 3.  Edit the fields.
 
+    Enter the **Planned duration** in the separate day, hour, minute, and second boxes.
+
 4.  Select **Update**.
 
+
+## Result
+
+Your changes appear in the data grid and the timeline.
 
 **Parent Topic:**[Create and assign project tasks from Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-a-project-task-from-project-workspace.md)
 

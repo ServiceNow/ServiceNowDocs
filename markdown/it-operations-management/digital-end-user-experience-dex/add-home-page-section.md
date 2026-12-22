@@ -7,9 +7,11 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a section to the Desktop Assistant home page
@@ -34,7 +36,7 @@ Role required: sn\_dex\_desktop.admin
 
     2.  Select **Application scope** and then select **DEX Desktop Assistant** from the drop-down list.
 
-4.  In the Tab to Sections Mappings section, select **New**.
+4.  In the Tab to Section Mappings section, select **New**.
 
     \[Omitted image "desktop-exp-section-mapping.png"\] Alt text: Page where you can map a specific section to a specific home page.
 

@@ -10,7 +10,7 @@ topic_type: reference
 last_updated: "2026-08-02"
 reading_time_minutes: 1
 keywords: [metric type ID, Insights Explorer]
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Metrics and data collection, Reference, Telecommunications Service Operations Management]
 ---
 
 # Metric type IDs

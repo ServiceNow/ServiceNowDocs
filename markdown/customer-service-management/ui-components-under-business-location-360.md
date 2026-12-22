@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/ui-components-under-business-location-360.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 7
 breadcrumb: [Using Business Location 360, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Business Location 360 components
@@ -45,7 +47,7 @@ The location information component displays the location information details for
 
 The **Email** and **Phone** links are clickable. When you select these links, the information is copied to the clipboard.
 
-**Note:** If your administrator hasn't enabled Computer Telephony Integration \(CTI\), your contact numbers are copied to the clipboard instead of calling the numbers directly​. For more information about integrating Computer Telephony Integration \(CTI\), see [Computer Telephony Integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/r_ComputerTelephonyIntegration.md).
+**Note:** If your administrator hasn't enabled Computer Telephony Integration \(CTI\), your contact numbers are copied to the clipboard instead of calling the numbers directly​. For more information about integrating Computer Telephony Integration \(CTI\), see .
 
 On the location information link, navigate to the business location hierarchy view page​ by selecting the view hierarchy icon \[Omitted image "hierarchy.png"\] Alt text: view hierarchy icon..
 
@@ -145,7 +147,7 @@ The customer tab component displays the list of consumers, accounts, and househo
 -   **Accounts** tab. Displays all the accounts or a filtered list of accounts. This information is based on the supported accounts that are associated with the business location​.
 -   **Households** tab. Displays all the households or a filtered list of households. This information is based on the supported households that are associated with the business location​.
 
-    **Note:** You can access this component only after the Customer Household Data Model plugin \(com.snc.household\) is activated.
+    **Note:** You can access this component only after the CRM Household Entities application \(com.snc.household\) is installed. For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 -   **Internal Organizations** tab. Displays all the internal organizationsor a filtered list of internal organizations. This information is based on the supported internal organizationsthat are associated with the business organizations​.
 -   **External Organizations** tab. Displays all the external organizations or a filtered list of external organizations. This information is based on the supported external organizations that are associated with the business organization​.

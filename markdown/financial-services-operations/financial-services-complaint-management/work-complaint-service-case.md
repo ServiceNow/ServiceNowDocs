@@ -9,7 +9,9 @@ classification: financial-services-complaint-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Complaint Management, Common applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage complaints, Common applications, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a complaint case

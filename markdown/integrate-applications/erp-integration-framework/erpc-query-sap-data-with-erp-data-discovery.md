@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-11-03"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 keywords: [erp, zero, copy, connector, sap, ai, otto, skill, data discovery, query, table, purchase order, sales order, delivery]
 breadcrumb: [Data retrieval, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Query SAP data with the ERP data discovery skill
@@ -25,9 +27,9 @@ The ServiceNow Otto for Zero Copy Connector plugin is installed. For more inform
 
 The ERP data discovery and ERP data query skills require a Workflow Data Fabric Pro license.
 
-## About this task
+The ERP data discovery skill is activated. For more information, see [Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+## About this task
 
 The ERP data discovery skill searches SAP standard database tables for data and transactional records, including purchase orders, sales orders, material information, billing documents, and delivery data. Use it for data retrieval, such as listing purchase orders or customer records, and for monitoring exceptions, such as blocked deliveries, or incomplete orders. It also gives you access to key status fields, like delivery blocks, rejection reasons, and overall order progress.
 
@@ -65,7 +67,7 @@ If ServiceNow Otto is unavailable or the skill is deactivated, query a remote ta
 **Related topics**  
 
 
-[View and deactivate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
+[Activate ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-activate-and-manage-erp-skills.md)
 
 [Set access controls for ERP skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erpc-set-access-for-erp-skills.md)
 

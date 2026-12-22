@@ -38,5 +38,7 @@ You can define a condition check to change values in a contract when the **Contr
 
 [Contract Management use]()
 
+[Contract model types]()
+
 [Domain separation and Contract Management]()
 

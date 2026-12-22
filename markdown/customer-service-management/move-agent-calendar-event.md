@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use agent calendar, Agent calendar, Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Move an event on the agent calendar
@@ -26,7 +28,7 @@ Role required: agent\_schedule\_user
     -   **Field Service** &gt; **Agent** &gt; **My Schedule**
 2.  Use one of the following methods to move an event.
 
-<table id="choicetable_ezl_bqb_hx"><tbody><tr><td id="d257785e112">
+<table id="choicetable_ezl_bqb_hx"><tbody><tr><td id="d266448e114">
 
 **Click an event and drag it to a new day or time**
 
@@ -34,7 +36,7 @@ Role required: agent\_schedule\_user
 
 The **When** and **To** fields in the event record are updated with the new information.
 
-</td></tr><tr><td id="d257785e127">
+</td></tr><tr><td id="d266448e129">
 
 **Double-click an event to open the event record**
 

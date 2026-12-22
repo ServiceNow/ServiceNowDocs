@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-pol-configure-ai-agent-containment.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-15"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, Policies, Threat Response, Control Enforcement Points, kill switch protocol]
 breadcrumb: [Configure, Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure automatic AI agent containment
@@ -17,7 +19,7 @@ Connect an identity provider and the AI agent runtime platforms to Super Intelli
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 
@@ -28,13 +30,13 @@ To let a Threat Response policy automatically contain an AI agent using kill swi
     -   AWS Bedrock Agent Core
     -   Gemini Enterprise Agent Platform \(agents with unique identities only\)
     -   Azure AI Foundry
-    -   ServiceNow Agents
-    -   Agent Client Collector \(ACC\)
 -   A connection between Control Tower and an identity provider is optional. Okta is supported.
+
+ServiceNow agents are connected automatically, so you don't need to configure a connection for them.
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Control Enforcement Points**.
 
 2.  Select the connector from the **Available connectors** sub-tab and follow the guided setup wizard.
 

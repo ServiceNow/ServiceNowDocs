@@ -11,6 +11,8 @@ last_updated: "2026-09-23"
 reading_time_minutes: 2
 keywords: [Contract request tasks, Common tasks, Contract management]
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Common contract request tasks

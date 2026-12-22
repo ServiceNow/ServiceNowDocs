@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [library recommendations, installed tables, scheduled jobs, properties]
 breadcrumb: [Library recommendations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Installed jobs, tables, and properties for Platform Analytics library recommendations

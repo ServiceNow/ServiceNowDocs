@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-07-26"
 reading_time_minutes: 1
 breadcrumb: [View a product adoption roadmap, Product adoption, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Revert a product adoption roadmap to a previous version

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Applications, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an application - Classic
@@ -28,15 +30,15 @@ Role required: sn\_devops.admin or sn\_devops.app\_owner
     -   Service Catalog: Navigate to **All** &gt; **Service Catalog** &gt; **Catalog Definitions** &gt; **Maintatin Items** &gt; **Create DevOps Application** &gt; **Try It**.
 2.  On the Create DevOps Application form, choose whether to create a new application and new application model or to base the application on an existing application model.
 
-<table id="choicetable_ddn_pxv_2tb"><thead><tr><th align="left" id="d427556e107">
+<table id="choicetable_ddn_pxv_2tb"><thead><tr><th align="left" id="d458590e109">
 
 Choice
 
-</th><th align="left" id="d427556e110">
+</th><th align="left" id="d458590e112">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d427556e116">
+</th></tr></thead><tbody><tr><td id="d458590e118">
 
 **New application**
 
@@ -49,7 +51,7 @@ Enter a name for the new application.
 -   If the DevOps Config application is installed, then DevOps associates the application to the CDM application.
 
 
-</td></tr><tr><td id="d427556e152">
+</td></tr><tr><td id="d458590e154">
 
 **Existing application model**
 

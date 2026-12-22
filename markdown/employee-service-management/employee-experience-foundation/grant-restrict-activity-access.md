@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [My active items widget configuration, Setup task management, Configuring Employee Center, Employee Center, Employee Center \(Pro\), Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Restrict access to an activity
@@ -34,15 +36,15 @@ In the My active items widget, the activity that a user does not have access to 
 
 3.  Click the **Activity Access** tab.
 
-<table id="choicetable_bpj_pmm_1rb"><thead><tr><th align="left" id="d741765e85">
+<table id="choicetable_bpj_pmm_1rb"><thead><tr><th align="left" id="d758546e87">
 
 To
 
-</th><th align="left" id="d741765e88">
+</th><th align="left" id="d758546e90">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d741765e94">
+</th></tr></thead><tbody><tr><td id="d758546e96">
 
 **Add a new user criteria**
 
@@ -53,7 +55,7 @@ Do this
 3.  Click **Submit**.
 
 
-</td></tr><tr><td id="d741765e129">
+</td></tr><tr><td id="d758546e131">
 
 **Edit an existing user criteria**
 

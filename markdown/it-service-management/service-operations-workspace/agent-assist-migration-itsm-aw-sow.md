@@ -1,6 +1,6 @@
 ---
 title: Migration of Agent assist from ITSM Agent Workspace to Service Operations Workspace for ITSM
-description: Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) include identifying the required tables, eligible form header records for migrations and the migrations process.
+description: Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) includes identifying the required tables, eligible form header records for migrations and the migration process.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/agent-assist-migration-itsm-aw-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migration of Agent assist from ITSM Agent Workspace to Service Operations Workspace for ITSM
 
-Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) include identifying the required tables, eligible form header records for migrations and the migrations process.
+Migration of the Agent assist from ITSM Agent Workspace to Service Operations Workspace \(SOW\) includes identifying the required tables, eligible form header records for migrations and the migration process.
 
 ## Tables used for migration
 
@@ -22,24 +24,24 @@ Migration of the Agent assist from ITSM Agent Workspace to Service Operations Wo
 |----------|-----------|
 |cxs\_table\_config|Table that contains all the Agent assist configurations in ITSM Agent Workspace and SOW.|
 |declarative\_action\_assignment|Table that contains the sys\_id of the cxs\_table\_config record in the component attributes with the cxsTableConfig key name in ITSM Agent Workspace.|
-|sys\_ux\_screen|Tables that contains the sys\_id of the cxs\_table\_config record in the **Macroponent Configuration** field of the Agent Assist SNC \(468f70f443b47110cc25ff53e9b8f296\) record. This record is available in the base system.|
+|sys\_ux\_screen|Table that contains the sys\_id of the cxs\_table\_config record in the **Macroponent Configuration** field of the Agent Assist SNC \(468f70f443b47110cc25ff53e9b8f296\) record. This record is available in the base system.|
 
 ## Limitations
 
 When migrating agent assist configurations from ITSM Agent Workspace to SOW, you may encounter any of the following issues:
 
--   If customer has configured more than one Agent assist configuration on the same table, the most recently updated configuration is migrated.
+-   If a customer has configured more than one Agent assist configuration on the same table, the most recently updated configuration is migrated.
 -   The Agent assist migration from ITSM Agent Workspace overrides any pre-existing changes in SOW.
 
 ## Configuring Agent assist in ITSM Agent Workspace and SOW
 
 You can configure Agent assist in ITSM Agent Workspace and SOW using the following tables:
 
--   For ITSM Agent Workspace, Agent Assist configuration data exist in the following tables where the configuration data is stored:
+-   For ITSM Agent Workspace, Agent Assist configuration data exists in the following tables where the configuration data is stored:
     -   Agent assist is configured on a particular table using a declarative action with the UI component now-agent-assist.
     -   Configuration is stored in the cxs\_table\_config table.
     -   Declarative action on the table stores the sys\_id of the cxs\_table\_config record in the component attributes with the cxsTableConfig key name.
--   For SOW, Agent assist configuration data exist in the following tables:
+-   For SOW, Agent assist configuration data exists in the following tables:
     -   The configuration record from cxs\_table\_config is stored in the Agent Assist SNC record from sys\_ux\_screen.
     -   In SOW, a field named Macroponent Configuration contains the mapping of each individual table with its configured sys\_id of cxs\_table\_config record.
 
@@ -63,12 +65,12 @@ The SOW migration utility uses the following sequence to migrate Agent assist fr
     -   The **Active** check box is selected.
 2.  If the sys\_declarative\_action\_assignment record is found with the conditions, then the value in the cxsTableConfig is copied to the Agent assist SNC record from the sys\_ux\_screen against its corresponding table key.
 
-    The following screenshot depicts sys\_id's of all the record types in the **Macroponent Configuration** field of the Agent assist SNC record. \[Omitted image "mu-agent-assist-snc.png"\] Alt text: Agent assist SNC record
+    The following screenshot depicts sys\_ids of all the record types in the **Macroponent Configuration** field of the Agent assist SNC record. \[Omitted image "mu-agent-assist-snc.png"\] Alt text: Agent assist SNC record
 
     The following screenshot depicts the Agent assist for incident sys\_id record that contains the cxsTableConfig as the component attributes. \[Omitted image "mu-agent-assist-incident.png"\] Alt text: Agent assist incident
 
 3.  If multiple configurations exist for same table, the SOW migration utility migrates the one that was most recently updated.
-4.  If an active configuration is not found in the table then the sow configuration remains same and is not updated.
+4.  If an active configuration is not found in the table then the SOW configuration remains the same and is not updated.
 
 -   **[Perform post-migration tasks for Agent assist configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/verify-migration-status-agent-assist.md)**  
 Verify that the Agent assist configurations in Service Operations Workspace \(SOW\) are consistent with the Agent assist configurations in ITSM Agent Workspace \(ITSM AW\) and are ready for use in SOW. You can update the migrated Agent assist configuration settings in SOW based on your requirements.

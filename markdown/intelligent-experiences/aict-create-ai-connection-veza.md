@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-create-ai-connection-veza.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-08"
+last_updated: "2026-12-08"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring connectors, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create an AI connection for Veza access intelligence
@@ -20,9 +22,9 @@ Connect Super Intelligence Control Tower to Veza using OAuth 2.0 so that agent r
 Confirm the following are in place:
 
 -   An OAuth 2.0 app or client configured in your Veza tenant. For more information, see [OAuth2 apps](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication/oauth2-apps) and [OAuth2 clients](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication/oauth2-clients) in Veza documentation.
--   An OAuth profile configured on the ServiceNow platform and linked to the pre-provided `SN AI Security Veza Connector` connection alias. For more information, see [Set up OAuth](https://www.servicenow.com/docs/r/platform-security/authentication/t_SettingUpOAuth.html).
+-   An OAuth profile configured on the ServiceNow platform and linked to the provided `SN AI Security Veza Connector` connection alias. For more information, see [Set up OAuth](https://www.servicenow.com/docs/r/platform-security/authentication/t_SettingUpOAuth.html).
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: sn\_ai\_governance.workspace\_admin
 
 ## About this task
 

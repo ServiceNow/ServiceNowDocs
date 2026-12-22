@@ -1,22 +1,24 @@
 ---
 title: ServiceNow Otto agentic workflows
-description: Telecommunications Network Inventory agentic workflows find racks that can accommodate the capacity requirements of a data center infrastructure allocation change request.
+description: ServiceNow Otto agentic workflows use AI agents to automate tasks in Telecommunications Network Inventory.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-network-inventory/telecommunications-network-inventory/servicenow-otto-agentic-workflows.html
 release: brazil
 product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [AI in Telecommunication Network Inventory, Explore, Telecommunications Network Inventory]
 ---
 
 # ServiceNow Otto agentic workflows
 
-Telecommunications Network Inventory agentic workflows find racks that can accommodate the capacity requirements of a data center infrastructure allocation change request.
+ServiceNow Otto agentic workflows use AI agents to automate tasks in Telecommunications Network Inventory.
 
-The following agentic workflow is available for Telecommunications Network Inventory.
+Agentic workflows are inactive by default. To activate them, see [Configure agentic workflows for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/configure-agentic-workflows-otto.md).
+
+The following agentic workflows are available for Telecommunications Network Inventory.
 
 -   **Rack allocation**
 

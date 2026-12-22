@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/security-management/map-your-mi
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 8
+keywords: [mitigation coverage, technique coverage, inactive techniques, MITRE import, deactivated techniques]
 breadcrumb: [MITRE-ATT&amp;CK administration, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Map your mitigation coverage to a technique
@@ -28,6 +31,8 @@ The technique, and mitigation information are automatically populated for all th
 You can identify mitigations that are relevant to your organization. If a mitigation is relevant, then you can define if the mitigation strategies have been deployed. You can specify if the strategies are applied as part of your organization's SOC Policy. You can also identify if your organization has preventive tools in place to mitigate an attacker's techniques and you can map any security controls that your organization has deployed to minimize security risks. Populate the mitigation coverage \(percentage\) for each of the records.
 
 After mapping the information for each of the techniques, the [mitigation coverage calculator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitigation-coverage-calculator.md) auto populates the Calculated Technique Mitigation Coverage. To calculate the overall mitigation coverage for any technique, the technique mitigation mapping records must be active and relevant to the organization. The records which are inactive and not relevant are not considered for calculating the overall technique mitigation coverage. Based on the values in the Calculated Technique Mitigation Coverage and the [mitigation coverage definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/define-the-mitigation-coverage.md), your Overall Technique Mitigation Coverage \(Calculated\) is populated.
+
+Each import of the MITRE collection sets MITRE objects that are present in the source back to active. Techniques that you deactivated are included in the mitigation coverage calculation again after an import. You might need to redo your deactivations after each import.
 
 The customizations that you make to the coverage types, colors, or percentages are used in the mitigation coverage mapping and also in the [heat map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/mitre-att-ck-heatmap-and-navigator.md).
 

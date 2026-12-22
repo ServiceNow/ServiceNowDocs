@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Use, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create and distribute MSIM Status Reports
@@ -95,15 +99,15 @@ State of the status reports. The status reports can be in one of the following s
 
 7.  On the Executive Email Status Report template, fill the sections with the details of the status report.
 
-<table id="choicetable_lfv_mkq_d1c"><thead><tr><th align="left" id="d326626e249">
+<table id="choicetable_lfv_mkq_d1c"><thead><tr><th align="left" id="d337725e253">
 
 Report section
 
-</th><th align="left" id="d326626e252">
+</th><th align="left" id="d337725e256">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d326626e258">
+</th></tr></thead><tbody><tr><td id="d337725e262">
 
 **Updates**
 
@@ -113,7 +117,7 @@ Provide a summary of the status update. This section contains the following:-   
 -   **Append text from last report shared**: Select this option to append the text from the last report shared.
 
 
-</td></tr><tr><td id="d326626e280">
+</td></tr><tr><td id="d337725e284">
 
 **Explanation**
 
@@ -125,7 +129,7 @@ Add an explanation on what has changed since the last status update was done. Th
 -   **Filter elements**: Select the report elements to be included in the report. For example, Key Updates or Next Updates.
 
 
-</td></tr><tr><td id="d326626e312">
+</td></tr><tr><td id="d337725e316">
 
 **Additional Information**
 
@@ -133,7 +137,7 @@ Add an explanation on what has changed since the last status update was done. Th
 
 Provide specific details relevant to the status update.
 
-</td></tr><tr><td id="d326626e321">
+</td></tr><tr><td id="d337725e325">
 
 **Visualizations**
 
@@ -143,7 +147,7 @@ Select the visualizations that best help communicate the status update. -   **In
 -   **Filter elements**: Select the report elements to be included in the report. For example, Incident Impact.
 
 
-</td></tr><tr><td id="d326626e344">
+</td></tr><tr><td id="d337725e348">
 
 **Lists**
 

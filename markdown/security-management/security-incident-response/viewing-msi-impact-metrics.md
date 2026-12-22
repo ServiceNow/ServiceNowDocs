@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View Major Security Incident trend charts
@@ -64,7 +68,7 @@ Displays the different response teams and team members from each team who are ac
 
 </td><td>
 
-**By incident state**: View the distribution of linked security incidents based on a incident state such as Analysis, Contain, Eradicate, Recover, or Review.**Trends by incident state**: Further indicates the trend view of how the number of linked incidents are progressing based on incident state.
+**By incident state**: View the distribution of linked security incidents based on an incident state such as Analysis, Contain, Eradicate, Recover, or Review.**Trends by incident state**: Further indicates the trend view of how the number of linked incidents are progressing based on incident state.
 
 Selecting each incident state link allows you to navigate and view the linked security incident details directly on the **Linked SI/VI** tab of the workspace.
 

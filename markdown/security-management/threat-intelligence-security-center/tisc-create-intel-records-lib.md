@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [outbound intelligence sharing, TI Library, share intelligence records]
 breadcrumb: [Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Sharing of Outbound Intelligence Records from GUI

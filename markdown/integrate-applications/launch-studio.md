@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Monitor, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Launch in Studio from RPA Hub
@@ -36,15 +38,15 @@ Role required: sn\_rpa\_fdn.rpa\_developer, sn\_rpa\_fdn.rpa\_support\_user or s
 
 7.  Select one of the following options depending on whether you are on a remote or local machine.
 
-<table id="choicetable_r3f_bsy_vqb"><thead><tr><th align="left" id="d221175e153">
+<table id="choicetable_r3f_bsy_vqb"><thead><tr><th align="left" id="d220643e155">
 
 Option
 
-</th><th align="left" id="d221175e156">
+</th><th align="left" id="d220643e158">
 
 Action and description
 
-</th></tr></thead><tbody><tr><td id="d221175e162">
+</th></tr></thead><tbody><tr><td id="d220643e164">
 
 **Remote Machine**
 
@@ -64,7 +66,7 @@ Ensure to add the robot and connect to the Unattended Robot application.
 
  The associated package version opens in the selected robot machine.
 
-</td></tr><tr><td id="d221175e212">
+</td></tr><tr><td id="d220643e214">
 
 **Local Machine**
 

@@ -1,5 +1,5 @@
 ---
-title: Managing disputes without network integration
+title: Card disputes without network integration
 description: Work on a dispute case to review case information, ensure that any outstanding tasks are completed, and resolve the service request.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/dispute-management/work-dispute-case.html
@@ -8,11 +8,13 @@ product: Dispute Management
 classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
-breadcrumb: [Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 5
+breadcrumb: [Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Managing disputes without network integration
+# Card disputes without network integration
 
 Work on a dispute case to review case information, ensure that any outstanding tasks are completed, and resolve the service request.
 
@@ -26,8 +28,8 @@ Role required: sn\_bom\_credit\_card.dispute\_agent or sn\_bom\_credit\_card.dis
 
 When a customer requires resolution of a dispute, there are three ways a case is raised:
 
--   A contributor initiates a case on behalf of the customer through the workspace and provides dispute transaction details, triggering a workflow for the transaction. For more information, see [Initiate a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/create-case-with-intake-workspace.md).
--   A customer files a dispute through their financial institution's customer portal. For more information, see [Create a dispute case with Dispute Intake in Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/creating-an-onboarding-case-with-dispute-playbook-for-portal.md).
+-   A contributor initiates a case on behalf of the customer through the workspace and provides dispute transaction details, triggering a workflow for the transaction. For more information, see [Create card case with workspace intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/create-card-case-with-workspace-intake.md).
+-   A customer files a dispute through their financial institution's customer portal. For more information, see [Create a dispute case with Dispute Intake in Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/creating-an-onboarding-case-with-dispute-playbook-for-portal.md).
 -   As an agent, you can also create a dispute case through the agent workspace as needed.
 
 Once the dispute case is created and assigned to you, you can review the submitted details, make updates as necessary, then submit the case for investigation.
@@ -83,10 +85,24 @@ Work through the activities and tasks required to research and complete the requ
 
 The tasks update to Closed Complete.
 
+-   **[Create a card disputes case request from the service portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/create-an-onboarding-request-from-the-service-catalog.md)**  
+Create a card disputes case request from the Customer or Consumer Service Portals by navigating to the service catalog.
+-   **[Create card case with workspace intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/create-card-case-with-workspace-intake.md)**  
+Create a card dispute case in the workspace to dispute one or more transactions associated with an account. Use workspace intake to initiate the case and complete the required playbook steps.
+-   **[Submit a dispute case with Disputes intake via Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/submit-dispute-case-disputes-intake-via-virtual-agent.md)**  
+Create a new dispute case using the Disputes intake via Virtual Agent skill in the ServiceNow Otto for Financial Services Operations \(FSO\) application. Customers can interact with a Virtual Agent chat, which collects and infers details from customer responses.
+-   **[View the status of a request using the dispute tracker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/view-the-status-of-a-request.md)**  
+Track the progress of card disputes case requests using the dispute tracker.
+-   **[Review a dispute from portal or workspace intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-a-dispute-from-cardholder-intake.md)**  
+Review dispute cases that customers submit through the portal or Virtual Agent, or that contributors create in the workspace, before the case moves to investigation.
+-   **[Summarize an FSO case with case summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/summarize-case-using-now-assist-fso.md)**  
+Generate a summary from the defined fields on the case record and quickly understand the case context by using the case summarization skill in the ServiceNow Otto for Financial Services Operations \(FSO\) application.
 -   **[Investigating a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/investigate-a-dispute.md)**  
 Complete tasks such as determining a recovery option, writing off a disputed transaction amount, and provide immediate final credit, notify the merchant, initiate provisional credit, determine reversal of provisional credit, and investigate the transaction.
 -   **[Initiating a chargeback](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/initiate-a-chargeback.md)**  
 Complete tasks such as initiating a chargeback, providing credit to a customer, and refunding a merchant.
+-   **[Close a dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/closure-dispute-case.md)**  
+After you have completed all tasks in a dispute case, you can add final details and close the case in the Closure playbook stage.
 
-**Parent Topic:**[Managing Disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-disputes.md)
+**Parent Topic:**[Managing card disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-card-disputes.md)
 

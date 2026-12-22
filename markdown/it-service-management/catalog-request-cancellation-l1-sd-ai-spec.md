@@ -1,6 +1,6 @@
 ---
 title: Request cancellation workflow
-description: When a requester replies that a catalog request is wrong or did not help, and the incident is reassigned, the L1 IT Service Desk AI Specialist closes each open requested item it created for that incident, to prevent unnecessary fulfillment work.
+description: When a requester replies that a catalog request is wrong or did not help, the incident is reassigned. The L1 IT Service Desk AI Specialist then closes each open requested item it created for that incident, preventing unnecessary fulfillment work.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/catalog-request-cancellation-l1-sd-ai-spec.html
 release: brazil
@@ -9,15 +9,17 @@ last_updated: "2026-09-25"
 reading_time_minutes: 2
 keywords: [cancel, cancellation, request, negative comment, feedback]
 breadcrumb: [Use, L1 IT Service Desk AI Specialist, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request cancellation workflow
 
-When a requester replies that a catalog request is wrong or did not help, and the incident is reassigned, the L1 IT Service Desk AI Specialist closes each open requested item it created for that incident, to prevent unnecessary fulfillment work.
+When a requester replies that a catalog request is wrong or did not help, the incident is reassigned. The L1 IT Service Desk AI Specialist then closes each open requested item it created for that incident, preventing unnecessary fulfillment work.
 
 ## Automatic cancellation on a negative reply
 
-Requesters sometimes realize after submission that a catalog request drafted or submitted by the L1 IT Service Desk AI Specialist is not what they actually need. If the requester replies that the request is wrong or did not help, and the incident is reassigned to a human agent, the L1 IT Service Desk AI Specialist closes each open requested item it created for that incident. Other reassignments do not cancel the request. This helps prevent unnecessary fulfillment effort and reduce duplicate work.
+Requesters sometimes realize after submission that a catalog request drafted or submitted by the L1 IT Service Desk AI Specialist is not what they actually need. If the requester replies that the request is wrong or unhelpful, the incident is reassigned to a human agent. The L1 IT Service Desk AI Specialist then closes each open requested item created for that incident. Other reassignments do not cancel the request. This helps prevent unnecessary fulfillment effort and reduce duplicate work.
 
 ## How cancellation works
 
@@ -44,9 +46,9 @@ A negative reply from the requester, for example indicating the request is wrong
 
 The following example illustrates the state changes for an incident-linked catalog request when a requester adds a negative comment.
 
-When the requester adds a comment such as "It did not resolve my issue" to the incident, the incident state changes from **On Hold** to **In Progress**. If that comment results in the incident being reassigned to a human agent, each open requested item the L1 IT Service Desk AI Specialist created for the incident is closed and its state changes to **Closed Incomplete**. The parent request is not closed.
+When the requester adds a comment such as "It did not resolve my issue" to the incident, the incident state changes from **On Hold** to **In Progress**. If that comment results in the incident being reassigned to a human agent, each open requested item the L1 IT Service Desk AI Specialist created for the incident is closed. Its state changes to **Closed Incomplete**. The parent request is not closed.
 
-\[Omitted image "l1-catalog\_negative-comment.png"\] Alt text: An incident with a customer comment stating the issue was not resolved, prompting a state change to In Progress.
+\[Omitted image "l1-catalog\_negative-comment.png"\] Alt text: Incident with a requester comment stating the issue was unresolved, with the state changed to In Progress
 
-\[Omitted image "l1-catalog\_closed-incomplete.png"\] Alt text: A catalog request status changed to Closed Incomplete after cancellation.
+\[Omitted image "l1-catalog\_closed-incomplete.png"\] Alt text: Catalog request status changed to Closed Incomplete after cancellation
 

@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-07"
 reading_time_minutes: 7
 breadcrumb: [ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Plugins or applications installed with ITOM Visibility

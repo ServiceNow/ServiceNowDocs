@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create workplace contracts in Workplace Central, Working with Workplace Lease Administration from the Workplace Central, Use, Workplace Lease Administration, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add workplace contract locations in Workplace Central
@@ -30,15 +32,15 @@ Role required: sn\_wsd\_la.workplace\_central\_user, sn\_wsd\_la.manager or sn\_
 
 4.  In the **Contract locations** related list, either select an existing location or add a new location.
 
-<table id="choicetable_ctc_x4q_gwb"><thead><tr><th align="left" id="d665388e90">
+<table id="choicetable_ctc_x4q_gwb"><thead><tr><th align="left" id="d680203e92">
 
 Location source
 
-</th><th align="left" id="d665388e93">
+</th><th align="left" id="d680203e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d665388e99">
+</th></tr></thead><tbody><tr><td id="d680203e101">
 
 **Existing location**
 
@@ -49,7 +51,7 @@ Action
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d665388e126">
+</td></tr><tr><td id="d680203e128">
 
 **New location**
 

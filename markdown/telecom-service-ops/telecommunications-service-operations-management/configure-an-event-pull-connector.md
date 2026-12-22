@@ -7,7 +7,7 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Configure event and metric connectors, Configure Telecom Assurance, Configure, Telecommunications Service Operations Management]
 ---
@@ -26,7 +26,7 @@ Role required: TSOM Assurance admin
 
 2.  From the navigation pane, select the Integrations Launchpad icon \[Omitted image "integrations\_launchpad\_icon.png"\] Alt text:.
 
-3.  Select the **Browse Integrations** tab
+3.  Select the **Browse Integrations** tab.
 
 4.  Search for the external management system integration \(for example, Meraki, Fortinet, or VeloCloud\).
 

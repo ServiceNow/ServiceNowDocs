@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing contextual search, Contextual search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Modify or disable search actions available for contextual search
@@ -44,7 +46,7 @@ The Search Action Configurations related list contains all the available Search 
     -   **Attachment type**: Method to attach a knowledge article with the record. You can embed a link \(recommended\) to the article or embed a copy of the article.
     -   **Show on new record**: Enables the **Attach** button to appear when you are creating a record. Prior to the London release, the user had to fill out and save the form, then re-expand the related search results to access the **Attach** button.
 
-        **Note:** This option only applies to tables with the Platform UI type. It defaults to **false** to provide a consistent user experience between Platform and Workspace tables.
+        **Note:** The **Show on new record** field applies only to tables with the Platform UI type. The field defaults to **false** to provide a consistent user experience between Platform and Workspace tables.
 
     \[Omitted image "search-actions-2.png"\] Alt text: Search actions highlighted in the search result preview window.
 

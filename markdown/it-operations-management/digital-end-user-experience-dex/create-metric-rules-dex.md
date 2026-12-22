@@ -11,6 +11,8 @@ last_updated: "2026-10-27"
 reading_time_minutes: 1
 keywords: [metric rule, create metric rule, performance metrics, alert thresholds, metric criteria]
 breadcrumb: [Managing alert rules, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX metric rule creation

@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-11-02"
 reading_time_minutes: 1
 breadcrumb: [Mobile scripting in offline, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Scripting logic for mobile scripts
@@ -25,6 +27,9 @@ The mobile script syntax can be used with the following elements:
 -   Button conditions
 -   Write-back actions
 -   An internal call from Script A to Script B, where both scripts are defined in the Script field of the Mobile Scripts table.
+
+-   **[Debug scripts on your mobile device](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-scripts-debug.md)**  
+Use on-device system logs to diagnose mobile script execution. Collect, review, and export diagnostic messages from mobile scripts.
 
 **Parent Topic:**[Mobile scripting in offline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-script-concept.md)
 

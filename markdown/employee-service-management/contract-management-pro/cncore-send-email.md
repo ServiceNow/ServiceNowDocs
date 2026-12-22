@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Send email to stakeholders
@@ -44,15 +46,15 @@ The option to compose an email is available only when the State is Awaiting appr
 
 8.  Compose an email body.
 
-<table id="choicetable_tcf_fx2_21c"><thead><tr><th align="left" id="d738840e129">
+<table id="choicetable_tcf_fx2_21c"><thead><tr><th align="left" id="d755456e131">
 
 Action
 
-</th><th align="left" id="d738840e132">
+</th><th align="left" id="d755456e134">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d738840e138">
+</th></tr></thead><tbody><tr><td id="d755456e140">
 
 **Enter your own message.**
 
@@ -60,7 +62,7 @@ Steps
 
 Enter your message in the text box.
 
-</td></tr><tr><td id="d738840e147">
+</td></tr><tr><td id="d755456e149">
 
 **Use Response templates to insert predefined content into the email body**
 
@@ -72,7 +74,7 @@ Enter your message in the text box.
 -   Paste the content in the email body.
 
 
-</td></tr><tr><td id="d738840e180">
+</td></tr><tr><td id="d755456e182">
 
 **Use Email templates to use predefined template**
 
@@ -87,15 +89,15 @@ Enter your message in the text box.
 </td></tr></tbody>
 </table>9.  Send the email immediately or later, or discard it.
 
-<table id="choicetable_a54_ll2_21c"><thead><tr><th align="left" id="d738840e227">
+<table id="choicetable_a54_ll2_21c"><thead><tr><th align="left" id="d755456e229">
 
 Action
 
-</th><th align="left" id="d738840e230">
+</th><th align="left" id="d755456e232">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d738840e236">
+</th></tr></thead><tbody><tr><td id="d755456e238">
 
 **Send the email immediately**
 
@@ -103,7 +105,7 @@ Steps
 
 To send the email immediately, select **Send email**.
 
-</td></tr><tr><td id="d738840e248">
+</td></tr><tr><td id="d755456e250">
 
 **Send the email later**
 
@@ -115,7 +117,7 @@ To send the email immediately, select **Send email**.
 -   To send the email, select **Send email**.
 .
 
-</td></tr><tr><td id="d738840e282">
+</td></tr><tr><td id="d755456e284">
 
 **Discard the email**
 

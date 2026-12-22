@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Major Security Incident status reports, Manage MSIM status reports, Major Security Incident Management, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a Report Template
@@ -36,15 +40,15 @@ You can define report components to your report templates and provide additional
 
 4.  On the Report template form, fill the fields.
 
-<table id="choicetable_fll_jgw_wsb"><thead><tr><th align="left" id="d42251e102">
+<table id="choicetable_fll_jgw_wsb"><thead><tr><th align="left" id="d42435e106">
 
 Field
 
-</th><th align="left" id="d42251e105">
+</th><th align="left" id="d42435e109">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d42251e111">
+</th></tr></thead><tbody><tr><td id="d42435e115">
 
 **Name**
 
@@ -52,7 +56,7 @@ Description
 
 Name of the report template.
 
-</td></tr><tr><td id="d42251e120">
+</td></tr><tr><td id="d42435e124">
 
 **Branding information**
 
@@ -60,7 +64,7 @@ Name of the report template.
 
 Select the branding information of your report template such as logo, header, and footer text. For example, Default branding record.
 
-</td></tr><tr><td id="d42251e129">
+</td></tr><tr><td id="d42435e133">
 
 **Report Type**
 
@@ -70,7 +74,7 @@ Type of status report. The status report can be in one of the following types:- 
 -   Email
 
 
-</td></tr><tr><td id="d42251e146">
+</td></tr><tr><td id="d42435e150">
 
 **Table**
 
@@ -78,7 +82,7 @@ Type of status report. The status report can be in one of the following types:- 
 
 Name of the report template table.
 
-</td></tr><tr><td id="d42251e156">
+</td></tr><tr><td id="d42435e160">
 
 **Top/Bottom Margin**
 
@@ -86,7 +90,7 @@ Name of the report template table.
 
 Define the top and bottom margin indentations required while generating the report.
 
-</td></tr><tr><td id="d42251e165">
+</td></tr><tr><td id="d42435e169">
 
 **Left/Right Margin**
 
@@ -94,7 +98,7 @@ Define the top and bottom margin indentations required while generating the repo
 
 Define the left and right margin indentations required while generating the report.
 
-</td></tr><tr><td id="d42251e174">
+</td></tr><tr><td id="d42435e178">
 
 **Page Size**
 
@@ -102,7 +106,7 @@ Define the left and right margin indentations required while generating the repo
 
 The page size of your report template. For example, the default size is A4.
 
-</td></tr><tr><td id="d42251e183">
+</td></tr><tr><td id="d42435e187">
 
 **Active**
 
@@ -110,7 +114,7 @@ The page size of your report template. For example, the default size is A4.
 
 Select the check box for the MSI Manager to generate a report from the template that was created from the **Reports Template** section.**Note:** If the check box is cleared, then the MSI Manager can't create a report for that specific report template type in the MSIM workspace.
 
-</td></tr><tr><td id="d42251e198">
+</td></tr><tr><td id="d42435e202">
 
 **First page header editor**
 

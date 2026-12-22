@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Recommended Actions for ITSM reference, Recommended Actions for ITSM in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Guidance based recommendations in Recommended Actions for ITSM
@@ -48,7 +50,7 @@ Open incidents \(CI &amp; Service\)
 
 </td><td>
 
-Returns guidance-based recommendations. The open incidents which have matching Configuration item or Service with the current incident record and which were created within the last six months appear. Atmost five recommendations for such type for an incident appear. Select **Make parent** action to make the incident as the parent to the recommended incident.
+Returns guidance-based recommendations. The open incidents which have matching Configuration item or Service with the current incident record and which were created within the last six months appear. At most five recommendations for such type for an incident appear. Select **Make parent** action to make the incident as the parent to the recommended incident.
 
 </td></tr><tr><td>
 
@@ -56,9 +58,9 @@ Open PRBs \(CI &amp; Service\)
 
 </td><td>
 
-Returns guidance-based recommendations. The problems which have matching Configuration item or Service with the current incident record and which were created within last seven days appear. Atmost five recommendations for such type for an incident appear.
+Returns guidance-based recommendations. The problems which have matching Configuration item or Service with the current incident record and which were created within last seven days appear. At most five recommendations for such type for an incident appear.
 
- Select **Link to Problem** action- to associate the incident with the recommended problem.
+ Select **Link to Problem** action to associate the incident with the recommended problem.
 
 </td></tr><tr><td>
 
@@ -100,7 +102,7 @@ Returns guidance-based recommendations. Based on the similarity with Trend, this
 
 </td></tr><tr><td>
 
-Similar Open Incidents \(Similarity
+Similar Open Incidents \(Similarity\)
 
 </td><td>
 
@@ -138,7 +140,7 @@ Similar Resolved incidents \(CI &amp; Service\)
 
 </td><td>
 
-Returns guidance-based recommendations. The resolved incidents which have matching Configuration item or Service with the current incident and which were created within the last six months appear. Atmost five recommendations for such type for an incident appear.
+Returns guidance-based recommendations. The resolved incidents which have matching Configuration item or Service with the current incident and which were created within the last six months appear. At most five recommendations for such type for an incident appear.
 
  Select **Copy resolution** action to copy the resolution and associate the incident with the recommended resolved incident.
 
@@ -148,7 +150,7 @@ Create known error article for high impact Problem
 
 </td><td>
 
-Returns guidance based recommendation for a high-impact problem.Select **Create article** to create a known error article for a high-impact problem.
+Returns guidance-based recommendation for a high-impact problem.Select **Create article** to create a known error article for a high-impact problem.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Recommended Actions for ITSM reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommended-actions-for-itsm-reference.md)

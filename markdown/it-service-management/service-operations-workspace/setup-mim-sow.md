@@ -1,6 +1,6 @@
 ---
 title: Setting up Major Incident Management in Service Operations Workspace
-description: Set up Major Incident Management \(MIM\) to manage major incidents from the incident record page in Service Operations Workspace. A major incident \(MI\) is an incident that results in significant disruption to the business and has a high business impact.
+description: Set up Major Incident Management \(MIM\) to manage major incidents, which significantly disrupt the business, from the incident record page in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/setup-mim-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Setting up Major Incident Management in Service Operations Workspace
 
-Set up Major Incident Management \(MIM\) to manage major incidents from the incident record page in Service Operations Workspace. A major incident \(MI\) is an incident that results in significant disruption to the business and has a high business impact.
+Set up Major Incident Management \(MIM\) to manage major incidents, which significantly disrupt the business, from the incident record page in Service Operations Workspace.
 
 A major incident demands a response beyond the routine incident management process. Major incidents have a separate procedure with shorter timescales and higher priority so there’s a faster resolution process for incidents with high business impact.
 

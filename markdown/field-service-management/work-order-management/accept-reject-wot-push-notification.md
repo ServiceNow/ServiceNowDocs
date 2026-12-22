@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Push notifications, ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept or reject requests from push notifications
@@ -28,15 +30,15 @@ Role required: wm\_agent
 
 3.  Process the request.
 
-<table id="choicetable_dw3_2px_4tb"><thead><tr><th align="left" id="d27464e78">
+<table id="choicetable_dw3_2px_4tb"><thead><tr><th align="left" id="d27642e80">
 
 To
 
-</th><th align="left" id="d27464e81">
+</th><th align="left" id="d27642e83">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d27464e87">
+</th></tr></thead><tbody><tr><td id="d27642e89">
 
 **Accept working on the work order task notification**
 
@@ -44,7 +46,7 @@ Do this
 
 Click **Accept**
 
-</td></tr><tr><td id="d27464e99">
+</td></tr><tr><td id="d27642e101">
 
 **Reject the task notification**
 

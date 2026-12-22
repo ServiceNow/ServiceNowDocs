@@ -1,20 +1,34 @@
 ---
 title: Lists
-description: Learn about how Workspace lists function with CRM Workspace.
+description: Learn about how CSM Agent Workspace lists function with CSM Configurable Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/migration-lists.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Migrate to CRM Workspace, Migrating to CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+last_updated: "2026-10-25"
+reading_time_minutes: 2
+breadcrumb: [Migrate Agent Workspace features to CSM/FSM Configurable Workspace, Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Lists
 
-Learn about how Workspace lists function with CRM Workspace.
+Learn about how CSM Agent Workspace lists function with CSM Configurable Workspace.
 
-The list view displays filtered lists of records, such as All tasks, Open tasks, and My tasks. By setting up list categories and filtered lists, you help your agents quickly find the records they need to work on. Configure your Workspace lists setups in CRM Workspace.
+The list view displays filtered lists of records, such as All tasks, Open tasks, and My tasks. By setting up list categories and filtered lists, you help your agents quickly find the records they need to work on. Configure your CSM Agent Workspace lists setups in CSM Configurable Workspace.
+
+Agents use lists such as My Cases, My Open Cases, and Unassigned for my groups to find and manage their work, and they create personal lists for quick access to the records most relevant to their role.
+
+## Before you migrate lists
+
+-   Note which lists and list categories exist in CSM Agent Workspace and which agent groups have access to each one.
+-   A list category doesn't appear in the workspace unless it has at least one list associated with it.
+-   The **Order** field on a list category or list controls the display order in the workspace.
+-   Remove list categories and lists that aren't relevant to your agents to reduce information overload in the workspace.
+-   Decide whether lists need access controls for specific roles or groups.
+-   Decide whether to disable the **New** button on list views.
+-   Decide whether agents need UI notifications when a record is updated. If they do, define the recipients and the trigger conditions.
 
 ## List Menu Configuration
 
@@ -24,7 +38,7 @@ The Menu Configuration is a container that houses the default configurations of 
 |-----------------|--------------|
 |No corresponding table|sys\_ux\_list\_menu\_config|
 
-The List Menu setup is added by default to CRM Workspace. Associate your list and list categories with this configuration.
+The List Menu setup is added by default to CSM Configurable Workspace. Associate your list and list categories with this configuration.
 
 ## List categories
 
@@ -52,5 +66,30 @@ Roles and access enable you to define the audience of each of the lists defined 
 |-----------------|--------------|
 |sys\_aw\_list|sys\_ux\_applicability\_m2m\_list|
 
-To migrate roles and access, select a filtered list and choose the audience.
+To migrate roles and access, see [Set audience access for lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/migration-lists.md).
+
+In CSM Configurable Workspace, access is controlled by audiences.
+
+## Verify and update your list configuration
+
+Role required: admin
+
+**Procedure**
+
+1.  Open the UX List Menu Configuration page in one of the following ways:
+    -   In UI Builder, go to the **List** page and select the **Configuration** link in the **Config** panel.
+    -   Navigate to **All**, enter `sys_ux_list_menu_config.LIST`, press Enter, and open **CSM/FSM Configurable Workspace List Menu Config**.
+2.  Review the existing list categories and lists, and remove any that aren't relevant to your agents.
+3.  To add a list category, select **New** in the **UX List Categories** section, enter a name, and set the **Order** field.
+4.  To add a list under a list category, select **New** in the **UX Lists** section under that category and fill in the required fields.
+
+## Set audience access for lists
+
+Role required: admin
+
+**Procedure**
+
+1.  Navigate to **All** &gt; **Now Experience Framework** &gt; **Audiences**, or use the **Applicability** link in UI Builder.
+2.  Create an audience for each agent group that needs access to a specific set of lists.
+3.  In UI Builder, open the M2M Applicability List \[sys\_ux\_applicability\_m2m\_list\] and create a list applicability record for each audience and list combination.
 

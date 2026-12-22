@@ -28,7 +28,7 @@ Role required: notify\_admin
 
 3.  Enter your **Auth Token**.
 
-4.  Click **Connect**.
+4.  Select **Connect**.
 
 5.  On the **Advance Voice Features** tab, check the **Detect answering machine**box.
 

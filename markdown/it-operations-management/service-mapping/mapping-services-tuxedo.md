@@ -1,6 +1,6 @@
 ---
-title: Mapping application services containing Oracle Tuxedo platform
-description: Service Mapping can discover application services containing Oracle Tuxedo platform and its components.Map an application service containing an Oracle Tuxedo platform and verify that Service Mapping discovered all Tuxedo components correctly.
+title: Mapping service instances containing Oracle Tuxedo platform
+description: Service Mapping can discover service instances containing Oracle Tuxedo platform and its components.Map a service instance containing an Oracle Tuxedo platform and verify that Service Mapping discovered all Tuxedo components correctly.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/mapping-services-tuxedo.html
 release: brazil
@@ -9,12 +9,16 @@ classification: service-mapping
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Mapping application services containing Oracle Tuxedo platform
+# Mapping service instances containing Oracle Tuxedo platform
 
-Service Mapping can discover application services containing Oracle Tuxedo platform and its components.
+Service Mapping can discover service instances containing Oracle Tuxedo platform and its components.
 
 ## Discovered components
 
@@ -103,11 +107,11 @@ Horizontal and top-down
 Tuxedo Portal pattern
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+</table>**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 
-## Map application services containing Oracle Tuxedo platform
+## Map service instances containing Oracle Tuxedo platform
 
-Map an application service containing an Oracle Tuxedo platform and verify that Service Mapping discovered all Tuxedo components correctly.
+Map a service instance containing an Oracle Tuxedo platform and verify that Service Mapping discovered all Tuxedo components correctly.
 
 ### Before you begin
 
@@ -129,7 +133,7 @@ Role required: service\_mapping\_admin
 
     3.  In the **Name** field, enter a descriptive name for the service instance.
 
-2.  Define the entry point for this application service:
+2.  Define the entry point for this service instance:
 
     1.  Select the **Other Application** tile.
 
@@ -153,7 +157,7 @@ Role required: service\_mapping\_admin
 
         It may take a few minutes.
 
-    2.  Review the application service map.
+    2.  Review the service map.
 
 
 If the mapping result is not as you expected, perform basic troubleshooting.

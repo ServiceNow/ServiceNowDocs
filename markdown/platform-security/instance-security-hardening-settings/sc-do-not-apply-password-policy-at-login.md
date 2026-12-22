@@ -1,5 +1,5 @@
 ---
-title: Do not apply password policy at login \[Updated in Security Center 1.5 and removed in 2.0\]
+title: Do not apply password policy at login
 description: Manage how password complexity is handled in your instance.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-do-not-apply-password-policy-at-login.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [Authentication, Hardening settings, Platform Security]
 ---
 
-# Do not apply password policy at login \[Updated in Security Center 1.5 and removed in 2.0\]
+# Do not apply password policy at login
 
 Manage how password complexity is handled in your instance.
 

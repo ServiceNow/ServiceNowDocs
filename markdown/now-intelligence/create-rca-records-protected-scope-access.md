@@ -9,6 +9,8 @@ last_updated: "2026-03-30"
 reading_time_minutes: 3
 keywords: [AI Data Explorer, Query Generation, RCA, Restricted Caller Access, protected scope]
 breadcrumb: [Enabling access to protected scope apps, Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Approve RCA records for AI Data Explorer and Query Generation protected scope access

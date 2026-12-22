@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with Workplace Analytics, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage Workplace Dashboards
@@ -51,6 +53,8 @@ Use the Workplace Manager dashboard to monitor the space allocation and workplac
 
 
 [View Space Optimization metrics]()
+
+[Analyze space utilization by workplace entity]()
 
 [View Occupancy Dashboard]()
 

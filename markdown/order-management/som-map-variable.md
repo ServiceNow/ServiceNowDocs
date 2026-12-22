@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-map-variable.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-25"
 reading_time_minutes: 1
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Map a custom context variable to a transaction entity
@@ -18,17 +20,19 @@ Associate a custom pricing context variable to a particular transaction entity t
 
 Verify that you're in the appropriate application scope for the transaction type. For example, if you're mapping a context variable for orders, the application scope is Order Management. Use the Globe \[Omitted image "globe-outline-24.svg"\] Alt text: icon in the navigation bar to change the application scope.
 
-Role required: admin
+Role required: sn\_l2c\_core.admin or admin
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Variable Mappings**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select **New**.
+3.  Navigate to **Context Rule Management** &gt; **Variable Mappings**.
 
-4.  In the form, fill in the fields.
+4.  Select **New**.
+
+5.  On the form, fill in the fields.
 
     |Field|Description|
     |-----|-----------|
@@ -38,7 +42,7 @@ Role required: admin
     |Key|Custom context variable. Select the variable from the list of pricing context variables.|
     |Advanced| |
 
-5.  Select **Save**.
+6.  Select **Save**.
 
 
 ## Result

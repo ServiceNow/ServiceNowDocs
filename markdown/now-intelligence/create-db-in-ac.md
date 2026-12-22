@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-09"
 reading_time_minutes: 5
+keywords: [dashboard creation, inline editor, inline dashboard creation]
 breadcrumb: [Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Platform Analytics dashboard with the inline editor
@@ -23,7 +26,7 @@ Role required: Any user with an internal role can create dashboards with the inl
 **Note:**
 
 -   The user must be allowed to create dashboards. By default, anybody with an internal role can create a dashboard, but your organization might restrict this permission.
--   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see .
+-   This task only applies to dashboards created in the in-line editor. To work with dashboards created in UI Builder, see [Technical dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/technical-dashboards.md).
 -   Data visualizations based on table data are automatically shared with users that you share a dashboard with.
 
 ## Procedure

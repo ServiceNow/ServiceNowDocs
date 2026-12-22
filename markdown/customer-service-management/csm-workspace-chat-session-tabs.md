@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace chat session tabs
@@ -213,7 +215,7 @@ When a chat is automatically transferred to another agent or to a queue:-   The 
 </td></tr></tbody>
 </table>If a chat is transferred to a queue, SLA threshold timers and tab colors are applicable to the next agent who picks up the case.
 
-When an agent seeks help from a colleague or manager using the [Agent Whisper](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ci-agent-whisper.md) feature, the SLA threshold timers and tab behavior are applicable only for the owner agent. They don't apply to anyone else participating in the interaction.
+When an agent seeks help from a colleague or manager using the  feature, the SLA threshold timers and tab behavior are applicable only for the owner agent. They don't apply to anyone else participating in the interaction.
 
 ## Configuring the chat session tabs feature
 

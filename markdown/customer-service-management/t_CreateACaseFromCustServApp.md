@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a customer service case
@@ -24,15 +26,15 @@ Role required: sn\_customerservice\_agent, sn\_customerservice\_manager, or admi
 
 1.  Create a case.
 
-<table id="choicetable_dw2_1w3_3kb"><thead><tr><th align="left" id="d251872e76">
+<table id="choicetable_dw2_1w3_3kb"><thead><tr><th align="left" id="d260200e78">
 
 Option
 
-</th><th align="left" id="d251872e79">
+</th><th align="left" id="d260200e81">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d251872e85">
+</th></tr></thead><tbody><tr><td id="d260200e87">
 
 **CRM Workspace**
 
@@ -40,7 +42,7 @@ Description
 
 From the Interaction form, select **Create Case**.
 
-</td></tr><tr><td id="d251872e98">
+</td></tr><tr><td id="d260200e100">
 
 **Platform interface**
 

@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/edit-an-existing-application-using-build-agent.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Use, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Edit an existing application using Build Agent default mode
@@ -44,11 +46,11 @@ You can edit an application with Build Agent in both ServiceNow Studio and the S
 
     \[Omitted image "ba-sns-full-page-chat.png"\] Alt text: ServiceNow Studio home screen with a Build Agent prompt input area, Recents panel, Recent chats panel, and Plans panel listing example plans with statuses.
 
-2.  Display the Build Agent chat panel by selecting the Conversations icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
+2.  Display the Build Agent chat panel by selecting the Chats icon \[Omitted image "ba-sns-otto-nav-icon.png"\] Alt text: in the Navigator panel.
 
-3.  Select **New conversation**.
+3.  Select **New chat**.
 
-    \[Omitted image "ba-sns-new-convo.png"\] Alt text: Build Agent panel with New conversation button highlighted. \[Omitted image ""\] Alt text:
+    \[Omitted image "ba-sns-new-convo.png"\] Alt text: Build Agent panel with New chat button highlighted.
 
 4.  Select **Update an app** in the chat panel.
 
@@ -70,7 +72,7 @@ You can edit an application with Build Agent in both ServiceNow Studio and the S
 
 8.  Review the changes in the Change Log in a tab in ServiceNow Studio and continue iterating to refine the app.
 
-    For more information on the change log, see [Checkpoints and conversation change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-conversational-change-log.md).
+    For more information on the change log, see [Checkpoints and chat change log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ba-conversational-change-log.md).
 
     Review updates to generated tables, flows, and scripts, and preview any user interfaces created in your application. You can interact with the preview to make additional edits, for example, select a button in the **Preview** tab and tell Build Agent to `Change the color of the button to purple`.
 

@@ -8,6 +8,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Connect, Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create external systems
@@ -47,13 +53,15 @@ Role required: admin
 
 ### Procedure
 
-1.  Click the **External Systems** card.
+1.  Navigate to **All** &gt; **Workflow Data Fabric** &gt; **Connect Hub**.
 
-2.  In the **Custom systems** pane, click **Edit** next to the system name.
+2.  Select the **External Systems** card.
 
-3.  Change the system name or icon.
+3.  In the **Custom systems** pane, select **Edit** next to the system name.
 
-4.  Click **Update**.
+4.  Change the system name or icon.
+
+5.  Select **Update**.
 
 
 ## Explore external systems

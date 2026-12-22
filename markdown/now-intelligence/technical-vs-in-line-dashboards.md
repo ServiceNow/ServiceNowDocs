@@ -7,8 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [filter, Platform Analytics, data visualization]
+keywords: [filter, Platform Analytics, data visualization, technical dashboards, inline dashboards]
 breadcrumb: [Technical dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Technical dashboards compared to inline dashboards

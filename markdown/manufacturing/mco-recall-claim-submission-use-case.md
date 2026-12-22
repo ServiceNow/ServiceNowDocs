@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [recall claim, dealer portal, OEM reimbursement]
 breadcrumb: [Recall campaign, MCO core, Explore, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Recall claim submission use case

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing workplace shifts that you own
@@ -28,7 +30,7 @@ Review the workplace reservations and the reservation requests made for the shif
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

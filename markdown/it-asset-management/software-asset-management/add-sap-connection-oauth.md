@@ -8,8 +8,11 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
+keywords: [SAP connection OAuth 2.0, establish SAP connection, SAP connection profile, OAuth access token, SAP connection setup, MID Server, SAP data pull, SAP license management]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Establish an SAP connection using OAuth 2.0
@@ -20,8 +23,8 @@ Create a connection profile to establish a connection between your SAP system an
 
 Before establishing a connection between SAP and your ServiceNow instance, make sure that the following conditions are met:
 
--   Verify if your SAP system network is accessible to external applications like ServiceNow.
--   If external connections are blocked, install a MID Server. A MID Server enables communication and data movement between a ServiceNow instance and external applications or data sources. For instructions, see [Installing the MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-installation.md).
+-   Your SAP system network must be accessible to external applications like ServiceNow.
+-   If external connections are blocked, a MID Server must be installed. A MID Server enables communication and data movement between a ServiceNow instance and external applications or data sources. For instructions, see [Installing the MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-installation.md).
 
 If you already have a MID Server installed in the network and connected to your ServiceNow instance, this SAP connection automatically uses it.
 
@@ -47,7 +50,7 @@ Name
 
 </td><td>
 
-Name of connection profile.
+Name of the connection profile.
 
 </td></tr><tr><td>
 
@@ -92,7 +95,7 @@ OAuth Client Secret
 Client secret for your SAP connection.
 
 </td></tr></tbody>
-</table>    **Note:** You can get the OAuth Client ID and Client Secret at the time of registering your SAP application.
+</table>    **Note:** You can get the OAuth Client ID and Client Secret when you register your SAP application.
 
 3.  Select **Submit**.
 
@@ -202,7 +205,7 @@ Fetch roles
 
 </td><td>
 
-Controls the data pull from SAP for roles data.
+Controls the data pull from SAP for roles data.**Note:** To fetch roles data from the SAP system, set this field to true.
 
 </td></tr><tr><td>
 
@@ -210,7 +213,7 @@ Fetch engine usage
 
 </td><td>
 
-Controls the data pull from SAP for engine usage data.
+Controls the data pull from SAP for engine usage data. **Note:** To fetch engine usage data from the SAP system, set this field to true.
 
 </td></tr><tr><td>
 
@@ -218,7 +221,7 @@ Fetch digital access usage
 
 </td><td>
 
-Controls the data pull from SAP for digital access usage data.
+Controls the data pull from SAP for digital access usage data. **Note:** To fetch digital access usage data from the SAP system, set this field to true.
 
 </td></tr><tr><td>
 
@@ -226,7 +229,7 @@ Fetch activity
 
 </td><td>
 
-Controls the data pull from SAP for user activity and web activity data.
+Controls the data pull from SAP for user activity and web activity data.**Note:** To fetch activity data from the SAP system, set this field to true.
 
 </td></tr><tr><td>
 
@@ -234,7 +237,7 @@ Fetch user transactions
 
 </td><td>
 
-Controls the data pull from SAP for user transaction activity data.
+Controls the data pull from SAP for user transaction activity data.**Note:** To fetch user transactions data from the SAP system, set this field to true.
 
 </td></tr></tbody>
 </table>5.  Generate an access token by selecting the **Get OAuth Token** related link.
@@ -243,7 +246,7 @@ Controls the data pull from SAP for user transaction activity data.
 
     1.  Log in using your SAP credentials.
 
-    2.  In the Access Permission Request dialog box, select **Allow** for the scopes that you had added during the application registry.
+    2.  In the Access Permission Request dialog box, select **Allow** for the scopes that you added during the application registration.
 
         A message is displayed on the SAP Connection form indicating that the OAuth refresh token is available.
 
@@ -253,19 +256,19 @@ Controls the data pull from SAP for user transaction activity data.
 
 7.  Send a request to the custom ABAP program to collect the SAP data into the custom tables again by selecting the **Refresh data in SAP** related link.
 
-8.  If the SAP data you pulled is corrupted, view current data by selecting the **Pull all SAP Data to ServiceNow** related link.
+    The request schedules the [background jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-integration-architecture.md) that run in the SAP system. After you upgrade to Brazil or a later release, this step and the next step populate the deployment type value for each SAP user.
 
-    SAP data is scheduled to be pulled regularly.
+8.  Pull the latest SAP data to ServiceNow by selecting the **Pull all SAP Data to ServiceNow** related link.
 
-9.  Update connection information by selecting the **Update connection** related link.
+    After you upgrade to Brazil or a later release, run this step after the **Refresh data in SAP** step so that reconciliation picks up the deployment type value. SAP data is scheduled to be pulled regularly.
 
-10. Select **Submit**.
+9.  Select **Submit**.
 
-11. View SAP clients in the **SAP Clients** related list.
+10. View SAP clients in the SAP Clients related list.
 
     The SAP clients are generated when SAP data is pulled during the scheduled job.
 
-12. Select **Update**.
+11. Select **Update**.
 
 
 ## Result
@@ -285,7 +288,9 @@ You can start creating software models and entitlements.
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -308,8 +313,6 @@ You can start creating software models and entitlements.
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 
 [Publisher overview for SAP in the Software Asset Workspace]()
 

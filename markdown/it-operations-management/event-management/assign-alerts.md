@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Assigning and managing alerts, Express List, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign alerts in Express List
@@ -38,15 +40,15 @@ Role required: evt\_mgmt\_operator, evt\_mgmt\_admin
 
 5.  Perform one of the following actions.
 
-<table id="choicetable_qy3_vpd_qbc"><thead><tr><th align="left" id="d633354e135">
+<table id="choicetable_qy3_vpd_qbc"><thead><tr><th align="left" id="d653819e137">
 
 Assignment
 
-</th><th align="left" id="d633354e138">
+</th><th align="left" id="d653819e140">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d633354e144">
+</th></tr></thead><tbody><tr><td id="d653819e146">
 
 **Yourself**
 
@@ -54,7 +56,7 @@ Actions
 
 Select **Assign to you** and then select **OK**.
 
-</td></tr><tr><td id="d633354e159">
+</td></tr><tr><td id="d653819e161">
 
 **Someone else**
 
@@ -66,7 +68,7 @@ Select **Assign to you** and then select **OK**.
 4.  Select the **Assign &lt;number&gt; alerts** button.
 
 
-</td></tr><tr><td id="d633354e195">
+</td></tr><tr><td id="d653819e197">
 
 **Assignment group**
 

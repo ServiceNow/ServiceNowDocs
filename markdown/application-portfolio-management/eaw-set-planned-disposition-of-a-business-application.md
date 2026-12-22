@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use bubble chart view, Working with application rationalization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Use bubble chart view, Working with application rationalization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set the planned disposition of a business application
@@ -32,15 +34,15 @@ Setting the planned disposition of a business application results in better data
 
 4.  Select the bubble for the relevant application that you want to set the planned disposition for and perform the following.
 
-<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d48921e94">
+<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d48322e96">
 
 Bubble type
 
-</th><th align="left" id="d48921e97">
+</th><th align="left" id="d48322e99">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d48921e103">
+</th></tr></thead><tbody><tr><td id="d48322e105">
 
 **Single bubble**
 
@@ -51,7 +53,7 @@ Action
 
 \[Omitted image "bubble-chart-menu-set-planned-disposition.png"\] Alt text: Set planned disposition button highlighted.
 
-</td></tr><tr><td id="d48921e141">
+</td></tr><tr><td id="d48322e143">
 
 **Grouped bubble**
 

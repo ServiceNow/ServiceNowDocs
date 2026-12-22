@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 1
-breadcrumb: [Assign roles, Configuring Impact, Impact]
+breadcrumb: [Assign roles, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Create a development team

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Assess a trainee, Coaching your trainee, Training agents using Coaching with Learning, Coaching, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign skills after completing an assessment
@@ -30,15 +32,15 @@ The coaching assessments generated from coaching opportunities award the skills 
 
 1.  Associate skills with coaching assessment or opportunities.
 
-<table id="choicetable_nyk_yw3_shb"><thead><tr><th align="left" id="d336314e59">
+<table id="choicetable_nyk_yw3_shb"><thead><tr><th align="left" id="d190991e61">
 
 To
 
-</th><th align="left" id="d336314e62">
+</th><th align="left" id="d190991e64">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d336314e68">
+</th></tr></thead><tbody><tr><td id="d190991e70">
 
 **Associate skills with coaching opportunities**
 
@@ -51,7 +53,7 @@ Do this
 5.  In the **Skill level** field, select the lookup icon and select the skill level for this opportunity.
 
 
-</td></tr><tr><td id="d336314e116">
+</td></tr><tr><td id="d190991e118">
 
 **Associate skills with coaching assessments**
 
@@ -64,7 +66,7 @@ Do this
 5.  In the **Skill level** field, select the lookup icon and select the skill level for this assessment.
 When the assessment is complete, the skill is automatically added for the trainee.
 
-</td></tr><tr><td id="d336314e163">
+</td></tr><tr><td id="d190991e165">
 
 **Associate skills with course items**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Create planning scenarios, Scenario Planning for PPM, Portfolio Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Select demands and projects for portfolio planning
@@ -32,15 +34,15 @@ You can perform a what-if analysis by including or excluding demands or projects
 
 1.  Navigate to Portfolio Planning Workbench from either of two starting points.
 
-<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d163671e86">
+<table id="choicetable_xfs_1fh_jlb"><thead><tr><th align="left" id="d166884e88">
 
 Location
 
-</th><th align="left" id="d163671e89">
+</th><th align="left" id="d166884e91">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d163671e95">
+</th></tr></thead><tbody><tr><td id="d166884e97">
 
 **From application navigator**
 
@@ -50,7 +52,7 @@ Steps
 2.  From the **Portfolio** choice list, select the portfolio that you want to perform the planning for.
 
 
-</td></tr><tr><td id="d163671e131">
+</td></tr><tr><td id="d166884e133">
 
 **From the portfolio list**
 

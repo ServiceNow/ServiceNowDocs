@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Creating a cloud account, Use, Cloud Account Management, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Approve a cloud account request
@@ -26,19 +28,17 @@ Approvers don't have access to the Cloud Workspace home page. As an approver, yo
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure**.
+1.  Navigate to **All** &gt; **Cloud Workspace** &gt; **Manage and Configure** &gt; **Requests** &gt; **Pending approvals**.
 
-2.  Select **Requests** &gt; **Pending approvals**.
+2.  Review the request and select **Approve** or **Deny**.
 
-3.  Review the request and select **Approve** or **Deny**.
-
-4.  Confirm your decision.
+3.  Confirm your decision.
 
     The following email notifications are sent:
 
-    -   SA Approved Notification: Sent to the requester when the request is approved for provisioning.
-    -   Approved Notification: Sent to the ITOM CW Admin Group when the request is approved for provisioning.
-    -   Denied Notification: Sent to the requester when the request is denied.
+    -   SA Approved Notification: sent to the requester when the request is approved for provisioning.
+    -   Approved Notification: sent to the ITOM CW Admin Group when the request is approved for provisioning.
+    -   Denied Notification: sent to the requester when the request is denied.
 
 **Parent Topic:**[Creating a cloud account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/cloud-account-management/creating-an-account.md)
 

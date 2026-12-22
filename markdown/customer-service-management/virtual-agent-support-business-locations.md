@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Create a business organization, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Create a business organization, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Virtual Agent support for business organizations
@@ -22,7 +24,7 @@ Before your staff members can use a pre-chat survey to initiate a chat, your adm
 
 You must also assign the service organization contributor \(sn\_customerservice.service\_organization\_contributor\) and location manager \(sn\_customerservice.svc\_location\_manager\_core\) roles to the staff members using the pre-survey chat feature.
 
-Let's say that a staff member with the correct role fills out a pre-chat survey on the Business Organization Support Portal. The chat is then assigned to a customer service agent or Virtual Agent via the advanced work assignment \(AWA\) routing. To learn more about AWA, see [Exploring Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-overview.md).
+Let's say that a staff member with the correct role fills out a pre-chat survey on the Business Organization Support Portal. The chat is then assigned to a customer service agent or Virtual Agent via the advanced work assignment \(AWA\) routing. To learn more about AWA, see .
 
 Before entering into a chat conversation with the staff member, the assigned agent reviews the context of the case so that agents know how to handle the case.
 
@@ -34,7 +36,7 @@ The pre-chat survey isn't displayed for service organization contributors who ar
 
 The business organizations \(formerly business locations\) that are listed in the pre-chat configuration are limited to the locations that are assigned to the business location manager. You can't select a child business organization.
 
-To learn more about the configuration of the pre-chat surveys, see [\(Legacy\) Define pre-chat survey configurations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-pre-chat-surveys.md).
+To learn more about the configuration of the pre-chat surveys, see .
 
 **Related topics**  
 

@@ -12,6 +12,9 @@ reading_time_minutes: 2
 keywords: [similar records prediction model, Task Intelligence for ITSM, similar incidents, similar change requests, similar problems, major incident recommendation, machine learning model, prediction model setup, model training, model deployment, Service Operations Workspace, recommended actions, similarity-based models]
 audience: administrator
 breadcrumb: [Create a similar records prediction model, Manage, Task Intelligence for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Configuration
 ---
 
 # Set up similar records prediction model

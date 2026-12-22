@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Trello
@@ -79,15 +85,15 @@ If you’re using Software Asset Workspace, the option to create the Trello inte
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d71269e386">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d72802e392">
 
 Interface
 
-</th><th align="left" id="d71269e389">
+</th><th align="left" id="d72802e395">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d71269e395">
+</th></tr></thead><tbody><tr><td id="d72802e401">
 
 **Core UI**
 
@@ -98,7 +104,7 @@ Action
 3.  Select **Trello Enterprise Integration Profile**.
 
 
-</td></tr><tr><td id="d71269e437">
+</td></tr><tr><td id="d72802e443">
 
 **Software Asset Workspace**
 

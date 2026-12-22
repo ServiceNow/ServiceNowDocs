@@ -1,5 +1,5 @@
 ---
-title: Configure Exception Management for Security Exposure Management
+title: Configure Exception Management for Unified Security Exposure Management
 description: When your organization can't comply with a vulnerability management or security policy, standard, or guideline, you can request an exception. Exception management entails requesting, reviewing, approving, or rejecting exceptions to a finding or remediation task \(RT\) that can't be remediated according to the policy.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/sem-configure-exp-mngmt-vr.html
@@ -8,9 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Configure Exception Management for Security Exposure Management
+# Configure Exception Management for Unified Security Exposure Management
 
 When your organization can't comply with a vulnerability management or security policy, standard, or guideline, you can request an exception. Exception management entails requesting, reviewing, approving, or rejecting exceptions to a finding or remediation task \(RT\) that can't be remediated according to the policy.
 

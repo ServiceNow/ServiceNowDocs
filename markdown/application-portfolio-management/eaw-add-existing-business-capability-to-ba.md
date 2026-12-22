@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add a business capability to a business application
@@ -36,15 +38,15 @@ Role required: sn\_apm.apm\_user
 
 8.  In the Add business capabilities window, add the relevant business capabilities or particular sub capabilities.
 
-<table id="choicetable_dsh_sns_dfc"><thead><tr><th align="left" id="d115984e148">
+<table id="choicetable_dsh_sns_dfc"><thead><tr><th align="left" id="d112110e150">
 
 Options
 
-</th><th align="left" id="d115984e151">
+</th><th align="left" id="d112110e153">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d115984e157">
+</th></tr></thead><tbody><tr><td id="d112110e159">
 
 **Add parent business capabilities to the business application**
 
@@ -56,7 +58,7 @@ In the **Available items** box, select the check box next to a business capabili
 
  \[Omitted image "business-capability-added-to-ba.png"\] Alt text: Selected business capabilities that are to be added to the business application.
 
-</td></tr><tr><td id="d115984e185">
+</td></tr><tr><td id="d112110e187">
 
 **Add specific sub capabilities to the business application**
 

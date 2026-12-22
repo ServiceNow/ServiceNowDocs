@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Work with journeys in Employee Center, Use, Journey designer, Employee Journey Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Journey view for an employee
@@ -17,6 +19,8 @@ breadcrumb: [Work with journeys in Employee Center, Use, Journey designer, Emplo
 As an employee with journeys in Journey designer, view your journey overview and tasks associated with that journey in Employee Center.
 
 The Journeys page on Employee Center portal provides you with a bird's eye view of all your journeys, your team's journeys, involved journeys, and other information.
+
+**Note:** When a user is both the employee and Journey owner on a journey or lifecycle event case, employee view takes precedence.
 
 ## Journey overview
 

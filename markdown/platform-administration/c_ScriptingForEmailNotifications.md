@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/platform-administration/c\_Scri
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [email scripts]
 breadcrumb: [Create an email notification, Email and SMS notifications, System notifications, Notifications, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Scripting for email notifications

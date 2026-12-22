@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/e
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Mastercard, Integrate, Financial Services Operations \(FSO\)]
+reading_time_minutes: 1
+breadcrumb: [Mastercard dispute processing, Dispute Management, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Financial Services Operations Integration with Mastercard
@@ -21,8 +23,6 @@ Financial Services Operations Integration with Mastercard helps manage disputes 
 You can find more information about the Mastercard Spoke actions and setup details in the [Mastercard Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mastercard-spoke.md) documentation.
 
 The application includes predefined subflows for common use cases, and you can extend them to meet custom requirements. Its adapter layer simplifies the connection to dispute workflows, helping you resolve cases faster and more accurately.
-
-**Important:** The Financial Services Operations Integration with Mastercard provides predefined subflows. However, these subflows are not yet integrated with the Workspace.
 
 ## Use Mastercard Spoke actions and APIs
 
@@ -48,6 +48,6 @@ The Mastercard Spoke includes actions that use Mastercom APIs to automate key di
 To learn more about configuring Financial Services Operations Integration with Mastercard, see:
 
 -   [Mastercard Spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/mastercard-spoke.md)
--   [Configuring Financial Services Operations Integration with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/configuring-financial-services-operations-integration-with-mastercard.md)
+-   [Install Financial Services Operations Integration with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/install-financial-services-operations-integration-with-mastercard.md)
 -   [Components installed with the Financial Services Operations Integration with Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/components-installed-with-the-financial-services-operations-integration-with-mastercard.md)
 

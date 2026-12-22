@@ -9,6 +9,8 @@ last_updated: "2026-10-29"
 reading_time_minutes: 3
 keywords: [Exploring, Now Assist, ServiceNow AI Platform, Generative AI, GenAI, framework]
 breadcrumb: [AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring AI Admin Hub

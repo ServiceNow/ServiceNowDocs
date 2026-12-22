@@ -1,18 +1,20 @@
 ---
 title: Value templates
-description: Value templates define how Control Tower calculates the productivity value of an AI system. Each template captures a persona, usage indicators, a time value type, and a quality score.
+description: Value templates define how Super Intelligence Control Tower calculates the productivity value of an AI system. Each template captures a persona, usage indicators, a time value type, and a quality score.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mv-value-templates.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 4
 breadcrumb: [Value, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Value templates
 
-Value templates define how Control Tower calculates the productivity value of an AI system. Each template captures a persona, usage indicators, a time value type, and a quality score.
+Value templates define how Super Intelligence Control Tower calculates the productivity value of an AI system. Each template captures a persona, usage indicators, a time value type, and a quality score.
 
 ## Value template overview
 
@@ -46,13 +48,16 @@ Value templates provide the following benefits:
 
 A value template combines the following elements to produce a value calculation:
 
--   **Usage indicators:** A set of out-of-the-box indicators measures execution counts, including agent execution, use case execution, skill execution, worker execution, and execution from third-party systems. Each indicator reads the table where those executions are stored.
--   **Time value type:** Sets how time saved is calculated. Select an indicator to derive time saved from usage, or select a constant to apply a fixed baseline that you define.
--   **Quality score:** Represents the quality of each execution. You can apply a constant value, such as 50 percent or 70 percent, or derive the score from observability performance evaluation. When an AI system has no quality score, the value defaults to 50 percent, which you can overwrite.
+-   Usage indicators: A set of default indicators measures execution counts, including agent execution, use case execution, skill execution, worker execution, and execution from third-party systems. Each indicator reads the table where those executions are stored.
+-   Time value type: Sets how time saved is calculated. Select an indicator to derive time saved from usage, or select a constant to apply a fixed baseline that you define.
+-   Quality score: Represents the quality of each execution. You can apply a constant value, such as 50 percent or 70 percent, or derive the score from observability performance evaluation. When an AI system has no quality score, the value defaults to 50 percent, which you can overwrite.
+-   AI system type \(optional\): Specify the AI system type that you want to work with, such as agentic AI or generative AI. This ensures that only the indicators and AI systems for that type are available when you create value metrics in the template.
 
-Two out-of-the-box indicators calculate time saved: one captures the read and write token counts and computes the total time saved, and one counts each consumed assist as one minute saved. When neither indicator fits, you can define a constant baseline, such as five minutes saved per incident summarization, based on your own assessment.
+Two default indicators calculate time saved: one captures the read and write token counts and computes the total time saved, and one counts each consumed assist as one minute saved. When neither indicator fits, you can define a constant baseline, such as five minutes saved per incident summarization, based on your own assessment.
 
 When the time value type uses the quality score, Control Tower reads the score from observability. Observability runs a performance evaluation for each AI agent and AI system against production data.
+
+**Note:** A quality score derived from observability requires observability on your instance. If observability isn't available, for example in regulated markets, the Quality score option isn't available when you create a value template. Use a constant quality value instead.
 
 The template elements combine into the productivity value using the following formula: **Productivity = Usage × Time Saved per invocation × Acceptance Rate**. The acceptance rate is the percentage of AI-generated outputs that end users accept, and it corresponds to the quality-score factor. It can be a constant, such as 50 percent, or a Performance Analytics \(PA\) indicator. For the full formula, the metric definitions, and a worked example, see [Value calculation formula and metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mv-value-calculation-formula-metrics.md).
 
@@ -79,4 +84,5 @@ Consider the following when you work with value templates:
 -   Each deployed AI system must have one published value template so that value calculation continues without interruption.
 -   You can create a published template for each persona, such as agent or requester. At least one published template must remain mapped to the AI system.
 -   A value job runs each night and calculates usage for the previous day, so the Value dashboard shows the value from the previous day.
+-   A formula built for one AI system type usually doesn't apply to another. Create a separate template for each AI system type, unless the template is valid for more than one type.
 

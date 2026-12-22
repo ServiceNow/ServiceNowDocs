@@ -156,7 +156,7 @@ Executing desktop actions
 **Related topics**  
 
 
-[Create Task Mining project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-task-mining-project.md)
+[Create Task Mining project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-task-mining-project.md)
 
 [Create a Task Mining project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-task-mining-projects.md)
 

@@ -1,6 +1,6 @@
 ---
 title: Problem Management in Service Operations Workspace
-description: When you have recurring incidents or a major incident, you can create a problem to identify the root cause of the incidents and help prevent them from happening again. Use Service Operations Workspace to manage problems through their life cycle, share workarounds or fixes with related incidents, and create known error articles to help deflect incidents.
+description: Create a problem to find the root cause of recurring or major incidents, and manage problems, workarounds, and known error articles in Service Operations Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/problem-sow.html
 release: brazil
@@ -8,13 +8,15 @@ product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 5
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Problem Management in Service Operations Workspace
 
-When you have recurring incidents or a major incident, you can create a problem to identify the root cause of the incidents and help prevent them from happening again. Use Service Operations Workspace to manage problems through their life cycle, share workarounds or fixes with related incidents, and create known error articles to help deflect incidents.
+Create a problem to find the root cause of recurring or major incidents, and manage problems, workarounds, and known error articles in Service Operations Workspace.
 
 \[Omitted image "problem-sow.png"\] Alt text: Problem record in Service Operations Workspace
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [custom hardware lifecycle, custom consumable lifecycle, internal hardware lifecycle, internal consumable lifecycle]
 breadcrumb: [Calculated lifecycle templates, Repair and maintenance, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an internal lifecycle in the Hardware Asset Workspace
@@ -31,15 +33,15 @@ Beyond approximated and calculated lifecycles, Hardware Asset Management support
 
 2.  Open the create lifecycle form for the hardware model or consumable model record.
 
-<table id="choicetable_z1b_lpx_jjc"><thead><tr><th align="left" id="d173838e97">
+<table id="choicetable_z1b_lpx_jjc"><thead><tr><th align="left" id="d177242e99">
 
 Option
 
-</th><th align="left" id="d173838e100">
+</th><th align="left" id="d177242e102">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d173838e106">
+</th></tr></thead><tbody><tr><td id="d177242e108">
 
 **Open the __Hardware Model Lifecycles__ tab**
 
@@ -52,7 +54,7 @@ Description
 
 The Create New Hardware Model Lifecycle form is displayed.
 
-</td></tr><tr><td id="d173838e144">
+</td></tr><tr><td id="d177242e146">
 
 **Open the __Consumable Lifecycles__ tab**
 

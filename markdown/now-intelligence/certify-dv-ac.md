@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-keywords: [Certify a data visualization]
+keywords: [data visualization certification, company-approved visualizations]
 breadcrumb: [Edit a data visualization in the library, Share, edit, or delete, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Certify a data visualization in the Visualization Designer

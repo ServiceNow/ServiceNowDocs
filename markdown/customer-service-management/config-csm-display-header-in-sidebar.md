@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Set up CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Display the form ribbon and form header secondary values in the Contextual side panel
@@ -47,15 +49,15 @@ These properties can operate independently. For example, you can display the for
 
 3.  In the **Value** field for the selected property, enter one of the following values.
 
-<table id="choicetable_rz1_21k_npb"><thead><tr><th align="left" id="d58847e170">
+<table id="choicetable_rz1_21k_npb"><thead><tr><th align="left" id="d60064e172">
 
 Value
 
-</th><th align="left" id="d58847e173">
+</th><th align="left" id="d60064e175">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d58847e179">
+</th></tr></thead><tbody><tr><td id="d60064e181">
 
 **header**
 
@@ -65,7 +67,7 @@ Displays the selected component in the following location: -   Ribbon: at the to
 -   Secondary values: at the top of the record, in the form header below the primary value.
 
 
-</td></tr><tr><td id="d58847e196">
+</td></tr><tr><td id="d60064e198">
 
 **sidebar**
 

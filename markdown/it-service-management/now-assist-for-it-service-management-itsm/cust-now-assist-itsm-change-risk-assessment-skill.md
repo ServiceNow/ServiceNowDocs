@@ -7,10 +7,12 @@ release: brazil
 product: Now Assist for IT Service Management \(ITSM\)
 classification: now-assist-for-it-service-management-itsm
 topic_type: task
-last_updated: "2026-07-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
 keywords: [Now Assist, generative AI, change risk assessment, AI Risk Data Sources, answer generator]
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize the change risk assessment answer generator skill
@@ -33,6 +35,18 @@ The answer generator skill is active by default and requires no activation. You 
     -   Active change tasks linked to change request
     -   Outages linked to change request
 -   **Change request fields**: The skill reads a fixed set of fields from the change request record. Add or remove fields by updating a system property.
+
+## Skill data access
+
+The answer generator skill accesses data by inheriting the roles of the user who runs the skill, as specified in Skill Data Access. By default, Skill Data Access specifies the `sn_change_write` and `change_manager` roles. The skill uses only the roles specified in Skill Data Access, even when the user has additional roles.
+
+To retrieve the risk assessment and its questions, the skill must be able to read the following tables:
+
+-   Assessment Instance \[asmt\_assessment\_instance\]
+-   Metric \[asmt\_metric\]
+-   Metric Definition \[asmt\_metric\_definition\]
+
+If custom ACLs on these tables restrict read access for the `sn_change_write` or `change_manager` role, add a role that can read these tables to Skill Data Access. The user who runs the skill must have that role so that the skill can inherit it.
 
 ## Procedure
 

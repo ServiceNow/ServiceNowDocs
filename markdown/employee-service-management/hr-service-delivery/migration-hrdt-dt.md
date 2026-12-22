@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [HR Documents, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Migrating from HR Document Templates to Document Templates

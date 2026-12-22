@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Zoom
@@ -152,15 +158,15 @@ If you’re using Software Asset Workspace, the option to create the Zoom Workpl
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d74367e619">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d75923e625">
 
 Interface
 
-</th><th align="left" id="d74367e622">
+</th><th align="left" id="d75923e628">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d74367e628">
+</th></tr></thead><tbody><tr><td id="d75923e634">
 
 **Core UI**
 
@@ -171,7 +177,7 @@ Action
 3.  Select **Zoom Integration Profile**.
 
 
-</td></tr><tr><td id="d74367e671">
+</td></tr><tr><td id="d75923e677">
 
 **Software Asset Workspace**
 

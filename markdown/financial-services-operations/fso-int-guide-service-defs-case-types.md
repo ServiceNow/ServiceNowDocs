@@ -8,7 +8,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [service definitions, case types, banking applications, financial services]
-breadcrumb: [Using case types and service definitions in FSO, Developer resources, Financial Services Operations \(FSO\)]
+breadcrumb: [Using case types and service definitions in FSO, Developer resources, Reference, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Banking &amp; wealth service definition and case type relationships

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [warranty claim summarization]
 breadcrumb: [Repair claim, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize fraudulent claim detection using agents
@@ -39,7 +41,7 @@ The App Anomaly Detection Rule \[com.sn\_anomaly\_detect\] framework identifies 
 -   Document mismatch: Detects claims with mismatched or incomplete supporting documents.
 -   Threshold based approval: Detects repair claims that exceed threshold limits that have been specified for the causal parts.
 -   Inflated claim: Detects if the claim amount is significantly greater than the average claim amount for similar claims.
--   Cross validation: Compares a repair claim's charges against the pre-authorization request or recall campaign it originates from. Claims that fall outside the configured tolerance are flagged for manual review.
+-   Cross validation: Compares a repair claim's charges against the pre-authorization request or recall campaign it originates from. Claims that fall outside the configured tolerance receive the suggested action configured on the cross-validation rule, such as suggested for review or reject.
 
 Use case 1: Dealer submits repair claim with image.
 

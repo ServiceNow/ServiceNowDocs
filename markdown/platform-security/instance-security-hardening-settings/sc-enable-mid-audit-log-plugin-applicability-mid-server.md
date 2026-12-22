@@ -7,8 +7,8 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-11-23"
+reading_time_minutes: 2
 breadcrumb: [Error handling and logging, Hardening settings, Platform Security]
 ---
 
@@ -16,13 +16,18 @@ breadcrumb: [Error handling and logging, Hardening settings, Platform Security]
 
 The MID Server command audit log records details such as the command name, command hash, name of credential used, and execution status.
 
-The MID Server command audit log tracks details such as the command name, command hash, name of credential used and execution status. When enabled, users with the **agent\_security\_admin** role can view these logs in the MID Server Command Audit Logs \[ecc\_agent\_command\_audit\_log\] table. Navigate to **All** &gt; **MID Server** &gt; **Audit Logs** &gt; **Command Audit Logs** to see this table.
+The MID Server command audit log tracks details such as the command name, command hash, name of credential used, and execution status. When command audit logging is enabled, users with the **agent\_security\_admin** role can view these logs in the MID Server Command Audit Logs \[ecc\_agent\_command\_audit\_log\] table. To view this table, navigate to **All** &gt; **MID Server** &gt; **Audit Logs** &gt; **Command Audit Logs**.
 
-Set **mid.log.command\_audit.enable** property to **true** in the MID Server Properties \[ecc\_agent\_property\] table for each MID Server to turn on auditing for commands run by the MID Server.
+To enable MID Server command audit logging:
 
-For more details on setting this property, see [MID Server command audit log](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-audit-log.md).
+1.  In the Management, Instrumentation, and Discovery \(MID\) Server Properties \[ecc\_agent\_property\] table, set the **mid.log.command\_audit.enable** property to `true`.
+    -   To apply the setting to all MID Servers, leave the **MID Server** field blank on the property record.
+    -   To apply the setting to an individual MID Server, select that MID Server in the **MID Server** field.
+2.  If any individual MID Server has its own **mid.log.command\_audit.enable** property record, confirm that it isn't set to `false`. A MID Server-specific value takes precedence over the global setting.
 
-For information about MID Servers and how they work, see [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md).
+For more details on setting this property, see .
+
+For information about MID Servers and how they work, see .
 
 ## More information
 
@@ -97,12 +102,12 @@ Security risk
 </td><td>
 
 -   Severity score: 4.4
--   CVSS score: Medium
--   Security risk details: In the event of security investigation, this table can be used by incident response teams to audit the commands run on the MID Server. Without this log, there might not be sufficient details to respond to situations such as unauthorized account use.
+-   CVSS rating: Medium
+-   Security risk details: During a security investigation, incident response teams can use this table to audit the commands that were run on the MID Server. Without this log, there might not be enough detail to respond to situations such as unauthorized account use.
 
 </td></tr><tr><td>
 
-Functional Impact
+Functional impact
 
 </td><td>
 
@@ -114,7 +119,11 @@ Dependencies and prerequisites
 
 </td><td>
 
-This setting only applies to instances using an active Management, Instrumentation, and Discovery \(MID\) Server. A MID Server enables communication and movement of data between a ServiceNow instance and external applications, data sources, and services. Setting up a MID Server requires downloading the MID Server package on a Linux or Windows host, setting up the connection with the given ServiceNow instance and configuring additional settings. Information and references can be found at [MID Server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mid-server-landing.md). After it has been set up, a MID Server appears as a record in the MID Servers \[ecc\_agent\] table on connecting instance.
+This setting only applies to instances using a Management, Instrumentation, and Discovery \(MID\) Server. A MID Server enables communication and movement of data between a ServiceNow instance and external applications, data sources, and services.
+
+ To set up a MID Server, you download the MID Server package on a Linux or Windows host, set up the connection with the given ServiceNow instance, and configure additional settings. For more information, see .
+
+ To confirm that your instance uses a MID Server, check the MID Servers \[ecc\_agent\] table.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Error handling and logging](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-error-handling-logging.md)

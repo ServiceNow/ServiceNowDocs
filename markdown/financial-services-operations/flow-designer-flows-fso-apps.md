@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/f
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Flows, Configure, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Designer flows for Financial Services Operations applications
@@ -75,28 +77,32 @@ Claim work notes - updates for settlement
 
 </td></tr><tr><td>
 
-Financial Services Payment Operations
-
-</td><td>
-
--   Beneficiary Claim Non-Receipt – Inquiry task
--   Claim Flow – External Refund
--   Claim Follow-up
--   Update Inquiry case via Reply
--   Update Debit Approval via Reply
-
-</td></tr><tr><td>
-
 Financial Services Card Operations
 
 </td><td>
 
--   New Credit Card
--   Increase Credit Limit
--   Decrease Credit Limit
--   Close Credit Card
+-   ACH Dispute Transaction
 -   Block Credit Card
+-   Card Disputes Chargeback
+-   Card Disputes Investigation
+-   Create Dispute Transaction and Update Amount
+-   Create Intake on Case Creation or Review Stage
+-   Close Credit Card
+-   Decrease Credit Limit
+-   Derive and Update Disputes Service Case Priority
+-   Dispute Transaction
+-   Evaluate and Create Document Verification Tasks
+-   Evaluate Chargeback Dispute Reason Code for Dispute Transaction
+-   Immediate Final Credit Investigation
+-   Increase Credit Limit
+-   New Credit Card
+-   Mastercard Card Dispute Transaction - Chargeback
+-   Mastercard Card Dispute Transaction - Investigation
+-   Populate Card Provider
+-   Process Manager Approval
 -   Unblock Credit Card
+-   Visa Card Dispute Transaction - Chargeback
+-   Visa Card Dispute Transaction - Investigation
 
 </td></tr><tr><td>
 
@@ -105,6 +111,25 @@ Financial Services Complaint Management
 </td><td>
 
 Complaint Service Flow
+
+</td></tr><tr><td>
+
+Financial Services Credit Operations
+
+</td><td>
+
+-   Covenant Business
+-   Covenant Personal
+-   Loan Restructure Proposal Personal
+-   Loan Restructure Proposal Business
+
+</td></tr><tr><td>
+
+Financial Services Operations Core
+
+</td><td>
+
+Document Classification and Extraction
 
 </td></tr><tr><td>
 
@@ -134,16 +159,51 @@ These flows are available as subflows.
 
 </td></tr><tr><td>
 
-Financial Services Loan Operations
+Financial Services Operations Integration with Visa
+
+</td><td>
+
+Visa Queue Scheduler Flow
+
+</td></tr><tr><td>
+
+Financial Services Business Loan Operations
+
+</td><td>
+
+-   Loan Deferment
+-   Loan Drawdown
+-   Loan Forgiveness
+-   Loan Missed Installment Repayment - Business
+-   Loan Restructure - Business
+-   Loan Rollover
+-   Loan Write Off
+-   Partial Prepayment
+
+</td></tr><tr><td>
+
+Financial Services Personal Loan Operations
 
 </td><td>
 
 -   Loan Deferment
 -   Loan Forgiveness
 -   Loan Missed Installment Repayment
+-   Loan Partial Prepayment
 -   Loan Restructure
 -   Loan Write Off
--   Partial Prepayment
+
+</td></tr><tr><td>
+
+Financial Services Payment Operations
+
+</td><td>
+
+-   Beneficiary Claim Non-Receipt – Inquiry task
+-   Claim Flow – External Refund
+-   Claim Follow-up
+-   Update Inquiry case via Reply
+-   Update Debit Approval via Reply
 
 </td></tr><tr><td>
 

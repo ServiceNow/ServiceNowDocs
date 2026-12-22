@@ -1,20 +1,22 @@
 ---
-title: Event Management tag based alert grouping definition form
-description: The form for creating or modifying a tag based alert clustering definition displays detailed information about the definition.
+title: Event Management tag-based alert grouping definition form
+description: The form for creating or modifying a tag-based alert clustering definition displays detailed information about the definition.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/event-management/tag-based-alert-clustering-definition-form.html
 release: brazil
 product: Event Management
 classification: event-management
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Event Management tag based alert grouping definition form
+# Event Management tag-based alert grouping definition form
 
-The form for creating or modifying a tag based alert clustering definition displays detailed information about the definition.
+The form for creating or modifying a tag-based alert clustering definition displays detailed information about the definition.
 
 <table id="table_rqx_ysz_jrb"><thead><tr><th>
 
@@ -38,7 +40,7 @@ Active
 
 </td><td>
 
-Select to activate the definition. This option is selected by default.
+Check box that activates the definition when selected. This check box is selected by default.
 
 </td></tr><tr><td>
 
@@ -56,7 +58,7 @@ Domain
 
 </td><td>
 
-The domain in which the current record was created. Read-only.
+The domain in which the current record was created.
 
 </td></tr><tr><td>
 
@@ -74,7 +76,7 @@ Description
 
 </td><td>
 
-Enter an optional description of the alert clustering definition.
+Description of the alert clustering definition.
 
 </td></tr><tr><td>
 
@@ -82,7 +84,7 @@ Filter
 
 </td><td>
 
-Set conditions that incoming alerts must meet to be measured by the alert clustering definition's tags. If the tags correspond to alerts that exist in the system and are within the **Clustering timeframe \(minutes\)** value, the incoming alerts join with the existing alerts to form an alert group.After configuring the filter, you can click the **Preview** button to view how many existing alerts match the filter's condition.
+Conditions that incoming alerts must meet to be measured by the alert clustering definition's tags. If the tags correspond to alerts that exist in the system and are within the **Clustering timeframe \(minutes\)** value, the incoming alerts join with the existing alerts to form an alert group. To skip grouping for alerts from specific sources, add a condition that excludes those sources.After configuring the filter, you can select the **Preview** button to view how many existing alerts match the filter's condition.
 
 **Note:**
 
@@ -98,7 +100,7 @@ Override group description
 
 </td><td>
 
-Default group descriptions begin with a “Group of alerts” prefix, followed by the description of the primary alert in the group. You may override this group description by selecting the **Override group description** check box. Then, in the **Custom description** field, type a description. This description is used as the description of the groups that are created by this alert clustering definition. **Note:** You cannot save the form if you left the Custom description field blank or with the default 'Group of alerts' text.
+Default group descriptions begin with a “Group of alerts” prefix, followed by the description of the primary alert in the group. You can override this group description by selecting the **Override group description** check box. Then, in the **Custom description** field, enter a description. This description is used as the description of the groups that are created by this alert clustering definition. **Note:** You cannot save the form if the **Custom description** field is empty or contains the default 'Group of alerts' text.
 
 </td></tr><tr><td>
 
@@ -114,7 +116,7 @@ Tag Based Alert Clustering Definitions Tags M2M
 
 </td><td>
 
-Select the alert clustering tags to be assigned to the alert clustering definition. Alerts that meet the criteria specified in the selected tags are included in the alert group. The available options are the tags created on the **Tag Based Alert Clustering Tags** page.
+Alert clustering tags assigned to the alert clustering definition. Alerts that meet the criteria specified in the selected tags are included in the alert group. The available options are the tags created on the **Tag Based Alert Clustering Tags** page.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Event Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/event-management-reference.md)

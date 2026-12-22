@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Upgrade Console, Upgrade, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Access guided upgrade on a production instance
@@ -24,15 +26,15 @@ Role required: upgrade\_admin
 
 1.  Access Upgrade Console in one of the following ways.
 
-<table id="choicetable_psc_rtj_qfc"><thead><tr><th align="left" id="d184171e59">
+<table id="choicetable_psc_rtj_qfc"><thead><tr><th align="left" id="d188184e61">
 
 Option
 
-</th><th align="left" id="d184171e62">
+</th><th align="left" id="d188184e64">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d184171e68">
+</th></tr></thead><tbody><tr><td id="d188184e70">
 
 **Using the application navigator**
 
@@ -40,7 +42,7 @@ Navigation
 
 Navigate to **All** &gt; **Admin Center** &gt; **Upgrade Console**.
 
-</td></tr><tr><td id="d184171e89">
+</td></tr><tr><td id="d188184e91">
 
 **Using Admin tab option**
 
@@ -48,7 +50,7 @@ Navigate to **All** &gt; **Admin Center** &gt; **Upgrade Console**.
 
 Navigate to **Admin** &gt; **Upgrade Console**.
 
-</td></tr><tr><td id="d184171e107">
+</td></tr><tr><td id="d188184e109">
 
 **Using Admin tab and Admin Home option**
 
@@ -65,15 +67,15 @@ Navigate to **Admin** &gt; **Upgrade Console**.
 
 2.  Access the guided upgrade in one of the following ways.
 
-<table id="choicetable_rsc_rtj_qfc"><thead><tr><th align="left" id="d184171e158">
+<table id="choicetable_rsc_rtj_qfc"><thead><tr><th align="left" id="d188184e160">
 
 Option
 
-</th><th align="left" id="d184171e161">
+</th><th align="left" id="d188184e163">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d184171e167">
+</th></tr></thead><tbody><tr><td id="d188184e169">
 
 **Using Get started button__Note:__ This option is available only when you haven't started the upgrade yet.
 
@@ -85,7 +87,7 @@ Steps
 2.  Select the Guided upgrade version that you want to implement on your instance.
 
 
-</td></tr><tr><td id="d184171e190">
+</td></tr><tr><td id="d188184e192">
 
 **Using Guided upgrade tab option__Note:__ This tab is visible only if there’s an ongoing upgrade in the instance.
 

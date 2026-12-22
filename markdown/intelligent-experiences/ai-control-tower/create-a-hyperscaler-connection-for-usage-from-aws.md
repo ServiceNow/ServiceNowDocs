@@ -1,6 +1,6 @@
 ---
 title: Create a hyperscaler connection for usage from AWS
-description: Use the Control Tower workspace to create a hyperscaler connection for usage from AWS.
+description: Use the Super Intelligence Control Tower workspace to create a hyperscaler connection for usage from AWS.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/create-a-hyperscaler-connection-for-usage-from-aws.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Connect to AWS from ServiceNow, Hyperscaler connection with AWS, Using Control Tower to create hyperscaler connections, Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Connect to AWS from ServiceNow, Hyperscaler connection with AWS, Hyperscaler connections, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Create a hyperscaler connection for usage from AWS
 
-Use the Control Tower workspace to create a hyperscaler connection for usage from AWS.
+Use the Super Intelligence Control Tower workspace to create a hyperscaler connection for usage from AWS.
 
 ## Before you begin
 
@@ -28,7 +28,7 @@ Ensure the plugin AI discovery \(sn\_ai\_disc\) is installed.
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Configurations** &gt; **AI discovery setup**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower \(Legacy\)** &gt; **Configurations** &gt; **AI discovery setup**.
 
 2.  Select **Set up now** to create a new connection or if there are existing connection aliases, select **New**.
 

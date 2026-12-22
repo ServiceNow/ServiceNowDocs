@@ -10,6 +10,8 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Core UI Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Advanced Core UI reporting topics

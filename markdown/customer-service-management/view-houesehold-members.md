@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/view-houesehold-members.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Use Consumer Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View household members on the Consumer Portal
@@ -16,11 +18,11 @@ View the list of members in your household from the Consumer Portal to see their
 
 ## Before you begin
 
-Install Customer Household Data Model \(com.snc.household\) app from [ServiceNow store](https://store.servicenow.com/sn_appstore_store.do#!/store/home).
+Install the CRM Household Entities \(com.snc.household\) application from the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home). For more information, see [Install CRM Household Entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/activate-customer-service-household.md).
 
 Role required: sn\_customerservice.consumer
 
-**Note:** You must be a householdHead to view household members. For details, see [Add consumers to a household](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/add-consumer-to-household.md).
+**Note:** You must be a head of household to view all household members. For details, see [Add consumers to a household](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/add-consumer-to-household.md).
 
 ## Procedure
 

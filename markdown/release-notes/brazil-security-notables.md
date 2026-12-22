@@ -7,7 +7,7 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-24"
 reading_time_minutes: 106
-breadcrumb: [Available patches and hotfixes, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Patches and hotfixes]
 ---
 
 # Brazil security and notable fixes
@@ -18,7 +18,7 @@ The Brazil release contains important problem fixes.
     -   09-22-2026\_1636
     -   glide-brazil-08-25-2026\_\_patch0-08-26-2026
 
-**Important:** For more information about how to upgrade an instance, see [ServiceNow upgrades](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/upgrade.md).
+**Important:** For more information about how to upgrade an instance, see .
 
 For more information about the release cycle, see the [ServiceNow Release Cycle](https://support.servicenow.com/kb_view.do?sysparm_article=KB0547244).
 
@@ -6203,5 +6203,5 @@ While processing the API 'api/​now/​sg/​applet\_​launcher/​feed',​ t
 
 To view a list of all other PRBs fixed in Brazil, refer to [All other Brazil fixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-all-other-fixes.md).
 
-**Parent Topic:**[Available patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
+**Parent Topic:**[Patches and hotfixes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/available-versions.md)
 

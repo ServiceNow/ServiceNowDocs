@@ -40,7 +40,7 @@ Use the capabilities map to track which entitled capabilities your organization 
 
     Even if your Impact Store Application instance is not integrated with Impact Delivery Instance using Service Exchange, you can view the capabilities map with a list of applications, and their entitlement status.
 
-    \[Omitted image "image.capabilities\_withoutservicebridge"\] Alt text: Capabilities map showing applications and entitlement status without Service Bridge connection
+    \[Omitted image "capabilities\_withoutservicebridge.png"\] Alt text: Capabilities map showing applications and entitlement status without Service Bridge connection
 
     To view the complete capabilities map experience, connect to ServiceNow Impact Delivery Instance. For more information see,
 
@@ -54,13 +54,13 @@ Use the capabilities map to track which entitled capabilities your organization 
 
 4.  Navigate to a product to view its capabilities.
 
-5.  To view capabilities recommended by your Squad, see the **Squad prioritized** column.
+5.  To view the capabilities that your Impact squad prioritized, see the **Squad prioritized** column.
 
     Squad prioritized capabilities are identified by your Impact squad team as most relevant for your organization based on your entitlements and goals.
 
     **Note:** To filter by Squad prioritized capabilities, select the \[Omitted image "filter-icon.png"\] Alt text: filter icon filter icon in the **Capabilities** section and then select **Squad Prioritized** from the filter options.
 
-    Without an active Service Exchange integration, the **Squad prioritized** column displays an icon and a message in place of squad recommendations.
+    Without an active Service Exchange integration, the **Squad prioritized** column displays an icon and a message in place of squad prioritization data.
 
 6.  To update a capability's usage status, use one of the following methods:
 
@@ -68,7 +68,7 @@ Use the capabilities map to track which entitled capabilities your organization 
     -   Select \[Omitted image "ellipsis-horizontal-fill-24.svg"\] Alt text: for the capability and then select **Change Status** from the list.
     The capabilities map reflects your updates to usage status, notes, and visibility settings. Use these updates to track product adoption and plan capability implementation.
 
-    **Note:** Usage status is shown with a \[Omitted image "image.capabilities\_notconnected"\] Alt text: Usage not displayed icon for all applications, and you can manually edit usage status without an active Service Exchange connection.
+    **Note:** Usage status is shown with a \[Omitted image "capabilities\_notconnected.png"\] Alt text: Usage not displayed icon for all applications, and you can manually edit usage status without an active Service Exchange connection.
 
 7.  Select a usage status from the list in the Edit Usage Status Pop-up window.
 

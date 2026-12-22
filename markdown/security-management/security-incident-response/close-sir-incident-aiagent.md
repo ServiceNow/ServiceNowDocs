@@ -11,6 +11,10 @@ last_updated: "2026-11-03"
 reading_time_minutes: 3
 keywords: [AI Agents, agentic AI]
 breadcrumb: [Close security incidents, Use agentic workflows, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Close a security incident
@@ -23,7 +27,7 @@ Role required: sn\_si.analyst or sn\_si.manager
 
 ## About this task
 
-**Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 You can't use this agentic workflow to close a security incident that's in the Closed or Cancelled state. If you request a closure for such a security incident, the AI agent informs you and takes no action.
 
@@ -33,7 +37,7 @@ You can't use this agentic workflow to close a security incident that's in the C
 
 2.  Open the security incident that you want to close by using the AI agent.
 
-3.  In the header, select the ServiceNow Otto icon \(\[Omitted image "icon-ai-sparkle.png"\] Alt text: AI Sparkle icon.\).
+3.  In the header, select the ServiceNow Otto icon.
 
 4.  In the ServiceNow Otto panel, enter the closure request for the type of closure that you want.
 

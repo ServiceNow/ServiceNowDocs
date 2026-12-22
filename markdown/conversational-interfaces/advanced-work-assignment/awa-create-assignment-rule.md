@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [auto assign, awa auto assign, auto assign handling, reject handling, skill handling]
 breadcrumb: [Configure, Advanced Work Assignment, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure agent assignment rules

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure a pull connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure event collection from IBM Netcool
@@ -54,15 +56,15 @@ To use IBM Netcool\_V2 connector, configure a connector instance for the MID Ser
 
 4.  In the Connector Parameters section, specify the value of the required Netcool parameters.
 
-<table id="choicetable_ict_hmx_n4b"><thead><tr><th align="left" id="d227416e252">
+<table id="choicetable_ict_hmx_n4b"><thead><tr><th align="left" id="d232629e254">
 
 Connector
 
-</th><th align="left" id="d227416e255">
+</th><th align="left" id="d232629e257">
 
 Required parameters
 
-</th></tr></thead><tbody><tr><td id="d227416e261">
+</th></tr></thead><tbody><tr><td id="d232629e263">
 
 **IBM Netcool\_V2**
 

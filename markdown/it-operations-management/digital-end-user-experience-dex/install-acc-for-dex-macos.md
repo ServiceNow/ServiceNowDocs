@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 3
 keywords: [install acc macos, agent client collector mac, acc for dex, install agent client collector, install acc mac]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install ACC for DEX on macOS

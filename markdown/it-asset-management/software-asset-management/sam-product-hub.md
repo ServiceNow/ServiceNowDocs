@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Software Asset Management installation methods, Configuring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Product Hub for Software Asset Management
@@ -22,7 +24,7 @@ The Product Hub gives an administrator a single starting point to install Softwa
 
 From the Admin Home page, the Software Asset Management tile is available only when the application matching your subscription is installed on your instance.
 
-**Important:** The Software Asset Management tile is available only when the ServiceNow Otto for Setup \(sn\_ia\) application for AI Native subscriptions, or the Setup Hub \(sn\_ia\_base\) application for non-AI Native subscriptions, is installed on your ServiceNow® instance.
+**Important:** The Software Asset Management tile is available only when the Setup Agent \(sn\_ia\) application for AI Native subscriptions, or the Setup Hub \(sn\_ia\_base\) application for non-AI Native subscriptions, is installed on your ServiceNow® instance.
 
 Access to Product Hub requires one of two granular roles, which a system administrator must grant:
 

@@ -6,8 +6,12 @@ canonical_url: https://www.servicenow.com/docs/r/integrate-applications/view-aut
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Monitor, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # View automation logs in RPA Hub
@@ -45,15 +49,15 @@ The automation logs store up to 8,000 records that are latest. Every 5 minutes, 
 
 3.  Navigate to the automation logs in one of the following ways.
 
-<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d166033e161">
+<table id="choicetable_kgc_jxm_frb"><thead><tr><th align="left" id="d165788e163">
 
 Option
 
-</th><th align="left" id="d166033e164">
+</th><th align="left" id="d165788e166">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d166033e170">
+</th></tr></thead><tbody><tr><td id="d165788e172">
 
 **From Bot Process menu**
 
@@ -65,7 +69,7 @@ Action
 4.  On the Automation Logs tab, view an associated automation log.
 
 
-</td></tr><tr><td id="d166033e203">
+</td></tr><tr><td id="d165788e205">
 
 **From Process Job menu**
 
@@ -76,7 +80,7 @@ Action
 3.  On the Automation Logs tab, view an associated automation log.
 
 
-</td></tr><tr><td id="d166033e233">
+</td></tr><tr><td id="d165788e235">
 
 **From Automation Logs menu**
 

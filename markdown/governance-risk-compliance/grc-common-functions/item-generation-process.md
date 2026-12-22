@@ -7,9 +7,11 @@ release: brazil
 product: GRC Common Functions
 classification: grc-common-functions
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 7
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using the item generation process to generate controls and risks
@@ -32,7 +34,7 @@ The item generation process \(v1\) in version 12.x.x and earlier releases genera
 
 ## Flow of the item generation process
 
-The item generation process inserts an action in the action queue and executes the actions one by one in a sequence. A scheduled job runs periodically to check the action queue. If an action is running in the queue, the scheduled job skips it. When the current running action is completed and no other action is in process, the scheduled job picks up the next action in the Ready state in the queue as shown in the following example.
+The item generation process inserts an action in the action queue and executes the actions one by one in a sequence. The **Item generation action queue processor** scheduled job runs periodically to check the action queue. If an action is running in the queue, the scheduled job skips it. When the current running action is completed and no other action is in process, the scheduled job picks up the next action in the Ready state in the queue and processes it by using the handler for that action type. The handler generates, updates, or deletes the controls and risks. The process is shown in the following example.
 
 \[Omitted image "item-gen-process-flow.png"\] Alt text: Item generation process flow.
 
@@ -86,7 +88,7 @@ The item generation process uses the **Item generation action queue processor** 
 
 \[Omitted image "action\_queue\_processor.png"\] Alt text: Configure the frequency of the scheduled job.
 
-When you initiate an action that results in generating, updating, or deleting a control or risk, the scheduled job inserts a record for each action in the sn\_grc\_item\_generation\_action\_event\_queue.list table. The item generation action event queue is shown in the following example.
+When you initiate an action that results in generating, updating, or deleting a control or risk, the item generation process adds a record for each action to the sn\_grc\_item\_generation\_action\_event\_queue.list table. The scheduled job then processes these records one at a time. As the job processes an action, the state of the action changes from Ready to Running, and then to Processed or Error. The item generation action event queue is shown in the following example.
 
 \[Omitted image "activate-document-in-the-queue.png"\] Alt text: Item generation action event queue.
 

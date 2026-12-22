@@ -6,10 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/release-notes/grc-tprm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 10
+reading_time_minutes: 11
 keywords: [Third-Party Risk Management, TPRM, Third-Party Risk Management, TPRM, element collection, AI assets, AI use cases, AI models, DORA, register of information, document version comparison, Document Management System, Smart Assessment Engine, SAE, questionnaire reassignment, risk scoring, internal tasks, external tasks, SBOM, issue generation, third-party portal, due diligence, Third-Party Risk Management, TPRM, deduplication, company dedup job, duplicate records, unique records, AI classification, company record clusters, Now Assist, AI skills, issue summarization, issue recommendation]
 audience: administrator
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
+category: Release notes
 ---
 
 # Third-party Risk Management release notes
@@ -168,5 +169,25 @@ All TPRM AI skills are turned off by default, leaving activation solely to admin
     After upgrading to version 23.0.0, the Third-party Risk Management issue summarization and issue recommendation skills are inactive by default. Previously, these skills were active after installation. To use either skill, an admin must activate it.
 
     Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+
+-   **Duplicate contract reference error on new contracts in [Register of information regulatory packages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/tprm-dora-roi.md)**
+
+    After upgrading to version 23.4.0, when you submit a new contract with a start date, the form no longer shows a false duplicate contract reference number error. The record saves successfully, and the error doesn't appear.
+
+
+-   **Lowercase booleans in xBRL-CSV export in [Register of information regulatory packages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/tprm-dora-roi.md)**
+
+    After upgrading to version 23.4.0, the Register of Information \(RoI\) reporting package now writes boolean values as lowercase true and false, as the xBRL-CSV specification requires. Regulator portals and validation tools that expect lowercase values now accept the package. Earlier versions wrote TRUE, which the portal validation rejected. The sn\_dora\_accel.csv\_boolean\_case system property controls the format. If you import the CSV files into Excel templates or conversion scripts that need uppercase TRUE, set the property to upper.
+
+
+-   **Individual reports list only the reporting entity in [Validation framework for Register of Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/tprm-validation-roi.md)**
+
+    After upgrading to version 23.4.0, when the report type is Individual \(IND\), the B\_01.02 sheet of the RoI export now lists only the entity that maintains the register. Earlier versions also listed parent and other group entities. An Excel export with no selection now covers only the contracts of that entity. Consolidated \(CON\) reports are unchanged.
+
+
+-   **Ultimate parent code type in ROI export**
+
+    After upgrading to version 23.4.0, the RoI export now populates the B\_05.01.0120 field \(type of code for the ultimate parent\) when the ultimate parent is a different third-party that set through an Excel upload. Earlier versions left this field blank.
 
 

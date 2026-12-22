@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 6
+keywords: [KPI details, indicators, forecasts, targets, thresholds]
 breadcrumb: [KPI Details, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Examining indicators with KPI Details
@@ -52,7 +55,7 @@ Use the sidebar controls to:
 
 ## Process analysis
 
-Besides these three sections, a **Run process analysis** button lets you launch a Process Mining analysis on the indicator. For more information, see .
+Besides these three sections, a **Run process analysis** button lets you launch a Process Mining analysis on the indicator. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md).
 
 ## More actions menu
 

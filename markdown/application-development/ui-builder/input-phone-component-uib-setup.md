@@ -1,6 +1,6 @@
 ---
 title: Input Phone component setup
-description: The Input Phone component is a form element input for telephone numbers with country code and computer telephony integration \(CTI\).Display a phone number that the user can call by selecting the iconic button​. You can also display a drop-down list of country codes to select, and a blank field allowing the user to input a phone number.Select event handlers to configure the actions \(events\) provided with the Input Phone component.
+description: The component is a form element input for telephone numbers with country code and computer telephony integration \(CTI\).Display a phone number that the user can call by selecting the iconic button​. You can also display a drop-down list of country codes to select, and a blank field allowing the user to input a phone number.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/input-phone-component-uib-setup.html
 release: brazil
@@ -8,45 +8,47 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 8
+reading_time_minutes: 6
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Input Phone component setup
 
-The Input Phone component is a form element input for telephone numbers with country code and computer telephony integration \(CTI\).
+The  component is a form element input for telephone numbers with country code and computer telephony integration \(CTI\).
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Input Phone that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). For instructions on using the content tree, see [Customize UI pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see . For instructions on using the content tree, see .
 
-    \[Omitted image "input-phone-content-tree.png"\] Alt text: Input phone content tree
+    \[Omitted image "image.input-phone-content-tree"\] Alt text: Input phone content tree
 
-2.  Select the Input Phone component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Input Phone label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 3.  Enter either static or dynamic input in the input fields.
 
     -   Enter static values by typing in the content or selecting it from a drop-down list.
     -   Enter dynamic input by selecting the appropriate button:
-        -   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
-        -   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
-4.  Select the **Events** tab in the setup panel on the right and configure event handlers for the actions provided for the Input Phone component.
+        -   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+        -   **Scripting**: Creates a scripted property value. For details on scripted values, see .
+4.  Select the **Events** tab in the setup panel on the right and configure event handlers for the actions provided for the  component.
 
-    For more information about event handlers, see [event handlers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+    For more information about event handlers, see .
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
@@ -54,11 +56,6 @@ Role required: admin or ui\_builder\_admin
 ## Input phone component properties
 
 Display a phone number that the user can call by selecting the iconic button​. You can also display a drop-down list of country codes to select, and a blank field allowing the user to input a phone number.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
 
 <table id="table_tsf_g3n_ynb"><thead><tr><th>
 
@@ -380,15 +377,13 @@ A JSON field for configuring ARIA properties, such as **aria-braillelabel**.
 </td></tr></tbody>
 </table>## Input phone component events
 
-Select event handlers to configure the actions \(events\) provided with the Input Phone component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Input Phone component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Input Phone events to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  events to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

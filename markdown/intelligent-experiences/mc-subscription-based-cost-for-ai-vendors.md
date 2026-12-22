@@ -1,6 +1,6 @@
 ---
 title: Subscription-based costs for AI vendors
-description: Use the Subscription cost type in Control Tower to track vendor costs billed per licensed seat under a fixed-term contract rather than by token or usage.
+description: Use the Subscription cost type in Super Intelligence Control Tower to track vendor costs billed per licensed seat under a fixed-term contract rather than by token or usage.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mc-subscription-based-cost-for-ai-vendors.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-24"
 reading_time_minutes: 3
 keywords: [subscription, seat-based pricing, AI cost, Control Tower, amortization]
 breadcrumb: [Cost, Explore, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Subscription-based costs for AI vendors
 
-Use the **Subscription** cost type in Control Tower to track vendor costs billed per licensed seat under a fixed-term contract rather than by token or usage.
+Use the **Subscription** cost type in Super Intelligence Control Tower to track vendor costs billed per licensed seat under a fixed-term contract rather than by token or usage.
 
 ## Subscription-based cost overview
 

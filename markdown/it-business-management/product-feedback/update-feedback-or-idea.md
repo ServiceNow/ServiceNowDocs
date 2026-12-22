@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use, Feedback in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update Feedback or Product idea records from the list page
@@ -34,15 +36,15 @@ Modify feedback or product idea records within the list view or side panel using
 
 3.  Update the record details, attach files, or delete the feedback or product idea record.
 
-<table id="choicetable_yky_q3f_tzb"><thead><tr><th align="left" id="d293820e90">
+<table id="choicetable_yky_q3f_tzb"><thead><tr><th align="left" id="d302266e92">
 
 Choice
 
-</th><th align="left" id="d293820e93">
+</th><th align="left" id="d302266e95">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d293820e99">
+</th></tr></thead><tbody><tr><td id="d302266e101">
 
 **Update feedback or product idea record**
 
@@ -52,7 +54,7 @@ Double-click on the feedback or product idea field on the grid to make inline ed
 
  **Note:** You can’t make inline edits for read-only fields.
 
-</td></tr><tr><td id="d293820e137">
+</td></tr><tr><td id="d302266e139">
 
 **Add worknotes or attachments**
 
@@ -64,7 +66,7 @@ From the full details page:
 -   Compose work notes and select **Post Work notes**.
 
 
-</td></tr><tr><td id="d293820e163">
+</td></tr><tr><td id="d302266e165">
 
 **Delete feedback or product idea record**
 

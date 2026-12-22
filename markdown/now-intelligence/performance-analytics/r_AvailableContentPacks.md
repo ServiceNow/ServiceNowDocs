@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Platform Analytics solutions, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Available Platform Analytics Solutions
@@ -67,7 +69,7 @@ Activate the following Solutions when you have the Performance Analytics for Cus
 
     **Note:** To use Performance Analytics with Self-Service Analytics for applications other than Customer Service Management, see [Self-Service Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/self-service-analytics.md).
 
--   Virtual Agent content pack: This Platform Analytics Solution has been deprecated starting in the Quebec release. Use the Conversational Analytics Dashboard instead.
+-   Virtual Agent content pack: This Platform Analytics Solution has been deprecated starting in the Quebec release. Use the [Conversational Analytics Dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/VA-dashboard-landing-page-pae.md) instead.
 
 ## Performance Analytics for Governance, Risk, and Compliance Solutions
 
@@ -134,10 +136,6 @@ Activate the following Solutions when you have the Performance Analytics for Ser
 -   [ITSM Dashboards \(com.snc.pa.itsm\_dashboards\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-dashboards-content-pack.md)
 -   [Major Incident Management \(com.snc.pa.incident.mim\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/major-incident-overview.md)
 -   [Problem Management \(com.snc.pa.problem\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/problem-content-pack.md)
-
-## Performance Analytics for Software Asset Management Solutions
-
-Activate the following Solutions when you have the Performance Analytics for Service Management entitlement, [Software Asset Management Professional \(com.snc.pa.samp\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-mgmt-content-pack.md).
 
 ## Adding Self-Service Analytics widgets to a dashboard or Service Portal
 

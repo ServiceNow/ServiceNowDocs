@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Apache Cassandra, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an Apache Cassandra connection
@@ -49,15 +51,15 @@ Work with your data source admin to create a connection to Apache Cassandra. For
 
 4.  Configure secure authentication by uploading a keystore file or by entering the keystore details manually.
 
-<table id="choicetable_rf1_cdk_qfc"><thead><tr><th align="left" id="d227352e242">
+<table id="choicetable_rf1_cdk_qfc"><thead><tr><th align="left" id="d226569e244">
 
 Option
 
-</th><th align="left" id="d227352e245">
+</th><th align="left" id="d226569e247">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d227352e251">
+</th></tr></thead><tbody><tr><td id="d226569e253">
 
 **Upload keystore file**
 
@@ -67,7 +69,7 @@ Description
 2.  Browse and select the keystore file.
 
 
-</td></tr><tr><td id="d227352e272">
+</td></tr><tr><td id="d226569e274">
 
 **Enter keystore contents manually**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Using CRM Workspace in Customer Service Management, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Initiate messaging conversations from CRM Workspace
@@ -18,8 +20,8 @@ Compose an SMS message from CRM Workspace to interact with a customer contact or
 
 Ensure that an administrator has completed the following tasks:
 
--   Configured the Agent-Initiated Messaging Interface application. For more information, see [Agent-initiated messaging interface](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-interface.md).
--   Configured at least one qualifying messaging channel for the agent-initiated messages. For more information, see [Determine whether messaging channels are available for agent-initiated messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-channel-ext-pt.md).
+-   Configured the Agent-Initiated Messaging Interface application. For more information, see Agent-initiated messaging interface.
+-   Configured at least one qualifying messaging channel for the agent-initiated messages. For more information, see Determine whether messaging channels are available for agent-initiated messages.
 
 Role required: agent\_workspace\_user
 
@@ -37,7 +39,7 @@ Role required: agent\_workspace\_user
 
     For more information about the form, see [CSM workspace form features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-workspace-agent-actions.md).
 
-    **Note:** The user profile associated with an interaction is configured by an administrator by using the sn\_agent\_initiated.AgentInitiatedMessagingUserDocument extension point. The AgentMessagingInteractionUserDocument script include that implements the sn\_agent\_initiated.AgentInitiatedMessagingUserDocument extension point is available for the Agent-Initiated Messaging Interface application. For more information, see [Associate user profiles with agent-initiated messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-user-record-ext-pt.md).
+    **Note:** The user profile associated with an interaction is configured by an administrator by using the sn\_agent\_initiated.AgentInitiatedMessagingUserDocument extension point. The AgentMessagingInteractionUserDocument script include that implements the sn\_agent\_initiated.AgentInitiatedMessagingUserDocument extension point is available for the Agent-Initiated Messaging Interface application. For more information, see Associate user profiles with agent-initiated messages.
 
 5.  Click **Compose Message**.
 
@@ -57,9 +59,9 @@ Channel
 
 </td><td>
 
-Messaging channel that is installed with the application available for a service channel.For example, select **SMS** to send an SMS message. The SMS messaging channel is available when an administrator has installed the [Conversational SMS service channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/install-conversational-sms.md) application.
+Messaging channel that is installed with the application available for a service channel.For example, select **SMS** to send an SMS message. The SMS messaging channel is available when an administrator has installed the Conversational SMS service channel application.
 
- An administrator can configure whether a messaging channel is available for agent-initiated messages. For more information, see [Determine whether messaging channels are available for agent-initiated messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-channel-ext-pt.md).
+ An administrator can configure whether a messaging channel is available for agent-initiated messages. For more information, see Determine whether messaging channels are available for agent-initiated messages.
 
 </td></tr><tr><td>
 
@@ -67,13 +69,13 @@ To
 
 </td><td>
 
-Recipient ID of the consumer or customer contact, or when both are not available the recipient ID of the user for which the interaction was opened. The recipient ID is pre-populated from the User \[sys\_user\] table record of the consumer, customer contact, or opened for user.If the entered ID is a phone number, it must be an E.164-compliant phone number or is automatically converted to the E.164 format. For more information, see [Phone number fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_UsePhoneNumberFields.md).
+Recipient ID of the consumer or customer contact, or when both are not available the recipient ID of the user for which the interaction was opened. The recipient ID is pre-populated from the User \[sys\_user\] table record of the consumer, customer contact, or opened for user.If the entered ID is a phone number, it must be an E.164-compliant phone number or is automatically converted to the E.164 format. For more information, see Phone number fields.
 
- An administrator can configure the format of the recipient ID based on the selected channel and associate user profiles with agent-initiated messages. For more information, see [Validate recipient IDs for agent-initiated messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-validate-recipient.md) and [Associate user profiles with agent-initiated messages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-user-record-ext-pt.md).
+ An administrator can configure the format of the recipient ID based on the selected channel and associate user profiles with agent-initiated messages. For more information, see Validate recipient IDs for agent-initiated messages and Associate user profiles with agent-initiated messages.
 
- If you select **Other** from the To list, you can manually enter a ID of the consumer or customer contact. Any manually entered phone number is automatically converted to the E.164 format. For more information, see [Phone number fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_UsePhoneNumberFields.md).
+ If you select **Other** from the To list, you can manually enter a ID of the consumer or customer contact. Any manually entered phone number is automatically converted to the E.164 format. For more information, see Phone number fields.
 
-**Note:** The **Other** list value appears only when an administrator has configured the option to enter recipient ID manually for the messaging channel. For more information, see [Set up agent-initiated message interface for a messaging channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-init-messg-setup.md).
+**Note:** The **Other** list value appears only when an administrator has configured the option to enter recipient ID manually for the messaging channel. For more information, see Set up agent-initiated message interface for a messaging channel.
 
 </td></tr><tr><td>
 

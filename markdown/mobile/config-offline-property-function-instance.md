@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Supported functions, Align apps, screens, and functions, Offline mode setup options, Offline mode, Before implementation, Configuration detail, Configuring the Mobile Platform, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure offline mode properties for function instances
@@ -34,15 +36,15 @@ Function instances define the location of the function within the screen. For ex
 
 3.  Select one of the following methods to access a function instance.
 
-<table><thead><tr><th align="left" id="d84565e100">
+<table><thead><tr><th align="left" id="d85755e102">
 
 Method
 
-</th><th align="left" id="d84565e103">
+</th><th align="left" id="d85755e105">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d84565e109">
+</th></tr></thead><tbody><tr><td id="d85755e111">
 
 **From an existing screen**
 
@@ -54,7 +56,7 @@ Procedure
 
 **Note:** The default value of the **Disable Offline** field is turned off.
 
-</td></tr><tr><td id="d84565e138">
+</td></tr><tr><td id="d85755e140">
 
 **From the function instance table**
 

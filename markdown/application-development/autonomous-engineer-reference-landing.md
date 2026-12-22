@@ -10,6 +10,7 @@ reading_time_minutes: 2
 keywords: [Autonomous Engineer, Build Agent, reference, work item states, agent packs, supported capabilities, plan dashboard]
 audience: programmer
 breadcrumb: [Autonomous Engineer, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+category: AI-assisted application development
 ---
 
 # Autonomous Engineer reference

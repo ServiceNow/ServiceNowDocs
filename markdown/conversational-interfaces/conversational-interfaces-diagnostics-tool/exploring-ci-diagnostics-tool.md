@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [exploring, Diagnostic Tool, Conversational Interfaces]
 breadcrumb: [Conversational Interfaces Diagnostic Tool, Manage people and work, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring Conversational Interfaces Diagnostic Tool

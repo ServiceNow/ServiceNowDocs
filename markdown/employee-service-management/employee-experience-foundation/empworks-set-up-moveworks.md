@@ -1,6 +1,6 @@
 ---
-title: Set up Moveworks for Employee Slate
-description: Set up Moveworks for Employee Slate by connecting the Moveworks AI Assistant and configuring the portal in the Product Configuration console.
+title: Set up EmployeeWorks Web App
+description: Set up Moveworks for EmployeeWorks Web App by connecting the Moveworks AI Assistant and configuring the portal in the Product Configuration console.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/employee-experience-foundation/empworks-set-up-moveworks.html
 release: brazil
@@ -13,9 +13,9 @@ keywords: [Moveworks setup, Moveworks assistant, Product Configuration console, 
 breadcrumb: [EmployeeWorks Web App, Configure, ServiceNow EmployeeWorks Web App, EmployeeWorks, Employee Service Management]
 ---
 
-# Set up Moveworks for Employee Slate
+# Set up EmployeeWorks Web App
 
-Set up Moveworks for Employee Slate by connecting the Moveworks AI Assistant and configuring the portal in the Product Configuration console.
+Set up Moveworks for EmployeeWorks Web App by connecting the Moveworks AI Assistant and configuring the portal in the Product Configuration console.
 
 ## Before you begin
 

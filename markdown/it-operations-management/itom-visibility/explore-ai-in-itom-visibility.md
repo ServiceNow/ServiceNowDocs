@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [Now Assist, AI, ITOM Visibility, generative AI, agentic AI]
 breadcrumb: [ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AI in ITOM Visibility
@@ -207,7 +209,7 @@ Business App Mapping AI Agent
 
 </td><td>
 
-Automatically creates CSDM "Consumes::Consumed by" relationships between Business Applications and discovered Application Services by invoking the Business App Identification skill. High-confidence matches are connected automatically. Medium-confidence matches are saved to a staging table for administrator review.**Note:** The Business App Mapping AI Agent is available through the Feature Preview Program. For more information, see .
+Automatically creates CSDM "Consumes::Consumed by" relationships between Business Applications and discovered Application Services by invoking the Business App Identification skill. High-confidence matches are connected automatically. Medium-confidence matches are saved to a staging table for administrator review.**Note:** The Business App Mapping AI Agent is available through the Feature Preview Program. For more information, see [Feature Preview Program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/feature-preview-program.md).
 
 </td><td>
 
@@ -256,7 +258,7 @@ A LEAP administrator wants to convert a recurring incident pattern into a proble
 
 </td><td>
 
--   [AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/leap-ai-agent.md)
+-   [LEAP AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/leap-ai-agent.md)
 -   [Create LEAP problem records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/create-problem-records.md)
 -   [Generate LEAP knowledge base articles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/generate-aiops-leap-knowledge-base.md)
 -   [Generate LEAP playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/generate-playbooks.md)
@@ -268,8 +270,8 @@ Generative AI skills in ITOM Visibility are discrete, on-demand capabilities tha
 
 |Product|AI feature|Description|Use case|Resources|
 |-------|----------|-----------|--------|---------|
-|Service Mapping|Service Mapping Candidate skill|Classifies application service candidates and generates names and descriptions for the processes within them. Retrieves publisher, product, and description details for each process, then generates a name and description for the candidate. Active by default. Used by the Analyze potential impact agentic workflow.|A Service Mapping administrator wants AI to automatically name and describe application service candidates during a change impact analysis, without manually reviewing each process.|[Activate the Service Mapping Candidate skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/activate-sm-candidate-skill.md)|
-|Service Mapping|Service Mapping Candidates Impact skill|Analyzes connections and effects on servers following a change request, and generates an impact summary of affected components. Active by default. Used by the Analyze potential impact agentic workflow.|A Service Mapping administrator wants AI to automatically summarize which components are affected by a change request, without manually tracing server dependencies.|[Activate the Service Mapping Candidates Impact skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/activate-sm-candidates-impact-skill.md)|
+|Service Mapping|Service Mapping Candidate skill|Classifies application service candidates and generates names and descriptions for the processes within them. Retrieves publisher, product, and description details for each process, then generates a name and description for the candidate. Inactive by default. Used by the Analyze potential impact agentic workflow.|A Service Mapping administrator wants AI to automatically name and describe application service candidates during a change impact analysis, without manually reviewing each process.|[Activate the Service Mapping Candidate skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/activate-sm-candidate-skill.md)|
+|Service Mapping|Service Mapping Candidates Impact skill|Analyzes connections and effects on servers following a change request, and generates an impact summary of affected components. Inactive by default. Used by the Analyze potential impact agentic workflow.|A Service Mapping administrator wants AI to automatically summarize which components are affected by a change request, without manually tracing server dependencies.|[Activate the Service Mapping Candidates Impact skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/activate-sm-candidates-impact-skill.md)|
 |Discovery|AI Insights for discovery errors|Analyzes current Discovery errors and surfaces the highest-impact and highest-leverage errors in the Discovery Admin Workspace Diagnostics page. Each insight includes a summary of affected schedules and devices, and recommended remediation steps. Powered by ServiceNow Otto for Error Framework.|A discovery administrator wants to quickly identify which errors to resolve first to have the greatest effect on discovery health, without reviewing every error individually.|[Discovery Admin Workspace Diagnostics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/discovery-admin-workspace-diagnostics.md)|
 |LEAP|AI-generated resolution steps|Uses generative AI to analyze grouped incidents and generate structured resolution steps for each automation opportunity. Resolution steps can be reviewed and modified before use.|A LEAP administrator wants to produce actionable resolution guidance for a recurring incident pattern without manually authoring steps from scratch.|[Generate and modify resolution steps in LEAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap-learning-enhanced-automation-playbooks/generating-and-modifying-resolution-steps.md)|
 

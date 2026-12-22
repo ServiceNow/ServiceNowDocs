@@ -1,6 +1,6 @@
 ---
 title: Types of landing pages in Service Operations Workspace for ITSM
-description: Landing pages provide an agent with quick visibility into the work assigned, announcements, upcoming tasks, and so on.
+description: Tier 1 and tier 2 landing pages give agents quick visibility into assigned work, announcements, and upcoming tasks, based on the audience they belong to.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/landing-page-types-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Access controls in Service Operations Workspace for ITSM, Getting started with Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Types of landing pages in Service Operations Workspace for ITSM
 
-Landing pages provide an agent with quick visibility into the work assigned, announcements, upcoming tasks, and so on.
+Tier 1 and tier 2 landing pages give agents quick visibility into assigned work, announcements, and upcoming tasks, based on the audience they belong to.
 
 The following landing pages are available by default for the Service Operations Workspace ITSM Applications \(sn\_sow\_itsm\_cont\) application:
 

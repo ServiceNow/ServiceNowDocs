@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Managing equipment models, Use, Industrial Process Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review and update the equipment model details
@@ -36,15 +38,15 @@ If you have an assigned cmdb\_ot\_isa\_viewer role, you can only view equipment 
 
 3.  Review an existing equipment model entity, or create one.
 
-<table id="choicetable_nnq_bxc_3qb"><thead><tr><th align="left" id="d33166e121">
+<table id="choicetable_nnq_bxc_3qb"><thead><tr><th align="left" id="d33644e123">
 
 Task
 
-</th><th align="left" id="d33166e124">
+</th><th align="left" id="d33644e126">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d33166e130">
+</th></tr></thead><tbody><tr><td id="d33644e132">
 
 **Review and update an existing equipment model**
 
@@ -54,7 +56,7 @@ In the selector pane, do the following actions:1.  Expand the equipment model hi
 2.  Select the entity that you want to view.
 
 
-</td></tr><tr><td id="d33166e148">
+</td></tr><tr><td id="d33644e150">
 
 **Create an equipment model entity and populate the details**
 

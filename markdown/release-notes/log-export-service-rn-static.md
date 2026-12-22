@@ -1,13 +1,14 @@
 ---
 title: Log Export Service release notes
-description: The ServiceNow Log Export Service application provides scalable, near real-time integration with analytic tools for security threat detection, performance optimization, and user experience monitoring. See the following sections for release notes by version.This release expands the security and compliance data you can export and makes setup verification safer by adding on-demand historical log back-fill for Kafka destinations, four new log source tables, a read-only sn\_logstoanalytics.auditor role, and a Test MID Connection step in guided setup that confirms Kafka connectivity before exporting logs.
+description: The ServiceNow Log Export Service application provides scalable, near real-time integration with analytic tools for security threat detection, performance optimization, and user experience monitoring. See the following sections for release notes by version.This release of Log Export Service focuses on fixing issues that affected customers, so you get a more reliable guided setup, historical log export, and log forwarding.This release expands the security and compliance data you can export and makes setup verification safer by adding on-demand historical log back-fill for Kafka destinations, four new log source tables, a read-only sn\_logstoanalytics.auditor role, and a Test MID Connection step in guided setup that confirms Kafka connectivity before exporting logs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/log-export-service-rn-static.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [ServiceNow AI Platform security release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+keywords: [Log Export Service]
+breadcrumb: [ServiceNow AI Platform security release notes, Product release notes]
 ---
 
 # Log Export Service release notes
@@ -31,6 +32,29 @@ See [Log Export Service \(LES\)](https://raw.githubusercontent.com/ServiceNow/Se
 
 
 **Parent Topic:**[ServiceNow AI Platform security release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-security-rn-landing.md)
+
+## Version 3.6.1
+
+This release of Log Export Service focuses on fixing issues that affected customers, so you get a more reliable guided setup, historical log export, and log forwarding.
+
+### What's changed
+
+-   **[Self-contained guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/les-configure.md)**
+
+    Guided setup for the Kafka Consumer and the MID Server Consumer is a self-contained wizard that walks you through configuration as a series of steps. Previously, guided setup depended on the Playbooks setup framework.
+
+-   **Export Historical Logs screens**
+
+    On the Export Historical Logs screens, module and list titles are correct, numeric fields reject invalid values, and Sys ID field labels describe the field accurately. Previously, titles were incorrect, numeric fields accepted invalid values, and the Sys ID labels were misleading.
+
+-   **Duplicate forwarding of Java error logs**
+
+    Log Export Service forwards a Java `SysLog.error` entry once. Previously, the entry was forwarded twice because both the Java and the Errors syslog logger configurations matched it.
+
+-   **Unsupported sources on earlier family releases**
+
+    On Australia and earlier family releases, the Backfill run module and the `sys_flow_log` source don't appear in the Source choice list. Previously, they appeared even though they aren't supported on those releases.
+
 
 ## Version 3.6
 

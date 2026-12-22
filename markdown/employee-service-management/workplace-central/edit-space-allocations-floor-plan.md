@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Use Floor Plan, Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit space allocations on the floor plan
@@ -52,15 +54,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 6.  Edit the space allocations based on your requirement.
 
-<table id="choicetable_vyl_2qc_f3c"><thead><tr><th align="left" id="d209435e171">
+<table id="choicetable_vyl_2qc_f3c"><thead><tr><th align="left" id="d213418e173">
 
 Action
 
-</th><th align="left" id="d209435e174">
+</th><th align="left" id="d213418e176">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d209435e180">
+</th></tr></thead><tbody><tr><td id="d213418e182">
 
 **Edit space allocation**
 
@@ -80,7 +82,7 @@ Steps
 6.  Select **Apply**.
  **Note:** For Workplace Entities, if you add a parent and child entity as allocations, only the child entity is displayed on the map legend.
 
-</td></tr><tr><td id="d209435e260">
+</td></tr><tr><td id="d213418e262">
 
 **Remove allocations**
 

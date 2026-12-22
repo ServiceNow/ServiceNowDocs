@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up dealer, Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create channel partner
@@ -38,5 +40,7 @@ Role required: admin
 **Related topics**  
 
 
-[bundle-omgmt.register-partner-staff-on-workspace]
+[Register Partner Staff on CRM Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/register-partner-staff-on-workspace.md)
+
+[Create Channel Partner record](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-channel-partner-record.md)
 

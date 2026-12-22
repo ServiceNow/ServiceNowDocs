@@ -1,6 +1,6 @@
 ---
 title: Tagging records with functional domain
-description: Functional domain tagging is a mechanism that allows you to classify risk records based on the specific business function, process, or use case they support. A functional domain represents a logical grouping, such as Cybersecurity and risk, IT risk and compliance, Compliance, Third-Party Risk, or Operational Risk.
+description: Functional domain tagging is a mechanism that allows you to classify records based on the specific business function, process, or use case they support.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/tagging-records-with-functional-domain.html
 release: brazil
@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Tagging records with functional domain
 
-Functional domain tagging is a mechanism that allows you to classify risk records based on the specific business function, process, or use case they support. A functional domain represents a logical grouping, such as Cybersecurity and risk, IT risk and compliance, Compliance, Third-Party Risk, or Operational Risk.
+Functional domain tagging is a mechanism that allows you to classify records based on the specific business function, process, or use case they support.
+
+Functional domains are provided with the applications that you install. You select them in the **Functional domain** field on a record. The available functional domains are AI Risk and Compliance, Cybersecurity and risk, Operational Sustainability Management, IT risk and compliance, and Privacy.
 
 To understand feature adoption across diverse business functions, you can apply functional domain tags to records, either manually or through automation. This tagging allows organizations to identify how Integrated Risk Management capabilities are used across different teams, departments, and use cases.
 

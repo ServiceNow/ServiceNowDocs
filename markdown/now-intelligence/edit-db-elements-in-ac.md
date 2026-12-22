@@ -7,8 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [Performance Analytics widgets, add Performance Analytics widgets, reports, add reports to dashboard]
+keywords: [Performance Analytics widgets, dashboard widgets, reports, dashboard reports]
 breadcrumb: [Edit a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit in-line Platform Analytics dashboard elements
@@ -17,7 +19,7 @@ You can edit the contents of a dashboard or dashboard tab, including data visual
 
 ## Before you begin
 
-Role required: dashboard\_admin for all dashboards, or any role for dashboards that you own or ones that you have been given the right to edit. See [Platform Analytics dashboard roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-dashboard-roles.md) for more information about viewing and editing rights on dashboards. Users who only have viewing rights can make changes to the dashboard's content, but aren't able to save those changes.
+Role required: dashboard\_admin for all dashboards, or any role for dashboards that you own or ones that you have been given the right to edit. See [Platform Analytics dashboard roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-dashboard-roles.md) for more information about viewing and editing rights on dashboards.
 
 ## Procedure
 
@@ -41,15 +43,15 @@ Role required: dashboard\_admin for all dashboards, or any role for dashboards t
 
 6.  Perform any of the following actions on the element.
 
-<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d85240e175">
+<table id="choicetable_gv3_q3r_g5"><thead><tr><th align="left" id="d87430e177">
 
 Action
 
-</th><th align="left" id="d85240e178">
+</th><th align="left" id="d87430e180">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d85240e184">
+</th></tr></thead><tbody><tr><td id="d87430e186">
 
 **Configure an element**
 
@@ -59,7 +61,7 @@ Focus on the element and select **Configure**. The configuration panel opens.Con
 
 **Note:** There are role and ownership requirements for editing a component that is shared from a library. If you aren’t allowed to edit an element, create a local version that is not linked to the library and edit that one. For more information, see [Edit a copy of a shared dashboard element](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/editing-local-copy-saved-dv.md).
 
-</td></tr><tr><td id="d85240e221">
+</td></tr><tr><td id="d87430e223">
 
 **Resize the element**
 
@@ -67,7 +69,7 @@ Focus on the element and select **Configure**. The configuration panel opens.Con
 
 Focus on the element. To increase its height, press **Resize**. To decrease its height, press Shift-**Resize**. To change its width or overall size, select a corner of the element and drag it.
 
-</td></tr><tr><td id="d85240e236">
+</td></tr><tr><td id="d87430e238">
 
 **Add an element to the Library**
 
@@ -84,7 +86,7 @@ Role required for data visualization: itil, report\_user, viz\_creator, or highe
 4.  Select **Add to library**.
 The data visualization is available in the Visualization library for use on other dashboards.
 
-</td></tr><tr><td id="d85240e282">
+</td></tr><tr><td id="d87430e284">
 
 **Delete an element from the dashboard**
 
@@ -97,7 +99,7 @@ The data visualization is available in the Visualization library for use on othe
 
  **Note:** There’s no confirmation message. The widget disappears from the dashboard.
 
-</td></tr><tr><td id="d85240e318">
+</td></tr><tr><td id="d87430e320">
 
 **Move an element between or above tabs**
 
@@ -111,7 +113,7 @@ When you have multiple tabs, you can move elements from tab to another or to the
 3.  When you choose **Move to a different tab**, choose the tab and select **Move**.
 
 
-</td></tr><tr><td id="d85240e361">
+</td></tr><tr><td id="d87430e363">
 
 **Configure a data visualization to follow or not follow filters**
 
@@ -119,7 +121,7 @@ When you have multiple tabs, you can move elements from tab to another or to the
 
 Data visualizations follow filters by default. A data visualization follows filters in the same tab as itself or above the tabs. Data visualizations either follow all such tabs that target their data sources, or none.For configuration instructions, see [Configure a data visualization to follow filters or not](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/configure-dv-follow-filters-or-not.md).
 
-</td></tr><tr><td id="d85240e379">
+</td></tr><tr><td id="d87430e381">
 
 **Set drilldown options**
 

@@ -9,6 +9,8 @@ last_updated: "2026-11-11"
 reading_time_minutes: 1
 keywords: [Zero Copy Connectors vs Integration Hub, integration comparison, when to use Zero Copy Connectors]
 breadcrumb: [Explore, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Differences between Zero Copy Connectors and Integration Hub

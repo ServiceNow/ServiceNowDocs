@@ -1,16 +1,18 @@
 ---
-title: Restrict contact access
+title: Restrict contact access with Manage Account Access
 description: Restrict contact access to sold products and install bases by limiting the access for associated contacts and their access levels for customer access management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/manage-account-access-cam.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Using customer access management, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Restrict contact access
+# Restrict contact access with Manage Account Access
 
 Restrict contact access to sold products and install bases by limiting the access for associated contacts and their access levels for customer access management.
 
@@ -26,7 +28,7 @@ Role required: One of the following roles:
 
 ## About this task
 
-By restricting contact access, you can limit access to entities that are based on the contacts that are assigned to the sold products and install bases. You can't create duplicate account access records with the same account.
+By restricting contact access, you can limit access to entities that are based on the contacts that are assigned to the sold products and install bases. The setting marks the whole account as access-restricted, so customer access management also checks it when it evaluates access to the account's other related records, such as contacts and cases. You can't create duplicate account access records with the same account.
 
 ## Procedure
 

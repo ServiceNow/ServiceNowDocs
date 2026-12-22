@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Mobile experience for GRC Risk Management, Use, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reassign overdue Risk Management issues with the GRC Mobile application
@@ -59,15 +61,15 @@ Edit or reassign a task directly from the list of records. Alternatively, add a 
 
     \[Omitted image "mobile\_risk\_OD\_issue\_record.jpg"\] Alt text: Overdue issue record details.
 
-<table id="choicetable_adf_df2_yhb"><thead><tr><th align="left" id="d256082e250">
+<table id="choicetable_adf_df2_yhb"><thead><tr><th align="left" id="d258276e252">
 
 Option
 
-</th><th align="left" id="d256082e253">
+</th><th align="left" id="d258276e255">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d256082e259">
+</th></tr></thead><tbody><tr><td id="d258276e261">
 
 **Details tab**
 
@@ -81,7 +83,7 @@ Tap the **Control Objective/Risk Statement** field to expand it. A list of recor
 -   At the top right of the screen with the Issue record displayed, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and reassign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d256082e300">
+</td></tr><tr><td id="d258276e302">
 
 **Activity Stream tab**
 
@@ -91,7 +93,7 @@ With the Activity Stream tab selected, choose one to continue.-   View work note
 -   At the top right of the screen, tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to edit and reassign the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d256082e330">
+</td></tr><tr><td id="d258276e332">
 
 **Tap the Related List tab.**
 
@@ -103,7 +105,7 @@ With the Related List tab selected, follow these steps.
 2.  After your review, navigate back to the open record on the Issue screen and tap the menu icon \( \[Omitted image "mobile-top-menu.png"\] Alt text: Menu icon.\) to reassign or edit the issue. Follow the steps described in the preceding table.
 
 
-</td></tr><tr><td id="d256082e360">
+</td></tr><tr><td id="d258276e362">
 
 **Tap a screen icon at the bottom of the screen.**
 

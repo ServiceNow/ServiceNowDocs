@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-02"
 reading_time_minutes: 2
 breadcrumb: [Add widgets to portal pages, Configure widgets, Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add a step-by-step navigation widget to a GOV.UK Design System Service Portal page

@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with Security Incident Records, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Security Incident Response Tasks
@@ -24,7 +28,7 @@ The analyst will be able to:
 
 \[Omitted image "response-task.png"\] Alt text: Security Incident Response Tasks highlighted
 
-**Note:** To make any quick edits to the response tasks. Select the response task and a list of response tasks are displayed, select the record and make changes and save the response task.
+**Note:** To make any quick edits to the response tasks. Select the response task and a list of response tasks is displayed, select the record and make changes and save the response task.
 
 -   **[Create a Response Task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/create_response_task.md)**  
 Create response tasks to track separate actions to be performed to respond to the security issue.

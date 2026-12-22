@@ -1,6 +1,6 @@
 ---
 title: General guidelines for excluding a table from cloning
-description: A reference topic that includes general guidelines to exclude a table from cloning.
+description: Exclude tables safely by following the rules for workflow data, task child tables, wildcards, user tables, and required system tables.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/clone-exclusions-guidelines.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Instance Clone, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # General guidelines for excluding a table from cloning
 
-A reference topic that includes general guidelines to exclude a table from cloning.
+Exclude tables safely by following the rules for workflow data, task child tables, wildcards, user tables, and required system tables.
 
 -   **Workflow context data**
 
@@ -40,10 +42,6 @@ A reference topic that includes general guidelines to exclude a table from cloni
     -   sys\_group\_has\_role
     -   sys\_user\_role\_contains
     -   customer\_contact \(if the Customer Service Management plugin is active\)
--   **Tables that can't be excluded**
-
-    sys\_db\_object and sys\_db\_object.\* can’t be added to the exclusions.
-
 
 **Parent Topic:**[Instance Clone reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/instance-clone-reference.md)
 

@@ -10,6 +10,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 17
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Stream Connect quick start guide
@@ -78,15 +90,15 @@ For details on assigning KMF roles, see [Roles installed with Key Management Fra
 
 2.  Control access to topics by configuring Access Control Lists \(ACLs\) at the namespace or topic-level.
 
-<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d485891e381">
+<table id="choicetable_ebz_1jn_zyb"><thead><tr><th align="left" id="d483491e385">
 
 Option
 
-</th><th align="left" id="d485891e384">
+</th><th align="left" id="d483491e388">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d485891e390">
+</th></tr></thead><tbody><tr><td id="d483491e394">
 
 **Apply ACLs to namespaces**
 
@@ -99,7 +111,7 @@ Description
 5.  Select **Add**.
 
 
-</td></tr><tr><td id="d485891e432">
+</td></tr><tr><td id="d483491e436">
 
 **Apply ACLs to defined topics**
 

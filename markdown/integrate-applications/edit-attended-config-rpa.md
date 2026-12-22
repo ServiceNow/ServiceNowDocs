@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Embedded Task Automation \(ETA\), Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Edit an attended configuration record in RPA Hub
@@ -38,15 +40,15 @@ Editing an attended configuration record moves the state from **Active** to **In
 
 3.  Navigate to the Attended Configuration record either from the Attended Configuration menu list or from an attended bot process record's related list.
 
-<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d459109e148">
+<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d456777e150">
 
 Option
 
-</th><th align="left" id="d459109e151">
+</th><th align="left" id="d456777e153">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d459109e157">
+</th></tr></thead><tbody><tr><td id="d456777e159">
 
 **From an Attended Configuration menu list**
 
@@ -56,7 +58,7 @@ Action
 2.  Open the attended configuration record that you want to modify.
 
 
-</td></tr><tr><td id="d459109e184">
+</td></tr><tr><td id="d456777e186">
 
 **From an attended bot process record's related list**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Enrich the CMDB with host data from logs, Administer HLA, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add log-based CIs to the CMDB in Health Log Analytics
@@ -28,15 +30,15 @@ Role required: evt\_mgmt\_admin
 
 2.  Handle a single CI candidate or multiple CI candidates together.
 
-<table id="choicetable_ywx_ypy_qrb"><thead><tr><th align="left" id="d92135e105">
+<table id="choicetable_ywx_ypy_qrb"><thead><tr><th align="left" id="d94268e107">
 
 Option
 
-</th><th align="left" id="d92135e108">
+</th><th align="left" id="d94268e110">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d92135e114">
+</th></tr></thead><tbody><tr><td id="d94268e116">
 
 **Take action on a single CI candidate**
 
@@ -56,7 +58,7 @@ The CI is added to the CMDB. In the CMDB table for the relevant class type, the 
     -   If the CI candidate is irrelevant, delete it by selecting **Delete**.
 
 
-</td></tr><tr><td id="d92135e184">
+</td></tr><tr><td id="d94268e186">
 
 **Take action on multiple CI candidates at the same time**
 

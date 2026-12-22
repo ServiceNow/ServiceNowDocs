@@ -1,6 +1,6 @@
 ---
-title: Add CIs to an application service using connection rules
-description: Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific application services using connection rules.
+title: Add CIs to a service instance using connection rules
+description: Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific service instances using connection rules.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/add-cis-connection-rules-single.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Map a single application service using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map a single service instance using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Add CIs to an application service using connection rules
+# Add CIs to a service instance using connection rules
 
-Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific application services using connection rules.
+Create rules for automatically adding traffic-based connections and the CIs they lead to in discovered service instances. Add CIs to specific service instances using connection rules.
 
 ## Before you begin
 
@@ -28,7 +30,7 @@ Role required: service\_mapping\_admin
 
 Connection rules enhance the connection suggestions generated using Predictive Intelligence. Each rule contains a condition that describes an aspect of a traffic-based connection. The fields available in conditions come from the Connection Suggestion \[sa\_ml\_connection\_suggestion\] table, which is only populated when you run top-down discovery. You can base your rules directly on the connection suggestions. For example, create a rule for any connection with confidence level High. Alternatively, if you know which CIs must be part of the service instances, you can choose fields that point at these CIs.
 
-You can create connection rules that apply to specific application services or to all application services. If the rule condition points at a CI that belongs to multiple services, Service Mapping adds the CI to all relevant services.
+You can create connection rules that apply to specific service instances or to all service instances. If the rule condition points at a CI that belongs to multiple services, Service Mapping adds the CI to all relevant services.
 
 For information about Service Mapping evaluating and applying connection rules, see [Traffic-based discovery in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/traffic-based-discovery.md).
 
@@ -75,9 +77,9 @@ In addition to connection rules that add CIs to specific services, you can [crea
 
 Verify that Service Mapping added CIs as expected by performing the following steps:
 
-1.  Open the map for the application service you selected for this connection rule.
+1.  Open the map for the service instance you selected for this connection rule.
 2.  Click **Discover** at the top of the map window.
-3.  After the application service is rediscovered, check that CIs are added correctly based on the connection rule.
+3.  After the service instance is rediscovered, check that CIs are added correctly based on the connection rule.
 
-**Parent Topic:**[Map a single application service using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
+**Parent Topic:**[Map a single service instance using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/t_DefineNewBusinessService.md)
 

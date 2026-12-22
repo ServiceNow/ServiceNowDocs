@@ -10,11 +10,15 @@ topic_type: concept
 last_updated: "2026-09-24"
 reading_time_minutes: 1
 breadcrumb: [Views in AI Cost Management, Explore, AI Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Settings view in the AI Cost Management application
 
 The Settings view enables you to set up integrations,spend limits and alerts, and enter subscription costs to use with the AI Cost Management application.
+
+**Note:** The Settings view is not available for AI cost users.
 
 The Settings view is divided into the following sections, where you can perform relevant tasks:
 

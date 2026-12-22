@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2025-07-31"
 reading_time_minutes: 1
 breadcrumb: [Software license usage, Using Software Asset Management classic, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run software reconciliation in Software Asset Management classic
@@ -26,7 +28,7 @@ Reconciliation is run for products that have software entitlements or software i
 
 When running reconciliation manually, allow enough time for the process to complete. For faster results, narrow the scope by selecting specific publishers.
 
-**Note:** The classic path requires the legacy SAM module. If the classic menu is not visible, use the reconciliation task in SAM Workspace reconciliation task instead.
+**Note:** The Core UI path for running software reconciliation is available only when the Software Asset Workspace store application is not activated. After the application is activated, run reconciliation from Software Asset Workspace. For steps, see [Run software reconciliation in the workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/run-recon-workspace.md).
 
 ## Procedure
 

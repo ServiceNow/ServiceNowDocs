@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up Proactive Engagement
@@ -20,9 +22,9 @@ Set up Proactive Engagement to help employees proactively resolve their digital 
 
 **Note:** Proactive Engagement integrates with ServiceNow DEX to proactively detect the digital experience issues.
 
--   The Glide Virtual Agent plugin \(com.glide.cs.chatbot\) must be active.
+-   The Glide Virtual Agent plugin `com.glide.cs.chatbot` must be active.
 -   Install the ServiceNow Proactive Engagement application from the ServiceNow® Store.
--   To use remedial actions as a resolution type, the Remedial actions framework plugin must be active.
+-   To use remedial actions as a resolution type, install the Remedial actions framework `sn_reacf` store application.
 -   Ensure that the application and all of its associated ServiceNow Store applications have valid ServiceNow entitlements. For more information, see [Get entitlement for a ServiceNow product or application](https://store.servicenow.com/$appstore.do).
 -   Review the Proactive Engagement application listing in the ServiceNow® Store for information on dependencies, licensing or subscription requirements, and release compatibility.
 
@@ -44,7 +46,7 @@ Role required: admin
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
 
-2.  Find the Proactive Engagement application \(com.snc.proactive\_engagement\) using the filter criteria and search bar.
+2.  Find the Proactive Engagement application \(sn\_pren\) using the filter criteria and search bar.
 
     **Note:** You can search for the application by its name or ID. If you cannot find the application, you must request it from the ServiceNow® Store. The available versions appear in the list next to the **Install** button.
 

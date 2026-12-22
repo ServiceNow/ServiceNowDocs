@@ -18,7 +18,7 @@ Make an item available in service catalog for catalog item requests.
 
 ## Before you begin
 
-Role required: catalog\_builder\_editor, catalog\_admin, or admin
+Role required: catalog\_builder\_editor, catalog\_admin, catalog\_builder\_developer, or admin
 
 ## About this task
 
@@ -30,9 +30,9 @@ You must create a catalog item using one of the available catalog item templates
 
 2.  Select the **Dashboard** tab and select **Create a new catalog item**.
 
-3.  Review the steps involved in the creation process and select **Continue**.
+    **Note:** If you have a catalog\_builder\_developer role, you can select **Build from scratch**.
 
-4.  Select a template from the list and select **Use this item template**.
+3.  Select a template from the list and select **Use this item template**.
 
     **Note:**
 
@@ -40,13 +40,9 @@ You must create a catalog item using one of the available catalog item templates
     -   You can only view templates assigned to you.
     -   Based on the template configuration, during the item creation or editing, few attributes have pre-specified values, aren't editable, have limited options to select, and are mandatory.
     -   When selecting a record submission table for record producers, you can only select tables in that scope.
-5.  Select **Build on your own**.
+4.  Select **Build on your own**.
 
-    By default, the **Build with ServiceNow Otto** option is selected, enabling you to use automated assistance for catalog generation. Alternatively, you can choose to create the item manually from scratch if you prefer a hands-on approach.
-
-6.  Select **Build**.
-
-7.  Based on how each step is defined in the template, specify the required information.
+5.  Based on how each step is defined in the template, specify the required information.
 
 <table id="table_z5l_ck2_g4b"><thead><tr><th>
 
@@ -64,7 +60,7 @@ Details
 
 -   Basic info: Item name and short description.
 -   Item details: Description of the item.
-
+ **Note:** When you create a new catalog item, you must complete these fields. If you leave them empty, some sections, such as Questions, UI Policies, and Client Scripts, might not be available."
 
 </td></tr><tr><td>
 
@@ -125,6 +121,8 @@ Client Script
 
 Use catalog client scripts to control the behavior of the catalog items after publishing them for catalog item requesters.
 
+**Note:** Only catalog\_builder\_developer and catalog\_admin can view this step.
+
 </td></tr><tr><td>
 
 Settings
@@ -135,7 +133,7 @@ Settings to configure the catalog item behavior in portals, such as Employee Cen
 
  For example, you can determine whether to display buttons or options for adding attachments, making them mandatory, or saving the draft of the items while requesting them.
 
- If you want more people to edit a catalog item, then you can use this field. You can provide a user criteria to this field, and a user who matches with this user criteria, would be able to edit the item.
+ If you want more people to edit a catalog item, then you can use this field. You can provide a user criteria to the **Secondary Owners** field, and a user who matches with this user criteria, would be able to edit the item.
 
 **Note:** Only catalog admin or owner of the item can modify the value in the field.
 
@@ -149,7 +147,7 @@ User criteria to specify users for whom the item is available or not available.*
 
 </td></tr><tr><td>
 
-Fulfilment
+Fulfillment
 
 </td><td>
 
@@ -172,11 +170,11 @@ Review the item and submit it.
 </td></tr></tbody>
 </table>    **Note:** A dot beside the step name indicates it has a mandatory field.
 
-8.  To save your changes in each step, click **Save**.
+6.  To save your changes in each step, select **Save**.
 
-    All edits to the item attributes are automatically saved when you navigate to the next step.
+    **Note:** Edits to the item attributes are automatically saved when you navigate to the next step. However, you must explicitly save the previous step by selecting **Save** before the Questions and UI Policy steps are set to available.
 
-9.  To preview a catalog item in Portal, Now Mobile, or a Virtual Agent conversation, click **Preview**.
+7.  To preview a catalog item in Portal, Now Mobile, or a Virtual Agent conversation, select **Preview**.
 
     **Note:** When you preview an item, you can interact with it but not submit it.
 
@@ -194,18 +192,18 @@ Review the item and submit it.
         -   Glide Virtual Agent Lite \(com.glide.cs.chatbot.lite\)
         A Virtual Agent conversation whose sys\_id is specified in the **glide.sc.builder.va\_preview\_topic\_id** property is opened. By default, the property has the sys\_id of the base system Catalog builder preview topic. For information about this topic, see [Catalog builder preview topic conversation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/catalog-builder-preview-topic.md). If the base system topic is used, the following scenarios are possible:
 
-        -   If the item is supported in the conversation mode, you can preview the item in the Virtual Agent conversation by answering the questions but cannot submit a request for the item. For information about when a catalog item is supported in the conversation mode, [Service Catalog topic blocks in Virtual Agent powered by NLU](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/request-topic-blocks-va.md).
+        -   If the item is supported in the conversation mode, you can preview the item in the Virtual Agent conversation by answering the questions but can't submit a request for the item. For information about when a catalog item is supported in the conversation mode, [Service Catalog topic blocks in Virtual Agent powered by NLU](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/request-topic-blocks-va.md).
         -   If the item is not supported in the conversation mode, a link is provided for the portal preview of the item.
-        -   When the required plugins are not installed, an illustration displaying a sample conversational experience for the catalog item submission appears.
-    4.  To open the preview in a new tab, click **Open preview in a new tab**.
+        -   When the required plugins aren't installed, an illustration displaying a sample conversational experience for the catalog item submission appears.
+    4.  To open the preview in a new tab, select **Open preview in a new tab**.
 
         **Note:** When you make any changes to the item and save it, the preview is dynamically refreshed in the opened tab.
 
-10. To delete an unpublished draft item, click **Delete**.
+8.  To delete an unpublished draft item, select **Discard draft** from the **More Actions** menu.
 
-    **Note:** You cannot delete a published item but can make it inactive.
+    **Note:** You can't delete a published item but can make it inactive.
 
-11. Click **Submit**.
+9.  Select **Submit**.
 
     **Note:** Until you submit the item, it is in the Draft state and is not available in the catalog.
 

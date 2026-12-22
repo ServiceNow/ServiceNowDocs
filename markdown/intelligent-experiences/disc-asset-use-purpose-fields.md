@@ -1,6 +1,6 @@
 ---
 title: Use and purpose fields
-description: Field and value reference for the Use and purpose section of an AI asset record. AI stewards and AI asset owners reference these values during onboarding, reviews, and audits.
+description: Field and value reference for the Use and purpose section of an AI asset record. AI stewards and AI product owners reference these values during onboarding, reviews, and audits.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/disc-asset-use-purpose-fields.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [use and purpose, system autonomy level, level of human involvement, interaction type, intended outcome, AI asset fields]
 breadcrumb: [Managing AI asset details, Working with AI asset records, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Use and purpose fields
 
-Field and value reference for the **Use and purpose** section of an AI asset record. AI stewards and AI asset owners reference these values during onboarding, reviews, and audits.
+Field and value reference for the **Use and purpose** section of an AI asset record. AI stewards and AI product owners reference these values during onboarding, reviews, and audits.
 
 ## System autonomy level
 

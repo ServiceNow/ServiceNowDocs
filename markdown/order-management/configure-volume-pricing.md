@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure volume pricing
@@ -20,21 +22,23 @@ Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.price
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **CRM Workspace** and select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Pricing** &gt; **Pricing Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Pricing Matrices list, select the Standard Price Adjustment matrix and [create a new matrix version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-matrix-versions.md).
+3.  Navigate to **Pricing** &gt; **Pricing Matrices**.
 
-4.  In the Context variables section of the new matrix version, select the Search \[Omitted image "search.png"\] Alt text: icon and in the list of Context variables, select the Quantity variable.
+4.  In the Pricing Matrices list, select the Standard Price Adjustment matrix and [create a new matrix version](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-matrix-versions.md).
+
+5.  In the Context variables section of the new matrix version, select the Search \[Omitted image "search.png"\] Alt text: icon and in the list of Context variables, select the Quantity variable.
 
     The Quantity variable is added to the Context variables section.
 
-5.  Select **Create Rule**.
+6.  Select **Create Rule**.
 
     The Standard Price Adjustment Matrix opens in Workflow Studio and displays the inputs available and the Decision table for entering the volume pricing conditions to be applied.
 
-6.  In the Conditions section of the Decision table, do the following:
+7.  In the Conditions section of the Decision table, do the following:
 
     1.  Select the item to which the volume pricing adjustment is to be applied, such as **Product Offering**.
 
@@ -63,7 +67,7 @@ Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.price
 
         For example, the door sensor pricing adjustment applies only to quantities ranging from 1 through 10. The pricing adjustments are not applicable to other quantity values for door sensors.
 
-7.  In the Results section, do the following:
+8.  In the Results section, do the following:
 
     1.  Select the **Adjustment Type** field and choose the type of adjustment, for example Markdown % or Markdown amount.
 
@@ -73,7 +77,7 @@ Role required: sn\_csm\_pricing.pricelist\_administrator, sn\_csm\_pricing.price
 
     4.  Select **Save**.
 
-8.  Return to the version of the Standard Price Adjustment Matrix that you created and select **Save** and then **Publish** to make the matrix version active.
+9.  Return to the version of the Standard Price Adjustment Matrix that you created and select **Save** and then **Publish** to make the matrix version active.
 
     The volume pricing adjustment is available to sales or order agents as they work on quotes or orders. For example, a pricing adjustment has a quantity range for a particular product, such as 1 through 10 door sensors. When a sales agent adds five door sensors to a quote, the pricing adjustment is applied. The pricing adjustment doesn't apply to quantities outside this range.
 

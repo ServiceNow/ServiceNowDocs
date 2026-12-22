@@ -23,7 +23,7 @@ This AI agent fetches the details related to a SolarWinds alert by executing SWQ
 2.  Find the entity in SolarWinds, and query its health, relevant metrics, and relevant alerts.
 3.  Return the findings, including recommended next steps.
 
-For more information about configuring this AI agent, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about configuring this AI agent, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

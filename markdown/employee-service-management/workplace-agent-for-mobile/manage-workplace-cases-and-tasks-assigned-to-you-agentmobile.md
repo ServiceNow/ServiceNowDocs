@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use, Workplace Agent for mobile, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage workplace cases and tasks
@@ -36,15 +38,15 @@ For detailed information about the available features, refer to [Workplace Agent
 
 2.  On the **Work view** page, depending on what cases or tasks you want to check, you can choose from the following options.
 
-<table id="choicetable_zky_4xr_51c"><thead><tr><th align="left" id="d748864e102">
+<table id="choicetable_zky_4xr_51c"><thead><tr><th align="left" id="d765973e104">
 
 Section
 
-</th><th align="left" id="d748864e105">
+</th><th align="left" id="d765973e107">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d748864e111">
+</th></tr></thead><tbody><tr><td id="d765973e113">
 
 **My work overview**
 
@@ -57,7 +59,7 @@ Check the reports of workplace cases that are assigned to you. Select from the f
 -   Select **All**to view all the cases irrespective of their status.
  The details of the cases are displayed when you select the card. You can further select the case to view the case details in a separate page.
 
-</td></tr><tr><td id="d748864e153">
+</td></tr><tr><td id="d765973e155">
 
 **My work**
 
@@ -70,7 +72,7 @@ Check the reports of workplace cases that are assigned to you. Select from the f
     2.  To apply a filter on the workplace cases, select **Workplace case**.
 
 
-</td></tr><tr><td id="d748864e188">
+</td></tr><tr><td id="d765973e190">
 
 **Group work**
 
@@ -85,7 +87,7 @@ Go to the **Group work** section to view the cases and tasks assigned to the ass
 -   **Open unassigned**: Select this open to view both cases and tasks that are unassigned.
 
 
-</td></tr><tr><td id="d748864e227">
+</td></tr><tr><td id="d765973e229">
 
 **Unassigned work**
 

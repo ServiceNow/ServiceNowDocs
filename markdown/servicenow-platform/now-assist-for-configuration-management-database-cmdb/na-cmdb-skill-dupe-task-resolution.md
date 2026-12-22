@@ -1,5 +1,5 @@
 ---
-title: Resolving re-duplication tasks with Now Assist
+title: Resolve de-duplication tasks with AI
 description: ServiceNow Otto recommends resolutions for duplication tasks by automating the choices that a user would typically make. ServiceNow Otto makes recommendations for the main CI, attribute relationship, and related item values to merge, and duplicate CI actions to perform. The process enhances accuracy and greatly reduces the time and effort needed to address CI duplication.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/now-assist-for-configuration-management-database-cmdb/na-cmdb-skill-dupe-task-resolution.html
@@ -9,18 +9,26 @@ classification: now-assist-for-configuration-management-database-cmdb
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Use generative AI skills, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
-# Resolving re-duplication tasks with Now Assist
+# Resolve de-duplication tasks with AI
 
 ServiceNow Otto recommends resolutions for duplication tasks by automating the choices that a user would typically make. ServiceNow Otto makes recommendations for the main CI, attribute relationship, and related item values to merge, and duplicate CI actions to perform. The process enhances accuracy and greatly reduces the time and effort needed to address CI duplication.
 
 ## Before you begin
 
-The de-duplication task resolution assistant skill used in this process is supported starting with the Australia release. The skill is auto-activated when you activate the ServiceNow Otto for Configuration Management Database \(CMDB\) ServiceNow Store app.
+The de-duplication task resolution assistant skill used in this process is supported starting with the Australia release.
 
-Role required: cmdb\_dedup\_admin
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+You must activate the skill in **AI Skill Kit**. For instructions, see [Activate a skill in AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/otto-cmdb-activate-skill.md).
+
+After you upgrade, the skills, agents, and workflows that you haven't modified are inactive. Assets that you modified keep their current state.
+
+Role required: sn\_cmdb\_user and cmdb\_dedup\_admin
 
 ## About this task
 
@@ -36,7 +44,7 @@ This procedure describes how you can manually access the skill. In addition, any
 
 2.  Open the de-duplication task to remediate and on the task form, select **Remediate**.
 
-3.  In the Remediate popup, select **Use the Duplicate CI Remediator \(Now Assist\)** and then select **Next**.
+3.  In the Remediate popup, select **Use the Duplicate CI Remediator \(AI\)** and then select **Next**.
 
     The Reconcile Duplicate Task page displays the following sections:
 
@@ -64,13 +72,13 @@ This procedure describes how you can manually access the skill. In addition, any
 
     The following caution appears if you change the main CI:
 
-    \[Omitted image "na-cmdb-skill-dupe-change-main-ci.png"\] Alt text: Warning that changing the Main CI cancels the Now Assist process.
+    \[Omitted image "na-cmdb-skill-dupe-change-main-ci.png"\] Alt text: Warning that changing the Main CI cancels the AI process.
 
 5.  After you determine that all recommended actions are correct, select **Submit** and then select **Proceed** in the confirmation popup.
 
     \[Omitted image "na-cmdb-skill-dupe-task-confirm.png"\] Alt text: Proceed with remediation.
 
-    The system performs all remediation actions. The skill updates the Remediate Duplicate Task form with the `Closed Complete` value for **State** and documents all changes in the**Work notes**.
+    The system performs all remediation actions. The skill updates the Remediate Duplicate Task form with the `Closed Complete` value for **State** and documents all changes in the **Work notes**.
 
 
 ## Example: Review, maybe modify, and confirm recommended attribute merges
@@ -89,10 +97,20 @@ This example follows your work to determine whether the recommended attribute me
 
 4.  Review, assess, and update each step in turn.
 
-    \[Omitted image "na-cmdb-skill-dupe-task-summary.png"\] Alt text: Be sure to verify or update the Now Assist recommendations in the remaining remediation steps.
+    \[Omitted image "na-cmdb-skill-dupe-task-summary.png"\] Alt text: Be sure to verify or update the AI recommendations in the remaining remediation steps.
 
 
 **Note:** The **Reasoning** text that the skill displays is not updated when you make a change to any recommended step.
+
+## Duplicate CI Actions
+
+After merging duplicate CIs to the main CI, you can do the following with the duplicate CIs.
+
+|Option|Description|
+|------|-----------|
+|Delete|Delete the duplicate CIs along with referencing records.|
+|Set attributes to custom values|Modify identification inclusion rules for this class in CI Class Manager to prevent custom marked duplicate CIs from appearing again as duplicates.|
+|Retire and archive|Retire and archive duplicate Cis per their class retirement policies.|
 
 ## What to do next
 

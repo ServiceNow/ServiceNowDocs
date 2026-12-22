@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, RPA Desktop Design Studio, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connect to an RPA Hub instance from RPA Desktop Design Studio
@@ -34,15 +36,15 @@ To connect to a different instance, you must close and reopen the RPA Desktop De
 
 1.  To connect to an RPA Hub instance, do any of the following actions in the Connection Manager dialog box.
 
-<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d319367e155">
+<table id="choicetable_ag1_lyx_jrb"><thead><tr><th align="left" id="d318589e157">
 
 Option
 
-</th><th align="left" id="d319367e158">
+</th><th align="left" id="d318589e160">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d319367e164">
+</th></tr></thead><tbody><tr><td id="d318589e166">
 
 **If there is a single instance**
 
@@ -52,7 +54,7 @@ Action
 2.  Select **Connect**.
 
 
-</td></tr><tr><td id="d319367e191">
+</td></tr><tr><td id="d318589e193">
 
 **If there are multiple instances and none of them are marked as default**
 
@@ -67,7 +69,7 @@ Action
 7.  Select **Log in**.
 
 
-</td></tr><tr><td id="d319367e246">
+</td></tr><tr><td id="d318589e248">
 
 **If an instance is marked as default**
 

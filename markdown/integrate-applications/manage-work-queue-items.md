@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [mark as sensitive data rpa hub]
 breadcrumb: [Work items, Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage your work items in RPA Hub
@@ -37,7 +41,7 @@ Role required: sn\_rpa\_fdn.rpa\_developer, sn\_rpa\_fdn.rpa\_business\_user, sn
 
 Option
 
-</th><th align="left" id="d481785e139">
+</th><th align="left" id="d479343e141">
 
 Action
 

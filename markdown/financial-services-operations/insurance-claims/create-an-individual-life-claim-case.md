@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Individual Life Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage individual life claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an Individual Life Claims case
@@ -28,15 +30,15 @@ Role required: sn\_ins\_claim\_indl.fnol\_representative
 
 3.  Create a case from the individual life claim cases list.
 
-<table id="choicetable_jsk_byx_4bc"><thead><tr><th align="left" id="d107029e94">
+<table id="choicetable_jsk_byx_4bc"><thead><tr><th align="left" id="d109511e96">
 
 Option
 
-</th><th align="left" id="d107029e97">
+</th><th align="left" id="d109511e99">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d107029e103">
+</th></tr></thead><tbody><tr><td id="d109511e105">
 
 **Individual life claim**
 
@@ -61,15 +63,15 @@ Steps
 
 9.  In the Reporter details activity, enter the details of the entity reporting the incident.
 
-<table id="choicetable_ctl_hys_1cc"><thead><tr><th align="left" id="d107029e182">
+<table id="choicetable_ctl_hys_1cc"><thead><tr><th align="left" id="d109511e184">
 
 Reporter status
 
-</th><th align="left" id="d107029e185">
+</th><th align="left" id="d109511e187">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d107029e191">
+</th></tr></thead><tbody><tr><td id="d109511e193">
 
 **Is a policy participant**
 
@@ -80,7 +82,7 @@ Steps
 3.  In the **Consumer** \(person\) or **Account** \(company\) field, use the search function to search for policy participants. The contact details populate after selecting the participant.
 
 
-</td></tr><tr><td id="d107029e224">
+</td></tr><tr><td id="d109511e226">
 
 **Is not a policy participant**
 

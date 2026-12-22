@@ -11,6 +11,8 @@ last_updated: "2026-09-29"
 reading_time_minutes: 2
 keywords: [state field policies, change model, mandatory fields, read-only fields, change request]
 breadcrumb: [State field policies for change models, Create a Change model, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add state field policies to a change model state

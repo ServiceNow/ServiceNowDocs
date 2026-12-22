@@ -1,6 +1,6 @@
 ---
 title: Restrict knowledge bases access
-description: The glide.knowman.block\_access\_with\_no\_user\_criteria property is used to control the read/write access of users on knowledge based articles.
+description: Use the glide.knowman.block\_access\_with\_no\_user\_criteria property to control access to knowledge bases that don't have user criteria defined.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-restrict-knowledge-bases-access.html
 release: brazil
@@ -14,11 +14,13 @@ breadcrumb: [Access control, Hardening settings, Platform Security]
 
 # Restrict knowledge bases access
 
-The **glide.knowman.block\_access\_with\_no\_user\_criteria** property is used to control the read/write access of users on knowledge based articles.
+Use the **glide.knowman.block\_access\_with\_no\_user\_criteria** property to control access to knowledge bases that don't have user criteria defined.
 
-The **glide.knowman.block\_access\_with\_no\_user\_criteria** system property is used in knowledge record user criteria security. If **glide.knowman.block\_access\_with\_no\_user\_criteria** isn't set to the recommended value of **true**, then knowledge bases without `can read` or `can contribute` user criteria are readable and writable by all users.
+If the **glide.knowman.block\_access\_with\_no\_user\_criteria** property isn't set to the recommended value of **true**, knowledge bases that don't have **Can read** or **Can contribute** user criteria is set to readable and writable by all users.
 
-Ensure the property **glide.knowman.block\_access\_with\_no\_user\_criteria** is set to **true**.
+Set the **glide.knowman.block\_access\_with\_no\_user\_criteria** property to **true**.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -68,7 +70,7 @@ Default value
 
 </td><td>
 
-True
+true
 
 </td></tr><tr><td>
 
@@ -93,8 +95,8 @@ Security risk
 </td><td>
 
 -   Severity score: 9.1
--   CVSS score: Critical
--   Security risk details: Knowledge bases lacking explicit "can read" or "can contribute" user criteria are accessible and editable by all users, potentially leading to unauthorized access and modification of sensitive knowledge content.
+-   CVSS rating: Critical
+-   Security risk details: Knowledge bases that lack explicit **Can read** or **Can contribute** user criteria might become accessible and editable by all users. This can lead to unauthorized access and modification of sensitive knowledge content.
 
 </td></tr><tr><td>
 
@@ -110,7 +112,7 @@ Functional impact
 
 </td><td>
 
-Denies access to a knowledge base when either Can Read or Can Contribute isn't specified.
+With the secure default value of **true**, any knowledge base that's missing **Can read** or **Can contribute** user criteria is treated as inaccessible rather than open. The info message that warns when a knowledge base's user criteria are empty, and the accessibility guidance that the Knowledge Article form shows authors when they select a knowledge base, appear only when the property is set to a value other than **true**. This property has no meaningful performance cost.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-access-control.md)

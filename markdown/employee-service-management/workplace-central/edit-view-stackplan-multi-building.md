@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Viewing or editing a scenario, Working with Space Optimization, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Edit a scenario using the stack plan
@@ -53,15 +55,15 @@ Role required: sn\_wsd\_spcmgmt.space\_planner, sn\_wsd\_spcmgmt.scenario\_reade
     -   When you select a bar or space to view the number of allocated spaces, the borders of the selected bar or space are highlighted.
 5.  Edit the stack plan based on your requirement.
 
-<table id="choicetable_ej5_fmc_kfc"><thead><tr><th align="left" id="d168776e197">
+<table id="choicetable_ej5_fmc_kfc"><thead><tr><th align="left" id="d172043e199">
 
 Action
 
-</th><th align="left" id="d168776e200">
+</th><th align="left" id="d172043e202">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d168776e206">
+</th></tr></thead><tbody><tr><td id="d172043e208">
 
 **Zoom in or out on the stack plan**
 
@@ -69,7 +71,7 @@ Steps
 
 Use the zoom options \(\[Omitted image "zoom-options.png"\] Alt text: Zoom options.\) on the stack plan.
 
-</td></tr><tr><td id="d168776e221">
+</td></tr><tr><td id="d172043e223">
 
 **Resize a bar**
 
@@ -86,7 +88,7 @@ This step is applicable if the Group by option is Workplace Entity.
 
 5.  Select **Apply**, then save the scenario.
 
-</td></tr><tr><td id="d168776e267">
+</td></tr><tr><td id="d172043e269">
 
 **Move a bar to a different floor**
 
@@ -109,7 +111,7 @@ This field is applicable if the Group by option is Workplace Entity.
 
 6.  Select **Apply**, then save the scenario.
 
-</td></tr><tr><td id="d168776e336">
+</td></tr><tr><td id="d172043e338">
 
 **Drag a bar to a different floor**
 

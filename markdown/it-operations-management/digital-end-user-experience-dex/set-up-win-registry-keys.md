@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [windows registry keys, registry monitoring, registry management, track registry keys, registry key path]
 breadcrumb: [DEX insights setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up Windows registry keys
@@ -27,7 +29,7 @@ Role required: admin
 
 2.  In the primary navigation pane, select the DEX Administration icon \(\[Omitted image "icon-administration.png"\] Alt text:\).
 
-3.  Select **Configure** on the Windows registry management card.
+3.  Select **Configure** on the Windows registry configuration card.
 
 4.  On the Windows registry management page, select **Add registry keys**.
 

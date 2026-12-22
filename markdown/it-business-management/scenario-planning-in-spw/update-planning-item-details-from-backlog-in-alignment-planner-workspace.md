@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Prioritize portfolio plan work, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update planning item details from Prioritization tab
@@ -33,15 +35,15 @@ Update the details of a planning item using the Prioritization, Kanban, and Hier
 
 3.  Update item details, attach files to the item, or delete the item.
 
-<table id="choicetable_rz1_dn4_hvb"><thead><tr><th align="left" id="d226185e124">
+<table id="choicetable_rz1_dn4_hvb"><thead><tr><th align="left" id="d231782e126">
 
 Choice
 
-</th><th align="left" id="d226185e127">
+</th><th align="left" id="d231782e129">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d226185e133">
+</th></tr></thead><tbody><tr><td id="d231782e135">
 
 **Update planning item details**
 
@@ -56,7 +58,7 @@ Edit using one of the following ways. These actions are applicable for both high
 
  For field information, see [Planning item form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/scenario-planning-in-spw/planning-item-form.md).
 
-</td></tr><tr><td id="d226185e176">
+</td></tr><tr><td id="d231782e178">
 
 **Attach files to planning item**
 
@@ -64,7 +66,7 @@ Edit using one of the following ways. These actions are applicable for both high
 
 In the Attachments section of the full details page, select **Browse** and upload a file.
 
-</td></tr><tr><td id="d226185e191">
+</td></tr><tr><td id="d231782e193">
 
 **Delete planning item**
 

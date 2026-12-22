@@ -50,3 +50,7 @@ Lux is a framework for building modern widget-based UI experiences that run on a
 -   Build components and widgets once and reuse across pages, apps, AI placement, and chat surfaces
 -   One consistent build-deploy pipeline and architecture across the Command Line Interface \(CLI\), Lux Lab, and Maven, regardless of app size
 
+## Design resources
+
+For design guidance on AI experiences, see [AI \| Horizon Design System](https://horizon.servicenow.com/ai).
+

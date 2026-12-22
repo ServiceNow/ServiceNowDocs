@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use bubble chart view, Working with application rationalization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Use bubble chart view, Working with application rationalization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add business application lifecycle data using bubble chart
@@ -30,15 +32,15 @@ Role required: sn\_apm.apm\_analyst
 
 4.  Select the bubble for the relevant application that you want to add business application life-cycle data for and perform the following.
 
-<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d87130e113">
+<table id="choicetable_ebc_3mq_fhc"><thead><tr><th align="left" id="d85799e115">
 
 Bubble type
 
-</th><th align="left" id="d87130e116">
+</th><th align="left" id="d85799e118">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d87130e122">
+</th></tr></thead><tbody><tr><td id="d85799e124">
 
 **Single bubble**
 
@@ -49,7 +51,7 @@ Action
 
 \[Omitted image "bubble-chart-menu-add-lifecycle-data.png"\] Alt text: Add lifecycle data button highlighted.
 
-</td></tr><tr><td id="d87130e160">
+</td></tr><tr><td id="d85799e162">
 
 **Grouped bubble**
 

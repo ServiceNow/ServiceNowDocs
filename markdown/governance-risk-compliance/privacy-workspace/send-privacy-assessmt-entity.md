@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Initiating privacy assessments, Types of privacy assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Initiating privacy assessments, Use smart assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Send a privacy assessment from an entity
@@ -26,23 +28,27 @@ You can send a privacy screening assessment from an entity if you do not have a 
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Privacy Management** &gt; **Privacy Workspace** &gt; **Scoping** &gt; **My entities**.
+1.  Navigate to **Workspaces** &gt; **Privacy Workspace**.
 
-2.  Select and open the entity from which you want to send the assessments to the entity owner.
+2.  Select the List icon \[Omitted image "ListsIcon.jpg"\] Alt text:.
 
-3.  Select **Initiate privacy assessments**.
+3.  In the **Lists** tab, select **Scoping** &gt; **My entities**.
+
+4.  Select and open the entity from which you want to send the assessments to the entity owner.
+
+5.  Select **Initiate privacy assessments**.
 
     The Send privacy assessment dialog box opens.
 
-4.  Provide the required information such as the template to use, the due date, and so on in the dialog box.
+6.  Provide the required information such as the template to use, the due date, and so on in the dialog box.
 
     The description of the assessment is automatically fetched from the description provided at the time of the assessment template configuration. You can modify the description as required.
 
-5.  Select **Send**.
+7.  Select **Send**.
 
 
--   **[New privacy assessment creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/new-privacy-assessment-creation-form.md)**  
+-   **[Privacy assessment creation form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/new-privacy-assessment-creation-form.md)**  
 Use the fields on the new privacy assessment creation form to create a new privacy assessment.
 
-**Parent Topic:**[Initiating privacy assessments for an entity or a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/trigger-privacy-assessmt-on-entities.md)
+**Parent Topic:**[Initiating privacy assessments for entities and processing activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/trigger-privacy-assessmt-on-entities.md)
 

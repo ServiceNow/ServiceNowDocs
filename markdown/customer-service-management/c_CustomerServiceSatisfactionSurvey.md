@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Close a customer service case, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer service satisfaction surveys
@@ -27,7 +29,7 @@ You can also design your own survey using the survey designer tool. After design
 **Related topics**  
 
 
-[Assessments and Surveys](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/assessments-surveys-landing-page.md)
+[bundle-platcap.assessments-surveys-landing-page]
 
 [Service Manager dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/analytics-and-reporting-solutions-for-customer-service/customer-service-dashboard.md)
 

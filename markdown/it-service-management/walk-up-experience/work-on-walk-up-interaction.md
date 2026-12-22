@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View and manage Walk-up Experience appointments in Agent Workspace, Manage Walk-up Experience queue and interactions, Walk-up Experience, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on Walk-up interaction

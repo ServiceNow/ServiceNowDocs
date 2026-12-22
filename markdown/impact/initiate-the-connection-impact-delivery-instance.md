@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/initiate-the-connection-impact-delivery-instance.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 breadcrumb: [Use manual registration to configure the Impact Store Application, Data synchronization reference, Impact reference, Impact]
 ---
@@ -29,7 +29,7 @@ Role required: An Impact role
 
 2.  Log in to the Impact Store Application.
 
-3.  Navigate to **Guided Setup** &gt; **Register your instance** &gt; **Initiate connection to the Impact Delivery Instance**.\[Omitted image "manual-registration-gui.png"\] Alt text: Initiate connection to the Impact Delivery Instance in Impact Guided Setup manual registration.
+3.  Navigate to **Guided Setup** &gt; **Register your instance** &gt; **Initiate connection to the Impact Delivery Instance**.
 
     The login screen for IDI displays to enter IDI credentials.
 

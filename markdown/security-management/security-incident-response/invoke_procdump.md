@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Incident Response Orchestration workflows and activities, Understand Security Incident Response Orchestration workflows and workflow templates, Security Incident Response Orchestration, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Run procdump flow
@@ -26,7 +30,7 @@ Reasons the procdump can fail includes:
 
 -   Invalid dump path
 -   Invalid file share path
--   Unable to fetch the fully-qualified domin name of the Windows machine the procdump is running on
+-   Unable to fetch the fully-qualified domain name of the Windows machine the procdump is running on
 -   The process name is not specified
 -   The PROCDUMP environment variable not found
 -   A copy of the dump file fails to copy from the dump path to the file share path

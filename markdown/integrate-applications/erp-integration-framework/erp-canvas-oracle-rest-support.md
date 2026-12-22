@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 2
 keywords: [oracle, ebs, zero copy connector for erp, oracle e-business suite, oracle ebs rest api, oracle ebs service discovery, oracle ebs read operation, rest payload template]
 breadcrumb: [Connecting to Oracle EBS, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # REST API support for Oracle E-Business Suite

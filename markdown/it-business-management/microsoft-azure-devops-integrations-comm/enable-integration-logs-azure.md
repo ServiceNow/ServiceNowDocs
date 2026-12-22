@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Troubleshooting issues for Azure DevOps integration with Agile Development, Microsoft Azure DevOps Integration for Agile Development, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enable detailed project logging in Microsoft Azure DevOps Integration with Agile Development 2.0

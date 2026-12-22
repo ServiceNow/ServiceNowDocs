@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore correlation insights, Use generative AI skills, Use, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate correlation insights in the ServiceNow Otto panel
@@ -18,11 +22,13 @@ Generate correlation insights from the ServiceNow Otto panel to help you connect
 
 ## Before you begin
 
-Roles required: sn\_si.analyst, sn\_si.manager, or sn\_si.basic
+Correlation insights support security incidents in all states.
+
+Roles required: sn\_si.analyst or sn\_si.manager
 
 ## About this task
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 
@@ -30,7 +36,7 @@ Roles required: sn\_si.analyst, sn\_si.manager, or sn\_si.basic
 
 2.  Alternatively, in the legacy UI \(UI16\), locate a security incident on the Security Incidents \[sn\_si\_incident\] table and open it.
 
-3.  Select the ServiceNow Otto icon \(\[Omitted image "icon-ai-sparkle.png"\] Alt text: AI Sparkle icon.\) in the top header to open the ServiceNow Otto panel.
+3.  Select the ServiceNow Otto icon in the top header to open the ServiceNow Otto panel.
 
 4.  Select **Generate correlation insights**.
 

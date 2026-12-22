@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/get-approval-h
 release: brazil
 topic_type: task
 last_updated: "2026-11-16"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [MCP tools, approval history, quote approval, Advanced Approval Management AI, ServiceNow Otto for Advanced Approval Management]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get approval history and status in an MCP client
@@ -19,7 +21,7 @@ Retrieve the approval history and status for a quote approval by using natural l
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input required: Number of an active quote.
@@ -30,7 +32,7 @@ Role required: sn\_adv\_appr\_mgmt.approval\_request\_approver or sn\_adv\_appr\
 
 ## About this task
 
-The Get Approval Details tool in Advanced Approval Management AI retrieves the approval activity for a quote. You can check the current status of a submitted quote and review decisions made during the approval process.
+The Get Approval Details tool in ServiceNow Otto for Advanced Approval Management retrieves the approval activity for a quote. You can check the current status of a submitted quote and review decisions made during the approval process.
 
 The history covers the approval requests for the current version of the quote. Earlier quote versions aren't included.
 
@@ -59,7 +61,7 @@ Enter a natural language request in your MCP client to run the tool.
 
 ## What to do next
 
-To act on the approval, see  or .
+To act on the approval, see [Approve or reject an approval request in an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/approve-reject-approval-mcp.md) or [Recall an approval request in an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/recall-approval-request-mcp.md).
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
 

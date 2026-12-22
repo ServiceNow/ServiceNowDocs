@@ -1,6 +1,6 @@
 ---
 title: Update set AI agent
-description: This ServiceNow Otto for Setup AI agent helps administrators and developers upload, review, and commit XML update sets efficiently.
+description: This Setup Agent AI agent helps administrators and developers upload, review, and commit XML update sets efficiently.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/plat-setup-update-set-agent-ai-agent.html
 release: brazil
@@ -12,7 +12,7 @@ breadcrumb: [Setup Hub AI agents, ServiceNow AI Platform AI agents, ServiceNow A
 
 # Update set AI agent
 
-This ServiceNow Otto for Setup AI agent helps administrators and developers upload, review, and commit XML update sets efficiently.
+This Setup Agent AI agent helps administrators and developers upload, review, and commit XML update sets efficiently.
 
 ## Workflow
 
@@ -128,7 +128,7 @@ Used in agentic workflows
 Not applicable.
 
 </td></tr></tbody>
-</table>Learn more about ServiceNow Otto for Setup at [ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-landing.md).
+</table>Learn more about Setup Agent at [Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-landing.md).
 
 **Parent Topic:**[Setup Hub AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/platform-setup-ai-agents-overview.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [change lockdown, lockdown approval, Revert to Draft, Cancel Lockdown, Preview]
 breadcrumb: [Change lockdown, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage a change lockdown

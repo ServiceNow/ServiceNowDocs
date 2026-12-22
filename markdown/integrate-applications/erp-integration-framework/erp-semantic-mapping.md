@@ -11,6 +11,8 @@ last_updated: "2026-08-06"
 reading_time_minutes: 2
 keywords: [erp, match, field, map]
 breadcrumb: [Model management, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Zero Copy Connector for ERP AI semantic field mapping

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Internal review overview, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Cancel a review task
@@ -24,15 +26,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 1.  Open the review task.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d241371e57">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d245854e59">
 
 Method
 
-</th><th align="left" id="d241371e60">
+</th><th align="left" id="d245854e62">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d241371e66">
+</th></tr></thead><tbody><tr><td id="d245854e68">
 
 **My Work listing**
 
@@ -44,7 +46,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d241371e113">
+</td></tr><tr><td id="d245854e115">
 
 **Delegated to me listing**
 
@@ -56,7 +58,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d241371e160">
+</td></tr><tr><td id="d245854e162">
 
 **Contract Review Tasks listing**
 
@@ -68,7 +70,7 @@ Steps
 4.  Open the review task from the list
 
 
-</td></tr><tr><td id="d241371e207">
+</td></tr><tr><td id="d245854e209">
 
 **Contract Request Reviews tab**
 

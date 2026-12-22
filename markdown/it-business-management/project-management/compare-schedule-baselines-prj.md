@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create baseline of a project, Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Compare schedule baselines of a project
@@ -28,15 +30,15 @@ Role required: it\_project\_manager
 
 1.  To compare the schedule baselines of a project, use one of the following options.
 
-<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d246579e66">
+<table id="choicetable_wgp_h4y_tfb"><thead><tr><th align="left" id="d253164e68">
 
 Option
 
-</th><th align="left" id="d246579e69">
+</th><th align="left" id="d253164e71">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d246579e75">
+</th></tr></thead><tbody><tr><td id="d253164e77">
 
 **From the Planning Console**
 
@@ -48,7 +50,7 @@ Steps
 4.  On the Planning Console, select the more actions icon \(\[Omitted image "gannt\_chart\_icon.png"\] Alt text: More actions icon\) and then from the Baselines list, select a baseline.
 
 
-</td></tr><tr><td id="d246579e123">
+</td></tr><tr><td id="d253164e125">
 
 **From the Baseline form**
 

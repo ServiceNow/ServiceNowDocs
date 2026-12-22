@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # SaaS License Management setup for large companies
@@ -31,8 +33,6 @@ Update the **com.snc.pa.dc.max\_row\_count\_indicator\_source** system property 
 
 
 [Request SaaS License Management]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

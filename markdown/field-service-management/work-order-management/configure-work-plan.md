@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Configure work plans, Planned Work Management, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a work schedule
@@ -20,7 +22,7 @@ After creating a work plan, it’s important to define specific criteria to dete
 
 Role required: sn\_fsm\_planned\_wm.planned\_work\_admin and model\_manager
 
-Create a work plan before configuring a work schedule for the plan.
+Create a work plan before configuring a work schedule for the plan. For more information, see [Create a work plan](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/create-work-plan.md).
 
 ## About this task
 
@@ -186,7 +188,7 @@ Preserve calculated interval
 
 </td><td>
 
-Option to restart the interval calculation from the time that the work order was completed.This field appears when **Interval**, **Monthly**, or **Annually** is selected for **Trigger type** and **Fixed** is selected for the **Monthly type** and **Annually type** field.
+Option to restart the interval calculation from the time that the work order was completed.This field appears when **Interval**, **Monthly**, or **Annually** is selected for **Trigger type** and **Fixed** is selected for the **Monthly type** and **Annually type** field. For more information and examples, see [Preserve calculated interval and Preserve calculated meter behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/pci-pcm-behavior.md).
 
 </td></tr><tr><td>
 
@@ -238,7 +240,7 @@ Preserve calculated meter
 
 </td><td>
 
-Option to restart the meter calculation based on the value defined in the **Every** field.
+Option to restart the meter calculation based on the value defined in the **Every** field. For more information and examples, see [Preserve calculated interval and Preserve calculated meter behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/pci-pcm-behavior.md).
 
 </td></tr><tr><td class="sub-head" colspan="2">
 
@@ -313,4 +315,8 @@ Determine how often the planned work is scheduled to be performed. For example, 
 The schedule is created for a work plan. The Schedule Occurrences related list is added to the schedule to track the occurrence of maintenance cycles for the schedule.
 
 The schedule occurrences are created automatically for duration-based schedules. However, if a different trigger option is selected for a schedule, the occurrence is created only when the specified condition or meter value is met. The creations of schedule occurrences depend on the effective end date. If no effective end date is specified, the application generates the next occurrence of the schedule. For more information, see [View schedule occurrences for a planned work](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/view-schedule-occurrences-for-a-planned-work.md).
+
+## What to do next
+
+Associate work schedule either work order template or task plan template based on your business requirement. For more information, see [Associate a work order template to a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/associate-work-schedule-to-wotemplate.md) and [Associate a task plan template to a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/map-schedule-to-task-template.md).
 

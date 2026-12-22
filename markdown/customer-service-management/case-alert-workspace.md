@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Using Proactive Customer Service Operations, Automate and optimize, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a proactive case from an alert
@@ -30,7 +32,7 @@ ITOM Event Management calculates the services \(CIs\) impacted by an alert and p
 
 The Affected Install Base related list on the Alert form displays the install base items that are linked to the impacted services \(CIs\).
 
-The **Refresh Affected Install Base Items** button on the Alert form recalculates the impacted services \(CIs\) and updates the em\_impacted\_ci\_table and affected install base items with the latest changes. For more details, see [Alert Impact Calculation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/c_EMImpactCalculation.md).
+The **Refresh Affected Install Base Items** button on the Alert form recalculates the impacted services \(CIs\) and updates the em\_impacted\_ci\_table and affected install base items with the latest changes. For more details, see Alert Impact Calculation.
 
 ## Procedure
 

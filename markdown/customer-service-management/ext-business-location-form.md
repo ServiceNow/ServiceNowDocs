@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Customer Service forms, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # External Organization form
@@ -232,7 +234,7 @@ Available Services
 
 </td><td>
 
-List of services supported by the business organization .For more information, see [Setting up products and available services at a business location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/products-services-at-bus-loc.md).
+List of services supported by the business organization .For more information, see [Setting up products and available services at a business organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/products-services-at-bus-loc.md).
 
 </td></tr><tr><td>
 
@@ -249,7 +251,7 @@ List of all projects assigned to the business organization. Select a project to 
 
  To learn more about project creation, see [Create customer projects](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/create-customer-projects.md).
 
- To learn more about project task creation, see [Create a project task from a project](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/t_CreateATaskFromAProject.md).
+ To learn more about project task creation, see .
 
 </td></tr><tr><td>
 
@@ -257,7 +259,7 @@ Organization Customer Criteria
 
 </td><td>
 
-List of customers supported by an external organization.For more information about associating customer criteria to an external organization, see [Define the configuration type for customers or business locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md).
+List of customers supported by an external organization.For more information about associating customer criteria to an external organization, see [Define the configuration type for customers or business organizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md).
 
 </td></tr><tr><td>
 

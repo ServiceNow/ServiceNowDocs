@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer project manager tasks, Integrating with Customer Project Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a customer project from a demand
@@ -24,7 +26,7 @@ Role required: customer project manager \(it\_project\_manager + sn\_customerser
 
 2.  Fill in the fields on the Demand form and click **Save**.
 
-    For more information about the fields on this form, see [Create a demand](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/t_CreatingDemands.md).
+    For more information about the fields on this form, see Create a demand.
 
 3.  Open the demand record and click the **Create Project** related link.
 

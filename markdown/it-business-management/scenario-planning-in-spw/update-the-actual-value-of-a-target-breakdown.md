@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Target breakdowns in Strategic Planning, Manage portfolio plan goals, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the actual value of a target breakdown
@@ -32,15 +34,15 @@ If the target is stale, you can't update its breakdown actuals until an administ
 
 1.  Open the target record of the goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d95862e86">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d97481e88">
 
 Option
 
-</th><th align="left" id="d95862e89">
+</th><th align="left" id="d97481e91">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d95862e95">
+</th></tr></thead><tbody><tr><td id="d97481e97">
 
 **From the Goals and targets tab or Target breakdown side panel**
 
@@ -56,7 +58,7 @@ The target breakdown side panel opens with the **Check-in actuals** window.
 
 Alternatively, you can select the cell in the Actual column of the target breakdown and enter the actual value on the **Goals and targets** tab.
 
-</td></tr><tr><td id="d95862e159">
+</td></tr><tr><td id="d97481e161">
 
 **From the Target breakdowns tab**
 

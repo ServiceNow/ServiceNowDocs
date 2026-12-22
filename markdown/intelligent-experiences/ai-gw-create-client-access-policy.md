@@ -1,19 +1,21 @@
 ---
 title: Create a client access policy
-description: Grant one client access to specific tools on an MCP server.
+description: Use AI Gateway in Super Intelligence Control Tower to grant one client access to specific tools on an MCP server.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-create-client-access-policy.html
 release: brazil
 topic_type: task
 last_updated: "2026-10-26"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [client access policy, access management, MCP tools, MCP client]
 breadcrumb: [Control client access, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Create a client access policy
 
-Grant one client access to specific tools on an MCP server.
+Use AI Gateway in Super Intelligence Control Tower to grant one client access to specific tools on an MCP server.
 
 ## Before you begin
 

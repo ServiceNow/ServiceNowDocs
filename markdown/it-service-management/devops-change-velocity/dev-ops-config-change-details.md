@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Accelerate your DevOps change process, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring DevOps change request details within the pipeline
@@ -116,6 +118,14 @@ All remaining fields in the Change Request \[change\_request\] table.
 </table>Fields such as **risk** and **impact** are calculated fields and therefore can't be entered as user inputs. These values are automatically derived based on the change data and the configured risk and impact conditions. To understand how risk and impact are calculated, see [Add or modify risk and impact conditions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/define-risk-and-impact-conditions.md). Once the risk and impact values are calculated, the **Risk impact analysis** field is automatically populated with the resulting risk and impact information.
 
 **Note:** The attribute name must match the change request field name, and the value specified must be valid.
+
+Attribute values are validated when the change request is created. The following rules apply:
+
+-   For Boolean fields, such as **cab\_required**, specify `true`, `false`, `1`, `0`, or their string forms. The values `True`, `TRUE`, `False`, and `FALSE` are also accepted. An empty value isn’t validated.
+-   For text fields, specify a string value. Objects and arrays aren’t accepted.
+-   For standard changes, if you set **type** to `standard`, you must also specify **standard\_change\_template**.
+
+If any attribute is invalid, the change request and the related step execution are canceled. The error message lists each invalid field in the format `<field name> is invalid: <reason>`, separated by commas. For example, `cab_required is invalid: expected true or false`.
 
 ## Sample JSON payload
 

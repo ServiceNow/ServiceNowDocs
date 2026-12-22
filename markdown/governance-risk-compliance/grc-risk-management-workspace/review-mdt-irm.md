@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using GRC: Metrics to provide data, GRC: Metrics in Integrated Risk Management, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Review a metric data task
@@ -32,15 +34,15 @@ If you have been assigned as an approver as part of a metric definition record, 
 
 3.  Review the metric data tasks and perform one of the following actions.
 
-<table id="choicetable_ypj_xgr_z5b"><thead><tr><th align="left" id="d227884e87">
+<table id="choicetable_ypj_xgr_z5b"><thead><tr><th align="left" id="d230774e89">
 
 Choice
 
-</th><th align="left" id="d227884e90">
+</th><th align="left" id="d230774e92">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d227884e96">
+</th></tr></thead><tbody><tr><td id="d230774e98">
 
 **Reject**
 
@@ -50,7 +52,7 @@ Action
 2.  Select **Reject** and provide your reason for rejection.
 
 
-</td></tr><tr><td id="d227884e117">
+</td></tr><tr><td id="d230774e119">
 
 **Approve**
 

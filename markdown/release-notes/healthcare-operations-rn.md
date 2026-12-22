@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-01"
 reading_time_minutes: 3
-breadcrumb: [Healthcare and Life Sciences release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Healthcare and Life Sciences release notes, Product release notes]
 ---
 
 # Healthcare Operations release notes

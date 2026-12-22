@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 1
 keywords: [known error code, tier, automatic mitigation]
 breadcrumb: [Reference, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Known error code form
@@ -53,7 +55,9 @@ Mitigation script
 Script that fixes the known error. The system runs it once when the validation script detects the error. This field is read-only.
 
 </td></tr></tbody>
-</table>**Related topics**  
+</table>**Parent Topic:**[Service Exchange reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/service-bridge-v2-reference.md)
+
+**Related topics**  
 
 
 [Automatic mitigation for connection issues](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/service-exchange/se-auto-mitigation.md)

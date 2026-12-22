@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use, Case and Knowledge Management, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create an HR case
@@ -38,15 +40,15 @@ Role required: sn\_hr\_core.case\_writer
 
 2.  Determine the person for whom you are filing the case.
 
-<table id="choicetable_iql_hwq_yqb"><thead><tr><th align="left" id="d471269e103">
+<table id="choicetable_iql_hwq_yqb"><thead><tr><th align="left" id="d480559e105">
 
 Status of the person related to the case
 
-</th><th align="left" id="d471269e106">
+</th><th align="left" id="d480559e108">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d471269e112">
+</th></tr></thead><tbody><tr><td id="d480559e114">
 
 **Anonymous employee or external individual**
 
@@ -58,7 +60,7 @@ Select **Skip verification** to create the case without having to enter an emplo
 
  **Note:** The **Skip verification** option is displayed only if **Allow skipping verification** was selected during the configuration of HR case creation.
 
-</td></tr><tr><td id="d471269e145">
+</td></tr><tr><td id="d480559e147">
 
 **An employee**
 

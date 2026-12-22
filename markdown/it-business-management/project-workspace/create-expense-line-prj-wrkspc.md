@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or edit expense lines
@@ -36,15 +38,15 @@ The video is recorded using the Strategic Planning view. Navigate to your portfo
 
 3.  Use one of the following options to add an expense line.
 
-<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d60001e117">
+<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d60618e119">
 
 Choice
 
-</th><th align="left" id="d60001e120">
+</th><th align="left" id="d60618e122">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d60001e126">
+</th></tr></thead><tbody><tr><td id="d60618e128">
 
 **Select a cost plan**
 
@@ -54,7 +56,7 @@ Description
 2.  In the Expense lines side panel, select **New**.
 
 
-</td></tr><tr><td id="d60001e147">
+</td></tr><tr><td id="d60618e149">
 
 **Select options**
 
@@ -64,7 +66,7 @@ Description
 2.  Select **Add expense lines**.
 
 
-</td></tr><tr><td id="d60001e174">
+</td></tr><tr><td id="d60618e176">
 
 **Select new expense line option**
 

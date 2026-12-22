@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Playbook for Okta User Login Failures from Multiple IPs, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the Okta User Login Failures from Multiple IPs playbook
@@ -59,7 +63,7 @@ Role required:
 
 11. In Action 15, block the malicious Source IPs.
 
-12. In Action 16, get help from the IT Support Team to the release the account and bring it back to operational standards.
+12. In Action 16, get help from the IT Support Team to release the account and bring it back to operational standards.
 
 13. In Action 17, document the findings so far.
 

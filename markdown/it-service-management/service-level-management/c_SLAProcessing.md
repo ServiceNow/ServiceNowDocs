@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Exploring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Level Agreement \(SLA\) processing
@@ -18,10 +20,10 @@ The SLA engine performs two passes to evaluate SLA definitions and their conditi
 
 The SLA engine performs the following passes:
 
-1.  Checks the SLA definitions that do not have an active SLA record associated to the task. The SLA engine determines if the SLA definition applies to the task and if it needs to create a SLA record. The following condition checks are performed:
+1.  Checks the SLA definitions that do not have an active SLA record associated with the task. The SLA engine determines if the SLA definition applies to the task and if it needs to create an SLA record. The following condition checks are performed:
     1.  If the Start condition is true and the Stop condition is true, do nothing. No SLA record is created, because the Stop condition overrides the Start condition.
     2.  If the Start condition is true and the Stop condition is false, a new SLA record is created for this task using the SLA definition. The SLA record is then set to the In Progress stage.
-2.  Checks all active SLA records associated to the task. The engine determines if the SLA records are changing stage. The condition checks are performed in the following order:
+2.  Checks all active SLA records associated with the task. The engine determines if the SLA records are changing stage. The condition checks are performed in the following order:
     1.  If the Stop condition is true, the SLA changes to **Completed** and becomes inactive.
     2.  If both the Reset and Start conditions are true, the SLA changes to **Completed** and a new task SLA is created.
     3.  If the Start condition is false, the SLA changes to **Cancelled** and becomes inactive.

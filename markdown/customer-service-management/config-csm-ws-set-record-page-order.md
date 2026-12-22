@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Record pages, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set record page order
@@ -29,9 +31,9 @@ Record pages can be active or inactive. Each record page also has an order value
 |Email interaction record page|-1001|
 |Front-line case page|1000|
 |CSM voice interaction record page|2000|
-|CSM centered chat interaction record page|-2001|
-|Record default|0|
-|Interaction record Page|100|
+|CSM centered chat interaction record page|-2000|
+|Record Default|0|
+|Interaction Record Page|100|
 
 To use a different page as the default page, you need to manually switch from the existing page to the new page by changing the page order value.
 

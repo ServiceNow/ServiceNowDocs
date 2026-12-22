@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/t\_AssociateConsumersToAccounts.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
 breadcrumb: [Using customer data models for B2B2C, Customer management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate an account with consumers
@@ -21,6 +23,12 @@ Role required: One of the following roles:
 -   sn\_crm\_foundation\_admin
 -   sn\_customerservice\_manager
 -   sn\_crm\_foundation\_data\_manager
+
+## About this task
+
+An account and a consumer can be linked only once. If the pair is already linked, the system doesn't save the new record and displays the message `<consumer> has already been associated to <account>.` This check includes inactive links, so to restore an ended link, reactivate the existing record instead of creating a new one.
+
+To end a link, clear the **Active** check box on the account consumer record.
 
 ## Procedure
 

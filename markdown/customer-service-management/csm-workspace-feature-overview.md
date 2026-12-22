@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 8
 breadcrumb: [CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace features
@@ -88,7 +90,7 @@ The activity stream helps agents stay informed by displaying a chronological lis
 
 </td></tr><tr><td>
 
-[Compose](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/activity-stream-compose-configurable-workspace.md)
+Compose
 
 </td><td>
 
@@ -116,7 +118,7 @@ Use form templates to populate fields on new records with selected values. Creat
 
 </td><td>
 
-Global search enables agents to search multiple record types at once from the Next Experience Unified Navigation [search field](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/using-ais-next-experience-app.md).
+Global search enables agents to search multiple record types at once from the Next Experience Unified Navigation search field.
 
  The Recommended Actions tab in the contextual side panel includes [AI search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-ai-search.md) functionality. This search feature displays an initial set of search results based on the text in the case short description, including knowledge articles. Agents can also enter different search keywords and repeat the search.
 
@@ -162,7 +164,7 @@ Use the case action status feature so that agents can identify cases that need a
 
 </td></tr><tr><td>
 
-[Display preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/set-up-preferences-next-experience.md)
+Display preferences
 
 </td><td>
 

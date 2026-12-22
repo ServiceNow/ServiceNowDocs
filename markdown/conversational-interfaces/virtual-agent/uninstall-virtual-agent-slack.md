@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, integration, Slack]
 breadcrumb: [Integrate Virtual Agent with Slack, Slack, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Remove Virtual Agent integration with Slack
@@ -29,7 +32,7 @@ Role required: virtual\_agent\_admin or admin
 
 3.  On the Channels and integration page, in the Slack tile, select **Manage**.
 
-4.  In the Manage Slack channel page, find the Virtual Agent integration to remove from your ServiceNow instance, and then select the manage bot icon \[Omitted image "manage-bot-icon.png"\].
+4.  In the Manage Slack channel page, find the Virtual Agent integration to remove from your ServiceNow instance, and then select the manage bot icon \[Omitted image "manage-bot-icon.png"\] Alt text:.
 
 5.  Select **Remove integration**.
 

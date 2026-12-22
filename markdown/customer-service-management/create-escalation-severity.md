@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure escalation management, Case and account escalation, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a case or account escalation severity
@@ -43,7 +45,7 @@ The user interface determines which fields are highlighted for escalated cases a
 
 4.  In the **Style** field, enter a color.
 
-    To configure additional escalation severity records, the system administrator must configure a new style with the desired color. For more information, see [Highlight list fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/highlight-list-fields-platform.md).
+    To configure additional escalation severity records, the system administrator must configure a new style with the desired color. For more information, see Highlight list fields.
 
 5.  Click **Submit**.
 

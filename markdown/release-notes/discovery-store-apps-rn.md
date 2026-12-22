@@ -1,14 +1,14 @@
 ---
 title: Discovery store applications release notes
-description: The ServiceNow Discovery store applications provide a unified, connected view of your entire IT infrastructure. See the following sections for release notes by version.New patterns discover AI agents in Microsoft Foundry \(new\) and Microsoft Foundry Hub, with field updates for Amazon Bedrock and Microsoft Foundry \(classic\).Discover new Oracle, Red Hat, IBM, and AWS resources, with updates to OCI, Kubernetes, and AWS active datacenter discovery.The September release introduces life cycle management for service accounts, IP addresses, and tags.The September release includes updates to the mapping of RDS allocated storage capacity information and operating system domain and the import of primary IP address for Server. This release also includes the discovery of Amazon FSx file system resources and introduces IMDS v2 support for the discovery of Kubernetes resources.The September release includes updates to patch job discovery, operating system domain mapping, import of MAC address for Network Adapter, and deep discovery jobs.ITOM URL Discovery 1.6.0 fixes a cross-application scope error that blocked broad URL discovery from working when any scope other than ITOM URL Discovery was selected.
+description: The ServiceNow Discovery store applications provide a unified, connected view of your entire IT infrastructure. See the following sections for release notes by version.Discover Oracle databases with a centralized Oracle Wallet, plus AWS Outposts and OCI Exadata resources.Discover new Oracle, Red Hat, IBM, and AWS resources, with updates to OCI, Kubernetes, and AWS active datacenter discovery.New patterns discover AI agents in Microsoft Foundry \(new\) and Microsoft Foundry Hub, with field updates for Amazon Bedrock and Microsoft Foundry \(classic\).The September release introduces life cycle management for service accounts, IP addresses, and tags.The September release includes updates to the mapping of RDS allocated storage capacity information and operating system domain and the import of primary IP address for Server. This release also includes the discovery of Amazon FSx file system resources and introduces IMDS v2 support for the discovery of Kubernetes resources.The September release includes updates to patch job discovery, operating system domain mapping, import of MAC address for Network Adapter, and deep discovery jobs.ITOM URL Discovery 1.6.0 fixes a cross-application scope error that blocked broad URL discovery from working when any scope other than ITOM URL Discovery was selected.AI agents and agentic workflows in AI Agents for Discovery are turned off by default.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/discovery-store-apps-rn.html
 release: brazil
 topic_type: topic
-last_updated: "2026-09-10"
-reading_time_minutes: 11
-keywords: [URL Discovery, application scope, Discover all URLs]
-breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-08"
+reading_time_minutes: 12
+keywords: [URL Discovery, application scope, Discover all URLs, AI Agents for Discovery, AI agent default off, turn on ai agents]
+breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Discovery store applications release notes
@@ -17,14 +17,18 @@ The ServiceNow® Discovery store applications provide a unified, connected view 
 
 ## About Discovery store applications
 
+-   Discovery and Service Mapping Patterns:
+    -   AWS Outposts discovery, Oracle OCI Exadata discovery, and Oracle centralized wallet authentication for UNIX on a MID Server host running on Windows.
+    -   12 Oracle and 7 Red Hat application patterns, AWS Marketplace and IBM Flash Storage patterns, Cisco Nexus Virtual Routing and Forwarding \(VRF\) discovery, and Oracle Wallet support on Windows.
+-   ITOM Content Service:
+    -   37 classifiers added since version 1.8.2, from publishers including Microsoft, Agilent, FIS, Quest Software, and others.
+    -   101 classifiers from publishers including Oracle, IBM, Microsoft, Apache Software Foundation, SAP, Dell EMC, Red Hat, BMC Software, and others.
 -   AI Agent Topology Mapping: Discover AI resources deployed on Microsoft Foundry \(new\) and Microsoft Foundry Hub.
--   Discovery and Service Mapping Patterns: 12 Oracle and 7 Red Hat application patterns, AWS Marketplace and IBM Flash Storage patterns, Cisco Nexus Virtual Routing and Forwarding \(VRF\) discovery, and Oracle Wallet support on Windows.
 -   Cloud Service Graph Connectors:
     -   Service Graph Connector for AWS
     -   Service Graph Connector for GCP
     -   Service Graph Connector for Microsoft Azure
 -   The Agent Client Collector for Visibility Content \(ACC-VC\) helps you perform effective discovery across on-premise and remote environments.
--   ITOM Content Service: 101 classifiers from publishers including Oracle, IBM, Microsoft, Apache Software Foundation, SAP, Dell EMC, Red Hat, BMC Software, and others.
 
 See the following documentation for more information:
 
@@ -44,32 +48,26 @@ See the following documentation for more information:
 
 **Parent Topic:**[ITOM Visibility release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itom-visibility-rn.md)
 
-## AI Agent Topology Mapping version 2.2.0
+## Discovery and Service Mapping Patterns version 1.37.0
 
-New patterns discover AI agents in Microsoft Foundry \(new\) and Microsoft Foundry Hub, with field updates for Amazon Bedrock and Microsoft Foundry \(classic\).
+Discover Oracle databases with a centralized Oracle Wallet, plus AWS Outposts and OCI Exadata resources.
 
 ### What's new
 
--   **[Discover AI agents in Microsoft Foundry \(new\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-new-pattern.md)**
-    -   Discovers AI agents, models, prompts, and tags.
-    -   Creates Product and Asset Models for each discovered item, with AI Control Tower \(AICT\) populated.
-    -   Establishes relationships between Agent and Model.
--   **[Discover AI assistants in Microsoft Foundry Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-hub-pattern.md)**
-    -   Discovers AI assistants, prompts, models, hub projects, and tags.
-    -   Creates Product and Asset Models for each discovered item, with AICT populated.
-    -   Establishes relationships between Assistant and Model, and between Assistant and Hub Project.
+-   **[Oracle centralized wallet authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/oracle-wallet-authentication.md)**
 
-### What's changed
+    Discover Oracle Databases running on Linux or UNIX based OS using one Oracle Wallet on the MID Server host. The MID Server must run on Windows. You can still use a wallet on each database host instead, but not both methods at once.
 
--   **[Amazon Bedrock attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/amazon-bedrock-pattern.md)**
-    -   Version is now populated in the object ID and product instance ID fields.
-    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
-    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
--   **[Microsoft Foundry \(classic\) attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-classic-pattern.md)**
-    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
-    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
+-   **[AWS Outposts discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aws-outpost-pattern.md)**
 
-## Discovery and Service Mapping Patterns version 1.35.1
+    Discover AWS Outposts, sites, and hardware assets, with their relationships to the virtual machines, storage, subnets, and databases hosted on them.
+
+-   **[Oracle OCI Exadata discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/oracle-exadata-pattern.md)**
+
+    Discover Oracle OCI Exadata infrastructure, database servers, clusters, nodes, DB homes, and database instances. To store Exadata DB homes and databases in the new classes, set the **sn\_itom\_pattern.oci\_exadata\_use\_exadata\_db\_classes** property to **true**.
+
+
+## Discovery and Service Mapping Patterns version 1.35.2
 
 Discover new Oracle, Red Hat, IBM, and AWS resources, with updates to OCI, Kubernetes, and AWS active datacenter discovery.
 
@@ -138,6 +136,31 @@ Discover new Oracle, Red Hat, IBM, and AWS resources, with updates to OCI, Kuber
 
     The **Populate SA and LDC IN CMDB** job supports a full resync to reprocess all configuration item \(CI\) records. Configure the **sn\_itom\_pattern.populate\_saldc\_full\_resync** system property when service accounts or logical datacenters have incorrect or corrupted values for a CI.
 
+
+## AI Agent Topology Mapping version 2.2.0
+
+New patterns discover AI agents in Microsoft Foundry \(new\) and Microsoft Foundry Hub, with field updates for Amazon Bedrock and Microsoft Foundry \(classic\).
+
+### What's new
+
+-   **[Discover AI agents in Microsoft Foundry \(new\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-new-pattern.md)**
+    -   Discovers AI agents, models, prompts, and tags.
+    -   Creates Product and Asset Models for each discovered item, with Super Intelligence Control Tower populated.
+    -   Establishes relationships between Agent and Model.
+-   **[Discover AI assistants in Microsoft Foundry Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-hub-pattern.md)**
+    -   Discovers AI assistants, prompts, models, hub projects, and tags.
+    -   Creates Product and Asset Models for each discovered item, with Control Tower populated.
+    -   Establishes relationships between Assistant and Model, and between Assistant and Hub Project.
+
+### What's changed
+
+-   **[Amazon Bedrock attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/amazon-bedrock-pattern.md)**
+    -   Version is now populated in the object ID and product instance ID fields.
+    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
+    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
+-   **[Microsoft Foundry \(classic\) attribute updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/microsoft-foundry-classic-pattern.md)**
+    -   Vendor is populated in AI System Digital Asset \(alm\_ai\_system\_digital\_asset\) and AI Prompt Digital Asset \(alm\_ai\_prompt\_digital\_asset\).
+    -   Manufacturer now populates from the **glide.appcreator.company.friendly\_name** system property instead of a hardcoded value in the AI System Component Product Model \(cmdb\_ai\_system\_component\_product\_model\) and AI Prompt Product Model \(cmdb\_ai\_prompt\_product\_model\) tables.
 
 ## Service Graph Connector for Microsoft Azure version 1.18.0
 
@@ -385,5 +408,23 @@ ITOM URL Discovery 1.6.0 fixes a cross-application scope error that blocked broa
 -   **Discover all URLs toggle**
 
     Fixed a cross-application scope error that blocked the **Discover all URLs** toggle from working when a scope other than ITOM URL Discovery was active. Set the application scope to **ITOM URL Discovery** to turn the toggle on or off.
+
+
+## AI Agents for Discovery version 3.2.3
+
+AI agents and agentic workflows in AI Agents for Discovery are turned off by default.
+
+### What's changed
+
+-   **AI agents and agentic workflows default OFF**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+    The following AI agents and agentic workflows in AI Agents for Discovery are turned off by default:
+
+    -   Pattern Diagnostic Agent and Pattern Diagnostic Workflow
+    -   Certificate Management Renewal Agent and Certificate Management Renewal Workflow
+    -   Firewall rule task AI agent and Firewall Management Task Creation Workflow
+    See [Activate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-new.md) for specific instructions for turning on agentic AI features.
 
 

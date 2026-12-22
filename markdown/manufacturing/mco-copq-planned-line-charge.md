@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Create a CoPQ financial request, Remediation action plans, MCO workspace, Use, Manufacturing Commercial Operations]
+breadcrumb: [Create a CoPQ financial request, Correction plans, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a CoPQ planned line charge

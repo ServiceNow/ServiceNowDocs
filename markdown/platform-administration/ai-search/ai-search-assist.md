@@ -10,6 +10,10 @@ topic_type: concept
 last_updated: "2026-10-23"
 reading_time_minutes: 2
 breadcrumb: [Integrate, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # AI Search Assist record producer integration for Service Portal

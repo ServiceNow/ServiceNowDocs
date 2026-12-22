@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [FRISS, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Integrations, Explore, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Financial Services Operations Integration with FRISS
@@ -43,5 +45,5 @@ FRISS can help you solve the fraudulent activity that occurs in the insurance in
 
 FRISS provides real-time, data-driven scores and insights that can help you to assess the inherent risks of your customers and interactions quickly. Because your services are primarily focused on Auto, Property, and General Liability claims, by using FRISS, you can build automated fraud detection into your claims processes. By scoring the claims in real time, Financial Services Operations Integration with FRISS helps your company to reduce the number of false positives, increase the number of avoided claims, and process the genuine claims immediately.
 
-**Parent Topic:**[Financial Services Operations Integration with FRISS](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integration-with-friss-overview.md)
+**Parent Topic:**[Exploring FSO integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-integrate-other-applications.md)
 

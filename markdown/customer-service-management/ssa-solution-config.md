@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the Platform Analytics Solution for Self-Service Analytics for Customer Service
@@ -22,7 +24,7 @@ A ServiceNow AI Platform administrator must have installed the content pack plug
 
 ## Procedure
 
-1.  Run all diagnostics on all records, as described in [Performance Analytics diagnostics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/self-diagnostics.md).
+1.  Run all diagnostics on all records, as described in Performance Analytics diagnostics.
 
     These diagnostics can catch mismatches between the configuration of your Platform Analytics Solutions and your tables.
 
@@ -72,5 +74,5 @@ A ServiceNow AI Platform administrator must have installed the content pack plug
 
 [Platform Analytics Solutions for Self-Service Analytics for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/analytics-and-reporting-solutions-for-customer-service/ssa-cs-content-pack.md)
 
-[Self-Service Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/self-service-analytics.md)
+[bundle-platcap.self-service-analytics]
 

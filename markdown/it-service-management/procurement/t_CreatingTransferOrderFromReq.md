@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Sourcing items in a service catalog request, Procurement, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a transfer order from a request
@@ -26,15 +28,15 @@ Role required: procurement\_admin or procurement\_user
 
 1.  View procurement requests.
 
-<table id="choicetable_ugf_l3l_4xb"><thead><tr><th align="left" id="d351507e70">
+<table id="choicetable_ugf_l3l_4xb"><thead><tr><th align="left" id="d417915e72">
 
 UI
 
-</th><th align="left" id="d351507e73">
+</th><th align="left" id="d417915e75">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d351507e79">
+</th></tr></thead><tbody><tr><td id="d417915e81">
 
 **Core UI**
 
@@ -42,7 +44,7 @@ Action
 
 Navigate to **All** &gt; **Procurement** &gt; **Requests** &gt; **Requests**.
 
-</td></tr><tr><td id="d351507e103">
+</td></tr><tr><td id="d417915e105">
 
 **Hardware Asset Workspace**
 

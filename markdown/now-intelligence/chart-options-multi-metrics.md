@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-11-06"
 reading_time_minutes: 3
+keywords: [multiple metrics, time series, chart options]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Multiple metrics in time series data visualizations

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure and integrate, Simplified IT Service Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install IT Service Management
@@ -18,7 +20,7 @@ Set up and get started with IT Service Management \(ITSM\) on your instance.
 
 Role required: admin
 
--   Request for the entitlement of the ServiceNow Otto for Setup application \(sn\_ia\) from [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) and install it. See [Set up ServiceNow Otto with ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-setup-now-assist.md) and [Understand the Configuration page flow in ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-configure-il.md).
+-   Request for the entitlement of the Setup Agent application \(sn\_ia\) from [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) and install it. See [Set up ServiceNow Otto with Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-setup-now-assist.md) and [Understand the Configuration page flow in Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-configure-il.md).
 -   If none of the following ITSM applications are auto-installed, request for an entitlement from [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) based on your subscription.
     -   IT Service Management \(sn\_ai\_itsm\_cont\)
     -   IT Service Management Advanced \(sn\_itsm\_adv\_cont\)

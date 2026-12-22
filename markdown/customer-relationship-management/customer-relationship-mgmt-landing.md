@@ -7,6 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+category: translation-type:source
 ---
 
 # Customer Relationship Management
@@ -19,23 +20,23 @@ Use the ServiceNow® Customer Relationship Management \(CRM\) products to manage
 
 </td><td>
 
-[Data Management \[Omitted image "bus-it-leader.svg"\] Alt text: Understand how the CRM portfolio is built on a shared data foundation.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-data-management.md)
+Autonomous CRM Engine \(ACE\) \[Omitted image "bus-workflow.svg"\] Alt text: Discover your source environment and design its future state.
 
 </td><td>
 
-[Workspace Experience \[Omitted image "bus-agent-workspace-1.svg"\] Alt text:Create a unified, configurable environment for agents to do their work.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-workspace-experience.md)
+[Data Management \[Omitted image "bus-it-leader.svg"\] Alt text: Understand how the CRM portfolio is built on a shared data foundation.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-data-management.md)
 
 </td></tr><tr><td>
+
+[Workspace Experience \[Omitted image "bus-agent-workspace-1.svg"\] Alt text:Create a unified, configurable environment for agents to do their work.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-workspace-experience.md)
+
+</td><td>
 
 [Self Service \[Omitted image "bus-integration-and-apis.svg"\] Alt text: Give customers the tools they need to help themselves.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-self-service.md)
 
 </td><td>
 
 [CRM Products \[Omitted image "bus-optimize-manage.svg"\] Alt text: Understand the different products that make up the CRM portfolio.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-relationship-management/crm-product-portfolio.md)
-
-</td><td>
-
- 
 
 </td></tr></tbody>
 </table>## Additional resources

@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-10-27"
 reading_time_minutes: 2
-breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Scan Engine integrations, Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Definitions integration
@@ -19,7 +19,7 @@ When you customize or override a definition on a development instance, use the *
 ## Prerequisites
 
 -   My SN Instances registration is complete. See [Register your instance in My SN Instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/register-your-instance.md).
--   Authentication is configured. See [Configure the Basic authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-basic-auth-method.md) or [Configure the OAuth authentication method development instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md).
+-   Authentication is configured. See [Configure the Basic authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-basic-auth-method.md) or [Configure the OAuth authentication method](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configure-oauth-auth-method.md).
 -   Role required: `sn_se.scan_engine_admin`.
 
 ## Where to configure
@@ -43,6 +43,10 @@ The following definition states can be synchronized:
 -   New definitions created on the development instance.
 -   Customized definitions where default behavior has been modified.
 -   Overridden definitions where the default has been replaced entirely.
+
+## Version compatibility
+
+Before a definition syncs, the definition versions on the source and target instances are compared. If the versions match, the sync runs as usual. If they don't match, an error is written to the target instance. The error names the source version, the target version, and the incompatible fields.
 
 -   **[Sync definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/sync-new-customized-overridden-defs.md)**  
 Enable definition synchronization and push new, customized, or overridden definitions from a development instance to production.

@@ -7,7 +7,7 @@ release: brazil
 product: Authentication
 classification: authentication
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [NGLE technical reference, login routes, policy\_based\_login\_experience.enabled]
 breadcrumb: [IFL policy field reference, Authentication Console, Authentication, Access Management]
@@ -29,7 +29,7 @@ The Enable policy-based login setting on the Settings tab of the Authentication 
 
 Traditional login pages, such as `login.do` and `oauth_login.do`, remain functional and aren't affected.
 
-**Note:** Enabling the identifier-first login flow for the ServiceNow AI Platform login page does not affect Service Portal login unless the portal is explicitly configured to use it. To know more, see [Enable identifier-first login in Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/identifier-first-login-service-portal.md).
+**Note:** Enabling the identifier-first login flow for the ServiceNow AI Platform login page does not affect Service Portal login unless the portal is explicitly configured to use it. To know more, see .
 
 ## Policy conditions
 

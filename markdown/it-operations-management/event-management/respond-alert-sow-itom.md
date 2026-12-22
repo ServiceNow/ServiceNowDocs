@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-16"
 reading_time_minutes: 6
 breadcrumb: [Alert automation in SOW for ITOM, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Respond automation
@@ -69,15 +71,15 @@ For users familiar with the classic Event Management experience, this provides a
 
     \[Omitted image "respond-automation-actions.png"\] Alt text: Respond automation actions
 
-<table id="choicetable_cng_cfz_pbc"><thead><tr><th align="left" id="d620797e250">
+<table id="choicetable_cng_cfz_pbc"><thead><tr><th align="left" id="d640842e252">
 
 Action
 
-</th><th align="left" id="d620797e253">
+</th><th align="left" id="d640842e255">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d620797e259">
+</th></tr></thead><tbody><tr><td id="d640842e261">
 
 **Create incident and other response actions**
 
@@ -120,7 +122,7 @@ You can define conditions that are evaluated after the wait period to determine 
 
 To add another response action, select **+ Add response action**.
 
-</td></tr><tr><td id="d620797e469">
+</td></tr><tr><td id="d640842e471">
 
 **Use outbound webhooks to send data to other systems**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Surveys, Training your teams, Coaching, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assess the quality of your agent's completed tasks
@@ -40,15 +42,15 @@ The Coaching Overview screen displays the average quality of the tasks that were
 
 2.  Perform adhoc assessments or the ones triggered by coaching opportunities.
 
-<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d171696e128">
+<table id="choicetable_k5z_rpq_pnb"><thead><tr><th align="left" id="d323081e130">
 
 To
 
-</th><th align="left" id="d171696e131">
+</th><th align="left" id="d323081e133">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d171696e137">
+</th></tr></thead><tbody><tr><td id="d323081e139">
 
 **Perform adhoc assessments**
 
@@ -60,7 +62,7 @@ Do this
 4.  Click the plus \(+\) icon.
 
 
-</td></tr><tr><td id="d171696e167">
+</td></tr><tr><td id="d323081e169">
 
 **Use assessments triggered by coaching opportunities**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with Space Planning, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage workplace profiles using Space Planning
@@ -36,15 +38,15 @@ Role required: sn\_wsd\_core.workplace\_manager or sn\_wsd\_spcmgmt.space\_plann
 
 4.  Manage the users based on your requirement.
 
-<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d340614e103">
+<table id="choicetable_d2c_yt5_g3c"><thead><tr><th align="left" id="d347111e105">
 
 Action
 
-</th><th align="left" id="d340614e106">
+</th><th align="left" id="d347111e108">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d340614e112">
+</th></tr></thead><tbody><tr><td id="d347111e114">
 
 **Create a workplace profile**
 
@@ -58,7 +60,7 @@ For a description of the field values, see [User Workplace Profile form](https:/
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d340614e148">
+</td></tr><tr><td id="d347111e150">
 
 **Edit user assignments**
 
@@ -76,7 +78,7 @@ The Assign users pop-up opens.
 
 For the **Neighborhood** assignment, you must select the neighborhood you want to assign the users to.
 
-</td></tr><tr><td id="d340614e194">
+</td></tr><tr><td id="d347111e196">
 
 **Remove user assignments**
 
@@ -91,7 +93,7 @@ For the **Neighborhood** assignment, you must select the neighborhood you want t
 4.  Select **Confirm**.
 
 
-</td></tr><tr><td id="d340614e244">
+</td></tr><tr><td id="d347111e246">
 
 **Edit user details**
 
@@ -106,7 +108,7 @@ For the **Neighborhood** assignment, you must select the neighborhood you want t
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d340614e283">
+</td></tr><tr><td id="d347111e285">
 
 **Export user profile details**
 

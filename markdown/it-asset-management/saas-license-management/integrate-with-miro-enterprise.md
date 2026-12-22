@@ -10,6 +10,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 10
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Miro Enterprise
@@ -66,6 +74,16 @@ Miro Role required: Refer to the [Minimal user permissions](https://raw.githubus
 
 13. Select **Install app and get OAuth token**.
 
+14. In the Install app to get OAuth token dialog box, select an organization with which you want to connect the app.
+
+15. Select a team from the organization and then select **Add**.
+
+    Selecting an organization and a team enables your app to read information about the organization and the selected team's members.
+
+16. Copy the **Access token** and save it in a secure location for later use.
+
+17. Select **Close**.
+
 
 ### What to do next
 
@@ -112,15 +130,15 @@ If you’re using Software Asset Workspace, the option to create the Miro Enterp
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d119762e589">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d121905e633">
 
 Interface
 
-</th><th align="left" id="d119762e592">
+</th><th align="left" id="d121905e636">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d119762e598">
+</th></tr></thead><tbody><tr><td id="d121905e642">
 
 **Core UI**
 
@@ -131,7 +149,7 @@ Action
 3.  Select **Miro Enterprise Integration Profile**.
 
 
-</td></tr><tr><td id="d119762e640">
+</td></tr><tr><td id="d121905e684">
 
 **Software Asset Workspace**
 

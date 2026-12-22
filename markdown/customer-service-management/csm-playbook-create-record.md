@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using playbooks, Automate and optimize, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a record using a playbook
@@ -37,7 +39,7 @@ To create cases in this way, the following configuration is required:
 
 -   Configure the playbook to use the playbook record generator.
 
-    For more information about configuring this feature, see [Playbook record generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/playbook-record-generator-overview.md).
+    For more information about configuring this feature, see Playbook record generator.
 
 
 ## Procedure

@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Integrate, self-configure bot, Microsoft Teams, MSTeams, Virtual Agent, Conversational Integration, G-CCH, DoD]
 breadcrumb: [Integrate VA with MS Teams for GCC-H, Specialized VA integrations for Teams, Integrate VA with Teams, Microsoft Teams, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Integrate your self-configured bot with Microsoft Teams for GCC-H or DoD
@@ -61,7 +64,7 @@ Role required: virtual\_agent\_admin or admin and Microsoft Azure admin.
 
 3.  In your ServiceNow instance, navigate to **System OAuth** &gt; **Application Registry** and open the record that contains the **sample-msteams-oauth-consumer**.
 
-4.  Right-select on the grey bar header titled **OAuth OIDC Entity** on the top of the page to select **Configure** &gt; **Form Layout**.\[Omitted image "gcc-h-form-layout.png"\] Alt text: OAuth OIDC Entity record page with Form Layout selected from Configure option.
+4.  Select and hold \(or right-click\) on the grey bar header titled **OAuth OIDC Entity** on the top of the page to select **Configure** &gt; **Form Layout**.\[Omitted image "gcc-h-form-layout.png"\] Alt text: OAuth OIDC Entity record page with Form Layout selected from Configure option.
 
 5.  Search for **Token URL** from the **Available** field, add it to the **Selected** field, and move it under **Redirect URL**.
 

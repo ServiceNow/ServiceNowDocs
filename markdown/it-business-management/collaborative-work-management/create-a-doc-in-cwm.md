@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Collaborate with Docs, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Doc in CWM
@@ -26,26 +28,26 @@ Role required: sn\_cwm.cwm\_user
 
 1.  Navigate to **Workspaces** &gt; **Collaborative Work Management**.
 
-2.  Open a Space that you want to create a document in.
-
-3.  From the Spaces menu, open a Space that you want to add a Board to.
+2.  From the Spaces menu, open the Space that you want to create the Doc in.
 
     \[Omitted image "cwm-spaces-navigation.png"\] Alt text: Spaces menu in CWM.
 
-4.  From the More options menu of the Space \(\[Omitted image "cwm-icon-column-actions.png"\] Alt text: More options icon.\), select **New Doc**
+3.  From the More options menu of the Space \(\[Omitted image "cwm-icon-column-actions.png"\] Alt text: More options icon.\), select **New Doc**.
 
-    s\[Omitted image "cwm-spaces-menu.png"\] Alt text: Spaces more options menu.
+    \[Omitted image "cwm-spaces-menu.png"\] Alt text: Spaces more options menu.
 
-5.  In the **Doc name** field, enter the name for the document.
+    To create the Doc in a folder, select **New Doc** from the More options menu of the folder instead. If you then choose a different Space for the Doc, it's created at the top level of that Space instead of in the folder.
+
+4.  In the **Doc name** field, enter the name for the document.
 
     For example, **Meeting notes**.
 
-6.  Select **Create**.
+5.  Select **Create**.
 
 
 ## Result
 
-A new Doc is created for the current Space, and an untitled page is opened for you to start drafting your content.
+A new Doc is created in the Space or folder, and an untitled page is opened for you to start drafting your content.
 
 ## What to do next
 

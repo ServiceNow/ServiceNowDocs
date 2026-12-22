@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [web to mobile, component conversion]
 breadcrumb: [Web to mobile component conversion, Using the Mobile App Builder, Mobile App Builder, Building tools, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable the mobile card generation skill

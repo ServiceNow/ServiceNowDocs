@@ -8,8 +8,10 @@ product: Discovery
 classification: discovery
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate Routing Policy form
@@ -30,7 +32,7 @@ Name
 
 </td><td>
 
-Descriptive name for the routing policy
+Descriptive name for the routing policy.
 
 </td></tr><tr><td>
 
@@ -54,7 +56,15 @@ Assignment Group
 
 </td><td>
 
-Group to which certificate tasks created for this routing policy are assigned to automatically.
+Group to which certificate tasks created for this routing policy are assigned automatically.
+
+</td></tr><tr><td>
+
+Maximum validity period
+
+</td><td>
+
+Maximum number of days a certificate issued under this routing policy can be valid. Certificate requests with a validity period greater than this value are rejected.
 
 </td></tr><tr><td>
 
@@ -66,35 +76,11 @@ This should be set to CyberArk PVWA.
 
 </td></tr><tr><td>
 
-Application Name
-
-</td><td>
-
-Unique application name from the CyberArk portal. This field is case-sensitive.
-
-</td></tr><tr><td>
-
-Issuing Template Alias
-
-</td><td>
-
-API alias of the issuing template from the CyberArk portal. This field is case-sensitive.
-
-</td></tr><tr><td>
-
-Credential Alias
-
-</td><td>
-
-Credential alias associated with the certificate authority.
-
-</td></tr><tr><td>
-
 Certificate Purpose
 
 </td><td>
 
-Whether the certificate request is for internal or external use.
+Whether the certificate request is for internal or external use. This field is automatically set to **External**.
 
 </td></tr><tr><td>
 
@@ -102,7 +88,7 @@ Certificate Format
 
 </td><td>
 
-Format in which the certificate is generated. The available options are: PEM, DER, and PKCS12. The default value is PEM.
+Format in which the certificate is generated. The available options are: PEM, DER, and PKCS12. This field is automatically set to **PEM**.
 
 </td></tr><tr><td>
 
@@ -130,7 +116,7 @@ Is Active
 
 </td><td>
 
-Option to determine whether the routing policy is active.
+Option to determine whether the routing policy is active. This field is automatically set to **selected**.
 
 </td></tr><tr><td>
 
@@ -138,7 +124,7 @@ Allow Duplicate Request
 
 </td><td>
 
-Option to allow duplicate requests with the same Certificate Signing Request \(CSR\).
+Option to allow duplicate requests with the same Certificate Signing Request \(CSR\). This field is automatically set to **cleared**.
 
 </td></tr><tr><td>
 
@@ -146,7 +132,7 @@ Approval Required
 
 </td><td>
 
-Option to require approval before the automated flow begins.
+Option to require approval before the automated flow begins. This field is automatically set to **cleared**.
 
 </td></tr><tr><td>
 
@@ -158,11 +144,39 @@ If Approval Required is selected, the task approval group with the pki\_approver
 
 </td></tr><tr><td>
 
-Mid Server
+MID Server
 
 </td><td>
 
 Specific MID Server that handles all requests matching this routing policy.
+
+</td></tr><tr class="sub-head"><td colspan="2">
+
+CA-specific fields
+
+</td></tr><tr><td>
+
+Application Name
+
+</td><td>
+
+Unique application name from the CyberArk portal. This field is case-sensitive.
+
+</td></tr><tr><td>
+
+Issuing Template Alias
+
+</td><td>
+
+API alias of the issuing template from the CyberArk portal. This field is case-sensitive.
+
+</td></tr><tr><td>
+
+Credential Alias
+
+</td><td>
+
+Credential alias associated with the certificate authority.
 
 </td></tr><tr><td>
 

@@ -1,17 +1,19 @@
 ---
-title: Configure overview security metrics
+title: Configure the Privileged AI agents metric
 description: If you have external AI agent data you want reflected in the Privileged AI agents metric in Super Intelligence Control Tower, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-configure-overview.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-13"
+last_updated: "2026-12-09"
 reading_time_minutes: 5
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, Managing AI asset security, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
-# Configure overview security metrics
+# Configure the Privileged AI agents metric
 
 If you have external AI agent data you want reflected in the Privileged AI agents metric in Super Intelligence Control Tower, set up a Traceloop connection to the external AI server and perform other setup to make sure agent data appears in the metric. Or, set up a static connection for Amazon Web Services \(AWS\) or Azure.
 
@@ -29,11 +31,11 @@ Or, you can configure your connection using the static analysis configuration, w
 
 Azure Foundry AI agents shown in the Privileged AI agents metric are agents whose project identities hold high-risk Azure roles \(owner, contributor, or custom-defined roles\). There are two default Azure privileged roles: owner and contributor. If you have other high-risk Azure roles, you can add them to a privileged role definitions list so that Control Tower can monitor and surface agent data tied to those roles in the Privileged AI agents metric.
 
-As a prerequisite, in Azure set up a connection alias named “Azure IAM for AICT-AISP” with credentials that have read access to Azure Management APIs.
+As a prerequisite, in Azure set up a connection alias named “Azure IAM for CT-AISP” with credentials that have read access to Azure Management APIs.Also make sure that the AiSP AWS IAM Privileged Policy Checker skill is active.
 
 **Note:** The service principal used for the credential must have read access to query Azure role definitions and role assignments. Specifically, Microsoft.Authorization/roleAssignments/read and Microsoft.Authorization/roleDefinitions/read.
 
-You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As prerequisites, you must have an AWS account configured for your instance, enable AiSP AWS IAM Privileged Policy Checker, and add its connection for AWS. Also, confirm the following are in place:
+You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As prerequisites, you must have an AWS account configured for your instance, add its connection for AWS, and activate the AiSP  AWS  IAM  Privileged  Policy  Checker skill. Also, confirm the following are in place:
 
 -   An active MID Server installed and configured in your ServiceNow instance.
 -   Cloud credentials for authenticating ServiceNow to your cloud provider.
@@ -41,7 +43,7 @@ You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As p
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
 
 2.  Select **Add**.
 
@@ -64,13 +66,13 @@ You can also show AWS Bedrock AI agents in the Privileged AI agents metric. As p
 5.  Select **Save**.
 
 
-**Parent Topic:**[Configuring security metrics in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
+**Parent Topic:**[Configuring security metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-configuring.md)
 
 ## Trace-based analysis configuration \(vendor-agnostic\)
 
 ### Before you begin
 
-Role required: AI Control Tower admin \[sn\_ai\_observe.ai\_observability\_admin\]
+Role required: sn\_ai\_observe.ai\_observability\_admin
 
 External AI systems require trace data so it can be shown in the Privileged AI agents metric. Unlike ServiceNow AI systems, which are automatically instrumented, external AI systems must be connected to send trace data to Control Tower.
 
@@ -149,7 +151,7 @@ There are two ways to establish this connection:
 
     For more information about configuring Traceloop in your agent, see [Traceloop - Guardrails](https://www.traceloop.com/docs/evaluators/guardrails).
 
-5.  Make sure that the AiSP AWS IAM Privileged Policy Checker AI skill is enabled.
+5.  Make sure that the AiSP AWS IAM Privileged Policy Checker AI skill is active.
 
     For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md).
 

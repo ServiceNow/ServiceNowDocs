@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Splunk Enterprise, scheduled retrieval, event ingestion]
 breadcrumb: [Create an event profile, Splunk Enterprise Event Ingestion integration for Security Operations by ServiceNow, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Select scheduled alerts for the Splunk Enterprise Event Ingestion integration
@@ -50,15 +55,15 @@ View the available alerts in your ServiceNow AI Platform instance so you know wh
 
 4.  Choose one option to continue.
 
-<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d514656e223">
+<table id="choicetable_svs_ttl_kdb"><thead><tr><th align="left" id="d534556e233">
 
 Option
 
-</th><th align="left" id="d514656e226">
+</th><th align="left" id="d534556e236">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d514656e232">
+</th></tr></thead><tbody><tr><td id="d534556e242">
 
 **Continue, or alternatively, click Mapping in the progress bar**
 
@@ -66,7 +71,7 @@ Description
 
 The Mapping form is displayed. **Mapping** is selected on the progress bar. The next step is to map alert fields to a SIR security incident.
 
-</td></tr><tr><td id="d514656e249">
+</td></tr><tr><td id="d534556e259">
 
 **Update**
 
@@ -74,7 +79,7 @@ The Mapping form is displayed. **Mapping** is selected on the progress bar. The 
 
 Your data is saved and the Splunk Event Profiles list is displayed.
 
-</td></tr><tr><td id="d514656e258">
+</td></tr><tr><td id="d534556e268">
 
 **Previous**
 
@@ -82,7 +87,7 @@ Your data is saved and the Splunk Event Profiles list is displayed.
 
 The **Name** step is displayed.
 
-</td></tr><tr><td id="d514656e270">
+</td></tr><tr><td id="d534556e280">
 
 **Delete**
 

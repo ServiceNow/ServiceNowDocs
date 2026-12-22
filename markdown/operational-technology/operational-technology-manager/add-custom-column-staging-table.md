@@ -1,25 +1,27 @@
 ---
 title: Add a custom column to the staging table
-description: Add a custom column to the SG OT Excel Stagings \(sg\_ot\_excel\_staging\) table to store an additional value imported from the Microsoft Excel spreadsheet.
+description: Add a custom column to the SG OT Excel Stagings \[sg\_ot\_excel\_staging\] table to store an additional value imported from the Microsoft Excel spreadsheet.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/operational-technology/operational-technology-manager/add-custom-column-staging-table.html
 release: brazil
 product: Operational Technology Manager
 classification: operational-technology-manager
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-04"
+reading_time_minutes: 1
 keywords: [staging table, custom column, dictionary entry]
-breadcrumb: [Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+breadcrumb: [Customizing the device import process, Configuring the Service Graph Connector for Microsoft Excel, Service Graph Connector for Microsoft Excel, Use, Operational Technology Manager, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add a custom column to the staging table
 
-Add a custom column to the SG OT Excel Stagings \(sg\_ot\_excel\_staging\) table to store an additional value imported from the Microsoft Excel spreadsheet.
+Add a custom column to the SG OT Excel Stagings \[sg\_ot\_excel\_staging\] table to store an additional value imported from the Microsoft Excel spreadsheet.
 
 ## Before you begin
 
-Role required: ot\_excel\_import\_user
+Role required: itil, personalize\_dictionary, and ot\_staging\_user
 
 ## Procedure
 
@@ -49,11 +51,11 @@ Role required: ot\_excel\_import\_user
 
 2.  Add the column to the SG OT Excel Stagings list view.
 
-    1.  Open the **SG OT Excel Stagings** table by navigating to **All**.
+    1.  Navigate to **All**.
 
-    2.  In the **Filter** field, add `sg_ot_excel_staging.list` then press the Enter key.
+    2.  In the **Filter** field, enter `sg_ot_excel_staging.list` then press the Enter key.
 
-    3.  Select the **Personalize List** \[Omitted image "gear.png"\] Alt text: icon.
+    3.  Select the Personalize List \[Omitted image "gear.png"\] Alt text: icon.
 
     4.  Under **Available**, locate and select the column you created.
 
@@ -61,25 +63,12 @@ Role required: ot\_excel\_import\_user
 
     6.  Select **OK**.
 
+        The column you created is now available in the SG OT Excel Stagings table.
 
-## Result
-
-The column you created is now available in the SG OT Excel Stagings table.
 
 ## What to do next
 
-Add a matching column to the SG-OT Excel Staging Import \[sn\_otsm\_sgc\_sg\_ot\_excel\_pre\_import\] table so the imported value has a source field to map from. For more information, see [Add a matching column to the pre-import table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/add-column-pre-import-table.md).
+Add a matching column to the SG-OT Excel Pre Import \[sn\_otsm\_sgc\_sg\_ot\_excel\_pre\_import\] table so the imported value has a source field to map from. For more information, see [Add a matching column to the pre-import table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/add-column-pre-import-table.md).
 
--   **[Add a matching column to the pre-import table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/add-column-pre-import-table.md)**  
-Add a column to the SG-OT Excel Pre Import table that matches the custom column on the staging table, giving the imported value a source field for mapping.
--   **[Map the custom field in the transform map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/map-custom-field-transform.md)**  
-Map the custom source field on the pre-import table to the target field on the staging table so the imported value transforms into the correct staging column.
--   **[Complete the custom column import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/complete-custom-column-import-sgc-excel.md)**  
-Upload an updated Microsoft Excel spreadsheet to populate the custom column and complete the import.
--   **[Update the column mapping script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/update-column-mapping-script-sgc-excel.md)**  
-To transfer the custom column data to the Configuration Management Database \(CMDB\), update the column mapping script to add the corresponding entry to the **importSetColumnsVsStagingColumnsMap** object.
--   **[Configure the RTE mapping for ETL](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/complete-rte-mapping-etl-sgc-excel.md)**  
-Configure the Robust Transform Engine \(RTE\) mapping for the Extract Transform Load \(ETL\). The ETL process transfers custom column data from the import set to the target Configuration Management Database \(CMDB\) class.
-
-**Parent Topic:**[Configuring the Service Graph Connector for Microsoft Excel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/configuring-service-graph-connector-for-excel.md)
+**Parent Topic:**[Customizing the device import process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/operational-technology/operational-technology-manager/customizing-device-import-proces-sgc-excels.md)
 

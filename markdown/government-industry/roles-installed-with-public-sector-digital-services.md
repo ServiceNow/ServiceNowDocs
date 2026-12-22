@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/government-industry/roles-insta
 release: brazil
 topic_type: reference
 last_updated: "2026-03-12"
-reading_time_minutes: 24
+reading_time_minutes: 25
 breadcrumb: [Components and roles installed, Reference, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Roles installed with Public Sector Digital Services
@@ -936,7 +938,7 @@ case\_writersn\_gsm\_icm.case\_writer
 
 </td><td>
 
-Provides users write only access to investigative case records that are assigned to the users or where the users are team members or where the case task of the case is assigned to the user.
+Provides write-only access to investigative case records. Applies when users are assigned to the case, are team members, or are assigned to a case task.
 
 </td><td>
 
@@ -997,7 +999,7 @@ Provides users with admin access and enables them to create, read, update, and e
 
 </td></tr><tr><td>
 
-grant\_program\_director sn\_gsm\_grnt\_mgmt.grant\_director
+grant\_program\_director sn\_svc\_appl\_pgm\_mg.grant\_program\_director
 
 </td><td>
 
@@ -1005,7 +1007,9 @@ Provides users with the grant program director role, which consists of the grant
 
 </td><td>
 
--   sn\_gsm\_grnt\_mgmt.program\_manager
+-   sn\_svc\_appl\_pgm\_mg.grant\_program\_manager
+-   pace\_admin
+-   report\_viewer
 -   sn\_gsm.government\_service\_manager
 
 </td></tr><tr><td>
@@ -1018,18 +1022,15 @@ Enables merit review users to review and score grant proposals from within the R
 
 </td><td>
 
--   sn\_svc\_appl\_pgm\_mg.resource\_role\_viewer
--   sn\_svc\_appl\_pgm\_mg.milestone\_viewer
--   sn\_svc\_appl\_pgm\_mg.resource\_mapping\_viewer
--   sn\_svc\_appl\_pgm\_mg.scoring\_framework\_attribute\_writer
--   sn\_svc\_appl\_pgm\_mg.business\_calendar\_entry\_viewer
--   sn\_svc\_appl\_pgm\_mg.resource\_assignment\_viewer
--   sn\_svc\_appl\_pgm\_mg.scoring\_framework\_viewer
--   sn\_svc\_appl\_pgm\_mg.planning\_item\_viewer
+-   pd\_operator
+-   sn\_doc\_processor.collector
+-   sn\_doc\_processor.viewer
+-   sn\_doc\_processor.external\_user
+-   sn\_gsm.external\_reviewer
 
 </td></tr><tr><td>
 
-grant\_case\_writer sn\_gsm\_grnt\_mgmt.case\_writer
+grant\_case\_writer sn\_gsm.case\_writer
 
 </td><td>
 
@@ -1037,13 +1038,11 @@ Provides users with access to create, read, and update grant management case rec
 
 </td><td>
 
--   sn\_gsm\_grnt\_mgmt.case\_viewer
--   sn\_gsm.case\_writer
--   contract\_manager
+-   sn\_gsm.government\_case\_viewer
 
 </td></tr><tr><td>
 
-grant\_case\_viewer sn\_gsm\_grnt\_mgmt.case\_viewer
+grant\_case\_viewer sn\_gsm.case\_viewer
 
 </td><td>
 
@@ -1051,9 +1050,7 @@ Provides users with read-only access to grant management case records.
 
 </td><td>
 
--   sn\_gsm.case\_viewer
--   decision\_table\_reader
--   sn\_gsm\_grnt\_mgmt.case\_writer
+None
 
 </td></tr><tr><td>
 
@@ -1062,6 +1059,30 @@ grant\_management\_report\_viewersn\_gsm\_grnt\_mgmt.report\_viewer
 </td><td>
 
 Enables users to view reports about the grants management playbooks.
+
+</td><td>
+
+sn\_gsm.report\_viewer
+
+</td></tr><tr><td>
+
+funding\_allocation\_review\_writer sn\_gsm\_grnt\_mgmt.funding\_allocation\_review\_writer
+
+</td><td>
+
+Provides read and write access to funding allocation review tasks.
+
+</td><td>
+
+sn\_gsm\_grnt\_mgmt.funding\_allocation\_review\_viewer
+
+</td></tr><tr><td>
+
+funding\_allocation\_review\_viewer sn\_gsm\_grnt\_mgmt.funding\_allocation\_review\_viewer
+
+</td><td>
+
+Provides read access to funding allocation review tasks.
 
 </td><td>
 
@@ -1981,7 +2002,8 @@ Provides access to all Grant Programs.
 
 </td><td>
 
-sn\_svc\_appl\_pgm\_mg.grant\_program\_writer
+-   sn\_svc\_appl\_pgm\_mg.planning\_item\_admin
+-   sn\_svc\_appl\_pgm\_mg.grant\_program\_director
 
 </td></tr><tr><td>
 
@@ -1995,10 +2017,12 @@ Provides access to all Grant Programs.
 
 -   sn\_gsm.government\_service\_manager
 -   sn\_svc\_appl\_pgm\_mg.grant\_program\_manager
+-   sn\_svc\_appl\_pgm\_mg.pace\_admin
+-   sn\_svc\_appl\_pgm\_mg.report\_viewer
 
 </td></tr><tr><td>
 
-Grant Program Writer \(sn\_svc\_appl\_pgm\_mg.grant\_program\_manager\)
+Grant Program Manager \(sn\_svc\_appl\_pgm\_mg.grant\_program\_manager\)
 
 </td><td>
 
@@ -2020,10 +2044,33 @@ Creates or updates Grant Programs if they are a part of.
 -   sn\_svc\_appl\_pgm\_mg.pace\_reader
 -   sn\_pace.mapping\_admin
 -   sn\_svc\_appl\_pgm\_mg.scoring\_framework\_attribute\_writer
+-   sn\_svc\_appl\_pgm\_mg.report\_viewer
+-   sn\_svc\_appl\_pgm\_mg.resource\_allocation\_viewer
+-   sn\_svc\_appl\_info.point\_in\_time\_content\_admin
+-   sn\_svc\_appl\_info.point\_in\_time\_content\_writer
+-   sn\_gd\_core.decision\_tree\_author
+-   sn\_align\_core.ap\_read\_only
+-   form\_admin
+-   personalize\_form
+-   model\_manager
+-   sn\_cmdb\_user
+-   approval\_reporter
+-   sn\_svc\_appl\_pgm\_mg.required\_documents\_writer
+-   sn\_svc\_appl\_pgm\_mg.disbursement\_review\_writer
+-   sn\_svc\_appl\_pgm\_mg.related\_party\_writer
+-   sn\_svc\_appl\_pgm\_mg.agreement\_writer
+-   sn\_svc\_appl\_pgm\_mg.agreement\_viewer
+-   sn\_gsm.constituent\_agent
+-   sn\_gsm\_grnt\_mgmt.funding\_allocation\_review\_writer
+-   sn\_doc\_processor.admin
+-   sn\_doc.writer
+-   sn\_doc.reader
+-   sn\_customerservice.consumer\_agent
+-   sn\_customerservice\_agent
 
 </td></tr><tr><td>
 
-Grant Program Viewer \(sn\_svc\_appl\_pgm\_mg.grant\_program\_writer\)
+Grant Program Writer \(sn\_svc\_appl\_pgm\_mg.grant\_program\_writer\)
 
 </td><td>
 
@@ -2036,7 +2083,7 @@ Provides write access to Grant Program records.
 
 </td></tr><tr><td>
 
-Planning Item Writer \(sn\_svc\_appl\_pgm\_mg.grant\_program\_viewer\)
+Grant Program Viewer \(sn\_svc\_appl\_pgm\_mg.grant\_program\_viewer\)
 
 </td><td>
 
@@ -2048,7 +2095,7 @@ sn\_svc\_appl\_pgm\_mg.planning\_item\_viewer
 
 </td></tr><tr><td>
 
-Planning Item Viewer \(sn\_svc\_appl\_pgm\_mg.planning\_item\_writer\)
+Planning Item Writer \(sn\_svc\_appl\_pgm\_mg.planning\_item\_writer\)
 
 </td><td>
 
@@ -2060,7 +2107,7 @@ sn\_svc\_appl\_pgm\_mg.planning\_item\_viewer
 
 </td></tr><tr><td>
 
-Budget Allocation Writer \(sn\_svc\_appl\_pgm\_mg.planning\_item\_viewer\)
+Planning Item Viewer \(sn\_svc\_appl\_pgm\_mg.planning\_item\_viewer\)
 
 </td><td>
 
@@ -2072,7 +2119,7 @@ None
 
 </td></tr><tr><td>
 
-\(sn\_svc\_appl\_pgm\_mg.budget\_allocation\_writer\)
+Budget Allocation Writer \(sn\_svc\_appl\_pgm\_mg.budget\_allocation\_writer\)
 
 </td><td>
 
@@ -2084,7 +2131,7 @@ sn\_svc\_appl\_pgm\_mg.budget\_allocation\_viewer
 
 </td></tr><tr><td>
 
-\(sn\_svc\_appl\_pgm\_mg.budget\_allocation\_viewer\)
+Budget Allocation Viewer \(sn\_svc\_appl\_pgm\_mg.budget\_allocation\_viewer\)
 
 </td><td>
 
@@ -2096,7 +2143,7 @@ None
 
 </td></tr><tr><td>
 
-\(sn\_svc\_appl\_pgm\_mg.milestone\_writer\)
+Milestone Writer \(sn\_svc\_appl\_pgm\_mg.milestone\_writer\)
 
 </td><td>
 
@@ -2108,7 +2155,7 @@ sn\_svc\_appl\_pgm\_mg.milestone\_viewer
 
 </td></tr><tr><td>
 
-\(sn\_svc\_appl\_pgm\_mg.milestone\_viewer\)
+Milestone Viewer \(sn\_svc\_appl\_pgm\_mg.milestone\_viewer\)
 
 </td><td>
 
@@ -2274,6 +2321,139 @@ Provides users the access to view reports of Program records.
 
 None
 
+</td></tr><tr><td>
+
+Planning Item Admin \(sn\_svc\_appl\_pgm\_mg.planning\_item\_admin\)
+
+</td><td>
+
+Provides full administrative access to grant program records.
+
+</td><td>
+
+sn\_svc\_appl\_pgm\_mg.planning\_item\_writer
+
+</td></tr><tr><td>
+
+PaCE Admin \(sn\_svc\_appl\_pgm\_mg.pace\_admin\)
+
+</td><td>
+
+Provides administrative access to PaCE records.
+
+</td><td>
+
+-   sn\_pace.admin
+-   sn\_svc\_appl\_pgm\_mg.pace\_reader
+
+</td></tr><tr><td>
+
+Resource Allocation Viewer \(sn\_svc\_appl\_pgm\_mg.resource\_allocation\_viewer\)
+
+</td><td>
+
+Provides read access to resource allocation records.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Grant Agreement Writer \(sn\_svc\_appl\_pgm\_mg.agreement\_writer\)
+
+</td><td>
+
+Provides read and write access to grant agreement records.
+
+</td><td>
+
+sn\_svc\_appl\_pgm\_mg.agreement\_viewer
+
+</td></tr><tr><td>
+
+Grant Agreement Viewer \(sn\_svc\_appl\_pgm\_mg.agreement\_viewer\)
+
+</td><td>
+
+Provides read access to grant agreement records.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Disbursement Review Writer \(sn\_svc\_appl\_pgm\_mg.disbursement\_review\_writer\)
+
+</td><td>
+
+Provides write access to the disbursement records on grant awards.
+
+</td><td>
+
+sn\_svc\_appl\_pgm\_mg.disbursement\_review\_viewer
+
+</td></tr><tr><td>
+
+Disbursement Review Viewer \(sn\_svc\_appl\_pgm\_mg.disbursement\_review\_viewer\)
+
+</td><td>
+
+Provides read access to the disbursement records on grant awards.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Related Party Writer \(sn\_svc\_appl\_pgm\_mg.related\_party\_writer\)
+
+</td><td>
+
+Provides write access to the grant program related party records.
+
+</td><td>
+
+sn\_svc\_appl\_pgm\_mg.related\_party\_viewer
+
+</td></tr><tr><td>
+
+Related Party Viewer \(sn\_svc\_appl\_pgm\_mg.related\_party\_viewer\)
+
+</td><td>
+
+Provides read access to the grant program related party records.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+Required Documents Writer \(sn\_svc\_appl\_pgm\_mg.required\_documents\_writer\)
+
+</td><td>
+
+Provides write access to required document records.
+
+</td><td>
+
+sn\_svc\_appl\_pgm\_mg.required\_documents\_reader
+
+</td></tr><tr><td>
+
+Required Documents Reader \(sn\_svc\_appl\_pgm\_mg.required\_documents\_reader\)
+
+</td><td>
+
+Provides read access to required document records.
+
+</td><td>
+
+None
+
 </td></tr></tbody>
 </table>## Roles by Plugin
 
@@ -2418,6 +2598,42 @@ sn\_svc\_appl\_info.point\_in\_time\_content\_viewer
 </td><td>
 
 Provides users the access to view reports on the Service Applicant Information platform.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+\(sn\_svc\_appl\_info.contributor\_creator\)
+
+</td><td>
+
+Wrapper role for sn\_customerservice.case\_contributor\_creator on the Service Applicant Information platform.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+\(sn\_svc\_appl\_info.esm\_user\)
+
+</td><td>
+
+Wrapper role for sn\_gsm.esm\_user on the Service Applicant Information platform.
+
+</td><td>
+
+None
+
+</td></tr><tr><td>
+
+\(sn\_svc\_appl\_info.relationship\_agent\)
+
+</td><td>
+
+Wrapper role for sn\_customerservice.relationship\_agent on the Service Applicant Information platform.
 
 </td><td>
 

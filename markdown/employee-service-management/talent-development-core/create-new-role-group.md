@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Working with job architecture, Skills Workspace, Exploring Skills Foundation, Skills Foundation, Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Creating a role group through the Skills Workspace
@@ -36,15 +38,15 @@ Role required: sn\_skills\_int.job\_arch\_admin
 
 5.  Either create your role group manually or by copying data from an existing group.
 
-<table id="choicetable_at3_cbk_s1c"><thead><tr><th align="left" id="d411555e129">
+<table id="choicetable_at3_cbk_s1c"><thead><tr><th align="left" id="d419462e131">
 
 Method
 
-</th><th align="left" id="d411555e132">
+</th><th align="left" id="d419462e134">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d411555e138">
+</th></tr></thead><tbody><tr><td id="d419462e140">
 
 **Manually**
 
@@ -55,7 +57,7 @@ Actions
 3.  Select **Save and continue**.
 
 
-</td></tr><tr><td id="d411555e174">
+</td></tr><tr><td id="d419462e176">
 
 **Copy the data from an existing role group**
 

@@ -1,5 +1,5 @@
 ---
-title: Managing credit card service requests
+title: Manage credit card service requests
 description: By using the credit card service case and associated tasks, you can manage credit card service requests that you receive from your customers for your financial institution.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/financial-services-card-operations/managing-credit-card-service-case-tasks.html
@@ -9,10 +9,12 @@ classification: financial-services-card-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Card Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Managing credit card service requests
+# Manage credit card service requests
 
 By using the credit card service case and associated tasks, you can manage credit card service requests that you receive from your customers for your financial institution.
 

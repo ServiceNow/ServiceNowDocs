@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage quotes using the Quote AI Agent
@@ -42,15 +44,15 @@ If a change requires approval, the agent notifies you and starts the approval wo
 
 3.  Enter your request or respond to the agent, depending on your operation.
 
-<table><thead><tr><th align="left" id="d82547e141">
+<table><thead><tr><th align="left" id="d96444e143">
 
 Operation
 
-</th><th align="left" id="d82547e144">
+</th><th align="left" id="d96444e146">
 
 What to do
 
-</th></tr></thead><tbody><tr><td id="d82547e150">
+</th></tr></thead><tbody><tr><td id="d96444e152">
 
 **Create a quote**
 
@@ -65,7 +67,7 @@ Enter your request in the chat, including the opportunity number and any pricing
 -   `Create a quote for Opportunity OPT001 and generate an email with the document.`
 
 
-</td></tr><tr><td id="d82547e180">
+</td></tr><tr><td id="d96444e182">
 
 **Modify a quote**
 
@@ -81,7 +83,7 @@ Enter your modification request in the chat, including the quote number and the 
 -   `Change the price list on this quote to the EMEA price list.`
 
 
-</td></tr><tr><td id="d82547e214">
+</td></tr><tr><td id="d96444e216">
 
 **Review a trigger-generated quote**
 

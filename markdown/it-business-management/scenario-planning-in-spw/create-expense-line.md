@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials for planning items, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or edit expense lines
@@ -38,15 +40,15 @@ For unplanned expense lines not associated to any cost plan, the system creates 
 
 4.  Use one of the following options to add an expense line.
 
-<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d160885e115">
+<table id="choicetable_n25_2rm_fyb"><thead><tr><th align="left" id="d164062e117">
 
 Choice
 
-</th><th align="left" id="d160885e118">
+</th><th align="left" id="d164062e120">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d160885e124">
+</th></tr></thead><tbody><tr><td id="d164062e126">
 
 **Select a cost plan**
 
@@ -56,7 +58,7 @@ Description
 2.  In the Expense lines side panel, select **New**.
 
 
-</td></tr><tr><td id="d160885e145">
+</td></tr><tr><td id="d164062e147">
 
 **Select options**
 
@@ -66,7 +68,7 @@ Description
 2.  Select **Add expense lines**.
 
 
-</td></tr><tr><td id="d160885e172">
+</td></tr><tr><td id="d164062e174">
 
 **Select new expense line option**
 

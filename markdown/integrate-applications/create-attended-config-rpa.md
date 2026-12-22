@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Embedded Task Automation \(ETA\), Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an attended configuration record in RPA Hub
@@ -36,15 +38,15 @@ Role required: sn\_rpa\_fdn.rpa\_release\_manager, sn\_rpa\_fdn.rpa\_developer, 
 
 3.  Create an attended configuration record from either the menu list or from an attended bot process record's related list.
 
-<table id="choicetable_fr4_mn2_vzb"><thead><tr><th align="left" id="d269179e162">
+<table id="choicetable_fr4_mn2_vzb"><thead><tr><th align="left" id="d268634e164">
 
 Option
 
-</th><th align="left" id="d269179e165">
+</th><th align="left" id="d268634e167">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d269179e171">
+</th></tr></thead><tbody><tr><td id="d268634e173">
 
 **Create an attended configuration record from the menu list**
 
@@ -54,7 +56,7 @@ Action
 2.  Select **New**.
 
 
-</td></tr><tr><td id="d269179e201">
+</td></tr><tr><td id="d268634e203">
 
 **Create an attended configuration record from an attended bot process record's related list**
 

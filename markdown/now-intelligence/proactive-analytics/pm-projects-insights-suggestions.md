@@ -9,7 +9,12 @@ classification: proactive-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [Process Mining projects, proactive analytics suggestions, Process Mining suggestions, Process Mining project creation, suggestion cards, insights panel]
 breadcrumb: [Insights on dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Creating Process Mining projects from Proactive Analytics suggestions
@@ -29,12 +34,12 @@ The feature works through a scheduled job, PA Indicator Recommendations. This jo
 ## Requirements for the suggestions to be created
 
 -   The facts tables for the relevant indicators must be set up to generate audit logs. For more information, see [Configuring auditing for a table](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/t_EnableAuditingForATable.md).
--   A process configuration must exist for the facts tables of the relevant indicators. For more information, see .
--   A template project with table configurations specific to the facts table of the indicators should exist. To create such a project, see .
+-   A process configuration must exist for the facts tables of the relevant indicators. For more information, see [Create process configuration using Classic view](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/create-process-config.md).
+-   A template project with table configurations specific to the facts table of the indicators should exist. To create such a project, see [Create a project or template using Project Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/define-workflow-model.md).
 
 ## Requirements for insights to be created from the project
 
-Automated finding definitions must exist within the relevant process configurations, to ensure that the indicators are linked through the **Impacted KPIs** field. For more information, see .
+Automated finding definitions must exist within the relevant process configurations, to ensure that the indicators are linked through the **Impacted KPIs** field. For more information, see [Configuring improvement opportunities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configuring-finding-definitions.md).
 
 **Related topics**  
 

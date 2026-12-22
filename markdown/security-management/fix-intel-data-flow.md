@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Fix Intel, Fix Intelligence, ViPR, remediation, Security Exposure Management]
 breadcrumb: [Exploring Fix Intelligence for SEM, Fix Intelligence for Security Exposure Management, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # How Fix Intelligence for Security Exposure Management works

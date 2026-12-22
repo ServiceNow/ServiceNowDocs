@@ -9,6 +9,10 @@ last_updated: "2026-10-07"
 reading_time_minutes: 3
 keywords: [AI posture finding, AI Security Exposure Management, Employee Center, assignment rule, exception request]
 breadcrumb: [Using Employee Center AI asset remediation, AI Security Exposure Management, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Resolve tasks for AI assets in Employee Center

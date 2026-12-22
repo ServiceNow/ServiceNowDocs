@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Scheduling, Workforce Optimization, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add events to the team calendar
@@ -36,15 +38,15 @@ You can create custom event types and add or remove fields. For more information
 
 5.  Create an event.
 
-<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d61716e124">
+<table id="choicetable_yff_2rw_1nb"><thead><tr><th align="left" id="d63234e126">
 
 To
 
-</th><th align="left" id="d61716e127">
+</th><th align="left" id="d63234e129">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d61716e133">
+</th></tr></thead><tbody><tr><td id="d63234e135">
 
 **Create a meeting, training, or time-off request.**
 
@@ -69,7 +71,7 @@ In the **Attendees** field, start typing the name of each of the attendees for t
     6.  In the **Description** field, enter a description for the meeting.
 
 
-</td></tr><tr><td id="d61716e239">
+</td></tr><tr><td id="d63234e241">
 
 **Create a work shift**
 

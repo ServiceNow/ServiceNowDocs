@@ -9,7 +9,9 @@ classification: financial-services-loan-operations
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Loan Operations, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage loan service requests, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a document task to verify documents
@@ -47,15 +49,15 @@ The Document Processor service determines which documents \(inbound and outbound
     -   For a list of outbound documents, click the **Outbound Documents** tab.
 6.  Verify the completeness of all documents that the customer has submitted \(inbound\) or the bank should share with the customer \(outbound\).
 
-<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d58017e173">
+<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d59148e175">
 
 Task
 
-</th><th align="left" id="d58017e176">
+</th><th align="left" id="d59148e178">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d58017e182">
+</th></tr></thead><tbody><tr><td id="d59148e184">
 
 **Verify an inbound or outbound document**
 
@@ -65,7 +67,7 @@ Action
 2.  Check the document details and click **Verify**.
 
 
-</td></tr><tr><td id="d58017e203">
+</td></tr><tr><td id="d59148e205">
 
 **Defer an inbound document**
 
@@ -75,7 +77,7 @@ If the customer can't submit a document and has requested to submit it at a futu
 2.  Click **Request Deferment**.
  **Note:** This option is available only if a deferment is enabled for the document category.
 
-</td></tr><tr><td id="d58017e227">
+</td></tr><tr><td id="d59148e229">
 
 **Request exception for an inbound document**
 

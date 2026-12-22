@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [dex applications, application list, monitored applications, application health, impacted users, filter applications, web applications, installed applications]
 breadcrumb: [Administer, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Applications

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Risk portfolio dashboard, Dashboards, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Risk and issues page
@@ -19,10 +21,6 @@ To view this page, follow these steps:
 1.  Login as a user with the `sn_acct_lc.customer_success_agent` role.
 2.  Navigate to **Workspaces** &gt; **CRM Workspace** and select the **List** icon.
 3.  Navigate to **Customer Success** &gt; **All Risks and Issues** and select **Number** column to open the record. You can also navigate to this page from the [Risk portfolio dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/account-lifecycle-risk-portfolio.md).
-
-\*\*\* to be updated \*\*\*
-
-\[Omitted image "account-lifecycle-risk-issues.png"\] Alt text: Risks and issues page
 
 You can see the following details:
 
@@ -47,7 +45,7 @@ The following options are available:
 
 This option identifies and executes success plays that address an unaddressed risk.
 
-1.  Select **Recommend Solution**. The ServiceNow Otto opens and automatically starts the agentic workflow for that specific risk signal.
+1.  Select **Recommend solutions**. The ServiceNow Otto opens and automatically starts the agentic workflow for that specific risk signal.
 2.  The panel displays up to three solution options, each containing one or more success plays. The solutions are arrived at using the following approaches:
 3.  -   Machine learning similarity model: Identifies past risks similar to the current risk and recommends the success plays that resolved those risks. Navigate to **All** &gt; **Predictive Intelligence** &gt; **Similarity** &gt; **Solution Definitions**. Select the **Risk similarity** solution definition that is available with the base system and do the following:
     -   Select the **Active** check box to enable this similarity solution.

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manual internal review, Review contract documents, Common contract request tasks, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Request an internal review
@@ -32,15 +34,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
 1.  Open the contract request from workspace that you are using.
 
-<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d488928e91">
+<table id="choicetable_zst_kcr_5bc"><thead><tr><th align="left" id="d498538e93">
 
 Method
 
-</th><th align="left" id="d488928e94">
+</th><th align="left" id="d498538e96">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d488928e100">
+</th></tr></thead><tbody><tr><td id="d498538e102">
 
 **Contract Workspace listing**
 
@@ -52,7 +54,7 @@ Steps
 4.  Select a contract request.
 
 
-</td></tr><tr><td id="d488928e147">
+</td></tr><tr><td id="d498538e149">
 
 **Workspace used by your application**
 

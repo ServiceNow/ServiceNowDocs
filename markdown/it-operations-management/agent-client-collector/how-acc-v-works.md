@@ -11,6 +11,8 @@ last_updated: "2026-11-04"
 reading_time_minutes: 4
 keywords: [Agent Client Collector, Agent Client Collector for Visibility, ACC for Visibility]
 breadcrumb: [Exploring Agent Client Collector, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # How Agent Client Collector for Visibility Content works

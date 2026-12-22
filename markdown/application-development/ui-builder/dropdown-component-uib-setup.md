@@ -1,6 +1,6 @@
 ---
 title: Dropdown component setup
-description: The Dropdown component enables users to select one or more options using a dropdown menu.Define the styles, button size of the dropdown menu, and ARIA properties value of your Dropdown component with these properties.Select event handlers to configure the actions \(events\) provided with the Dropdown component.
+description: The component enables users to select one or more options using a dropdown menu.Define the styles, button size of the dropdown menu, and ARIA properties value of your component with these properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/dropdown-component-uib-setup.html
 release: brazil
@@ -8,13 +8,19 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 5
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Dropdown component setup
 
-The Dropdown component enables users to select one or more options using a dropdown menu.
+The  component enables users to select one or more options using a dropdown menu.
 
 ## Before you begin
 
@@ -26,16 +32,16 @@ Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Dropdown that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
     A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
 
     \[Omitted image "dropdown-content-tree.png"\] Alt text: Image showing dropdown content tree
 
-2.  Select the Dropdown component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Dropdown label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +49,12 @@ Role required: admin or ui\_builder\_admin
 
 ## Dropdown component properties
 
-Define the styles, button size of the dropdown menu, and ARIA properties value of your Dropdown component with these properties.
+Define the styles, button size of the dropdown menu, and ARIA properties value of your  component with these properties.
 
 To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 <table id="table_ipx_wll_qnb"><thead><tr><th>
 
@@ -196,13 +202,8 @@ List items \[items\]
 
 Array of dropdown itemsDropdown item properties:
 
--   `id` \(string \| number\): Unique identifier for the item.
--   `label` \{string\}: Text that describes the item.
--   `sublabel` \{string\}: Additional text for the item.
--   `count` \{number\}: Numeric indicator displayed next to the item.
--   `icon` \{string\}: Name of the icon to display next to the item. See the `now-icon` API and icon gallery for the list of valid names. Cannot be used with `presence` or `avatarProps`.
--   `disabled` \{Boolean\}: When true, the dropdown item is visible but not selectable by the user.
--   `presence` \("available" \| "away" \| "busy" \| "offline"\): Online status of a user to display in a dropdown list of users or statuses. Cannot be used with `icon` or `avatarProps`.
+-   
+
 
 </td></tr></tbody>
 </table><table id="table_zc3_jf2_dwb"><thead><tr><th>
@@ -298,15 +299,13 @@ An object whose keys reference a specific HTML element within the dropdown. The 
 </td></tr></tbody>
 </table>## Dropdown component events
 
-Select event handlers to configure the actions \(events\) provided with the Dropdown component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Dropdown component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
 Event handlers work with data resources to link the dropdown actions to the data you want to display to your users. Expand the event in the list and add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
 
 ### Event descriptions
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [foundation data sync, FDS, data sharing, CMDB, provider consumer data]
 breadcrumb: [Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Foundation data sync
@@ -40,7 +42,7 @@ FDS supports the service life cycle by enabling providers to share foundational 
 
 ## FDS data flow scenarios
 
-FDS provides two ways to collaborate by sharing date in either direction:
+FDS provides two ways to collaborate by sharing data in either direction:
 
 -   **Consumer-bound FDS \(Provider shares data\)**
 

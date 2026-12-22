@@ -49,5 +49,5 @@ Before you can associate a custom URL, you must own \(or purchase\) a URL throug
 |Set the CNAME with the provider|The CNAME record must be set as the ServiceNow instance URL.|
 |Determine your dedicated VIP status|The status of VIP.|
 
-**Note:** When deleting or updating CNAME records which point to your instance, you must follow this sequence to avoid dangling records in the instance. First, delete the CNAME records from your instance and then remove or update the CNAME setting at your DNS provider.
+**Note:** When deleting or updating CNAME records which point to your instance, you must follow this sequence to avoid dangling records in the instance. First, delete the custom URL records from your instance and then remove or update the CNAME setting at your DNS provider.
 

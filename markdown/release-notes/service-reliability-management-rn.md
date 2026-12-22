@@ -1,13 +1,13 @@
 ---
 title: Service Reliability Management release notes
-description: The ServiceNow Service Reliability Management \(SRM\) application helps your organization respond, collaborate, and self-remediate when working on alerts and incidents. See the following sections for release notes by version.Alert counts for technology management services now include alerts from related configuration items \(CIs\), providing a more complete view of service health.
+description: The ServiceNow Service Reliability Management \(SRM\) application helps your organization respond, collaborate, and self-remediate when working on alerts and incidents. See the following sections for release notes by version.The Reliability tasks page in the primary navigation is now called Reliability activity.Alert counts for technology management services now include alerts from related configuration items \(CIs\), providing a more complete view of service health.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/service-reliability-management-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-22"
 reading_time_minutes: 1
-breadcrumb: [ITOM AIOps release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [ITOM AIOps release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Service Reliability Management release notes
@@ -31,6 +31,17 @@ See [Service Reliability Management](https://raw.githubusercontent.com/ServiceNo
 
 
 **Parent Topic:**[ITOM AIOps release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itom-aiops-rn.md)
+
+## Version 7.4.2
+
+The Reliability tasks page in the primary navigation is now called Reliability activity.
+
+### What's changed
+
+-   **Reliability activity page rename**
+
+    The Reliability tasks page is now called Reliability activity. Continue to use this page to view and manage incidents and change requests in SRM.
+
 
 ## Version 7.3.1
 

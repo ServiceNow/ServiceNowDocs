@@ -10,6 +10,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure ServiceNow Otto in Conversational Catalog Request
@@ -76,15 +79,15 @@ When the generative AI experience is configured for catalog item request submiss
 
     Additionally, you can customize the fallback process by configuring your own record producer or by building additional logic in a new subflow.
 
-<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d181532e309">
+<table id="choicetable_omj_3fl_lzb"><thead><tr><th align="left" id="d185222e311">
 
 Option
 
-</th><th align="left" id="d181532e312">
+</th><th align="left" id="d185222e314">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d181532e318">
+</th></tr></thead><tbody><tr><td id="d185222e320">
 
 **Configure your own record producer. For example, to change the inputs in a Virtual Agent conversation.**
 
@@ -96,7 +99,7 @@ Description
 4.  Select **Update**.
 
 
-</td></tr><tr><td id="d181532e357">
+</td></tr><tr><td id="d185222e359">
 
 **Build additional logic in a new subflow. For example, to refer to a new record producer for each business.**
 

@@ -1,6 +1,6 @@
 ---
 title: Card Base Header component setup
-description: The Card Base Header subcomponent provides multi-line headings and captions, a tagline for categories and identifiers, and the option to include multiple dropdowns and action menus.Configure the tagline, heading, caption, dropdowns, and actions of the Card Base Header.Select event handlers to configure the actions \(events\) provided with the Card Base Header component.
+description: The subcomponent provides multi-line headings and captions, a tagline for categories and identifiers, and the option to include multiple dropdowns and action menus.Configure the tagline, heading, caption, dropdowns, and actions of the .Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/card-header-component-uib-setup.html
 release: brazil
@@ -8,36 +8,38 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 3
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Card Base Header component setup
 
-The Card Base Header subcomponent provides multi-line headings and captions, a tagline for categories and identifiers, and the option to include multiple dropdowns and action menus.
+The  subcomponent provides multi-line headings and captions, a tagline for categories and identifiers, and the option to include multiple dropdowns and action menus.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Card Base Header that differentiates it from other components in the content tree.
+1.  Define a label for your  that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "card-header-content-tree.png"\] Alt text: Card Base Header component in the content tree, as a subcomponent of a Card Base Container.
+    \[Omitted image "image.card-header-content-tree"\] Alt text: component in the content tree, as a subcomponent of a .
 
 2.  Add a graphic component to the `identifier` slot and a Badge, Highlighted Value, or string component to the `metadata` slot.
 
-3.  Select the Card Base Header component, using one of these methods:
+3.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Card Base Header label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -45,12 +47,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Card Base Header component properties
 
-Configure the tagline, heading, caption, dropdowns, and actions of the Card Base Header.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the tagline, heading, caption, dropdowns, and actions of the .
 
 <table id="table_lzz_1pd_2sb"><thead><tr><th>
 
@@ -141,19 +138,17 @@ The following card base header includes a tagline, heading, caption, and dropdow
 
 This configuration, along with an Icon in the `identifier` slot and a Highlighted Value in the `metadata` slot, produces the following card heading:
 
-\[Omitted image "card-header-runtime-example.png"\] Alt text: A card header in runtime.
+\[Omitted image "image.card-header-runtime-example"\] Alt text: A card header in runtime.
 
 ## Card Base Header component events
 
-Select event handlers to configure the actions \(events\) provided with the Card Base Header component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Card Base Header component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Card Base Header actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 |Event|Description|
 |-----|-----------|

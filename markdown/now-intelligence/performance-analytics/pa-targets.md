@@ -9,7 +9,18 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 11
+keywords: [target lines, personal visibility, goal differences, review dates, target start dates, element-specific goals, score position, visual thresholds, relative positioning, subset targets, per-subset goals, bulk assignment, alert recipients, achievement alerts, projected achievement]
 breadcrumb: [Targets and thresholds, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Indicator targets

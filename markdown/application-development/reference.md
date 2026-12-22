@@ -17,3 +17,14 @@ The Lux reference topics provide the exact names, keys, options, and values that
 
 Topics in this chapter cover the `now-sdk` command-line interface and the configuration schemas behind project files, configuration decorators, and configuration tables. They also cover the design tokens, grouped by family, and the `theme.js` file where an application declares its brand.
 
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configuration-schemas.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configuration-schemas.md)**  
+
+-   **[ServiceNow SDK](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/now-sdk-ref.md)**  
+The `now-sdk` command-line interface manages changes between a local application and its version on an instance. ServiceNow Fluent defines that application's metadata as TypeScript source code.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/design-tokens.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/design-tokens.md)**  
+
+-   **[theme.js configuration reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/theme-js-configuration-reference.md)**  
+A Lux application declares its brand in one file at the project root, and the framework generates every color, radius, and font token from it. Restyling a Lux application goes through that file rather than through component CSS.
+
+**Parent Topic:**[Lux Development](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/lux-development-landing.md)
+

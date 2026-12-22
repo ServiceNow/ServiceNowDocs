@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [PostgreSQL connection, zero-copy connector, JDBC connector, data fabric connection, relational database]
 breadcrumb: [PostgreSQL, Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a PostgreSQL connection
@@ -96,15 +98,15 @@ Option to enable or disable SSL for the connection. When **Enabled**, additional
 </td></tr></tbody>
 </table>4.  Configure the authentication method that you want to use with PostgreSQL.
 
-<table id="choicetable_pg_auth"><thead><tr><th align="left" id="d219854e266">
+<table id="choicetable_pg_auth"><thead><tr><th align="left" id="d219274e268">
 
 Option
 
-</th><th align="left" id="d219854e269">
+</th><th align="left" id="d219274e271">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d219854e275">
+</th></tr></thead><tbody><tr><td id="d219274e277">
 
 **Basic**
 
@@ -116,7 +118,7 @@ Option to use a username and password.
 2.  Enter the password associated with the username.
 
 
-</td></tr><tr><td id="d219854e296">
+</td></tr><tr><td id="d219274e298">
 
 **AWS IAM**
 
@@ -124,7 +126,7 @@ Option to use a username and password.
 
 Option to authenticate using AWS RDS IAM \(temporary STS token-based\) authentication. See [PostgreSQL authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/postgresql-authentication-method-fields-zcc.md) for the specific fields \(Database user, AWS region, AWS access key ID, AWS secret access key\).
 
-</td></tr><tr><td id="d219854e315">
+</td></tr><tr><td id="d219274e317">
 
 **GCP IAM**
 
@@ -132,7 +134,7 @@ Option to authenticate using AWS RDS IAM \(temporary STS token-based\) authentic
 
 Option to authenticate using GCP Cloud IAM token-based authentication, with either a service account or user credentials. See [PostgreSQL authentication method fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/postgresql-authentication-method-fields-zcc.md) for the specific fields \(Service account key \(JSON\), Database user, GCP token scope\).
 
-</td></tr><tr><td id="d219854e334">
+</td></tr><tr><td id="d219274e336">
 
 **OAuth**
 

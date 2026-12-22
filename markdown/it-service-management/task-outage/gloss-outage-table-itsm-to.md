@@ -1,0 +1,22 @@
+---
+title: Outage table
+description: 
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/it-service-management/task-outage/gloss-outage-table-itsm-to.html
+release: brazil
+product: Task Outage
+classification: task-outage
+topic_type: concept
+last_updated: "2026-11-27"
+reading_time_minutes: 1
+breadcrumb: [O, Task Outage glossary, Task outages, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+---
+
+# Outage table
+
+The Outage \[cmdb\_ci\_outage\] table, which stores outage records for Task Outage. The Task-Outage \[task\_outage\] table maps tasks to these records.
+
+**Parent Topic:**[O](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/gloss-group-o-itsm-to.md)
+

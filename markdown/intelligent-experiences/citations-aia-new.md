@@ -1,5 +1,5 @@
 ---
-title: Citations in Now Assist AI agents
+title: Citations in AI agents
 description: Citations appear on the ServiceNow Otto panel when AI agents and agentic workflows provide summaries for similar incidents and knowledge articles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/citations-aia-new.html
@@ -10,7 +10,7 @@ reading_time_minutes: 1
 breadcrumb: [Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
-# Citations in Now Assist AI agents
+# Citations in AI agents
 
 Citations appear on the ServiceNow Otto panel when AI agents and agentic workflows provide summaries for similar incidents and knowledge articles.
 
@@ -26,7 +26,7 @@ Generating citations:
 
 **Note:** Invalid or malformed URLs won’t be displayed to the user.
 
-Citations with similar incidents and relevant knowledge articles appear in the Sources section of the AI Agent Studio Chat and on the Now Assist panel. Clickable links direct you to the incident or knowledge article.
+Citations with similar incidents and relevant knowledge articles appear in the Sources section of the AI Agent Studio Chat and on the ServiceNow Otto panel. Clickable links direct you to the incident or knowledge article.
 
 You can hide citations for specific agentic workflows or AI agents where it's necessary or confidential. For more information, see [Disable citations in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aia-hide-citations-new.md).
 

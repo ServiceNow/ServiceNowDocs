@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [element identifiers, level 1 elements, dynamic selection]
 breadcrumb: [PAFormulaUtils API, Get analytics methods in formulas, Formula indicators, Indicators, Configure fundamentals, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # getCurrentElementID\(\)

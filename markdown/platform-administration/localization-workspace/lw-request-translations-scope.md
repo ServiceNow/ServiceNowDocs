@@ -1,24 +1,26 @@
 ---
-title: Request translations in Localization Workspace: Scope
-description: Select specific documents to add to a translation request in Localization Workspace.
+title: Request translations in Language Governance Center: Scope
+description: Select specific documents to add to a translation request in Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/localization-workspace/lw-request-translations-scope.html
 release: brazil
 product: Localization Workspace
 classification: localization-workspace
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 2
-breadcrumb: [Requesting translations in Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Requesting translations in Language Governance Center \(formerly Localization Workspace\), Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Request translations in Localization Workspace: Scope
+# Request translations in Language Governance Center: Scope
 
-Select specific documents to add to a translation request in Localization Workspace.
+Select specific documents to add to a translation request in Language Governance Center.
 
 ## Before you begin
 
-Role required: sn\_lw.user
+Roles required: sn\_lw.user. From version 4.1.0, the localization\_requestor role is also required.
 
 ## About this task
 
@@ -29,11 +31,12 @@ In the Scope step of a translation request, you can drill down to select or dese
 -   If you don't want an item to be included in the translation request, deselect that item by clearing its check box.
 -   It's possible to select a document for one target language, and deselect the same document for a different target language.
 -   From version 2.0.2, you can use a text filter in the column filter row. Filter operators are the same as other tables in your instance \(such as **starts with**, **contains**, and so forth\).
--   If you search for a term in the filter under the Translation Item column, the system searches for that term only in the titles of documents, not in contents.
+-   If you search for a term in the filter under the Translation Item column, the system searches for that term only in the titles of documents. The content of documents is not included in the search.
 -   From version 2.0.2, a bulk select/deselect check box is available in the Filter row.
 
     **Note:** Bulk selection/deselection applies only to the set of items that you have selected in the Types pane. Review and confirm the items in a translation request before submitting.
 
+-   When you use the bulk select/deselect check box after searching or filtering, the bulk selection applies only to the results of your search.
 
 The following procedure covers step three of four steps in the Translation Request wizard.
 
@@ -53,8 +56,10 @@ The following procedure covers step three of four steps in the Translation Reque
 
 5.  Deselect any retrieved documents that you don't want to include in your request by clearing the item's check box.
 
-    You can use the bulk select/deselect check box in the Filter row to select \(or clear\) a set of items. If anything is highlighted in the Types pane, bulk selection/deselection applies only to the highlighted type or language.\[Omitted image "lw-request-translations-scope-types-selector.png"\] Alt text: Under the Types pane, one language \(Brazilian Portuguese\) is selected, and also the bulk select/deselect check box is cleared. This means that Brazilian Portuguese documents are excluded from the request.
+    You can use the bulk select/deselect check box in the Filter row to select \(or clear\) a set of items.
 
+    -   If anything is highlighted in the Types pane, bulk selection/deselection applies only to the highlighted type or language.
+    -   After you have searched or filtered, bulk selection/deselection applies only to the list of results.\[Omitted image "lw-request-translations-scope-types-selector.png"\] Alt text: Under the Types pane, one language \(Brazilian Portuguese\) is selected, and also the bulk select/deselect check box is cleared. This means that Brazilian Portuguese documents are excluded from the request.
 6.  Select **Save**.
 
     A saved translation request has a status of `Draft` in the **My Requests** list on the Home screen.

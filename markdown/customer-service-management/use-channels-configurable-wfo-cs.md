@@ -8,6 +8,18 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 13
 breadcrumb: [Using Channel Management, Channel Management, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Channel Management in Workforce Optimization for Customer Service
@@ -127,15 +139,15 @@ The active work items remain in the queue and are pending manual allocation for 
 
 3.  Select the work item using one of the following actions.
 
-<table id="choicetable_pjv_3lx_ft"><thead><tr><th align="left" id="d323942e681">
+<table id="choicetable_pjv_3lx_ft"><thead><tr><th align="left" id="d336759e689">
 
 Navigate To
 
-</th><th align="left" id="d323942e684">
+</th><th align="left" id="d336759e692">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d323942e690">
+</th></tr></thead><tbody><tr><td id="d336759e698">
 
 **Queued Work tab**
 
@@ -143,7 +155,7 @@ Do this
 
 Select the work item.
 
-</td></tr><tr><td id="d323942e699">
+</td></tr><tr><td id="d336759e707">
 
 **Service Channel page**
 
@@ -154,7 +166,7 @@ Select the work item.
 3.  Select the work item.
 
 
-</td></tr><tr><td id="d323942e723">
+</td></tr><tr><td id="d336759e731">
 
 **All Queues**
 
@@ -319,15 +331,15 @@ By default, the override capacity is valid for 12 hours. Administrator can chang
 
 2.  Navigate to an agent's profile page.
 
-<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d323942e1185">
+<table id="choicetable_yv3_zcw_knb"><thead><tr><th align="left" id="d336759e1197">
 
 To set the override capacity
 
-</th><th align="left" id="d323942e1188">
+</th><th align="left" id="d336759e1200">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d323942e1194">
+</th></tr></thead><tbody><tr><td id="d336759e1206">
 
 **From Channels**
 
@@ -338,7 +350,7 @@ Do this
 3.  Click an agent's record.
 
 
-</td></tr><tr><td id="d323942e1224">
+</td></tr><tr><td id="d336759e1236">
 
 **From Teams**
 

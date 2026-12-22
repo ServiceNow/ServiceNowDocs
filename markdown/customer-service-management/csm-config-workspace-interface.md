@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 3
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CRM Workspace interface
@@ -71,7 +73,7 @@ Agents see their assignments in their CRM Workspace inbox. Work assignments appe
 
 For more information about the agent inbox, see the following topics:
 
--   [Exploring Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-overview.md)
--   [Inbox layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-inbox-layout.md)
--   [Agent inbox controls](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/agent-experience.md)
+-   Exploring Advanced Work Assignment
+-   Inbox layout
+-   Agent inbox controls
 

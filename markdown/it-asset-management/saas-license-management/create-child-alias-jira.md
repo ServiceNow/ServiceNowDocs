@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [child alias, child alias for jira]
 breadcrumb: [SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a child alias to set up multiple Jira integration profiles
@@ -71,8 +73,6 @@ Role required: sam\_integrator
 [Request SaaS License Management]()
 
 [SaaS License Management setup for large companies]()
-
-[]()
 
 [Integrate with SaaS applications]()
 

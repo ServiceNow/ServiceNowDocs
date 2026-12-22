@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Download and install, Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Download the Desktop Assistant installer on Windows devices
@@ -24,7 +26,7 @@ Role required: sn\_dex\_desktop.admin
 
 1.  Navigate to **All** &gt; **Desktop Assistant** &gt; **Deployment** &gt; **Installer and Uninstaller**.
 
-2.  In the Windows Download section of the Desktop Assistant Downloads page, select the download icon \(\[Omitted image "icon-download-blue.png"\] Alt text: Download icon\) for the **MSI \[x64 arch\]** installer.
+2.  In the Windows Download section of the Desktop Assistant Installer and Uninstaller page, select the download icon \(\[Omitted image "icon-download-blue.png"\] Alt text: Download icon\) for the **MSI \[x64 arch\]** installer.
 
     The `Desktop_Assistant_<Version>.msi` file is downloaded to your computer.
 

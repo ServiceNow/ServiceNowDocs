@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 2
 keywords: [convert mid based acc, migrate acc to midless, midless acc, acc yml configuration, connect without mid, remove mid server dependency]
 breadcrumb: [DEX advanced configuration, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Convert MID-based ACC to MID-less

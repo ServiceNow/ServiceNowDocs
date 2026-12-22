@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Access Service Operations Workspace ITOM, Service Operations Workspace ITOM Home page]
 breadcrumb: [Explore, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Operations Workspace for ITOM user interface

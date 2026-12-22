@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Integrate with Request Management, Overview, Integrate with IT Service Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Service catalog integration with the Customer and Consumer Service Portals
@@ -16,7 +18,7 @@ Users with the customer administrator role \(sn\_customerservice.customer\_admin
 
 The following catalog pages and widgets are provided as part of the Customer Service with Request Management integration.
 
-For more information, see [Associate a portal with a catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/associate-portal-catalog.md).
+For more information, see Associate a portal with a catalog.
 
 ## CSM Catalog page
 

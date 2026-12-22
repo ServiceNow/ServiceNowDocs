@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Setting up CSM integration with IT Service Management, Integrate with IT Service Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable external customers to access problem, change, and request records
@@ -48,7 +50,7 @@ Customers can also view Known Error articles for a problem related to a case. Th
 
 3.  Define the views for the problem, change, and request records and select the fields that are visible to external customers.
 
-    For more information, see [Create and delete views](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/create-delete-view.md).
+    For more information, see Create and delete views.
 
     **Note:** For the Consumer Service Portal, you can define views and select fields for problem and change records. Request records display a default set of fields in the Ticket Fields widget.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Word add-in, Microsoft Word add-in, Add-ins for ServiceNow contracts, Add-ins for Contract Management]
 breadcrumb: [Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure the Microsoft Word add-in for ServiceNow Contracts
@@ -64,15 +66,15 @@ Role required: admin
 
 6.  Configure the add-in.
 
-<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d599091e280">
+<table id="choicetable_qfz_dkb_yyb"><thead><tr><th align="left" id="d610799e282">
 
 System
 
-</th><th align="left" id="d599091e283">
+</th><th align="left" id="d610799e285">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d599091e289">
+</th></tr></thead><tbody><tr><td id="d610799e291">
 
 **macOS**
 
@@ -86,7 +88,7 @@ Steps
 6.  Navigate to the menu **Home**.
  **Note:** To connect to multiple instances using the Microsoft Word add-in, add the corresponding manifest files to the `wef` folder in your system and ensure that each manifest file contains a unique ID.
 
-</td></tr><tr><td id="d599091e354">
+</td></tr><tr><td id="d610799e356">
 
 **Windows**
 
@@ -103,7 +105,7 @@ Steps
 6.  Navigate to the **Home** menu.
 
 
-</td></tr><tr><td id="d599091e413">
+</td></tr><tr><td id="d610799e415">
 
 **Microsoft Word Online**
 

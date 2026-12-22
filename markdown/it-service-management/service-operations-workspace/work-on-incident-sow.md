@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Incident Management in Service Operations Workspace, Operating IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work on an incident record in Service Operations Workspace
@@ -28,15 +30,15 @@ Role required: itil, sn\_service\_desk\_agent
 
 2.  Perform any of the following actions on the incident record page.
 
-<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d102677e75">
+<table id="choicetable_hvj_ccg_vsb"><thead><tr><th align="left" id="d74145e77">
 
 Option
 
-</th><th align="left" id="d102677e78">
+</th><th align="left" id="d74145e80">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d102677e84">
+</th></tr></thead><tbody><tr><td id="d74145e86">
 
 **Create a change request**
 
@@ -44,7 +46,7 @@ Description
 
 Select **Create change request**. See [Create a change request in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-change-sow.md).
 
-</td></tr><tr><td id="d102677e103">
+</td></tr><tr><td id="d74145e105">
 
 **Create an incident task**
 
@@ -52,7 +54,7 @@ Select **Create change request**. See [Create a change request in Service Operat
 
 From the drop-down next to **Create incident task**, select **Create incident task**.
 
-</td></tr><tr><td id="d102677e118">
+</td></tr><tr><td id="d74145e120">
 
 **Create an outage**
 
@@ -60,7 +62,7 @@ From the drop-down next to **Create incident task**, select **Create incident ta
 
 From the drop-down next to **Create outage**, select **Create outage**.
 
-</td></tr><tr><td id="d102677e133">
+</td></tr><tr><td id="d74145e135">
 
 **Create a problem**
 
@@ -68,7 +70,7 @@ From the drop-down next to **Create outage**, select **Create outage**.
 
 From the drop-down next to **Create problem**, select **Create problem**. See [Create a problem in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-problem-sow.md).
 
-</td></tr><tr><td id="d102677e156">
+</td></tr><tr><td id="d74145e158">
 
 **Create a request**
 
@@ -76,7 +78,7 @@ From the drop-down next to **Create problem**, select **Create problem**. See [C
 
 From the drop-down next to **Create request**, select **Create request**. See [Create a catalog request in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/create-catalog-request-sow.md).
 
-</td></tr><tr><td id="d102677e184">
+</td></tr><tr><td id="d74145e186">
 
 **Resolve the incident**
 
@@ -84,7 +86,7 @@ From the drop-down next to **Create request**, select **Create request**. See [C
 
 Select **Resolve** and provide the resolution code and notes.
 
-</td></tr><tr><td id="d102677e196">
+</td></tr><tr><td id="d74145e198">
 
 **Assign the incident to you**
 
@@ -92,7 +94,7 @@ Select **Resolve** and provide the resolution code and notes.
 
 Select **Assign to me**.
 
-</td></tr><tr><td id="d102677e208">
+</td></tr><tr><td id="d74145e210">
 
 **Book a walk-up appointment**
 
@@ -100,7 +102,7 @@ Select **Assign to me**.
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Book Walk-up Appointment**.
 
-</td></tr><tr><td id="d102677e228">
+</td></tr><tr><td id="d74145e230">
 
 **Compose an email**
 
@@ -108,7 +110,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Compose Email**.
 
-</td></tr><tr><td id="d102677e248">
+</td></tr><tr><td id="d74145e250">
 
 **Copy the record page URL to easily access the record**
 
@@ -116,7 +118,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Copy URL**. You can then share the URL with other agents.
 
-</td></tr><tr><td id="d102677e269">
+</td></tr><tr><td id="d74145e271">
 
 **Copy the incident**
 
@@ -124,7 +126,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Copy Incident**.
 
-</td></tr><tr><td id="d102677e289">
+</td></tr><tr><td id="d74145e291">
 
 **Promote the incident to major incident**
 
@@ -132,7 +134,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Promote to Major Incident**.
 
-</td></tr><tr><td id="d102677e309">
+</td></tr><tr><td id="d74145e311">
 
 **Propose the incident as major incident**
 
@@ -140,7 +142,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Propose Major Incident**.
 
-</td></tr><tr><td id="d102677e329">
+</td></tr><tr><td id="d74145e331">
 
 **Report knowledge gap**
 
@@ -148,7 +150,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Report Knowledge Gap** to create a Knowledge Feedback Task \(KFT\) record. When the record is created, the success message containing the link to the KFT record is displayed. You can select the link to open the KFT record on a separate tab within the incident view. You can also view the KFT record from the Knowledge Gaps related list on the **Related records** tab. You can use the KFT record to create a knowledge article.
 
-</td></tr><tr><td id="d102677e354">
+</td></tr><tr><td id="d74145e356">
 
 **Delete the incident**
 
@@ -156,7 +158,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt text:\) and then select **Delete**.
 
-</td></tr><tr><td id="d102677e376">
+</td></tr><tr><td id="d74145e378">
 
 **View recommendations for the incident**
 
@@ -164,7 +166,7 @@ Select the **More actions** icon \(\[Omitted image "more-actions-icon.png"\] Alt
 
 From the contextual side panel, select the **Recommendations** icon \(\[Omitted image "recommendation-icon.png"\] Alt text:\). See [Recommendation Framework in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/recommendation-framework-sow.md).
 
-</td></tr><tr><td id="d102677e401">
+</td></tr><tr><td id="d74145e408">
 
 **View record information and perform relevant actions**
 
@@ -189,7 +191,7 @@ If the logged-in user is a member of multiple assignment groups, the following s
     -   If the user is not a member of that assignment group, the **Assigned to** field becomes empty.
 For more information, see [Viewing incident record information using the Contextual side panel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/view-inc-record-info-contextual-sidepanel.md).
 
-</td></tr><tr><td id="d102677e497">
+</td></tr><tr><td id="d74145e500">
 
 **Attach a record that helps in quick resolution of the change**
 
@@ -199,7 +201,7 @@ For more information, see [Viewing incident record information using the Context
 2.  Search for a resource and perform the required action, for example, link the change to an incident.
 
 
-</td></tr><tr><td id="d102677e523">
+</td></tr><tr><td id="d74145e526">
 
 **Reach out to experts on-call**
 
@@ -207,7 +209,7 @@ For more information, see [Viewing incident record information using the Context
 
 From the contextual side panel, select the **Experts on-call** icon \(\[Omitted image "experts-on-call.png"\] Alt text:\). See [On-call support for an incident in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/on-call-sow.md).
 
-</td></tr><tr><td id="d102677e549">
+</td></tr><tr><td id="d74145e552">
 
 **View dynamic tracking of an on-call escalation**
 
@@ -215,7 +217,7 @@ From the contextual side panel, select the **Experts on-call** icon \(\[Omitted 
 
 From the contextual side panel, select the **On-call escalations** icon \(\[Omitted image "on-call-escalation.png"\] Alt text:\). See [On-call support for an incident in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/on-call-sow.md).
 
-</td></tr><tr><td id="d102677e575">
+</td></tr><tr><td id="d74145e578">
 
 **Collaborate using Microsoft Teams**
 
@@ -223,7 +225,7 @@ From the contextual side panel, select the **On-call escalations** icon \(\[Omit
 
 From the contextual side panel, select the **Collaborate** icon \(\[Omitted image "collaborate-sidebar.png"\] Alt text:\). See [ServiceNow integrations with Microsoft Teams in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/msteams-sow.md).
 
-</td></tr><tr><td id="d102677e613">
+</td></tr><tr><td id="d74145e616">
 
 **Add attachments**
 
@@ -231,7 +233,7 @@ From the contextual side panel, select the **Collaborate** icon \(\[Omitted imag
 
 From the contextual side panel, select the **Attachments** icon \(\[Omitted image "attachment-icon.png"\] Alt text:\).**Note:** The added attachments are displayed in the activity stream in the **Compose** section.
 
-</td></tr><tr><td id="d102677e637">
+</td></tr><tr><td id="d74145e640">
 
 **Action library**
 
@@ -239,7 +241,7 @@ From the contextual side panel, select the **Attachments** icon \(\[Omitted imag
 
 From the contextual side panel, select the **Action library** \(\[Omitted image "image.icon-action-library"\] Alt text:\) icon to open a side panel that contains all the DEX actions that you can perform on the CIs such as clearing the cache.**Note:** You can perform DEX actions on the affected CIs or caller CIs that are associated with the incident record. The caller CIs are the CIs that are assigned to the caller.
 
-</td></tr><tr><td id="d102677e662">
+</td></tr><tr><td id="d74145e665">
 
 **Create templates for reuse**
 
@@ -247,7 +249,7 @@ From the contextual side panel, select the **Action library** \(\[Omitted image 
 
 From the contextual side panel, select the **Templates** icon \(\[Omitted image "template-icon.png"\] Alt text:\) and create a template or reuse an existing one.
 
-</td></tr><tr><td id="d102677e679">
+</td></tr><tr><td id="d74145e682">
 
 **Playbook**
 
@@ -255,7 +257,7 @@ From the contextual side panel, select the **Templates** icon \(\[Omitted image 
 
 From the contextual side panel, select the **Playbook** icon \(\[Omitted image "playbook\_icon.png"\] Alt text:\) to open the playbook and execute the remedial actions on a separate panel. For more information, see [Remedial actions using Playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/remedial-actions-playbook.md).
 
-</td></tr><tr><td id="d102677e706">
+</td></tr><tr><td id="d74145e706">
 
 **Response templates**
 

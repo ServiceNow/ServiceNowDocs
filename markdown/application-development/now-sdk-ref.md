@@ -17,3 +17,5 @@ The `now-sdk` command-line interface manages changes between a local application
 
 For the most up-to-date reference information, see the [ServiceNow SDK reference](https://servicenow.github.io/sdk/).
 
+**Parent Topic:**[Lux Reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/reference.md)
+

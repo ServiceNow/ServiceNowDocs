@@ -10,6 +10,12 @@ topic_type: task
 last_updated: "2026-03-28"
 reading_time_minutes: 1
 breadcrumb: [Jamf Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Set up triggers for the Jamf spoke

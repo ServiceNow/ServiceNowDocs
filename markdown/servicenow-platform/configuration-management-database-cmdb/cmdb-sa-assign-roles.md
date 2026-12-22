@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [assign CMDB success advisor roles, CMDB success advisor role requirements, sn\_cmdb\_admin sn\_cmdb\_user roles, scope\_user scope\_editor roles]
 breadcrumb: [Configure, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Assign roles for CMDB success advisor users
@@ -45,7 +47,7 @@ sn\_cmdb\_admin
 
 </td><td>
 
-Required to access the CMDB success advisor. Users with the sn\_cmdb\_admin role can configure and improve CMDB data accuracy based on specific business use cases.
+Provides full access to the CMDB success advisor. Users with the sn\_cmdb\_admin role can configure and improve CMDB data accuracy based on specific business use cases.
 
 </td><td>
 
@@ -57,7 +59,7 @@ sn\_cmdb\_user
 
 </td><td>
 
-Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.
+Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.Users with this role can also open CMDB success advisor from the Home and Management views in CMDB Workspace.
 
 </td><td>
 
@@ -69,7 +71,7 @@ sn\_cmdb\_editor
 
 </td><td>
 
-Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.
+Provides read-only access to CMDB success advisor from the Insights section in Service Graph Workspace. Users with this role can view the Dashboard tab only. Users with this role can't access the Settings and Integrations tabs.Users with this role can also open CMDB success advisor from the Home and Management views in CMDB Workspace.
 
 </td><td>
 
@@ -93,7 +95,7 @@ sn\_cmdb\_advisor.scope\_editor
 
 </td><td>
 
-Required to edit dashboard scope and content template settings for SAM. The sn\_cmdb\_advisor.scope\_editor role contains the sn\_cmdb\_advisor.scope\_user role.**Note:** Also, requires the sn\_cmdb\_user role. For Data Foundations and HAM dashboards, editing scope requires the sn\_cmdb\_admin role. The scope\_editor role doesn't grant scope edit access for these products.
+Required to edit dashboard scope and content template settings for SAM. The sn\_cmdb\_advisor.scope\_editor role contains the sn\_cmdb\_advisor.scope\_user role.**Note:** Also requires the sam\_user role. For Data Foundations and HAM dashboards, editing scope requires the sn\_cmdb\_admin role. The scope\_editor role doesn't grant scope edit access for these products.
 
 </td><td>
 

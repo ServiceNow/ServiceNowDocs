@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Domain separation and Discovery, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure domain-separated Discovery schedules
@@ -34,7 +36,7 @@ In domain-separated environments, the domain of the user who creates a Discovery
 
 3.  Double-click the **Run as** field to perform inline editing.
 
-    By default, the **Run as** column doesn’t display in the Discovery Schedules \[discovery\_schedule\] table. For information about customizing columns in tables, see .
+    By default, the **Run as** column doesn’t display in the Discovery Schedules \[discovery\_schedule\] table. For information about customizing columns in tables, see [Personalize a list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_PersonalLists.md).
 
 4.  Enter the name of the user that you want the schedule to run as.
 

@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [dashboard deletion, Flow Designer, deletion actions, approval request]
 breadcrumb: [Delete a dashboard, Working with in-line dashboards, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure dashboard deletion actions in the Workflow Studio
@@ -18,7 +21,7 @@ Using the Workflow Studio, you can add actions to the dashboard deletion process
 
 Prior to invoking the flow, the instance checks that the dashboard exists and that the initiating user has the correct role.
 
-Role required: You can delete any dashboard that you created. Users with the admin role can delete all dashboards. Administrators can grant and deny access to the Workflow Studio based on user roles. For more information, see User access to Flow Designer.
+Role required: You can delete any dashboard that you created. Users with the admin role can delete all dashboards. Administrators can grant and deny access to the Workflow Studio based on user roles. For more information, see [User access to Flow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/user-access-flow-designer.md).
 
 ## Procedure
 
@@ -38,7 +41,7 @@ Role required: You can delete any dashboard that you created. Users with the adm
 
 6.  Test the flow with the actions that you added.
 
-    For more information, see Test a flow.
+    For more information, see [Test a flow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/flow-test.md).
 
 7.  Save the flow.
 
@@ -60,7 +63,7 @@ There are three possible outputs:
     Output code 3. Indicates that the deletion process has started, but that intermediate steps such as an approval are not complete.
 
 
-For more information, see Action error evaluation.
+For more information, see [Action error evaluation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/action-error-evaluation.md).
 
 **Parent Topic:**[Delete a Platform Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/delete-db-in-ac.md)
 

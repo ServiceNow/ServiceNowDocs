@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Product non-conformance, MCO workspace, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resolve a product non-conformance case playbook
@@ -20,7 +22,7 @@ Role required: Quality Issue Management Admin or Product Non-conformance Resolve
 
 ## Procedure
 
-1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **List** &gt; **Product Non Conformance Case** &gt; **All** &gt; **New**.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace** &gt; **List** &gt; **Product Non-Conformance Case** &gt; **All** &gt; **New**.
 
     The guided Product Non Conformance Case playbook displays.
 

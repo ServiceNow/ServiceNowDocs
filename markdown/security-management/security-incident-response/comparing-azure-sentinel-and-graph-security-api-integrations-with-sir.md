@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [Microsoft Azure Sentinel, security incident response, SecOps integration]
 breadcrumb: [Microsoft Azure Sentinel integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Comparing Microsoft Azure Sentinel and Microsoft Graph Security API integrations with SIR
@@ -34,7 +39,7 @@ The Microsoft Graph Security API integration addresses these issues by using the
 
 ## Summary of feature differences
 
-\[Omitted image "sentinel-graph-api.png"\] Alt text: A visual comparision of Azure Sentinel and Graph API
+\[Omitted image "sentinel-graph-api.png"\] Alt text: A visual comparison of Azure Sentinel and Graph API
 
 <table id="table_azf_vmp_wpb"><thead><tr><th>
 

@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Create a work order for the planned work, Manage work orders, Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View schedule occurrences for a planned work
@@ -28,7 +30,7 @@ A schedule occurrence in Planned Work Management is a particular event within a 
 
 For duration-based schedules \(**Trigger** in the work schedule is **Duration**\), the schedule occurrences are created immediately when a work schedule is configured.
 
-For meter-based schedules \(**Trigger** in the work schedule is **Duration**\), the schedule occurrences are created only when the meter threshold is reached.
+For meter-based schedules \(**Trigger** in the work schedule is DurationMeter\), the schedule occurrences are created only when the meter threshold is reached.
 
 Schedule occurrences are numbered sequentially based on the creation order. Upon configuring the schedule, schedule occurrences with **Pending** state are created for the next immediate maintenance work required. Once the work orders for these schedule occurrences are created, the state is updated to **Scheduled** and new schedule occurrences for the next maintenance is generated.
 
@@ -221,4 +223,15 @@ Reference to the parent schedule occurrence when grouping of work orders is enab
 </td></tr></tbody>
 </table>    **Note:** Admins can configure the fields to be displayed.
 
+
+**Related topics**  
+
+
+[Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-plan.md)
+
+[Generate work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/generate-work-orders.md)
+
+[Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/planned-work-management.md)
+
+[Configuring Planned Work Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configuring-planned-work-management.md)
 

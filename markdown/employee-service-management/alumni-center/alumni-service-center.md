@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Alumni Center
@@ -18,10 +20,12 @@ The Alumni Center is your dedicated hub to stay connected with the organization 
 
 ## Benefits of an Alumni Center
 
+\[Omitted video\] Description: Alumni Center overview
+
 The Alumni Center portal provides the following benefits to the alumni and organization:
 
 -   **Alumni**
-    -   Alumni can conveniently retrieve payroll information, tax documents, and employment verification letters without manual requests or delays. This self-service capability saves time and ensures secure access to sensitive data.
+    -   Alumni can conveniently retrieve payroll information, tax documents, and employment verification letters without manual requests or delays. This self-service capability saves time and confirms secure access to sensitive data.
     -   The portal provides tailored job recommendations based on alumni profiles, previous roles, and preferences. Alumni can also track application status and set up notifications for new opportunities.
     -   Alumni can update personal contact details, manage preferences, and control visibility settings \(public/private\) for their profile, ensuring accurate and secure records.
     -   The portal offers access to company news, announcements, and knowledge resources, helping alumni remain updated on organizational developments and industry insights.

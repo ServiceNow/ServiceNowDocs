@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 3
 keywords: [extraction table, zero copy connector for erp, erp extraction table, erp data extraction, standard extraction tables, transform table map, erp etl, import set, scheduled data extraction]
 breadcrumb: [Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Extracting and transforming ERP data with Zero Copy Connector for ERP extraction tables

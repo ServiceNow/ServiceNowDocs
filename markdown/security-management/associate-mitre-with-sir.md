@@ -7,7 +7,14 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
+keywords: [MITRE ATT&amp;CK, map incident to tactics and techniques, add MITRE technique to incident, ATT&amp;CK mapping]
 breadcrumb: [Using MITRE-ATT&amp;CK to detect and analyze threats, MITRE-ATT&amp;CK framework overview, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Associate MITRE-ATT&amp;CK information with security incidents
@@ -30,26 +37,25 @@ You can choose to roll up the MITRE-ATT&amp;CK information automatically from th
 
 2.  Select the security incident that you want to enrich with the MITRE-ATT&amp;CK information.
 
-3.  Click the **Associate MITRE ATT&amp;CK Technique** related link.
+3.  Select the **Associate MITRE ATT&amp;CK Technique** related link.
 
     The Associate MITRE ATT&amp;CK Technique pane appears.
 
-    This illustration shows how to navigate to the related list and look for Associate MITRE-ATT&amp;CK Technique, review the source Enterprise ATT&amp;CK, add a tactic Impact, and add a technique System Shutdown/Reboot.
-
 4.  Select **Source**.
 
-    **Note:** Only the [collections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/setup-mitre-profile.md) and [matrices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/view-mitre-collection.md) that have been activated appear in the source list.
+    **Note:**
 
+    -   Only the [collections](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/setup-mitre-profile.md) and [matrices](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/view-mitre-collection.md) that have been activated appear in the source list.
     The tactics and techniques that are associated with the source are available for selection. You can also associate multiple sources.
 
 5.  Select the **Tactic** and **Techniques**.
 
 6.  Review the information based on the relevance with the security incident and do the following:
 
-    -   To completely remove the association, click the bin icon. Clicking this icon deletes the source and its associated tactics and techniques.
-    -   To remove a tactic, click the minus icon next to the tactic.
-    -   To remove a technique, click the x icon next to the technique.
-7.  Click **Save**.
+    -   To completely remove the association, select the bin icon. Selecting this icon deletes the source and its associated tactics and techniques.
+    -   To remove a tactic, select the minus icon next to the tactic.
+    -   To remove a technique, select the x icon next to the technique.
+7.  Select **Save**.
 
 
 ## Result
@@ -75,7 +81,7 @@ The MITRE-ATT&amp;CK information is associated with the security incident. You c
 
 [MITRE-ATT&amp;CK heat map and navigator]()
 
-[Using the MITRE-ATT&amp;CK dashboard]()
+[Use the MITRE-ATT&amp;CK dashboard]()
 
 ## Associate MITRE-ATT&amp;CK information with closed security incidents
 

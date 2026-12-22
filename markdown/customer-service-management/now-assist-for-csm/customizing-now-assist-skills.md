@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customizing a ServiceNow Otto for CSM skill
@@ -56,11 +58,11 @@ ServiceNow Otto for CSM provides base system skills that can be tailored to meet
 ## Access and clone base system skills with the AI Skill Kit
 
 1.  Navigate to **All** &gt; **AI Skill KIt**.
-2.  Under the **ServiceNow skills** tab, select the prompt you want to edit in [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/using-now-assist-skill-kit.md).
+2.  Under the **ServiceNow skills** tab, select the prompt you want to edit in AI Skill Kit.
 
     **Note:** You need the sn\_skill\_builder.admin role to activate and customize the prompt in the AI Skill Kit.
 
-3.  Create a [clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/clone-and-edit-servicenow-skill.md) for the selected skill by selecting the overflow icon \[Omitted image "OverflowIcon.png"\] Alt text: More options
+3.  Create a clone for the selected skill by selecting the overflow icon \[Omitted image "OverflowIcon.png"\] Alt text: More options
 4.  Enter a name, description and provider to clone the skill.
 5.  In the **Skill contents** pane, select the **Inputs** edit icon and add any inputs that you like to add to the prompt.
 6.  In the **Prompt** screen, select the edit icon and add the desired inputs to the prompt or [Create](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-prompt-template.md) a new prompt.

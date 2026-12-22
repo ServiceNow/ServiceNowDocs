@@ -9,6 +9,9 @@ last_updated: "2026-09-23"
 reading_time_minutes: 2
 keywords: [break-fix, store inquiry, AI assistant, accept resolution, reject resolution]
 breadcrumb: [Retail MCP Server, ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Track and update your cases from your AI assistant

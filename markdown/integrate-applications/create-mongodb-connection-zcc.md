@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [MongoDB, Community connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a MongoDB connection
@@ -85,15 +87,15 @@ URL to establish the connection. For example:`mongodb://<host>:<port>/database_n
 </td></tr></tbody>
 </table>4.  Configure secure authentication by providing truststore information.
 
-<table id="choicetable_dth_vsc_qfc"><thead><tr><th align="left" id="d426750e220">
+<table id="choicetable_dth_vsc_qfc"><thead><tr><th align="left" id="d424600e222">
 
 Option
 
-</th><th align="left" id="d426750e223">
+</th><th align="left" id="d424600e225">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d426750e229">
+</th></tr></thead><tbody><tr><td id="d424600e231">
 
 **Upload truststore file**
 
@@ -103,7 +105,7 @@ Description
 2.  Browse and select the truststore file.
 
 
-</td></tr><tr><td id="d426750e250">
+</td></tr><tr><td id="d424600e252">
 
 **Enter truststore contents manually**
 
@@ -114,15 +116,15 @@ Copy and paste the contents of the keystore file.
 </td></tr></tbody>
 </table>5.  Configure secure authentication by providing keystore information.
 
-<table id="choicetable_zbg_15c_qfc"><thead><tr><th align="left" id="d426750e268">
+<table id="choicetable_zbg_15c_qfc"><thead><tr><th align="left" id="d424600e270">
 
 Option
 
-</th><th align="left" id="d426750e271">
+</th><th align="left" id="d424600e273">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d426750e277">
+</th></tr></thead><tbody><tr><td id="d424600e279">
 
 **Upload keystore file**
 
@@ -132,7 +134,7 @@ Description
 2.  Browse and select the keystore file.
 
 
-</td></tr><tr><td id="d426750e298">
+</td></tr><tr><td id="d424600e300">
 
 **Enter keystore contents manually**
 

@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-04"
+reading_time_minutes: 5
+keywords: [Splunk Enterprise, scheduled retrieval, event ingestion]
 breadcrumb: [Set up a profile for scheduled notable event ingestion, Create an event profile, Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Schedule and retrieve notable events
@@ -40,15 +45,15 @@ When the polling schedule is set, the scheduled job pulls both new and updated n
 
 2.  Choose one to schedule how and when notable events are pulled from the Splunk Enterprise Security console.
 
-<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d516499e107">
+<table id="choicetable_phd_qqc_jfb"><thead><tr><th align="left" id="d536447e117">
 
 Option
 
-</th><th align="left" id="d516499e110">
+</th><th align="left" id="d536447e120">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d516499e116">
+</th></tr></thead><tbody><tr><td id="d536447e126">
 
 **-   On-going Event Ingestion field selected
 -   One-Time Retrieval field cleared
@@ -58,7 +63,7 @@ Description
 
 On-going EventBased on the default setting, the ServiceNow AI Platform instance pulls from the Splunk Enterprise Security server for new and updated notable events every five minutes. Security incidents are created if notable events are found and incident generation filtering criteria are matched. To balance ingestion polling overhead desire to get the most current data, five minutes is the default setting. However, this value can be modified to as low as one minute if needed.
 
-</td></tr><tr><td id="d516499e143">
+</td></tr><tr><td id="d536447e153">
 
 **-   On-going Notable Event field cleared
 -   One-Time Retrieval field selected

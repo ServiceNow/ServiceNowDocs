@@ -1,20 +1,22 @@
 ---
 title: Admin Center in Service Operations Workspace for ITSM
-description: The Admin Center provides centralized control of the instance to admins. It provides quick access to manage all customizations in Service Operations Workspace \(SOW\) for IT Service Management \(ITSM\), and additional plugins that extend the Service Operations Workspace for ITSM capabilities.
+description: The Admin Center gives admins one page to access and manage customizations, plugins, and help for Service Operations Workspace and ITSM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/admin-center-sow.html
 release: brazil
 product: Service Operations Workspace
 classification: service-operations-workspace
 topic_type: concept
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 1
 breadcrumb: [Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Admin Center in Service Operations Workspace for ITSM
 
-The Admin Center provides centralized control of the instance to admins. It provides quick access to manage all customizations in Service Operations Workspace \(SOW\) for IT Service Management \(ITSM\), and additional plugins that extend the Service Operations Workspace for ITSM capabilities.
+The Admin Center gives admins one page to access and manage customizations, plugins, and help for Service Operations Workspace and ITSM.
 
 The Admin Center provides a single page where an admin can access all platform capabilities, applications, plugins, and help. It consists of the following tabs:
 

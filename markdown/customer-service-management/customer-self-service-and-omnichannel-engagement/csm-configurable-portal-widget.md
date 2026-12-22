@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up Configurable Portal widgets
@@ -32,7 +34,7 @@ For more information on using configurable widgets in your customer portals, see
 
 ## Widget instances
 
-You can use widget instances to configure the location, properties, and CSS specific to that instance. For more information, see [Configure widget instances](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ConfigureWidgetInstances.md).
+You can use widget instances to configure the location, properties, and CSS specific to that instance. For more information, see .
 
 The following are Configurable Portal widgets that enable you to configure the portal homepage.
 

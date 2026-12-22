@@ -1,5 +1,5 @@
 ---
-title: Require Authentication on Event Management HTTP Processor \[New in Security Center 1.3, Updated in 1.5, and removed in 2.0\]
+title: Require Authentication on Event Management HTTP Processor
 description: Learn how to establish secure basic authentication for inbound Amazon Simple Notification Service \(SNS\) requests when the Event Management plugin \(com.glideapp.itom.snac\) is enabled.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-require-authentication-on-event-management-http-processor.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [API and web service, Hardening settings, Platform Security]
 ---
 
-# Require Authentication on Event Management HTTP Processor \[New in Security Center 1.3, Updated in 1.5, and removed in 2.0\]
+# Require Authentication on Event Management HTTP Processor
 
 Learn how to establish secure basic authentication for inbound Amazon Simple Notification Service \(SNS\) requests when the Event Management plugin \(**com.glideapp.itom.snac**\) is enabled.
 
@@ -103,7 +103,7 @@ References
 </td><td>
 
 -   [https://docs.aws.amazon.com/sns/latest/dg/welcome.html](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
--   [Access control](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/access-control.md)
+-   
 
 </td></tr><tr><td>
 

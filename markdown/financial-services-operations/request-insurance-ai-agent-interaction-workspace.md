@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [insurance csr support ai agent, request insurance ai agent interaction page, insurance interaction page now assist, insurance csr live call assistance, get customer request insurance, insurance ai agent transcript, agentic contact center insurance ai support]
-breadcrumb: [Using Agentic Contact Center for Insurance, Agentic Contact Center for Insurance, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Using Agentic Contact Center for Insurance, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Request AI agent support in the Interaction page for Agentic Contact Center for Insurance

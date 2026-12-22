@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [desktop assistant components, desktop assistant roles, desktop assistant administrator role, desktop assistant user role, desktop assistant tables, desktop assistant card table, desktop assistant section table, desktop assistant tab table, desktop assistant installation table]
 breadcrumb: [DEX Desktop Assistant reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Components installed with Desktop Assistant

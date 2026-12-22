@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
@@ -16,11 +16,14 @@ breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platfor
 
 The client callable GlideSystemUserSessionSandbox scriptable API exposes GlideSystemUserSession's addErrorMessageNoSanitization and addInfoMessageNoSanitization methods to the JavaScript sandbox. This allows all users to call this method via script.
 
-The methods gs.addErrorMessageNoSanitizationMessaging\(\) and gs.addInfoMessageNoSanitization\(\) are used within the scripting environment for logging and notifications. Both of these are available in the sandbox if this property is not set to the recommended value of **false**. The sandbox is a low privileged scripting environment available to unauthenticated and no role users. Both of these methods can be used to display unsanitized input to a user.
+If the **glide.sandbox.usersession.allow\_unsanitized\_messages** property isn't set to the recommended value of `false`, scripts running in the sandbox can call the session's unsanitized info and error message functions. These functions display a message to the user without sanitizing it. The sandbox is a low-privileged scripting environment that's available to unauthenticated users and users with no roles.
 
-Ensure that the **glide.sandbox.usersession.allow\_unsanitized\_messages** system property is set to **false**. If this property does not exist on the System Properties \[sys\_properties\] table, create the property.
+Ensure that the **glide.sandbox.usersession.allow\_unsanitized\_messages** property is set to `false`:
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+1.  Navigate to `/sys_properties_list.do` on the instance.
+2.  Ensure that the **glide.sandbox.usersession.allow\_unsanitized\_messages** property exists in the sys\_properties table and is set to `false`.
+
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -96,7 +99,7 @@ Security risk
 
 -   Severity score: 8.1
 -   CVSS rating: High
--   Security risk details: Displaying unsanitized input to the user is dangerous, as unsanitized input may contain dangerous code that runs in the user's browser. This can be utilized for traditional reflected XSS attacks. Reflected XSS attacks can be used in multiple scenarios, including session hijacking.
+-   Security risk details: Displaying unsanitized input to users is risky because the input might contain malicious code that runs in the user's browser. Attackers can use this for traditional reflected cross-site scripting \(XSS\) attacks, which can be used in multiple scenarios, including session hijacking.
 
 </td></tr><tr><td>
 
@@ -104,7 +107,11 @@ Functional impact
 
 </td><td>
 
-None
+When the property is set to `false`, calls from scoped scripts to the two unsanitized message functions fail silently. No message is displayed, and no exception is thrown.
+
+ When the property is set to `true`, legacy scoped app behavior is restored for messages that contain raw HTML or JavaScript. Each call generates an internal tracking log entry.
+
+ This property has no performance impact in either state and has no license or plugin dependencies.
 
 </td></tr><tr><td>
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure matrix validation rules, Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Update validation settings in a matrix
@@ -20,16 +22,18 @@ Role required: sn\_prd\_pm.product\_catalog\_admin or sn\_prd\_pm.product\_catal
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Rule Matrices**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  Select the matrix to update.
+3.  Navigate to **Context Rule Management** &gt; **Rule Matrices**.
 
-4.  In the **Rule validations** field, change the rule validation.
+4.  Select the matrix to update.
+
+5.  In the **Rule validations** field, change the rule validation.
 
     -   To add a validation rule, select the Search icon and select the rule validation.
     -   To delete a validation, select the X in the validation pill.
-5.  Select **Save**.
+6.  Select **Save**.
 
 

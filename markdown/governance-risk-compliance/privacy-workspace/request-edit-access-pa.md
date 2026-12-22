@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Add key stakeholders to a processing activity, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request edit access to a processing activity from the Employee Center
@@ -57,7 +59,7 @@ After you have edit access, navigate to **Employee Center** &gt; **GRC tasks** &
 
 **Note:** Your edit access is removed when you assign a processing activity back to the privacy team.
 
-**Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
+**Parent Topic:**[Add key stakeholders to a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/add-stakeholders-to-a-pa.md)
 
 **Related topics**  
 

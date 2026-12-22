@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [SAFe entities, Essential SAFe, Scaled Agile Framework \(SAFe\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define an epic in SAFe
@@ -24,15 +26,15 @@ Role required: safe\_art\_user or safe\_admin
 
 1.  Create an epic using either of the following options.
 
-<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d183752e73">
+<table id="choicetable_djp_xvn_mcb"><thead><tr><th align="left" id="d187674e75">
 
 Option
 
-</th><th align="left" id="d183752e76">
+</th><th align="left" id="d187674e78">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d183752e82">
+</th></tr></thead><tbody><tr><td id="d187674e84">
 
 **From the Backlog tab**
 
@@ -45,7 +47,7 @@ Steps
 5.  From the **Create** list, select **Create Epic**. The epic is displayed in the **Backlog** tab with the state as **Backlog**.
 
 
-</td></tr><tr><td id="d183752e133">
+</td></tr><tr><td id="d187674e135">
 
 **From the Epics module**
 
@@ -55,7 +57,7 @@ Steps
 2.  Click **New**. The epic is displayed in the **Epics** list and **Backlog** tab with the state as **Funnel**.
 
 
-</td></tr><tr><td id="d183752e172">
+</td></tr><tr><td id="d187674e174">
 
 **From the Portfolios module**
 

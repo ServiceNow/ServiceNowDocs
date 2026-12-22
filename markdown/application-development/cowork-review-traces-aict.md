@@ -1,6 +1,6 @@
 ---
 title: Review Arc traces in Control Tower
-description: Check the quality and safety scores of Arc sessions in Control Tower, then open a session or trace to see which metric scores and details.
+description: Check the quality and safety scores of Arc sessions in Control Tower, and then open a session or trace to see each metric's score and details.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/cowork-review-traces-aict.html
 release: brazil
@@ -13,25 +13,23 @@ breadcrumb: [Trace evaluation for Arc in Control Tower, Configure, ServiceNow Ar
 
 # Review Arc traces in Control Tower
 
-Check the quality and safety scores of Arc sessions in Control Tower, then open a session or trace to see which metric scores and details.
+Check the quality and safety scores of Arc sessions in Control Tower, and then open a session or trace to see each metric's score and details.
 
 ## Before you begin
 
-The AI Control Tower for Enterprise AI Foundation plugin \(sn\_aict\_foundation\) must be activated on the instance. You can't review Arc traces until this plugin is active.
+The Control Tower for Enterprise AI Foundation plugin \(sn\_aict\_foundation\) must be activated on the instance. You can't review Arc traces until this plugin is active.
 
-Role required: sn\_app\_arc.admin and sn\_ai\_governance.ai\_steward or sn\_app\_arc.user and sn\_ai\_observe.ai\_data\_sender
+Role required: sn\_app\_arc.admin and sn\_ai\_governance.ai\_steward, or sn\_app\_arc.user and sn\_ai\_observe.ai\_data\_sender
 
 ## About this task
 
-In Control Tower, each AI system is tracked as an asset in the Inventory. Arc appears as the ServiceNow Arc Agent asset, which Control Tower creates when a user connects Arc to the instance. The asset starts in the Unmanaged state, with limited functionality, and shows traces only after you move it to the Managed state. Nothing else needs to be configured to receive traces. For more on asset states, see [Managed and unmanaged AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-ai-managed-unmanaged.md).
-
-Review traces to see how users work with Arc and to catch a drop in quality or safety scores, or a security issue in a response.
-
-For how Control Tower scores traces, see [Trace evaluation for Arc in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/cowork-trace-evaluation.md).
+-   In Control Tower, each AI system is tracked as an asset in the Inventory. Arc appears as the ServiceNow Arc Agent asset, which Control Tower creates when a user connects Arc to the instance. The asset starts in the Unmanaged state, with limited functionality, and shows traces only after you move it to the Managed state. Nothing else needs to be configured to receive traces. For more information about asset states, see [Managed and unmanaged AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-ai-managed-unmanaged.md).
+-   Review traces to see how users work with Arc and to catch a drop in quality or safety scores, or a security issue in a response.
+-   For how Control Tower scores traces, see [Trace evaluation for Arc in Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/cowork-trace-evaluation.md).
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**,
+1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
 
 2.  Select **Inventory**.
 
@@ -39,7 +37,7 @@ For how Control Tower scores traces, see [Trace evaluation for Arc in Control To
 
 4.  Select **ServiceNow Arc Agent**.
 
-5.  Select **Move to Managed** to move the asset to **Managed**.
+5.  To move the asset to the Managed state, select **Move to Managed**.
 
     The asset shows Managed, and the **Monitor** tab appears.
 
@@ -57,7 +55,7 @@ For how Control Tower scores traces, see [Trace evaluation for Arc in Control To
 
     The session page lists the lowest scoring metrics, a score and reason for each metric, and the traces in the session.
 
-9.  Select a trace, then select a span.
+9.  Select a trace, and then select a span.
 
     The span details show each metric score and the reason behind it.
 
@@ -65,17 +63,17 @@ For how Control Tower scores traces, see [Trace evaluation for Arc in Control To
 
 10. To change which metrics run on this asset, select the gear icon on the **Metrics evaluated** card.
 
-    Select the metrics in **Edit metrics evaluated for this asset**, then select **Save metric**.
+    Select the metrics in **Edit metrics evaluated for this asset**, and then select **Save metric**.
 
     For the available metrics, see [Evaluation metrics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-evaluation-metrics-reference.md).
 
     For more options, including sample rates for this asset, see [Configure asset-specific metrics for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-configure-asset-metrics-external.md).
 
-11. To score more traces, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**, and raise the **Sample rate** on the **AI evaluations** sub tab.
+11. To score more traces, navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Rules and templates** &gt; **Evaluation**, and increase the **Sample rate** on the **AI evaluations** sub tab.
 
     Select **Update** to save the change.
 
-    For more about evaluation settings, see [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md).
+    For more information about evaluation settings, see [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md).
 
     To set the sample rate for each metric, see [Configure global metrics for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-configure-global-metrics-external.md).
 

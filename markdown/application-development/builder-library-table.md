@@ -58,7 +58,7 @@ Create a flow template to use as the basis for all request approvals within an I
 
 </td></tr><tr><td>
 
-[Integration with Performance Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/integrate-pa.md)
+Integration with Performance Analytics
 
 </td><td>
 

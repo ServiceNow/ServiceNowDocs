@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Dashboards, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Analyze metric data trend using ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\)
@@ -30,7 +32,7 @@ Collects and analyzes metric data for an engagement and determines whether a ris
 
 3.  Select the user role that can use this skill and select **Save** to activate the skill.
 
-    The collected metric data is used by the Monitor engagement health agentic workflow. See [ServiceNow Otto for Telecommunications, Media, and Technology \(TMT\) monitor engagement health agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-monitor-health.md).
+    The collected metric data is used by the Monitor engagement health agentic workflow. See [Monitor engagement health agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/now-assist-tmt-monitor-health.md).
 
 
 **Parent Topic:**[Dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/acct-lifecycle-events/account-lifecycle-dashboards.md)

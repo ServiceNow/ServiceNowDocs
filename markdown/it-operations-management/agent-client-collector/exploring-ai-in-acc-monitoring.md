@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI, Agent Client Collector, ACC diagnostic, agentic workflow, error analysis]
 breadcrumb: [Agent Client Collector Monitoring, Agent Client Collector, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AI in Agent Client Collector Monitoring

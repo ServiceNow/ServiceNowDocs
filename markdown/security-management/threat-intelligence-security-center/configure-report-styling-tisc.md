@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Configure report styling, Report appearance, Case report formatting, AI-generated report styling, Report colors and fonts, TISC report configuration, Report branding]
 breadcrumb: [Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure report styling for TISC Case reports

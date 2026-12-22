@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [compliance report, manage compliance, device compliance report, compliance policy, metric rules]
 breadcrumb: [DEX insights setup, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage your system compliance report
@@ -33,15 +35,15 @@ Role required: admin
 
 4.  Select one or more of the following options to configure compliance monitoring for your organization's IT devices.
 
-<table id="choicetable_l2j_bvc_fdc"><thead><tr><th align="left" id="d347756e122">
+<table id="choicetable_l2j_bvc_fdc"><thead><tr><th align="left" id="d357835e127">
 
 Option
 
-</th><th align="left" id="d347756e125">
+</th><th align="left" id="d357835e130">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d347756e131">
+</th></tr></thead><tbody><tr><td id="d357835e136">
 
 **Manage compliance policy**
 
@@ -51,7 +53,7 @@ Steps
 2.  In the **Actions** drop-down list, select **Turn on monitoring**.
 
 
-</td></tr><tr><td id="d347756e155">
+</td></tr><tr><td id="d357835e160">
 
 **Manage applications**
 
@@ -61,13 +63,13 @@ Steps
 2.  In the **Actions** drop-down list, select **Turn on monitoring**.
  **Note:** To learn more about adding or editing an application to monitor, see [Add an application for monitoring](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/add-new-application.md) or [Add web or installed application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/admin-new-app-form.md).
 
-</td></tr><tr><td id="d347756e196">
+</td></tr><tr><td id="d357835e201">
 
-**Manage metric rules**
+**Manage alert rules**
 
 </td><td>
 
-Select a metric rule name to customize. The rules trigger actions based on specific metric thresholds.**Note:** To edit or add a metric rule, see [Create metric rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/metric-intelligence/create-metric-rules.md).
+Select an alert rule name to customize. The rules trigger actions based on specific metric thresholds.**Note:** To edit or add an alert rule, see [Create metric rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/metric-intelligence/create-metric-rules.md).
 
 </td></tr></tbody>
 </table>    **Note:** You can enable multiple compliance policy values simultaneously by selecting a check box next to **Metric name**. Adjust your selection as needed by selecting individual check boxes for each value.

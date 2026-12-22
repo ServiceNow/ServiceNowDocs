@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Classic assessments, Configure, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a questionnaire or document request template
@@ -67,15 +69,15 @@ A set of related questions within a questionnaire template.**Note:** There can b
     -   **Workspaces** &gt; **Vendor Management Workspace**, select the list icon \[Omitted image "ws-list-icon.png"\] Alt text: and then navigate to **Assessment setup** &gt; **Questionnaire Templates**.
 2.  Complete one of the following options to create a new template or copy an existing template.
 
-<table id="choicetable_ctx_vmr_g2c"><thead><tr><th align="left" id="d378787e207">
+<table id="choicetable_ctx_vmr_g2c"><thead><tr><th align="left" id="d382956e209">
 
 Option
 
-</th><th align="left" id="d378787e210">
+</th><th align="left" id="d382956e212">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d378787e216">
+</th></tr></thead><tbody><tr><td id="d382956e218">
 
 **Create a new template**
 
@@ -93,7 +95,7 @@ Any other templates associated with this template are shown as related links or 
 
 .
 
-</td></tr><tr><td id="d378787e256">
+</td></tr><tr><td id="d382956e258">
 
 **Copy and customize an existing template**
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using the Mobile App Builder, Mobile App Builder, Building tools, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Access Mobile Card Builder within Mobile App Builder
@@ -32,15 +34,15 @@ When using Mobile App Builder, you can access the Mobile Card Builder to edit ca
 
 2.  Access the Mobile Card Builder within the Mobile App Builder in one of the following ways.
 
-<table id="choicetable_wtv_bgm_pqb"><thead><tr><th align="left" id="d77169e121">
+<table id="choicetable_wtv_bgm_pqb"><thead><tr><th align="left" id="d78136e123">
 
 Location
 
-</th><th align="left" id="d77169e124">
+</th><th align="left" id="d78136e126">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d77169e130">
+</th></tr></thead><tbody><tr><td id="d78136e132">
 
 **From the Mobile App Builder home page**
 
@@ -48,7 +50,7 @@ Action
 
 Select **Open Mobile Card Builder** from the home page.
 
-</td></tr><tr><td id="d77169e145">
+</td></tr><tr><td id="d78136e147">
 
 **From the Mobile App Builder Cards and icons menu section**
 
@@ -65,7 +67,7 @@ The card or icon option that you selected is displayed.
 4.  Customize your card or icon by selecting the **Open in Mobile Card Builder** button.
 
 
-</td></tr><tr><td id="d77169e192">
+</td></tr><tr><td id="d78136e194">
 
 **From the Mobile App Builder configuration pane**
 

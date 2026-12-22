@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-04-29"
 reading_time_minutes: 3
 breadcrumb: [Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configuring metadata collectors
@@ -59,6 +61,8 @@ The Databricks metadata collector provides read-only access to metadata from an 
 The dbt Cloud metadata collector provides read-only access to metadata from an external dbt Cloud account.
 -   **[Fivetran metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/fivetran-metadata-collector.md)**  
 Provides read-only access to metadata from a Fivetran account.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/hive-metadata-collector.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/hive-metadata-collector.md)**  
+
 -   **[Microsoft Fabric metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/microsoft-fabric-metadata-collector.md)**  
 Provides read-only access to metadata from a Microsoft Fabric account.
 -   **[Microsoft SQL Server metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/microsoft-sql-server-metadata-collector.md)**  

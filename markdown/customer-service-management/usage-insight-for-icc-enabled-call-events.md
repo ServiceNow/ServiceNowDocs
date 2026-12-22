@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Enable ICC for CCaaS calls and callbacks, Configure voice, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Usage insights for call events enabled using Interaction Controls Component \(ICC\)
@@ -26,7 +28,7 @@ The **Usage Insights** dashboard displays all applications by default. To view t
 
 -   **Users**
 
-    Lists all agents who have triggered tracked events, displayed as hashed IDs. See [Usage Insights dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/ued-ec.md).
+    Lists all agents who have triggered tracked events, displayed as hashed IDs. See .
 
 -   **Sessions**
 

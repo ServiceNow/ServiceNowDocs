@@ -8,8 +8,10 @@ product: Time Configuration
 classification: time-configuration
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Schedules, Explore, Time configuration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Holidays

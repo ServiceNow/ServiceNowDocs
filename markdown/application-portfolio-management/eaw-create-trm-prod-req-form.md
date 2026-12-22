@@ -1,18 +1,20 @@
 ---
 title: Create TRM product request form
-description: Create a new request to include a new software product to the TRM library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
+description: Create a request to include a new software product to the TRM \(TRM\) library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-create-trm-prod-req-form.html
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Form field information for Enterprise Architecture Workspace, Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Form field information for Enterprise Architecture Workspace, Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create TRM product request form
 
-Create a new request to include a new software product to the TRM library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
+Create a request to include a new software product to the TRM \(TRM\) library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
 
 ## TRM Product Request form fields
 
@@ -83,14 +85,6 @@ Short Description
 </td><td>
 
 Description about the product request.
-
-</td></tr><tr><td>
-
-Business Justification
-
-</td><td>
-
-Business justification for the product request.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Form field information for Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-form-field-information.md)

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Express List, Event Management, Alert, Otto]
 breadcrumb: [Viewing an alert group analysis by ServiceNow Otto, Working with alert groups in Express List, Express List, Use, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update an alert description in Express List based on a ServiceNow Otto for ITOM analysis summary

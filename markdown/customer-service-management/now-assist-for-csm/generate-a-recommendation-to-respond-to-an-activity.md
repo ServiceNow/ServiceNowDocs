@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use generative AI, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Generate activity stream responses
@@ -54,5 +56,5 @@ Role required: sn\_customerservice\_agent or sn\_customerservice.consumer\_agent
 **Related topics**  
 
 
-[Configure activity response generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/configure-activity-response-generation.md)
+[Activity response generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/now-assist-for-csm/configure-activity-response-generation.md)
 

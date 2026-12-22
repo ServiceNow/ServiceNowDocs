@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/extended-produ
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Specifications and product offerings, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+reading_time_minutes: 6
+breadcrumb: [Publishing and managing catalog entity versions, Configuring product offerings and catalogs, Product Catalog Management, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Validating product offerings before publishing
@@ -28,11 +30,12 @@ The following table provides more information about these states.
 
 |States|Purpose|Editing behavior|
 |------|-------|----------------|
-|Draft|Author and update the record.|The record and its child lists are editable.|
+|In Draft|Author and update the record.|The record and its child lists are editable.|
 |In Test|Validate the record before release.|The record and its child lists are read-only. Return the record to Draft to make changes.|
 |Staged|Prepare the validated record for publication.|The record and its child lists are read-only. A rejected approval anywhere in the hierarchy blocks the move to Staged.|
 |Published|Make the record available according to its configured dates and visibility.|Published visibility applies unless prepublication visibility is enabled.|
 |Retired|Remove the record from active use.|Staged records can be Retired directly without publishing it. A retired record can't be reverted to any active state.|
+|Archived|Keep a retired record out of active use.|You can archive only a retired record.|
 
 Product offerings in the In Test and Staged states can also be referenced in the price lists, cost books, price adjustments, and context variables.
 
@@ -44,11 +47,11 @@ The life cycle state of the parent determines which child records it can referen
 
 For example, before an offering can move from In Test to Staged, each referenced child must already be Staged or Published. If a child is still Draft or In Test, the parent can’t move to Staged. Move the child to a compatible state, and then retry the transition.
 
-The state of a record determines the states of the records that it can reference.
+The state of a record determines the states of the records that it can reference. The In Test and Staged states in the following table apply only when both the **sn\_prd\_pm.enable\_extended\_product\_lifecycle** and **sn\_prd\_pm.enable\_product\_lifecycle\_prepublish\_visibility** properties are set to true. Otherwise, a record can reference only Published records.
 
 |Parent record state|Allowed states for referenced records|
 |-------------------|-------------------------------------|
-|Draft|Draft, In Test, Staged, or Published|
+|Draft|In Test, Staged, or Published|
 |In Test|In Test, Staged, or Published|
 |Staged|Staged or Published|
 |Published|Published|
@@ -84,7 +87,7 @@ This process enables the team to validate the complete bundle before release, wi
 
 1.  In the Draft state, create and update a record and its child lists.
 2.  Move the record to In Test when it is ready for validation. The record and its child lists become read-only.
-3.  Return the record to Draft if you need to make changes.
+3.  Return the record to Draft if you need to make changes. You can't return a record to Draft while it's a child in a product offering or specification relationship. You also can't return a product specification to Draft while an active product offering references it.
 4.  Resolve rejected approvals anywhere in the hierarchy before moving the record to Staged.
 5.  Move the validated record from Staged to Published when it is ready for release.
 6.  Retire a record when it's no longer in active use.
@@ -96,7 +99,7 @@ Turn on the In Test and Staged life cycle states for product offerings and produ
 -   **[Validate product offerings and specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/move-offering-spec-states.md)**  
 Move a product offering or specification through the In Test and Staged statuses to validate it before you publish it.
 
-**Parent Topic:**[Setting up specifications and product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-product-catalog.md)
+**Parent Topic:**[Publishing and managing catalog entity versions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/publishing-managing-catalog-entity-versions.md)
 
 **Related topics**  
 

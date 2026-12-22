@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [DMS integration, Dealer Management System, STAR API, automotive integration, OEM integration]
 breadcrumb: [Integrate, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # DMS integration

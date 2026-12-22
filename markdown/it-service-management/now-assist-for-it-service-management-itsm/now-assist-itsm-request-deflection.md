@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [deflection, Now Assist for ITSM, request classification, catalog item]
 breadcrumb: [In-form deflection, Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resolve requests using in-form deflection ServiceNow Otto for IT Service Management \(ITSM\)

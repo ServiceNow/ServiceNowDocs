@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Working with Workplace Analytics, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View Maintenance Management metrics
@@ -178,6 +180,8 @@ As an admin, run the scheduled job **Workplace Maintenance Case Historical Data 
 
 
 [View Space Optimization metrics]()
+
+[Analyze space utilization by workplace entity]()
 
 [View Occupancy Dashboard]()
 

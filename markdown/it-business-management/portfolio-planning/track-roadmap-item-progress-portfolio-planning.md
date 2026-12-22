@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Track the progress of roadmap items
@@ -30,15 +32,15 @@ Use a toggle to switch your roadmap view from planning mode to tracking mode. Th
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d90574e82">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d91927e84">
 
 Roadmap type
 
-</th><th align="left" id="d90574e85">
+</th><th align="left" id="d91927e87">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d90574e91">
+</th></tr></thead><tbody><tr><td id="d91927e93">
 
 **Portfolio plan roadmap**
 
@@ -48,7 +50,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d90574e112">
+</td></tr><tr><td id="d91927e114">
 
 **Free-form roadmap**
 

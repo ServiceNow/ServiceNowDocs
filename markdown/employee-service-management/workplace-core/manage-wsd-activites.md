@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Manage Workplace Core
@@ -20,8 +22,8 @@ Manage Workplace Core activities by adding a space type configuration, blocking 
 
 -   **[Import your workspaces data from an Excel spreadsheet](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/import-excel-spreadsheet-workspace-data-wsd.md)**  
 Import your workspaces data from an Excel spreadsheet into the Workplace Core application.
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md)**  
-
+-   **[Add a space type configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-space-type-configuration-wsd.md)**  
+Configure space types, such as workspaces, desks, and rooms, to help space planners group, allocate, and analyze spaces in Workplace Central.
 -   **[Configure a workplace card](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/configure-workplace-card.md)**  
 Create a workplace card to be used in your workplace applications.
 -   **[Block a workplace location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/block-workplace-location.md)**  

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Working with Workplace Analytics, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View Occupancy Dashboard
@@ -81,6 +83,8 @@ Role required: sn\_wsd\_wc.admin
 
 
 [View Space Optimization metrics]()
+
+[Analyze space utilization by workplace entity]()
 
 [View Lease Administration metrics]()
 

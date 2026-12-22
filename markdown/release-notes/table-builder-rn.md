@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-22"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # Table Builder release notes
@@ -37,7 +37,7 @@ See [Table Builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/
 
 **Parent Topic:**[App development and low-code release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/build-automate-rn-landing.md)
 
-## 
+## [Brazil Patch 3](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/brazil-patch-3.md)
 
 Table Builder was enhanced in the Brazil Patch 3 release to address issues with the formula editor.
 

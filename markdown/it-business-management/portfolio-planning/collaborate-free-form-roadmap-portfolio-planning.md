@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Create a free-form roadmap, Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Collaborate on a free-form roadmap with stakeholders
@@ -33,15 +35,15 @@ Using the Comments side panel, add attachments or notes at the roadmap-level or 
 
 3.  Select the appropriate tab at the roadmap-level or planning item-level.
 
-<table id="choicetable_vbs_zrn_hvb"><thead><tr><th align="left" id="d250269e111">
+<table id="choicetable_vbs_zrn_hvb"><thead><tr><th align="left" id="d256991e113">
 
 Choice
 
-</th><th align="left" id="d250269e114">
+</th><th align="left" id="d256991e116">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d250269e120">
+</th></tr></thead><tbody><tr><td id="d256991e122">
 
 **Roadmap-level**
 
@@ -49,7 +51,7 @@ Action
 
 From the roadmap header, select the **Comments** icon \(\[Omitted image "icon-comments.png"\] Alt text: Comments icon.\)
 
-</td></tr><tr><td id="d250269e141">
+</td></tr><tr><td id="d256991e143">
 
 **Planning item-level**
 
@@ -62,15 +64,15 @@ From the roadmap header, select the **Comments** icon \(\[Omitted image "icon-co
 </td></tr></tbody>
 </table>4.  Add attachments or worknotes.
 
-<table id="choicetable_yrk_wkj_gvb"><thead><tr><th align="left" id="d250269e169">
+<table id="choicetable_yrk_wkj_gvb"><thead><tr><th align="left" id="d256991e171">
 
 Choice
 
-</th><th align="left" id="d250269e172">
+</th><th align="left" id="d256991e174">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d250269e178">
+</th></tr></thead><tbody><tr><td id="d256991e180">
 
 **Attachments**
 
@@ -78,7 +80,7 @@ Action
 
 In the Attachments tab, select **Browse** and upload a file.
 
-</td></tr><tr><td id="d250269e193">
+</td></tr><tr><td id="d256991e195">
 
 **Comments**
 

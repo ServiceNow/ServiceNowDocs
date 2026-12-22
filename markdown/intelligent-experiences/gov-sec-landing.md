@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-sec-landing.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-13"
+last_updated: "2026-12-01"
 reading_time_minutes: 4
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Managing AI asset security
@@ -42,7 +44,9 @@ Review AI asset security metrics such as access issues, dormant and privileged A
 [Reference\[Omitted image "bus-learn.svg"\] Alt text:Learn details about every metric in the security area.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-sec-reference.md)
 
 </td></tr></tbody>
-</table>**Important:**
+</table>**Important:** In regulated markets, some Control Tower features and external AI assets aren't available because the services they rely on \(such as Traceloop observability\) aren't available in those markets. For example, the Access issues detail page shows ServiceNow AI agents only. For more information, see the [Product Feature Parity for ServiceNow Sovereign Clouds \(aka Isolated Clouds/Regulated Clouds\) \[KBKB0743854\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854) article in the Now Support Knowledge Center.
+
+**Important:**
 
 -   Not all model providers are available for customers with in-country SKUs, and some AI products/features are currently unavailable for in-country customers. For more information, see the [KB1584492](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584492) article in the Now Support Knowledge Base. Be sure to check for model provider availability updates in future releases.
 -   Some AI products/features are currently unavailable for customers in the FedRAMP, NSC DOD IL5, or Australia IRAP-Protected data centers, self-hosted customers, or in other restricted environments. For more information, see the [KB0743854](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854) article in the Now Support Knowledge Base. Be sure to check for availability updates in future releases.

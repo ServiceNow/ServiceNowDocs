@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [technical dashboard filter, UI Builder, event handlers, filter component]
 breadcrumb: [Filters, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a filter on a technical dashboard in UI Builder
@@ -30,7 +33,7 @@ Role required: ui\_builder\_admin, admin
 
 3.  Select **Edit in UI Builder**.
 
-4.  Add layout elements and a filter component as described in Add and configure components.
+4.  Add layout elements and a filter component as described in [Add and configure components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/add-components.md).
 
 5.  Configure the filter as described in the [Filter component reference](https://developer.servicenow.com/dev.do#!/reference/now-experience/yokohama/now-components/sn-component-filter/overview) on the Developer Site.
 

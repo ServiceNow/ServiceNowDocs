@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security Exposure Management Workspace, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Remediation view
@@ -17,6 +21,8 @@ The Remediation view in the Security Exposure Management workspace provides reme
 ## Accessing the Remediation view
 
 Navigate to **Workspaces** &gt; **Security Exposure Management** &gt; **Remediation**. What you can see and do in the view depends on your role and the applications you have installed.
+
+For information about roles that can access this module, see [Security Exposure Management Workspace personas and granular roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-persona-overview.md).
 
 ## Remediation view features
 

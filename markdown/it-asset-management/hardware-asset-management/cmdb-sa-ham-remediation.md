@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [remediation actions panel, HAM data quality issues, KPI details remediation actions, stale CI cleanup, duplicate CI remediation, virtual CI with asset]
 breadcrumb: [Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Improving CMDB data quality for HAM

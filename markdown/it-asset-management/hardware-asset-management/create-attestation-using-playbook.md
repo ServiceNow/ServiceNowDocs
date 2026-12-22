@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Playbook for asset attestation, Audit your hardware assets by using Asset Attestation, Attestation and conformance, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an asset attestation or a schedule using the playbook
@@ -106,15 +108,15 @@ Date on which the attestation schedule should be processed for the last time to 
 
 6.  In the **Select model category** activity, select the model categories of assets that you want to attest.
 
-<table id="choicetable_k3g_slp_rfc"><thead><tr><th align="left" id="d195650e299">
+<table id="choicetable_k3g_slp_rfc"><thead><tr><th align="left" id="d199588e301">
 
 Number of model categories to be attested
 
-</th><th align="left" id="d195650e302">
+</th><th align="left" id="d199588e304">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d195650e308">
+</th></tr></thead><tbody><tr><td id="d199588e310">
 
 **All**
 
@@ -124,7 +126,7 @@ Action
 2.  Select **Mark complete**.
 
 
-</td></tr><tr><td id="d195650e335">
+</td></tr><tr><td id="d199588e337">
 
 **A few model categories from the list**
 

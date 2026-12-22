@@ -7,7 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [Platform Analytics tables, scripts, data visualization tables, dashboards]
 breadcrumb: [Reference, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Platform Analytics tables

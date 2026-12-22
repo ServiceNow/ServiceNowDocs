@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [MITRE ATLAS, security incidents, threat analysis]
 breadcrumb: [MITRE ATLAS framework, Threat Intelligence, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Associate MITRE ATLAS information with security incidents
@@ -31,8 +33,9 @@ Role required: sn\_si.analyst
 
 4.  Select **Source**.
 
-    **Note:** If the MITRE ATLAS collection is activated, it appears in the source list alongside MITRE-ATT&amp;CK sources.
+    **Note:**
 
+    -   If the MITRE ATLAS collection is activated, it appears in the source list alongside MITRE-ATT&amp;CK sources.
 5.  Select the **Tactic** and **Techniques**.
 
 6.  Review the information based on relevance and remove sources, tactics, or techniques as needed.

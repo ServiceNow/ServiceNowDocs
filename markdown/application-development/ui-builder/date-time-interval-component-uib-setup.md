@@ -1,6 +1,6 @@
 ---
 title: Date-Time-Interval component setup
-description: The Date-Time-Interval component is a form control that enables users to select a range of dates and times.Properties in the Date-Time-Interval component have preset configuration values. You can accept these values or override them manually.Select event handlers to configure the events provided with the Date-Time-Interval component. Event handlers work with data resources to link the Date-Time-Interval actions to the data you want to display to your users.
+description: The component is a form control that enables users to select a range of dates and times.Properties in the component have preset configuration values. You can accept these values or override them manually.Select event handlers to configure the events provided with the component. Event handlers work with data resources to link the actions to the data you want to display to your users.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/date-time-interval-component-uib-setup.html
 release: brazil
@@ -8,54 +8,48 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 13
+reading_time_minutes: 10
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Date-Time-Interval component setup
 
-The Date-Time-Interval component is a form control that enables users to select a range of dates and times.
+The  component is a form control that enables users to select a range of dates and times.
 
 ## Before you begin
-
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: workspace\_admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for Date-Time-Interval that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md). \[Omitted image "date-time-interval-content-tree.png"\] Alt text: Shows the Date-Time-Interval component in the UI Builder content tree.
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see . \[Omitted image "image.date-time-interval-content-tree"\] Alt text: Shows the Date-Time-Interval component in the UI Builder content tree.
 
-2.  Select the Date-Time-Interval component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component on the page.
     -   Select the label you created for your component in the content tree.
     The configuration options appear in the panel on the right.
 
-    \[Omitted image "date-time-interval-config.png"\] Alt text: Shows the Date-Time-Interval component in the UI Builder configuration panel.
+    \[Omitted image "image.date-time-interval-config"\] Alt text: Shows the Date-Time-Interval component in the UI Builder configuration panel.
 
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Date-Time-Interval component properties
 
-Properties in the Date-Time-Interval component have preset configuration values. You can accept these values or override them manually.
-
-Presets are intended to suit a specific use case. However, you can override a property that has a preset value with a custom configuration if necessary for your design. For details on overriding and resetting presets, see [Override a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-**Important:** Preset values that you override aren't updated automatically when you upgrade the instance.
+Properties in the  component have preset configuration values. You can accept these values or override them manually.
 
 ### Default presets
 
-The Date-Time-Interval component comes with the following default presets:
+The  component comes with the following default presets:
 
 -   **Last 7 days**
 -   **Last month**
@@ -729,22 +723,20 @@ ARIA properties that are set on innerHTML. See https://www.w3.org/WAI/ARIA/apg/e
 
 To configure properties manually, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ## Date-Time-Interval component events
 
-Select event handlers to configure the events provided with the Date-Time-Interval component. Event handlers work with data resources to link the Date-Time-Interval actions to the data you want to display to your users.
+Select event handlers to configure the events provided with the  component. Event handlers work with data resources to link the  actions to the data you want to display to your users.
 
-The Events tab shows the events used by the Date-Time-Interval component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
-\[Omitted image "date-time-interval-events.png"\] Alt text: Shows the events available for the Date-Time-Interval component.
+\[Omitted image "image.date-time-interval-events"\] Alt text: Shows the events available for the Date-Time-Interval component.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Date-Time-Interval actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 

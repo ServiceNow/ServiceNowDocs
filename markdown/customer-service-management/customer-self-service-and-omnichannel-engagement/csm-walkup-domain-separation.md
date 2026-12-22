@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Domain separation and the CSM Walk-up Experience application
@@ -58,7 +60,7 @@ Elements of the Service Portal that are used as part of the walk-up experience a
 -   Theme \(Walk-up theme\)
 -   Widgets \(Online check-in experience, walk-up queue on site, walk-up check-in, walk-up exit survey, walk-up home, walk-up schedule\)
 
-To learn more, see [Domain separation and Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/domain-separation-service-portal.md).
+To learn more, see Domain separation and Service Portal.
 
 For data separation, the CSM Walk-up Experience application uses the walk-up user \(Requester/Walkup login user\) domain to determine in which domain the requester data should be placed.
 

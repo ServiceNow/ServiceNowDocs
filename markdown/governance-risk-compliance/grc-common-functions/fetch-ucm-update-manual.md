@@ -11,6 +11,8 @@ last_updated: "2026-10-01"
 reading_time_minutes: 1
 keywords: [UCM, content sync, Content Delivery Service, CDS]
 breadcrumb: [Unified Content Management \(UCM\), Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Fetch UCM content updates manually

@@ -144,7 +144,10 @@ These two metrics work together to help teams balance enforcement and risk prior
 
 When you open a finding record from a scan result, the record displays several key fields that provide context and tracking information about the finding.
 
-**Note:** To view the actual findings, navigate to **ALL &gt; Impact &gt; Platform Health &gt; Open Findings**.
+**Note:**
+
+-   To view the actual findings, navigate to **ALL &gt; Impact &gt; Platform Health &gt; Open Findings**.
+-   The Developer dashboard shows only findings that are assigned to you or that you updated, and that are eligible for AI fixes. To see all findings, use Open Findings or the Analytics Dashboard.
 
 \[Omitted image "remediation-dev-open-findings.png"\] Alt text: Findings table.
 
@@ -234,4 +237,6 @@ Remediation guidance
 
 
 [View scan results for Scan Engine](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/viewing-scan-results-scan-engine.md)
+
+[scan-engine-assignment-overview]
 

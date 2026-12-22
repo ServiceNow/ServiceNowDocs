@@ -8,9 +8,17 @@ product: Discovery
 classification: discovery
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 8
 keywords: [firewall, agentic workflow, Servicenow Otto, Panorama, firewall, agentic workflow, Servicenow Otto, rule request, firewall, approval, rule request, device group, firewall, implementation, Panorama, change management]
 breadcrumb: [Use, Firewall Audits and Reporting, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Firewall rule requests using agentic workflows

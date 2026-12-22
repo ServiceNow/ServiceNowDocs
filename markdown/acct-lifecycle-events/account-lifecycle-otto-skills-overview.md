@@ -9,6 +9,8 @@ last_updated: "2026-09-22"
 reading_time_minutes: 4
 keywords: [Otto skills, Customer Success Management, generative AI skills]
 breadcrumb: [AI in Customer Success Management, Explore, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Otto skills

@@ -1,6 +1,6 @@
 ---
-title: Platform Health score calculation model
-description: Your Platform Health score is the foundation for understanding instance risk. The score reflects platform risk through a four-step, category-weighted calculation that combines findings into a single 0–100 health metric.
+title: Instance Health score calculation model
+description: Your Instance Health score is the foundation for understanding instance risk. The score reflects platform risk through a four-step, category-weighted calculation that combines findings into a single 0–100 health metric.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/impact/instance-health-score-calculation.html
 release: brazil
@@ -11,9 +11,9 @@ keywords: [Instance Health Score, Platform Health, score calculation, category w
 breadcrumb: [Scan Engine reference, Impact reference, Impact]
 ---
 
-# Platform Health score calculation model
+# Instance Health score calculation model
 
-Your Platform Health score is the foundation for understanding instance risk. The score reflects platform risk through a four-step, category-weighted calculation that combines findings into a single 0–100 health metric.
+Your Instance Health score is the foundation for understanding instance risk. The score reflects platform risk through a four-step, category-weighted calculation that combines findings into a single 0–100 health metric.
 
 Each scoring category is evaluated independently, then combined into a single overall score using fixed category weights. A critical Security finding should not be weighted exactly the same as a cosmetic User Experience finding, and remediating a Performance issue should not alter your Upgradeability score.
 
@@ -98,7 +98,7 @@ Category scores combined into one Platform Health score, weighted by importance.
 -   ΣPenalty: The sum of all weighted penalties in that category.
 -   ΣCeiling: 2 × W for every active check in the category, whether or not it fired.
 
-**Note:** The Platform Health score displays as a whole number on the Executive, Platform Owner, and Team Lead dashboards. For example, a calculated score of 92.94 displays as 93%. Rounding applies to the display only and does not change the stored score.
+**Note:** The Instance Health score displays as a whole number on the Executive, Platform Owner, and Team Lead dashboards. For example, a calculated score of 92.94 displays as 93%. Rounding applies to the display only and does not change the stored score.
 
 ## How categories are weighted
 
@@ -112,7 +112,7 @@ Category weighting reflects how much risk each area typically represents across 
 |Upgradeability|~9%|Smaller in volume but can block or delay ServiceNow release upgrades.|
 |User Experience|~9%|Important to adoption and satisfaction, but carries the lowest urgency overall.|
 
-**Note:** Publishing new definitions is designed to have minimal impact to the score on its own, as your denominator includes active definitions. .
+**Note:** Publishing new definitions is designed to have minimal impact to the score on its own, as your denominator includes active definitions.
 
 ## Related concepts
 

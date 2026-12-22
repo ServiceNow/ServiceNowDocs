@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/trouble
 release: brazil
 topic_type: reference
 last_updated: "2026-11-05"
-reading_time_minutes: 4
+reading_time_minutes: 7
 breadcrumb: [Reference, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
@@ -56,6 +56,7 @@ To identify the roles currently assigned to:
     -   generative AI Configurations \[sys\_generative\_ai\_config\] table: Contains configuration records for AI agents; useful for validating that agent setups are correct before testing failures.
     -   AI Agent memory \[sn\_aia\_memory\] table: Contains the agent memory state and helps test memory-related failures or edge cases.
     -   AI Agent \[sn\_aia\_agent\] table: Verify agent definitions during failure scenarios.
+    -   If a UI action button for an agentic workflow does not appear on forms in the Core UI or workspace, verify that the system property**com.glide.agentic\_processes\_view.enabled** is set to **true**. For more information, see [Enable the in-product experience for agentic AI processes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/enable-inproduct-aia.md) for instructions.
     **Important:** Silent failures that return no values may indicate an underlying access error. You might have access to the agentic workflow, but the AI agent within the workflow may lack necessary permissions. Always test all underlying AI agents individually, not just the workflow, to catch permission gaps that your own access level might mask.
 
     To manually test the access requirements of an agentic AI asset, see [Test access to an AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/test-access-ai-asset.md).
@@ -82,6 +83,42 @@ To identify the roles currently assigned to:
     |execution\_log|Full context; shows agent's reasoning before failure|
     |acl\_rule|References the specific ACL that denied access|
 
+-   **Handling access errors**
+
+    If AI Agent Studio shows `Security constraints prevent access to requested page` after an update or upgrade, check your ServiceNow Otto application versions.
+
+    -   Go to **All** &gt; **System Definition** &gt; **Plugins** and select **Sync now**.
+    -   Update the ServiceNow Otto applications to one compatible ServiceNow Otto suite version, including AI Admin Hub and ServiceNow Otto AI Agents.
+    -   If the error continues, repair the ServiceNow Otto AI Agents application.
+
+## ACL errors
+
+If you see any error messages pertaining to ACLs that contain `Access denied`, `security constraint`, or `No ACL configured` when you run an AI agent or agentic workflow, check for the following:
+
+-   **Confirm the user has a role from the Define user access setting**
+
+    The user access setting for the agent or workflow lists the roles that can execute it. A user must have at least one of these roles.
+
+    For more information, see [Define access rules for an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-aia-new.md) and [Define access rules for an agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/define-sec-aw-new.md).
+
+-   **Confirm the user meets the ACL criteria for every agent and tool in the workflow.**
+
+    The ACL criteria applies to agents and tools that the run does not use. The user must adhere to the ACLs of every downstream AI agent and tool assigned to the workflow.
+
+    For more information about configuring the ACLs, see [Configure access controls across AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-aias-acls.md).
+
+-   **Check the roles of the run-as user**
+
+    The agent accesses data based on the roles of the run-as identity. Audit rules and ACLs for data tables apply to this identity. If an audit rule or ACL prevents the run-as user from accessing the data, you must either grant the required role or change the rule.
+
+-   **Check the required roles on the instance where the error occurs**
+
+    Verify that the required roles exist in the target instance.
+
+
+**Note:** The `No ACL (Access Control List) configured` error message appears when an agent has no ACL set. Assign the required role in the agent's **Define user access** section of the AI agent guided setup or contact your administrator.
+
+For the full access-control model, see [Implement access control in AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/implement-aias-security-new.md).
 
 ## Additional resources
 

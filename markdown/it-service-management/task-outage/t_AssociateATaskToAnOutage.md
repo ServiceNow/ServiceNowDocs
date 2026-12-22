@@ -1,6 +1,6 @@
 ---
 title: Associate a task with an outage
-description: You can associate multiple tasks with a defined outage.
+description: Associate one or more tasks, such as incident and problem tasks, with an existing outage to track the work related to that outage.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/task-outage/t\_AssociateATaskToAnOutage.html
 release: brazil
@@ -9,16 +9,18 @@ classification: task-outage
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Task Outage, IT Service Management]
+breadcrumb: [Task outages, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate a task with an outage
 
-You can associate multiple tasks with a defined outage.
+Associate one or more tasks, such as incident and problem tasks, with an existing outage to track the work related to that outage.
 
 ## Before you begin
 
-Role required: itil
+Role required: itil and sn\_service\_desk\_agent
 
 ## About this task
 
@@ -28,18 +30,18 @@ The administrator must configure the Outage form to include the Tasks related li
 
 1.  Navigate to the outage record.
 
-2.  Click **Edit** in the Tasks related list.
+2.  Select **Edit** in the Tasks related list.
 
-    All incident and problem tasks are listed. For new instances in Jakarta, change requests are also listed.
+    All incident, change requests and problem tasks are listed.
 
-3.  Use the filter or the search field above the **Collection** box to locate the task to associate to the outage.
+3.  Use the filter or the search field for the **Collection** list to locate the task to associate with the outage.
 
     For example, filter for the same configuration item or business service, or look for tasks created on the same day as the outage.
 
-4.  Move the associated tasks to the **Task List** box on the right.
+4.  Move the tasks to the **Task List** box.
 
-5.  Click **Save**.
+5.  Select **Save**.
 
 
-**Parent Topic:**[Task Outage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
+**Parent Topic:**[Task outages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/task-outage/task-outage.md)
 

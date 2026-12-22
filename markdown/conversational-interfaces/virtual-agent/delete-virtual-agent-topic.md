@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual Agent, delete, topic, designer, confirm]
 breadcrumb: [Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Delete a Virtual Agent topic
@@ -39,15 +42,15 @@ If you want to remove a topic from your Virtual Agent clients but don't want to 
 
 3.  Use one of the following methods based on either a record on the home page or the header inside a topic.
 
-<table id="choicetable_brb_vgj_jcc"><thead><tr><th align="left" id="d144292e129">
+<table id="choicetable_brb_vgj_jcc"><thead><tr><th align="left" id="d147070e131">
 
 Method
 
-</th><th align="left" id="d144292e132">
+</th><th align="left" id="d147070e134">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d144292e138">
+</th></tr></thead><tbody><tr><td id="d147070e140">
 
 **Asset library - single topic**
 
@@ -55,7 +58,7 @@ Description
 
 Select the show actions for this row icon \[Omitted image "kebab-menu.png"\] Alt text: Show actions for this row icon. on the row for the topic that you want to delete, then select **Delete**.
 
-</td></tr><tr><td id="d144292e156">
+</td></tr><tr><td id="d147070e158">
 
 **Asset library - multiple topics**
 
@@ -65,7 +68,7 @@ Select the show actions for this row icon \[Omitted image "kebab-menu.png"\] Alt
 2.  Select **Delete**.
  **Note:** If one or more of the selected assets are subflows or actions, the delete option is disabled.
 
-</td></tr><tr><td id="d144292e180">
+</td></tr><tr><td id="d147070e182">
 
 **Topic header bar**
 

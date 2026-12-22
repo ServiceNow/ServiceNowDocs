@@ -11,6 +11,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 6
 keywords: [Unified Content Management, UCM, Content Library, content pack, Content Delivery Service, CDS, version management]
 breadcrumb: [Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Unified Content Management \(UCM\)

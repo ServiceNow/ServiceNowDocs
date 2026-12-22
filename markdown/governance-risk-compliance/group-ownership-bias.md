@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 10
 keywords: [BCM, group ownership, owner group, BIA, business continuity plan, recovery event, team-based ownership]
 breadcrumb: [Explore, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Group ownership in BIA, plan, and event records

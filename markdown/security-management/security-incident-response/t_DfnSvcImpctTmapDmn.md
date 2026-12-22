@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Security incident treemaps, Security Incident Response Overview dashboard, Visual representation of Security Incident Response reporting, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create or update a treemap category
@@ -42,7 +46,7 @@ In the base system, treemap categories such as Incident Risk, Denial of Service,
 
     If, for example, you deactivate the Denial of Service category from the system impact dashboard, that treemap category is not available.
 
-5.  In the **Treemap Categories** related list, select a category to modify or click **New** to create a new category.
+5.  In the **Treemap Categories** related list, select a category to modify or select **New** to create a new category.
 
 6.  Fill in the fields.
 
@@ -57,7 +61,7 @@ In the base system, treemap categories such as Incident Risk, Denial of Service,
     |Visible by all roles|Select to make this category visible to all users regardless of their role.|
     |Roles|If you did not select the **Visible by all roles** check box, select the roles able to view this category.|
 
-7.  Click **Submit** or **Update**.
+7.  Select **Submit** or **Update**.
 
 
 **Parent Topic:**[Security incident treemaps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/c_ConfigureTreemaps.md)

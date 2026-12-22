@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [Configure, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Clone the ServiceNow Otto for CSM skills
@@ -30,7 +32,7 @@ Unified Admin Experience for GenAI Skills:
 
 There are 2 ways to clone ServiceNow Otto for CSM skills:
 
-1.  [Make a copy of AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/make-a-copy-of-a-now-assist-skill.md) from AI Admin Hub console.
+1.  Make a copy of AI skill from AI Admin Hub console.
 
     \[Omitted video\] Description: Prompt configurability in the AI Admin Hub for setting up case/incident summarization skill copies
 

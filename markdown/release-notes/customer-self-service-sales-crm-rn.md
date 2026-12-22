@@ -1,13 +1,13 @@
 ---
 title: Customer self-service for Sales Customer Relationship Management release notes
-description: The ServiceNow Business Portal application enables B2B customers to build sales carts, place orders, request quotes, and get support for orders and invoices through a self-service web portal. See the following sections for release notes by version.This release includes enhancements to the Sales Cart REST API for querying cart line items, reading display values, and submitting orders for large carts.This release includes enhancements to the Sales Cart REST API for validating product offerings and tracking submitted orders.REST APIs give an external ordering system programmatic control of a sales cart, from creating the cart through to submitting it as an order, and extend that control to consumers with a billing account and payment profile on each cart line item.
+description: The ServiceNow Business Portal application enables B2B customers to build sales carts, place orders, request quotes, and get support for orders and invoices through a self-service web portal. See the following sections for release notes by version.This release adds single cart line item updates for external ordering systems, and fixes the disputed item shown in invoice dispute resolution emails, invoice dispute validation in the invoice support assistant, the expedite date stamped on order case lines, and the Quote required by time in requests for quote.This release includes enhancements to the Sales Cart REST API for querying cart line items, reading display values, and submitting orders for large carts.This release includes enhancements to the Sales Cart REST API for validating product offerings and tracking submitted orders.REST APIs give an external ordering system programmatic control of a sales cart, from creating the cart through to submitting it as an order, and extend that control to consumers with a billing account and payment profile on each cart line item.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/customer-self-service-sales-crm-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Sales Customer Relationship Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 7
+breadcrumb: [Sales Customer Relationship Management release notes, Product release notes]
 ---
 
 # Customer self-service for Sales Customer Relationship Management release notes
@@ -43,6 +43,36 @@ See [Customer self-service for Sales Customer Relationship Management](https://r
 
 
 **Parent Topic:**[Sales Customer Relationship Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/sales-order-management-rn-landing.md)
+
+## December 2026
+
+This release adds single cart line item updates for external ordering systems, and fixes the disputed item shown in invoice dispute resolution emails, invoice dispute validation in the invoice support assistant, the expedite date stamped on order case lines, and the Quote required by time in requests for quote.
+
+### What's new
+
+-   **[Update a single cart line item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/sales-cart-external-integration.md)**
+
+    Enable external ordering systems to change one cart line item without resending the whole cart, by using the Sales Cart REST API to update a single line item in a Draft cart. You can update the quantity, shipping and service locations, shipping address, billing account, payment profile, and the line's existing characteristics. Sales Cart validates the proposed line against the product configuration rules before saving, leaves the other lines in the cart unchanged, and recalculates the cart totals. Both customers \(B2B users\) and consumers \(B2C users\) can use the update.
+
+
+### What's changed
+
+-   **[Disputed item in invoice dispute resolution emails](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-invoice-case-resolution-ep.md)**
+
+    See the disputed item in every invoice dispute resolution email \(PRB2114575\). Previously, when an invoice case line had no sold product, the disputed item was empty in the resolution summary email sent when a dispute closed with a replacement order or a credit note. Now, when Order Management is active, the email shows the product offering from the sales order line associated with the invoice line. Sold product remains the first source, and the disputed item shows a hyphen when neither value is available.
+
+-   **[Invoice dispute validation in the invoice support assistant](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-invoice-dispute-assist-agentic-workflow.md)**
+
+    Get reliable validation results for invoice disputes \(PRB2115206\). Previously, the invoice support assistant sometimes reported that it could not verify the invoice dispute claim for a valid invoice case.
+
+-   **[Expedite date on the order case line](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/request-order-changes-now-assist.md)**
+
+    See the expedite date you requested on the order case line \(PRB2115296\). Previously, when the order contact had no time zone set, the requested expedite date was stored without a time zone conversion, so the order case line could show the date one day earlier than you requested. Now, the date is converted using the system default time zone, and the session time zone when no system default is set, so the order case line matches your request.
+
+-   **[Quote required by time validation in requests for quote](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-rfq-business-portal.md)**
+
+    Avoid invalid quote deadlines when you create a request for quote \(PRB2106499\). The **Quote required by** field now accepts only the current time or a later time.
+
 
 ## November 2026
 

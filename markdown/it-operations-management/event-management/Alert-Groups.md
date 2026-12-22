@@ -7,9 +7,11 @@ release: brazil
 product: Event Management
 classification: event-management
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-15"
+reading_time_minutes: 6
 breadcrumb: [Alert grouping, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Alert grouping types and creation methods
@@ -38,7 +40,7 @@ Description
 
 </th><th>
 
-Creation method
+How alerts are grouped
 
 </th><th>
 
@@ -78,7 +80,7 @@ Rule-based groups consist of related alerts that are organized based on complian
 
 </td><td>
 
-Created via business rule \(Calculate correlation rule\) on em\_alert table when alert is created or updated.
+A business rule \(Calculate correlation rule\) on the em\_alert table evaluates the alert correlation rules when an alert is opened or reopened. Turn rule-based correlation on or off with evt\_mgmt.enable\_alert\_correlation.
 
 </td><td>
 
@@ -99,7 +101,7 @@ Automated groups are formed by alert aggregation and include a virtual alert as 
 
 </td><td>
 
-Created via scheduled job.
+The scheduled job groups alerts by patterns learned from historical alerts. Enable it with sa\_analytics.specific\_patterns\_enabled or sa\_analytics.generalized\_patterns\_enabled.
 
 </td><td>
 
@@ -119,7 +121,7 @@ CMDB groups are formed based on CI relationships in the CMDB, specifically for C
 
 </td><td>
 
-Created via scheduled job.
+The scheduled job groups alerts by CI relationships in the CMDB. Turn it on or off with sa\_analytics.agg.query\_cmdb\_correlation\_enabled.
 
 </td><td>
 
@@ -139,7 +141,7 @@ Network traffic alert groups are formed by analyzing network traffic connections
 
 </td><td>
 
-Created via scheduled job.
+The scheduled job groups alerts by network connections between processes. Turn it on or off with sa\_analytics.agg.query\_network\_traffic\_correlation\_enabled.
 
 </td><td>
 
@@ -161,7 +163,7 @@ Text groups are formed by grouping alerts based on similar text from frequently 
 
 </td><td>
 
-Created via scheduled job.
+The scheduled job groups alerts by text similarity. Turn it on or off with sa\_analytics.text\_based\_group\_enabled. An active clustering solution is required.
 
 </td><td>
 
@@ -181,11 +183,31 @@ Tag Cluster groups are formed by grouping alerts according to user-defined tag-b
 
 </td><td>
 
-Created via scheduled job.
+The scheduled job evaluates the active tag-based alert clustering definitions. Where this logic runs depends on sa\_analytics.agg.tag\_based\_clustering\_from\_agg\_job.
 
 </td><td>
 
 [Tag cluster alert grouping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/alert-clustering-tag-definitions-concept.md)
+
+</td></tr><tr><td>
+
+Mixed
+
+</td><td>
+
+ 
+
+</td><td>
+
+Mixed groups combine multiple grouping strategies, currently CMDB-based and tag-based grouping, into a single group.
+
+</td><td>
+
+The scheduled job runs the MIXED logic, which combines CMDB-based and tag-based strategies. The position of this logic in the evaluation order is set by sa\_analytics.agg.query.group\_logic\_order.
+
+</td><td>
+
+[Mixed alert grouping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/unified-grouping.md)
 
 </td></tr><tr><td>
 
@@ -209,4 +231,26 @@ Created manually by the user.
 
 </td></tr></tbody>
 </table>For information on scheduled jobs and parameters, refer to [Scheduled jobs and parameters for alert grouping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/alert-grp-jobs-parameters.md). For detailed information on configuring alert correlation logic order, see [Configure alert correlation logic order](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/configure-alert-correlation-logic-order.md).
+
+## Alert hierarchy in a group
+
+Every alert group has one parent alert and its member alerts. An alert belongs to only one group at a time, so it has only one parent. The parent depends on the grouping type.
+
+-   Manual and Log Analytics groups: One of the member alerts is the parent.
+-   Rule-based groups: One of the member alerts is the parent. If an advanced rule generates virtual alerts, a virtual alert is the parent instead.
+-   Automated, CMDB, Text, Tag Cluster, and Network traffic groups: A virtual alert, also called a group alert, is the parent.
+-   Mixed groups: A virtual alert, also called a group alert, is the parent.
+
+The parent is chosen as follows.
+
+-   Virtual alert parent: The main alert of the group, also called the primary alert, is the alert with the highest severity. When severities are equal, the alert with the earliest initial event generation time is chosen.
+-   Rule-based group: Alerts that match the Primary Alert filter of the rule can be the parent. When two alerts fit both the primary and secondary filters, the oldest alert becomes the parent.
+
+In rule-based groups, the Role in Group field on an alert shows its role in the group. For the field values, group closure behavior, and the properties that influence grouping, see [Factors that influence alert grouping behavior](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/alert-grouping-factors.md).
+
+## Order in which grouping types are applied
+
+Rule-based grouping runs when an alert is opened or reopened, usually before the scheduled job evaluates the alert. The scheduled job applies its grouping logics in the order set by sa\_analytics.agg.query.group\_logic\_order.
+
+By default, the scheduled job skips alerts that already belong to a group \(sa\_analytics.agg.ignore\_secondary\_alerts\_for\_grouping\). An alert that one grouping type has grouped is therefore not regrouped by a later type. For the default order and how to change it, see [Configure alert correlation logic order](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/configure-alert-correlation-logic-order.md).
 

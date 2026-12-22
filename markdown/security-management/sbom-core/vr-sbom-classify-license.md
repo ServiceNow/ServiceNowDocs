@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Classifying licenses and resolving component licenses in the Software Bill of Materials workspace, Uploading and viewing your SBOM files in the SBOM Workspace, Software Bill of Materials, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Classify imported licenses in the Software Bill of Materials Workspace
@@ -32,15 +36,15 @@ Role required: sn\_sbom\_response.managelicense
 
 3.  To classify licenses, choose one.
 
-<table id="choicetable_inv_wvz_ycc"><thead><tr><th align="left" id="d512541e100">
+<table id="choicetable_inv_wvz_ycc"><thead><tr><th align="left" id="d532394e104">
 
 Option
 
-</th><th align="left" id="d512541e103">
+</th><th align="left" id="d532394e107">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d512541e109">
+</th></tr></thead><tbody><tr><td id="d532394e113">
 
 **Bulk edit records or edit more than one record on the list.**
 
@@ -51,7 +55,7 @@ Description
 3.  Update the classification.
 
 
-</td></tr><tr><td id="d512541e130">
+</td></tr><tr><td id="d532394e134">
 
 **Edit and update the classification on the record.**
 

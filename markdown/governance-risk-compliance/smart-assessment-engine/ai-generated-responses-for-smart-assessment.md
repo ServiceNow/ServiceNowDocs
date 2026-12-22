@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Explore, ServiceNow Otto for SAE, Smart Assessment Engine, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Smart Assessment response assist skill
@@ -18,7 +20,9 @@ The GenAI-powered Smart Assessment Response Assist skill automatically drafts an
 
 ## Smart Assessment response assist skill overview
 
-You can trigger draft AI responses while responding, review the proposed answers, and choose whether to accept, modify, or discard them. The approach maintains human oversight and enables for customization as needed. After the responses are created in the assessment, an AI summary is set to available, providing a consolidated view of all AI-generated suggestions for an assessment. The skill works at the template category level, enabling AI-powered response generation for assessments associated with that category.
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
+
+You can trigger draft AI responses while responding, review the proposed answers, and choose whether to accept, modify, or discard them. The approach maintains human oversight and enables for customization as needed. After the responses are created in the assessment, an AI summary is set to available, providing a consolidated view of all AI-generated suggestions for an assessment. The skill works at the template category level, enabling AI-powered response generation for assessments associated with that category. An administrator must enable the skill from AI Admin Hub before it can be used.
 
 While responses are being generated, the assessment displays a live progress indicator that reports how many questions have been processed. You can continue working on questions you have already started answering and your manual entries aren't overwritten.
 

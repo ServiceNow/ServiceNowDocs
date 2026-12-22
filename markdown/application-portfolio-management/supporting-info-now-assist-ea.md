@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, ServiceNow Otto for Enterprise Architecture \(EA\), Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Supporting information for ServiceNow Otto for Enterprise Architecture \(EA\)

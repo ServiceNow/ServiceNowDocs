@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [download disposal assets, bulk update resale value, hardware asset resale]
 breadcrumb: [Create a disposal order, Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Perform bulk update of resale value for the assets

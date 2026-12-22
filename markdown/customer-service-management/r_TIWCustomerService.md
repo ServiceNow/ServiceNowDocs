@@ -5,18 +5,20 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/r\_TIWCustomerService.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 3
 breadcrumb: [Components installed with Customer Service Management, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tables installed with Customer Service Management
 
 Tables are added to your instance with the activation of the Customer Service Management \(CSM\) application.
 
-## Tables added with the activation of the Customer Service Base Entities plugin
+## Tables added with the activation of the CRM Base Entities plugin
 
-The following tables are added with the activation of the Customer Service Base Entities plugin. This plugin is activated automatically by the Customer Service plugin.
+The following tables are added with the activation of the CRM Base Entities \(com.snc.cs\_base\) plugin. This plugin is activated automatically by the Customer Service plugin.
 
 <table id="table_csm_base_entities"><thead><tr><th>
 

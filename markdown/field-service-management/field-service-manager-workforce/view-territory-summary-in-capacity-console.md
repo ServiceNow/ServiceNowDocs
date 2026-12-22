@@ -8,8 +8,10 @@ product: Field Service Manager Workforce
 classification: field-service-manager-workforce
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Using the Capacity Console, Capacity, Managing workforce, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View territory and demand channel summary in the contextual side panel
@@ -22,23 +24,25 @@ Role required: sn\_fsm\_adv\_cap.wm\_capacity\_planner, sn\_fsm\_capacity\_mg.wm
 
 ## About this task
 
-When you select an event in the calendar or a specific data row, the contextual side panel \(CSP\) automatically appears on the right side of the screen. This panel provides a dynamic, context-specific interface, displaying relevant information and actionable options tailored to the selected event or capacity data row. It streamlines workflows by offering quick access to key details and actions without requiring navigation to other screens.
+When you select an event in the calendar or a specific data row, the Contextual Side Panel \(CSP\) automatically appears on the right side of the screen. This panel provides a dynamic, context-specific interface, displaying relevant information and actionable options tailored to the selected event or capacity data row. It streamlines workflows by offering quick access to key details and actions without requiring navigation to other screens.
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **CRM Workspace** &gt; **Capacity console**.
 
+    Alternatively, navigate to **All** &gt; **Field Service** &gt; **Capacity Management** &gt; **Capacity Console**.
+
 2.  View territory or demand channel summary.
 
-<table id="choicetable_awp_znf_c2c"><thead><tr><th align="left" id="d64716e90">
+<table id="choicetable_awp_znf_c2c"><thead><tr><th align="left" id="d66308e110">
 
 To
 
-</th><th align="left" id="d64716e93">
+</th><th align="left" id="d66308e113">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d64716e99">
+</th></tr></thead><tbody><tr><td id="d66308e119">
 
 **View territory summary grouping by territory**
 
@@ -52,7 +56,7 @@ Do this
 3.  Select an event in the calendar to view the territory summary in the CSP.
 
 
-</td></tr><tr><td id="d64716e139">
+</td></tr><tr><td id="d66308e159">
 
 **View territory summary grouping by demand channel**
 
@@ -62,7 +66,7 @@ Do this
 2.  Select an event under the demand channel associated with the selected territory.
 
 
-</td></tr><tr><td id="d64716e163">
+</td></tr><tr><td id="d66308e183">
 
 **View each demand channel details by territory**
 
@@ -78,10 +82,21 @@ Do this
 
 The contextual side panel opens to display summaries tailored to the selected context, providing key information and enabling actionable insights for users. Depending on the selection, the CSP may display:
 
--   Territory summary: Provides detailed information about the selected territory, including metrics such as the number of assigned agents, capacity assignment type, or available hours in the specified period based on the capacity definition type of that capacity assignment. This summary supports capacity planners in making informed decisions.
+-   Territory summary: Displays details about the selected territory, including the number of assigned agents, capacity assignment type, and available hours for the specified period. The details are based on the capacity definition type of the capacity assignment, helping capacity planners make informed decisions.
 -   Demand channel summary: Displays an overview of demand channel details, including reservation and calculated capacity value for the selected period.
 
 ## What to do next
 
 You can change the capacity value and reservation in the contextual side panel.
+
+**Related topics**  
+
+
+[Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md)
+
+[Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/territory-planning-fsm.md)
+
+[Configuring Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-territory-planning-fsm.md)
+
+[Configuring Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-capacity-management.md)
 

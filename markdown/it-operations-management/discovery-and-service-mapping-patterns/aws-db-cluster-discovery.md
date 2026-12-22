@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon DB cluster discovery with Patterns
@@ -202,7 +204,9 @@ Netmask \[netmask\]
 IP netmask \[0.0.0.0\].​
 
 </td></tr></tbody>
-</table>## CI relationships
+</table>## CI relationships and references
+
+The pattern creates the following relationships and references to support Amazon DB cluster discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
@@ -210,8 +214,11 @@ IP netmask \[0.0.0.0\].​
 |cmdb\_ci\_cloud\_database​|Hosted on::Hosts​|cmdb\_ci\_aws\_datacenter|
 |cmdb\_ci\_cloud\_db\_cluster​|Owns::Owned by​|cmdb\_ci\_ip\_address​|
 |cmdb\_ci\_cloud\_database|Owns::Owned by​|cmdb\_ci\_ip\_address​|
-|cmdb\_key\_value|Reference only​|cmdb\_ci\_cloud\_db\_cluster​|
-|cmdb\_key\_value|Reference only​|cmdb\_ci\_cloud\_database|
+
+|Table|Field|Referenced CI|
+|-----|-----|-------------|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_cloud\_db\_cluster​|
+|cmdb\_key\_value|Configuration item \[configuration\_item\]|cmdb\_ci\_cloud\_database|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

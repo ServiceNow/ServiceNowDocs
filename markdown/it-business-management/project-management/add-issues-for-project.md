@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-08"
 reading_time_minutes: 1
 breadcrumb: [Adding RIDAC records for a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add issues for a project

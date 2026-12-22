@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/order-management/configuring-ai
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 breadcrumb: [Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configuring AI capabilities in Sales CRM
@@ -25,10 +27,13 @@ You must install at least one ServiceNow Otto application before you can configu
 -   ServiceNow Otto for Sales Automation \(sn\_som\_gen\_ai\)
 -   ServiceNow Otto for CPQ \(sn\_som\_gen\_ai\_cpq\)
 -   ServiceNow Otto for Order Management \(sn\_som\_gen\_ai\_om\)
+-   Product Catalog Management AI \(sn\_prd\_pm\_ai\)
 
 For more information on installing AI plugins, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
 
-**Note:** In Sales CRM, AI skills aren't automatically enabled after plugin activation. You must enable them from the AI Admin Hub console.
+**Note:** In Sales CRM, AI assets \(skills, agents, agentic workflows\) aren't automatically enabled after plugin activation. You must activate the skills from AI Admin Hub and agents from AI Agent Studio.
+
+For more information, see [Activate an AI skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md) and [Activate an agentic AI asset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/activate-aia-new.md).
 
 ## Configuration tasks
 
@@ -45,13 +50,17 @@ Perform the tasks listed in the following tables to enable the respective AI ski
 |AI feature|Configuration task|
 |----------|------------------|
 |[Summarize a quote using quote summarization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/summarize-quote.md)|[Customize a quote summarization skill in ServiceNow Otto for Configure, Price, Quote \(CPQ\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/customize-quote-summarization-skill.md)|
-|[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)|[Configuring Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-advanced-approval-mgmt-ai.md)|
+|[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)|[Configuring ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-advanced-approval-mgmt-ai.md)|
 
 |AI feature|Configuration task|
 |----------|------------------|
 |[Summarize an order using Summarization for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/now-assist-order-mgmt-summarize-order.md)|[Customize an order summarization skill in ServiceNow Otto for Order Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/customize-order-summarization-skill-now-assist-order-management.md)|
 |[Manage order operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)|[Configuring the Manage Order Operations application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-manage-order-operations.md)|
 |[Manage invoice operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)|[Configuring the Manage Invoice Operations application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-manage-invoice-operations.md)|
+
+|AI feature|Configuration task|
+|----------|------------------|
+|[ServiceNow Otto for Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/explore-sn-otto-prd-cat-mgmt.md)|[Configuring ServiceNow Otto for Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-product-catalog-mgmt-ai.md)|
 
 ## Skills in global domain reuse
 

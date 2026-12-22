@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-17"
 reading_time_minutes: 4
 breadcrumb: [Manage portfolio plan goals, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add targets for a goal in Strategic Planning
@@ -44,15 +46,15 @@ SMART targets are specific, measurable, attainable, relevant, and time-bound. Wh
 
 1.  Create a target for a goal using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d306332e152">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d315075e154">
 
 Option
 
-</th><th align="left" id="d306332e155">
+</th><th align="left" id="d315075e157">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d306332e161">
+</th></tr></thead><tbody><tr><td id="d315075e163">
 
 **From the Goals view**
 
@@ -64,7 +66,7 @@ Steps
 4.  Next to the goal, select the row context menu icon \[Omitted image "action-menu-icon.png"\] Alt text: and select **Add target**.
 
 
-</td></tr><tr><td id="d306332e208">
+</td></tr><tr><td id="d315075e210">
 
 **From the Targets tab**
 

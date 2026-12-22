@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 4
 keywords: [monitor application performance, dex workspace, device health, network monitoring, call quality monitoring, metric rules]
 breadcrumb: [Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Monitoring application performance

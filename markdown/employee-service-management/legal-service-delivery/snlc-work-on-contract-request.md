@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 9
 breadcrumb: [Non-disclosure agreement requests, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Work on NDA legal requests
@@ -50,15 +52,15 @@ As a collaborator added to a request, you can access and work on the request jus
 
 3.  In the **Lists** tab, navigate to **Legal Requests** or **Contract Requests**.
 
-<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d567979e178">
+<table id="choicetable_jhj_kb3_gtb"><thead><tr><th align="left" id="d579465e180">
 
 Option
 
-</th><th align="left" id="d567979e181">
+</th><th align="left" id="d579465e183">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d567979e187">
+</th></tr></thead><tbody><tr><td id="d579465e189">
 
 **As an assignee**
 
@@ -68,7 +70,7 @@ Steps
 2.  Select a contract request to work on.
 
 
-</td></tr><tr><td id="d567979e208">
+</td></tr><tr><td id="d579465e210">
 
 **As a collaborator**
 
@@ -103,15 +105,15 @@ Steps
 
     **Note:** You can add signatories in NDA legal requests only when the contract is generated from a template configured with signature blocks.
 
-<table id="choicetable_v3x_kwb_5bc"><thead><tr><th align="left" id="d567979e350">
+<table id="choicetable_v3x_kwb_5bc"><thead><tr><th align="left" id="d579465e352">
 
 Option
 
-</th><th align="left" id="d567979e353">
+</th><th align="left" id="d579465e355">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d567979e359">
+</th></tr></thead><tbody><tr><td id="d579465e361">
 
 **Internal**
 
@@ -136,7 +138,7 @@ To enable this property, see [Enable signatory roles](https://raw.githubusercont
 4.  Select **Add**.
 
 
-</td></tr><tr><td id="d567979e449">
+</td></tr><tr><td id="d579465e451">
 
 **External**
 

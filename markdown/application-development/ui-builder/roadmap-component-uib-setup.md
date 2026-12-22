@@ -1,6 +1,6 @@
 ---
 title: Roadmap component setup
-description: The Roadmap component enables planning personas like Product Manager, Portfolio Manager, and others, to create roadmaps and track them.Configure the behavior and personalization settings of your Roadmap component with these properties.Select event handlers to configure the actions \(events\) provided with the Roadmap component.
+description: The component enables planning personas like Product Manager, Portfolio Manager, and others, to create roadmaps and track them.Configure the behavior and personalization settings of your component with these properties.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/roadmap-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 12
+reading_time_minutes: 11
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Roadmap component setup
 
-The Roadmap component enables planning personas like Product Manager, Portfolio Manager, and others, to create roadmaps and track them.
+The  component enables planning personas like Product Manager, Portfolio Manager, and others, to create roadmaps and track them.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your Roadmap that differentiates it from other components in the [content tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-tutorial.md).
+1.  Define a label for your  that differentiates it from other components in the [content tree](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-tutorial.md).
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Customize UI pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "roadmap-component-content-tree.png"\] Alt text: Roadmap component in the content tree.
+    \[Omitted image "image.roadmap-component-content-tree"\] Alt text: component in the content tree.
 
-2.  Select the Roadmap component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Roadmap label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,16 +45,11 @@ Role required: admin or ui\_builder\_admin
 
 ## Roadmap component properties
 
-Configure the behavior and personalization settings of your Roadmap component with these properties.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the behavior and personalization settings of your  component with these properties.
 
 ### Configuration sections
 
-Roadmap configuration is divided into six sections to make it easier for the users to find configuration based on the usage group. Some properties are dynamically shown or hidden based on the other properties to guide you through the setup process.
+ configuration is divided into six sections to make it easier for the users to find configuration based on the usage group. Some properties are dynamically shown or hidden based on the other properties to guide you through the setup process.
 
 -   Core: Core configuration for the roadmap such as items to roadmap, items metadata, locale, start date and end date and so on.
 -   Header: Header configuration for the roadmap such as show header, header title and so on.
@@ -830,15 +827,13 @@ Defines the user preferences in the **Settings** &gt; **Personalize** panel:
 </td></tr></tbody>
 </table>## Roadmap component events
 
-Select event handlers to configure the actions \(events\) provided with the Roadmap component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Roadmap component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Roadmap actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 <table id="table_dwx_mj1_j4b"><thead><tr><th>
 

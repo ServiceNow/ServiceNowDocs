@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add stakeholders to a demand
@@ -42,15 +44,15 @@ To create, edit, or delete demand stakeholders, you can also use the **Add stake
 
 6.  Add a stakeholder, either from the stakeholder registry or as a new record.
 
-<table id="choicetable_xvt_lq4_skc"><thead><tr><th align="left" id="d291775e154">
+<table id="choicetable_xvt_lq4_skc"><thead><tr><th align="left" id="d300017e156">
 
 Goal
 
-</th><th align="left" id="d291775e157">
+</th><th align="left" id="d300017e159">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d291775e163">
+</th></tr></thead><tbody><tr><td id="d300017e165">
 
 **Add an existing stakeholder from registry**
 
@@ -64,7 +66,7 @@ For information about the stakeholder registry, see [Populate the stakeholder re
 3.  Select **Add**.
 
 
-</td></tr><tr><td id="d291775e202">
+</td></tr><tr><td id="d300017e204">
 
 **Add a stakeholder to the registry**
 

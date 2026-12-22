@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [HAM advisor dashboard setup, automatic setup CMDB advisor, manual setup model categories, HAM advisor scope configuration, CMDB Advisor Auto Setup scheduled job]
 breadcrumb: [Set up advisor, Use HAM advisor, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Getting started with HAM advisor dashboard setup

@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [oracle, ebs, security, acl, zero copy connector for erp, oracle e-business suite, oracle ebs security, oracle ebs acl, access control list, oracle ebs authentication]
 breadcrumb: [Connecting to Oracle EBS, Configuring, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Security for Oracle E-Business Suite connections in Zero Copy Connector for ERP

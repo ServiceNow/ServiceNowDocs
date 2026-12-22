@@ -1,14 +1,14 @@
 ---
 title: Privacy Management release notes
-description: The ServiceNow Privacy Management application enables you to manage your organization's privacy risks and compliance to protect your customers, employees, and suppliers. See the following sections for release notes by version.Privacy Management, version 23.0.1, introduces data transfers to record the movement of personal data, transfer mechanisms to associate legal safeguards with those movements, AI-recommended control objectives and risk statements during privacy assessment reviews, and multi-language support for the Personal Data Rights \(PDR\) external-facing form.
+description: The ServiceNow Privacy Management application enables you to manage your organization's privacy risks and compliance to protect your customers, employees, and suppliers. See the following sections for release notes by version.Privacy Management, version 23.0.1, introduces data transfers to record the movement of personal data, transfer mechanisms to associate legal safeguards with those movements, AI-recommended control objectives and risk statements during privacy assessment reviews, and multi-language support for the Personal Data Rights \(PDR\) external-facing form.In this release, AI assets are inactive by default on new installations. Existing AI assets on upgraded systems keep their current activation state.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/grc-privacy-management-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-keywords: [privacy management, data transfer, personal data rights, reviewer assist]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+keywords: [privacy management, data transfer, personal data rights, reviewer assist, privacy management, data transfer, personal data rights, reviewer assist]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Privacy Management release notes
@@ -36,7 +36,7 @@ See [Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 **Parent Topic:**[Governance, Risk, and Compliance release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/grc-rn-landing.md)
 
-## Version 23.0.1
+## September 2026
 
 Privacy Management, version 23.0.1, introduces data transfers to record the movement of personal data, transfer mechanisms to associate legal safeguards with those movements, AI-recommended control objectives and risk statements during privacy assessment reviews, and multi-language support for the Personal Data Rights \(PDR\) external-facing form.
 
@@ -107,5 +107,16 @@ Privacy Management, version 23.0.1, introduces data transfers to record the move
     AI Data Explorer \(sn\_pa\_ai\_canvas\): Install the plugin to enable privacy managers and analysts to analyze privacy data, explore trends across sources, and surface actionable recommendations using natural language queries. Use the **Explore** button on the home pages of the Privacy Workspace and Personal Data Rights Workspace to open AI Data Explorer. For information on installing, configuring and using it, see [Use AI to explore data with AI Data Explorer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/ai-data-explorer.md).
 
     GRC Issue Management \(sn\_grc\_issue\_mgmt\): Install the plugin to enable a redesigned issue management experience with configurable workflows, custom state models, issue approvals, and centralized administration. For more information, see [Issue workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/issue-workflows.md).
+
+
+## December 2026
+
+In this release, AI assets are inactive by default on new installations. Existing AI assets on upgraded systems keep their current activation state.
+
+### What's changed
+
+-   **AI assets are off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 

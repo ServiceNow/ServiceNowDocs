@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [MID server consumer, Configure, Log Export Service \(LES\), Platform Security]
+breadcrumb: [MID server consumer \(Legacy setup\), Configure, Log Export Service \(LES\), Platform Security]
 ---
 
 # Multi-consumer support using unique mid servers

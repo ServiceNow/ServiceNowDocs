@@ -8,8 +8,10 @@ product: User Administration
 classification: user-administration
 topic_type: reference
 last_updated: "2024-03-11"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Managing roles, User administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # All ServiceNow roles
@@ -26,69 +28,71 @@ Roles
 
 </th></tr></thead><tbody><tr><td>
 
-[AWA](https://www.servicenow.com/docs/access?context=roles_awa&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[AWA](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_awa)
 
 </td><td>
 
-AWA administrator \[awa\_admin\]
+AWA manager \[awa\_manager\]AWA integration user \[awa\_integration\_user\]
 
 AWA agent \[awa\_agent\]
 
-AWA integration user \[awa\_integration\_user\]
-
-AWA manager \[awa\_manager\]
+AWA administrator \[awa\_admin\]
 
 </td></tr><tr><td>
 
-[Customer Service Management](https://www.servicenow.com/docs/access?context=roles_customerservicemanagement&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Customer Service Management](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_customerservicemanagement)
 
 </td><td>
 
-Service management agent \[sn\_esm\_agent\]
+Service management partner \[sn\_esm\_partner\]Customer \[sn\_customerservice.customer\]
 
-Service management partner \[sn\_esm\_partner\]
+Consumer service agent \[sn\_customerservice.consumer\_agent\]
 
 Service management user admin \[sn\_esm\_user\_admin\]
 
+Customer service manager \[sn\_customerservice\_manager\]
+
 Service management admin \[sn\_esm\_admin\]
 
+Consumer \[sn\_customerservice.consumersn\_customerservice.consumer\]
+
 Service management user \[sn\_esm\_user\]
+
+Customer service agent \[sn\_customerservice\_agent\]
+
+Partner administrator \[sn\_customerservice.partner\_admin\]
 
 Service management partner admin \[sn\_esm\_partner\_admin\]
 
 Role for REST APIs related to CSM web services \[csm\_ws\_integration\]
 
-Customer service agent \[sn\_customerservice\_agent\]
-
-Customer service manager \[sn\_customerservice\_manager\]
-
-Consumer service agent \[sn\_customerservice.consumer\_agent\]
-
-Customer \[sn\_customerservice.customer\]
-
-Customer administrator \[sn\_customerservice.customer\_admin\]
+Partner \[sn\_customerservice.partner\]
 
 Customer case manager \[sn\_customerservice.customer\_case\_manager\]
 
-Partner \[sn\_customerservice.partner\]
+NoRoleName \[No\_Role\_Name\]
 
-Partner administrator \[sn\_customerservice.partner\_admin\]
+Service management agent \[sn\_esm\_agent\]
 
-Consumer \[sn\_customerservice.consumersn\_customerservice.consumer\]
-
-Recipients list user \[sn\_publications\_recipients\_list\_user\]
+Customer administrator \[sn\_customerservice.customer\_admin\]
 
 </td></tr><tr><td>
 
-[Data Management](https://www.servicenow.com/docs/access?context=roles_datamanagement&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Document Intelligence](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_documentintelligence)
 
 </td><td>
 
-Data Management tools admin \[data\_mgt\_tools\_admin\]
+DocIntel Admin \[sn\_docintel.admin\]DocIntel Extraction Agent \[sn\_docintel.extraction\_agent\]
+
+DocIntel Viewer \[sn\_docintel.viewer\]
+
+DocIntel Manager \[sn\_docintel.manager\]
+
+DocIntel Creation Agent \[sn\_docintel.creation\_agent\]
 
 </td></tr><tr><td>
 
-[Document Services](https://www.servicenow.com/docs/access?context=roles_documentservices&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Document Services](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_documentservices)
 
 </td><td>
 
@@ -96,125 +100,109 @@ Administrator \[platform\_document\_management\_admin\]
 
 </td></tr><tr><td>
 
-[Hermes Messaging Service](https://www.servicenow.com/docs/access?context=roles_hermesmessagingservice&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Hermes Messaging Service](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_hermesmessagingservice)
 
 </td><td>
 
-Hermes Messaging Service administrator \[hermes\_admin\]
+administrator \[hermes\_admin\]Kafka namespace administrator \[kafka\_namespace\_admin\]
 
 Kafka administrator \[kafka\_admin\]
 
-Kafka namespace administrator \[kafka\_namespace\_admin\]
-
 </td></tr><tr><td>
 
-[IDR](https://www.servicenow.com/docs/access?context=roles_idr&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Instance Data Replication](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_idr)
 
 </td><td>
 
-IDR administrator \[idr\_admin\]
+administrator \[idr\_admin\]rest \[idr\_rest\]
 
-IDR read \[idr\_read\]
-
-IDR rest \[idr\_rest\]
+read \[idr\_read\]
 
 </td></tr><tr><td>
 
-[Knowledge Management](https://www.servicenow.com/docs/access?context=roles_knowledgemanagement&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Knowledge Management](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_knowledgemanagement)
 
 </td><td>
 
-Knowledge \[knowledge\]
+KCS contributor \[kcs\_contributor\]Knowledge administrator \[knowledge\_admin\]
 
 Knowledge manager \[knowledge\_manager\]
 
-Knowledge administrator \[knowledge\_admin\]
-
-Knowledge domain expert \[knowledge\_domain\_expert\]
-
-Administrator \[admin\]
-
-Knowledge group manager \[knowledge\_group\_manager\]
-
-Knowledge group member \[knowledge\_group\_member\]
+KCS publisher \[kcs\_publisher\]
 
 KCS candidate \[kcs\_candidate\]
 
-KCS contributor \[kcs\_contributor\]
+Knowledge domain expert \[knowledge\_domain\_expert\]
 
-KCS publisher \[kcs\_publisher\]
+Knowledge group member \[knowledge\_group\_member\]
 
-</td></tr><tr><td>
-
-[MetricBase](https://www.servicenow.com/docs/access?context=roles_metricbase&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
-
-</td><td>
-
-MetricBase administrator \[clotho\_admin\]
-
-MetricBase plus reader \[mbplus\_reader\]
-
-MetricBase plus writer \[mbplus\_writer\]
-
-MetricBase REST accumulate \[clotho\_rest\_accumulate\]
-
-MetricBase REST put \[clotho\_rest\_put\]
-
-</td></tr><tr><td>
-
-[Predictive Intelligence](https://www.servicenow.com/docs/access?context=roles_predictiveintelligence&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
-
-</td><td>
-
-ML Admin \[ml\_admin\]
-
-ML Labeler \[ml\_labeler\]
-
-ML Report User \[ml\_report\_user\]
-
-</td></tr><tr><td>
-
-[Reporting](https://www.servicenow.com/docs/access?context=roles_reporting&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
-
-</td><td>
-
-Report user \[report\_user\]
-
-Report scheduler \[report\_scheduler\]
-
-Group report user \[report\_group\]
-
-Global report user \[report\_global\]
-
-Report administrator \[report\_admin\]
-
-Report description administrator \[report\_description\_admin\]
-
-</td></tr><tr><td>
-
-[Service Catalog](https://www.servicenow.com/docs/access?context=roles_servicecatalog&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
-
-</td><td>
+Knowledge group manager \[knowledge\_group\_manager\]
 
 Administrator \[admin\]
 
-Catalog administrator \[catalog\_admin\]
-
-Catalog manager \[catalog\_manager\]
-
-Catalog editor \[catalog\_editor\]
-
-Catalog builder editor \[catalog\_builder\_editor\]
+Knowledge \[knowledge\]
 
 </td></tr><tr><td>
 
-[Service Portal](https://www.servicenow.com/docs/access?context=roles_serviceportal&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[MetricBase](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_metricbase)
 
 </td><td>
 
-Service Portal administrator \[sp\_admin\]
+administrator \[clotho\_admin\]REST put \[clotho\_rest\_put\]
 
-Announcements administrator \[announcement\_admin\]
+REST accumulate \[clotho\_rest\_accumulate\]
+
+plus writer \[mbplus\_writer\]
+
+plus reader \[mbplus\_reader\]
+
+</td></tr><tr><td>
+
+[Predictive Intelligence](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_predictiveintelligence)
+
+</td><td>
+
+ML Labeler \[ml\_labeler\]ML Report User \[ml\_report\_user\]
+
+ML Admin \[ml\_admin\]
+
+</td></tr><tr><td>
+
+[Reporting](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_reporting)
+
+</td><td>
+
+Group report user \[report\_group\]Report scheduler \[report\_scheduler\]
+
+Report description administrator \[report\_description\_admin\]
+
+Report administrator \[report\_admin\]
+
+Global report user \[report\_global\]
+
+Report user \[report\_user\]
+
+</td></tr><tr><td>
+
+[Service Catalog](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_servicecatalog)
+
+</td><td>
+
+Administrator \[admin\]Catalog builder editor \[catalog\_builder\_editor\]
+
+Catalog editor \[catalog\_editor\]
+
+Catalog manager \[catalog\_manager\]
+
+Catalog administrator \[catalog\_admin\]
+
+</td></tr><tr><td>
+
+[Service Portal](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_serviceportal)
+
+</td><td>
+
+administrator \[sp\_admin\]Announcements administrator \[announcement\_admin\]
 
 Portal analytics administrator \[portal\_analytics\_admin\]
 
@@ -222,53 +210,85 @@ Portal analytics viewer \[portal\_analytics\_viewer\]
 
 </td></tr><tr><td>
 
-[Task Intelligence](https://www.servicenow.com/docs/access?context=roles_taskintelligence&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Task Intelligence](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_taskintelligence)
 
 </td><td>
 
-Task Intelligence Admin \[tia\_admin\]
-
-Task Intelligence User \[tia\_user\]
+Task Intelligence Admin \[tia\_admin\]Task Intelligence User \[tia\_user\]
 
 Task Intelligence Analyst \[tia\_analyst\]
 
 </td></tr><tr><td>
 
-[Virtual Agent](https://www.servicenow.com/docs/access?context=roles_virtualagent&version=brazil&pubname=brazil-roles-by-product&ft:locale=en-US)
+[Virtual Agent](https://docs-preview.code.service-now.com/access?family=yokohama&topicname=roles_virtualagent)
 
 </td><td>
 
-ServiceNow Otto for Creator \[now.assist.creator\]
+Creator \[now.assist.creator\]Chat analytics administrator \[chat\_analytics\_admin\]
 
-\(Legacy\) Localization requestor \[localization\_requestor\]
+UI builder administrator \[ui\_builder\_admin\]
 
-\(Legacy\) Localization fulfiller \[localization\_fulfiller\]
+Virtual Agent administrator \[virtual\_agent\_admin\]
 
-\(Legacy\) Localization editor \[localization\_editor\]
+Chat analytics viewer \[chat\_analytics\_viewer\]
 
-\(Legacy\) Virtual Agent admin \[virtual\_agent\_admin\]
+UI builder administrator \[ui\_builder\_admin\]
 
-\(Legacy\) Virtual Agent administrator \[virtual\_agent\_admin\]
-
-\(Legacy\) Chat analytics administrator \[chat\_analytics\_admin\]
-
-\(Legacy\) UI builder administrator \[ui\_builder\_admin\]
-
-\(Legacy\) Chat analytics viewer \[chat\_analytics\_viewer\]
-
-Automated testing framework designer \[atf\_test\_designer\]
+Virtual Agent administrator \[virtual\_agent\_admin\]
 
 Chat analytics administrator \[chat\_analytics\_admin\]
 
-Chat survey administrator \[chat\_survey\_admin\]
-
-Conversational Interfaces guided setup administrator \[sn\_ci\_gs\_content.ci\_guided\_setup\_admin\]
+Chat analytics viewer \[chat\_analytics\_viewer\]
 
 Issue auto resolution administrator \[iar\_admin\]
 
+Automated testing framework designer \[atf\_test\_designer\]
+
+Administrator \[nlu\_admin\]
+
+admin \[virtual\_agent\_admin\]
+
+\[action\_designer\]
+
+External application installation administrator \[external\_app\_install\_admin\]
+
+Self-service manager \[sn\_ssa\_core.self\_service\_manager\]
+
+Localization editor \[localization\_editor\]
+
+Localization fulfiller \[localization\_fulfiller\]
+
+Image administrator \[image\_admin\]
+
+Automated Customer Experiences \(ACE\) user \[sn\_ace.ace\_user\]
+
+Activity subscriptions administrator \[actsub\_admin\]
+
+Conversational Interfaces guided setup administrator \[sn\_ci\_gs\_content.ci\_guided\_setup\_admin\]
+
+Virtual Agent branding \[va\_branding\]
+
 Localization requestor \[localization\_requestor\]
 
-NLU administrator \[nlu\_admin\]
+Virtual Agent branding \[va\_branding\]
+
+Search application administrator \[search\_application\_admin\]
+
+Chat analytics administrator \[chat\_analytics\_admin\]
+
+administrator \[evam\_admin\]
+
+administrator \[evam\_admin\]
+
+Localization requestor \[localization\_requestor\]
+
+Activity subscriptions administrator \[actsub\_admin\]
+
+\[action\_designer\]
+
+Chat survey administrator \[chat\_survey\_admin\]
+
+Flow designer \[flow\_designer\]
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Managing roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/user-administration/ua-creating-roles.md)

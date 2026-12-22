@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 2
 keywords: [compliance score, AI system compliance, scheduled jobs, AI Risk and Compliance]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI system compliance score calculation reference

@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/connect-to-external-systems.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 2
 breadcrumb: [Workflow Data Fabric Home, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Connect to external systems
@@ -16,7 +18,7 @@ Connect Hub is a unified workspace for discovering, building, and managing integ
 
 ## Key capabilities of Connect Hub
 
-Connect Hub provides a consolidated interface to accomplish key integration tasks :
+Connect Hub provides a consolidated interface to accomplish key integration tasks:
 
 -   **Discover external systems and integration opportunities**
 
@@ -32,7 +34,7 @@ Connect Hub provides a consolidated interface to accomplish key integration task
 
 -   **Access specialized integration tools**
 
-    Use Connect Hub as the entry point for building Spokes and setting up Model Context Protocol clients. ****
+    Use Connect Hub as the entry point for building spokes and setting up Model Context Protocol clients.
 
 
 ## Understanding connectors and connections
@@ -41,7 +43,7 @@ Connect Hub distinguishes between two fundamental integration concepts: connecto
 
 -   **Connectors**
 
-    Prebuilt integration components that define communication with specific external applications. A connector acts as a translator between ServiceNow and the target system, providing actions, triggers, and data-mapping capabilities. For example, a Jira connector contains all the logic needed to interact with Jira's API, including available operations like creating issues or updating workflows. Connectors are reusable tools that you configure once and use across multiple connection instances.
+    Prebuilt integration components that define communication with specific external applications. A connector acts as a translator between ServiceNow and the target system, providing actions, triggers, and data-mapping capabilities. For example, a Jira connector contains all the logic needed to interact with Jira's API, including available operations like creating issues or updating workflows. Connectors are reusable tools that you configure after and use across multiple connection instances.
 
 -   **Connections**
 
@@ -56,5 +58,5 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 ## Application version
 
-Connect Hub v2.4.0 is the latest version.
+Connect Hub v3.0.0 is the latest version.
 

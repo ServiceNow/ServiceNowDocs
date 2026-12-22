@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer Experience, Set up work orders and tasks, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer notifications for work order tasks
@@ -18,9 +20,9 @@ Set up notification messages and emails to update customers about the status of 
 
 Customers can receive notifications about the work order tasks created for them. Customers can unsubscribe to stop receiving any notifications.
 
-Customer notifications for work order tasks use the Field Service Management - Customer Experience plugin to send both SMS and email notifications on the registered mobile number and email address. Users with the system administrator role can enable and configure customer SMS and email notifications. For more information, see [Notify Twilio Direct driver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/Notify-TwilioDirectDriver.md).
+The Field Service Management - Customer Experience plugin sends SMS and email notifications to customers for work order tasks. Notifications go to the registered mobile number and email address. Users with the system administrator role can enable and configure customer SMS and email notifications. For more information, see [Notify Twilio Direct driver](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/Notify-TwilioDirectDriver.md).
 
-Customers are notified when one of the following activities is performed to the work order task:
+Customers receive a notification when one of the following activities is performed to the work order task:
 
 -   Work order task is created
 -   Work order task is assigned

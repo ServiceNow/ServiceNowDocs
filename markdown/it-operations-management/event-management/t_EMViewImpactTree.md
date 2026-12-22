@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Alert impact calculation, Manage and monitor alerts, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View the impact tree
@@ -51,7 +53,7 @@ You can also learn about the impact tree from the following video tutorial.
     -   **OK \(green\)**: An alert is created. The resource is still functional.
 6.  Do one or more of the following.
 
-<table id="choicetable_rdg_w1m_35"><tbody><tr><td id="d354508e210">
+<table id="choicetable_rdg_w1m_35"><tbody><tr><td id="d364692e212">
 
 **Adjust impact rules**
 
@@ -61,7 +63,7 @@ You can also learn about the impact tree from the following video tutorial.
 2.  Review and adjust the impact rules as necessary.
 
 
-</td></tr><tr><td id="d354508e231">
+</td></tr><tr><td id="d364692e233">
 
 **Remediate an alert**
 

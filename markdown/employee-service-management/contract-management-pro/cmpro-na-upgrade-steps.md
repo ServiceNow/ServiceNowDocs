@@ -8,9 +8,11 @@ product: Contract Management Pro
 classification: contract-management-pro
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [script to migrate data for Now Assist in Contract Management, post-upgrade steps for Now Assist in Contract Management, post upgrade steps for Now Assist in Contract Management, script to migrate data for ServiceNow Otto for Contract Management, post-upgrade steps for ServiceNow Otto for Contract Management, post upgrade steps for ServiceNow Otto for Contract Management]
-breadcrumb: [Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Configure agentic workflows, Configure AI capabilities, Configure, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Post-upgrade steps for ServiceNow Otto for Contract Management Pro
@@ -38,22 +40,10 @@ Role required: admin
 
 Your customized use cases are migrated to the AI Admin Hub console.
 
-**Parent Topic:**[Configure AI capabilities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/confg-na-in-cmpro.md)
+**Parent Topic:**[Configuring agentic workflows in ServiceNow Otto for Contract Management Pro](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cmpro-conf-agentic-workflow.md)
 
 **Related topics**  
 
-
-[Configure data permissions for AI skills]()
-
-[Select large language models for use cases in ServiceNow Otto for Contract Management Pro]()
-
-[Configuring contract metadata extraction]()
-
-[Configuring contract analysis]()
-
-[Configuring contract obligation extraction]()
-
-[Configuring agentic workflows in ServiceNow Otto for Contract Management Pro]()
 
 [Configuring contract metadata extraction](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/contract-management-pro/cncore-conf-metadata-extraction.md)
 

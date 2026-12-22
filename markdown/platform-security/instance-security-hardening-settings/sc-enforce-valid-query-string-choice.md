@@ -1,5 +1,5 @@
 ---
-title: Enforce valid query string choice \[New in Security Center 7.0\]
+title: Enforce valid query string choice
 description: Use a system property to ensure that any choice field value, when passed via a URL query string, is a valid active choice when a record is created.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-enforce-valid-query-string-choice.html
@@ -12,7 +12,7 @@ reading_time_minutes: 2
 breadcrumb: [Architecture, design, and threat modeling, Hardening settings, Platform Security]
 ---
 
-# Enforce valid query string choice \[New in Security Center 7.0\]
+# Enforce valid query string choice
 
 Use a system property to ensure that any choice field value, when passed via a URL query string, is a valid active choice when a record is created.
 
@@ -124,7 +124,7 @@ Dependencies and prerequisites
 None
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 **Parent Topic:**[Architecture, design, and threat modeling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-architecture-design-threat-molding.md)
 

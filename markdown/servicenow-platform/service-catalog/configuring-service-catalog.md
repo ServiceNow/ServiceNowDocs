@@ -31,7 +31,7 @@ Define request filters to filter incidents, requests, or tasks under the **Self-
 -   **[Delegated request experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/delegated-request-exp.md)**  
 You can request a catalog item on behalf of another user or multiple users using the Requested For variable.
 -   **[Service Catalog request fulfillment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/request-fulfillment.md)**  
-When a user orders a catalog item, a request is created that follows a fulfillment process. A fulfillment process defines the steps to request approval, assign fulfillment tasks, and fulfill requests. Workflow Studio flows, workflows, or execution plans are used to define fulfillment processes.
+Define how requests for catalog items are approved, assigned, and fulfilled using Workflow Studio flows, workflows, or execution plans.
 -   **[Service Catalog security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/p_ServiceCatalogSecurity.md)**  
 Service Catalog enables you to set the security for catalog with user criteria.
 -   **[Service Catalog and CSDM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/request-cat-use-case-product-view.md)**  

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Investigating sessions, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Evaluated sessions
@@ -26,11 +28,11 @@ View all evaluated AI sessions across your portfolio, compare quality and safety
 
 ## Required roles
 
-The AI steward \[sn\_ai\_governance.ai\_steward\] or AI asset owner \[sn\_ai\_asset\_mgmt.ai\_asset\_owner\] role is required to view evaluated sessions.
+Viewing evaluated sessions requires the sn\_ai\_asset\_mgmt.ai\_asset\_owner role, or the sn\_ai\_governance.ai\_steward and sn\_ai\_observe.ai\_observability\_admin roles.
 
 ## Accessing evaluated sessions
 
-View evaluated sessions by navigating to **All** &gt; **Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and selecting the **Evaluated sessions** tab.
+View evaluated sessions by navigating to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Insights** &gt; **Monitor** and selecting the **Evaluated sessions** tab.
 
 ## AI systems with evaluated sessions
 

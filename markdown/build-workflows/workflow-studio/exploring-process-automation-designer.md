@@ -1,5 +1,5 @@
 ---
-title: Playbook builder
+title: Playbook designer
 description: Playbooks is a component in Workflow Studio. Workflow Studio gives you a streamlined way to author, configure, and monitor playbooks, flows, subflows, actions, and decision tables in one place.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/build-workflows/workflow-studio/exploring-process-automation-designer.html
@@ -7,22 +7,18 @@ release: brazil
 product: Workflow Studio
 classification: workflow-studio
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-11-23"
+reading_time_minutes: 4
 breadcrumb: [Explore, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Playbook builder
+# Playbook designer
 
 Playbooks is a component in Workflow Studio. Workflow Studio gives you a streamlined way to author, configure, and monitor playbooks, flows, subflows, actions, and decision tables in one place.
 
-## Workflow Studio landing page
-
-You can view the Workflow Studio landing page by navigating to **Process Automation** &gt; **Workflow Studio**. The landing page opens to Playbooks by default, but you can easily navigate to flows, subflows, actions, and decision tables. For more information on Workflow Studio, see [Workflow Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/workflow-studio.md).
-
-## Playbooks builder
-
-The builder for Playbooks consists of the main header, design space, and side panel.
+The Playbooks designer consists of the main header, design space, and side panel.
 
 -   **Main header**
 
@@ -46,7 +42,7 @@ The builder for Playbooks consists of the main header, design space, and side pa
 
     -   An activity represents one step within your overall business process. An activity can automate operations on the ServiceNow AI Platform, such as creating or updating records, displaying record information, and running automated actions in the background.
     -   Organize a set of activities into stages within your business process.
-    For more information, see [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+    For more information, see [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 -   **Side panel**
 
@@ -59,9 +55,7 @@ The builder for Playbooks consists of the main header, design space, and side pa
     -   Define additional properties for how your activity renders during runtime.
     -   Define if and how an AI agent performs the activity.
 
-For more information on creating a playbook, see [Building your first playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/getting-started-processes.md).
-
-## Playbook builder components
+## Playbook designer components
 
 Playbooks in Workflow Studio consists of these components:
 
@@ -71,11 +65,7 @@ Playbooks in Workflow Studio consists of these components:
 
 -   **Trigger definitions**
 
-    A trigger definition specifies the conditions that must be met to run a playbook. A user with the admin, playbook.admin, or pd\_trigger\_author role typically creates and configures a trigger definition that playbook authors can use as a template. A trigger definition specifies the record operation and table conditions that must be met to start running a playbook. A playbook owner typically selects a trigger template when creating a playbook.
-
--   **Trigger instances**
-
-    A trigger instance is produced when you select a trigger template. The trigger instance stores the conditions that a record must meet to start running the playbook.
+    A trigger or trigger definition specifies the conditions that must be met to run a playbook. A playbook owner typically creates or selects a trigger when creating a playbook.
 
 -   **Stages**
 

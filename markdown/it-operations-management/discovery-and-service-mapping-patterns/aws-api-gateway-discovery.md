@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Amazon API Gateway discovery with Patterns
@@ -184,7 +186,7 @@ The Amazon AWS API Gateway pattern collects tags and populates them in the Key V
 
 ## Connections discovered by Service Mapping during the top-down discovery
 
-Service Mapping performs the top-down discovery of the AWS API Gateways in the context of application services. It discovers outgoing connections of the AWS API Gateways:
+Service Mapping performs the top-down discovery of the AWS API Gateways in the context of service instances. It discovers outgoing connections of the AWS API Gateways:
 
 -   AWS Lambda
 -   VPC Link for Virtual Private Cloud

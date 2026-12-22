@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Respond to an internal assessment
@@ -32,15 +34,15 @@ When someone in your organization creates a due diligence request, the owner of 
 
 2.  Respond to an internal assessment by performing one of the following.
 
-<table id="choicetable_zqw_522_yfc"><thead><tr><th align="left" id="d289296e135">
+<table id="choicetable_zqw_522_yfc"><thead><tr><th align="left" id="d292213e137">
 
 Option
 
-</th><th align="left" id="d289296e138">
+</th><th align="left" id="d292213e140">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d289296e144">
+</th></tr></thead><tbody><tr><td id="d292213e146">
 
 **Respond to an IRQ or Internal questionnaire using the Classic engine**
 
@@ -48,7 +50,7 @@ Description
 
 In the My active items pane, select **Surveys** and In the My Assessments and Surveys section, select the assessment you want to respond to.
 
-</td></tr><tr><td id="d289296e156">
+</td></tr><tr><td id="d292213e158">
 
 **Respond to an IRQ or internal questionnaire using the Smart Assessment Engine**
 

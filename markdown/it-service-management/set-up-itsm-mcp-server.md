@@ -9,6 +9,8 @@ last_updated: "2026-07-07"
 reading_time_minutes: 1
 keywords: [MCP Server, ITSM, Integration, OAuth, Incident Management, change management, AI integration, Model Context Protocol]
 breadcrumb: [ITSM MCP Server, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate the ITSM MCP Server

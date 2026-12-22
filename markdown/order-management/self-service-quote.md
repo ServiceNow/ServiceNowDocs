@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Install Quote Management for Channel Partners, Configure Partner Relationship Management, Configure, Sales Customer Relationship Management]
+breadcrumb: [Install Quote Management for Channel Partners, Install sales applications \(optional\), Partner Relationship Management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote creation via Self-Service for Channel Partners
@@ -36,5 +38,5 @@ The Quote Self-Service application \(com.sn\_quote\_self\_service\) offers the f
 **Related topics**  
 
 
-[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md)
+[Install Quote Management for Channel Partners](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-quote-management-for-channel-partners.md)
 

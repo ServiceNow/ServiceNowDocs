@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaborate using Docs, Use, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Doc in EAP
@@ -30,15 +32,15 @@ Create a Doc at the team-level or planning item level.
 
 2.  Navigate to a team or planning item that you would like to create a Doc for.
 
-<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d113324e87">
+<table id="choicetable_wz1_jq3_bcc"><thead><tr><th align="left" id="d115239e89">
 
 Type
 
-</th><th align="left" id="d113324e90">
+</th><th align="left" id="d115239e92">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d113324e96">
+</th></tr></thead><tbody><tr><td id="d115239e98">
 
 **Agile Structure/Team Doc**
 
@@ -49,7 +51,7 @@ Actions
 3.  Select a Doc to view the pages within.
 
 
-</td></tr><tr><td id="d113324e117">
+</td></tr><tr><td id="d115239e119">
 
 **Planning item Doc**
 

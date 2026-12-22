@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [DORA, Register of Information, currency conversion, ECB exchange rates, third-party aggregation, Plain-CSV reporting package]
 breadcrumb: [Use digital resilience third-party registers, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Currency conversion and third-party expense aggregation

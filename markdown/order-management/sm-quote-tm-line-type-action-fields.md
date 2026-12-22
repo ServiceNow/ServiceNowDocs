@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-30"
 reading_time_minutes: 4
 breadcrumb: [Quote Experience configuration for subscriptions, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Line type and line action fields for subscriptions

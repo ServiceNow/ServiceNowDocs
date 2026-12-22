@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # AI Experiences release notes
@@ -24,6 +24,8 @@ The ServiceNow® AI Agent Advisor application is an AI solution that automatical
 The ServiceNow® AI agents and AI Agent Studio provide solutions that can perceive the environment, decide, and proactively act to achieve specific goals without the need for constant human oversight. AI Agent Studio was enhanced and updated in the Brazil release.
 -   **[Super Intelligence Control Tower release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/ai-control-tower-rn.md)**  
 The ServiceNow® Super Intelligence Control Tower application provides a centralized workspace to track and act on AI governance work across the enterprise. See the following sections for release notes by version.
+-   **[AI Data Kit release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-assist-data-kit-rn.md)**  
+The ServiceNow® AI Data Kit application helps you prepare, curate, and generate data for evaluating AI skills and agents. AI Data Kit was enhanced and updated in the Brazil release.
 -   **[AI Desktop Actions release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/agentic-desktop-rn.md)**  
 The ServiceNow® AI Desktop Actions application enables you to automate repetitive tasks on your desktop and web. These desktop actions are executed by AI agents created in AI Agent Studio.
 -   **[Autonomous Workforce release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/autonomous-workforce-rn.md)**  
@@ -37,5 +39,5 @@ The ServiceNow® Knowledge Graph application enables you to create and manage a 
 -   **[ServiceNow Arc release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/servicenow-cowork-rn.md)**  
 The ServiceNow Arc application is a desktop AI agent that plans and runs multistep tasks across your enterprise applications within the governance and security policies your administrators define. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

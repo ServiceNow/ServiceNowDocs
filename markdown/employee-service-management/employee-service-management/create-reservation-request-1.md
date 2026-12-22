@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 38
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a reservation
@@ -48,15 +50,15 @@ For example, reservation planners or space planners with the dedicated role \(sn
 
 1.  Select any of the following context menu navigation options to make a workplace reservation.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d572708e159">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d584261e161">
 
 Location
 
-</th><th align="left" id="d572708e162">
+</th><th align="left" id="d584261e164">
 
 Navigation path
 
-</th></tr></thead><tbody><tr><td id="d572708e168">
+</th></tr></thead><tbody><tr><td id="d584261e170">
 
 **From Employee Center Portal**
 

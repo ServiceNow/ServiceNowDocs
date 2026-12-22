@@ -1,6 +1,6 @@
 ---
 title: HL7 FHIR Spoke actions reference
-description: The HL7 FHIR Spoke provides eight read-only Workflow Studio actions — a look-up-by-ID action and a stream action for each of the four FHIR R4 provider-directory resources. This reference lists the key inputs and outputs of each action.
+description: The HL7 FHIR Spoke provides nine read-only Workflow Studio actions — a look-up-by-ID action and a stream action for each of the four FHIR R4 provider-directory resources, and a resource count action. This reference lists the key inputs and outputs of each action.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/integrate-applications/integration-hub/fhir-spoke-actions.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-06-16"
 reading_time_minutes: 2
 keywords: [FHIR actions, inputs, outputs, FHIR search parameters]
 breadcrumb: [HL7 FHIR Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # HL7 FHIR Spoke actions reference
 
-The HL7 FHIR Spoke provides eight read-only Workflow Studio actions — a look-up-by-ID action and a stream action for each of the four FHIR R4 provider-directory resources. This reference lists the key inputs and outputs of each action.
+The HL7 FHIR Spoke provides nine read-only Workflow Studio actions — a look-up-by-ID action and a stream action for each of the four FHIR R4 provider-directory resources, and a resource count action. This reference lists the key inputs and outputs of each action.
 
 ## Outputs common to all actions
 
@@ -50,4 +52,12 @@ Stream-action search inputs map directly to FHIR R4 search parameters. For the c
 |------|----------|-----------|
 |Look up PractitionerRole by ID|PractitionerRole ID \(required\)|id, role code and display, specialty code and display, active, practitioner reference, organization reference, location reference, period start and end, telecom, availability exception|
 |Look up PractitionerRoles Stream|Page size \(required\); optional: practitioner, organization, location, role, specialty, identifier, active, date, phone, email, and other FHIR R4 search parameters|Per-item PractitionerRole fields \(as above\); page count, item count, count|
+
+## Resource count action
+
+|Action|Key inputs|Key outputs|
+|------|----------|-----------|
+|Get Resource Search Count|Resource Type \(required\): Organization, Practitioner, PractitionerRole, or Location; optional: Last Updated Filter|Total Count \(the number of matching resources, or -1 if the request fails\), action status, Don't Treat as Error|
+
+The action requests a count from the FHIR server without retrieving the resources. A flow can treat a count of -1 as unknown and continue with a stream action.
 

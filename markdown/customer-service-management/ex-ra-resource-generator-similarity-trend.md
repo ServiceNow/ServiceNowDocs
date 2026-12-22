@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Example: Link the similar major case to the current case, Example configurations, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure a resource generator for providing a similar major case to the current case
@@ -16,9 +18,9 @@ Configure a resource generator of type similarity with trend that provides a sim
 
 ## Before you begin
 
--   Ensure Predictive Intelligence is active and set up on your instance. See [Install Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-predictive-intelligence.md).
+-   Ensure Predictive Intelligence is active and set up on your instance. See .
 -   Ensure you have a Predictive Intelligence subscription.
--   Train the Major issue detector similarity solution with the existing customer cases. For more information, see [Create and train a similarity solution](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/create-similarity-solution.md).
+-   Train the Major issue detector similarity solution with the existing customer cases. For more information, see .
 -   Create a trend definition with the name Major issue trends to define how many records that have something in common constitute a trend, for example, six or more records with common field values.
 
 Role required: sn\_nb\_action.next\_best\_action\_author, sn\_nb\_action.resource\_generator\_author, admin

@@ -10,7 +10,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist TISC, Threat Intelligence Security Center]
-breadcrumb: [Customize a skill, Administer, Threat Intelligence Security Center, Security Operations]
+breadcrumb: [Generative AI skills configuration, Configure, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Inputs and triggers for ServiceNow Otto for Threat Intelligence Security Center \(TISC\)

@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle Financial Cloud spoke v1.7.1 is the latest version. For version history of the spoke, see [Oracle Financial Cloud spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-financial-cloud.html).
+Oracle Financial Cloud spoke v1.7.4 is the latest version. For version history of the spoke, see [Oracle Financial Cloud spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-financial-cloud.html).
 
 ## Supported versions
 

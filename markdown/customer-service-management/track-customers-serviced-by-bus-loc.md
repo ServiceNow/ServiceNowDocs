@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Tracking the customers serviced by a business organization
@@ -34,11 +36,11 @@ Create the records for the organization criteria that define the list of matchin
 
 </td></tr><tr><td>
 
-[Define the configuration type for customers or business locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md)
+[Define the configuration type for customers or business organizations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customer-criteria-to-service-organization.md)
 
 </td><td>
 
-Define the configuration type for the customers served to provide your service organization staff\) with the access needed to help resolve cases.
+Define the configuration type for the customers served to provide your service organization staff with the access needed to help resolve cases.
 
 </td></tr><tr><td>
 

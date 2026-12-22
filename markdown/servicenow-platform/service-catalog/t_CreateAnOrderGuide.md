@@ -44,7 +44,7 @@ Role required: catalog\_admin or admin
 
 
 -   **[Configure a sequence to fulfill items in order guides](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/generate-order-guide-sequence.md)**  
-Configure a sequence in Playbooks to fulfill items in order guides. Once you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
+Configure a sequence in Playbooks to fulfill items in order guides. After you define a sequence, you don't have to manually check whether required items have been fulfilled before fulfilling their dependent items.
 
 **Parent Topic:**[Order guides](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/c_ServiceCatalogOrderGuides.md)
 

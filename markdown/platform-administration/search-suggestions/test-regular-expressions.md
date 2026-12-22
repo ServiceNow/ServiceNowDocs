@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Prevent the creation of suggestions in special cases, Configuring Search Suggestions, Search Suggestions, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Test regular expression patterns in Search Suggestion Exclusion List Rule entries
@@ -36,7 +38,7 @@ The Exclusion List Rule and Search Suggestion Relations \[m2m\_blacklist\_search
 
     For more information, see [Preventing suggestions in special cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/preventing-suggestions.md).
 
-3.  In a search field, for example, on the ServiceNow® Service Portal, enter words that satisfy the regular expression pattern.
+3.  In a search field, for example, on the ServiceNow Service Portal, enter words that satisfy the regular expression pattern.
 
 4.  Run the script that builds the search suggestions.
 

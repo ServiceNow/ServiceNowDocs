@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Microsoft Teams call quality monitoring, Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Monitor Microsoft Teams call quality
@@ -33,7 +35,7 @@ View detailed metrics for a user's Microsoft Teams calls, including call quality
 
 1.  Navigate to **Workspaces** &gt; **Service Operations Workspace**.
 
-2.  In the primary navigation pane, select the Applications icon \(\[Omitted image "icon-applications.png"\] Alt text:\).
+2.  In the primary navigation pane, select the Applications icon \(\[Omitted image "icon-applications.png"\]\).
 
 3.  Select **Teams**.
 

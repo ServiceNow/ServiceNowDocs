@@ -16,6 +16,8 @@ This AI agent can find similar known error articles for an incident and attach t
 
 ## Workflow
 
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
+
 1.  Use the Fetch similar knowledge articles tool to retrieve similar known error articles. If none are found, ask the user to provide a known error article number.
 2.  If approved by the user, attach articles to the incident.
 

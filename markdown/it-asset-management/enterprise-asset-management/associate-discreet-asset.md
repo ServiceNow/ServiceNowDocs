@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create and manage enterprise assets, Managing enterprise models and assets, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Associate a discrete asset to a linear asset
@@ -32,15 +34,15 @@ Role required: sn\_eam.enterprise\_asset\_manager
 
 5.  On the form, fill in the fields.
 
-<table id="choicetable_ql4_db4_sxb"><thead><tr><th align="left" id="d343357e91">
+<table id="choicetable_ql4_db4_sxb"><thead><tr><th align="left" id="d351536e93">
 
 Field
 
-</th><th align="left" id="d343357e94">
+</th><th align="left" id="d351536e96">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d343357e100">
+</th></tr></thead><tbody><tr><td id="d351536e102">
 
 **Discrete asset**
 
@@ -48,7 +50,7 @@ Description
 
 Name of the discrete asset.
 
-</td></tr><tr><td id="d343357e109">
+</td></tr><tr><td id="d351536e111">
 
 **Linear asset**
 
@@ -56,7 +58,7 @@ Name of the discrete asset.
 
 Name of the linear asset that the discrete asset is associated to.
 
-</td></tr><tr><td id="d343357e118">
+</td></tr><tr><td id="d351536e120">
 
 **Marker**
 
@@ -64,7 +66,7 @@ Name of the linear asset that the discrete asset is associated to.
 
 Marker of the discrete asset. You can either select an existing marker or select the location picker to create a marker. Marker must be within the linear asset boundary, which is defined by the boundary width of the linear asset.
 
-</td></tr><tr><td id="d343357e129">
+</td></tr><tr><td id="d351536e131">
 
 **Description**
 

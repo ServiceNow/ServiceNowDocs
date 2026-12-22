@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-04"
 reading_time_minutes: 1
 breadcrumb: [Submit a standalone own paper contract request, Standalone contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage signature in own-paper requests

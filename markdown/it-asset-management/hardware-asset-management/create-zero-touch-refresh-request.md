@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Request and receive assets using the Zero Touch Refresh flow, Employee self-service, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request a hardware asset refresh through Zero Touch Refresh
@@ -57,15 +59,15 @@ Asset model with which you want to replace the hardware asset.The list shows the
 </td></tr></tbody>
 </table>4.  Determine where the replacement asset should be sent.
 
-<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d353795e149">
+<table id="choicetable_g14_wv2_yxb"><thead><tr><th align="left" id="d362469e151">
 
 Shipping location
 
-</th><th align="left" id="d353795e152">
+</th><th align="left" id="d362469e154">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d353795e158">
+</th></tr></thead><tbody><tr><td id="d362469e160">
 
 **Your location**
 
@@ -73,7 +75,7 @@ Action
 
 In the **Refresh method** field, select **Ship**.**Note:** The form shows your contact details such as your address and phone number. You can change your contact details if necessary.
 
-</td></tr><tr><td id="d353795e175">
+</td></tr><tr><td id="d362469e177">
 
 **Stockroom**
 

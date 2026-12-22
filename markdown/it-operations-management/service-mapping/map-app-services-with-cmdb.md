@@ -1,6 +1,6 @@
 ---
 title: Configure Service Mapping to work with the Configuration Management Database \(CMDB\)
-description: Configure Service Mapping to use the existing data within your CMDB to run top-down discovery and map application services.
+description: Configure Service Mapping to use the existing data within your CMDB to run top-down discovery and map service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/map-app-services-with-cmdb.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Advanced Service Mapping configuration, Configuring Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure Service Mapping to work with the Configuration Management Database \(CMDB\)
 
-Configure Service Mapping to use the existing data within your CMDB to run top-down discovery and map application services.
+Configure Service Mapping to use the existing data within your CMDB to run top-down discovery and map service instances.
 
 ## Before you begin
 

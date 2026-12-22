@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Acumatica connection, zero-copy connector, REST connector, data fabric connection, ERP data]
 breadcrumb: [Acumatica \(REST\), Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create an Acumatica connection

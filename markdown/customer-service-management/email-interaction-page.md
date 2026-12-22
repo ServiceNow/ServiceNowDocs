@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/ema
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 7
+reading_time_minutes: 6
 keywords: [Email Interaction for CSM]
 breadcrumb: [Email Interaction for CSM reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Email interaction sections
@@ -116,7 +118,7 @@ State
 
 </td><td>
 
-Current state of the interaction. For more information, see [Interaction states](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/interaction-states.md).
+Current state of the interaction. For more information, see .
 
 </td></tr><tr><td>
 

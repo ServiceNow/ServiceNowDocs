@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/mc-add-and-configure-costs-for-non-integrated-vendors.html
 release: brazil
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Cost, Configure, Measure AI systems, Measure AI systems, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Add costs for other vendors
@@ -16,7 +18,7 @@ Configuring costs for LLM vendors without direct integrations with Control Tower
 
 ## Before you begin
 
-Role required: AI steward \(sn\_ai\_governance.ai\_steward\).
+Role required: sn\_ai\_governance.ai\_steward
 
 ## About this task
 
@@ -32,9 +34,11 @@ Cost setup is a single four-step flow: configure hourly rates, add integrated ve
 
 This step is optional. If every vendor you use is integrated, select **Next** and move on.
 
+**Important:** If observability isn't available on your instance, for example in regulated markets, this step isn't optional for third-party vendors. Add vendors such as Microsoft, Google, and Amazon here, because integrated cost tracking isn't available for them without observability.
+
 ## Procedure
 
-1.  Navigate to **All** &gt; **AI Control Tower** &gt; **Settings** &gt; **Rules and Templates** &gt; **Cost**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Settings** &gt; **Rules and Templates** &gt; **Cost**.
 
 2.  Navigate to **Settings** &gt; **Rules and Templates** &gt; **Cost**.
 

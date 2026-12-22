@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Text-based alert grouping, Alert grouping types and creation methods, Alert grouping, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Verify text-based clustering solution
@@ -40,6 +42,6 @@ Role required: evt\_mgmt\_admin
 
 4.  Select **Update &amp; Retrain**.
 
-    For more information on ML solutions, see Reviewing your ML solution training jobs.
+    For more information on ML solutions, see [Reviewing your ML solution training jobs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/reviewing-ml-solution-training-jobs.md).
 
 

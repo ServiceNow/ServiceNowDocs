@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-13"
 reading_time_minutes: 1
 breadcrumb: [Chemical management, Use, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View the chemical library as an employee
@@ -24,7 +26,7 @@ Role required: sn\_hs\_chm.requestor
 
 1.  Navigate to **All** &gt; **Self service** &gt; **Employee Center**.
 
-2.  Select **Health and Safety** menu.
+2.  Navigate to **Help center** &gt; **Health and Safety**.
 
 3.  Under the **Quick links**, select **View chemical library**.
 

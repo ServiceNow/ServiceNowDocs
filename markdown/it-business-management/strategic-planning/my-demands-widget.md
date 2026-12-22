@@ -11,6 +11,8 @@ last_updated: "2026-09-18"
 reading_time_minutes: 4
 keywords: [My Demands widget, Employee Work, demand tracking, Demand Management]
 breadcrumb: [Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Work with demands in Employee Slate

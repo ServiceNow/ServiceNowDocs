@@ -1,13 +1,13 @@
 ---
 title: Core Business Suite release notes
-description: The ServiceNow Core Business Suite application provides consolidated case and knowledge management functionalities across business units within one application. See the following sections for release notes by version.Use the simplified Knowledge module to create and manage Knowledge Base and Knowledge Base articles across departments.
+description: The ServiceNow Core Business Suite application provides consolidated case and knowledge management functionalities across business units within one application. See the following sections for release notes by version.Core Business Suite AI skills, capabilities, agents, and workflows are no longer active by default. The AI assets must activated before users can use them.Use the simplified Knowledge module to create and manage Knowledge Base and Knowledge Base articles across departments.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/cbs-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # Core Business Suite release notes
@@ -38,7 +38,18 @@ See [Core Business Suite](https://raw.githubusercontent.com/ServiceNow/ServiceNo
 
     -   ServiceNow Otto introduced AI on the platform. As that experience has evolved, there's a new name for the experience. ServiceNow Otto® is the conversational AI platform integrated into ServiceNow workflows. It provides agentic capabilities, supports multimodal interactions across web, mobile, and messaging channels, and enables autonomous orchestration for cross-system workflows.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+
+## Brazil Patch 4
+
+Core Business Suite AI skills, capabilities, agents, and workflows are no longer active by default. The AI assets must activated before users can use them.
+
+### What's changed
+
+-   **[Core Business Suite AI skills and agents are no longer active by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/now-assist-cbs.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## Brazil Patch 0
 

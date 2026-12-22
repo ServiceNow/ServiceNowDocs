@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
+keywords: [Platform Analytics, Platform Analytics Experience, dashboards, data visualizations, KPIs]
 breadcrumb: [Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Platform Analytics experience

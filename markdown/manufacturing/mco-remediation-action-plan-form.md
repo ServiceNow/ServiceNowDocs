@@ -1,6 +1,6 @@
 ---
-title: Remediation action plan form
-description: The Remediation action plan form enables you to add the remediation details.
+title: Correction plan form
+description: The Correction plan form enables you to add the correction plan details.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/manufacturing/mco-remediation-action-plan-form.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Quality issue management form, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Remediation action plan form
+# Correction plan form
 
-The Remediation action plan form enables you to add the remediation details.
+The Correction plan form enables you to add the correction plan details.
 
 <table id="table_wsj_pdq_xhc"><thead><tr><th>
 
@@ -28,7 +30,7 @@ Number
 
 </td><td>
 
-Remediation action plan number is automatically generated. The number starts with RAP and incremented for every new report.
+Correction plan number is automatically generated. The number starts with RAP and incremented for every new report.
 
 </td></tr><tr><td>
 
@@ -36,7 +38,7 @@ Name
 
 </td><td>
 
-Name of the remediation action.
+Name of the correction plan.
 
 </td></tr><tr><td>
 
@@ -44,7 +46,7 @@ Type
 
 </td><td>
 
-Remediation action type.
+Correction plan type.
 
 </td></tr><tr><td>
 
@@ -52,7 +54,7 @@ Issue
 
 </td><td>
 
-Issue record for which remediation action plan is created.
+Issue record for which correction plan is created.
 
 </td></tr><tr><td>
 
@@ -60,7 +62,7 @@ Planned start date
 
 </td><td>
 
-Remediation action start date.
+Correction plan start date.
 
 </td></tr><tr><td>
 
@@ -68,7 +70,7 @@ Planned end date
 
 </td><td>
 
-Remediation action end date.
+Correction plan end date.
 
 </td></tr><tr><td>
 

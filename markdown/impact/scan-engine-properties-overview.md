@@ -8,7 +8,7 @@ topic_type: concept
 last_updated: "2026-11-13"
 reading_time_minutes: 5
 keywords: [scan engine properties, scan configuration, scan scope, governance]
-breadcrumb: [Activate Scan Engine and review settings, Configuring Impact, Impact]
+breadcrumb: [Activate Scan Engine and review settings, Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Scan Engine properties

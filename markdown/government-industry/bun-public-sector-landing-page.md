@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Public Sector Digital Services \(PSDS\)
@@ -52,7 +54,7 @@ Use the ServiceNow®Public Sector Digital Services \(PSDS\) application to deliv
 </td></tr></tbody>
 </table>## Additional resources
 
--   To learn more about what's new and what's changed, see the [Public Sector Digital Services release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/public-sector-digital-services-rn.md).
+-   To learn more about what's new and what's changed, see the .
 -   Get step-by-step guidance to help with your ServiceNow® implementations, upgrades, and more, see [Best Practices](https://mynow.servicenow.com/now/best-practices/home).
 -   Work with an implementation specialist to streamline your setup process. To learn more, see [ServiceNow Impact](https://www.servicenow.com/success.html).
 -   Access real-time courses, self-paced training, and career resources at [ServiceNow University](https://learning.servicenow.com/lxp/en/pages/now-learning-get-certified?id=amap_detail&achievement_id=2495500147ee3d9050593369126d4348&s=1&ssa=3).

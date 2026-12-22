@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Run summaries overview, Monitoring Schedule Optimization assignments, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View Schedule Optimization run summaries
@@ -48,15 +50,15 @@ Role required: wm\_admin
     -   Objectives and constraints applied
 5.  View the related list for more optimization details.
 
-<table id="choicetable_cn3_5tb_3kc"><thead><tr><th align="left" id="d124346e166">
+<table id="choicetable_cn3_5tb_3kc"><thead><tr><th align="left" id="d128786e168">
 
 Tab
 
-</th><th align="left" id="d124346e169">
+</th><th align="left" id="d128786e171">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d124346e175">
+</th></tr></thead><tbody><tr><td id="d128786e177">
 
 **Qualifiers**
 
@@ -64,7 +66,7 @@ Description
 
 The assignment groups or territories included in the optimization run.
 
-</td></tr><tr><td id="d124346e184">
+</td></tr><tr><td id="d128786e186">
 
 **Work Order Tasks**
 
@@ -72,7 +74,7 @@ The assignment groups or territories included in the optimization run.
 
 The work order tasks evaluated and processed during the optimization run.
 
-</td></tr><tr><td id="d124346e193">
+</td></tr><tr><td id="d128786e195">
 
 **Dropped Technicians**
 
@@ -80,7 +82,7 @@ The work order tasks evaluated and processed during the optimization run.
 
 Technicians who were not considered for optimization.Select a technician to view the Run Detail record, which shows the optimization status and resource notes explaining why the technician was excluded from optimization.
 
-</td></tr><tr><td id="d124346e204">
+</td></tr><tr><td id="d128786e206">
 
 **Technician Schedules**
 
@@ -88,7 +90,7 @@ Technicians who were not considered for optimization.Select a technician to view
 
 Schedules for technicians included in the optimization run.
 
-</td></tr><tr><td id="d124346e214">
+</td></tr><tr><td id="d128786e216">
 
 **Run Summary Shifts**
 
@@ -96,7 +98,7 @@ Schedules for technicians included in the optimization run.
 
 Shift plans and the tasks assigned to each plan.
 
-</td></tr><tr><td id="d124346e223">
+</td></tr><tr><td id="d128786e225">
 
 **Associated Batch Record**
 
@@ -104,7 +106,7 @@ Shift plans and the tasks assigned to each plan.
 
 The batch configuration associated with the optimization run.
 
-</td></tr><tr><td id="d124346e232">
+</td></tr><tr><td id="d128786e234">
 
 **Associated ML Solutions**
 

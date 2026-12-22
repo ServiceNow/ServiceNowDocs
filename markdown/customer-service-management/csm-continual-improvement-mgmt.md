@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating with Continual Improvement Management
@@ -28,11 +30,11 @@ To use CIM with Customer Service Management, you must request the Continual Impr
 **Related topics**  
 
 
-[Continual Improvement Management overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/get-started-cim.md)
+[bundle-itsm.get-started-cim]
 
-[Continual Improvement Management roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cim-roles.md)
+[bundle-itsm.cim-roles]
 
-[Requesting improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cim-improvement-request.md)
+[bundle-itsm.cim-improvement-request]
 
-[Managing improvements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/cim-improvement-initiative-mgmt.md)
+[bundle-itsm.cim-improvement-initiative-mgmt]
 

@@ -8,9 +8,11 @@ product: Change Management
 classification: change-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [change task dependency, sequential change tasks, predecessor]
 breadcrumb: [Create a change request, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a change task
@@ -34,6 +36,8 @@ Change tasks can be created manually or from a workflow. The **Change Tasks** re
 To edit existing tasks or create tasks, from the **Related Links** section, select the **Change Tasks** tab and then select **New**.
 
 If the Change task related list is not visible, scroll down the change form or verify that your role has permission to view it. If the list is still not visible, contact your IT administrator to verify your permissions and form configuration.
+
+Change tasks don't have a dependency field. To run change tasks in sequence, create them from a flow or workflow that waits for each task to close before it opens a next task. A task that's waiting for an earlier task is in the **Pending** state. For more information, see [Change flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-flows.md).
 
 ## Procedure
 
@@ -182,4 +186,8 @@ A detailed description of the task.
 [Copy a change request]()
 
 [Unauthorized change request]()
+
+[Change flows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/change-flows.md)
+
+[Copy a change request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/copy-a-change-request.md)
 

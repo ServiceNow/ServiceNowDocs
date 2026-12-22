@@ -1,6 +1,6 @@
 ---
 title: Prepare a CSV file for mapping your candidates
-description: Organize information about potential application services \(candidates\) in your organization and save it in a CSV file.
+description: Organize information about potential service instances \(candidates\) in your organization and save it in a CSV file.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/prepare-csv-file.html
 release: brazil
@@ -9,12 +9,14 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Map multiple application services from a CSV file using classic Service Mapping, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Map multiple service instances from a CSV file using classic Service Mapping, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Prepare a CSV file for mapping your candidates
 
-Organize information about potential application services \(candidates\) in your organization and save it in a CSV file.
+Organize information about potential service instances \(candidates\) in your organization and save it in a CSV file.
 
 ## Before you begin
 
@@ -46,7 +48,7 @@ A
 
 </td><td>
 
-Enter a unique name of the planned service instance. For example, NY Public Library or Google.**Warning:** Service Mapping imports only application services with unique names.
+Enter a unique name of the planned service instance. For example, NY Public Library or Google.**Warning:** Service Mapping imports only service instances with unique names.
 
  If there is more than one entry with the same name in CSV files you use, the latest imported record overwrites the previous ones.
 
@@ -90,7 +92,7 @@ E
 
 ## What to do next
 
-[Map multiple application services from a CSV file using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/import-business-services-csv.md)
+[Map multiple service instances from a CSV file using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/import-business-services-csv.md)
 
-**Parent Topic:**[Map multiple application services from a CSV file using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/import-business-services-csv.md)
+**Parent Topic:**[Map multiple service instances from a CSV file using classic Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/import-business-services-csv.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [create an audit record]
 breadcrumb: [Audit hardware asset inventory, Inventory and stockroom operations, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an audit record using the ServiceNow Agent app
@@ -34,15 +36,15 @@ Role required: asset, and sn\_itam\_common.asset\_audit\_admin, or sn\_itam\_com
 
 3.  Select the audit that you want to perform.
 
-<table id="choicetable_bpk_mvc_whc"><thead><tr><th align="left" id="d265172e104">
+<table id="choicetable_bpk_mvc_whc"><thead><tr><th align="left" id="d271487e106">
 
 Audit type
 
-</th><th align="left" id="d265172e107">
+</th><th align="left" id="d271487e109">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d265172e113">
+</th></tr></thead><tbody><tr><td id="d271487e115">
 
 **To perform stockroom audits**
 
@@ -53,7 +55,7 @@ Action
 3.  Tap **New stockroom audit**.
 
 
-</td></tr><tr><td id="d265172e142">
+</td></tr><tr><td id="d271487e144">
 
 **To perform location audits**
 

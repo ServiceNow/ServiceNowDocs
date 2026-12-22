@@ -11,6 +11,8 @@ last_updated: "2025-01-13"
 reading_time_minutes: 3
 keywords: [contract management, now assist, AI skills, ServiceNow Otto, use cases]
 breadcrumb: [Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage AI skills

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Time recording for Customer Service Management, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Record time worked for a case or activity
@@ -28,7 +30,7 @@ When an agent creates a time worked record, a time card and time sheet are autom
 
 1.  To record time worked from a Case form or Case Task form.
 
-<table id="choicetable_wwf_xcz_jjb"><tbody><tr><td id="d125147e92">
+<table id="choicetable_wwf_xcz_jjb"><tbody><tr><td id="d129093e94">
 
 **Platform interface**
 
@@ -36,7 +38,7 @@ When an agent creates a time worked record, a time card and time sheet are autom
 
 Navigate to a case or task and select **Record Time**.
 
-</td></tr><tr><td id="d125147e104">
+</td></tr><tr><td id="d129093e106">
 
 **Agent Workspace**
 
@@ -65,7 +67,7 @@ Navigate to a case or task, select the more UI actions icon \(\[Omitted image "a
 
 7.  Select one of the following actions.
 
-<table id="choicetable_lzj_xhz_acm"><tbody><tr><td id="d125147e222">
+<table id="choicetable_lzj_xhz_acm"><tbody><tr><td id="d129093e224">
 
 **Platform interface**
 
@@ -73,7 +75,7 @@ Navigate to a case or task, select the more UI actions icon \(\[Omitted image "a
 
 Select **Submit**.
 
-</td></tr><tr><td id="d125147e234">
+</td></tr><tr><td id="d129093e236">
 
 **Agent Workspace**
 

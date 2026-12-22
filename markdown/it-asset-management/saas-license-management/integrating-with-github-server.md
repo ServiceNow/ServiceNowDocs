@@ -8,8 +8,14 @@ product: SaaS License Management
 classification: saas-license-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 8
 breadcrumb: [Integrating with GitHub, Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate with GitHub Enterprise Server
@@ -88,15 +94,15 @@ If you’re using Software Asset Workspace, the option to create the GitHub Serv
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d315986e416">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d323342e422">
 
 Interface
 
-</th><th align="left" id="d315986e419">
+</th><th align="left" id="d323342e425">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d315986e425">
+</th></tr></thead><tbody><tr><td id="d323342e431">
 
 **Core UI**
 
@@ -107,7 +113,7 @@ Action
 3.  Select **GitHub Server Subscription Profile**.
 
 
-</td></tr><tr><td id="d315986e467">
+</td></tr><tr><td id="d323342e473">
 
 **Software Asset Workspace**
 
@@ -162,14 +168,6 @@ Type of integration profile. This field is automatically set to **GitHub Server 
     **Note:** For more information about the required roles and scopes, see [Minimal user permissions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/saas-license-management/integrating-with-github-server.md) table.
 
     -   The **Download subscriptions** check box is selected by default and you can't clear it.
-
-    -   **Note:** The **Download Activity** check box is selected by default. If you clear it, the activity scheduled job **SAM - Refresh &lt;displayname&gt; Activity** isn't created.
-
-        In the **Analyze user activity from** field, you can also select the date and time starting from when you want to analyze the user activity. By default, you can analyze user activity up to 60 days before the current date and view events performed by individual users from the time you create this profile.
-
-        **Note:** Software Asset Management pulls the events from the time that you start analyzing user activity irrespective of the profile creation date.
-
-        You can modify this value in the Last activity threshold field of your software reclamation rules. For more information, see [Review a software reclamation rule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/saas-license-management/add-reclamation-rule-sub.md).
 
     -   The **Reclaim subscriptions** check box is selected by default. If you don't want to reclaim subscriptions, you can clear this check box. If you clear it, the removal candidates are created but the reclaim subscription subflow isn't triggered or the reclamation process isn't initiated.
 
@@ -234,17 +232,12 @@ The &lt;*api-key*&gt; is the personal access token that you generated in [Genera
 
 9.  On the integration profile form, select **Validate Connection** to verify the connection and credential details of this integration.
 
-    Validating the connection verifies the Download Subscriptions and Calculate Activity APIs, but not the Reclaim Subscriptions APIs.
+    Validating the connection verifies the Download Subscriptions APIs, but not the Reclaim Subscriptions APIs.
 
 10. After the connection is validated, select **Publish**.
 
 11. In the Publish Confirmation dialog box, select **OK**.
 
-    **Note:** If you clear the **Download Activity** check box after the integration profile is published, you must revalidate the connections and then republish the integration profile because the following events occur:
-
-    -   The **Status** field on the integration profile form changes to **Draft**.
-    -   The **Validate connection** button shows up on the form.
-    -   The current **SAM - Refresh &lt;displayname&gt; Activity** job gets deleted.
 
 ### What to do next
 

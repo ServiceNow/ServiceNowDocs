@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Repair claims data model, Data model, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Repair claims tables
@@ -97,7 +99,7 @@ Claim Case Line Charge\[sn\_claim\_cmn\_case\_line\_charge\]
 Stores the charges incurred for each repair job.
 
 </td></tr></tbody>
-</table>To learn more about the Case and Case Line, see .
+</table>To learn more about the Case and Case Line, see [Case Lines and Workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-case-mgmt-case-lines.md).
 
 **Parent Topic:**[Repair claims data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/manufacturing/repair-claims.md)
 

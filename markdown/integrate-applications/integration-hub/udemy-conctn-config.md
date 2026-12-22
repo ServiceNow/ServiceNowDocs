@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-15"
 reading_time_minutes: 1
 breadcrumb: [Set up the Udemy spoke, Udemy Spoke, Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure a connection for the Udemy spoke

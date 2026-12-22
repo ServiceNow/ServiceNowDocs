@@ -9,7 +9,7 @@ classification: employee-experience-foundation
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Use Microsoft Teams Meeting Extensions, Use Microsoft Teams integration for Agent Experience, Use, ServiceNow for Microsoft Teams and Microsoft 365, Employee Center \(Pro\), Employee Service Management]
+breadcrumb: [Use Microsoft Teams Meeting Extensions, Meeting Extensions for Microsoft Teams, Employee Center \(Pro\), Employee Service Management]
 ---
 
 # Manage calls using Meeting Extensions
@@ -98,6 +98,4 @@ Role required: itil, itil\_admin, or admin
 
     The state is updated in the Microsoft Teams meeting.
 
-
-**Parent Topic:**[Use Microsoft Teams Meeting Extensions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/employee-experience-foundation/c-agent-ex-use-meet-ext.md)
 

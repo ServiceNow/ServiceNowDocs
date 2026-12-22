@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Data Products, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data products navigation
@@ -26,7 +28,7 @@ Data Workbench is the authoring environment where Data Stewards create, configur
 
 ## Data Catalog
 
-The Data Catalog is where consumers discover published data products and request access. After a data product is published and the metadata collector runs, it is set to visible in the Data Catalog with its name, description, tags, and included data interfaces. Consumers submit access requests through the Data Catalog.\[Omitted image "wdf-navigation-data-catalog.png"\] Alt text: Data Catalog interface with search functionality, filters, and search results showing available data assets.
+The Data Catalog is where consumers discover published data products and request access. After a data product is published and the metadata collector runs, it appears in the Data Catalog. The listing includes its name, description, tags, and included data interfaces. Consumers submit access requests through the Data Catalog.\[Omitted image "wdf-navigation-data-catalog.png"\] Alt text: Data Catalog interface with search functionality, filters, and search results showing available data assets.
 
 ## Approval Center
 

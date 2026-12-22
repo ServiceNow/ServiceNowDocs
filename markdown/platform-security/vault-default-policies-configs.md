@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/platform-security/vault-default
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 keywords: [vault default policies configurations anonymization log export service]
 breadcrumb: [ServiceNow Vault console dashboard, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Default policies and configurations in ServiceNow Vault

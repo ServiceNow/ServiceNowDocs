@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automated certificate management with ACME, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add ACME-compatible certificate authorities
@@ -18,7 +20,7 @@ Add a certificate authority \(CA\) that supports the ACME protocol to enable aut
 
 ## Before you begin
 
-Role required: admin
+Role required: pki\_admin
 
 ## About this task
 
@@ -37,7 +39,7 @@ Certificate Inventory and Management supports the following ACME CAs: DigiCert, 
     |Field|Description|
     |-----|-----------|
     |Name|Name of the CA.|
-    |Base API URL|Base URL of the CA's ACME directory endpoint.|
+    |Base URL|Base URL of the CA's ACME directory endpoint.|
     |ACME|Select this check box to enable the ACME flow for this CA.|
 
 4.  Select **Submit**.

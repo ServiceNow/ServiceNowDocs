@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating with contact centers
@@ -16,9 +18,13 @@ Integrate your contact center platform with the ServiceNow Customer Service Mana
 
 ## Contact Center integration overview
 
+Watch the following video for an overview of Contact Center integration.
+
+\[Omitted video\] Description: Contact Center integration overview
+
 Prerequisite: Ensure that agents are set up via configuration through their contact center integration to access the ServiceNow Workspace. The agent profiles are synced automatically when the agent logs in through the contact center connector in OpenFrame. For example, agent John Jason in the ServiceNow workspace must be able to log in to the contact center.
 
-Additionally, the agent presence state must match between the ServiceNow workspace and the contact center. In some cases, the state “available” might have a different name in the contact center environment, “on queue” for example.
+Additionally, the agent presence state must match between the ServiceNow workspace and the contact center. In some cases, the state "available" might have a different name in the contact center environment, "on queue" for example.
 
 Review the following architecture diagram for more insight on the contact center integration flow with ServiceNow.
 
@@ -37,7 +43,7 @@ Contact center spokes allow communication between ServiceNow and contact centers
 
 The spoke should also be able to retrieve data, such as skills, queues, and wrap-up codes. To learn more about creating a spoke, refer to [Building spokes using Spoke Generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/spoke-builder.md).
 
-The contact center provider uses the AWA Work Offer API to provide the agent target for the work items. This allows the contact center provider to provide parameters to accept conversations, reject conversations, set timeout duration, and set the ServiceNow agent ID. See [AWA Offer Work API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/awa-offer-work-api.md).
+The contact center provider uses the AWA Work Offer API to provide the agent target for the work items. This allows the contact center provider to provide parameters to accept conversations, reject conversations, set timeout duration, and set the ServiceNow agent ID. See .
 
 In the ServiceNow platform, you can import contact center platform skills, queues, and wrap-up codes between the ServiceNow instance and the contact center provider.
 
@@ -59,7 +65,7 @@ Agents using the integration can do the following:
 
 -   Accept work items​.
 
-    **Note:** If the agent doesn’t accept the chat within the configured timeout period, the work items may time out and return to the queue.
+    **Note:** If the agent doesn't accept the chat within the configured timeout period, the work items may time out and return to the queue.
 
 -   Reject work item​s
 -   Transfer to another agent​

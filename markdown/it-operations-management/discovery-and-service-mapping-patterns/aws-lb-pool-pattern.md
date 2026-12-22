@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 1
 keywords: [Amazon AWS LB Pool, AWS load balancer pool discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS LB Pool pattern-based discovery
@@ -38,13 +40,17 @@ Discovery populates the data in the CMDB when running the Amazon AWS - LB Pool \
 |Object ID \[object\_id\]|Unique identifier, allocated by Amazon for this resource.|
 |Comments \[comments\]|Identifier for internal usage \(deletion strategy\).|
 
-## CI relationships
+## CI relationships and references
 
 The Amazon AWS - LB Pool \(LP\) pattern creates the following relationships and references to support AWS LB Pool discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
 |CI|Relationship|CI|
 |---|------------|---|
 |Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Hosted on::Hosts|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
+
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Load Balancer Pool \[cmdb\_ci\_lb\_pool\]|Load balancer \[load\_balancer\]|Cloud Load Balancer \[cmdb\_ci\_cloud\_load\_balancer\]|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
 

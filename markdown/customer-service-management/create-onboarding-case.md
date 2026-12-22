@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a customer service case of a specific type, Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create an onboarding case
@@ -35,15 +37,15 @@ If the case playbook for onboarding is available, you can use the playbook to gu
 
 2.  Select the case type.
 
-<table id="choicetable_tyb_yjz_vmb"><thead><tr><th align="left" id="d194078e114">
+<table id="choicetable_tyb_yjz_vmb"><thead><tr><th align="left" id="d200161e116">
 
 Interface
 
-</th><th align="left" id="d194078e117">
+</th><th align="left" id="d200161e119">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194078e123">
+</th></tr></thead><tbody><tr><td id="d200161e125">
 
 **CRM Workspace**
 
@@ -54,7 +56,7 @@ In the Select Case Type popup window:1.  Select a **Case Type**.
 3.  Click **Create Case**.
 
 
-</td></tr><tr><td id="d194078e154">
+</td></tr><tr><td id="d200161e156">
 
 **Platform**
 
@@ -67,15 +69,15 @@ Select Customer Onboarding in the list of available case types in the intercepto
 
     -   If the onboarding case is for an existing customer, fill in the **Account** and **Contact** or **Consumer** fields.
     -   If the onboarding case is for a new customer, enable the **New customer** check box and fill in the fields in the New Customer Information form section.
-<table id="choicetable_xsw_jlz_vmb"><thead><tr><th align="left" id="d194078e196">
+<table id="choicetable_xsw_jlz_vmb"><thead><tr><th align="left" id="d200161e198">
 
 Field
 
-</th><th align="left" id="d194078e199">
+</th><th align="left" id="d200161e201">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194078e205">
+</th></tr></thead><tbody><tr><td id="d200161e207">
 
 **Customer type**
 
@@ -83,7 +85,7 @@ Description
 
 The type of customer, either Business or Individual.
 
-</td></tr><tr><td id="d194078e214">
+</td></tr><tr><td id="d200161e216">
 
 **Business name**
 
@@ -91,7 +93,7 @@ The type of customer, either Business or Individual.
 
 The name of the business. This field is displayed and is required when you select Business as the customer type. **Note:** You can enter customer names in this field but not partner names.
 
-</td></tr><tr><td id="d194078e226">
+</td></tr><tr><td id="d200161e228">
 
 **User name**
 
@@ -99,7 +101,7 @@ The name of the business. This field is displayed and is required when you selec
 
 The name of the contact or consumer. This field is displayed and is required when you select Individual as the customer type.
 
-</td></tr><tr><td id="d194078e235">
+</td></tr><tr><td id="d200161e237">
 
 **Email address**
 
@@ -107,7 +109,7 @@ The name of the contact or consumer. This field is displayed and is required whe
 
 The email address for the user. This address is used for notifications.
 
-</td></tr><tr><td id="d194078e245">
+</td></tr><tr><td id="d200161e247">
 
 **Phone number**
 
@@ -120,15 +122,15 @@ The phone number for the user.
 
     Use this related list to create the users or business entities that should be included in the onboarding case. Click **New** and fill in the fields on the Related Party form.
 
-<table id="choicetable_idk_n31_wmb"><thead><tr><th align="left" id="d194078e272">
+<table id="choicetable_idk_n31_wmb"><thead><tr><th align="left" id="d200161e274">
 
 Field
 
-</th><th align="left" id="d194078e275">
+</th><th align="left" id="d200161e277">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d194078e281">
+</th></tr></thead><tbody><tr><td id="d200161e283">
 
 **Type**
 
@@ -147,7 +149,7 @@ Use the **Type** field to select the authorization type of the additional member
 -   Account
 
 
-</td></tr><tr><td id="d194078e327">
+</td></tr><tr><td id="d200161e329">
 
 **User**
 
@@ -155,7 +157,7 @@ Use the **Type** field to select the authorization type of the additional member
 
 The name of the contact being added as an additional member.
 
-</td></tr><tr><td id="d194078e336">
+</td></tr><tr><td id="d200161e338">
 
 **Consumer**
 
@@ -163,7 +165,7 @@ The name of the contact being added as an additional member.
 
 The name of the consumer being added as an additional member.
 
-</td></tr><tr><td id="d194078e345">
+</td></tr><tr><td id="d200161e347">
 
 **Account**
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 breadcrumb: [Demand experiences, Manage demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configuring demand experiences

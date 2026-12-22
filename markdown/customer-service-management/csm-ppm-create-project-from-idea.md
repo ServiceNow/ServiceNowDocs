@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Customer project manager tasks, Integrating with Customer Project Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a customer project from an idea
@@ -20,7 +22,7 @@ Role required: customer project manager \(it\_project\_manager + sn\_customerser
 
 ## About this task
 
-The Idea Portal provides a central location to collect, curate, and promote ideas into demand, project, epic, or story. With the Customer Service Management integration with Project Portfolio Management, you can also create a customer project from an idea. For more information, see [Idea Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/idea-portal.md).
+The Idea Portal provides a central location to collect, curate, and promote ideas into demand, project, epic, or story. With the Customer Service Management integration with Project Portfolio Management, you can also create a customer project from an idea. For more information, see Idea Portal.
 
 ## Procedure
 

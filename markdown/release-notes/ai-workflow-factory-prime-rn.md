@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-08"
 reading_time_minutes: 1
-breadcrumb: [App development and low-code release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [App development and low-code release notes, Product release notes]
 ---
 
 # AI Workflow Factory Prime release notes

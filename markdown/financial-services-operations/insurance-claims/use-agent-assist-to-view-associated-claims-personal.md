@@ -9,7 +9,9 @@ classification: insurance-claims
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Personal Lines Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage personal lines claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use Agent assist to view associated claims
@@ -28,15 +30,15 @@ Role required: sn\_ins\_claim\_pers.fnol\_representative, sn\_ins\_claim\_pers.a
 
 3.  Open the task from the case playbook or the Personal auto claim adjuster tasks list.
 
-<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d74342e87">
+<table id="choicetable_lgv_1db_hmb"><thead><tr><th align="left" id="d76666e89">
 
 Option
 
-</th><th align="left" id="d74342e90">
+</th><th align="left" id="d76666e92">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d74342e96">
+</th></tr></thead><tbody><tr><td id="d76666e98">
 
 **From the case playbook**
 
@@ -46,7 +48,7 @@ Steps
 2.  In the list, select the case that contains the adjuster task.
 
 
-</td></tr><tr><td id="d74342e120">
+</td></tr><tr><td id="d76666e122">
 
 **From the Personal auto claim adjuster tasks list**
 

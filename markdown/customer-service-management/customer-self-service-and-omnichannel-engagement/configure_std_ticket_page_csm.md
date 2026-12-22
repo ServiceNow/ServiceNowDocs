@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure the Customer and Consumer Service Portals, Configure portals, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the standard ticket page for cases
@@ -26,7 +28,7 @@ Role required: sp\_admin
 
 2.  Click sn\_customerservice\_case, csm\_order case, sn\_customerservice\_task, or customer\_project\_task which is available by default.
 
-    **Note:** You can add your own case types and add new configurations for the required tables. For more information, see [Configure the standard ticket page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/configure-st-page.md).
+    **Note:** You can add your own case types and add new configurations for the required tables. For more information, see Configure the standard ticket page.
 
 3.  Click **here** to edit the record.
 
@@ -40,5 +42,5 @@ Role required: sp\_admin
 **Related topics**  
 
 
-[Configure the standard ticket page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/configure-st-page.md)
+[bundle-platux.configure-st-page]
 

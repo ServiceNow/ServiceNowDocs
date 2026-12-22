@@ -8,8 +8,10 @@ product: Hardware Asset Management
 classification: hardware-asset-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 breadcrumb: [Configure, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrations and advanced configuration
@@ -28,6 +30,7 @@ Configure HAM integrations and advanced settings to connect external carriers, e
 |[Configure the Lenovo Warranty API connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/connect-to-lenovo-api.md)|Connection and credential for accessing the Lenovo Warranty API.|
 |[Configure charity organization for asset donation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/add-charity-org.md)|Charity organizations available for donating assets.|
 |[Configure the Manage contract repository agentic workflow for HAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/configure-contract-repo-agentic-workflow-ham.md)|Generative AI skills for the Manage contract repository agentic workflow.|
+|[Set up the Apple Business connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/apple-business-connection-setup.md)|Create the Apple Business API account, package the private key, import it into Key Management Framework, and create the connection.|
 
 -   **[Configure Hardware Model Normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/Work-with-hardware-normalization.md)**  
 Hardware Model Normalization standardizes manufacturer, model, and model number data across asset records using the Hardware Asset Management Content Service. Normalized data improves the accuracy of asset reporting, lifecycle planning, and cost analysis. Configure hardware normalization before asset managers begin creating or managing hardware models.
@@ -49,6 +52,8 @@ Create a connection and credential to connect to the Lenovo Warranty API and dow
 Add a charity organization to the Charity Organization \[sn\_itam\_common\_charity\_org\] table to make it available for asset donations.
 -   **[Configure the Manage contract repository agentic workflow for HAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/configure-contract-repo-agentic-workflow-ham.md)**  
 Install the ServiceNow Otto for Contract Management Pro plugin \(sn\_cm\_gen\_ai\) and activate the generative AI skills to use the Manage contract repository agentic workflow.
+-   **[Set up the Apple Business connection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/apple-business-connection-setup.md)**  
+To connect your ServiceNow instance to Apple Business, complete the setup tasks in order, so HAM can download Apple warranty data and model numbers weekly.
 
 **Parent Topic:**[Configuring Hardware Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/hardware-asset-management/configuring-ham.md)
 

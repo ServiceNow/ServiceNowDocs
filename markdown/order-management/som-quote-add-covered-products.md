@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Quote Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add covered products to a quote
@@ -40,15 +42,15 @@ When converting quotes to orders, the covered product relationships are transfer
 
     There are three types of covered products types that you can add to a line item:
 
-<table id="choicetable_lyy_34l_wbc"><thead><tr><th align="left" id="d70655e149">
+<table id="choicetable_lyy_34l_wbc"><thead><tr><th align="left" id="d83317e151">
 
 Covered product type
 
-</th><th align="left" id="d70655e152">
+</th><th align="left" id="d83317e154">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d70655e158">
+</th></tr></thead><tbody><tr><td id="d83317e160">
 
 **Covered quote line item**
 
@@ -56,7 +58,7 @@ Description
 
 Select a quote line item to be added as a covered product.
 
-</td></tr><tr><td id="d70655e167">
+</td></tr><tr><td id="d83317e169">
 
 **Covered sold product**
 
@@ -64,7 +66,7 @@ Select a quote line item to be added as a covered product.
 
 Select a covered sold product to be added as a covered product.
 
-</td></tr><tr><td id="d70655e179">
+</td></tr><tr><td id="d83317e181">
 
 **Covered install base item**
 

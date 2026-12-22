@@ -9,7 +9,9 @@ classification: grc-common-functions
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure access to an entity's related records, Manage Entity Based Access, Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+breadcrumb: [Configure an entity for a linked object, Manage Entity Based Access, Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entity configurations form

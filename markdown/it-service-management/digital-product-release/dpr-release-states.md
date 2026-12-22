@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Release states, On Hold state, Release state model, Hold reason]
 breadcrumb: [Release for a product or service, Explore, Digital Product Release, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Release states

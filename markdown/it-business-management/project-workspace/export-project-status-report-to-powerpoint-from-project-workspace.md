@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage projects, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Export a project status report to Microsoft PowerPoint from Project Workspace
@@ -53,21 +55,17 @@ You can export a status report directly from the Details page or Planning page b
 
     \[Omitted image "export-status-report.png"\] Alt text: Export status report window on project workspace
 
-7.  On the **Status Report** Tab, create a status report by clicking **Create New**.
+7.  Create the status report.
 
-8.  On the Status Report form, fill in the fields.
+    For steps, see [Create a status report in Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-a-status-report-in-project-workspace.md). For field information, see [Create status report form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-status-report-form.md).
 
-    For field information, see [Create a project status report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-management/t_CreateAProjectStatusReport.md).
+8.  Select the Export to PowerPoint icon \(\[Omitted image "export-to-powerpoint-icon.png"\] Alt text: Export to PowerPoint icon\).
 
-9.  Select **Submit**.
+9.  From the Export to PowerPoint window, select the report date by clicking **Status report date**.
 
-10. Select the Export to PowerPoint icon \(\[Omitted image "export-to-powerpoint-icon.png"\] Alt text: Export to PowerPoint icon\).
+10. From the Export to PowerPoint window, select a template by clicking **Select a template**.
 
-11. From the Export to PowerPoint window, select the report date by clicking **Status report date**.
-
-12. From the Export to PowerPoint window, select a template by clicking **Select a template**.
-
-13. Select **Export**.
+11. Select **Export**.
 
 
 ## Result

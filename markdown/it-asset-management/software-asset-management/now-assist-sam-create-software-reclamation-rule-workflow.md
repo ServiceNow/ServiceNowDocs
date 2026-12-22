@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use agentic workflows, Using AI in Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for Software Asset Management \(SAM\) AI agent collection to create software reclamation rule
@@ -100,7 +102,7 @@ The agentic workflow is initiated.
 |--------|-------------|
 |Software reclamation rule creation AI agent.|Retrieves reclamation rule suggestions, analyzes the license utilization, and generates a reclamation rule for a software product based on a user's response only if the reclamation rule doesn't exist.|
 
-**Important:** This AI agent is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this AI agent is turned OFF by default.
 
 **Parent Topic:**[Using agentic workflows in ServiceNow Otto for SAM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/using-now-assist-sam-ai-agents-usecases.md)
 

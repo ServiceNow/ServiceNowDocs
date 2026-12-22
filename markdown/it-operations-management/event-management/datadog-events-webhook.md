@@ -7,9 +7,11 @@ release: brazil
 product: Event Management
 classification: event-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Integrate Datadog platform events, Integrate with push connectors, Configure a push connector, Configure Event Management connectors, Event Management Integrations, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrate Datadog with basic authentication
@@ -49,15 +51,15 @@ Configure the Event Management environment for the collection of events from Dat
 
     1.  Navigate to **Menu** &gt; **Integration** &gt; **Integrations**, and search for webhooks.
 
-    2.  Create a webhook that includes the user ID and password of the ServiceNow user in the endpoint.
+    2.  Include the user ID and password of the ServiceNow user in the endpoint.
 
         For example, use `https://<username>:<password>@<instance-name>.service-now.com/api/sn_em_connector/em/inbound_event?source=datadog`.
 
-        **Note:** Verify that the selected user is assigned the evt\_mgmt\_integration role. To ensure proper authentication, use the least privileged user with the evt\_mgmt\_integration role, rather than a high privileged user.
+        **Note:** Ensure that the selected user is assigned the evt\_mgmt\_integration role. To ensure proper authentication, use the least privileged user with the evt\_mgmt\_integration role, rather than a high privileged user.
 
     3.  Add the required payload structure.
 
-        -   Add in the following payload structure for monitoring alerts.
+        -   Add the following payload structure for monitoring alerts.
 
             ```
             { 
@@ -86,7 +88,7 @@ Configure the Event Management environment for the collection of events from Dat
             }  
             ```
 
-        -   Add in the following payload structure for monitoring work items.
+        -   Add the following payload structure for monitoring work items.
 
             ```
             {
@@ -117,7 +119,7 @@ Configure the Event Management environment for the collection of events from Dat
 
     2.  In the **Notify your team** section, select the webhook on which the problem should be notified.
 
-    Similarly, create a rule for case or work items that triggers on events such as created, priority changed, status changed, closed and so on. It then notifies your ServiceNow webhook.
+    Similarly, create notifications for cases or work items that triggers on events such as creation, priority change, status change, or closure. In the notification rules, select the ServiceNow custom webhook you created. When one of these events occurs, the rule sends a notification to the webhook.
 
 
 ## Result

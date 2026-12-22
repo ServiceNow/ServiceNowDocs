@@ -8,6 +8,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Callback requests from customers, Use omnichannel callback, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with callback requests using Engagement Messenger
@@ -36,15 +44,15 @@ You can request an immediate callback only over a voice channel. Use the **Call 
 
 4.  Select whether to receive an immediate voice callback from an agent or schedule a voice or video callback for later.
 
-<table id="choicetable_dlg_q4r_2wb"><thead><tr><th align="left" id="d74623e137">
+<table id="choicetable_dlg_q4r_2wb"><thead><tr><th align="left" id="d76223e141">
 
 Type of callback
 
-</th><th align="left" id="d74623e140">
+</th><th align="left" id="d76223e144">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d74623e146">
+</th></tr></thead><tbody><tr><td id="d76223e150">
 
 **Immediate voice callback**
 
@@ -52,7 +60,7 @@ Action
 
 Select **Call me now**.
 
-</td></tr><tr><td id="d74623e158">
+</td></tr><tr><td id="d76223e162">
 
 **Scheduled voice or video callback**
 

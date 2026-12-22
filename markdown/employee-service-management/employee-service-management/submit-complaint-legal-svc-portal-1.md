@@ -6,6 +6,8 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Submit a complaint through Legal Service Portal

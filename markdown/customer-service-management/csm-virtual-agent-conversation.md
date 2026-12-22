@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Use Customer Service Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get help using virtual agent conversations
@@ -44,15 +46,15 @@ ServiceNow NLU enables discovery of the chatbot topics based on either the keywo
 
 4.  Use
 
-<table id="choicetable_cfq_4xm_rgb"><thead><tr><th align="left" id="d334537e154">
+<table id="choicetable_cfq_4xm_rgb"><thead><tr><th align="left" id="d347803e156">
 
 To
 
-</th><th align="left" id="d334537e157">
+</th><th align="left" id="d347803e159">
 
 Follow these steps
 
-</th></tr></thead><tbody><tr><td id="d334537e163">
+</th></tr></thead><tbody><tr><td id="d347803e165">
 
 **Check the status of a case**
 
@@ -72,7 +74,7 @@ Follow these steps
     -   Contact an agent.
 
 
-</td></tr><tr><td id="d334537e223">
+</td></tr><tr><td id="d347803e225">
 
 **Get help with a product**
 
@@ -92,7 +94,7 @@ Enter a keyword for your issue. The chatbot returns a list of related knowledge 
 -   Contact an agent
 
 
-</td></tr><tr><td id="d334537e272">
+</td></tr><tr><td id="d347803e274">
 
 **Get help with an order**
 
@@ -111,7 +113,7 @@ Enter a keyword for your issue. The chatbot returns a list of related knowledge 
     -   Contact an agent
 
 
-</td></tr><tr><td id="d334537e329">
+</td></tr><tr><td id="d347803e331">
 
 **Get help**
 
@@ -119,7 +121,7 @@ Enter a keyword for your issue. The chatbot returns a list of related knowledge 
 
 If you’re an anonymous user not logged in to the application, enter keywords for your issue. The chatbot returns a list of related knowledge articles that have been made public. If there are no matching articles that would help resolve the issue, you can choose to be transferred to a live agent.
 
-</td></tr><tr><td id="d334537e351">
+</td></tr><tr><td id="d347803e353">
 
 **Submit Request**
 
@@ -128,14 +130,14 @@ If you’re an anonymous user not logged in to the application, enter keywords f
 1.  Initiate submitting your request for one of the catalog items.
     -   If you’re using the virtual agent conversation without enabling NLU, select **Show Me Everything** and then select **Submit a request**.
     -   If you’re using NLU in your virtual agent conversation, enter an utterance. For example, open a request that identifies an associated NLU intent.
-2.  Select the catalog item. The Search Catalog Item topic block searches for the catalog item and displays a link based on your search. For more information about search catalog item, see [ITSM Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-virtual-agent.md)
+2.  Select the catalog item. The Search Catalog Item topic block searches for the catalog item and displays a link based on your search. For more information about search catalog item, see ITSM Virtual Agent
 
 **Note:** Wherever the topic is opened, the records display on the same portal.
 
 3.  Select the link displayed and exit the virtual agent if you don’t have any further request.
 
 
-</td></tr><tr><td id="d334537e400">
+</td></tr><tr><td id="d347803e402">
 
 **Create Case**
 
@@ -150,7 +152,7 @@ Creates a case from Virtual Agent. You need the following fields to create a cas
 -   consumer\_sys\_id
 The values of the fields can be empty. If the account, contact, and consumer fields are empty, the logged-in user details are populated. The topic block returns the variable case\_sys\_id from the topic block.
 
-</td></tr><tr><td id="d334537e430">
+</td></tr><tr><td id="d347803e432">
 
 **Update Case**
 
@@ -166,7 +168,7 @@ Updates a case from Virtual agent. You need the following two fields to update a
 -   enable\_product\_update - If set to true, the Add product information option is displayed. It updates the asset and model information.
 The topic block returns the variable case\_sys\_id
 
-</td></tr><tr><td id="d334537e467">
+</td></tr><tr><td id="d347803e469">
 
 **Log a complaint**
 
@@ -184,7 +186,7 @@ Select this option to create a complaint case from Virtual Agent. Provide a brie
 
 **Note:** This option is available with the [Case Playbook for Complaints](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-playbook-complaint-overview.md) application.
 
-</td></tr><tr><td id="d334537e522">
+</td></tr><tr><td id="d347803e524">
 
 **Request a callback**
 
@@ -201,5 +203,5 @@ Request a callback when the wait time to reach agents is long or agents are unav
 
 [Customer Service Virtual Agent conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-virtual-agent-chatbot.md)
 
-[Maximizing code reuse with topic blocks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/topic-blocks-overview.md)
+[bundle-convint.topic-blocks-overview]
 

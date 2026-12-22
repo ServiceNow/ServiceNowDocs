@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-tasks.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 3
 breadcrumb: [Integrating with Customer Project Management, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer tasks
@@ -98,7 +100,7 @@ Customers can create cases for projects and project tasks if they have been asso
 
 1.  Navigate to a Customer Project form or a Customer Project Task form.
 2.  Click **Create Case** in the Actions widget.
-3.  Fill in the fields on the Create Project Case record producer. The **Project** and **Project Task** fields are auto populated.
+3.  Fill in the fields on the Create Project Case record producer. If you're a contact on the project, the **Project** and **Project Task** fields are auto populated. Otherwise, the message `You can't create a case for this project. Select a different project or contact your administrator for help.` appears.
 4.  Click **Submit**.
 
  To create a case from the Case menu.
@@ -107,7 +109,7 @@ Customers can create cases for projects and project tasks if they have been asso
 2.  Fill in the fields on the Create Project Case record producer.
 3.  Click **Submit**.
 
- The Create Project Case record producer includes **Project** and **Project Task** fields. These fields are displayed if a customer has access to any of the project tasks. Project and project task selection is limited to the projects for the customer's account.
+ The Create Project Case record producer includes **Project** and **Project Task** fields. These fields are displayed if a customer has access to any of the project tasks. Project and project task selection is limited to the projects on which the customer is a project contact.
 
 </td></tr><tr><td>
 

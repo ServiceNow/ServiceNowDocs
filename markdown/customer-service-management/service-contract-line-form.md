@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/customer-service-management/ser
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Customer Contracts and Entitlements reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer contract line form

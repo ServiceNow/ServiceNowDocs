@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Configure, Task Intelligence for Customer Service, Machine learning solutions, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a Document Intelligence use case
@@ -139,7 +141,7 @@ Field Type
 
 The type of field \(for example, a text field or a check box option\).Field type is read-only if you add this field to a field group. The field type is whatever is designated for the group.
 
-Some field types convert the extracted value into a standard format. See [Data normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/data-normalization.md).
+Some field types convert the extracted value into a standard format. See .
 
 </td></tr><tr><td>
 

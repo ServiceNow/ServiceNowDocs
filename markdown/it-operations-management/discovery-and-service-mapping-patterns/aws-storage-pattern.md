@@ -11,6 +11,8 @@ last_updated: "2026-06-16"
 reading_time_minutes: 2
 keywords: [Amazon AWS Storage, AWS EBS, AWS storage volume, AWS discovery, AWS patterns, Storage pattern]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS Storage pattern-based discovery
@@ -57,12 +59,13 @@ The Amazon AWS - Storage \(LP\) pattern creates the following relationships and 
 |Block Endpoint \[cmdb\_ci\_endpoint\_block\]|Implement End Point To::Implement End Point From|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Availability Zone \[cmdb\_ci\_availability\_zone\]|Contains::Contained by|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 |Storage Volume \[cmdb\_ci\_storage\_volume\]|Hosted on::Hosts|AWS Datacenter \[cmdb\_ci\_aws\_datacenter\]|
+|Storage Volume \[cmdb\_ci\_storage\_volume\]|Hosted on::Hosts|AWS Outpost Infrastructure \[cmdb\_ci\_aws\_outpost\_infrastructure\]|
 
 |CI|Field|Referenced CI|
 |---|-----|-------------|
 |Key Value \[cmdb\_key\_value\]|Configuration item \[configuration\_item\]|Storage Volume \[cmdb\_ci\_storage\_volume\]|
 
-## AWS Tag discovery
+## AWS tag discovery
 
 The Amazon AWS - Storage \(LP\) pattern collects tags and populates them in the Key Value \[cmdb\_key\_value\] table.
 
@@ -73,4 +76,9 @@ The Amazon AWS - Storage \(LP\) pattern collects tags and populates them in the 
 |Configuration item \[configuration\_item\]|References the Storage Volume \[cmdb\_ci\_storage\_volume\] table.|
 
 **Parent Topic:**[AWS discovery using patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/data-discovered-aws-patterns.md)
+
+**Related topics**  
+
+
+[AWS Outpost pattern-based discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/aws-outpost-pattern.md)
 

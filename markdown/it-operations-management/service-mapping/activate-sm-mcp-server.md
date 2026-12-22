@@ -1,6 +1,6 @@
 ---
 title: Activate the CMDB MCP Server for Service Mapping tools
-description: Activate the CMDB MCP Server and configure the OAuth inbound integration so that external AI clients can connect to your ServiceNow instance and query application service data.
+description: Activate the CMDB MCP Server and configure the OAuth inbound integration so that external AI clients can connect to your ServiceNow instance and query service instance data.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/activate-sm-mcp-server.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [MCP Server, Service Mapping, activate, OAuth, MCP Server Console, Machine Identity Console]
 breadcrumb: [Service Mapping MCP tools, AI in Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Activate the CMDB MCP Server for Service Mapping tools
 
-Activate the CMDB MCP Server and configure the OAuth inbound integration so that external AI clients can connect to your ServiceNow® instance and query application service data.
+Activate the CMDB MCP Server and configure the OAuth inbound integration so that external AI clients can connect to your ServiceNow® instance and query service instance data.
 
 ## Before you begin
 
@@ -24,6 +26,7 @@ Before activating the CMDB MCP Server, confirm the following requirements are me
 -   You have MCP Platform Manager version 1.4 or later installed.
 -   You have the CMDB MCP Server \[sn\_cmdb\_mcp\_server\], version 1.1.1 or later, application installed.
 -   You have the roles required as described in [Configure roles for the Service Mapping MCP tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/sm-mcp-config-role-hierarchy.md).
+-   If the CMDB MCP Server isn't installed, see [Install the CMDB MCP Server for Service Mapping tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/install-sm-mcp-server.md).
 
 **Important:** The Service Mapping tools are added to the CMDB MCP Server only if com.sn.itom.sm.gen.ai was active when the CMDB MCP Server application was installed. If com.sn.itom.sm.gen.ai was activated after the application was installed, reinstall the CMDB MCP Server \[sn\_cmdb\_mcp\_server\] application to add the Service Mapping tool records.
 
@@ -33,7 +36,7 @@ Role required: admin assigned with the sn\_mcp\_server.admin role, and the oauth
 
 ## About this task
 
-The Service Mapping MCP tools are delivered as part of the CMDB MCP Server. Activating it exposes five read-only tools and one write tool that AI clients can use to query live application service data. The OAuth inbound integration for this server is auto-generated when the server is installed. You must locate this integration, verify its configuration, and add the redirect URL for the AI client before users can authenticate.
+The Service Mapping MCP tools are delivered as part of the CMDB MCP Server. Activating it exposes five read-only tools and one write tool that AI clients can use to query live service instance data. The OAuth inbound integration for this server is auto-generated when the server is installed. You must locate this integration, verify its configuration, and add the redirect URL for the AI client before users can authenticate.
 
 For detailed information, see [Service Mapping MCP tools](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/service-mapping-mcp-server.md)
 
@@ -75,7 +78,7 @@ For detailed information, see [Service Mapping MCP tools](https://raw.githubuser
 
 6.  Note the **Client ID** and **Client Secret** displayed on the integration record, and provide them to users along with the server URL so they can configure their AI client connections.
 
-    The server URL follows this format: `https://<instance>.service-now.com/sncapps/mcp-server/mcp/sn_cmdb_gen_ai_cmdb_mcp_server`
+    The MCP Server Console displays the server URL when you select the **CMDB MCP Server** tile. The URL follows this format: `https://<instance>.service-now.com/sncapps/mcp-server/mcp/<server_name>`
 
 
 ## Result

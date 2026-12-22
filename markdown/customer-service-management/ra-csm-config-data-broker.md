@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configuring the Recommended Actions application, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure force refresh for recommendations
@@ -88,15 +90,15 @@ Refreshes recommendations for all the active agent, when set to true. By default
 </td></tr></tbody>
 </table>7.  In the **When to trigger** drop-down, select one of the following.
 
-<table id="choicetable_eqc_b33_yfc"><thead><tr><th align="left" id="d88655e233">
+<table id="choicetable_eqc_b33_yfc"><thead><tr><th align="left" id="d90761e235">
 
 Option
 
-</th><th align="left" id="d88655e236">
+</th><th align="left" id="d90761e238">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d88655e242">
+</th></tr></thead><tbody><tr><td id="d90761e244">
 
 **Always**
 
@@ -104,7 +106,7 @@ Description
 
 Triggers the refresh every time there’s an update.
 
-</td></tr><tr><td id="d88655e251">
+</td></tr><tr><td id="d90761e253">
 
 **Conditional**
 

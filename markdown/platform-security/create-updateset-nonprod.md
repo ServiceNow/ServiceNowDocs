@@ -30,7 +30,7 @@ Trusted instance
 
 2.  Open the most recently created X.509 Certificate that was generated with the type **Trust Store Cert**.
 
-    You may need to add the **Created** field to the list to find the most recent record. See [Personal lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_PersonalLists.md).
+    You may need to add the **Created** field to the list to find the most recent record. See Personal lists.
 
 3.  Select **Export certificate to production**.
 
@@ -58,7 +58,7 @@ Trusted instance
 
 8.  Retrieve the update set in production.
 
-    See [Retrieve an update set](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/t_RetrieveAnUpdateSet.md) for details.
+    See  for details.
 
     **Important:** Repeat these steps for your second key pair. Remember that there’s a key for both the cm\_code\_attest and cm\_code\_signing cryptographic modules.
 

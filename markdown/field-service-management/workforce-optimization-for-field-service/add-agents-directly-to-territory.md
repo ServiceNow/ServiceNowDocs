@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure resources, Territory Planning, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add agents to a territory
@@ -28,11 +30,11 @@ Role required: sn\_fsm\_tp.territory\_resource\_manager, sn\_fsm\_tp.territory\_
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Field Service** &gt; **Territories**.
+1.  Navigate to **All** &gt; **Field Service** &gt; **Territory Planning** &gt; **Territory**.
 
 2.  From the territories list, open the territory for which you want to assign agents.
 
-3.  In the related list for the agent memberships, select **New**.
+3.  In the **Agent Memberships** related list, select **New**.
 
 4.  On the form, fill in the fields.
 

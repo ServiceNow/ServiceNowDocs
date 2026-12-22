@@ -1,6 +1,6 @@
 ---
-title: Require obfuscation of classic mobile app UI \[Updated in Security Center 1.3\]
-description: Use the glide.ui.m.blur\_ui\_when\_backgrounded property to obfuscate all fields from the snapshot as the image is saved during the backgrounding process.
+title: Require obfuscation of classic mobile app UI
+description: Use the glide.sg.blur\_ui\_when\_backgrounded property to blur the mobile app's UI when the app is moved to the background.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-classic-mobile-app-ui-obfuscation.html
 release: brazil
@@ -8,25 +8,21 @@ product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Authentication, Hardening settings, Platform Security]
+reading_time_minutes: 1
+breadcrumb: [Data protection, Hardening settings, Platform Security]
 ---
 
-# Require obfuscation of classic mobile app UI \[Updated in Security Center 1.3\]
+# Require obfuscation of classic mobile app UI
 
-Use the **glide.ui.m.blur\_ui\_when\_backgrounded** property to obfuscate all fields from the snapshot as the image is saved during the backgrounding process.
+Use the **glide.sg.blur\_ui\_when\_backgrounded** property to blur the mobile app's UI when the app is moved to the background.
 
-On Android devices, the Android operating system takes a screenshot for usage in the recent task menu when the application is sent to background. Users can also take manual screenshots of the application, which are stored publicly on the device.
+When the **glide.sg.blur\_ui\_when\_backgrounded** property is not set to `true`, the mobile app's UI remains visible in the app switcher after the app is moved to the background.
 
-On iOS devices, the iOS operating system also allows applications to save an image file. This file represents the last screen seen by the user when the application is sent to the background. While the intent is to provide a better user experience, it also creates a security risk because the images are saved as PNG image files.
+To remediate:
 
-**Note:** This setting or configuration is per instance basis so the user must connect to the instance with the property configured.
-
-To obfuscate all fields from the snapshot in the ServiceNow Classic app, see [Configure the blur app option to improve security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/t_BlurApp.md).
-
-## Example
-
-When you set this property to true, the background application is obfuscated for iOS devices, and blacked out for Android iOS devices.
+1.  Confirm that the current user has the `mobile_admin` role.
+2.  Navigate to `/sys_properties_list.do` on the instance.
+3.  Confirm that the **glide.sg.blur\_ui\_when\_backgrounded** property exists and is set to `true`.
 
 ## More information
 
@@ -64,14 +60,6 @@ Category
 
 </td></tr><tr><td>
 
-Purpose
-
-</td><td>
-
-To obfuscate all fields from the snapshot as the image is saved during the backgrounding process.
-
-</td></tr><tr><td>
-
 Recommended value
 
 </td><td>
@@ -80,23 +68,19 @@ true
 
 </td></tr><tr><td>
 
-Security risk rating
+Default value
 
 </td><td>
 
-2.4
+false
 
 </td></tr><tr><td>
 
-Functional impact
+Fallback value
 
 </td><td>
 
-If the **glide.ui.m.blur\_ui\_when\_backgrounded** property is set to true, the native apps use the parameter defined on the server to blur the screen when the app enters the background. -   It blurs the screenshots taken by iOS and Android when the app enters the background.
-
-**Note:** Enabling this setting can prevent users from taking screenshots of the classic mobile app, which may be desirable for support purposes.
-
--   The user experience may be adversely affected because they would not be able to see the content when the app is sent to background.
+false
 
 </td></tr><tr><td>
 
@@ -104,10 +88,27 @@ Security risk
 
 </td><td>
 
-\(Medium\) A compromised \(jailbroken\) device would enable an attacker to have full access to the file system, with access those files/snapshots with sensitive information embedded in them.
+-   Severity score: 2.4
+-   CVSS rating: Low
+-   Security risk details: Screen content remains visible in the app switcher when a user switches to another app, which can expose confidential business data or personally identifiable information \(PII\).
+
+</td></tr><tr><td>
+
+Functional impact
+
+</td><td>
+
+When the **glide.sg.blur\_ui\_when\_backgrounded** property is set to `true`, the ServiceNow mobile application blurs its screen content when the app is moved to the background.
+
+ -   On iOS devices, the content is blurred in the app switcher.
+-   On Android devices, the content is blurred in the app switcher. Screen sharing, screen recording, and screenshots are also blocked, so shared or recorded screens appear black.
+
+ This property doesn't control Intune-managed ServiceNow mobile apps, which are governed by the data protection policies in the Intune console.
+
+ To revert the behavior for all users, set the property to `false`. To revert it for specific users only, create a mobile property record named `exemptedRoles-glide.sg.blur_ui_when_backgrounded` and enter a comma-separated list of roles in its **Value** field. Users who hold any of those roles receive the opposite of the property's value.
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
-**Parent Topic:**[Authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-authentication.md)
+**Parent Topic:**[Data protection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-data-protection.md)
 

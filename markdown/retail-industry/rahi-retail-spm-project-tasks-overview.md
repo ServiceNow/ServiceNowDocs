@@ -9,6 +9,9 @@ last_updated: "2026-09-17"
 reading_time_minutes: 5
 keywords: [OCRR, project task, customer project, App SPM Retail]
 breadcrumb: [Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Project tasks in Retail

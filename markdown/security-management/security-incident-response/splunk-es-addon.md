@@ -1,6 +1,6 @@
 ---
-title: Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES
-description: The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk to ServiceNow security incident. For detailed instructions on downloading and installing the Addon, follow the steps outlined in this guide.
+title: Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES
+description: The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk to ServiceNow security incident.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/splunk-es-addon.html
 release: brazil
@@ -11,17 +11,27 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Security Operations Event Ingestion Addon for Splunk ES]
 breadcrumb: [Splunk Enterprise Security event ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Setup ServiceNow Security Operations Event Ingestion Addon for Splunk ES
+# Setup ServiceNow Security Operations Event Ingestion add-on for Splunk ES
 
-The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk to ServiceNow security incident. For detailed instructions on downloading and installing the Addon, follow the steps outlined in this guide.
+The ServiceNow Security Operations Event Ingestion Add-on for Splunk ES enables seamless integration between Splunk and ServiceNow Security Operations, allowing you to send security-related events from Splunk to ServiceNow security incident.
 
 ## Before you begin
 
 Verify that you have installed the application for this integration from the ServiceNow Store prior to installing the addon plugin from splunkbase that is required for manual event ingestion. If you have not installed the application for the integration from the ServiceNow Store, see [Install and configure the ServiceNow application for the Splunk Enterprise Event Ingestion integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/splunk-event-ingest-install-and-configure.md) and follow the instructions to install it.
 
 Role required: ServiceNow AI Platform administrator \(admin\)
+
+**Note:**
+
+-   For Basic Authentication, users need the list\_storage\_passwords capability in Splunk.
+-   For OAuth, users need the list\_storage\_passwords and edit\_storage\_passwords capabilities.
+-   The Splunk admin role has these capabilities by default.
 
 ## About this task
 

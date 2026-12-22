@@ -8,7 +8,7 @@ product: Telecommunications Network Inventory
 classification: telecommunications-network-inventory
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Reference, Telecommunications Network Inventory]
 ---
 
@@ -98,11 +98,19 @@ Categories:-   Owned: Indicates that these numbers are owned by your organizatio
 
 </td></tr><tr><td>
 
-Carrier
+Carrier \(telephone number block\)
 
 </td><td>
 
 Name of the telecommunications company or service provider that owns and manages a range of telephone numbers within a block. They allocate the numbers to the customers and handle the routing of calls that are related to those numbers.
+
+</td></tr><tr><td>
+
+Telephone Number Carrier
+
+</td><td>
+
+Telecommunications company or service provider of this individual telephone number. This field is optional. Use it when the carrier of a number differs from the carrier of its block, for example for a ported-in or ported-out number. Numbers that belong to a block have this field empty by default. The carrier for those numbers comes from the block.
 
 </td></tr><tr><td>
 

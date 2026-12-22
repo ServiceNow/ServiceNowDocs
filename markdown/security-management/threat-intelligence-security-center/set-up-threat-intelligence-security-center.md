@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [set up TISC, TISC setup, prerequisites]
 breadcrumb: [Configure, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Set up Threat Intelligence Security Center
@@ -47,7 +49,7 @@ The following roles are required for configuration and verification of the expec
     -   Configures Threat Score Calculator using required criteria for automatic calculation of Threat Score of observables. For more information, see [Define Threat Score Calculator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/threat-score-calculator.md).
     -   Configures required Taxonomies and Taxonomy Values. For more information, see [Creating Taxonomies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/create-taxonomies.md).
     -   Configure the MITRE-ATT&amp;CK repository relevant to your organization. For more information, see [MITRE-ATT&amp;CK repository](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/tisc-mitre-att-ck-framework-overview.md).
-**Note:** As a sn\_sec\_tisc.admin, you can also assign the sn\_sec\_tisc.analyst role.
+**Important:** As a sn\_sec\_tisc.admin, you can also assign the sn\_sec\_tisc.analyst role. Users with the sn\_sec\_tisc.admin, sn\_sec\_tisc.integration\_write, or sn\_sec\_tisc.rules\_write role can add or edit scripts in the script fields of enrichment integrations and threat score calculator rules. Scripts run on your instance, so assign these roles only to trusted users.
 
 -   The sn\_sec\_tisc.analyst role performs the following tasks:
     -   Views the overview of intelligence data in the TISC Home page. For more information, see [TISC Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/threat-intelligence-security-center/view-threat-intelligence-security-center-homepage.md).

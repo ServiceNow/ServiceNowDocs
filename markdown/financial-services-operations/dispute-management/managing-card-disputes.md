@@ -1,6 +1,6 @@
 ---
-title: Managing dispute service requests
-description: Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, as well as non-card ACH transactions, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
+title: Managing card disputes
+description: Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/dispute-management/managing-card-disputes.html
 release: brazil
@@ -9,14 +9,16 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Managing dispute service requests
+# Managing card disputes
 
-Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, as well as non-card ACH transactions, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
+Dispute management enables agents to create dispute cases for both personal and business debit and credit card accounts, and automate the process of dispute routing and fraud-related activities. Learn how agents initiate, investigate, and resolve dispute cases for personal and commercial customers.
 
-By using the dispute service case and its associated tasks, you can manage dispute cases for your customers. Customers can dispute a transaction on their account due to several reasons, such as:
+By using the dispute service case and its associated tasks, you can manage dispute cases for your customers. Customers can dispute a transaction on their card account due to several reasons, such as:
 
 -   Unauthorized transactions
 -   Fraudulent activities
@@ -36,7 +38,7 @@ The tasks assigned to a dispute case are determined by the information or decisi
 
 To resolve cases, agents perform various activities such as performing investigations, and initiating chargebacks for the tasks assigned to them. Both the case and its tasks are assigned to the assignment groups or agents by using assignment rules.
 
-For more information, see [Overview of the Dispute Management workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management-workflows.md).
+For more information, see [Overview of the Dispute Management workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management-workflows.md).
 
 ## Financial adjustments
 
@@ -48,22 +50,22 @@ In Financial Services Operations, the Financial adjustments depend on the polici
 
 In addition to regular SLAs in the dispute management workflow, the Dispute Content Pack for US Regulations is available to enable issuers in the United States to track Service Level Agreement \(SLA\) due dates that align with regulatory guidelines.
 
-For more information, see [Dispute Content Pack for US Regulations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-content-pack-for-us-regulation-landing-page.md).
+For more information, see [Exploring the Dispute Content Pack for US Regulations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-dispute-content-pack-for-us-regulation.md).
+
+## Card data security
+
+Where card data security is a concern, [Card Data Security](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/exploring-card-data-security.md) tokenizes primary account numbers \(PANs\) and PAN-related documents associated with a dispute case, so that Dispute Management does not store or transmit an untokenized PAN. Card Data Security only applies to card disputes.
 
 ## Dashboards
 
 ServiceNow® Performance Analytics give service owners insight into how the team and business are performing. A dashboard with customizable views is available for Card Operations Dispute Management. For more information, see [Dispute Management dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/card-operations-dashboard.md).
 
--   **[Overview of the Dispute Management workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management-workflows.md)**  
-ServiceNow® Dispute Management enables efficient card and non-card transaction dispute resolution, enhanced compliance, and streamlined customer experiences.
--   **[About dispute intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-intake-overview.md)**  
-The dispute intake process is designed to capture the relevant information required for capturing dispute details. This can be through the customer or consumer service portal, agent workspace, or via Disputes intake via Virtual Agent.
--   **[Review a dispute from portal or workspace intake](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-a-dispute-from-cardholder-intake.md)**  
-Review dispute cases that customers submit through the dispute intake portal, or that contributors create in the intake workspace.
--   **[Managing Disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/managing-disputes.md)**  
-Create and manage dispute cases with various integrations such as Visa, Mastercard, or without any integrations.
--   **[Close a card dispute](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/closure-dispute-case.md)**  
-After you have completed all tasks in a card dispute case, you can add final details and close the case in the Closure playbook stage.
+-   **[Visa disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/visa-disputes.md)**  
+Visa card dispute management connects agents directly to Visa Resolve Online \(VROL\), enabling chargebacks and pre-arbitration and arbitration through Visa APIs.
+-   **[Mastercard disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/mastercard-disputes.md)**  
+Process Mastercard card disputes with a direct connection to Mastercom, so agents can file chargebacks and work second presentments, pre-arbitration, and arbitration through Mastercard APIs.
+-   **[Card disputes without network integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/work-dispute-case.md)**  
+Work on a dispute case to review case information, ensure that any outstanding tasks are completed, and resolve the service request.
 
-**Parent Topic:**[Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management.md)
+**Parent Topic:**[Process card and non-card disputes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management.md)
 

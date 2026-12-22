@@ -1,35 +1,35 @@
 ---
-title: Financial Services Operations banking applications
-description: Improve productivity with the Financial Services Operations banking suite of applications by reducing manual processes, information silos, and communication failures.
+title: Using banking applications
+description: Work cases and tasks in the FSO banking applications to resolve customer requests with fewer manual steps, information silos, and communication gaps.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/financial-services-operations/fso-banking-overview.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [Financial Services Operations \(FSO\)]
+breadcrumb: [Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Financial Services Operations banking applications
+# Using banking applications
 
-Improve productivity with the Financial Services Operations banking suite of applications by reducing manual processes, information silos, and communication failures.
+Work cases and tasks in the FSO banking applications to resolve customer requests with fewer manual steps, information silos, and communication gaps.
 
--   **[Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/agentic-contact-center-for-banking-landing.md)**  
-Agentic Contact Center for Banking equips bank customer service representatives with AI-powered workspaces for handling customer calls and reviewing customer profiles—saving on research time, minimizing application switching, and improving the quality of customer interactions.
--   **[Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/dispute-management.md)**  
-Dispute management helps agents create dispute cases for both personal and business debit and credit card accounts, as well as non-card \(ACH\) transactions, and automate the process of dispute routing and fraud-related activities.
--   **[Financial Services Card Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-card-operations/card-ops-landing-page.md)**  
-With Financial Services Card Operations, streamline, digitize, and automate the card operations from the front to back office in your financial institution, so that credit card applications and card transaction disputes can be quickly processed.
--   **[Financial Services Deposit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-deposit-operations/fso-deposit-ops-landing-page.md)**  
-ServiceNow® Financial Services Business Deposit Operations and Financial Services Personal Deposit Operations are a pair of applications in ServiceNow® Financial Services Deposit Operations that enable your financial organization to digitize end-to-end management of origination, servicing, and closure of deposit accounts.
--   **[Financial Services Loan Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-loan-operations/loan-ops-landing-page.md)**  
-The ServiceNow® Financial Services Loan Operations application is a solution in Financial Services Operations that supports personal and business loans. This solution enables your financial organization to quickly resolve customer-initiated requests and system-generated exceptions around loan servicing and can help you transform your middle and back-office loan operations.
--   **[Financial Services Payment Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/payment-ops-landing-page.md)**  
-With ServiceNow® Financial Services Payment Operations, streamline, automate, and future-proof the payment operations in the front, middle, and back office of your financial institution. The application supports both personal and business payment inquiries, claims, and debits.
--   **[Financial Services Treasury Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-treasury-operations/fso-treasury-ops-landing-page.md)**  
-The ServiceNow® Financial Services Treasury Operations application is a solution in Financial Services Operations that enables financial organizations to digitize the end-to-end onboarding of treasury products through automated workflows.
--   **[Intelligent Servicing for Fraud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/intelligent-servicing-for-fraud/intelligent-servicing-for-fraud-landing-page.md)**  
-With ServiceNow® Intelligent Servicing for Fraud, you can create cases for suspicious fraud alerts from an alert detection system, a fraud case reported by a customer, or an external source such as a law enforcement agency or a regulator.
+The banking applications cover cards, deposits, loans, payments, treasury, fraud, and the contact center. Select the application for the work that you do to find the tasks for your role.
 
-**Parent Topic:**[Financial Services](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/fso-overview.md)
+-   **[Manage credit card service requests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-card-operations/managing-credit-card-service-case-tasks.md)**  
+By using the credit card service case and associated tasks, you can manage credit card service requests that you receive from your customers for your financial institution.
+-   **[Using Financial Services Deposit Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-deposit-operations/using-deposit-ops.md)**  
+Learn how branch workers and agents use the Financial Services Deposit Operations application to initiate, research, and resolve the deposit service cases.
+-   **[Using Intelligent Servicing for Fraud](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/intelligent-servicing-for-fraud/using-intelligent-servicing-for-fraud.md)**  
+Learn how fraud agents and managers use the Intelligent Servicing for Fraud application to initiate, investigate, and resolve fraud cases.
+-   **[Using Financial Services Loan Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-loan-operations/using-loan-ops.md)**  
+Learn how requesters, contributors, and agents use the Financial Services Loan Operations application to initiate, research, and resolve the loan service requests and system-generated exceptions.
+-   **[Using Financial Services Payment Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-payment-operations/using-payment-operations.md)**  
+Learn how branch workers and agents use the Financial Services Payment Operations application to submit and manage payment inquiry requests, claims and debit approvals.
+-   **[Using Financial Services Treasury Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/financial-services-treasury-operations/using-treasury-ops.md)**  
+Learn how contributors and agents use the Financial Services Treasury Operations application to initiate, research, and resolve the treasury cases.
+
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 

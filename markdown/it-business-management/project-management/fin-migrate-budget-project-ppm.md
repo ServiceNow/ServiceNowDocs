@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migrate budget of active projects to Next Experience
@@ -26,15 +28,15 @@ Role required: it\_project\_manager
 
 2.  Migrate baselines using one of the following options.
 
-<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d203523e87">
+<table id="choicetable_v4j_f5z_d1c"><thead><tr><th align="left" id="d208445e89">
 
 Choice
 
-</th><th align="left" id="d203523e90">
+</th><th align="left" id="d208445e92">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d203523e96">
+</th></tr></thead><tbody><tr><td id="d208445e98">
 
 **Using list actions**
 
@@ -45,7 +47,7 @@ Description
 3.  On the migrate budget confirmation window, select **OK**.
 
 
-</td></tr><tr><td id="d203523e126">
+</td></tr><tr><td id="d208445e128">
 
 **Using related links**
 
@@ -56,7 +58,7 @@ Description
 3.  On the migrate budget confirmation window, select **OK**.
 
 
-</td></tr><tr><td id="d203523e153">
+</td></tr><tr><td id="d208445e155">
 
 **Activate a scheduled job**
 

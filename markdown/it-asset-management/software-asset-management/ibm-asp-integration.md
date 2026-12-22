@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Software Asset Management publisher pack for IBM, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Client Value Acceleration \(CVA\) integrations for IBM
@@ -58,7 +60,7 @@ If you are integrating the IBM publisher pack with Anglepoint, you must also com
 -   Set up the Anglepoint Elevate platform.
 
 -   **[Virtualization technologies and public cloud platforms supported by IBM Authorized SAM Provider \(ASP\) integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/supported-virtualization-technologies-iasp-integrations.md)**  
-IBM ASP integrations support IBM licensing in VMware vSphere Nutanix, and IBM LPAR infrastructures.These integrations also support IBM licensing in public cloud environments that are owned and managed by AWS, Microsoft Azure, and Google Cloud Platform \(GCP\).
+IBM ASP integrations support IBM licensing in VMware vSphere, Nutanix Acropolis Hypervisor \(AHV\), and IBM LPAR infrastructures.These integrations also support IBM licensing in public cloud environments that are owned and managed by AWS, Microsoft Azure, and Google Cloud Platform \(GCP\).
 -   **[Licensing for IBM Cloud Paks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/licensing-ibm-cloud-paks.md)**  
 When you integrate the Software Asset Management publisher pack for IBM with Software Asset Management providers that are authorized to participate in the IBM Client Value Acceleration \(CVA\) Program, the Software Asset Management application supports licensing rules for IBM Cloud Paks.
 -   **[IBM reconciliation for IBM Authorized SAM Provider \(ASP\) integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/ibm-reconciliation-iasp-integrations.md)**  
@@ -73,8 +75,10 @@ View the highest daily sub-capacity and full capacity Processor Value Unit \(PVU
 View the breakdown for the highest daily usage of your IBM software products by physical host based on both the edition and license metric of each product.
 -   **[View product classifications for your IBM components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/view-product-classifications-ibm-components.md)**  
 View the product classifications for all IBM components that are installed in your environment. These product classifications enable you to track and manage licensing for your IBM components.
--   **[Specify VMMs for IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md)**  
-Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you want to track IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
+-   **[Specify virtual machine managers for IBM licenses](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/specify-vm-managers-anglepoint-integration.md)**  
+Specify the virtual machine managers \(VMMs\), such as VMware vCenter Servers and IBM Hardware Management Consoles \(HMCs\), for which you are tracking IBM licenses. You can track licenses for IBM software that is discovered within these specified VMMs only.
+-   **[vCPU sampling for IBM sub-capacity licensing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/ibm-vcpu-sampling.md)**  
+The IBM License Compliance for Software Asset Management application samples the vCPU data of your virtual machines \(VMs\) and logical partitions \(LPARs\) every 30 minutes. It does this for VMware vSphere, IBM LPAR, Nutanix AHV, and public cloud environments. These samples feed the daily peak and high-water mark calculations for IBM sub-capacity licensing.
 -   **[Deduplicating IBM software installations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/deduplicating-ibm-software-installations.md)**  
 To manage your IBM licenses, you can integrate the IBM publisher pack with an Authorized SAM Provider \(ASP\), IBM License Metric Tool \(ILMT\), or BigFix Inventory. If you are switching between an ASP integration and either an ILMT or BigFix Inventory integration, you can deduplicate software installations that have the same edition, version, and language but are discovered through different sources.
 -   **[Enable IBM reconciliation for specific domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/enable-domain-recon-anglepoint-integration.md)**  

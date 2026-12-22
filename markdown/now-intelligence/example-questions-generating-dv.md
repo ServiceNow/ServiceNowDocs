@@ -6,8 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/example-questi
 release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
+keywords: [data visualization generation, example questions, Now Assist Panel]
 breadcrumb: [Generate visualizations, Platform Analytics in the ServiceNow Otto panel, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Guidelines and example questions

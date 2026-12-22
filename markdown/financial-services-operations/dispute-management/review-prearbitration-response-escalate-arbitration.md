@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
-breadcrumb: [Chargeback, Processing a Mastercard dispute, Resolving disputes with Mastercard, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Mastercard transaction processing, Mastercard disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Review pre-arbitration response and escalate to arbitration
@@ -68,15 +70,15 @@ If Card Data Security is installed and configured, **Attachments** in the contex
     -   When integrated with Mastercard's Mastercom APIs, the system automatically compresses multiple attachments into a single zip file. It also validates attached files against Mastercard requirements for file type and size, and alerts you when any attachment doesn’t meet Mastercard requirements. For more information, see [Mastercard document requirements](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/mastercard-image-and-document-requirements.md).
 12. Select one of the following options from the **Response outcome** drop-down.
 
-<table id="choicetable_c3f_zll_wfc"><thead><tr><th align="left" id="d38048e335">
+<table id="choicetable_c3f_zll_wfc"><thead><tr><th align="left" id="d38745e337">
 
 Option
 
-</th><th align="left" id="d38048e338">
+</th><th align="left" id="d38745e340">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d38048e344">
+</th></tr></thead><tbody><tr><td id="d38745e346">
 
 **Unresolved**
 
@@ -96,7 +98,7 @@ The next task [Review arbitration response](https://raw.githubusercontent.com/Se
 -   **No** to end the chargeback, then the transaction moves to the Financial adjustments 2. The task is then marked as Complete.
 
 
-</td></tr><tr><td id="d38048e425">
+</td></tr><tr><td id="d38745e427">
 
 **Resolved**
 

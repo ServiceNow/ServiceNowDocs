@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-08"
 reading_time_minutes: 2
 breadcrumb: [WhatsApp Cloud API, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure Conversational Integration with WhatsApp \(WhatsApp Cloud API\)
@@ -30,17 +33,21 @@ This task provides the general steps to integrate the WhatsApp messaging app wit
 
 2.  [Set up Conversational Integration with WhatsApp](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-setup.md).
 
-3.  [Capturing information from a user in a WhatsApp chat conversation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-capture-info.md).
+3.  [Enable the authenticated user flow for WhatsApp](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/enable-direct-whatsapp-authenticated-flow.md).
 
-4.  [Close idle WhatsApp chat conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-open-conv.md).
+4.  [Capturing information from a user in a WhatsApp chat conversation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-capture-info.md).
 
-5.  [Integrate WhatsApp with other ServiceNow applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-integrating-apps.md).
+5.  [Close idle WhatsApp chat conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-open-conv.md).
+
+6.  [Integrate WhatsApp with other ServiceNow applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-integrating-apps.md).
 
 
 -   **[Install Conversational Integration with WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-install.md)**  
 Install the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) so that your business can interact with requesters on the WhatsApp app. The application includes demo data and installs related ServiceNow Store applications and plugins if they are not already installed.
 -   **[Set up Conversational Integration with WhatsApp \(WhatsApp Cloud API\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-setup.md)**  
-Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNowVirtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or live agent.
+Set up the Conversational Integration with WhatsApp \(WhatsApp Cloud API\) application so that you can engage requesters in bot conversations. Integrating with ServiceNow Virtual Agent enables you to interact on WhatsApp chat with a Virtual Agent or Live Agent.
+-   **[Enable the authenticated user flow for WhatsApp](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/enable-direct-whatsapp-authenticated-flow.md)**  
+Enable the authenticated user flow so that requesters can sign in with their ServiceNow account from a WhatsApp conversation.
 -   **[Set the URL navigation for WhatsApp chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-urlnav.md)**  
 When agents share links in their WhatsApp chat conversations, customize the portal that those links point to. For example, you can configure links to point to your brand’s portal, or to the ServiceNow portal.
 -   **[Closing idle WhatsApp chat conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/messg-direct-whatsapp-open-conv.md)**  

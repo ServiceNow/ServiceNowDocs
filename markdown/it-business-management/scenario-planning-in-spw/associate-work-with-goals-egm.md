@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Manage portfolio plan goals, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Align a planning item with goals or targets
@@ -34,15 +36,15 @@ You can create goal or target relationships with a custom planning item from the
 
 1.  Open the Goal/Target Relationship form using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d161581e82">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d164768e84">
 
 Option
 
-</th><th align="left" id="d161581e85">
+</th><th align="left" id="d164768e87">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d161581e91">
+</th></tr></thead><tbody><tr><td id="d164768e93">
 
 **From the Align work window**
 
@@ -65,7 +67,7 @@ You can search for the required planning items by applying filter on the Name co
 
 For a description of the field values, see [Goal/Target Relationship form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/scenario-planning-in-spw/goal-relationship-form-egm.md).
 
-</td></tr><tr><td id="d161581e182">
+</td></tr><tr><td id="d164768e184">
 
 **From the Planning items or Other items tab**
 

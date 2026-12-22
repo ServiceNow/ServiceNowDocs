@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-20"
 reading_time_minutes: 3
 breadcrumb: [Discovery behaviors, Advanced Discovery configuration, Configuring Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Discovery behavior

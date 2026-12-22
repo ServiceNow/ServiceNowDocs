@@ -1,28 +1,29 @@
 ---
-title: Enable HTML Sanitizer \[Updated in Security Center 1.3\]
-description: Use the glide.html.sanitize\_all\_fields property to enable the HTMLSanitizer script include, which sanitizes HTML input based on exclusion listed and inclusion listed attributes configured in a script.
+title: Enable HTML Sanitization
+description: Use the glide.html.sanitize\_all\_fields property to control sanitization of HTML fields at a global level from a backend Java context.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-html-sanitizer.html
 release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-22"
+reading_time_minutes: 2
 breadcrumb: [Validation, sanitization, and encoding, Hardening settings, Platform Security]
 ---
 
-# Enable HTML Sanitizer \[Updated in Security Center 1.3\]
+# Enable HTML Sanitization
 
-Use the **glide.html.sanitize\_all\_fields** property to enable the HTMLSanitizer script include, which sanitizes HTML input based on exclusion listed and inclusion listed attributes configured in a script.
+Use the **glide.html.sanitize\_all\_fields** property to control sanitization of HTML fields at a global level from a backend Java context.
 
-The field types available with dictionary/fields include HTML and Translated HTML. These HTML input fields enable users to write HTML formatted input, for example:
+If the **glide.html.sanitize\_all\_fields** property is not set to the recommended value of **true**, the instance is open to cross-site scripting \(XSS\) attacks in HTML fields.
 
-`<h1>Test</h1>`, using the most basic HTML tags such as `<img>`, `<a href …>`, and `<iframe>`.
+To configure this property:
 
-It can open a door for a malicious attacker to inject malicious vector with HTML tags such as:
+1.  Navigate to `/sys_properties_list.do` on the instance.
+2.  Set the **glide.html.sanitize\_all\_fields** property to **true**.
 
-`[<IMG SRC=" &#14; JavaScript:alert('XSS');">][<IMG onmouseover="alert('xss')">],[a href="" onclick=alert(/xss/)]`.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -60,14 +61,6 @@ Category
 
 </td></tr><tr><td>
 
-Purpose
-
-</td><td>
-
-Prevents application against cross site scripting and HTML injection attacks
-
-</td></tr><tr><td>
-
 Recommended value
 
 </td><td>
@@ -84,11 +77,11 @@ true
 
 </td></tr><tr><td>
 
-Security risk rating
+Fallback value
 
 </td><td>
 
-8.8
+false
 
 </td></tr><tr><td>
 
@@ -96,7 +89,13 @@ Functional impact
 
 </td><td>
 
-This remediation enforces HTML-output encoding mechanism before the user data is rendered back to the user. If customer has any customization that involves rendering of the HTML attribute or content data, then there is a functionality impact.
+When the **glide.html.sanitize\_all\_fields** property is set to **true**, HTML is sanitized when content is saved in every HTML-type field that doesn't have its **html\_sanitize** dictionary attribute set to **false**. A field that defines an **html\_sanitize\_config** dictionary attribute is sanitized with that configuration, regardless of the property's value. Translated HTML fields, such as the text field of knowledge articles, are governed by the **glide.translated\_html.sanitize\_all\_fields** property instead.
+
+ Markup outside the sanitizer policy, such as iframe elements, inline event handlers, and script elements, is removed from newly saved content. Previously stored content isn't changed.
+
+ The property can be saved only with the value **true**, and its record can't be deleted, so the change can't be reversed. Before you change the property in production, test rich text editing and saving on HTML-type fields in a non-production instance. Also test any integration that writes HTML into those fields.
+
+ To exempt an individual field afterward, set its **html\_sanitize** dictionary attribute to **false**.
 
 </td></tr><tr><td>
 
@@ -104,7 +103,9 @@ Security risk
 
 </td><td>
 
-\(High\) User input should be securely treated when the data is being stored and processed on the application.This reduces client-side cross-site scripting attacks by output encoding the data.
+-   Severity score: 5.4
+-   CVSS rating: Medium
+-   Security risk details: An XSS vulnerability can make it easy for an attacker to escalate privileges to higher roles, such as admin.
 
 </td></tr><tr><td>
 
@@ -127,7 +128,7 @@ References
  [HTML sanitizer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/c_HTMLSanitizer.md)
 
 </td></tr></tbody>
-</table>To learn more about adding or creating a system property, see [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md).
+</table>To learn more about adding or creating a system property, see .
 
 **Parent Topic:**[Validation, sanitization, and encoding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/validation-sanitization-encoding.md)
 

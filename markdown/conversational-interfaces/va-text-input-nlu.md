@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [Virtual Agent, Designer, Text, user input, control, node, string]
 breadcrumb: [User input controls for NLU, Virtual Agent Designer interface reference, NLU reference, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Text user input control for NLU

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Business Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a product case from Business Portal
@@ -58,7 +60,7 @@ Consumer
 
 </td><td>
 
-The name of the consumer for this case. **Note:** This field is active only when the Customer Data Models for B2B2C plugin is installed. Once Account is selected, only consumers belonging to the account are displayed.
+The name of the consumer for this case. **Note:** This field is active only when the CRM B2B2C Entities plugin is installed. Once Account is selected, only consumers belonging to the account are displayed.
 
 </td></tr><tr><td>
 

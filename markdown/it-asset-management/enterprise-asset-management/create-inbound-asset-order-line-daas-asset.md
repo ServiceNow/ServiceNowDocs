@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing inbound asset orders for requested DaaS assets, Enterprise Asset Management for Providers, Industry-specific EAM solutions, Enterprise Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an inbound asset order line for a requested Device as a Service \(DaaS\) asset
@@ -26,15 +28,15 @@ Role required: sn\_eam\_provider.provider\_asset\_manager
 
 2.  Open the Inbound asset order lines list.
 
-<table id="choicetable_my1_vjg_bhc"><thead><tr><th align="left" id="d186007e80">
+<table id="choicetable_my1_vjg_bhc"><thead><tr><th align="left" id="d189530e82">
 
 Navigation option
 
-</th><th align="left" id="d186007e83">
+</th><th align="left" id="d189530e85">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d186007e89">
+</th></tr></thead><tbody><tr><td id="d189530e91">
 
 **Provider inbound asset order**
 
@@ -45,7 +47,7 @@ Procedure
 3.  On the inbound asset order record, select the **Inbound asset order lines** tab.
 
 
-</td></tr><tr><td id="d186007e122">
+</td></tr><tr><td id="d189530e124">
 
 **Provider inbound asset order line**
 

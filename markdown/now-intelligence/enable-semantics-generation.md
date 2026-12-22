@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [Query Generation, semantic generation, Semantic Table Configuration]
 breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Enable semantic generation for tables in the semantic layer
@@ -15,8 +18,6 @@ breadcrumb: [Configure, Query Generation, ServiceNow Otto for Platform Analytics
 Tables can be included in the semantic table configuration but have semantic generation turned off. Enable semantic generation to include that table in Query Generation. Deactivate irrelevant data to improve results.
 
 ## Before you begin
-
-Query Generation must be activated, and the desired table must have a Semantic Table Configuration record. For more information, see [Query Generation skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/enable-query-generation.md) and [Add a table to the semantic data layer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/add-table-semantic-layer.md).
 
 **Important:** If you want to add a database view to the semantic layer, you must be working in the same application scope as the database view.
 
@@ -26,7 +27,7 @@ Role required: sn\_query\_gen.admin or higher
 
 When a query is generated, the system searches for tables and table columns by looking through the Entities \[sn\_query\_gen\_entity\] and Dimensions \[sn\_query\_gen\_dimension\] tables. It selects a limited set to provide as context for the language model that creates your query. By turning off unused Entities or Dimensions, you help the system focus on the most important data, which makes your queries more accurate and useful.
 
-On the other hand, sometimes a table or table hierarchy is included in the Semantic Table Configuration \[sn\_query\_gen\_table\_config\] table, but semantic generation is deactivated. For example, some CMDB tables are supported by default but have semantic generation disabled. In this case, the performance impact of including these tables can be significant, and you have the option of turning semantic generation on for these tables only if you're sure that you want to. You could also turn semantic generation on and off for a table to test its performance impact, for example.
+On the other hand, sometimes a table or table hierarchy is included in the Semantic Table Configuration \[sn\_query\_gen\_table\_config\] table, but semantic generation is deactivated. For example, some CMDB tables are supported by default but have semantic generation disabled. In this case, the performance impact of including these tables can be significant. You have the option of turning semantic generation on for these tables only if you're sure that you want to. You could also turn semantic generation on and off for a table to test its performance impact, for example.
 
 You can control semantic generation at different levels of granularity depending on whether you control it through the Semantic Table Configurations, Entities, or Dimensions tables, as follows:
 

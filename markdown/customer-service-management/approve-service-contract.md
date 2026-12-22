@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve a service contract
@@ -30,7 +32,7 @@ Role required: sn\_customerservice\_manager or admin
 
 5.  Click one of the following options.
 
-<table id="choicetable_i13_3fn_55"><tbody><tr><td id="d274339e108">
+<table id="choicetable_i13_3fn_55"><tbody><tr><td id="d284398e110">
 
 **Approve**
 
@@ -38,7 +40,7 @@ Role required: sn\_customerservice\_manager or admin
 
 The review state changes to **Approved** on the Approvals list.
 
-</td></tr><tr><td id="d274339e120">
+</td></tr><tr><td id="d284398e122">
 
 **Reject**
 
@@ -51,5 +53,5 @@ The review state changes to **Rejected** on the Approvals list. If you reject a 
 **Related topics**  
 
 
-[Contract Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/c_ContractManagement.md)
+[bundle-itsm.c_ContractManagement]
 

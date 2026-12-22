@@ -9,6 +9,8 @@ last_updated: "2026-11-16"
 reading_time_minutes: 1
 keywords: [prerequisites, dependencies, FHIR spoke]
 breadcrumb: [EMR Provider Directory Sync, Healthcare Integrations, Healthcare and Life Sciences]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Prerequisites for the FHIR integration
@@ -37,7 +39,7 @@ The EMR Provider Directory Sync writes to tables owned by several Healthcare Ope
     -   Customer Service Management \(`sn_customerservice`\) — owns the related-party configuration used for the care-team-member responsibility.
 3.  Confirm that the HL7 FHIR Spoke's `HL7 FHIR` Connection &amp; Credential Alias is configured with valid credentials for your FHIR server.
 
-    See [Configure the HL7 FHIR connection and credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/fhir-spoke-activate.md).
+    See [Connect the HL7 FHIR Spoke to Epic](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/fhir-spoke-activate.md).
 
 4.  Confirm that the administrator who will operate the sync has the `sn_hco.admin` role, which grants the `sn_hcls_emr_sync.admin` role through inheritance.
 

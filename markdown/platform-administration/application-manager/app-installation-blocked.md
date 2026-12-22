@@ -10,6 +10,8 @@ topic_type: topic
 last_updated: "2026-03-12"
 reading_time_minutes: 1
 breadcrumb: [Reference, Application Manager, Administering applications, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # App installation blocked when installing or updating AI Suite

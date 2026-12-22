@@ -1,5 +1,5 @@
 ---
-title: Limit HTTP response body size \[New in Security Center 1.3 and updated in 1.5\]
+title: Limit HTTP response body size
 description: Configure the glide.http.response.get\_body.limit.enabled and glide.http.response.get\_body.limit properties to protect your instance against OutOfMemoryExceptions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-security/instance-security-hardening-settings/sc-limit-http-response-body-size.html
@@ -12,7 +12,7 @@ reading_time_minutes: 1
 breadcrumb: [File and resources, Hardening settings, Platform Security]
 ---
 
-# Limit HTTP response body size \[New in Security Center 1.3 and updated in 1.5\]
+# Limit HTTP response body size
 
 Configure the **glide.http.response.get\_body.limit.enabled** and **glide.http.response.get\_body.limit** properties to protect your instance against OutOfMemoryExceptions.
 

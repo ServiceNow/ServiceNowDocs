@@ -1,6 +1,6 @@
 ---
 title: Publisher overview for SAP in the Software Asset Workspace
-description: View license usage information related to SAP in the publisher overview for SAP in the Software Asset Workspace.
+description: Use the publisher overview to review SAP license compliance, including true-up cost, savings, unlicensed entities, engine usage, and potential indirect access.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-asset-management/software-asset-management/publisher-overview-sap.html
 release: brazil
@@ -8,13 +8,16 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
+keywords: [SAP, SAP publisher overview, publisher overview, license usage, software publishers, true-up cost, potential savings, actual savings, unlicensed entities, unlicensed users, unlicensed engines, removal candidates, potential indirect access, engine usage, named user compliance, deployment type, reconciliation, Software Asset Workspace]
 breadcrumb: [Software Asset Management publisher pack for SAP, Supported software publisher licenses, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Publisher overview for SAP in the Software Asset Workspace
 
-View license usage information related to SAP in the publisher overview for SAP in the Software Asset Workspace.
+Use the publisher overview to review SAP license compliance, including true-up cost, savings, unlicensed entities, engine usage, and potential indirect access.
 
 From the Software Asset Workspace, access the SAP publisher overview by navigating to **License usage** &gt; **Publishers** and then selecting **SAP** from the list of available software publishers.
 
@@ -23,6 +26,8 @@ Results are updated whenever a new reconciliation result is available.
 **Note:** Compliance results for SAP S/4HANA Cloud, Private Edition appear under the SAP S/4HANA product results. On-premises Named User compliance results appear under the Named User product results. If your organization has both on-premises and Private Cloud SAP systems, the results are shown separately for each deployment.
 
 \[Omitted image "publisher-overview-sap.png"\] Alt text: SAP publisher overview.
+
+**Important:** Starting with Brazil, after you upgrade, reconciliation picks up the record for each SAP user based on the user's deployment type value. The deployment type value appears in the **Deployment type** column of the SAP System Users list. To populate deployment type values, run **Refresh data in SAP** and then **Pull all SAP Data to ServiceNow** after you deploy the compatible version of the ABAP program in your SAP system. For steps, see [Establish an SAP connection using basic authentication](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection.md) or [Establish an SAP connection using OAuth 2.0](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/add-sap-connection-oauth.md).
 
 You can view a summary of your license usage information in the Summary section of the SAP publisher overview.
 
@@ -103,7 +108,7 @@ Potential indirect access \(transaction activity\)
 Total number of SAP users with indirect access to the SAP system based on user transaction activity.Users are given a score based on the amount of data received or sent by each connection.
 
 </td></tr></tbody>
-</table>For more details on the license usage information that is provided in the publisher overview, see [License usage publisher fields in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/workbench-publisherfields-workspace.md).
+</table>For more details about the license usage information in the publisher overview, see [License usage publisher fields in workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/workbench-publisherfields-workspace.md).
 
 **Parent Topic:**[Software Asset Management publisher pack for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-publisher-pack.md)
 
@@ -114,7 +119,9 @@ Total number of SAP users with indirect access to the SAP system based on user t
 
 [Tables installed with the SAP publisher pack]()
 
-[Set up SAP integration to establish a connection with SAP]()
+[Transform maps for the SAP publisher pack]()
+
+[SAP integration setup]()
 
 [Establish an SAP connection using basic authentication]()
 
@@ -139,6 +146,4 @@ Total number of SAP users with indirect access to the SAP system based on user t
 [User transaction activity for named user types]()
 
 [Self-declaring SAP engine license usage]()
-
-[Software Publisher Analytics dashboard for SAP in Software Asset Management classic]()
 

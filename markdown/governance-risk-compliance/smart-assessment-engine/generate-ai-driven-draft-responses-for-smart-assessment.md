@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use generative AI skills, ServiceNow Otto for SAE, Smart Assessment Engine, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate AI-driven draft responses for smart assessment
@@ -18,13 +20,17 @@ In Smart Assessment Engine, use generative AI to create draft responses for asse
 
 ## Before you begin
 
-Role required: sn\_smart\_asmt.actor
+The Smart Assessment Response Assist skill must be turned on. For details, see [Activate smart assessment response assist skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/smart-assessment-engine/activate-smart-assessment-response-assist-skill.md).
 
 The **Is AI response enabled** option must be selected on the template category that the assessment is created from. For configuration details, see [Create an assessment template category](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/smart-assessment-engine/sae-asmnt-template-category-create.md).
+
+Role required: sn\_smart\_asmt.actor
 
 ## About this task
 
 When you’re assigned to a task to respond to an assessment, you submit your responses to the assessment within the relevant workspace. For example, smart assessments are available for use with Control attestation and Risk identification. Your responses can help with gathering evidence to prove that a control is implemented or help identify gaps that can lead to potential risk.
+
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 ## Procedure
 

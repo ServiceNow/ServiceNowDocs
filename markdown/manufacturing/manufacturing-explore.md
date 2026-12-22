@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 5
 keywords: [MCO overview, MCO product overview, MCO introduction]
 breadcrumb: [Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Exploring Manufacturing Commercial Operations

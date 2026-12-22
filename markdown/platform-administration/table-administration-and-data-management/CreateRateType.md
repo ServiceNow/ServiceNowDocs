@@ -7,9 +7,11 @@ release: brazil
 product: Table Administration and Data Management
 classification: table-administration-and-data-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Time Card management, Working with Task table, Table admin, Tables and data, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a rate type
@@ -37,15 +39,15 @@ For example:
 
 2.  Click **New** and fill the form.
 
-<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d116962e109">
+<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d119322e111">
 
 Field
 
-</th><th align="left" id="d116962e112">
+</th><th align="left" id="d119322e114">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d116962e118">
+</th></tr></thead><tbody><tr><td id="d119322e120">
 
 **Name**
 
@@ -53,7 +55,7 @@ Description
 
 Provide a suitable name for the rate type.
 
-</td></tr><tr><td id="d116962e127">
+</td></tr><tr><td id="d119322e129">
 
 **Description**
 
@@ -61,7 +63,7 @@ Provide a suitable name for the rate type.
 
 \(Optional\) Summarize the purpose of the rate type.
 
-</td></tr><tr><td id="d116962e136">
+</td></tr><tr><td id="d119322e138">
 
 **Active**
 

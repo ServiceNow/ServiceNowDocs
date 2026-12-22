@@ -8,8 +8,10 @@ product: Discovery and Service Mapping Patterns
 classification: discovery-and-service-mapping-patterns
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Couchbase Database discovery
@@ -91,96 +93,30 @@ The discovered data includes the following tables and fields.
 |operational\_status|The operational status, set to "1"/"operational".|
 |cluster|Reference to the Couchbase cluster.|
 
-## CI relationships
+## CI relationships and references
 
-These relationships are created to support Couchbase DB discovery.
+These relationships and references are created to support Couchbase DB discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 
-<table id="table_wpv_b3l_hsb"><thead><tr><th>
+|CI|Relationship|CI|
+|---|------------|---|
+|Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]|Runs on::Runs|Linux Server \[cmdb\_ci\_linux\_server\]|
+|Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]|Cluster of::Cluster|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
+|Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]|Hosted on::Hosts|Linux Server \[cmdb\_ci\_linux\_server\]|
+|Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]|Uses::Used by|Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]|
+|Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]|Hosted on::Hosts|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
+|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|Replicates to::Replicated by|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
+|Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]|Hosted on::Hosts|Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]|
+|Couchbase Cluster Resource \[cmdb\_ci\_couchbase\_cluster\_resource\]|Defines resources for::Gets resources from|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
 
-CI
+|CI|Field|Referenced CI|
+|---|-----|-------------|
+|Couchbase Cluster Resource \[cmdb\_ci\_couchbase\_cluster\_resource\]|Cluster \[cluster\]|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
+|Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]|Cluster \[cluster\]|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
+|Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]|Server \[server\]|Linux Server \[cmdb\_ci\_linux\_server\]|
+|Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]|Database instance \[database\_instance\]|Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]|
+|Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]|Couchbase Cluster \[cluster\]|Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]|
 
-</th><th>
-
-Relationship
-
-</th><th>
-
-CI
-
-</th></tr></thead><tbody><tr><td>
-
-Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]
-
-</td><td>
-
-Runs on::Runs Reference
-
-</td><td>
-
-Linux Server \[cmdb\_ci\_linux\_server\]
-
-</td></tr><tr><td>
-
-Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]
-
-</td><td>
-
-Cluster of::Cluster Reference
-
-</td><td>
-
-Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]
-
-</td></tr><tr><td>
-
-Couchbase Cluster Node \[cmdb\_ci\_couchbase\_cluster\_node\]
-
-</td><td>
-
-Hosted on::Hosts Reference
-
-</td><td>
-
-Linux Server \[cmdb\_ci\_linux\_server\]
-
-</td></tr><tr><td>
-
-Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]
-
-</td><td>
-
-Uses::Used by Reference
-
-</td><td>
-
-Couchbase Instance \[cmdb\_ci\_couchbase\_instance\]
-
-</td></tr><tr><td>
-
-Couchbase Bucket \[cmdb\_ci\_couchbase\_bucket\]
-
-</td><td>
-
-Hosted on::Hosts Reference
-
-</td><td>
-
-Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]
-
-</td></tr><tr><td>
-
-Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]
-
-</td><td>
-
-Replicates to::Replicated by
-
-</td><td>
-
-Couchbase Cluster \[cmdb\_ci\_couchbase\_cluster\]
-
-</td></tr></tbody>
-</table>## CMDB data model
+## CMDB data model
 
 \[Omitted image "couchbase-db-discovery-model.png"\] Alt text: Couchbase DB discovery CMDB data model.
 

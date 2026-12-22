@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Self-report your status, Report critical events, Critical Event Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View emergency procedures
@@ -22,9 +24,9 @@ Role required: sn\_critical.user
 
 ## Procedure
 
-1.  Log in to the employee center.
+1.  Navigate to **All** &gt; **Self service** &gt; **Employee Center**.
 
-2.  Navigate to **Health and Safety** &gt; **Workplace Emergency**.
+2.  Navigate to **Help center** &gt; **Health and Safety** &gt; **Workplace Emergency**.
 
 3.  Select **Policies and Procedures**.
 

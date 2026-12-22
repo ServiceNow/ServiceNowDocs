@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-01"
 reading_time_minutes: 2
 breadcrumb: [Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Languages on your mobile device

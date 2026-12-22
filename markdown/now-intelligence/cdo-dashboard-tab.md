@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Chief Digital Officer \(CDO\) Dashboard, Executive dashboard overview, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Chief Digital Officer \(CDO\) Dashboard pillars

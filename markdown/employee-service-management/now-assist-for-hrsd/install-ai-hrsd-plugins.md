@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-13"
 reading_time_minutes: 1
 breadcrumb: [Configure, ServiceNow Otto for HR Service Delivery \(HRSD\), HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Install AI for HR Service Delivery plugins
@@ -99,6 +101,4 @@ Exposes HR Service Delivery capabilities to MCP-compatible clients, including Cl
 ## Result
 
 The plugins are installed on your instance. You can now configure the AI features for HR Service Delivery.
-
-**Parent Topic:**[Configure ServiceNow Otto for HR Service Delivery \(HRSD\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/now-assist-for-hrsd/configure-now-assist-hr.md)
 

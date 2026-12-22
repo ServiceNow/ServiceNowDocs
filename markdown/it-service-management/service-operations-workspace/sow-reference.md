@@ -1,6 +1,6 @@
 ---
 title: Service Operations Workspace for ITSM reference
-description: Reference topics provide additional information about ServiceNow Service Operations Workspace.
+description: Find additional reference information about ServiceNow Service Operations Workspace for ITSM.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/sow-reference.html
 release: brazil
@@ -10,20 +10,22 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Operations Workspace for ITSM reference
 
-Reference topics provide additional information about ServiceNow Service Operations Workspace.
+Find additional reference information about ServiceNow Service Operations Workspace for ITSM.
 
 For information about components installed with Service Operations Workspace for ITOM, see [Service Operations Workspace for ITOM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/sow-landing-page-itom.md).
 
 -   **[Additional roles for SOW admin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/additional-roles-sow-admin.md)**  
 You can add various user roles to Service Operations Workspace \(SOW\) Admin role to perform SOW configurations.
 -   **[Version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace ITOM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-itsm-itom-version.md)**  
-Look for the version compatibility between Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
+Lists compatible versions of Service Operations Workspace for ITSM and Service Operations Workspace for ITOM applications.
 -   **[Service Operations Workspace for ITSM data model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/sow-itsm-data-model.md)**  
-Learn about Service Operations Workspace \(SOW\) for ITSM by viewing the data model relationship diagram. This diagram shows the relationships between the tables within the application and provide an overall picture of how SOW operates.
+Learn about Service Operations Workspace \(SOW\) for ITSM by viewing the data model relationship diagram. This diagram shows the relationships between the tables within the application and provides an overall picture of how SOW operates.
 -   **[Components installed with Service Operations Workspace ITSM Applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/components-installed-with-sow.md)**  
 Several types of components are installed with the Service Operations Workspace ITSM Applications application \(sn-sow-itsm-cont\) installation, including user role, plugins, and ServiceNow Store applications.
 -   **[Service Operations Workspace for ITSM glossary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/glossary-landing-sow-itsm.md)**  

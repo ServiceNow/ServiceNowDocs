@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-06-01"
 reading_time_minutes: 8
 breadcrumb: [Configure page patterns, Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure the GOV.UK Design System Service Portal Question Page Pattern Journey

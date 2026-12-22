@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-06"
 reading_time_minutes: 1
 breadcrumb: [Configure ServiceNow Otto for Service Exchange, Configure for providers, Service Exchange for Providers, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure agentic workflows for Service Exchange

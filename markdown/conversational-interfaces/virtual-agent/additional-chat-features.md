@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 4
 breadcrumb: [Create a chat assistant, View assistants, Configure assistants overview, Create assistants, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Enable additional chat features
@@ -34,7 +37,7 @@ By default, all chat features, except web search mode, are turned on.
 
     **Note:** For premium chat, web search mode and web search fallback are dependent on one another. If web search mode is turned off, web search fallback is unavailable \(grayed out\). If web search mode is turned on, web search fallback is available, and can be turned on or off.
 
-    \[Omitted image "sno-additional-chat.png"\] Alt text: Turn different chat features for your assistant on or off.
+    \[Omitted image "sno-additional-chat-1226.png"\] Alt text: Turn different chat features for your assistant on or off.
 
     Web search mode enables users to search the internet by selecting a globe icon within the chat window. The default web search provider, at the instance level, is Google Gemini.
 
@@ -42,13 +45,13 @@ By default, all chat features, except web search mode, are turned on.
 
     Certain API features that process data via third-party providers may route traffic to a data center outside of your region or location for these API features. See [KB2596322](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2596322) for a list of third-party APIs. Please consider your organization's data policies before using this feature.
 
-    If the instance is self-hosted or regulated, the warning message won't be shown.
+    If the instance is self-hosted or regulated, the warning message isn't shown.
 
     To change the web search provider, select **Configure the API** to bring you to the Admin LLM model-selection page.
 
-    -   If you want to use AWS Anthropic as the web search provider, switch the instance-level LLM to Claude.
-    -   If the instance LLM is selected as Now LLM Service, Azure OpenAI, or Google Gemini, Gemini will still be the web search provider.
-    -   If you want to use Perplexity AI or Azure OpenAI as the web search provider, you’ll need to perform a custom manual configuration. For more information, see [Manage model providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/edit-model-providers.md).
+    -   To use AWS Anthropic as the web search provider, switch the instance-level large language model \(LLM\) to Claude.
+    -   If the instance LLM is selected as Now LLM Service, Azure OpenAI, or Google Gemini, Gemini is still the web search provider.
+    -   To use Perplexity AI or Azure OpenAI as the web search provider, you must perform a custom manual configuration. For more information, see [Manage model providers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/edit-model-providers.md).
     To change the LLM provider for ServiceNow Otto for Virtual Agent, select the AI agents skill group in AI Admin Hub. Navigate to **All** &gt; **AI Admin Hub** &gt; **Settings** &gt; **Manage AI models** &gt; **Manage model providers** &gt; **Edit model provider** &gt; **Customize**.
 
 2.  **Allow response streaming** for LLM messages to stream as they are generated instead of appearing all at once.
@@ -61,7 +64,7 @@ By default, all chat features, except web search mode, are turned on.
 
 3.  **Allow document uploads** so that users can ask questions about content or get a document summary.
 
-    For more information on file formats for uploading files to an assistant, see [Upload documents in a chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/upload-documents-na-va.md).
+    For more information about file formats for uploading files to an assistant, see [Upload documents in a chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/upload-documents-na-va.md).
 
     **Note:** If AI Guardian is turned on for the instance, **Allow document uploads** can't be turned on. When you create a new assistant, this option is turned on by default if AI Guardian is off, and turned off by default if AI Guardian is on.
 
@@ -69,9 +72,9 @@ By default, all chat features, except web search mode, are turned on.
 
     Closed chat is only supported in the enhanced chat experience.
 
-5.  **Prioritize AI agents during skills discovery** so that AI agents take priority over other assets, such as knowledge bases and Q&amp;A modules, when the assistant discovers skills.
+5.  **Prioritize AI agent skills** so that AI agents take priority over other assets, such as knowledge bases and Q&amp;A modules, when the assistant discovers skills.
 
-    All assistants use agentic orchestration by default, so AI agent skills are always available for skills discovery. Selecting the **Prioritize AI agents during skills discovery** option gives AI agents priority over other assets for the assistant.
+    All assistants use agentic orchestration by default, so AI agent skills are available for skills discovery. Selecting the **Prioritize AI agent skills** option gives AI agents priority over other assets for the assistant.
 
     For more information about agentic AI, see [Explore AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/exploring-ai-agents.md).
 

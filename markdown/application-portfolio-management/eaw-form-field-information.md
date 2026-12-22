@@ -6,8 +6,10 @@ canonical_url: https://www.servicenow.com/docs/r/application-portfolio-managemen
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 11
-breadcrumb: [Enterprise Architecture Workspace reference, Enterprise Architecture Workspace, Enterprise Architecture]
+reading_time_minutes: 9
+breadcrumb: [Reference, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Form field information for Enterprise Architecture Workspace
@@ -26,10 +28,10 @@ Architectural artifacts describe a system, solution, or state of an enterprise. 
 Architectural category enables Enterprise architects to categorize and manage artifacts efficiently.
 -   **[Business actor form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-a-new-business-actor-form.md)**  
 The Business Actor form contains fields that define individuals or teams who perform work in your organization.
--   **[Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md)**  
-Using the business application form, you can add any business application to assess and track its costs, usage, business value, functional fitment, and risks.
--   **[Business application form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md)**  
-Enterprise Architecture helps system admins add any business application to assess and track its costs, usage, business value, functional fitment, and risks.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apprat-business-application-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-business-application-form.md)**  
+
 -   **[Business process activity form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-a-business-process-activity-form.md)**  
 Fields for creating and configuring business process activities that represent discrete units of work in your organization.
 -   **[Certification policy form in Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-certification-policy-form.md)**  
@@ -60,8 +62,8 @@ Create an application category group or edit an existing one to align it with yo
 Create an application family to align it with your business requirements.
 -   **[Create application model form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-application-model-from.md)**  
 Add an application model to a value stream for better management of your application portfolios.
--   **[Create architectural artifact form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md)**  
-Architectural artifacts describe a system, solution, or state of an enterprise. The architectural artifacts in the Enterprise Architecture Workspace enable Enterprise Architects to create and manage the artifacts used in their organization.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-arch-artifact-form.md)**  
+
 -   **[Create architectural artifact version form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-versions-form.md)**  
 Create new versions of architectural artifacts.
 -   **[Create business capability form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-cap-form.md)**  
@@ -85,27 +87,27 @@ An Enterprise architect can create a diagram using Lucidchart for a business app
 -   **[Create goal form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-goal-form.md)**  
 Use the Goal form to create goals for your organizational strategic priorities.
 -   **[Create indicator form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-indicator-form.md)**  
-Create an application or capability indicator to assess applications or capabilities within the indicator framework.
+Use the Create indicator form to define an application or capability indicator that assesses applications or capabilities within the indicator framework.
 -   **[Create information object form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-information-object-form.md)**  
 An information object captures the logical data for the business application.
 -   **[Create product capability form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-product-capability-form.md)**  
 Use a product capability to specify the feature that a business application or Technology Reference Model product provides to support business objectives.
--   **[Create TRM product form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-trm-prod-form.md)**  
-The Create TRM product form lets you add a software or hardware product directly to the TRM library. The record is created immediately without an approval request.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-trm-prod-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-new-trm-prod-form.md)**  
+
 -   **[Create profile indicator form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-profile-indicator-form.md)**  
 You can use indicators within many scoring profiles, which generate indicator scores unique to that scoring profile.
 -   **[Create publishing configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/create-pub-config-form.md)**  
-Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge base.
+Specify the configuration that is used for publishing a Technology Reference Model \(TRM\) catalog to the knowledge portal.
 -   **[Create related entities form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-artifact-releated-entity-form.md)**  
 Enterprise Architecture Workspace enables Enterprise Architects to associate an architectural artifact to existing elements in the ServiceNow AI Platform. These associations create a relationship between the artifact and related entities such as business capabilities, business applications, digital integrations, digital interfaces, and TRM products.
--   **[Create scoring profile form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/create-new-scoring-profile-form.md)**  
-Create an application score profile and update the default application profile with new profile indicators per your requirements.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/create-new-scoring-profile-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/create-new-scoring-profile-form.md)**  
+
 -   **[Create target form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-target-form.md)**  
 Use the Create target form to create a quantitative or qualitative target for your goal.
 -   **[Create TRM product lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-trm-prod-lifecycle-form.md)**  
 The Request TRM product lifecycle form is used to submit a request to add one or more lifecycle records to a TRM product. After you submit the request, an email notification is sent to the Enterprise Architect group for approval.
 -   **[Create TRM product request form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-trm-prod-req-form.md)**  
-Create a new request to include a new software product to the TRM library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
+Create a request to include a new software product to the TRM \(TRM\) library. An email notification is sent to the approver for approval. The approver belongs to the Enterprise Architect group.
 -   **[Create user form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-user-form.md)**  
 Create a user to add to a department.
 -   **[Create value stream form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-value-stream-form.md)**  
@@ -114,8 +116,6 @@ Create a new value stream to visualize the flow of a process from start to finis
 Add a value stream stage to identify and map each activity associated with that stage of the overall value stream.
 -   **[Create value stream to process form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-create-new-value-stream-to-process-form.md)**  
 Add a value stream to a process to create an efficient workflow.
--   **[Data Domain form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/data-domain-form.md)**  
-Define and manage a data domain to organize related information objects within a hierarchical structure. Data domains help categorize data discovered in database catalogs by ServiceNow Discovery. A data catalog lists all the catalog objects, or databases, discovered for an instance of a database.
 -   **[Data Domain form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-data-domain-form.md)**  
 Define and manage a data domain to organize related information objects within a hierarchical structure. Data domains help categorize data discovered in database catalogs by ServiceNow Discovery. A data catalog lists all the catalog objects, or databases, discovered for an instance of a database.
 -   **[Data filter form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-data-filter-form.md)**  
@@ -124,20 +124,20 @@ Learn about the fields of the Data filter form. Use this form to define which re
 Demand actions are strategic decisions that you want to execute for an application. Enterprise Architecture \(formerly Application Portfolio Management\) provides preconfigured actions that help you enhance the capability of the applications.
 -   **[Demand form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-edit-demand-form.md)**  
 Use a demand as a step to identify cost-saving opportunities on the business applications and meet your targets.
--   **[Digital integration form \(easy form\) in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-integ-form.md)**  
-The digital integration represents the integration between two business applications.
--   **[Digital integration form in EA Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-update-digital-integration-form.md)**  
-Use the digital integration form to update the digital integration between two business applications and between a business application and an external company.
--   **[Digital interface credentials form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-credential-form.md)**  
-short description.
--   **[Digital interface form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-interface-form.md)**  
-Digital interfaces are provided as part of a business application, but they can also stand on their own. Interfaces provide a way for other business applications to interact with the applications.
--   **[Digital interface information object form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-info-object-form.md)**  
-A digital interface is related to a business application, and the business application will have related information objects. You can use this relationship to get the logical data of the information object.
--   **[Digital interface SDLC component form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-sdlc-comp-form.md)**  
-The SDLC components represent the artifacts or configurations that are used to implement an Interface.
--   **[Digital interface to API form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-api-form.md)**  
-The relationship between a digital interface and an application service API helps analysts to view which digital interface is using which API.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-integ-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-integ-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-update-digital-integration-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-update-digital-integration-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-credential-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-credential-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-interface-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-digital-interface-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-info-object-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-info-object-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-sdlc-comp-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-sdlc-comp-form.md)**  
+
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-api-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-dig-interface-api-form.md)**  
+
 -   **[Document template form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/document-template-form.md)**  
 Use the document template form to create document template that can be used in the Enterprise Architecture Workspace.
 -   **[Edit a project form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-edit-project-form.md)**  
@@ -151,7 +151,7 @@ Learn about the fields of the General information form. Use this form to provide
 -   **[Image form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-modeling-image-form.md)**  
 The image form helps you to create an image file in the database for a custom shape that can be used in the Enterprise Modeling and Visualization.
 -   **[Indicator form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-indicator-form.md)**  
-Application indicators are business metrics that assess the applications across dimensions such as cost, quality, technical risk, investments, user satisfaction, and business value.
+Application indicators are business metrics that assess applications across cost, quality, technical risk, investments, user satisfaction, and business value.
 -   **[Modeling configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-modeling-config-form.md)**  
 The modeling configuration form helps you to configure UI options for Enterprise Modeling and Visualization.
 -   **[Options form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-data-cert-options-form.md)**  
@@ -164,8 +164,8 @@ The Request TRM product form is used to submit a request to add a new software o
 The Request TRM product lifecycle form is used to submit a request to add one or more lifecycle records to a TRM product. After you submit the request, an email notification is sent to the Enterprise Architect group for approval.
 -   **[Request TRM Product form the Service Catalog form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-prod-req-catalog-form.md)**  
 The Request TRM Product form is used to submit a request for adding a new software or hardware product to the Technology Reference Model \(TRM\) library from the service catalog. Optionally, include one or more lifecycle records with the request.
--   **[Request TRM Product Lifecycle form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md)**  
-The Request TRM Product Lifecycle form is used to submit a request from the service catalog to add one or more lifecycle records to an existing TRM product.
+-   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/trm-product-lifecycle-request-form.md)**  
+
 -   **[Schedule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-data-cert-schedule-form.md)**  
 Learn about the fields of the Schedule form. Use this form to define the timing and frequency for executing the certification task.
 -   **[Shape library element form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-modeling-shape-library-element-form.md)**  
@@ -185,5 +185,5 @@ Add a new request or edit an existing request to create a TRM category.
 -   **[TRM Phase form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-trm-phase-form.md)**  
 Define your own TRM phase or edit an existing TRM phase.
 
-**Parent Topic:**[Enterprise Architecture Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-reference.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 

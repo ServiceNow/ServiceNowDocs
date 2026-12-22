@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Quote Management reference
@@ -16,8 +18,10 @@ Reference topics provide additional information about the Quote Management appli
 
 -   **[Configuring Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-quote-management.md)**  
 Learn how to set up Quote Management so that your sales agents can create and manage customer quotes.
--   **[Components Installed with Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-quote-management.md)**  
-Several types of components are installed with activation of the Quote Management plugin, including user roles.
+-   **[Install Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-quote-management_0.md)**  
+You can install the Quote Management application \(sn\_quote\_mgmt\) if you have the admin role.The application includes demo data and installs related ServiceNow® Store applications and plugins if they are not already installed.
+-   **[Components installed with Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/components-installed-quote-management.md)**  
+Several types of components are installed with activation of the Quote Management plugin, including tables and user roles.
 -   **[Quote details forms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-detail-form-fields.md)**  
 Use Quote details forms to capture, view, and manage all key information about a quote.
 -   **[Configure DocuSign for PDF documents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-mgt-configure-docusign-pdf.md)**  

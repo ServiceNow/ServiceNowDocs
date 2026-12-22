@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [SBOM, software bill of materials, due diligence, vendor risk assessment, external assessment, engagement]
 breadcrumb: [Collecting software bill of materials, Assess third-party risk, Third-party Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Request a software bill of materials from an engagement
@@ -46,15 +48,15 @@ The engagement-level external assessment is the mechanism through which SBOM inf
 
 1.  Turn on SBOM collection for the engagement.
 
-<table><thead><tr><th align="left" id="d257412e205">
+<table><thead><tr><th align="left" id="d259622e207">
 
 Option
 
-</th><th align="left" id="d257412e208">
+</th><th align="left" id="d259622e210">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d257412e214">
+</th></tr></thead><tbody><tr><td id="d259622e216">
 
 **New due diligence request**
 
@@ -65,7 +67,7 @@ Steps
 3.  Complete the request.
  For details, see [Request due diligence for a third-party engagement](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/third-party-risk-management/tprm-ws-request-dd-for-engagement.md).
 
-</td></tr><tr><td id="d257412e249">
+</td></tr><tr><td id="d259622e251">
 
 **Existing due diligence request**
 

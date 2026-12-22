@@ -1,5 +1,5 @@
 ---
-title: Investigate customer disputes
+title: Investigate disputes
 description: Investigate customer disputes by reviewing previous records, linking relevant cases, and documenting findings to support resolution decisions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/investigate-customer-dispute.html
@@ -8,10 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [customer dispute, investigation, CDM case]
-breadcrumb: [Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
-# Investigate customer disputes
+# Investigate disputes
 
 Investigate customer disputes by reviewing previous records, linking relevant cases, and documenting findings to support resolution decisions.
 
@@ -37,7 +37,7 @@ During the investigation stage, determine whether the customer has other reporte
 
     The system displays up to five of the most relevant case and service problem case records for the account, filtered by a similar category to the dispute, a matching short description, and an issue date within the past six months. Each record shows the record number, status, short description, date the issue was opened, and category. You can also select the search \(\[Omitted image "icon-search-cdm.png"\] Alt text: Search Icon\) icon to find more records that are relevant to the dispute.
 
-    **Note:** If you are using ServiceNow Otto for TMT, you can see the requester's sentiments on a case record. To learn more, see [Analyze the sentiment of a service problem case using ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-analyze-sentiment-spc-adr.md).
+    **Note:** You can see the requester's sentiments on a case record. To learn more, see [Analyze the sentiment of a service problem case using ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-analyze-sentiment-spc-adr.md).
 
 6.  For each record shown, select **Link the record** to associate it with the dispute, or **Dismiss** to remove it from the list without linking it.
 
@@ -76,5 +76,5 @@ Generates the requester's sentiment and the reasoning behind it on the complaint
 
 [View a Customer Dispute Management case record]()
 
-[Customer Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/alternative-dispute-resolution.md)
+[Customer Dispute Management architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/cdm-architecture.md)
 

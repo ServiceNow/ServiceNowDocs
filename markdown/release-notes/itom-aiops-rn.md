@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [ITOM AIOps, release notes, RN]
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Operations Management release notes, Product release notes]
 ---
 
 # ITOM AIOps release notes
@@ -40,6 +40,8 @@ The ServiceNow®Event Management application helps you detect and resolve IT iss
 The ServiceNow® Health Log Analytics application predicts IT issues before they affect users by ingesting, analyzing, and correlating machine-generated log data in real time. When Health Log Analytics detects a deviation from a normal pattern, it alerts you to a possible business-impacting issue. See the following sections for release notes by version.
 -   **[Service Reliability Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/service-reliability-management-rn.md)**  
 The ServiceNow® Service Reliability Management \(SRM\) application helps your organization respond, collaborate, and self-remediate when working on alerts and incidents. See the following sections for release notes by version.
+-   **[SLO Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/slo-management-rn.md)**  
+The ServiceNow® SLO Management application helps your organization monitor service performance and improve service reliability. See the following sections for release notes by version.
 -   **[Synthetic Monitoring release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/synthetic-monitoring-rn-static.md)**  
 The ServiceNow® Synthetic monitoring application in the Service Operations Workspace \(SOW\) empowers organizations to proactively manage and enhance the performance and availability of critical service endpoints. By simulating user transactions on HTTP endpoints, this solution identifies performance bottlenecks, helps ensure up-time, and optimizes user experiences. Synthetic monitoring was enhanced and updated in the Brazil release.
 

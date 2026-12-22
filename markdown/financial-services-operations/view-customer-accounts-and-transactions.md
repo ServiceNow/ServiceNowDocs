@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [banking customer 360 view customer accounts, banking customer 360 view customer transactions, banking customer 360 financial summary, banking customer 360 account holdings, banking customer 360 total deposit, banking customer 360 total available credit, banking customer 360 total money owed, banking customer 360 account details, banking customer 360 transaction history, customer 360 page]
-breadcrumb: [Use, Agentic Contact Center for Banking, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Use Agentic Contact Center for Banking, Banking, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View customer accounts and transactions in Agentic Contact Center for Banking
@@ -41,7 +43,7 @@ Role required: sn\_fso\_csr.business\_agent, sn\_fso\_csr.personal\_agent
     \[Omitted image "agentic-contact-center-banking-c360-overview.png"\] Alt text: Customer 360 overview showing deposit, credit, and debt summaries with account transactions.
 
 
-**Parent Topic:**[Using Agentic Contact Center for Banking](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-agentic-contact-center-for-banking.md)
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 
 **Related topics**  
 

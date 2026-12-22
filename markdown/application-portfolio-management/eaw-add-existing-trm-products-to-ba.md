@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add TRM products to business applications
@@ -30,7 +32,7 @@ Role required: sn\_apm.apm\_analyst
 
 5.  Select the business application that you want to add the existing TRM product to.
 
-6.  Select **TRM Products**.
+6.  Select .
 
 7.  Select **Add**.
 

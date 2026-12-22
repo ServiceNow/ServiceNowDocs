@@ -1,13 +1,13 @@
 ---
 title: Common Governance, Risk, and Compliance features release notes
-description: Common Governance, Risk, and Compliance features provide shared capabilities for governance, access controls, workflows, regulatory resources, integrations, reporting, and user experiences across ServiceNow Governance, Risk, and Compliance applications. See the following sections for release notes by version.This release enhances issue management with configurable workflows, approval flows, and issue grouping. It also improves entity governance with entity change reviews and automatic entity owner and class updates.
+description: Common Governance, Risk, and Compliance features provide shared capabilities for governance, access controls, workflows, regulatory resources, integrations, reporting, and user experiences across ServiceNow Governance, Risk, and Compliance applications. See the following sections for release notes by version.This release enhances issue management with configurable workflows, approval flows, and issue grouping. It also improves entity governance with entity change reviews and automatic entity owner and class updates.In this release, AI assets are inactive by default on new installations. Existing AI assets on upgraded systems keep their current activation state.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/common-grc-features-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 2
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Common Governance, Risk, and Compliance features release notes
@@ -75,5 +75,16 @@ This release enhances issue management with configurable workflows, approval flo
 -   **New plugins**
 
     GRC: Issue Management \(sn\_grc\_issue\_mgmt\): Activate the plugin to enable a redesigned issue management experience with configurable workflows, custom state models, issue approvals, and centralized administration
+
+
+## December 2026
+
+In this release, AI assets are inactive by default on new installations. Existing AI assets on upgraded systems keep their current activation state.
+
+### What's changed
+
+-   **AI assets are off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 

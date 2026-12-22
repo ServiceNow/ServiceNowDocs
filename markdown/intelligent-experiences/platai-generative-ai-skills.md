@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/platai-
 release: brazil
 topic_type: concept
 last_updated: "2026-09-24"
-reading_time_minutes: 4
+reading_time_minutes: 3
 keywords: [generative AI skills, Now Assist skills, Now Assist AI assets, Now Assist Skill Kit, Now Assist Admin console, custom skills]
 breadcrumb: [Enable AI Experiences]
 ---
@@ -21,7 +21,7 @@ Generative AI skills apply large language models to your enterprise data to comp
 
 ## ServiceNow AI assets
 
-AI assets are the building blocks that skills and agents use, including prompts, tools, and configurations. Some skills and agents are turned on by default when you install a product, so reviewing your active assets after installation is an important early step. To check which assets are on by default, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills/now-assist-skills-on-by-default.md).
+AI assets are the building blocks that skills and agents use, including prompts, tools, and configurations. Some skills and agents are turned on by default when you install a product, so reviewing your active assets after installation is an important early step. To check which assets are on by default, see .
 
 ## Generative AI skills
 

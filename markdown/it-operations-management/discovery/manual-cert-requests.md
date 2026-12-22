@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manual flow for certificate requests
@@ -26,7 +28,7 @@ Things to consider for renewal of certificates:
 
     **Note:** It's enough to configure the **glide.discovery.certs.days\_before\_expiration\_to\_create\_renewal\_task system property** for the automatic creation of manual certificate tasks. You don’t need to custom configure the **CertificateNotifier** or other prefilters.
 
--   Certificate tasks are automatically assigned a Priority 3 - Moderate. Modify the priority by opening the task if necessary.
+-   Renewal certificate tasks are assigned a priority based on the certificate's Renewal tracking setting: Create priority 1 tasks → Critical, Create priority 3 tasks \(default for discovered certificates\) → Moderate. New certificate request tasks use the default priority 4 - 'none'. Modify the priority by opening the task if necessary.
 -   If a certificate task already exists for the current certificate, no additional tasks are created.
 -   For renewal certificate tasks and incidents, various fields are automatically pre-populated based on the certificate CI.
 

@@ -8,13 +8,17 @@ product: Talent Development Core
 classification: talent-development-core
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Talent Development Core
 
 ServiceNow® Talent Development Core supports an end-to-end process for individuals and managers to take control of their career growth and development plans.
+
+**Note:** This application is being prepared for future deprecation. It will be hidden and no longer available for installation but will continue to be supported. For details, see the [Deprecation Process \[KB0867184\]](https://hi.service-now.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support knowledge base.
 
 Helps employees identify growth and development areas, create a plan, and track the success of the plan.
 

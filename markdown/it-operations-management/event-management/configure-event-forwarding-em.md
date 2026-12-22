@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-11-01"
 reading_time_minutes: 2
 breadcrumb: [Event forwarding, Configure, Event Management, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up event forwarding

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "0256-02-22"
 reading_time_minutes: 1
 breadcrumb: [Certificate attestation for certificate owners, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure certificate attestation reviews
@@ -29,6 +31,16 @@ Role required: pki\_admin or admin
 3.  Configure the fields to set when and how often the job runs.
 
     **Note:** The default settings are to run the job every month.
+
+    |Field|Description|
+    |-----|-----------|
+    |Job name|Name of the attestation scheduled job.|
+    |Schedule|Frequency at which the attestation job runs. The default is monthly.|
+    |Exclusions|Users or groups excluded from receiving attestation emails.|
+    |Due date|Date by which certificate owners must respond to the attestation email.|
+    |Fallback user|User who receives the attestation email when no certificate owner is assigned.|
+    |Email subject|Subject line of the attestation email sent to certificate owners.|
+    |Statuses|Certificate statuses included in the attestation review.|
 
 4.  Select **Update** or **Execute Now**.
 

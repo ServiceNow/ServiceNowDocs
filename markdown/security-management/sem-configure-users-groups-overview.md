@@ -9,6 +9,10 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Security Exposure Management Workspace, user management, group management, role assignment, explicit roles, Security Exposure Management]
 breadcrumb: [Implement, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure users and groups in Security Exposure Management Workspace

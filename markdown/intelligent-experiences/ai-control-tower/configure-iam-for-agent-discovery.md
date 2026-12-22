@@ -1,6 +1,6 @@
 ---
 title: Configure an IAM for Agent discovery
-description: Configuring IAM policy action permissions necessary for Agent discovery and integration user access on AWS to read bedrock agentic data.
+description: Configuring IAM policy action permissions necessary for Agent discovery in Super Intelligence Control Tower and integration user access on AWS to read bedrock agentic data.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/configure-iam-for-agent-discovery.html
 release: brazil
@@ -10,12 +10,12 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, generative AI]
-breadcrumb: [Configure AWS console, Hyperscaler connection with AWS, Using Control Tower to create hyperscaler connections, Using Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Configure AWS console, Hyperscaler connection with AWS, Hyperscaler connections, Using \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Configure an IAM for Agent discovery
 
-Configuring IAM policy action permissions necessary for Agent discovery and integration user access on AWS to read bedrock agentic data.
+Configuring IAM policy action permissions necessary for Agent discovery in Super Intelligence Control Tower and integration user access on AWS to read bedrock agentic data.
 
 ## Before you begin
 

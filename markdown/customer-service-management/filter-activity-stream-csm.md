@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-10-27"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use the Activity stream
@@ -58,5 +60,5 @@ Agents can use features in the activity stream to do the following:
 **Related topics**  
 
 
-[Configure Activity stream](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/configure-activity-stream-general.md)
+[bundle-platux.configure-activity-stream-general]
 

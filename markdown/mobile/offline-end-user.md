@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Mobile app settings, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Offline mode for mobile
@@ -60,7 +62,7 @@ To turn off offline mode and sync pending actions, do the following:
 
 Once connectivity is restored, a pop-up displays prompting you to select **Go Online and Sync** to upload any pending changes from the outbox.
 
-**Note:** After the synchronization completes, you're back online and your offline cache is deleted.
+**Note:** After the synchronization completes, you're back online and your offline cache remains on the device.
 
 <table id="table_gv1_135_ljc"><tbody><tr><td>
 

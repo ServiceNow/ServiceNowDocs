@@ -11,6 +11,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 1
 keywords: [principal class recommendation criteria property, sn\_cmdb\_advisor system property, predefined CI class recommendations, Data Foundations recommendation criteria, principal class recommendations]
 breadcrumb: [CI class recommendations, Use Data Foundations advisor, CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create the principal class recommendation criteria property

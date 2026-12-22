@@ -7,10 +7,12 @@ release: brazil
 product: ERP Integration Framework
 classification: erp-integration-framework
 topic_type: task
-last_updated: "2026-03-12"
+last_updated: "2026-11-30"
 reading_time_minutes: 3
 keywords: [erp, canvas, erp canvas, integration, data hub, zero, copy, connector, sap, clone, duplicate, copy, model]
 breadcrumb: [ERP models, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Clone an ERP model in Zero Copy Connector for ERP
@@ -34,19 +36,19 @@ Zero Copy Connector for ERP provides a standard set of models, such as SAP Mater
 
 Clone ERP models to make customizations so that your changes don't break connections to other ServiceNow AI Platform applications.
 
-**Note:** You must have permissions to access the model operations to clone a model. For more information, see [Operation-level security for models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-set-operation-level-security-on-a-model.md).
+Cloning copies every operation on the model, with its entities, fields, user roles, and user groups. The roles and user groups on the model's operations don't affect whether you can clone it. For more information, see [Operation-level security for models](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-set-operation-level-security-on-a-model.md).
 
 ## Procedure
 
 1.  Navigate to **All** &gt; **Zero Copy Connector for ERP** &gt; **Zero Copy Connector for ERP Home**.
 
-2.  Open the ERP models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\] in the side panel.
+2.  Open the ERP models page by selecting the models icon \[Omitted image "erpc-data-model-icon.png"\]in the side panel.
 
 3.  Select the name of the ERP model that you want to clone.
 
 4.  Select **Clone**.
 
-5.  In the **Clone this model** modal, enter the new **ERP model name**.
+5.  In **Label**, enter a name for the cloned model.
 
     \[Omitted image "erpc-clone-model.png"\] Alt text: Clone this model modal.
 
@@ -54,16 +56,12 @@ Clone ERP models to make customizations so that your changes don't break connect
 
 6.  Select **Clone this model**.
 
-7.  Change information about the cloned model on the **Details** tab, such as updating the name.
+7.  Change information about the cloned model, such as updating the short description.
 
     **Warning:** Changing the ERP system connected to the ERP model affects the available remote tables and extraction tables. If you change the ERP system, you must confirm the change on a warning modal.
 
     For a description of the field values, see [Zero Copy Connector for ERP clone model field descriptions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/erp-integration-framework/erp-canvas-clone-model-fields.md).
 
-
-## Result
-
-The cloned model is created and opens on the model details page.
 
 ## What to do next
 

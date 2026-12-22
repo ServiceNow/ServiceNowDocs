@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Standard change catalog, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Modify or retire a standard change template
@@ -26,7 +28,7 @@ Role required: admin, change\_manager, sn\_change\_write, or itil
 
 2.  Select the template that you want to modify or retire, and then do one of the following.
 
-<table id="choicetable_zqg_rlx_5w"><tbody><tr><td id="d191126e77">
+<table id="choicetable_zqg_rlx_5w"><tbody><tr><td id="d118646e79">
 
 **Modify a standard change template**
 
@@ -38,7 +40,7 @@ Role required: admin, change\_manager, sn\_change\_write, or itil
 
  **Important:** You can change fields such as **Assignment group** and **Assigned to** on the template. The updated values apply only to change requests created after the new template version is approved. For more information about configuring default and copied field values, see [Configure standard change catalog properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/t_ConfigureTheStandardChangeCatalog.md).
 
-</td></tr><tr><td id="d191126e129">
+</td></tr><tr><td id="d118646e131">
 
 **Retire a standard change template**
 

@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI interaction wrap-up
 
 AI interaction wrap-up provides agents with AI assistance during the interaction wrap-up period. Use this feature to generate wrap-up content for interaction records, such as the wrap-up code and notes.
 
-The AI interaction wrap-up feature uses AI to generate wrap-up content for interaction records during the [wrap up period](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/interaction-wrap-up-state.md). This feature evaluates the text in the customer conversation to determine the wrap-up code and create the wrap-up notes.
+The AI interaction wrap-up feature uses AI to generate wrap-up content for interaction records during the wrap up period. This feature evaluates the text in the customer conversation to determine the wrap-up code and create the wrap-up notes.
 
 Agents can review and modify the AI-generated wrap-up content before submitting it. If there's insufficient context to determine a wrap-up code, the system uses the default wrap-up code.
 
@@ -77,7 +79,7 @@ If an agent edits the **Notes** field, the **Insert AI notes** button replaces t
 
     -   **Enable AI code**
     -   **Enable AI notes**
-    This feature can be configured for AI to determine the wrap-up code, generate the wrap-up notes, or both. For more information, see [Create an interaction wrap-up configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/create-interaction-wrap-up-config.md).
+    This feature can be configured for AI to determine the wrap-up code, generate the wrap-up notes, or both. For more information, see .
 
 3.  If desired, enable the **Use AI code as default** field.
 
@@ -96,11 +98,7 @@ To locate this property, navigate to **All** &gt; **System Properties** &gt; **A
 **Related topics**  
 
 
-[Create an interaction wrap-up configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/create-interaction-wrap-up-config.md)
-
-[Create interaction wrap-up codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/config-interaction-wrapup-codes.md)
-
-[Enable interaction wrap-up codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/enable-interaction-wrapup-codes.md)
+[bundle-platcap.create-interaction-wrap-up-config]
 
 [Use AI to generate wrap up code and notes summary](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ai-generated-wrap-up-codes-and-notes-summary.md)
 

@@ -11,6 +11,8 @@ last_updated: "2026-10-14"
 reading_time_minutes: 1
 keywords: [substates, Team Settings, story states]
 breadcrumb: [Configure, Enterprise Agile Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create substates for a team in EAP

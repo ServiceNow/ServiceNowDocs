@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [object-observable relationships, SCO relationships, define relationships]
 breadcrumb: [Relationships Objects, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define object-observable relationships
@@ -33,15 +35,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d455230e112">
+<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d472469e114">
 
 Field
 
-</th><th align="left" id="d455230e115">
+</th><th align="left" id="d472469e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d455230e121">
+</th></tr></thead><tbody><tr><td id="d472469e123">
 
 **Observable**
 
@@ -49,7 +51,7 @@ Description
 
 Select and define the observable.
 
-</td></tr><tr><td id="d455230e130">
+</td></tr><tr><td id="d472469e132">
 
 **Object**
 
@@ -57,7 +59,7 @@ Select and define the observable.
 
 Select and define the object.
 
-</td></tr><tr><td id="d455230e139">
+</td></tr><tr><td id="d472469e141">
 
 **Relationship Type**
 
@@ -69,7 +71,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d455230e158">
+</td></tr><tr><td id="d472469e160">
 
 **Start Time**
 
@@ -77,7 +79,7 @@ A description that provides more details and context about the relationship type
 
 Specifies the time when the relationship is created.
 
-</td></tr><tr><td id="d455230e168">
+</td></tr><tr><td id="d472469e170">
 
 **Stop Time**
 
@@ -85,7 +87,7 @@ Specifies the time when the relationship is created.
 
 Specifies the time when the relationship is stopped or removed.
 
-</td></tr><tr><td id="d455230e177">
+</td></tr><tr><td id="d472469e179">
 
 **Description**
 

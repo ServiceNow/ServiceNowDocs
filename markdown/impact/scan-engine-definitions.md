@@ -96,7 +96,7 @@ User Experience
 Evaluates the quality of user interactions with applications. Considers the ease of use, efficiency, design, responsiveness, accessibility, and its emotional and functional impact.
 
 </td></tr></tbody>
-</table>**Note:** For a complete explanation of how these weights are applied in your overall Instance Health Score calculation, see [Platform Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
+</table>**Note:** For a complete explanation of how these weights are applied in your overall Instance Health Score calculation, see [Instance Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
 
 ## Custom definitions
 
@@ -108,7 +108,7 @@ Users can create their own custom definitions. For more information, see [Create
 
 Definition suites are groupings of similar definitions that allow administrators to target specific areas or functions of code during scans.
 
-For more information, see [Customize Scan Engine definition suites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-scan-engine-definition-suites.md).
+For more information, see [Scan Engine definition suites](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-scan-engine-definition-suites.md).
 
 **Parent Topic:**[Scan Engine reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/scan-engine-reference.md)
 

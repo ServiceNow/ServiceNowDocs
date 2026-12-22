@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 4
 keywords: [software spend detection, software asset workspace, software asset management spend detection, servicenow otto for software asset management, Spend transaction software classification skill, Spend transaction software normalization skill]
 breadcrumb: [Software Spend Detection, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AI-powered software spend detection

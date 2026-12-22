@@ -9,7 +9,12 @@ classification: spotlight
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 7
+keywords: [threshold settings, record definitions, trigger score, live collection, score overwrite, data source modes]
 breadcrumb: [Setting up Spotlight, Ranking records with Spotlight, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Spotlight group

@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cloudian Storage Discovery
 
 ServiceNow Discovery uses the Cloudian Storage discovery pattern to find Cloudian servers and related disks. Discovering these resources requires installing the Patterns application from the ServiceNow Store.
 
-Discovery uses Cloudian Storage System patterns to find Cloudian Storage system data. Discovering these resources requires installing the Discovery and Service Mapping Patterns and the CMDB CI Class Models applications from the ServiceNow Store. Each application is dependent on the other.
+Discovery uses Cloudian Storage System patterns to find Cloudian Storage system data. Discovering these resources requires installing two applications from the ServiceNow Store: Discovery and Service Mapping Patterns, and CMDB CI Class Models. These applications are dependent on each other.
 
 You can use the patterns for discovering the Cloudian Storage components on the ServiceNow AI Platform using the Paris release or later.
 

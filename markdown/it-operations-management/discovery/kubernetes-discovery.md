@@ -1,6 +1,6 @@
 ---
 title: Kubernetes discovery using patterns
-description: The ServiceNow ITOM Visibility finds Kubernetes and OpenShift components using patterns and creates application services containing them. Discovery also finds Kubernetes events and frequently updates the CMDB to reflect the dynamic Kubernetes environment.
+description: The ServiceNow ITOM Visibility finds Kubernetes and OpenShift components using patterns and creates service instances containing them. Discovery also finds Kubernetes events and frequently updates the CMDB to reflect the dynamic Kubernetes environment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/discovery/kubernetes-discovery.html
 release: brazil
@@ -11,11 +11,13 @@ last_updated: "2026-10-26"
 reading_time_minutes: 37
 keywords: [azure kubernetes, kubernetes cluster, get kubernetes config file, kubernetes mid server]
 breadcrumb: [Discovery for containerized resources, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Kubernetes discovery using patterns
 
-The ServiceNow ITOM Visibility finds Kubernetes and OpenShift components using patterns and creates application services containing them. Discovery also finds Kubernetes events and frequently updates the CMDB to reflect the dynamic Kubernetes environment.
+The ServiceNow ITOM Visibility finds Kubernetes and OpenShift components using patterns and creates service instances containing them. Discovery also finds Kubernetes events and frequently updates the CMDB to reflect the dynamic Kubernetes environment.
 
 Discovery uses the Kubernetes pattern and its extension sections to discover Kubernetes components:
 
@@ -23,11 +25,11 @@ Discovery uses the Kubernetes pattern and its extension sections to discover Kub
 -   The **Service Mesh** extension discovers service mesh details. This information enables the pattern to create service-to-service relations, shown as Connects to::Connected. Service mesh discovery requires deploying Istio on your K8s \(Kubernetes\) cluster. The Service Mesh extension section is available from [Kubernetes extension classes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/cmdb-ci-class-models-kubernetes.md). It’s supported on the ServiceNow AI Platform using the Madrid release or later.
 -   The **Collect Container Repository** and extension section finds container registries and images in these registries.
 
-Starting from Discovery and Service Mapping Patterns version 1.35.1, the Kubernetes Cluster - Per-Namespace LP pattern is available for large cluster discovery. For more information, see the **Large-payload Kubernetes discovery** section.
+Starting from Discovery and Service Mapping Patterns version 1.35.2, the Kubernetes Cluster - Per-Namespace LP pattern is available for large cluster discovery. For more information, see the **Large-payload Kubernetes discovery** section.
 
 In addition, Discovery uses the Kubernetes Event pattern to discover events for Kubernetes components.
 
-Starting from the 1.0.68 release on ServiceNow Store, Service Mapping can use CI relationships to add the Kubernetes components to application services during tag-based discovery.
+Starting from the 1.0.68 release on ServiceNow Store, Service Mapping can use CI relationships to add the Kubernetes components to service instances during tag-based discovery.
 
 Discovery uses the following patterns to discover the entire Kubernetes infrastructure deployed on GCP, AWS, and Azure:
 
@@ -49,7 +51,7 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 
 ## Large-payload Kubernetes discovery
 
-By default, Discovery uses the Kubernetes pattern to discover an entire cluster in a single execution. On large clusters, this can result in incomplete discovery data in the CMDB. The Kubernetes Cluster - Per-Namespace LP pattern is available as an alternative for large cluster environments, starting from Discovery and Service Mapping Patterns version 1.35.1.
+By default, Discovery uses the Kubernetes pattern to discover an entire cluster in a single execution. On large clusters, this can result in incomplete discovery data in the CMDB. The Kubernetes Cluster - Per-Namespace LP pattern is available as an alternative for large cluster environments, starting from Discovery and Service Mapping Patterns version 1.35.2.
 
 The Kubernetes Cluster - Per-Namespace LP pattern identifies the cluster and then discovers each namespace separately, improving reliability on large clusters. The data collected and the CIs populated in the CMDB are identical between the two patterns. For configuration on on-premises clusters, see the **Prerequisites for on-premises Kubernetes discovery** section. For cloud clusters, see the prerequisites section for your cloud provider.
 
@@ -291,7 +293,7 @@ Pattern
 </td><td>
 
 Pattern to use for this schedule: -   **Kubernetes**
--   **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.1\)
+-   **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.2\)
 
 
 </td></tr><tr><td>
@@ -402,7 +404,7 @@ For the Google Cloud Platform \(GCP\) – Get Kubernetes Clusters pattern, perfo
 1.  In the ServiceNow instance, set up a Google Cloud Platform \(GCP\) service account with valid credentials and permissions.
 2.  On the GCP infrastructure, set up the MID Server with full access to all Cloud APIs: Set Cloud API access scopes to "Allow full access to all Cloud APIs". The MID Server instance can access only the Clusters specific to the project.
 3.  Navigate to `sys_properties.list` and, using the admin role, configure the following properties:
-    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\).
 
         **Note:** To target a specific service account or cluster, you can configure the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_midserver** and the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_&lt;clustername&gt;\_midserver** properties. The most specific property takes precedence.
 
@@ -410,7 +412,7 @@ For the Google Cloud Platform \(GCP\) – Get Kubernetes Clusters pattern, perfo
 
         **Note:** Enabling the **sn\_itom\_pattern.k8s\_create\_schedule\_enabled** property automatically creates a serverless schedule for your cloud clusters, eliminating the need for manual scheduling. If you have an existing manual schedule and want to convert it to an automatic one, enable the property. Your manual schedule will be updated; no additional schedule will be created. An automatically created schedule has no "Max run time" defined.
 
-    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.2\).
 4.  Create and run Google Cloud Discovery
 
     **Note:**
@@ -458,7 +460,7 @@ For the Amazon Elastic Kubernetes Service \(EKS\) cluster discovery, perform the
         Refer to the following KB for detailed instructions: [KB1182188: EKS cluster discovery using STS AssumeRoles \(Without AWS CLI\)](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1182188)
 
 4.  Navigate to `sys_properties.list` and, using the admin role, configure the following properties:
-    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\).
 
         **Note:** To target a specific service account or cluster, you can configure the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_midserver** and the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_&lt;clustername&gt;\_midserver** properties. The most specific property takes precedence.
 
@@ -466,7 +468,7 @@ For the Amazon Elastic Kubernetes Service \(EKS\) cluster discovery, perform the
 
         **Note:** Enabling the **sn\_itom\_pattern.k8s\_create\_schedule\_enabled** property automatically creates a serverless schedule for your cloud clusters, eliminating the need for manual scheduling. If you have an existing manual schedule and want to convert it to an automatic one, enable the property. Your manual schedule will be updated; no additional schedule will be created. An automatically created schedule has no "Max run time" defined.
 
-    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.2\).
 5.  Create and run an AWS Cloud Discovery schedule.
 
 
@@ -475,7 +477,7 @@ For Microsoft Azure Kubernetes Services \(AKS\)- Kubernetes cluster discovery, p
 1.  Update to the latest Discovery and Service Mapping Patterns version.
 2.  In the ServiceNow instance, configure the Azure Service Account with valid Azure credentials and permission.
 3.  Navigate to `sys_properties.list` and, using the admin role, configure the following properties:
-    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_midserver**: Specify a valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\).
 
         **Note:** To target a specific service account or cluster, you can configure the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_midserver** and the **sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_&lt;clustername&gt;\_midserver** properties. The most specific property takes precedence.
 
@@ -485,7 +487,7 @@ For Microsoft Azure Kubernetes Services \(AKS\)- Kubernetes cluster discovery, p
 
         .
 
-    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.1\).
+    -   **sn\_itom\_pattern.k8s\_entry\_pattern**: To use the per-namespace large-payload \(LP\) discovery pattern, set the value to **Kubernetes Cluster - Per-Namespace LP** \(starting from Discovery and Service Mapping Patterns version 1.35.2\).
 4.  If you don't have local accounts with Kubernetes RBAC and want to improve pattern efficiency, navigate to **MID Server** &gt; **Properties** and set the **sn\_itom\_pattern.aks\_fetch\_local\_ad\_token** property to **false**.
 5.  Run an Azure cloud discovery schedule.
 6.  Configure the MID Server in the Discovery schedules according to the cluster account type. If you don't have Local accounts with RBAC, you can ignore this step.
@@ -624,7 +626,7 @@ sn\_itom\_pattern.k8s\_midserver\*
 
 \[Default\]
 
- Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\). Applies to newly created discovery schedules only; existing schedules aren't updated.
+ Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\). Applies to newly created discovery schedules only; existing schedules aren't updated.
 
 </td><td>
 
@@ -642,7 +644,7 @@ sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_midserver\*
 
 \[Based on Service Account Level\]
 
- Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\).
+ Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\).
 
 </td><td>
 
@@ -660,7 +662,7 @@ sn\_itom\_pattern.k8s\_&lt;service\_account\_id&gt;\_&lt;clustername&gt;\_midser
 
 \[Based on Cluster name\]
 
- Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.1\).
+ Example- Valid MID Server or MID Server cluster name \(MID Server cluster support starting with Discovery and Service Mapping Patterns version 1.35.2\).
 
 </td><td>
 
@@ -938,7 +940,7 @@ sn\_itom\_pattern.k8s\_entry\_pattern
 
 </td><td>
 
-Controls which entry pattern Kubernetes cloud discovery uses. When set to **Kubernetes Cluster - Per-Namespace LP**, discovery identifies the cluster and then discovers each namespace separately, improving reliability on large clusters. The Kubernetes Cluster - Per-Namespace LP pattern is available starting from Discovery and Service Mapping Patterns version 1.35.1.
+Controls which entry pattern Kubernetes cloud discovery uses. When set to **Kubernetes Cluster - Per-Namespace LP**, discovery identifies the cluster and then discovers each namespace separately, improving reliability on large clusters. The Kubernetes Cluster - Per-Namespace LP pattern is available starting from Discovery and Service Mapping Patterns version 1.35.2.
 
 </td><td>
 
@@ -1732,7 +1734,7 @@ Kubernetes Cluster \[cmdb\_ci\_kubernetes\_cluster\]
 
     -   Verify that Istio Service Mesh and Prometheus components are configured on the Kubernetes cluster.
     -   Verify that Prometheus discovers the service connection information using the `queryistio_requests_total` command.
-    -   Verify that the application services are connected, and verify service-to-service traffic flow in Kiali graph.
+    -   Verify that the service instances are connected, and verify service-to-service traffic flow in Kiali graph.
     For more information on the Bookinfo application, see: [https://istio.io/latest/docs/examples/bookinfo/](https://istio.io/latest/docs/examples/bookinfo/)
 
     |CI|Relationship|CI|
@@ -1742,7 +1744,7 @@ Kubernetes Cluster \[cmdb\_ci\_kubernetes\_cluster\]
 
 ## Data collected by Service Mapping during tag-based discovery
 
-Service Mapping uses tag-based discovery to create application service maps including the Kubernetes components. Service Mapping comes with the following preconfigured CI relationships used for tag-based discovery. These CI relationships are available from the 1.0.68 release on ServiceNow Store.
+Service Mapping uses tag-based discovery to create service maps including the Kubernetes components. Service Mapping comes with the following preconfigured CI relationships used for tag-based discovery. These CI relationships are available from the 1.0.68 release on ServiceNow Store.
 
 |CI|Relationship|CI|
 |---|------------|---|

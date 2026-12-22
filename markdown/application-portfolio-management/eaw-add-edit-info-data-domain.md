@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure information data domains, Configure EA Workspace using the Setup page, Configuring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Configure information data domains, Configure EA Workspace using the Setup page, Configure, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or edit an information data domain
@@ -38,12 +40,10 @@ A data domain is a collection of information objects. ServiceNow® Discovery fin
     -   To update details of an existing data domain, select a domain, then select **Edit**.
 6.  On the form, fill in the fields.
 
-    For field information, see [Data Domain form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/data-domain-form.md).
+    For field information, see [Data Domain form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-data-domain-form.md).
 
 7.  Select **Save**.
 
-
-**Parent Topic:**[Configure information data domains](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-setup-info-data-domains.md)
 
 **Related topics**  
 

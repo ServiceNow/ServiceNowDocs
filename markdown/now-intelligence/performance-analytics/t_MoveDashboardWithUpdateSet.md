@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [move a dashboard, move a responsive dashboard]
 breadcrumb: [Administering Core UI dashboards, Responsive dashboards in the Core UI, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Move a Core UI dashboard with an update set
@@ -63,7 +65,7 @@ Additional steps may be necessary if you are moving a dashboard on a scoped appl
 
 7.  On the target instance, move the update using standard update set functionality.
 
-    For more information, see Retrieve an update set.
+    For more information, see [Retrieve an update set](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/t_RetrieveAnUpdateSet.md).
 
     On the Remote Instance page, the **Retrieved Update Sets** related list shows all retrieved update sets. Select the update set to see if there are errors. Errors are shown on the **Retrieved Update Set** form in a related list called **Update Set Preview Problems**. See [Solving errors on Core UI dashboards moved with update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/performance-analytics/troubleshooting-dashboard-update-set.md).
 
@@ -83,7 +85,7 @@ Additional steps may be necessary if you are moving a dashboard on a scoped appl
 
         The portal page for the current tab is added to the current update set.
 
-    4.  Move the update set to another instance using standard update set functionality. For more information, see Retrieve an update set.
+    4.  Move the update set to another instance using standard update set functionality. For more information, see [Retrieve an update set](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/t_RetrieveAnUpdateSet.md).
 
 ## Result
 

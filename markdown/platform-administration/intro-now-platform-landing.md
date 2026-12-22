@@ -7,6 +7,8 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Administer the ServiceNow AI Platform
@@ -58,7 +60,7 @@ Learn about the ServiceNow AI Platform and these important applications:
 
     One location to install, update, and manage licensed applications and plugins for your instance.
 
--   **ServiceNow Otto for Setup**
+-   **Setup Agent**
 
     A guided experience to install, configure, and deploy certain ServiceNow products.
 

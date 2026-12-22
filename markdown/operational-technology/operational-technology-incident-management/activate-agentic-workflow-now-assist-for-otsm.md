@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Agentic AI for Operational Technology Service Management, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Activate an agentic workflow for ServiceNow Otto for Operational Technology \(OT\) Service Management
@@ -33,7 +35,7 @@ Role required: sn\_aia.admin
 
 2.  Under the **Agentic workflows** tab, select the **Generate OT KB articles** agentic workflow.
 
-    **Important:** This agentic workflow is turned on by default. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+    **Important:** Beginning with the December 2026 release, this agentic workflow is turned OFF by default.
 
 3.  In the **Define key requirements** screen, review and update the information as needed then select **Save and Continue**.
 

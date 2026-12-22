@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use Remediation Effort records, Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a recurring remediation effort in the Security Exposure Management Workspace
@@ -67,15 +71,15 @@ Starting with version 18.0, because you can’t create a recurring remediation e
 
 9.  In step 3, Recurrence, select the frequency.
 
-<table id="choicetable_q1j_wyh_yxb"><thead><tr><th align="left" id="d471137e242">
+<table id="choicetable_q1j_wyh_yxb"><thead><tr><th align="left" id="d489299e246">
 
 Option
 
-</th><th align="left" id="d471137e245">
+</th><th align="left" id="d489299e249">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d471137e251">
+</th></tr></thead><tbody><tr><td id="d489299e255">
 
 **Quarterly \(Every 3 months\)**
 
@@ -85,7 +89,7 @@ Schedules Remediation Effort once in every three month.**Note:**
 
 If the month you select has only 30 days, the remediation effort is created on that last date of the month.
 
-</td></tr><tr><td id="d471137e265">
+</td></tr><tr><td id="d489299e269">
 
 **Monthly**
 
@@ -93,7 +97,7 @@ If the month you select has only 30 days, the remediation effort is created on t
 
 Schedules Remediation Effort once in every month.
 
-</td></tr><tr><td id="d471137e274">
+</td></tr><tr><td id="d489299e278">
 
 **Weekly**
 
@@ -101,7 +105,7 @@ Schedules Remediation Effort once in every month.
 
 Schedules Remediation Effort once in every week.**Note:** This option is available starting from the version 19.0 of Vulnerability Response.
 
-</td></tr><tr><td id="d471137e288">
+</td></tr><tr><td id="d489299e292">
 
 **Daily**
 

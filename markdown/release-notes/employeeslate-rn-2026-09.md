@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Employee slate, EmployeeWorks, Employee works, Employee hub]
-breadcrumb: [EmployeeWorks release notes, Unified Employee Experience release notes, Employee Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [EmployeeWorks release notes, Unified Employee Experience release notes, Employee Service Management release notes, Product release notes]
 ---
 
 # September 2026

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a single CAB meeting occurrence, Working with the CAB Workbench, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Send CAB meeting request to attendees
@@ -30,7 +32,7 @@ You can send meeting invitations from a CAB meeting only.
 
 1.  Navigate to the CAB meeting for which you want to send invitations.
 
-<table id="choicetable_mqf_2kv_lz"><tbody><tr><td id="d366874e91">
+<table id="choicetable_mqf_2kv_lz"><tbody><tr><td id="d426946e93">
 
 **Open from the CAB meeting list**
 
@@ -40,7 +42,7 @@ You can send meeting invitations from a CAB meeting only.
 2.  Select and open the CAB meeting to modify.
 
 
-</td></tr><tr><td id="d366874e121">
+</td></tr><tr><td id="d426946e123">
 
 **Open from the CAB definition list**
 

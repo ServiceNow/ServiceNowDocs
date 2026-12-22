@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [contact fields, ServiceNow CRM for Outlook]
 breadcrumb: [Activity Management reference, Sales automation, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Contact form in the ServiceNow CRM for Outlook add-in

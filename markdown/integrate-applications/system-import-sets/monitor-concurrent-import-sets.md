@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Importing data using import sets, Import sets, Imports, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Monitor concurrent import sets
@@ -34,7 +36,7 @@ When a scheduled concurrent import runs, each concurrent import creates a concur
 
 3.  Reprocess or continue import sets, check the status of import sets or concurrent import set jobs, view transform history, or display a list of executions records by clicking one of the following related links.
 
-<table id="choicetable_m23_bsg_wfb"><tbody><tr><td id="d257498e87">
+<table id="choicetable_m23_bsg_wfb"><tbody><tr><td id="d256661e89">
 
 **Reprocess**
 
@@ -42,7 +44,7 @@ When a scheduled concurrent import runs, each concurrent import creates a concur
 
 Start another scheduled import to reprocess the records.
 
-</td></tr><tr><td id="d257498e96">
+</td></tr><tr><td id="d256661e98">
 
 **Continue**
 
@@ -50,7 +52,7 @@ Start another scheduled import to reprocess the records.
 
 Restart a scheduled import that is not complete.
 
-</td></tr><tr><td id="d257498e105">
+</td></tr><tr><td id="d256661e107">
 
 **Import Sets**
 
@@ -64,7 +66,7 @@ State of import sets.**State**
 -   **Error** if the import set processing failed.
  Select an import set to see processing details for Import Set Runs and Import Set Rows for the import set.
 
-</td></tr><tr><td id="d257498e144">
+</td></tr><tr><td id="d256661e146">
 
 **Concurrent Import Set Jobs**
 
@@ -81,7 +83,7 @@ Type and state of concurrent import set jobs:-   **Type**
     -   **Error** if the import set processing failed.
  Select an import set job to see processing details for Import Set Runs and Import Set Rows for the import set job.
 
-</td></tr><tr><td id="d257498e214">
+</td></tr><tr><td id="d256661e216">
 
 **Transform Histories**
 
@@ -89,7 +91,7 @@ Type and state of concurrent import set jobs:-   **Type**
 
 Check statistics in the transform histories for the scheduled import.Select a start time to see Import Set Row Errors \(including error codes and messages\) and the Import Log for the scheduled import.
 
-</td></tr><tr><td id="d257498e227">
+</td></tr><tr><td id="d256661e229">
 
 **Executions**
 

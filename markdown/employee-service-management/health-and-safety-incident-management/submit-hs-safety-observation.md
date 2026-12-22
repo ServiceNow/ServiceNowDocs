@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Incident Management
 classification: health-and-safety-incident-management
 topic_type: task
-last_updated: "2026-11-12"
+last_updated: "2026-11-30"
 reading_time_minutes: 1
 breadcrumb: [Submit, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit a safety observation as an employee
@@ -18,11 +20,13 @@ Submit a safety observation through the Employee Center to report it to the safe
 
 ## Before you begin
 
+Role required: sn\_ohs\_im.reporter
+
 ## Procedure
 
 1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  In the Employee Center, under the **Health and Safety** menu, select the **Health and Safety Observations** option and then select **Report Health and Safety Observation**.
+2.  In the Employee Center, navigate to **Help center** &gt; **Health and Safety** &gt; **Health and Safety Observations**, and then select the **Report Health and Safety Observation** card.
 
 3.  On the form, fill in the fields.
 

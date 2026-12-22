@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile saved views, Using the mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Bookmarking and using mobile saved views
@@ -34,15 +36,15 @@ Role required: user
 
 5.  Deselect a saved view either from a bookmarked screen or from the Saved items list.
 
-<table id="choicetable_wnc_2b2_4pb"><thead><tr><th align="left" id="d44435e121">
+<table id="choicetable_wnc_2b2_4pb"><thead><tr><th align="left" id="d44797e123">
 
 Option
 
-</th><th align="left" id="d44435e124">
+</th><th align="left" id="d44797e126">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d44435e130">
+</th></tr></thead><tbody><tr><td id="d44797e132">
 
 **From a bookmarked screen**
 
@@ -54,7 +56,7 @@ Procedure
 
 The icon's appearance changes to an unfilled state \(\[Omitted image "saved-view-empty.png"\] Alt text: Saved view icon.\), indicating that the screen is no longer saved.
 
-</td></tr><tr><td id="d44435e174">
+</td></tr><tr><td id="d44797e176">
 
 **From the Saved items list**
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-11-02"
 reading_time_minutes: 1
 breadcrumb: [Configure, ITSM Success Dashboard indicators, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Benchmarks admin console

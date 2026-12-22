@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Administer, ServiceNow Otto for Setup, Get started, ServiceNow AI Platform]
+breadcrumb: [Administer, Setup Agent, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Individual plugin installation from Product Hub
@@ -52,5 +54,5 @@ Consider the following when using individual plugin installation:
 -   **[Install an individual plugin from Product Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-install-individual-plugin.md)**  
 Use Product Hub to discover, review, and install an individual standalone plugin without requiring a full product bundle installation.
 
-**Parent Topic:**[Administer ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-administer.md)
+**Parent Topic:**[Administer Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ia-administer.md)
 

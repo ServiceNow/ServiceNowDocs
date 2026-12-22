@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-access-guided-setup.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-07"
+reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Guided setup, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Access guided setup
@@ -17,56 +19,22 @@ Configure Super Intelligence Control Tower in a logical sequence and track your 
 
 ## Before you begin
 
-Role required: sn\_ai\_governance.ai\_steward
+Role required: admin, or sn\_ia\_config.ia\_user with AI steward \[sn\_ai\_governance.ai\_steward\]
 
 ## About this task
 
-The **Get started with Super Intelligence Control Tower** widget on the **Home** page is visible only to users with the AI steward role. It tracks your overall setup progress and shows the setup area you're currently working on.
+Guided setup is in the configuration console in ServiceNow Otto for Setup. It tracks which setup items are complete and which remain.
 
 ## Procedure
 
-1.  Launch the guided setup experience from the **Home** page in Control Tower or the **Admin Home** page.
+1.  In Control Tower, on the Home page, select **Complete setup**.
 
-<table><thead><tr><th align="left" id="d176777e91">
-
-Option
-
-</th><th align="left" id="d176777e94">
-
-Steps
-
-</th></tr></thead><tbody><tr><td id="d176777e100">
-
-**Home page in Control Tower**
-
-</td><td>
-
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home**.
-2.  In the **Get started with Super Intelligence Control Tower** widget, select **Set up now** to open guided setup, or select **Continue** to pick up where you left off.
-
-
-</td></tr><tr><td id="d176777e141">
-
-**Admin Home**
-
-</td><td>
-
-1.  Navigate to **Admin** &gt; **Home**.
-2.  In the Manage your products section, select **Super Intelligence Control Tower**.
-3.  On the Control Tower page, select **Configure**.
-
-
-</td></tr></tbody>
-</table>    Guided setup opens to a summary page showing your progress across all four setup areas.
+    The configuration console opens in a new browser tab in ServiceNow Otto for Setup and shows your progress across the setup areas. If ServiceNow Otto for Setup isn't installed, the existing configuration console opens instead.
 
 2.  Complete the setup items for each area.
 
     For a complete listing of setup items and the topic to reference for each one, see [Guided setup areas](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-guided-setup-modules.md).
 
-
-## Control Tower guided setup
-
-\[Omitted image "aict-guided-setup.png"\] Alt text: Guided setup experience for Control Tower showing configuration areas still in progress.
 
 **Parent Topic:**[Guided setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-guided-setup.md)
 

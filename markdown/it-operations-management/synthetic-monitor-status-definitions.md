@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [status, monitor status, Unknown, Failed, Passed]
 breadcrumb: [Reference, Synthetic monitoring, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Synthetic monitor status definitions

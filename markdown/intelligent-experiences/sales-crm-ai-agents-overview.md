@@ -20,6 +20,8 @@ The following AI agents are available for Sales Automation.
 The following AI agents are available for Order Management.
 -   **[CPQ AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/cpq-ai-agents.md)**  
 The following AI agents are available for Configure, Price, Quote \(CPQ\).
+-   **[ServiceNow Otto for Product Catalog Management AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/prd-cat-ai-agent.md)**  
+The following AI agents are available for ServiceNow Otto for Product Catalog Management.
 -   **[PRM AI agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/prm-ai-agents.md)**  
 The following AI agents are available for Partner Relationship Management \(PRM\).
 

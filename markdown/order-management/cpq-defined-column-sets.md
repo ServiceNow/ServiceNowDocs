@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-08-29"
 reading_time_minutes: 6
 breadcrumb: [Set up layouts, ServiceNow CPQ Configurator, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Defined column set reference

@@ -1,29 +1,31 @@
 ---
 title: View AI system details from a business application
-description: You can open an AI system record in the AI Control Tower Workspace directly from the AI Systems tab on a business application record in the Enterprise Architecture Workspace.
+description: You can open an AI system record in the Super Intelligence Control Tower Workspace directly from the AI Systems tab on a business application record in the Enterprise Architecture Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-view-ai-system-in-aict-from-ba.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with an application portfolio, Working with Portfolio list view, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View AI system details from a business application
 
-You can open an AI system record in the AI Control Tower Workspace directly from the **AI Systems** tab on a business application record in the Enterprise Architecture Workspace.
+You can open an AI system record in the Super Intelligence Control Tower Workspace directly from the **AI Systems** tab on a business application record in the Enterprise Architecture Workspace.
 
 ## Before you begin
 
 Role required:
 
 -   To view the AI systems associated with business application: sn\_apm.apm\_user
--   To view the full AI system record in AI Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
+-   To view the full AI system record in Super Intelligence Control Tower: sn\_aig.ai\_steward or sn\_aig.ai\_asset\_owner
 
 ## About this task
 
-The **AI Systems** tab on a business application record shows a summary of each associated AI system, including its lifecycle phase, state, lifecycle status, and risk classification. You can open the full AI system record in the AI Control Tower workspace to review complete governance details. These details include related models, datasets, prompts, approval history, and lifecycle tasks.
+The **AI Systems** tab on a business application record shows a summary of each associated AI system, including its lifecycle phase, state, lifecycle status, and risk classification. You can open the full AI system record in the Super Intelligence Control Tower workspace to review complete governance details. These details include related models, datasets, prompts, approval history, and lifecycle tasks.
 
 ## Procedure
 
@@ -39,7 +41,7 @@ The **AI Systems** tab on a business application record shows a summary of each 
 
 6.  In the **Managed** or **Unmanaged** section, select the display name of the AI system you want to view details for.
 
-    The AI system record opens in the AI Control Tower workspace, displaying the full governance details for that AI system. The record includes tabs for details, KPIs and metrics, and requests. Related assets include sub AI systems, AI models, tools, prompts, evaluation datasets, and business applications.
+    The AI system record opens in the Super Intelligence Control Tower workspace, displaying the full governance details for that AI system. The record includes tabs for details, KPIs and metrics, and requests. Related assets include sub AI systems, AI models, tools, prompts, evaluation datasets, and business applications.
 
 
 **Parent Topic:**[Working with an application portfolio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-work-with-application-portfolio.md)
@@ -51,7 +53,7 @@ The **AI Systems** tab on a business application record shows a summary of each 
 
 [Remove an AI system from a business application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-unassign-ai-system-from-ba.md)
 
-[AI Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
+[Super Intelligence Control Tower integration with Enterprise Architecture](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-aict.md)
 
-[AI Control Tower Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower-home-page.md)
+[Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-control-tower-home-page.md)
 

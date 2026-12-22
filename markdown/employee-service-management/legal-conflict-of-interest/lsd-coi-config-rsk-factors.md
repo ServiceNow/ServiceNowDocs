@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configure risk assessment, Configure, Legal Conflict of Interest, Legal Service Delivery Practice Applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure risk factors
@@ -57,15 +59,15 @@ Role required: sn\_lco\_cmn.config
 
 3.  Configure evaluation type.
 
-<table id="choicetable_xj5_tp1_33c"><thead><tr><th align="left" id="d438560e256">
+<table id="choicetable_xj5_tp1_33c"><thead><tr><th align="left" id="d447036e258">
 
 Evaluation type
 
-</th><th align="left" id="d438560e259">
+</th><th align="left" id="d447036e261">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d438560e265">
+</th></tr></thead><tbody><tr><td id="d447036e267">
 
 **Subflow**
 
@@ -75,7 +77,7 @@ A Subflow reference field appears.
 
 Select the Flow Designer subflow that executes custom evaluation logic and returns a risk score in the Subflow field.
 
-</td></tr><tr><td id="d438560e276">
+</td></tr><tr><td id="d447036e278">
 
 **Condition**
 
@@ -92,7 +94,7 @@ Select the Flow Designer subflow that executes custom evaluation logic and retur
 -   In the **Applies to** filter, define filter conditions using the condition builder. Example: Is it a true governance board for an organization is Advisory Board.
 
 
-</td></tr><tr><td id="d438560e343">
+</td></tr><tr><td id="d447036e345">
 
 **Skill**
 

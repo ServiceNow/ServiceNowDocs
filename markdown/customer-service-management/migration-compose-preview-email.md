@@ -1,18 +1,22 @@
 ---
 title: Email Composer and Email Viewer
-description: Learn about how the Email Composer and Email Viewer function with Configurable Workspace.
+description: Learn about how the Email Composer and Email Viewer function with CSM Configurable Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/migration-compose-preview-email.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-10-25"
 reading_time_minutes: 1
-breadcrumb: [Migrate to CRM Workspace, Migrating to CRM Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+breadcrumb: [Migrate Agent Workspace features to CSM/FSM Configurable Workspace, Migrate from Agent Workspace to CSM/FSM Configurable Workspace, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Email Composer and Email Viewer
 
-Learn about how the Email Composer and Email Viewer function with Configurable Workspace.
+Learn about how the Email Composer and Email Viewer function with CSM Configurable Workspace.
+
+In CSM Configurable Workspace, agents compose and preview email on the record page, such as the case page, without switching tabs. The Email Composer and Email Viewer components provide this experience, and there's no legacy table to migrate. Verify that both components appear on the record pages where agents handle email. If a page doesn't have them, add them in UI Builder.
 
 ## Email Composer
 
@@ -28,7 +32,7 @@ For more information about the Email Composer component, see [Next Experience Co
 
 ## Email Viewer
 
-The Email Viewer component enables customer service agents to preview emails in CRM Workspace before sending them to customers. The component is associated with a record to include emails as part of the record.
+The Email Viewer component enables customer service agents to preview emails in CSM Configurable Workspace before sending them to customers. The component is associated with a record to include emails as part of the record.
 
 |Legacy table name|UIB table name|
 |-----------------|--------------|

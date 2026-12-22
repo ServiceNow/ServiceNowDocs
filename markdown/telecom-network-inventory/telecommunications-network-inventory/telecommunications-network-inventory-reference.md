@@ -156,6 +156,8 @@ A Data Model Navigator is a CMDB framework feature that presents a curated, doma
 The Task attributes in Add Card form enables you to add a card to an equipment record in the Telecommunications Network Inventory application.
 -   **[Task attributes in Add Equipment to Rack or Cabinet form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/task-attributes-add-equipment-rack-cabinet-form.md)**  
 The Task attributes in Add Equipment to Rack/Cabinet form enables you to add a card to an equipment record in the Telecommunications Network Inventory application.
+-   **[Task attributes in the Add/Remove Multiple Equipment to Rack Slot form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/task-attributes-add-shelf-equipment-rack-form.md)**  
+Fields on the **Task Attributes** tab of the Add/Remove Multiple Equipment to Rack Slot Along with Shelf change model.
 -   **[Task attributes in Create logical connection form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/task-attributes-create-logical-connection-form.md)**  
 The Task attributes in Create logical connection form enables you to create a logical connection between network interfaces in the Telecommunications Network Inventory application.
 -   **[Task attributes in Create physical connection form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-network-inventory/telecommunications-network-inventory/task-attributes-create-physical-connection-form.md)**  

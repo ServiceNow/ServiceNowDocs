@@ -1,14 +1,14 @@
 ---
 title: Dispute Rules Content Pack for Mastercard release notes
-description: Dispute Rules Content Pack for Mastercard supports the intake of dispute-related information under various dispute categories according to Mastercard guidelines.Stay current with Mastercard chargeback rules. This update refines the chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4837, 4849, 4853, 4870, and 4871, including Colombian transactions subject to the reversion of payment regulation, and removes several ineligibility rules.Maintain compliance with the latest Mastercard chargeback rules. This release adds new transactional data field values for Mastercard authorization processing and refines the chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4853, 4870, and 4871.Maintain compliance with the latest Mastercard chargeback rules. This release updates fraud and authorization dispute assessments to align with Mastercard's October 2026 rule changes, adds support for transit transaction types, and introduces time-based rule evaluation.
+description: Dispute Rules Content Pack for Mastercard supports the intake of dispute-related information under various dispute categories according to Mastercard guidelines.Stay current with Mastercard chargeback rules. This update refines chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4808, 4834, 4837, 4853, 4870, and 4871. It also adds ineligibility rules, such as rules for emergency cash advances and contactless transit aggregated transactions, and removes several ineligibility rules, including the Commercial Payments Account rule.Stay current with Mastercard chargeback rules. Fraud chargeback eligibility conditions are refined in decision tables for reason codes \(RCs\) 4837, 4870, and 4871. Ineligibility rules are added for RC 4870 and RC 4871, and several ineligibility rules are removed, including the Commercial Payments Account rule.Maintain compliance with the latest Mastercard chargeback rules. This release adds new transactional data field values for Mastercard authorization processing and refines the chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4853, 4870, and 4871.Maintain compliance with the latest Mastercard chargeback rules. This release updates fraud and authorization dispute assessments to align with Mastercard's October 2026 rule changes, adds support for transit transaction types, and introduces time-based rule evaluation.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/dispute-rules-content-pack-for-mastercard-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 11
-keywords: [Mastercard disputes, chargeback rules, dispute management, Mastercard, chargeback, dispute rules, fraud, reason codes, Colombia, reversion of payment, Mastercard, chargeback, dispute rules, fraud, reason codes, transaction data, Mastercard, chargeback, dispute rules, fraud, authorization, transit transactions]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 19
+keywords: [Mastercard disputes, chargeback rules, dispute management, Mastercard, chargeback, dispute rules, fraud, reason codes, chip liability shift, contactless, authorization, cardholder dispute, Mastercard, chargeback, dispute rules, fraud, reason codes, chip liability shift, contactless, Mastercard, chargeback, dispute rules, fraud, reason codes, transaction data, Mastercard, chargeback, dispute rules, fraud, authorization, transit transactions]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Dispute Rules Content Pack for Mastercard release notes
@@ -19,7 +19,7 @@ Dispute Rules Content Pack for Mastercard supports the intake of dispute-related
 
 Dispute Rules Content Pack for Mastercard enables you to manage and resolve Mastercard disputes, determine chargeback eligibility based on Mastercard rules, and categorize disputes using predefined criteria for accurate processing.
 
-See [Dispute Rules Content Pack for Mastercard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-rules-content-pack-for-mastercard-landing-page.md) for more information.
+See  for more information.
 
 ## Activation and other requirements
 
@@ -34,59 +34,216 @@ See [Dispute Rules Content Pack for Mastercard](https://raw.githubusercontent.co
 
 **Parent Topic:**[Financial Services Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/financial-services-operations-rn-landing.md)
 
-## Version 5.3.1
+## Version 5.4.0
 
-Stay current with Mastercard chargeback rules. This update refines the chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4837, 4849, 4853, 4870, and 4871, including Colombian transactions subject to the reversion of payment regulation, and removes several ineligibility rules.
+Stay current with Mastercard chargeback rules. This update refines chargeback eligibility conditions in the decision tables for reason codes \(RCs\) 4808, 4834, 4837, 4853, 4870, and 4871. It also adds ineligibility rules, such as rules for emergency cash advances and contactless transit aggregated transactions, and removes several ineligibility rules, including the Commercial Payments Account rule.
 
 ### What's changed
 
--   **Updated Mastercard chargeback ineligibility decision tables for Colombian reversion of payment claims \(RC 4837, RC 4870, and RC 4871\)**
+-   **Updated Mastercard chargeback ineligibility decision table for Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud \(RC 4871\)**
 
-    Review updated chargeback eligibility for Mastercard fraud disputes on Colombian transactions. Eligibility now depends on the dispute agent's answer to the reversion of payment claim question in the dispute questionnaire. The question asks whether the cardholder filed a reversion of payment claim \(RP-Reg\) under Law 1480 of 2011, Article 51, and Decree 587 of 2016. Under the Mastercard guide, RC 4837, RC 4870, and RC 4871 do not apply to a Colombian domestic transaction that the reversion of payments regulation addresses.
+    Ineligibility conditions are refined for these rules:
 
-    The following decision tables each change the ineligibility condition for their Colombia rule:
+    -   Fraud report. The rule no longer applies a three-day reporting window.
+    -   Technical fallback
+    -   Contactless
+    -   Service code
+    -   ATM
+    -   Counterfeit
+    -   EMV chip and PIN
+    -   CAT 2 and CAT 3
+    -   PIN-preferring card. The rule now uses the PIN-preferring card answer from the dispute intake.
+    -   PIN bypass. The rule no longer requires authorization response code 00.
+    The reason text is updated for the fraud report, contactless, and service code rules.
 
-    -   **Mastercard 4837 - No Cardholder Authorization**
-    -   **Mastercard 4870 - Chip Liability Shift**
-    -   **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud**
-    Before this release, each rule decided that a dispute was ineligible from the authorization data alone. A dispute was ineligible when the authorization had a fee collection function code or the original message type identifier 1740, the acceptor country was Colombia, and the cardholder billing currency was Colombian Peso \(170\). A dispute is now ineligible when the answer to the **This dispute is due to \(Mastercard\)** question on the dispute intake record matches the reason code of the decision table and the answer to the reversion of payment claim question is Yes. When the answer is No, this rule does not make the dispute ineligible.
+    Four rules are added:
 
-    The location and currency checks now apply to the question rather than to the rule. The dispute questionnaire asks the question only for Mastercard disputes with RC 4837, 4870, or 4871 when the acceptor country is Colombia and the cardholder billing currency is Colombian Peso. The dispute questionnaire change is described in the Financial Services Card Operations release notes.
+    -   Three rules for contactless transactions that check the cardholder verification method \(CVM\) limit
+    -   One rule for transactions at hybrid terminals with a working PIN pad
+    The fraud type checks now read the Mastercard fraud type that the dispute agent enters on the dispute intake record.
 
--   **Updated Mastercard chargeback ineligibility decision tables for fraud report checks \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
+-   **Updated Mastercard chargeback ineligibility decision table for Chip Liability Shift \(RC 4870\)**
 
-    Review updated chargeback eligibility for Mastercard fraud disputes. Eligibility now depends on whether the transaction was reported as fraud before the chargeback. This reflects the Mastercard requirement that the issuer report the transaction as fraud on or before the date of the chargeback. The following decision tables each change the fraud report ID condition:
+    Two rules are added:
 
-    -   **Mastercard 4837 - No Cardholder Authorization** for Mainland China domestic transactions and for all other transactions
-    -   **Mastercard 4849 - Questionable Merchant Activity** for Mainland China domestic transactions and for all other transactions
-    -   **Mastercard 4870 - Chip Liability Shift** for Mainland China domestic transactions
-    -   **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** for the fraud report timing rule
-    Before this release, the RC 4837 conditions made a dispute ineligible when a fraud report ID was present, and the RC 4849 conditions made a dispute ineligible when both a fraud report ID and a Mastercard fraud type were present. A dispute is now ineligible when the fraud report ID is empty, and the RC 4849 conditions no longer check the fraud type. For RC 4870, a dispute for a Mainland China domestic transaction was ineligible when the fraud type was not 04 and a fraud report ID was present. The dispute is now ineligible when the fraud type is not 04 or the fraud report ID is empty. The chargeback ineligibility reason text for RC 4837 is updated to say that the transaction was not reported on or before initiating a chargeback.
+    -   Maestro ATM transactions in Europe after the 90-day chargeback time frame
+    -   Transactions outside Mainland China that weren't reported as counterfeit
+    Ineligibility conditions are refined for these rules:
 
-    For RC 4871, the rule that makes a dispute ineligible after the fraud report no longer requires a fraud report ID. A dispute is ineligible when the fraud type is 00, 01, or 02 and the dispute is raised more than three days after the fraud report date.
+    -   Technical fallback. The rule no longer covers cash back transactions or requires authorization response code 00.
+    -   Contactless. The rule no longer covers cash back transactions or requires authorization response code 00.
+    -   EMV chip. The rule no longer requires authorization response code 00.
+    -   Service code
+    -   Counterfeit
+    -   Europe ATM technical fallback. The rule now also applies when a counterfeit card was used.
+    -   Mainland China domestic transactions. The rule now applies to all Mainland China domestic transactions, not only preauthorized transactions, and no longer requires the counterfeit fraud type.
+    The reason text is updated for the counterfeit, Europe ATM technical fallback, and Mainland China rules.
 
--   **Updated Mastercard chargeback ineligibility decision table for Credit Posted as a Purchase \(RC 4853\)**
+-   **Updated Mastercard chargeback ineligibility decision table for No Cardholder Authorization \(RC 4837\)**
 
-    Review the updated **Mastercard 4853 - Credit Posted as a Purchase** decision table, which changes the ineligibility condition for the **Refund posted as a purchase** dispute reason. Before this release, a dispute was ineligible when the disputed amount was not equal to twice the original transaction amount. A dispute is now ineligible when the disputed amount is more than twice the original transaction amount. The chargeback ineligibility reason text is updated to say that the disputed amount should not exceed twice the original transaction amount.
+    Ineligibility conditions are refined for these rules:
 
-    The decision input for the condition is renamed from **dispute\_amount\_neq\_twice\_transaction\_amount** to **dispute\_amount\_gt\_twice\_transaction\_amount**. If you reference the input in a customization, update the reference.
+    -   Face-to-face Maestro chip transactions in Europe
+    -   CAT Level 2 and CAT Level 3 terminals
+    -   Automated fuel dispenser transactions
+    -   Taiwan domestic transactions
+    -   PIN or consumer device cardholder verification method \(CDCVM\) transactions. The rule no longer requires authorization response code 00.
+    -   France and Ireland intracountry Maestro transactions with an invalid card validation code 2 \(CVC2\). The rule no longer requires authorization response code 00.
+    The reason text is unchanged.
 
--   **Updated Mastercard chargeback ineligibility decision table for repeat fraud chargebacks and digital goods \(RC 4837\)**
+-   **Updated Mastercard chargeback ineligibility decision tables for Cardholder Dispute \(RC 4853\)**
 
-    Review two updated ineligibility conditions in the **Mastercard 4837 - No Cardholder Authorization** decision table.
+    Ineligibility conditions are refined for these rules:
 
-    The condition for repeat fraud chargebacks on the same Mastercard card account uses the **Fraud CB count before auth date** input. Before this release, a dispute was ineligible when the **Chargeback transactions count** was three or more, regardless of when the chargebacks were submitted. A dispute is now ineligible when the count is two or more. The new count includes only chargebacks that were submitted before the authorization date of the disputed transaction.
+    -   Payment transactions, in all RC 4853 decision tables. The rule now also identifies payment and gambling transactions by program registration ID. It no longer checks merchant category codes \(MCCs\) or the dispute intake answer about purchased value or assets that didn't appear in the account.
+    -   Netherlands domestic Maestro face-to-face transactions, in the Goods or Services Not Provided decision table
+    Five rules are added:
 
-    The condition for digital goods purchases of USD 25 or less now evaluates card data input mode S or R and the merchant category codes \(MCCs\) 5815, 5816, 5817, and 5818.
+    -   In the **Mastercard 4853 - Travel/Entertainment Services Cancelled/Returned and Credit Not Processed** decision table, four rules that the other RC 4853 decision tables already use: automated fuel dispenser transactions outside Europe, cash disbursements, Brazil domestic transactions with MCC 9211, and Business Payment Service Provider \(BPSP\) transactions
+    -   In the **Mastercard 4853 - Credit Not Processed** decision table, a rule for staged digital wallet transactions when the dispute intake indicates a purchase of value or assets for gambling, investment, or similar purposes
+    The reason text of several rules is reworded to match the current Mastercard wording. The meaning of the reason text doesn't change.
 
--   **Removed Mastercard chargeback ineligibility rules \(RC 4837, RC 4849, and RC 4871\)**
+-   **Updated Mastercard chargeback ineligibility decision tables for Authorization-related Chargeback \(RC 4808\)**
 
-    Review the following updated ineligibility rules, which no longer apply. Disputes that previously matched them are no longer ineligible on that basis:
+    Rules are added or refined for these transactions:
 
-    -   The **Mastercard 4849 - Questionable Merchant Activity** decision table no longer includes the rule that made a dispute ineligible when the cardholder had neither attempted to file a police complaint nor completed a coercion claim affidavit.
-    -   The **Mastercard 4837 - No Cardholder Authorization** decision table no longer includes the rule for transactions with wallet identifier 101 and e-commerce indicator 221, 222, or 225.
-    -   The **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision table no longer includes the rule that made a dispute ineligible when the POS card data terminal input capability was not 2, or when the cardholder authentication method was PIN and the response code was 00. The rule applied to all regions.
+    -   Emergency cash advances. The rule is added to all five RC 4808 decision tables.
+    -   Contactless transit aggregated transactions presented in clearing within 14 calendar days of the first contactless tap
+    -   India domestic contactless transit aggregated transactions presented in clearing within four calendar days of the first contactless tap
+    Ineligibility conditions are refined for these rules:
+
+    -   Payment transactions in the Expired Chargeback Protection Period decision table. The rule now also covers transactions presented exactly one calendar day after the authorization approval.
+    -   Taiwan domestic in-flight transactions
+    -   Stand-in or X-Code approvals. The rule no longer applies to card-present or Maestro transactions.
+    -   Transit first ride claims. The rule is reversed: it now applies when the transit transaction type indicator isn't 08, instead of when it is 08.
+    -   CAT 3 devices. The rule for transactions with an active PAN now also covers the Europe region service code, magnetic stripe, and MCC checks, which were separate rules before this release.
+    -   Gratuity tolerance
+    -   Greece domestic installments
+    -   Preauthorizations
+    -   Seven-day rule. In the Expired Chargeback Protection Period decision table, the rule now excludes payment, refund, and transit aggregated transactions.
+    -   Refunds in the Expired Chargeback Protection Period decision table. The time frame is now measured against the refund's authorization date instead of the disputed transaction's.
+    -   Account status in the Expired Chargeback Protection Period decision table. The rule now uses the dispute intake answer for the account status as of the transaction date.
+    -   Chargeback time frame
+    The reason text of several rules is updated to name the RC 4808 subcategory.
+
+-   **Updated Mastercard chargeback ineligibility decision tables for Point of Interaction Error \(RC 4834\)**
+
+    Ineligibility rules are refined or added in these RC 4834 decision tables:
+
+    -   **Mastercard 4834 - Currency Errors**. The correct currency rule now uses the currency that the dispute agent enters on the dispute intake.
+    -   **Mastercard 4834 - Merchant Refund Correcting Error Resulted in Cardholder Currency Exchange Loss**. The 90-day time frame now runs from the latest matching refund, and the disputed transaction isn't counted as a refund.
+    -   **Mastercard 4834 - Improper Merchant Surcharge \(Canada, Intra-European and Inter-European transactions only\)**. The improper surcharge rule is no longer limited to Canada, and a rule is added. The time frame rules now apply only when both the delivery date and the central processing date are past the time frame.
+    -   **Mastercard 4834 - Unreasonable Amount \(EEA, Gibraltar, United Kingdom\)**. Three rules are added.
+    -   **Mastercard 4834 - Cardholder Debited More than Once for the Same Goods or Services**. The duplicate transaction rule now uses the dispute intake answers about the account number and other transactions at the same merchant.
+    -   **Mastercard 4834 - Transaction Amount Differs**
+    -   **Mastercard 4834 - Cash Not Properly Provided from Cash-Back Purchase or Cash-Back Only Transaction**. The Europe ATM rule now covers cards billed in any European currency, not only euros.
+    -   **Mastercard 4834 - ATM Funds Not Dispensed**. The time frame rule now applies only to cards issued in Europe, and a rule for Nigeria domestic On-Us transactions is added.
+    -   **Mastercard 4834 - Charges for Loss, Theft, or Damages**. The 90-day rule now excludes Maestro transactions, and the 120-day rule covers all Maestro products.
+    The Commercial Payments Account rule is refined in the Improper Merchant Surcharge, Unreasonable Amount, and Charges for Loss, Theft, or Damages decision tables.
+
+    The reason text of several rules is updated to match the current Mastercard wording.
+
+
+### What's deprecated or removed
+
+-   **Removed Mastercard chargeback ineligibility rules \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
+
+    The following ineligibility rules are removed. Disputes that matched them are no longer ineligible on that basis:
+
+    -   The Commercial Payments Account rule, from the RC 4837, RC 4849, RC 4870, and RC 4871 decision tables. There's no replacement for this rule.
+    -   From the RC 4870 decision table: the Consumer-Presented QR rule and three Mainland China rules now covered by the refined Mainland China rules. Also removed is the rule for transactions outside Mainland China with a non-EMV chip card.
+    -   From the RC 4871 decision table: the previous contactless rule and four hybrid terminal PIN pad rules, which the new contactless and hybrid terminal rules replace.
     The removals apply to new and existing installations.
+
+-   **Retired Mastercard rule effective date input \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
+
+    The **days\_until\_mastercard\_rule\_effective\_date** decision input, added in Version 5.1.0, is retired from the RC 4837, RC 4849, RC 4870, and RC 4871 decision tables. If you reference the input in a customization, update the reference.
+
+-   **Removed Mastercard chargeback ineligibility rules for Authorization-related Chargeback \(RC 4808\)**
+
+    In the five RC 4808 decision tables, 45 ineligibility rules are removed. Disputes that matched them are no longer ineligible on that basis. The removed rules cover:
+
+    -   CAT 3 devices
+    -   Preauthorized transactions
+    -   Refunds
+    -   Accounts in good standing
+    -   Authorization chargeback protection periods
+    -   Authorization that was properly obtained or not required
+    -   Approvals online by the issuer, offline by the chip, through Stand-In, or by X-Code
+    -   Card-present transactions and transactions authorized on the first attempt
+    -   Declined contactless transit and transit debt recovery transactions
+    The Expired Chargeback Protection Period decision table keeps its own versions of several of these rules.
+
+    The **gratuity\_percentage** decision input is also removed from the **Mastercard 4808 - CAT 3 Devices** decision table. No rule in the table used it. If you reference the input in a customization, update the reference.
+
+    The removals apply to new and existing installations.
+
+-   **Removed Mastercard chargeback ineligibility rules for Point of Interaction Error \(RC 4834\)**
+
+    The following ineligibility rules are removed. Disputes that matched them are no longer ineligible on that basis:
+
+    -   From the **Mastercard 4834 - Cardholder Debited More than Once for the Same Goods or Services** decision table: the third-party travel payment rule
+    -   From the **Mastercard 4834 - Improper Merchant Surcharge \(Canada, Intra-European and Inter-European transactions only\)** decision table: the 90-day rule based on the delivery date only, which the refined 90-day rule replaces
+    -   From the **Mastercard 4834 - Charges for Loss, Theft, or Damages** decision table: the rule for disputes where the cardholder wasn't billed for loss, theft, or damage
+    These decision inputs are also removed. If you reference them in a customization, update the reference:
+
+    -   **did\_the\_merchant\_accept\_third\_party\_travel\_payment**, from the **Mastercard 4834 - Cardholder Debited More than Once for the Same Goods or Services** decision table
+    -   **charged\_more\_than\_once\_for\_a\_transaction** and **did\_cardholder\_provide\_declined\_cancelled\_receipt**, from the **Mastercard 4834 - ATM Funds Not Dispensed** decision table
+
+## Version 5.3.2
+
+Stay current with Mastercard chargeback rules. Fraud chargeback eligibility conditions are refined in decision tables for reason codes \(RCs\) 4837, 4870, and 4871. Ineligibility rules are added for RC 4870 and RC 4871, and several ineligibility rules are removed, including the Commercial Payments Account rule.
+
+### What's changed
+
+-   **Updated Mastercard chargeback ineligibility decision table for Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud \(RC 4871\)**
+
+    The **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision table is updated. The ineligibility conditions are updated for these rules:
+
+    -   Fraud report: A dispute is ineligible when the fraud type is 00, 01, or 02 and no fraud report ID is present. The updated reason text states that the transaction was not reported as lost, stolen, or never received in the Fraud and Loss Database. It also covers transactions not reported at all. The previous reason text referred to a report made outside the three-day reporting window.
+    -   Technical fallback: The rule applies when the PAN entry mode is 01, 79, or 80, or when the card data input mode is 6 or B.
+    -   Contactless: The rule applies when the PAN entry mode is 07 or 91, or the card data input mode is A or M. The rule also applies when the Quick Payment Service \(QPS\) indicator is I or the authentication capability is 1. The updated reason text states that RC 4871 doesn't apply to a contactless transaction within the cardholder verification method \(CVM\) limit at a POS terminal. The terminal must support online PIN verification and have a working PIN pad.
+    -   Service code: The rule applies when the service code starts with 0, 1, 3, 4, 5, 7, 8, or 9 and the transaction isn't a Mainland China domestic transaction. The reason text is updated.
+    -   ATM: The rule applies to transactions with merchant category code \(MCC\) 6011 or transaction category code Z.
+    -   Counterfeit: The rule applies to fraud type 04 when the service code starts with 2 or 6.
+    -   Other refined conditions: The conditions for EMV chip and PIN transactions, CAT 2 and CAT 3 terminals, PIN-preferring cards, and PIN bypass are also refined. The PIN bypass rule no longer requires authorization response code 00.
+    New rules check contactless transactions against the cardholder verification method \(CVM\) limit and cover transactions at hybrid terminals made with PIN-preferring cards. The fraud type checks read the Mastercard fraud type that the dispute agent enters on the dispute intake record.
+
+-   **Updated Mastercard chargeback ineligibility decision table for Chip Liability Shift \(RC 4870\)**
+
+    The **Mastercard 4870 - Chip Liability Shift** decision table is updated. Two rules are added:
+
+    -   A Maestro ATM transaction with a customer located in Europe is ineligible after the 90-day chargeback timeframe from the central site business date has elapsed.
+    -   For transactions that aren't Mainland China transactions, a dispute is ineligible when the transaction wasn't reported as counterfeit or wasn't reported at all.
+    The reason text for Mainland China domestic transactions states that RC 4870 doesn't apply when the transaction is processed with a counterfeit card at a hybrid POS terminal, processed with a validly issued People's Bank of China \(PBoC\) chip card, or not fraud-reported or not classified as counterfeit. Before this release, the reason text covered counterfeit cards at a hybrid POS terminal or at any terminal other than an ATM.
+
+    Conditions are also refined for several existing rules. Two rules apply when either the PAN entry mode or the card data input mode matches, one rule no longer requires authorization response code 00, and the reason text changes for four rules.
+
+-   **Updated Mastercard chargeback ineligibility decision table for No Cardholder Authorization \(RC 4837\)**
+
+    **Mastercard 4837 - No Cardholder Authorization** decision table. The reason text is unchanged.
+
+    -   Face-to-face Maestro chip transactions in Europe: The rule now evaluates the cardholder present data, the card present data, the card data input mode \(A, B, C, F, or M\), and the card data input capability \(anything other than 2\), instead of the PAN entry mode and the capability indicator.
+    -   CAT Level 3 terminals: The rule applies when the card data input mode isn't 2 or B.
+    -   Counterfeit transactions at CAT Level 2 terminals: The rule applies when the card data input mode is B, C, or F.
+    -   Automated fuel dispenser transactions: The rule applies when the card data input mode is 2, A, B, C, F, or M and the card data input capability is M, C, D, or 5. It no longer checks the CAT level, PAN entry mode, or capability indicator.
+    -   Taiwan domestic transactions at CAT Level 2 terminals: The rule applies when the card data input mode is C, M, or F.
+    -   Two rules no longer require authorization response code 00.
+
+### What's deprecated or removed
+
+-   **Removed Mastercard chargeback ineligibility rules \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
+
+    The following ineligibility rules are removed. Disputes that previously matched them are no longer ineligible on that basis:
+
+    -   The Commercial Payments Account rule is removed from the **Mastercard 4837 - No Cardholder Authorization**, **Mastercard 4849 - Questionable Merchant Activity**, **Mastercard 4870 - Chip Liability Shift**, and **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision tables. Version 5.1.0 limited this rule to the period before the Mastercard rule effective date of October 23, 2026. There is no replacement for this rule.
+    -   The **Mastercard 4870 - Chip Liability Shift** decision table no longer includes the QR code transaction rule or the separate rule for Mainland China domestic transactions with PBoC chip cards. The PBoC chip card case is part of the Mainland China domestic transaction rule.
+    -   The **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision table no longer includes the previous contactless rule or four rules for hybrid terminals with PIN pads. For the new contactless and hybrid terminal rules, see the RC 4871 entry under What's changed.
+    The removals apply to new and existing installations.
+
+-   **Retired Mastercard rule effective date input \(RC 4837, RC 4849, RC 4870, and RC 4871\)**
+
+    The **days\_until\_mastercard\_rule\_effective\_date** decision input, added in Version 5.1.0, is retired. It's removed from the **Mastercard 4871 - Chip Liability Shift-Lost/Stolen/Never Received Issue \(NRI\) Fraud** decision table, and no rule in the **Mastercard 4837 - No Cardholder Authorization**, **Mastercard 4849 - Questionable Merchant Activity**, or **Mastercard 4870 - Chip Liability Shift** decision tables uses it anymore. If you reference the input in a customization, update the reference.
 
 
 ## Version 5.2.2

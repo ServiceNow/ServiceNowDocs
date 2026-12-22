@@ -7,9 +7,13 @@ release: brazil
 product: GRC: Risk Management Workspace
 classification: grc-risk-management-workspace
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-12-07"
+reading_time_minutes: 5
 breadcrumb: [Exploring the entities, Explore, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Entities in GRC
@@ -24,9 +28,12 @@ Having defined entities ensures that the entity owners can be identified and tha
 
 When a source record linked to an entity filter is created, an entity is automatically generated in GRC. If the source record name or owner changes after the entity is created, the entity name and owner can update to match the source record.
 
-You can control this synchronization at the entity level using the Sync entity name and entity owner with source record check box. When selected, the Name and Owner fields become read only and stay in synchronization with the source record. Clearing the check box enables you to manually override the entity name and owner.
+You can control this synchronization at the entity level by using two separate options:
 
-The actual synchronization work is performed by a scheduled job called Sync entity name and entity owner with source record. When an entity is first created, the synchronization happens automatically. For continuous synchronization of future changes to source records, this scheduled job must be active. The job syncs entity names and owners based on GRC properties that control its behavior:
+-   **Auto sync entity name**: Keeps the entity name the same as the source record name. When this option is selected, the **Name** field is read-only. The system selects this option automatically when you select a source record in **Applies to record**. Clear the option to enter a different name.
+-   **Auto update owner and class**: Keeps the entity owner and class current with the source record. When this option is selected, the **Owner** field is read-only. The entity filter that generates the entity sets this option. See [Configure automatic updates for entity owner and class](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/configure-automatic-updates-for-entity-owner-and-entity-class.md).
+
+The actual synchronization work is performed by a scheduled job called `Synch entity owner with source record`. When an entity is first created, the synchronization happens automatically. For continuous synchronization of future changes to source records, this scheduled job must be active. The job runs daily. GRC properties control which entities it processes:
 
 -   Frequency of syncing the entity name and entity owner with the source record: Determines how often the job runs \(options: daily, weekly, monthly\). Based on the selected frequency, the synchronization occurs at regular intervals.
 -   Maximum batch size while syncing the entity name and entity owner with the source record: Controls the number of records processed in each batch.

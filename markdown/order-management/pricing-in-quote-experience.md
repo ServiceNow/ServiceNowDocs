@@ -1,6 +1,6 @@
 ---
 title: Pricing in the ServiceNow Quote Experience
-description: ServiceNow Quote Experience integrates natively with ServiceNow CPQ Price Management, enabling your organization to set, manage, and optimize pricing strategies for Quotes. These pricing strategies enable your sales team to generate quotes with accurate and competitive pricing quickly.
+description: ServiceNow Quote Experience integrates natively with ServiceNow CPQ Price Management, enabling your organization to set, manage, and optimize pricing strategies for Quotes. These pricing strategies enable your sales team to generate quotes with pricing.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/pricing-in-quote-experience.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: concept
 last_updated: "2026-08-26"
 reading_time_minutes: 5
 breadcrumb: [Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Pricing in the ServiceNow Quote Experience
 
-ServiceNow Quote Experience integrates natively with ServiceNow CPQ Price Management, enabling your organization to set, manage, and optimize pricing strategies for Quotes. These pricing strategies enable your sales team to generate quotes with accurate and competitive pricing quickly.
+ServiceNow Quote Experience integrates natively with ServiceNow CPQ Price Management, enabling your organization to set, manage, and optimize pricing strategies for Quotes. These pricing strategies enable your sales team to generate quotes with pricing.
 
 Price evaluations can be triggered manually by a user or automatically when a price affecting field value changes. Price strategies support both user-entered and rule-driven price adjustments. For more information, see [Pricing Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/pricing-management.md).
 
@@ -48,7 +50,7 @@ The timestamp of the most recent successful pricing call is stored in the Last P
 
 ## Automatic and manual repricing
 
-Price updates can be configured to run automatically or explicitly through an event \(user- or API-triggered\). Manual repricing allows sales representatives to request an updated price at any time. Automatic repricing ensures prices are recalculated when pricing-affecting fields change.
+Price updates can be configured to run automatically or explicitly through an event \(user- or API-triggered\). Manual repricing enables sales representatives to request an updated price at any time. Automatic repricing recalculates prices when pricing-affecting fields change.
 
 -   To configure the Reprice event action, see [Transaction events](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-events.md).
 -   To configure automatic repricing per stage, see [Quote transaction stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/quote-tm-stages.md).

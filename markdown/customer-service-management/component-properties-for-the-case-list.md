@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Web Embeddables component properties, Web Embeddables reference, Reference, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Component properties for the Case list
@@ -96,7 +98,7 @@ Query
 
 Query to filter the case records. The default query shows all cases.
 
-**Note:** If no query is provided, all case records are displayed in the Case list component. For more information, see [Generate an encoded query string through a filter](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/t_GenEncodQueryStringFilter.md).
+**Note:** If no query is provided, all case records are displayed in the Case list component. For more information, see .
 
 </td></tr><tr><td>
 

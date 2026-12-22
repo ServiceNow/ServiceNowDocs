@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Default behavior of Engagement Messenger, Set up Engagement Messenger, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Proactive and Recommendations configuration for Engagement Messenger
@@ -96,7 +98,11 @@ Field
 
 Description
 
-</th></tr></thead><tbody><tr><td>
+</th></tr></thead><tbody><tr><td class="sub-head" colspan="2" align="center">
+
+Animate the launcher icon
+
+</td></tr><tr><td>
 
 Type
 
@@ -131,7 +137,7 @@ Tooltip text
 
 The message displayed on the tooltip.
 
-</td></tr><tr class="sub-head"><td class="sub-head" colspan="2">
+</td></tr><tr class="sub-head"><td class="sub-head" colspan="2" align="center">
 
 Offer search
 
@@ -159,7 +165,7 @@ Placeholder text
 
 Placeholder text that appears in the search box.
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr><tr><td class="sub-head" colspan="2" align="center">
 
 Offer chat
 
@@ -187,7 +193,7 @@ Chat button label
 
 Label of the button that is displayed for the user to start the conversation.
 
-</td></tr><tr><td class="sub-head" colspan="2">
+</td></tr><tr><td class="sub-head" colspan="2" align="center">
 
 Offer the recommendation you configured
 

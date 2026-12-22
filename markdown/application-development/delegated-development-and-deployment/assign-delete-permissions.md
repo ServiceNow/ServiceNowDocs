@@ -1,6 +1,6 @@
 ---
 title: Assign delete permissions
-description: Ability to assign the ability to delete an application to a delegated developer.
+description: You can assign delete permissions for an application to a delegated developer.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/delegated-development-and-deployment/assign-delete-permissions.html
 release: brazil
@@ -9,12 +9,12 @@ classification: delegated-development-and-deployment
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Configure, Delegated Development, Planning your application, Classic app development, Building applications]
+breadcrumb: [Configure, Delegated Development, Application planning, Classic app development, Building applications]
 ---
 
 # Assign delete permissions
 
-Ability to assign the ability to delete an application to a delegated developer.
+You can assign delete permissions for an application to a delegated developer.
 
 ## Before you begin
 
@@ -24,15 +24,15 @@ Role required: admin
 
 1.  Navigate to **All** &gt; **System Applications** &gt; **My Company Applications**.
 
-2.  Open an application for which you want to assign delegated developer permissions.
+2.  Open an application to assign delegated developer permissions.
 
-3.  As a System Admin, select **File** &gt; **Manager Developers**.
+3.  Select **File** &gt; **Manage Developers**.
 
-4.  Choose a developer to apply delegated developer permissions.
+4.  Select a developer to assign delegated developer permissions.
 
-5.  Toggle on **Delete Application**, and then select **Save**.
+5.  Enable **Delete Application**, and then select **Save**.
 
-    \[Omitted image "delegated-dev-delete-application.png"\] Alt text: Delete application
+    \[Omitted image "delegated-dev-delete-application.png"\] Alt text: Delete the application
 
 6.  The delegated developer can now delete the application.
 

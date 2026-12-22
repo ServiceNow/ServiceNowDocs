@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Anonymous chat, Administer, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Modify the anonymous chat record producer
@@ -30,7 +32,7 @@ This record producer requests information from a guest user on the Consumer Serv
 
 3.  Modify the record producer as necessary, including the variables in the **Variables** related list.
 
-    For more information, see [Create a record producer to log incidents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/t_CreateARecordProducer.md).
+    For more information, see Create a record producer to log incidents.
 
 4.  Click **Update**.
 

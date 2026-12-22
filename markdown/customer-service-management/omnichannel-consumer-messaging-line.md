@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [LINE messaging, omnichannel integration, customer service]
 breadcrumb: [Configure consumer messaging apps, Configure omnichannel, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure LINE
@@ -47,7 +49,7 @@ Role
 
 </td><td>
 
-[Install Conversational Integration with LINE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line-install.md)
+
 
 </td><td>
 
@@ -63,7 +65,7 @@ Admin, System Admin
 
 </td><td>
 
-[Integrating Virtual Agent with messaging apps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/va-integration-messaging-apps.md)
+
 
 </td><td>
 
@@ -79,7 +81,7 @@ Admin
 
 </td><td>
 
-[Configure Conversational Integration with LINE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line-configure.md)
+
 
 </td><td>
 
@@ -95,7 +97,7 @@ LINE Platform Mgr, Admin
 
 </td><td>
 
-[Set up Conversational Integration with LINE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line-setup.md)
+
 
 </td><td>
 
@@ -127,7 +129,7 @@ Admin
 
 </td><td>
 
-[Capturing information from a user in a LINE chat conversation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line-capture-info.md)
+
 
 </td><td>
 
@@ -191,7 +193,7 @@ Admin
 
 </td><td>
 
-[Transfer LINE chat conversations to live agents](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-line-live-agent-conv.md)
+
 
 </td><td>
 

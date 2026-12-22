@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-lux-set-up-data-source.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-08"
 reading_time_minutes: 4
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup, AI Agent Advisor]
 breadcrumb: [Setting up automation opportunity discovery, Configure, AI Agent Advisor, AI Admin Center, Getting started with AI, Enable AI Experiences]
@@ -43,27 +43,27 @@ In the event an error occurs when performing these steps, see the troubleshootin
 
     The home page opens.
 
-    The **Automation opportunities** section displays only a **Review configurations** button if no opportunities are identified or if opportunity discovery isn't yet set up.
+    The **Automation opportunities** section displays a **Review configurations** button if no opportunities are identified or if opportunity discovery isn't yet set up.
 
-    \[Omitted image "ai-admin-center-lux-advisor-home-none.png"\] Alt text: Automation opportunities section of the home page with a button to review configurations.
+    \[Omitted image "ai-admin-center-lux-advisor-home-none-2.png"\] Alt text: Automation opportunities section of the home page with a button to review configurations.
 
-    The **Automation opportunities** section displays the top automation opportunities in separate cards if discovery is set up and opportunities are identified. The section also displays an **Edit advisor settings** link to edit the discovery data sources.
+    The **Automation opportunities** section displays the top automation opportunities in separate cards if discovery is set up and opportunities are identified. The section also displays an **Edit settings** link to edit the discovery data sources.
 
-    \[Omitted image "ai-admin-center-lux-home-opportunities.png"\] Alt text: Automation opportunities section of the home page showing the top opportunities in separate cards.
+    \[Omitted image "ai-admin-center-lux-home-opportunities-2.png"\] Alt text: Automation opportunities section of the home page showing the top opportunities in separate cards.
 
-2.  Select **Review configurations** or **Edit advisor settings** to open the Automation opportunities settings page.
+2.  Select **Review configurations** or **Edit settings** to open the Automation opportunities settings page.
 
     You can also select **Settings** \(\[Omitted image "icon-aiac-lux-nav-settings.png"\] Alt text: Settings icon.\) in the side navigation panel and select **Automation opportunities** under **General** on the Settings page.
 
     The Automation opportunities settings page opens. If there are any data sources set up, a separate card displays for each data source.
 
-    \[Omitted image "ai-admin-center-lux-advisor-setup-list.png"\] Alt text: Automation opportunities settings page with a card for each data source.
+    \[Omitted image "ai-admin-center-lux-advisor-setup-list-2.png"\] Alt text: Automation opportunities settings page with a card for each data source.
 
-3.  Select **Create new**.
+3.  Select **Create analysis**.
 
     The AI Agent Advisor setup page opens.
 
-    \[Omitted image "ai-admin-center-lux-advisor-setup.png"\] Alt text: Setup page with fields to configure the data source analysis.
+    \[Omitted image "ai-admin-center-lux-advisor-setup-2.png"\] Alt text: Setup page with fields to configure the data source analysis.
 
 4.  Complete the **General information** section.
 
@@ -73,7 +73,7 @@ In the event an error occurs when performing these steps, see the troubleshootin
 
 5.  Choose the data source in the **Select table** section.
 
-    1.  If permission is required for AI Agent Advisor to access the table, select **Add role**.
+    1.  If permission is required for AI Agent Advisor to access the table, select **Learn more about setting up access**.
 
         Then add the required role to the sn\_agent\_miner.app\_admin role and return to the Add new data set page.
 
@@ -108,7 +108,7 @@ In the event an error occurs when performing these steps, see the troubleshootin
 
         The percentage of a record's total open time that represents actual hands-on effort by a human agent.
 
-9.  Select **Save and activate**.
+9.  Select **Save and run analysis**.
 
 
 ## Result

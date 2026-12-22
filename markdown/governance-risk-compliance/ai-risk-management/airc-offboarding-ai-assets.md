@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [AI offboarding, AI model retirement, AI dataset retirement, AI Risk and Compliance, AI governance, AI Control Tower]
 breadcrumb: [AI governance life cycle, Explore, AI Risk and Compliance, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Offboarding AI assets review
@@ -19,7 +21,7 @@ Offboarding AI systems, models, and datasets addresses governance, risk, and com
 
 ## Offboarding responsibilities across AI Risk and Compliance and Control Tower
 
-Offboarding AI system, models, and datasets involves both governance activities and technical life cycle actions. These responsibilities are typically shared between AI Risk and Compliance \(AIRC\) and Control Tower \(AICT\), with each product addressing different aspects of the offboarding process.
+Offboarding AI system, models, and datasets involves both governance activities and technical life cycle actions. These responsibilities are typically shared between AI Risk and Compliance \(AIRC\) and Super Intelligence Control Tower, with each product addressing different aspects of the offboarding process.
 
 During offboarding, governance review may include assessing how retiring an AI asset affects users, business processes, and dependent systems. The review also determines whether continued use, reuse, or retirement of related models or datasets is appropriate. Additionally, assessments performed during offboarding confirm that governance requirements associated with the AI asset are fully addressed before retirement. These assessments do not introduce new ongoing monitoring or post‑retirement requirements.
 
@@ -77,7 +79,7 @@ Decide and justify AI System retirement
 
 </td><td>
 
-Identifies users, workflows, and decisions that will be affected when the AI stops. To understand how turning off the AI will affect users, workflows, and decisions. This avoids disruption, unsafe manual workarounds, or gaps in critical decision-making processes.
+Identifies users, workflows, and decisions that are affected when the AI stops. To understand how turning off the AI affects users, workflows, and decisions. This avoids disruption, unsafe manual workarounds, or gaps in critical decision-making processes.
 
 </td><td>
 
@@ -175,7 +177,7 @@ Prepare users and teams for AI shutdown
 
 </td><td>
 
-Ensures people know the AI is going away and how decisions will continue safely. To ensure people understand the AI is being retired and how decisions or processes will continue safely without it.
+Ensures people know the AI is going away and how decisions continue safely. To ensure people understand the AI is being retired and how decisions or processes continue safely without it.
 
 </td><td>
 

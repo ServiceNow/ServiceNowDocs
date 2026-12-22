@@ -1,16 +1,16 @@
 ---
-title: Activation information for all Brazil features and products
+title: Activation information
 description: Cumulative release notes summary on activation information for Brazil features and products.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/rn-summary-activation-info.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 44
-breadcrumb: [Release notes summaries for Brazil features, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-15"
+reading_time_minutes: 47
+breadcrumb: [Release summaries]
 ---
 
-# Activation information for all Brazil features and products
+# Activation information
 
 Cumulative release notes summary on activation information for Brazil features and products.
 
@@ -86,7 +86,7 @@ AI Desktop Actions
 
 </td><td>
 
-AI Desktop Actions is available with activation of any ServiceNow Otto plugin from the ServiceNow Store. For more information about the prerequisites for using AI Desktop Actions, see .
+AI Desktop Actions is available with activation of any ServiceNow Otto plugin from the ServiceNow Store. For more information about the prerequisites for using AI Desktop Actions, see [Configure AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/configure-agentic-desktop.md).
 
 </td></tr><tr><td>
 
@@ -131,7 +131,11 @@ AIOps AI Specialist
 
 -   ****
 
-Install the AIOps Experience \[sn\_sow\_aiops\] plugin and the AIOps AI Specialist \[sn\_ai\_aiops\_force\] plugin. Role required to onboard and configure the AIOps AI Specialist: evt\_mgmt\_admin or evt\_aiops\_manager.
+Install the AIOps Experience \[sn\_sow\_aiops\] plugin and the AIOps AI Specialist \[sn\_ai\_aiops\_force\] plugin.
+
+Role required to enable AI Experience: admin. Role required to onboard and configure the AIOps AI Specialist: evt\_mgmt\_admin or evt\_aiops\_manager.
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 
 </td></tr><tr><td>
@@ -279,13 +283,27 @@ Authentication is a ServiceNow AI Platform product that is active by default.
 
 </td></tr><tr><td>
 
+Automated Test Framework
+
+</td><td>
+
+Automated Test Framework is a ServiceNow AI Platform feature that is active by default.
+
+**Note:** By default, the system property that is used to run automated tests is turned off to help prevent you from accidentally running these tests on a production system. To avoid data corruption or an outage, run tests only on development, test, and other non-production instances. For more information, see [Enable or disable executing Automated Test Framework tests](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/atf-enable-tests.md).
+
+To use the quick start tests for an application, activate the plugin that is associated with the application. For more information, see [Available quick start tests by application or feature](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/available-quick-start-tests.md).
+
+Set the **sn\_atf.runner.enabled** property to **True** to activate the content pack for the ATF Test Generator and Cloud Runner store application.
+
+</td></tr><tr><td>
+
 Automation Center
 
 </td><td>
 
 -   ****
 
-Install the Automation Center application \(sn\_ac\) by requesting it from the ServiceNow® Store. The application includes demo data and installs related Automation Center Store applications and plugins if they aren't already installed. Installation requires the admin role. For more information, see [Install Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/install-automation-center.md).
+Install the Automation Center application \(sn\_ac\) by requesting it from the ServiceNow® Store. The application includes demo data and installs related Automation Center Store applications and plugins if they aren't already installed. Installation requires the admin role. For more information, see .
 
 
 </td></tr><tr><td>
@@ -309,7 +327,11 @@ Build Agent and Autonomous Engineer
 
 -   ****
 
-Build Agent \(Trial\) is a ServiceNow AI Platform feature that is active by default starting with the Brazil release. For Build Agent, you must install ServiceNow Otto for Creator. You must install Autonomous Engineer
+Build Agent \(Trial\) is a ServiceNow AI Platform feature that is active by default starting with the Brazil release. For Build Agent, you must install ServiceNow Otto for Creator. You must install Autonomous Engineer.In AI Admin Hub, you must also turn on the Build Agent Premium, Build Agent Preprocessor skills, and the Autonomous Engineer skills.
+
+**Note:** Unlike Build Agent Premium, Build Agent \(Trial\) is automatically enabled by default.
+
+On some instances, Build Agent system properties, including `sn_build_agent.foundry_base_url`, are not updated. As a result, Build Agent might not load the correct models from the model registry, and Autonomous Engineer might not work as expected. If you experience these issues, update to the latest version of Build Agent.
 
 
 </td></tr><tr><td>
@@ -692,6 +714,21 @@ Install Dispute Rules Content Pack for Visa by requesting it from the ServiceNow
 
 </td></tr><tr><td>
 
+Document Services
+
+</td><td>
+
+-   ****
+
+Document Services is a ServiceNow AI Platform feature that is active by default.
+
+Document Management is available with activation of the Document Management plugin \(com.snc.platform\_document\_management\). For more details, see [Activate Document Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/activate-doc-mgmt-plugin.md).
+
+Multi Provider Document Services Framework must be installed by requesting it from the ServiceNow Store. For more information, see [Multi Provider Document Services Framework](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/mp-document-services-framework-landing.md). Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+
+</td></tr><tr><td>
+
 Domain Separation
 
 </td><td>
@@ -725,13 +762,13 @@ Install Employee Center Pro by requesting it from the ServiceNow Store. Visit th
 
 </td></tr><tr><td>
 
-Employee Slate for ITSM
+EmployeeWorks Web App for ITSM
 
 </td><td>
 
 -   ****
 
-Employee Slate for ITSM is available with activation of the ITSM Employee Slate for Moveworks plugin. For details, see [Configure Employee Slate for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-employeeworks-itsm.md).
+EmployeeWorks Web App for ITSM is available with activation of the ITSM Employee Slate for Moveworks plugin. For details, see [Configure EmployeeWorks Web App for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-employeeworks-itsm.md).
 
 
 </td></tr><tr><td>
@@ -795,6 +832,8 @@ Event Management
 -   ****
 
 Install Event Management by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 
 </td></tr><tr><td>
@@ -1003,7 +1042,7 @@ ITOM Visibility
 
 -   ****
 
-ITOM Visibility is available with activation of the Discovery \(com.snc.discovery\) plugin and the Service Mapping \(com.snc.service-mapping\) plugin, which require an ITOM Visibility subscription. For details, see [Request Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/t_ActivateTheDiscoveryPlugin.md) and [Request Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/t_ActivateServiceMappingPlugin.md). For full ITOM Visibility functionality, install the latest ITOM Visibility applications from the ServiceNow Store. ITOM Visibility installation is also available in the ITOM Product Hub for ServiceNow Otto users.For more information, see [Install ITOM Visibility using ServiceNow Otto for Setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/install-nowassist-setup-itom-visibility.md)
+ITOM Visibility is available with activation of the Discovery \(com.snc.discovery\) plugin and the Service Mapping \(com.snc.service-mapping\) plugin, which require an ITOM Visibility subscription. For details, see [Request Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/t_ActivateTheDiscoveryPlugin.md) and [Request Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/t_ActivateServiceMappingPlugin.md). For full ITOM Visibility functionality, install the latest ITOM Visibility applications from the ServiceNow Store. ITOM Visibility installation is also available in the ITOM Product Hub for ServiceNow Otto users.For more information, see [Install ITOM Visibility using Setup Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/install-nowassist-setup-itom-visibility.md)
 
 
 </td></tr><tr><td>
@@ -1131,6 +1170,17 @@ Install LEAP by requesting ServiceNow Otto for ITOM from the ServiceNow Store. V
 
 </td></tr><tr><td>
 
+Language Governance Center
+
+</td><td>
+
+-   ****
+
+Install Language Governance Center by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+
+</td></tr><tr><td>
+
 Live Connect
 
 </td><td>
@@ -1138,17 +1188,6 @@ Live Connect
 -   ****
 
 Live Connect is a ServiceNow AI Platform capability that requires RaptorDB Professional and activation of the Live Connect plugin. Access is configured per user account \(service or personal\). To make tables available for querying, you must add the `egress_sql` access control to each table.
-
-
-</td></tr><tr><td>
-
-Localization Workspace
-
-</td><td>
-
--   ****
-
-Install Localization Workspace by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 
 </td></tr><tr><td>
@@ -1442,7 +1481,7 @@ Process Mining
 
 -   ****
 
-Process Mining is available by default. For details, see [Access Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/activate-po-plugin.md).
+Process Mining is available by default. For details, see [Access Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/activate-po-plugin.md).
 
 
 </td></tr><tr><td>
@@ -1453,7 +1492,7 @@ Process Mining for ITSM
 
 -   ****
 
-Process Mining is available by default. See [Access Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/activate-po-plugin.md) for more information.
+Process Mining is available by default. See [Access Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/activate-po-plugin.md) for more information.
 
 
 </td></tr><tr><td>
@@ -1464,7 +1503,7 @@ Product Catalog Management
 
 -   ****
 
-Activate Product Catalog Management Core \(sn\_prd\_pm\) from the plugin activation page. A System Administrator role is required. Activation includes demo data and installs any related applications and plugins that aren't already active on your instance.
+Activate Product Catalog Management Core \(sn\_prd\_pm\) from the Application Manager. A System Administrator role is required. Activation includes demo data and installs any related applications and plugins that aren't already active on your instance.
 
 
 </td></tr><tr><td>
@@ -1506,7 +1545,7 @@ Public Sector Digital Services
 
 </td><td>
 
-Install Public Sector Digital Services by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+Install  by requesting it from the . 
 
 </td></tr><tr><td>
 
@@ -1757,7 +1796,7 @@ ServiceNow Lux Lab for VS Code
 
 -   ****
 
-Install ServiceNow Lux Lab for VS Code by requesting it from the Visual Studio Code Marketplace.
+Install ServiceNow Lux Lab for VS Code directly from the Visual Studio Code Marketplace.
 
 
 </td></tr><tr><td>
@@ -1797,6 +1836,14 @@ ServiceNow Otto for IT Service Management \(ITSM\)
 </td><td>
 
 Install ServiceNow Otto for IT Service Management \(ITSM\) by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+</td></tr><tr><td>
+
+ServiceNow Otto for Legal Service Delivery \(LSD\)
+
+</td><td>
+
+Install ServiceNow Otto for Legal Service Delivery \(LSD\) by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1845,7 +1892,7 @@ ServiceNow Quote Experience
 
 -   ****
 
-Install the Pricing Management application \(`sn_csm_pricing`\) from the ServiceNow Store. For more information, see [Install Pricing Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/install-price-management.md).
+Install the ServiceNow Quote Experience application \(`sn_quote_mgmt_adv`\) from the ServiceNow Store. For more information, see [Set up ServiceNow Quote Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/setup-quote-experience.md).
 
 
 </td></tr><tr><td>
@@ -1867,8 +1914,24 @@ ServiceNow Vault
 
 -   ****
 
-Install Vault Console, Vault Suite and ServiceNow Otto for Vault by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html). Vault console is available for free installation, but a ServiceNow Vault subscription is required to access its full features.
+Install the application that fits your needs from the ServiceNow Store.
 
+If you have a ServiceNow Vault entitlement, install [Vault Suite](https://store.servicenow.com/store/app/84dc26059769c7d41f08bbb8c253af30). Vault Suite automatically installs Vault Console and the plugins for the other products in ServiceNow Vault in a single step.
+
+To explore the state of your data and see how to protect it, install [Vault Console](https://store.servicenow.com/store/app/fcd8d60a1b47ae94c34d2135624bcb74), which is free to install.
+
+To use AI capabilities that help you discover, classify, and protect sensitive data, install [ServiceNow Otto for Vault](https://store.servicenow.com/store/app/6632fc1fc333e6545ce25ddf050131df).
+
+Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+
+</td></tr><tr><td>
+
+Setup Agent
+
+</td><td>
+
+Install Setup Agent by requesting it from the ServiceNow Store. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
 </td></tr><tr><td>
 
@@ -1972,6 +2035,17 @@ Request Supplier Lifecycle Operations from the ServiceNow Store. Visit the [Serv
 
 </td></tr><tr><td>
 
+Surveys for EmployeeWorks
+
+</td><td>
+
+-   ****
+
+An administrator must install the Surveys for EmployeeWorks app and configure the **Surveys** quick link for Employee Slate for Moveworks or Employee Slate for Now Assist. For details, see [Configure Surveys for EmployeeWorks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configure-surveys-employeeworks-itsm.md).
+
+
+</td></tr><tr><td>
+
 System Localization
 
 </td><td>
@@ -2016,17 +2090,6 @@ Install Telecommunications Customer 360 by requesting it from the ServiceNow Sto
 
 </td></tr><tr><td>
 
-Telecommunications Service Operations Management \(TSOM\)
-
-</td><td>
-
--   ****
-
-Request and activate the Telecommunications Service Operations Management \(com.sn\_tsom\_core\) plugin. Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
-
-
-</td></tr><tr><td>
-
 Third-party Risk Management
 
 </td><td>
@@ -2046,7 +2109,7 @@ Threat Intelligence Security Center
 
 Install Threat Intelligence Security Center by requesting it from the [ServiceNow store](https://store.servicenow.com/sn_appstore_store.do#!/store/home). Visit the [ServiceNow store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) website to view all the available apps and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
 
-Install ServiceNow Otto for Threat Intelligence Security Center \(TISC\) to use the AI features.
+Install ServiceNow Otto for Threat Intelligence Security Center \(TISC\) and activate the generative AI skills to use the AI features.
 
 
 </td></tr><tr><td>
@@ -2128,5 +2191,5 @@ Zing text indexing and search engine is a ServiceNow AI Platform feature that is
 
 
 </td></tr></tbody>
-</table>**Parent Topic:**[Release notes summaries for Brazil features](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
+</table>**Parent Topic:**[Release summaries](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/release-notes-summaries.md)
 

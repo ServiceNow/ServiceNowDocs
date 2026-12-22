@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Reference Opportunity Marketplace roles and tables, Opportunity Marketplace, Hiring Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Components, tables, and roles used by Opportunity Marketplace \(OPM\)

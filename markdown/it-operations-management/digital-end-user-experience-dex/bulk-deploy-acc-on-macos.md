@@ -7,10 +7,12 @@ release: brazil
 product: Digital End-User Experience \(DEX\)
 classification: digital-end-user-experience-dex
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 4
 keywords: [bulk deploy acc, bulk deploy acc macos, mass deploy acc, jamf acc deployment, jamf pro policy, agent client collector \(acc\), install acc multiple mac devices, acc yml package]
 breadcrumb: [Deploying DEX to employees, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Bulk deploy Agent Client Collector on macOS using Jamf
@@ -115,31 +117,20 @@ Your organization might have a different method to deploy ACC.
         ```
         # === 1. Create sudoers file ===
         SUDOERS_FILE="/private/etc/sudoers.d/_servicenow"
-        cat <<EOF > "$SUDOERS_FILE"
-        # ServiceNow Agent Collector - Sudoers Configuration for macOS
+        cat <<EOF > "$SUDOERS_FILE"# ServiceNow Agent Collector - Sudoers Configuration for macOS
         
         # Command alias for ServiceNow allowed commands
         # These commands can be executed by the _servicenow user with sudo privileges
         Cmnd_Alias SN_ALLOWED = /usr/bin/powermetrics, \
                                 /usr/bin/mdls, \
                                 /usr/bin/log, \
-                                /usr/bin/log show *, \
-                                /bin/kill, \
                                 /usr/bin/defaults, \
                                 /usr/local/bin/jamf, \
-                                /bin/rm, \
-                                /bin/ls, \
-                                /usr/bin/pgrep, \
-                                /usr/bin/find, \
                                 /usr/bin/pmset, \
                                 /usr/bin/open, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/app_freeze.sh, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/zscaler_zpa_reconnect.sh, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/clear_google_chrome_browsing_data.sh, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/services.sh, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/restart_service.sh *, \
+                                /usr/sbin/networksetup, \
                                 /Applications/Zscaler/Zscaler.app/Contents/PlugIns/zscli, \
-                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/elevate_temporary_admin.sh
+                                /Library/Application\ Support/servicenow/agent-client-collector/cache/acc-dex-modules/bin/scripts/sudo/*
         
         # ServiceNow user permissions
         # _servicenow user can run osqueryi and all SN_ALLOWED commands without password

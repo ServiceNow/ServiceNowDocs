@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/servicenow-platform/ask-questions-faqs-now-assist.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 1
 breadcrumb: [Use, ServiceNow Otto in Document Management, Manage content capabilities, Extend ServiceNow AI Platform capabilities]
 ---
@@ -18,7 +18,7 @@ Generate summary and ask questions to gain quick insights from your documents by
 
 Configure the smart document skill. For more information, see [Configure the smart documents skill](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/configure-skill-smart-documents.md).
 
-Role required: sn\_nowassist\_admin.nsa\_admin
+Roles required: sn\_nowassist\_admin.nsa\_admin and now\_assist\_panel\_user
 
 ## Procedure
 

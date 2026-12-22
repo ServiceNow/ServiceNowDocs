@@ -9,6 +9,9 @@ last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [project task, OCRR, retail portal]
 breadcrumb: [Project tasks in Retail, Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Find a project task in the Retail Portal

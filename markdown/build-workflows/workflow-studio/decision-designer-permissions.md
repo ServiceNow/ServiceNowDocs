@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-10-16"
 reading_time_minutes: 2
 breadcrumb: [Configure, Decision tables, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Decision tables roles and permissions

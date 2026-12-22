@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [List reports, Core UI Report types, Core UI Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # List report columns in update sets
@@ -23,7 +25,7 @@ Configured list report columns are not automatically applied to an instance when
 1.  From the UI View table, search for the sys\_id of the report \(RPT\) view record for your changes.
 2.  Add it to the update set.
 
-For information on adding customized configurations to an update set and applying them, see System update sets.
+For information on adding customized configurations to an update set and applying them, see [System update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/system-update-sets.md).
 
 \[Omitted image "UIViewsReportViewRPTSysID.png"\] Alt text: UI Views report sys\_id
 

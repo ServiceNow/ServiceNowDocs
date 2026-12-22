@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Skills Workspace, Exploring Skills Foundation, Skills Foundation, Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Bring in skills through Skills import
@@ -40,15 +42,15 @@ Role required: sn\_skills\_int.admin
 
 7.  In the Select a source section, choose how you want to import the skills.
 
-<table id="choicetable_nlp_zwn_4dc"><thead><tr><th align="left" id="d350324e145">
+<table id="choicetable_nlp_zwn_4dc"><thead><tr><th align="left" id="d357007e147">
 
 Option
 
-</th><th align="left" id="d350324e148">
+</th><th align="left" id="d357007e150">
 
 Process
 
-</th></tr></thead><tbody><tr><td id="d350324e154">
+</th></tr></thead><tbody><tr><td id="d357007e156">
 
 **File upload**
 
@@ -56,7 +58,7 @@ Process
 
 Access the predefined skills import template so you can import your skills data in the required format. For more information, see [Import skills through file upload](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/talent-development-core/file-upload-skills-import.md).
 
-</td></tr><tr><td id="d350324e173">
+</td></tr><tr><td id="d357007e175">
 
 **Integration**
 
@@ -70,7 +72,7 @@ For more information, see [Workday spoke integration in Skills Foundation](https
 
 For more information, see [SAP SuccessFactors integration Skills Foundation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/talent-development-core/sap-successfactors-with-skills-foundation.md).
 
-</td></tr><tr><td id="d350324e228">
+</td></tr><tr><td id="d357007e230">
 
 **Custom import**
 

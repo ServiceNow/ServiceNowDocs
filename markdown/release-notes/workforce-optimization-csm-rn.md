@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-10-05"
 reading_time_minutes: 1
-breadcrumb: [Customer Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Customer Service Management release notes, Product release notes]
 ---
 
 # Workforce Optimization for CSM release notes

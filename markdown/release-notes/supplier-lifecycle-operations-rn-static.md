@@ -1,14 +1,14 @@
 ---
 title: Supplier Lifecycle Operations release notes
-description: ServiceNow Supplier Lifecycle Operations enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle.The Brazil Early Availability release introduces FedEx Dataworks integration to enable relationship managers assess supplier risk during onboarding, and benchmark supplier performance — without leaving the supplier workspace. The AI L1 SLO Service Desk Specialist enables quick resolution for general inquiry cases.
+description: ServiceNow Supplier Lifecycle Operations enables you to quickly onboard and collaborate with suppliers, manage supplier relationships, monitor risk, compliance, and performance across the supplier life cycle.The Brazil Patch 4 release turns off generative AI skills, AI agents, and the AI L1 SLO Service Desk Specialist by default.The Brazil Early Availability release introduces FedEx Dataworks integration to enable relationship managers assess supplier risk during onboarding, and benchmark supplier performance — without leaving the supplier workspace. The AI L1 SLO Service Desk Specialist enables quick resolution for general inquiry cases.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/supplier-lifecycle-operations-rn-static.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
 keywords: [supplier, supplier lifecycle, supplier performance, supplier workspace, supplier operations, Supplier collaboration, Supplier collaboration portal, Supplier Collaboartion portal, Relish, FedEx Dataworks, Otto, Now Assist summarization]
-breadcrumb: [Source-to-Pay Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Source-to-Pay Operations release notes, Product release notes]
 ---
 
 # Supplier Lifecycle Operations release notes
@@ -43,6 +43,26 @@ For an overview of Supplier Lifecycle Operations capabilities, see [Supplier Lif
 
 
 **Parent Topic:**[Source-to-Pay Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/source-to-pay-operations-rn-landing.md)
+
+## Brazil patch 4
+
+The Brazil Patch 4 release turns off generative AI skills, AI agents, and the AI L1 SLO Service Desk Specialist by default.
+
+### What's changed
+
+-   **[AI assets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/now-assist-slo-exploring.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+    -   AI skills: Supplier case summarization, Supplier performance summarization, Sentiment Analysis for supplier case, Email summary for supplier case, Email summary for supplier task, Email response for supplier case, Email response for supplier task, Kb article generation for supplier case, Compare Suppliers, and Case Activity Response in NACM for SLO.
+    -   AI agents: Supplier data steward AI agent, Supplier data validator AI agent, Supplier approval AI agent, and Supplier document strategy generator agent.
+    -   AI specialist: L1 SLO Service Desk Specialist.
+    **Note:** All AI assets are now turned off by default on new installations. Existing configurations are retained on upgrade.
+
+-   **[AI driven supplier onboarding playbook](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/source-to-pay-operations/supplier-onboarding-agentic-workflow.md)**
+
+    Supplier onboarding playbook is put on hold when one or more related AI agent are inactive. In the Supplier Onboarding playbook, the **Onboarding on Hold: Agent Activation Needed** card appears when the onboarding AI agents are inactive and displays the list the inactive agents. After an admin activates the agents, select **Revalidate status** to restart the playbook and continue onboarding.
+
 
 ## Brazil Early Availability
 

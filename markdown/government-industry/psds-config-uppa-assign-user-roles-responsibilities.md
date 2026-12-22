@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-03-13"
 reading_time_minutes: 6
 breadcrumb: [Foundation, Urban Planning &amp; Permitting Administration, Playbooks and Solutions, Configure agent workspaces, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign user personas, roles, groups, and responsibilities in Urban Planning &amp; Permitting Administration

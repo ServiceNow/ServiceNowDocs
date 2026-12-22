@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [uninstall acc agent, remove agent client collector, uninstall agent client collector, acc agent removal, remove acc from device]
 breadcrumb: [Installing DEX on your local machine, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Uninstall the Agent Client Collector agent from a device
@@ -33,15 +35,15 @@ Before a bulk deployment starts, the agent must be uninstalled from your candida
 
 1.  Uninstall the agent using the method for your operating system.
 
-<table id="choicetable-uninstall-acc"><thead><tr><th align="left" id="d384759e128">
+<table id="choicetable-uninstall-acc"><thead><tr><th align="left" id="d395579e130">
 
 Option
 
-</th><th align="left" id="d384759e131">
+</th><th align="left" id="d395579e133">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d384759e137">
+</th></tr></thead><tbody><tr><td id="d395579e139">
 
 **macOS**
 
@@ -55,7 +57,7 @@ Procedure
 bash -c "$(curl -L https://<instance_url>/api/sn_agent/agents/install_agent)" -s "--remove"
     ```
 
-</td></tr><tr><td id="d384759e164">
+</td></tr><tr><td id="d395579e166">
 
 **Windows**
 

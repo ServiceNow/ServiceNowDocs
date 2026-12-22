@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mobile Time Sheets, Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add and log time through the Mobile Time Sheets application
@@ -34,15 +36,15 @@ The **Allow time card reporting on** field on the [project form](https://raw.git
 
 4.  Add task-related or non-task related time cards.
 
-<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d293381e108">
+<table id="choicetable_yfs_nxg_qmb"><thead><tr><th align="left" id="d301819e110">
 
 Time card type
 
-</th><th align="left" id="d293381e111">
+</th><th align="left" id="d301819e113">
 
 Option
 
-</th></tr></thead><tbody><tr><td id="d293381e117">
+</th></tr></thead><tbody><tr><td id="d301819e119">
 
 **All time cards for project and non-project tasks from a selected time sheet**
 
@@ -50,7 +52,7 @@ Option
 
 Tap Copy from previous time sheet
 
-</td></tr><tr><td id="d293381e126">
+</td></tr><tr><td id="d301819e128">
 
 **Time cards for all project tasks assigned to the user for the time sheet week that are in progress or planned in that week**
 
@@ -58,7 +60,7 @@ Tap Copy from previous time sheet
 
 Tap Generate time cards
 
-</td></tr><tr><td id="d293381e135">
+</td></tr><tr><td id="d301819e137">
 
 **Time card for assigned task**
 
@@ -69,7 +71,7 @@ Tap Generate time cards
 -   Tap **Add**.
 
 
-</td></tr><tr><td id="d293381e159">
+</td></tr><tr><td id="d301819e161">
 
 **Time card for unassigned task**
 
@@ -80,7 +82,7 @@ Tap Generate time cards
 -   Tap **Add**.
 
 
-</td></tr><tr><td id="d293381e184">
+</td></tr><tr><td id="d301819e186">
 
 **Time card for operational work, such as administration, meeting, and KTLO**
 

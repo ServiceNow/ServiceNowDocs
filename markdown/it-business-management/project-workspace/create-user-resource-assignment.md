@@ -8,8 +8,10 @@ product: Project Workspace
 classification: project-workspace
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Create resource assignments using Project Workspace, Resource assignments in Project Workspace, Resource planning with Project Workspace, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a resource assignment for a user in Project Workspace
@@ -19,6 +21,19 @@ Use Project Workspace to create a user-based Resource assignment. User records s
 ## Before you begin
 
 Role required: admin or it\_project\_manager
+
+## About this task
+
+When you create a resource assignment, the system checks the employment dates of the resource against the assignment dates. The result depends on the resource and on how the dates overlap.
+
+For a user-based resource assignment, the following use cases apply:
+
+-   No employee profile: If the resource has no employee profile, the system does not save the assignment. Generate an employee profile for the resource, and try again.
+-   Resource unavailable for the whole assignment: For example, the employment end date is before the assignment start date. The system does not save the assignment. Select another resource or change the dates.
+-   Resource leaves during the assignment: The employment end date falls between the assignment start and end dates. The system saves the assignment and informs you that the resource is not allocated for the complete duration.
+-   Resource joins during the assignment: The employment start date falls after the assignment start date and on or before the assignment end date. The system saves the assignment and gives you the same information.
+
+The system informs you about a partial allocation only when the assignment has effort.
 
 ## Procedure
 

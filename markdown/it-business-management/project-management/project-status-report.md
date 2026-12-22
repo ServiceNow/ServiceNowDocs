@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Create a project status report, Starting a project, Using Project Management, Project Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View project status reports
@@ -32,15 +34,15 @@ The project status report shows snapshot status of RIDAC \(Risk, Issues, Decisio
 
 1.  Open a project status report.
 
-<table id="choicetable_ft2_dt1_wbb"><thead><tr><th align="left" id="d65263e76">
+<table id="choicetable_ft2_dt1_wbb"><thead><tr><th align="left" id="d65958e78">
 
 Option
 
-</th><th align="left" id="d65263e79">
+</th><th align="left" id="d65958e81">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d65263e85">
+</th></tr></thead><tbody><tr><td id="d65958e87">
 
 **From project workspace**
 
@@ -52,7 +54,7 @@ Steps
 4.  Select a status report from the list to view its contents.
 
 
-</td></tr><tr><td id="d65263e121">
+</td></tr><tr><td id="d65958e123">
 
 **From project record**
 
@@ -64,7 +66,7 @@ Steps
 4.  Select a status report from the list.
 
 
-</td></tr><tr><td id="d65263e163">
+</td></tr><tr><td id="d65958e165">
 
 **From Project Status form**
 

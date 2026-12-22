@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage cases, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assign a customer service case
@@ -28,7 +30,7 @@ The **Assign to me** button is only visible if the current user has the customer
 
 2.  Assign the case.
 
-<table id="choicetable_cbh_14n_qv"><tbody><tr><td id="d321905e75">
+<table id="choicetable_cbh_14n_qv"><tbody><tr><td id="d334581e77">
 
 **Assign the case to yourself**
 
@@ -36,7 +38,7 @@ The **Assign to me** button is only visible if the current user has the customer
 
 Click **Assign to me**.
 
-</td></tr><tr><td id="d321905e87">
+</td></tr><tr><td id="d334581e89">
 
 **Assign the case to another agent**
 

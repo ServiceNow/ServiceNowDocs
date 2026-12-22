@@ -7,9 +7,11 @@ release: brazil
 product: Now Assist for CSM
 classification: now-assist-for-csm
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Live interaction recommendations AI agent, Use agentic AI in CSM, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Renamed entities in Live Agent Assist

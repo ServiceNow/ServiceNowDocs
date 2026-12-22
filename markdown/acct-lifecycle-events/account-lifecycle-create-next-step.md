@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 2
 keywords: [capture next step, meeting next step, follow-up, touchpoint meeting]
 breadcrumb: [Meeting agenda items and next steps, Touchpoints, Customer success, Use, Customer Success Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Capture a meeting next step

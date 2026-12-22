@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Reference, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Managing Portfolio Planning with PPM
@@ -26,6 +28,7 @@ Ensure that Portfolio Planning is integrated properly with Project Portfolio Man
     -   The **Alignment table filter** \(for import\) and **Execution table filter** \(for export\) conditions are met.
     -   The **Active** flag in both the alignment integration and the table map is checked.
     -   The appropriate fields and choices are configured for each table map.
+    -   The planned start date of each milestone falls between the approved start and end dates of its project. Milestones outside this range aren't synced, and the Integration error logs show the Restrict planning item milestone business rule.
 -   If you want to view the **Execution URL** field, configure the planning item record to view it.
 -   If the Execution URL field in your synced planning item\(s\) is blank, navigate to **Portfolio Planning** &gt; **Integrations** and click **Fix execution URL\(s\) for planning items**. This action creates and updates the execution URL field.
 -   A **Primary goal** field is introduced to the projects, demands, and epics table maps to support the integration of the **Goal** field between alignment and execution tables.

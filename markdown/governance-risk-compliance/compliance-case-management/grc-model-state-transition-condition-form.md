@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Define model state transitions, Configure, Compliance Case Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # GRC Model State Transition Condition form
@@ -32,7 +34,7 @@ Name
 
 </td><td>
 
-Name of the condition.
+Name of the condition. For example, `Transition from New to Analyze`.
 
 </td></tr><tr><td>
 
@@ -72,7 +74,7 @@ Error message
 
 </td><td>
 
-Error message to be displayed when the conditions aren’t met.
+Error message to be displayed when the conditions aren’t met. For example, `Only the case analyst or an assignment group member can cancel the compliance case`.
 
 </td></tr><tr><td>
 
@@ -80,7 +82,8 @@ Requires
 
 </td><td>
 
-Transition conditions: -   **Task has been through Approval**: Condition passes if the related task has an approval that is either accepted or rejected.
+Transition conditions: -   **Mandatory Fields**: Condition passes when each field that you add to the Model State Transition Condition Fields related list has a value. Save the condition to display the related list.
+-   **Task has been through Approval**: Condition passes if the related task has an approval that is either accepted or rejected.
 -   **Task is Approved**: Condition passes when the task is approved.
 -   **Task is Rejected**: Condition passes when the task is rejected.
 -   **Transition Condition**: Conditions for this state transition.

@@ -9,7 +9,7 @@ classification: ai-control-tower
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [AI Gateway, Exploring Control Tower \(legacy\), Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
+breadcrumb: [AI Gateway, Exploring \(legacy\), Super Intelligence Control Tower \(legacy\), Establishing AI governance, Enable AI Experiences]
 ---
 
 # Add a Global MCP client
@@ -22,7 +22,7 @@ Role required: AI steward
 
 ## Procedure
 
-1.  Navigate to **Control Tower** &gt; **Configurations** &gt; **AI Gateway** &gt; **Global MCP clients**.
+1.  Navigate to **Super Intelligence Control Tower** &gt; **Configurations** &gt; **AI Gateway** &gt; **Global MCP clients**.
 
 2.  Select **Add**.
 

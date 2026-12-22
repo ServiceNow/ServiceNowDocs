@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [GRC: Metrics in Integrated Risk Management, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configuring metrics
@@ -25,6 +27,8 @@ As a metrics administrator, you can do the following:
 -   [Create a metric unit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/t_create-a-unit.md)
 -   [Create a metric](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/create-a-metric-risk.md)
 -   [Create a threshold for a metric definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/t_create-threshold-for-metrics.md)
+
+To turn off the indicator modules in Advanced Risk Assessment, set the **Migrate to Metrics from Indicators** property \(sn\_risk\_advanced.migrate\_to\_metrics\_from\_indicators\) to true. The property is false by default. Setting it back to false turns the indicator modules on again. Only users with the sn\_risk.admin role can change this property.
 
 -   **[Create a manual metric definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-risk-management-workspace/t_create-manual-metric-definition.md)**  
 Create a manual metric definition to collect the data manually for a metric.

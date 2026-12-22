@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-21"
 reading_time_minutes: 1
 breadcrumb: [Exploring On-Call Scheduling, On-Call Scheduling, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # On-Call Scheduling actions by role

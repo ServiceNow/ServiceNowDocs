@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Indexed sources, Configure, AI Search, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an indexed source
@@ -62,6 +66,8 @@ By default, AI Search indexes alphanumeric content and metadata from all text an
 ## What to do next
 
 To control how your new indexed source processes source records and fields during indexing, configure its indexed source attributes and field settings. For more information, see [Indexed source attributes for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/indexed-source-attributes-ais.md) and [Field settings for AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/field-settings-ais.md).
+
+**Note:** Before you index a table that's updated frequently by integrations, imports, scanners, or scheduled jobs, review which of its fields users need to search. Each update to an indexed field adds an event to the ais\_index event queue, and frequent updates can delay indexing for all indexed sources. Create **no\_text\_index** field settings for fields that change often but aren't searched, such as sync timestamps, counters, and duration fields. For details on **no\_text\_index** field settings, see [List of AI Search indexed source field settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/field-settings-list-ais.md).
 
 To make content from source records searchable, perform a full table index for your new indexed source. For details on this procedure, see [Perform a full table index or reindex for a single AI Search indexed source](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/index-single-source-ais.md).
 

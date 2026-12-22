@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Response templates in Agent Workspace for HR Case Management, Agent Workspace for HR Case Management contextual side panel, Use, Agent Workspace, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Use response templates in HR cases or tasks
@@ -28,15 +30,15 @@ Role required: sn\_hr\_core.case\_writer
 
 3.  Select an HR case or task.
 
-<table id="choicetable_a5l_fjh_1cc"><thead><tr><th align="left" id="d314115e85">
+<table id="choicetable_a5l_fjh_1cc"><thead><tr><th align="left" id="d320283e87">
 
 Item
 
-</th><th align="left" id="d314115e88">
+</th><th align="left" id="d320283e90">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d314115e94">
+</th></tr></thead><tbody><tr><td id="d320283e96">
 
 **HR case**
 
@@ -46,7 +48,7 @@ Steps
 2.  Select the HR case.
 
 
-</td></tr><tr><td id="d314115e121">
+</td></tr><tr><td id="d320283e123">
 
 **HR task**
 

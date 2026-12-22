@@ -36,7 +36,7 @@ Role required: notify\_admin
 
 3.  Enter your **Auth Token**.
 
-4.  Click **Connect**.
+4.  Select **Connect**.
 
     If the account is not associated with an instance and the connection is successful, a read-only list of E.164 and short code phone numbers associated with this Twilio account appears. This list displays the phone number, supported capabilities such as voice or SMS, the country for each Twilio number, and the Notify number group to which the number belongs.
 

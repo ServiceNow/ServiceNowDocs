@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [activate risk statements, privacy risk statements, risk statement category, privacy content]
 breadcrumb: [Privacy content accelerator, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Update content in the privacy library

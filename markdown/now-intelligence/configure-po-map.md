@@ -7,7 +7,10 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
+keywords: [Process Mining map, process optimization, dashboards, map component]
 breadcrumb: [Configure, Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure a Process Mining map on a dashboard
@@ -16,7 +19,7 @@ Map the different states that are part of your process and the transitions betwe
 
 ## Before you begin
 
-You should be familiar with Process Mining and Process projects. For more information, see .
+You should be familiar with Process Mining and Process projects. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md).
 
 The relevant Process project must already exist.
 
@@ -26,7 +29,7 @@ Role required: sn\_process\_optimization\_analyst
 
 The Process Mining Map component enables users to visualize how a process is being executed for a particular data set that is being analyzed. For example, you can show users the number of records for a specific date range, business area, and region.
 
-This component offers similar content on any dashboard that you get from process maps in the Process Mining Workspace. For more information about process maps, see .
+This component offers similar content on any dashboard that you get from process maps in the Process Mining Workspace. For more information about process maps, see [Process details page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/project-view-screen.md).
 
 ## Procedure
 
@@ -78,5 +81,9 @@ Outside of editing mode, a user can expand the settings \[Omitted image "Cogwhee
 **Related topics**  
 
 
-[bundle-cadev.process-mining]
+[Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md)
+
+[Analyst workbench page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/analyst-workbench-dashboard.md)
+
+[Refining a process map](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/analyze-data.md)
 

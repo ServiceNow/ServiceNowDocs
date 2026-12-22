@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure the Customer and Consumer Service Portals, Configure portals, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Activate the Consumer and Customer Service Portals
@@ -26,15 +28,15 @@ Role required: admin
 
 2.  Install any one of the following plugins.
 
-<table id="choicetable_p4p_4dn_fwb"><thead><tr><th align="left" id="d271707e78">
+<table id="choicetable_p4p_4dn_fwb"><thead><tr><th align="left" id="d281702e80">
 
 Plugin name
 
-</th><th align="left" id="d271707e81">
+</th><th align="left" id="d281702e83">
 
 Plugin.
 
-</th></tr></thead><tbody><tr><td id="d271707e90">
+</th></tr></thead><tbody><tr><td id="d281702e92">
 
 **Customer Service Portal**
 
@@ -42,7 +44,7 @@ Plugin.
 
 com.snc.customer\_service\_portal
 
-</td></tr><tr><td id="d271707e99">
+</td></tr><tr><td id="d281702e101">
 
 **Consumer Service Portal**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 30
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a multi-day reservation
@@ -32,15 +34,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
     \[Omitted image "wsd-rsv-home-page-quick-rsv.png"\] Alt text: Make reservations using the Make Reservation and Quick Reservation Widget on the portal.
 
-<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d524879e106">
+<table id="choicetable_prt_yr3_smb"><thead><tr><th align="left" id="d535156e108">
 
 Location
 
-</th><th align="left" id="d524879e109">
+</th><th align="left" id="d535156e111">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d524879e115">
+</th></tr></thead><tbody><tr><td id="d535156e117">
 
 **Application navigation filter**
 
@@ -48,7 +50,7 @@ Steps
 
 Navigate to **All** &gt; **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d524879e139">
+</td></tr><tr><td id="d535156e141">
 
 **From Employee Center Portal**
 
@@ -223,7 +225,7 @@ Reserve multiple workplace items spanning multiple buildings. The buildings time
 
     The map view shows available and booked spaces.
 
-    -   If your organization is using floor maps, view the floor maps using Mappedin or Indoor Mapping as your map provider.
+    -   If your organization is using floor maps, view the floor maps using Indoor Mapping as your map provider.
 
         .
 

@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 11
 breadcrumb: [Life-cycle management, Explore, Digital Portfolio Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View business application details

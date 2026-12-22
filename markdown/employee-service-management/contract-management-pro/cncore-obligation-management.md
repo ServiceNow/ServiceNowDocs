@@ -12,6 +12,8 @@ reading_time_minutes: 4
 keywords: [Obligation Management]
 audience: [sn\_cm\_obligation.obligation\_fulfiller, sn\_cm\_obligation.obligation\_user]
 breadcrumb: [Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Obligation Management

@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [CrowdStrike Falcon Insight, file analysis, security incident response]
 breadcrumb: [CrowdStrike Falcon Insight integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Using CrowdStrike Falcon Insight integration in Analyst Workspace
@@ -20,7 +25,7 @@ Use the CrowdStrike Falcon Insight integration to leverage the CrowdStrike Falco
 
 Role required: sn\_si.admin
 
-Before you use CrowdStrike Falcon Insight integration on the Security Incident Response workspace, you must download it from the ServiceNow Store and configure it. For more information, see [Getting started with the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md).
+Before you use CrowdStrike Falcon Insight integration on the Security Incident Response workspace, you must download it from the ServiceNow Store and configure it. For more information, see [Prerequisites for the CrowdStrike Falcon Insight integration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.md).
 
 ## About this task
 
@@ -49,11 +54,11 @@ The CrowdStrike Falcon Insight integration enables analysts to use the following
 
         The Get Network Statistics capability is invoked on the CI. You can view the work notes for the results and findings.
 
-3.  You can use the CrowdStrike Falcon Insight capabilities on the **Endpoint Detection and Reponse \(EDR\)** related list for analysis.
+3.  You can use the CrowdStrike Falcon Insight capabilities on the **Endpoint Detection and Response \(EDR\)** related list for analysis.
 
-    1.  In the Endpoint Detection and Reponse \(EDR\) related list, choose an EDR from the list.
+    1.  In the Endpoint Detection and Response \(EDR\) related list, choose an EDR from the list.
 
-    2.  Select on a particular Running Process to view the CrowdStrike Falcon Insight running process details.
+    2.  Select a particular Running Process to view the CrowdStrike Falcon Insight running process details.
 
     3.  To run a CrowdStrike Falcon Sighting Search on a particular running process, select the running process and select **Run CrowdStrike Sighting Search**.
 

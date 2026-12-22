@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Universal Request in Service Operations Workspace
@@ -31,7 +33,7 @@ Mark a universal request as restricted or unrestricted when you identify that th
 -   **[Mark the universal request as unrestricted in Service Operations Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/unrestrict-ur-sow.md)**  
 Mark a restricted universal request as unrestricted when it contains no sensitive information.
 -   **[Universal Request in Service Operations Workspace reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/components-installed-ur-sow.md)**  
-Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). This topic provides information about components installed with Universal Request in Service Operations Workspace.
+Universal Request is activated in Service Operations Workspace when you enable the Universal Request plugin \(com.snc.universal\_request\). Components installed with Universal Request in Service Operations Workspace include user roles.
 
 **Parent Topic:**[Managing IT services in your organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/managing-services-operations-in-organization.md)
 

@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/disc-en
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, use]
 breadcrumb: [Evaluating AI systems, Managing your AI asset inventory, Discover and manage AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Enable evaluation for an AI system
@@ -17,49 +19,52 @@ Start generating quality and safety scores for one or more AI systems by enablin
 
 ## Before you begin
 
-Before enabling evaluation for an AI system at the asset level, activate evaluation scoring for AI systems.
+Before you enable evaluation for an AI system, complete the following prerequisites:
 
--   For ServiceNow AI systems, see [Activate evaluation scoring for ServiceNow AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-servicenow-ai-system.md).
--   For external AI systems, see [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md).
+-   Activate evaluation scoring for the system type.
+    -   For ServiceNow AI systems, see [Activate evaluation scoring for ServiceNow AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-servicenow-ai-system.md).
+    -   For external AI systems, see [Activate evaluation scoring for external AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/mon-ai-monitor-external-ai-system.md).
+-   Move the AI system to managed. Only managed AI systems are evaluated, and AI systems that are discovered or that arrive through trace data start as unmanaged. See [Move AI assets to managed](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/disc-move-assets-to-managed.md). You can turn on evaluation at the same time by selecting **Turn on evaluation** in the move dialog box.
 
 Role required: sn\_ai\_asset\_mgmt.ai\_asset\_owner or sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Inventory** &gt; **Assets**.
 
-2.  On the Overview tab, enable evaluation for one or more AI systems.
+2.  Enable evaluation for one or more AI systems.
 
-<table><thead><tr><th align="left" id="d153932e137">
+<table><thead><tr><th align="left" id="d160723e161">
 
 Option
 
-</th><th align="left" id="d153932e140">
+</th><th align="left" id="d160723e164">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d153932e146">
+</th></tr></thead><tbody><tr><td id="d160723e170">
 
 **Enable evaluation for a single AI system**
 
 </td><td>
 
 1.  Select the AI system's display name to open its asset record.
-2.  From the **Actions** list, select **Turn on evaluation**.
+2.  Select the Action icon \(\[Omitted image "aict-action.png"\] Alt text:\), and select **Turn on evaluation**.
 3.  In the confirmation dialog box, review the AI system that you selected.
 4.  Select **Turn on evaluation** to confirm.
 
 
-</td></tr><tr><td id="d153932e179">
+</td></tr><tr><td id="d160723e205">
 
 **Enable evaluation for multiple AI systems**
 
 </td><td>
 
 1.  Select the check box for each AI system that you want to enable evaluation for.
-2.  From the **Action** list, select **Turn on evaluation**.
-3.  In the confirmation dialog box, review each AI system that you selected and its current state, and optionally remove any AI system that you don't want to update.
-4.  Select **Turn on evaluation** to confirm.
+2.  Select the Action icon \(\[Omitted image "aict-action.png"\] Alt text:\), and select **Enable evaluation**.
+3.  In the confirmation dialog box, review each AI system that you selected and its current state.
+4.  Remove any AI system that you don't want to update by selecting X.
+5.  Select **Turn on evaluation** to confirm.
 
 
 </td></tr></tbody>

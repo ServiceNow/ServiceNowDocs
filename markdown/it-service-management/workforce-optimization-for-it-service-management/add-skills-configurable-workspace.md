@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Adding skills to agents' skill set, Skills Management, Workforce Optimization for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or update skills using Workforce Optimization for ITSM
@@ -32,15 +34,15 @@ Role required: skill\_manager
 
 4.  Add a skill or update a skill level.
 
-<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d280484e116">
+<table id="choicetable_ufk_1hx_nlb"><thead><tr><th align="left" id="d383723e118">
 
 To
 
-</th><th align="left" id="d280484e119">
+</th><th align="left" id="d383723e121">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d280484e125">
+</th></tr></thead><tbody><tr><td id="d383723e127">
 
 **Add a skill**
 
@@ -52,7 +54,7 @@ Do this
 
 The skill gets automatically added to the agent.
 
-</td></tr><tr><td id="d280484e157">
+</td></tr><tr><td id="d383723e159">
 
 **Update a skill level**
 

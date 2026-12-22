@@ -93,7 +93,7 @@ Data management
 
 </td><td>
 
-[AI Data Kit admin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/data-kit-admin-role.md)
+[AI Data Kit admin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/na-data-kit-reference.md)
 
  \[`sn_data_kit.admin`\]
 

@@ -8,7 +8,7 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [close, closure, customer dispute management]
-breadcrumb: [Use Customer DIspute Management, Use, Customer Service Problem Management, Telecommunications, Media, and Technology \(TMT\)]
+breadcrumb: [Use, Customer Dispute Management, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
 # Close a customer dispute
@@ -39,7 +39,7 @@ The closure stage runs after the resolution and dispute analysis stage. Use this
     |-----|-----------|
     |Resolution code|Type of proposed resolution to identify the dispute.|
     |Add resolution notes to comments|Option to add the resolution notes to the CDM case activity stream, making them available to anyone who can view the CDM activity stream.|
-    |Resolution notes|Detailed summary to resolve the dispute. Generate the resolution notes using the ServiceNow Otto component. To learn more, see [Generate resolution notes for ADR case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-generate-resolution-notes-ad.md).|
+    |Resolution notes|Detailed summary to resolve the dispute. Generate the resolution notes using the ServiceNow Otto component. To learn more, see [Generate resolution notes for dispute case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-generate-resolution-notes-ad.md).|
 
 6.  Select **Continue**.
 
@@ -49,7 +49,7 @@ The closure stage runs after the resolution and dispute analysis stage. Use this
 
 8.  Record the customer's response by selecting **Customer accepted** or **Customer rejected**.
 
-    If the customer accepted the resolution, select **Customer accepted** and the dispute moves to the closure step. If the customer rejected the resolution, select **Customer rejected**. You are prompted to generate a deadlock letter before the dispute moves to closure.
+    If the customer accepted the resolution, select **Customer accepted** and the dispute moves to the closure step. If the customer rejected the resolution, select **Customer rejected**. You're prompted to generate a deadlock letter before the dispute moves to closure.
 
 9.  Generate a deadlock letter, draft the letter content and select **Generate and send**.
 
@@ -74,8 +74,8 @@ The closure stage runs after the resolution and dispute analysis stage. Use this
 
 The dispute is marked closed. The closing information is saved with the dispute record and is available for future reference or auditing.
 
--   **[Generate resolution notes for ADR case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-generate-resolution-notes-ad.md)**  
-Generate the resolution notes for an Alternative Dispute Resolution \(ADR\) case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
+-   **[Generate resolution notes for dispute case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-generate-resolution-notes-ad.md)**  
+Generate the resolution notes for a dispute case by using the resolution notes generation for ADR skill in the ServiceNow Otto for TMT application.
 -   **[Generate a deadlock letter using ServiceNow Otto for TMT](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/now-assist-tmt-generate-deadlock-letter.md)**  
 Generate a deadlock letter for Alternative Dispute Resolution \(ADR\) case. Quickly create the details of the deadlock letter by using the deadlock letter draft generation skill in the ServiceNow Otto for TMT application.
 
@@ -86,11 +86,11 @@ Generate a deadlock letter for Alternative Dispute Resolution \(ADR\) case. Quic
 
 [Create a Customer Dispute Management case]()
 
-[Investigate customer disputes]()
+[Investigate disputes]()
 
 [Resolve a customer dispute and record the dispute analysis]()
 
 [View a Customer Dispute Management case record]()
 
-[Customer Dispute Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/alternative-dispute-resolution.md)
+[CDM resolution codes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/cdm-complaint-fields.md)
 

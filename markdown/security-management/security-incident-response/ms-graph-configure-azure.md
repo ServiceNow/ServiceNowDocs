@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
+keywords: [Microsoft Graph Security API, configuration, security incident response]
 breadcrumb: [Set up instance, Microsoft Graph Security API alert ingestion integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure the Microsoft Azure portal
@@ -39,7 +44,7 @@ Role required:
 
 6.  Under **Manage**, select **Certificates &amp; secrets**.
 
-    \[Omitted image "ms-graph-azure-config.png"\] Alt text: MIicrosoft Azure portal configuration
+    \[Omitted image "ms-graph-azure-config.png"\] Alt text: Microsoft Azure portal configuration
 
 7.  Select **New client secret** to create a client secret.
 

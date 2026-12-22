@@ -11,6 +11,8 @@ last_updated: "2025-01-07"
 reading_time_minutes: 1
 keywords: [Ansible Discovery Agent, automation discovery, job templates, semantic matching]
 breadcrumb: [Ansible automation integration, Explore, Learning Enhanced Automation Platform \(LEAP\), ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Ansible discovery agent

@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, generative AI]
 breadcrumb: [Configure, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Install ServiceNow Otto for RPA Hub
@@ -30,15 +32,15 @@ If you have the admin role, you can install the ServiceNow Otto for RPA Hub appl
 
 1.  Perform any of the following tasks to install the ServiceNow Otto for RPA Hub application.
 
-<table id="choicetable_b2q_dpq_y2c"><thead><tr><th align="left" id="d105686e125">
+<table id="choicetable_b2q_dpq_y2c"><thead><tr><th align="left" id="d104194e127">
 
 Option
 
-</th><th align="left" id="d105686e128">
+</th><th align="left" id="d104194e130">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d105686e134">
+</th></tr></thead><tbody><tr><td id="d104194e136">
 
 **From AI Admin Hub**
 
@@ -51,7 +53,7 @@ Action
 5.  Select **Install**.
 
 
-</td></tr><tr><td id="d105686e198">
+</td></tr><tr><td id="d104194e200">
 
 **From System Applications**
 

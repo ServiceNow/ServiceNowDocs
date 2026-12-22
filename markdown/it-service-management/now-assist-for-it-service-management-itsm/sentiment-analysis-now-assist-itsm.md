@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Analyze sentiments in ServiceNow Otto for IT Service Management \(ITSM\)
@@ -25,15 +27,15 @@ Role required: itil
 
 1.  Navigate to the incident list or incident form in the Core UI or in Service Operations Workspace for ITSM.
 
-<table id="choicetable_svt_mlg_w2c"><thead><tr><th align="left" id="d276573e90">
+<table id="choicetable_svt_mlg_w2c"><thead><tr><th align="left" id="d382328e92">
 
 To
 
-</th><th align="left" id="d276573e93">
+</th><th align="left" id="d382328e95">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d276573e99">
+</th></tr></thead><tbody><tr><td id="d382328e101">
 
 **Navigate in Core UI**
 
@@ -55,7 +57,7 @@ The incident form view appears.
 
 **Note:** If the **Sentiment** field does not appear, you must configure the form layout. For more information, see [Configuring the form layout](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/configure-form-layout.md) and add the **Sentiment** field.
 
-</td></tr><tr><td id="d276573e172">
+</td></tr><tr><td id="d382328e174">
 
 **Navigate in Service Operations Workspace for ITSM**
 

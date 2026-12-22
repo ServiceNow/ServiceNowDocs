@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-10-05"
 reading_time_minutes: 2
 breadcrumb: [Manage resources for demands, Use, Next Experience for Demand Management in Portfolio Planning, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reassign or unassign work using Resources grid

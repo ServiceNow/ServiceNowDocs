@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Denormalized tables, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Update the data stored in denormalized tables
@@ -34,21 +36,21 @@ If you customize and add data to Field Service Management from an external sourc
 
 1.  Navigate to **All**, type `sys_properties.list`, and press Enter.
 
-2.  Search for and select the denormalized table system property \(sn\_fsm.wm\_weekly\_resource\_span\).
+2.  Search for and select the denormalized table system property \(sn\_fsm.use\_wm\_weekly\_resource\_span\).
 
 3.  Set the value to **false**, and select **Update**.
 
 4.  Choose from the following options:
 
-    -   Search for and select sn\_fsm.wm\_weekly\_resource\_span.number\_of\_ weeks\_in\_past – to change the number of weeks worth of data stored in the past.
-    -   Search for and select sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in future – to change the number of weeks worth of data stored in the future.
+    -   Search for and select sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_past – to change the number of weeks worth of data stored in the past.
+    -   Search for and select sn\_fsm.wm\_weekly\_resource\_span.number\_of\_weeks\_in\_future – to change the number of weeks worth of data stored in the future.
     -   Add an external data source.
     -   Enable or disable Workforce Optimization.
 5.  Update the value from the default to the new number if you are changing a property value, and select **Update**.
 
 6.  Use the background script to truncate the weekly resource span table.
 
-7.  Search for and select the denormalized table system property \(sn\_fsm.wm\_weekly\_resource\_span\).
+7.  Search for and select the denormalized table system property \(sn\_fsm.use\_wm\_weekly\_resource\_span\).
 
 8.  Set the value to **true**, and select **Update**.
 

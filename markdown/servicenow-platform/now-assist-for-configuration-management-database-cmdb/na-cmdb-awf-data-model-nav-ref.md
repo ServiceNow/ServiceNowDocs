@@ -10,7 +10,9 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Data Model Navigator, CMDB data model, tables, attributes, relationships, IP address management, cloud]
-breadcrumb: [Reference, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+breadcrumb: [Navigate the CMDB data model, ServiceNow Otto for Configuration Management Database \(CMDB\), Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data Model Navigator app features
@@ -59,6 +61,4 @@ Navigate to **All** &gt; **Data Model Navigator**.
 |Tables|Review the types of information captured in each table, how that information varies by context, and data samples that clarify the table's purpose.|
 |Fields|Identify and review key attributes for a class. The app differentiates key attributes from similar ones in the same table and highlights attributes that are important in specific use cases.|
 |Relationships|Review guidance on how and why to model relationships between specific classes.|
-
-**Parent Topic:**[ServiceNow Otto for CMDB reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/now-assist-for-configuration-management-database-cmdb/now-assist-cmdb-reference.md)
 

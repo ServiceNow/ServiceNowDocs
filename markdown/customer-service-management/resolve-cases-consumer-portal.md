@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use Consumer Service Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Accept or reject a case solution from the Consumer Service Portal
@@ -34,7 +36,7 @@ When an agent proposes a solution to a consumer's case, buttons for accepting or
 
 5.  Select one of the following from **Actions**.
 
-<table id="choicetable_ntm_ly1_1w"><tbody><tr><td id="d119651e120">
+<table id="choicetable_ntm_ly1_1w"><tbody><tr><td id="d123193e122">
 
 **Accept Solution**
 
@@ -42,7 +44,7 @@ When an agent proposes a solution to a consumer's case, buttons for accepting or
 
 Accepts the solution proposed by the agent and changes the case state to **Closed**.
 
-</td></tr><tr><td id="d119651e132">
+</td></tr><tr><td id="d123193e134">
 
 **Reject Solution**
 

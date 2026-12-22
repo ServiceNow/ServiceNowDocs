@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Reserve workplace items, Workplace Reservation Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a shift reservation
@@ -24,15 +26,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
 1.  Navigate to the Make a Reservation page from any of the following starting points.
 
-<table id="choicetable_lfy_3zf_r4b"><thead><tr><th align="left" id="d493523e53">
+<table id="choicetable_lfy_3zf_r4b"><thead><tr><th align="left" id="d503200e55">
 
 Location
 
-</th><th align="left" id="d493523e56">
+</th><th align="left" id="d503200e58">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d493523e62">
+</th></tr></thead><tbody><tr><td id="d503200e64">
 
 **From application navigator**
 
@@ -40,7 +42,7 @@ Steps
 
 Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Reservation**.
 
-</td></tr><tr><td id="d493523e83">
+</td></tr><tr><td id="d503200e85">
 
 **Employee Center**
 
@@ -76,7 +78,7 @@ Navigate to **Workplace Reservation Management** &gt; **Portal** &gt; **New Rese
 
     The workplace items which match the search criteria and which are available during this shift are displayed.
 
-    **Note:** You can switch between the **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your company uploads floor maps, view the maps using Mappedin or Indoor Mapping. For more information on how to use floor maps, refer to [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/wsm-mappedin-admin.md).
+    **Note:** You can switch between the **Card view** tab and **Schedule view** tab to review the availability of workplace items. If your company uploads floor maps, view the maps using Indoor Mapping. For more information on how to use floor maps, refer to [Workplace Space Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/wsm-mappedin-admin.md).
 
 4.  Sort the workplace items in alphabetical order or by using a filter with the **Show filter** option.
 

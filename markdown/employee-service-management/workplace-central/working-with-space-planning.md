@@ -8,8 +8,10 @@ product: Workplace Central
 classification: workplace-central
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Working with Space Planning
@@ -35,6 +37,8 @@ Create, copy, or delete space planning scenarios.
 
 
 [Creating custom lists on Workplace Central]()
+
+[Working with Workplace Entity]()
 
 [Working with Space Optimization]()
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [CyberArk Certificate Manager SaaS routing policy]
 breadcrumb: [Certificate management with CyberArk Certificate Manager SaaS, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create routing policies for CyberArk Certificate Manager SaaS
@@ -22,6 +24,10 @@ Create routing policies to direct certificate requests to CyberArk Certificate M
 Configure CyberArk credentials. For more information, see [Configure CyberArk Certificate Manager SaaS credentials](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/configure-cyberark-venafi-creds.md).
 
 Role required: pki\_admin or admin.
+
+## About this task
+
+**Note:** Routing policies cannot be deleted. To deactivate a routing policy, clear the **Is active** check box for the routing policy.
 
 ## Procedure
 

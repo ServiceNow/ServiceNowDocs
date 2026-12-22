@@ -20,11 +20,9 @@ Static and dynamic guardrails are safeguards that help maintain stability during
 
 A static guardrail helps prevent instance instability during PDF generation. If the size of a generated PDF exceeds a maximum threshold the export process is automatically terminated to help prevent large PDF exports from consuming excessive memory.
 
-The system property **com.snc.pdf.generation.maxsize\_mb** limits the generated PDF size in MB. The default maximum PDF size is 30MB.
+The system property **com.snc.pdf.generation.maxsize\_mb** limits the generated PDF size in MB. The default maximum PDF size is 30MB. Valid values are 1 to 100 MB.
 
-**Note:** If the value is increased might create memory pressure on the instance to generate the PDF and the node may crash
-
-.
+**Note:** Increasing the value above the default can create memory pressure on the instance when generating the PDF and the node may crash.
 
 ## Dynamic guardrail for PDF generation and accessibility
 

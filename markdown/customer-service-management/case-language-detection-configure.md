@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure, Task Intelligence for Customer Service, Machine learning solutions, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure language detection
 
 Activate the required plugins and flows to use the language detection feature.
 
-For more information about the languages supported by language detection, see this topic: [Languages supported by Task Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/languages-supported-by-language-detection.md).
+For more information about the languages supported by language detection, see this topic: .
 
 Follow the steps in the table below to configure the language detection feature for cases.
 

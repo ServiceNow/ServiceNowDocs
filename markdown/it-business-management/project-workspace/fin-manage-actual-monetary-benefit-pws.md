@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create monetary benefit plans for your projects in Project Workspace, Manage financials, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Capture actual monetary benefits
@@ -27,15 +29,15 @@ Capture the actual benefit from the planned benefits to measure revenue and calc
 
 2.  Capture actual monetary benefits using one of the options.
 
-<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d268277e88">
+<table id="choicetable_b1n_bmf_khc"><thead><tr><th align="left" id="d275571e90">
 
 Option
 
-</th><th align="left" id="d268277e91">
+</th><th align="left" id="d275571e93">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d268277e97">
+</th></tr></thead><tbody><tr><td id="d275571e99">
 
 **Using Monetary benefit plan related list**
 
@@ -46,7 +48,7 @@ Procedure
 3.  Select the value from the **Entered benefit** field.
 
 
-</td></tr><tr><td id="d268277e127">
+</td></tr><tr><td id="d275571e129">
 
 **Using finanicals record page**
 

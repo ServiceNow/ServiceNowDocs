@@ -11,6 +11,8 @@ last_updated: "2026-09-28"
 reading_time_minutes: 1
 keywords: [extend break, break in progress, mobile agent app]
 breadcrumb: [ServiceNow Agent mobile app, Completing work on mobile, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Extend a break in the mobile agent app

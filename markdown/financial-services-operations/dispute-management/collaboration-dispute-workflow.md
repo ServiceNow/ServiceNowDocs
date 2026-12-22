@@ -9,7 +9,9 @@ classification: dispute-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Initiate chargeback, Processing a Visa dispute, Managing disputes integrated with Visa, Processing, Use, Dispute Management, Banking applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Chargeback, Visa transaction processing, Visa disputes, Card disputes, Dispute Management, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Collaboration dispute workflow
@@ -74,7 +76,7 @@ Associated transactions and the dispute response, determine if pre-arbitration i
 
 </td></tr><tr><td>
 
-[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-case-filing-appeal.md)
+[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)
 
 </td><td>
 
@@ -107,12 +109,12 @@ Review a merchant’s response for the dispute and initiate pre-arbitration, if 
 Review the merchant’s response to the pre-arbitration and create a case filing.
 -   **[Review a case filing response and appeal the decision](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-case-filing-response-and-appeal.md)**  
 An appeal can be created by the issuer or acquirer if either party isn’t satisfied with the arbitration ruling from Visa. Review the case filing response and receive the decision letter from Visa.
--   **[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/review-case-filing-appeal.md)**  
+-   **[Review a case filing appeal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown)**  
  Review a case filing appeal and obtain an acknowledgment from Visa.
 -   **[Convert provisional credit to final credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/convert-provisional-credit-to-final-credit_visa.md)**  
 Convert the provisional credit that was issued previously to a customer to a final credit issuance.
 -   **[Reverse provisional credit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/reverse-provisional-credit_0.md)**  
 Reverse the temporary credit issued by the bank to the card holder.
 
-**Parent Topic:**[Chargeback stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/chargeback-stage.md)
+**Parent Topic:**[Visa chargeback stage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/dispute-management/chargeback-stage.md)
 

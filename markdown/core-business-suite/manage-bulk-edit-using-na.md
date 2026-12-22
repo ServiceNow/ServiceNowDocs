@@ -1,22 +1,22 @@
 ---
 title: Bulk edit
-description: Edit records in bulk for Core Business Suite business units through the Now Assist conversational experience.
+description: Edit records in bulk for Core Business Suite business units through the ServiceNow Otto conversational experience.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/core-business-suite/manage-bulk-edit-using-na.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Bulk edit
 
-Edit records in bulk for Core Business Suite business units through the Now Assist conversational experience.
+Edit records in bulk for Core Business Suite business units through the ServiceNow Otto conversational experience.
 
 ## Before you begin
 
-Ensure that Now Assist in Virtual Agent is installed. For more information, see .
+Ensure that ServiceNow Otto in Virtual Agent is installed.
 
 Role required: admin, sn\_cbs.admin
 
@@ -32,9 +32,9 @@ Role required: admin, sn\_cbs.admin
 
 4.  Select **Workplace locations** under Workplace Services.
 
-5.  Select **Configure with Now Assist**.
+5.  Select **Configure with ServiceNow Otto**.
 
-    Now Assist opens the conversational panel, detects the current page context, and invokes the CBS Bulk Upload Agent.
+    ServiceNow Otto opens the conversational panel, detects the current page context, and invokes the CBS Bulk Upload Agent.
 
     **Note:** The CBS Bulk Upload Agent supports Workplace Locations for bulk edit.
 
@@ -45,7 +45,7 @@ Role required: admin, sn\_cbs.admin
     -   `Bulk edit workplace locations`.
     -   `Upload edit workplace locations using a template`.
     -   `Bulk edit records for workplace locations`.
-    Now Assist processes your request, identifies the relevant template based on the selection, and provides it for download.
+    ServiceNow Otto processes your request, identifies the relevant template based on the selection, and provides it for download.
 
 7.  Download the template.
 
@@ -55,7 +55,7 @@ Role required: admin, sn\_cbs.admin
 
 9.  Upload the updated template when prompted.
 
-    Now Assist analyzes the uploaded file and validates the data.
+    ServiceNow Otto analyzes the uploaded file and validates the data.
 
 10. Review the validation results.
 
@@ -63,7 +63,7 @@ Role required: admin, sn\_cbs.admin
 
 12. If validation is successful, select **Process all rows**.
 
-    Now Assist processes the updates and provides access to the import set.
+    ServiceNow Otto processes the updates and provides access to the import set.
 
 13. Select **Import Set** to review the updated records.
 
@@ -71,10 +71,8 @@ Role required: admin, sn\_cbs.admin
 
 15. Select **Mark as configured** when prompted.
 
-    Now Assist confirms the bulk edit is completed with a success message.
+    ServiceNow Otto confirms the bulk edit is completed with a success message.
 
 16. Refresh the CBS Configuration Console to verify that the records were updated successfully.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/now-assist-cbs.md)
 

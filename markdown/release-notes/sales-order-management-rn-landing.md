@@ -5,22 +5,28 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/sales-order-management-rn-landing.html
 release: brazil
 topic_type: concept
-last_updated: "2026-10-08"
-reading_time_minutes: 3
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+last_updated: "2026-12-02"
+reading_time_minutes: 4
+breadcrumb: [Product release notes]
 ---
 
 # Sales Customer Relationship Management release notes
 
 ServiceNow® Sales Customer Relationship Management is a set of new and updated applications and features in the Brazil release. These applications enable you to manage the product sales life cycle in your organization. Supported processes include leads, pre-sales opportunities, sales quote generation, order capture, order fulfillment, and post-sales order changes and renewals.
 
+Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md). This applies to AI assets shipped with the following AI plugins in Sales CRM:
+
+-   ServiceNow Otto for Sales Automation
+-   ServiceNow Otto for Configure, Price, Quote \(CPQ\)
+-   ServiceNow Otto for Order Management
+
+**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
+
 **Note:**
 
 Sales Customer Relationship Management includes workflows for Customer Lifecycle Operations \(Customer Life Cycle Management\). For details on these features in the Brazil release, see the [Customer Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/customer-service-mgmt-rn-landing.md).
 
 Agents can use the Case Management for Order Operations and Case Management for Invoice Operations application to display order and invoice cases in CRM Workspace. Case line items are also visible in this view. The Case lines and workflows application supports referencing multiple order line items on a case record.
-
-**Important:** For Now LLM Service model updates for each release, see [Model provider updates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-llm-model-updates.md).
 
 -   **[CRM API Core release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/crm-api-core-rn.md)**  
 The ServiceNow® CRM API Core application tracks and manages Sales CRM workflows with configurable request processing and Service Order Management integration. See the following sections for release notes by version.
@@ -49,7 +55,7 @@ The ServiceNow® Sales Agreement Management captures the scope and conditions fr
 -   **[Sales CRM Mobile release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/sales-crm-mobile-rn.md)**  
 The ServiceNow® Sales CRM Mobile application enables sales representatives and managers to access and manage customer information, sales pipeline, opportunities, and more from a mobile device. See the following sections for release notes by version.
 -   **[ServiceNow Quote Experience release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/cpq-rn.md)**  
-The ServiceNow Quote Experience application is enhanced to manage complete lifecycle of Subscription Management workflows, and productized pricing across contract, sales product, and purchase item scenarios. See the following sections for release notes by version.
+The ServiceNow Quote Experience is modular. You can use it within ServiceNow Sales CRM or another CRM, embed it in partner portals or custom sales applications, and integrate it with external pricing, order management, and document systems. See the following sections for release notes by version.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

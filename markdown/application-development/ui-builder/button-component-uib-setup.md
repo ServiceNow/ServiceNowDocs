@@ -1,6 +1,6 @@
 ---
 title: Button component setup
-description: The Button component is a selectable input containing a text label and an optional icon that enables users to trigger an action. The default configuration for a button is plain text within a container, which can have different styles based on the variant you choose.Configure the appearance and features of the Button component.Select event handlers to configure the actions \(events\) provided with the Button component.
+description: The component is a selectable input containing a text label and an optional icon that enables users to trigger an action. The default configuration for a button is plain text within a container, which can have different styles based on the variant you choose.Configure the appearance and features of the component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/button-component-uib-setup.html
 release: brazil
@@ -8,19 +8,21 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 1
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Button component setup
 
-The Button component is a selectable input containing a text label and an optional icon that enables users to trigger an action. The default configuration for a button is plain text within a container, which can have different styles based on the variant you choose.
+The  component is a selectable input containing a text label and an optional icon that enables users to trigger an action. The default configuration for a button is plain text within a container, which can have different styles based on the variant you choose.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
@@ -28,9 +30,9 @@ Role required: admin or ui\_builder\_admin
 
 1.  Define a label for your button that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "button-config-content-tree.png"\] Alt text: Component with label displayed in the content tree
+    \[Omitted image "image.button-config-content-tree"\] Alt text: Component with label displayed in the content tree
 
 2.  Select the button component, using one of these methods:
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## Button component properties
 
-Configure the appearance and features of the Button component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Configure the appearance and features of the  component.
 
 <table id="table_lm2_fcs_xnb"><thead><tr><th>
 
@@ -125,15 +122,13 @@ An object whose keys reference a specific HTML element within the dropdown. The 
 </td></tr></tbody>
 </table>## Button component events
 
-Select event handlers to configure the actions \(events\) provided with the Button component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the Button component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Button actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 |Event|Description|
 |-----|-----------|

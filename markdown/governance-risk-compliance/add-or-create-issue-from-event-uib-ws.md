@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [BCM, issues, exercise]
 breadcrumb: [Structured workflows for exercises, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Add or create an issue from an exercise
@@ -31,15 +33,15 @@ The **Issues** related list appears on the exercise record when GRC: Profiles is
 
 2.  Complete the following steps to create or manage an issue from an exercise.
 
-<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d109195e111">
+<table id="choicetable_p55_b3s_jkc"><thead><tr><th align="left" id="d110118e113">
 
 Step
 
-</th><th align="left" id="d109195e114">
+</th><th align="left" id="d110118e116">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d109195e120">
+</th></tr></thead><tbody><tr><td id="d110118e122">
 
 **Create an issue from the exercise record**
 
@@ -72,7 +74,7 @@ Use this option when you want to associate an existing issue with the exercise a
 
 The issue association is removed from the exercise; the issue record isn't deleted from the instance.
 
-</td></tr><tr><td id="d109195e198">
+</td></tr><tr><td id="d110118e200">
 
 **Link an exercise from the issue record**
 

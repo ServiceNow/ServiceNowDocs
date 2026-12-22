@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Optimize workforce operations
@@ -20,6 +22,8 @@ Workforce Optimization for Customer Service solution is highly modular, offering
 Several types of components are installed with activation of the CSM Configurable Workspace \(sn\_csm\_wfo\_workspa\) plugin, including user roles, key performance indicators \(KPIs\), scheduled jobs, properties, and tables.
 -   **[Decouple Channel Management dependencies from WFO](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/decouple-channel-management-dependencies-from-wfo.md)**  
 Decouple Channel Management from core Workforce Optimization \(WFO\) modules to support modular deployment, enabling independent updates or scaling of Channel Management without impacting other workforce engagement.
+-   **[Shift Planning standalone activation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/schedule-management-as-a-standalone-activation.md)**  
+Shift Planning \(sn\_shift\_planning\) as a standalone plugin supports to manage agent schedules, team calendars, shift swaps, time off, and adherence, with access from supported CSM workspaces without requiring the full WFO suite.
 -   **[Work Scheduler components in Workforce Optimization for Customer Service reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/work-scheduler-wfo-cs-reference.md)**  
 Workforce Optimization for ITSM has properties to configure the Work scheduler default behavior.
 -   **[Domain separation in Workforce Optimization for Customer Service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/domain-separation-configurable-wfo-cs.md)**  

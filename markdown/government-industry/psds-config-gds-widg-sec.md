@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-06-01"
 reading_time_minutes: 1
 breadcrumb: [Manage Portal Access by role, Configure UK GDS Service Portal, GOV.UK Developer Toolkit, Set up self-service, Configure, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure widget security in the GDS Service Portal by role
@@ -36,15 +38,15 @@ When you configure widget security, configure the page security accordingly so t
 
 3.  On the form, configure the widget security.
 
-<table id="choicetable_n5r_xyt_hkb"><thead><tr><th align="left" id="d27201e115">
+<table id="choicetable_n5r_xyt_hkb"><thead><tr><th align="left" id="d28577e117">
 
 Option
 
-</th><th align="left" id="d27201e118">
+</th><th align="left" id="d28577e120">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d27201e124">
+</th></tr></thead><tbody><tr><td id="d28577e126">
 
 **Restrict the widget to authenticated users**
 
@@ -52,7 +54,7 @@ Procedure
 
 Unselect the check box next to **Public** and leave the **Roles** field blank. This will display the widget to ALL users with a login.
 
-</td></tr><tr><td id="d27201e139">
+</td></tr><tr><td id="d28577e141">
 
 **Restrict the widget to certain roles**
 

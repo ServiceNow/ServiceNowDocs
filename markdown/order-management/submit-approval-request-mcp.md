@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [MCP tools, submit for approval, Requestor Actions, quote approval]
-breadcrumb: [Advanced Approval Management AI, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+breadcrumb: [ServiceNow Otto for Advanced Approval Management, Configure, price, quote apps, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Submit an approval request in an MCP client
@@ -19,7 +21,7 @@ Submit an entity such as a quote for approval or resubmit an entity that current
 
 The following applications must be installed and configured on your ServiceNow instance:
 
--   Advanced Approval Management AI
+-   ServiceNow Otto for Advanced Approval Management
 -   Quote Management
 
 Input required: Number of a quote in the Draft or Rejected state.
@@ -28,7 +30,7 @@ Role required: sn\_adv\_appr\_mgmt.approval\_request\_writer and sn\_quote\_mgmt
 
 ## About this task
 
-Use the Requestor Actions tool in Advanced Approval Management AI to submit a quote for approval or to resubmit an approval request that was previously rejected or recalled.
+Use the Requestor Actions tool in ServiceNow Otto for Advanced Approval Management to submit a quote for approval or to resubmit an approval request that was previously rejected or recalled.
 
 Preview the approval routing before you submit. For more information, see [Preview approval routing in an MCP client](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/get-approval-preview-mcp.md).
 
@@ -52,5 +54,5 @@ Enter a natural language request in your MCP client to run the tool.
     **Note:** If you don't have write access to the quote, the approval request is created but the quote state doesn't change.
 
 
-**Parent Topic:**[Using Advanced Approval Management AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
+**Parent Topic:**[Using ServiceNow Otto for Advanced Approval Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-advanced-approval-mgmt-ai.md)
 

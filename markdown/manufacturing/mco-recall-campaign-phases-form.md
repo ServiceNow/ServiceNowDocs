@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Repair form, Reference, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Recall campaign phase form
@@ -96,7 +98,7 @@ Dealer visibility
 
 Service organization criteria to whom this recall campaign phase are visible.For sub-phase, dealer visibility criteria will be copied from the parent phase, and it can be modified.
 
-**Note:** For Dealer visibility setup information, see .
+**Note:** For Dealer visibility setup information, see [Create the criteria for a service organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/create-service-organization-criteria.md).
 
 </td></tr><tr><td>
 

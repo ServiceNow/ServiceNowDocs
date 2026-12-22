@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [recovery team, business continuity management, BCM, recovery team hierarchy]
 breadcrumb: [Global recovery teams and collaboration threads, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create and manage a recovery team

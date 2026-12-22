@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [object-indicator relationships, SDO relationships, define relationships]
 breadcrumb: [Relationships Objects, TISC Library Repository, Threat Intel Library, Use, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Define object-indicator relationships
@@ -33,15 +35,15 @@ Role required: sn\_sec\_tisc.analyst
 
 5.  Complete the fields in the form as appropriate.
 
-<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d397897e112">
+<table id="choicetable_uvs_2cc_nzb"><thead><tr><th align="left" id="d412974e114">
 
 Field
 
-</th><th align="left" id="d397897e115">
+</th><th align="left" id="d412974e117">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d397897e121">
+</th></tr></thead><tbody><tr><td id="d412974e123">
 
 **Indicator**
 
@@ -49,7 +51,7 @@ Description
 
 Select and define the indicator.
 
-</td></tr><tr><td id="d397897e130">
+</td></tr><tr><td id="d412974e132">
 
 **Object**
 
@@ -57,7 +59,7 @@ Select and define the indicator.
 
 Select and define the object.
 
-</td></tr><tr><td id="d397897e139">
+</td></tr><tr><td id="d412974e141">
 
 **Relationship Type**
 
@@ -69,7 +71,7 @@ A description that provides more details and context about the relationship type
 -   Direct - This is the type of relationship between the object and observable.
 
 
-</td></tr><tr><td id="d397897e158">
+</td></tr><tr><td id="d412974e160">
 
 **Start Time**
 
@@ -77,7 +79,7 @@ A description that provides more details and context about the relationship type
 
 Specifies the time when the relationship is created.
 
-</td></tr><tr><td id="d397897e168">
+</td></tr><tr><td id="d412974e170">
 
 **Stop Time**
 
@@ -85,7 +87,7 @@ Specifies the time when the relationship is created.
 
 Specifies the time when the relationship is stopped or removed.
 
-</td></tr><tr><td id="d397897e177">
+</td></tr><tr><td id="d412974e179">
 
 **Description**
 

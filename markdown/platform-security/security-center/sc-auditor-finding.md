@@ -28,15 +28,15 @@ The page shows Security Center \(SC\) Auditor suite findings compared between th
 
     -   **Target**
 
-        Displays the goals your organization wants to achieve. See [Indicator targets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-targets.md).
+        Displays the goals your organization wants to achieve. See .
 
     -   **Threshold**
 
-        Defines a normal range of scores for an indicator and alert you when a certain event occurs. See [Indicator thresholds](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-threshold.md).
+        Defines a normal range of scores for an indicator and alert you when a certain event occurs. See .
 
     -   **Forecast**
 
-        Describes the ability to forecast future scores based on past behavior. See [Performance Analytics scores forecasts](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/c_ForecastingData.md).
+        Describes the ability to forecast future scores based on past behavior. See .
 
     -   **Trend**
 
@@ -72,7 +72,7 @@ The page shows Security Center \(SC\) Auditor suite findings compared between th
 
 -   **Chart type**
 
-    Select a chart type to control how the information your selected is visualized. See [Use cases for different time series visualization types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/time-series-visualization-types.md).
+    Select a chart type to control how the information your selected is visualized. See .
 
 
 ## Records list

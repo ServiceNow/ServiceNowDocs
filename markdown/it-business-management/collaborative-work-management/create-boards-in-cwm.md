@@ -9,7 +9,9 @@ classification: collaborative-work-management
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Manage work using Boards, Use, Collaborative Work Management, Strategic Portfolio Management]
+breadcrumb: [Manage work using Boards, Use, Collaborative Work Management \(CWM\), Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a Board in CWM
@@ -30,11 +32,19 @@ Role required: sn\_cwm.cwm\_user
 
     \[Omitted image "cwm-spaces-navigation.png"\] Alt text: Spaces menu in CWM.
 
-3.  From the More options menu of the Space \(\[Omitted image "cwm-icon-column-actions.png"\] Alt text: More options icon.\), select **New Board**
+3.  Create a board from the More options menu of the Space or the Create drop-down menu.
 
-    s\[Omitted image "cwm-spaces-menu.png"\] Alt text: Spaces more options menu.
+    -   From the More options menu of the Space \(\[Omitted image "cwm-icon-column-actions.png"\] Alt text: More options icon.\), select **New Board**.
+
+        \[Omitted image "cwm-spaces-menu.png"\] Alt text: Spaces more options menu.
+
+    -   From the Create drop-down menu, select **New Board**.
+
+        \[Omitted image "cwm-create-drop-down-menu.png"\] Alt text: The New Board option under the Create drop-down menu.
 
 4.  In the **Board name** field, enter a name for the Board.
+
+    \[Omitted image "cwm-new-board-popup.png"\] Alt text: The Create Board pop-up.
 
 5.  Select **Create**.
 
@@ -46,7 +56,10 @@ A Board is created within the Space that you selected and an empty Board is show
 ## What to do next
 
 -   Add tasks to the Board. See [Add tasks to a CWM Board](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/add-tasks-to-board-in-cwm.md).
--   Rename or edit other details of the Board using the Edit icon \(\[Omitted image "cwm-icon-edit-pencil.png"\] Alt text: Edit icon.\) on the Board header.
+-   Rename or edit other details of the Board using the Edit option in the Board more options menu. Make the changes in the side panel and select **Update**.
+
+    \[Omitted image "cwm-edit-board.png"\] Alt text: The Edit option under the Board more options menu.
+
 
 **Parent Topic:**[Managing work using Boards in CWM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/collaborative-work-management/cwm-boards.md)
 

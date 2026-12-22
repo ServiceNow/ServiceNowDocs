@@ -8,6 +8,20 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Outsourced Customer Service, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Outsourced Customer Service
@@ -123,15 +137,15 @@ Role required: admin
 
 5.  Fill in the fields on the new record form, as appropriate.
 
-<table id="choicetable_nmd_nql_mlb"><thead><tr><th align="left" id="d125313e394">
+<table id="choicetable_nmd_nql_mlb"><thead><tr><th align="left" id="d129261e400">
 
 Option
 
-</th><th align="left" id="d125313e397">
+</th><th align="left" id="d129261e403">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d125313e403">
+</th></tr></thead><tbody><tr><td id="d129261e409">
 
 **Description**
 
@@ -139,7 +153,7 @@ Description
 
 Description for the outsourcing criteria.
 
-</td></tr><tr><td id="d125313e412">
+</td></tr><tr><td id="d129261e418">
 
 **Table**
 
@@ -147,7 +161,7 @@ Description for the outsourcing criteria.
 
 The table that stores the task for which the outsourcing criteria is created. Select either **Account**, **Asset**, **Consumer**, or **Sold Product** tables.
 
-</td></tr><tr><td id="d125313e433">
+</td></tr><tr><td id="d129261e439">
 
 **Condition**
 
@@ -255,15 +269,15 @@ Role required: admin
 
 3.  Fill in the fields on the Outsourced Service Provider form, as appropriate.
 
-<table id="choicetable_ckq_svb_hlb"><thead><tr><th align="left" id="d125313e982">
+<table id="choicetable_ckq_svb_hlb"><thead><tr><th align="left" id="d129261e994">
 
 Option
 
-</th><th align="left" id="d125313e985">
+</th><th align="left" id="d129261e997">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d125313e991">
+</th></tr></thead><tbody><tr><td id="d129261e1003">
 
 **Name**
 
@@ -271,7 +285,7 @@ Description
 
 The OSP's name.
 
-</td></tr><tr><td id="d125313e1000">
+</td></tr><tr><td id="d129261e1012">
 
 **Service Provider Type**
 
@@ -279,7 +293,7 @@ The OSP's name.
 
 Customer or Field service provider.
 
-</td></tr><tr><td id="d125313e1009">
+</td></tr><tr><td id="d129261e1021">
 
 **Manager**
 
@@ -287,7 +301,7 @@ Customer or Field service provider.
 
 The OSP's manager name.
 
-</td></tr><tr><td id="d125313e1018">
+</td></tr><tr><td id="d129261e1030">
 
 **Website**
 
@@ -295,7 +309,7 @@ The OSP's manager name.
 
 The web address for the internal business location.
 
-</td></tr><tr><td id="d125313e1028">
+</td></tr><tr><td id="d129261e1040">
 
 **Notes**
 
@@ -303,7 +317,7 @@ The web address for the internal business location.
 
 Any note regarding the OSP.
 
-</td></tr><tr><td id="d125313e1037">
+</td></tr><tr><td id="d129261e1049">
 
 **Company**
 
@@ -311,7 +325,7 @@ Any note regarding the OSP.
 
 The company or organization to which the OSP belongs.**Note:** The **Company** field is a read-only field. Additionally, there’s a 1:1 relationship between an OSP and a company. It means that only one company record can be mapped to an OSP record at any given time.
 
-</td></tr><tr><td id="d125313e1051">
+</td></tr><tr><td id="d129261e1063">
 
 **Active**
 
@@ -319,7 +333,7 @@ The company or organization to which the OSP belongs.**Note:** The **Company** f
 
 Enables the OSP. The default value is set to **True**.
 
-</td></tr><tr><td id="d125313e1063">
+</td></tr><tr><td id="d129261e1075">
 
 **Contact**
 
@@ -327,7 +341,7 @@ Enables the OSP. The default value is set to **True**.
 
 Enter **Phone** or **Fax phone** number.
 
-</td></tr><tr><td id="d125313e1078">
+</td></tr><tr><td id="d129261e1090">
 
 **Address**
 
@@ -342,7 +356,7 @@ The OSP's postal address. The following address fields are available by default:
 -   Country
 
 
-</td></tr><tr><td id="d125313e1106">
+</td></tr><tr><td id="d129261e1118">
 
 **Case Transfer**
 
@@ -379,7 +393,7 @@ Define outsourcing criteria so that cases matching the criteria are visible to t
 
 [Outsourced Service Provider manager tasks]()
 
-## Configure the Performance Analytics for the Outsourced Customer Service
+## Configure the Performance Analytics components for Outsourced Customer Service
 
 Run diagnostics, review and customize components, and start collecting data.
 
@@ -391,7 +405,7 @@ Role required: pa\_admin
 
 ### Procedure
 
-1.  Run all diagnostics on all records, as described in [Performance Analytics diagnostics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/self-diagnostics.md).
+1.  Run all diagnostics on all records, as described in Performance Analytics diagnostics.
 
     These diagnostics can catch many mismatches between the configuration of your Platform Analytics Solutions and your tables.
 

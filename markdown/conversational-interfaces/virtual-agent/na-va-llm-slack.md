@@ -7,9 +7,12 @@ release: brazil
 product: Virtual Agent
 classification: virtual-agent
 topic_type: concept
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 3
 breadcrumb: [Slack, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Using ServiceNow Otto for Virtual Agent conversations with Slack
@@ -63,7 +66,7 @@ ServiceNow Otto provides a new AI Search experience in channels with the followi
     \[Omitted image "slack-QnA-card-llm.png"\] Alt text: ServiceNow Otto displaying the question and answer card with the sparkle image, legal disclaimer, and the description and citation for the question asked.
 
 
-**Note:** When using ServiceNow Otto in Slack, users can provide quick feedback on the AI-generated Virtual Agent responses by selecting the thumbs up \( \[Omitted image "llm-thumbs-up-like.png"\] Alt text:\)or thumbs down \( \[Omitted image "llm-thumbs-down-dislike.png"\] Alt text:\) icons.
+**Note:** When using ServiceNow Otto in Slack, users can provide quick feedback on the AI-generated Virtual Agent responses by selecting the thumbs up \[Omitted image "llm-thumbs-up-like.png"\] Alt text: or thumbs down \[Omitted image "llm-thumbs-down-dislike.png"\] Alt text: icons.
 
 For more information about enabling LLM for your bots that are integrated with Slack, see [Enable ServiceNow Otto for Virtual Agent in Slack](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/virtual-agent/enable-na-llm-slack.md).
 

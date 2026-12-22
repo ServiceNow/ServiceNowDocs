@@ -8,8 +8,10 @@ product: Change Management
 classification: change-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Legacy: Change Management Platform Analytics Solutions, Use, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Legacy: Change Velocity dashboard
@@ -26,7 +28,7 @@ The Change Velocity dashboard is divided into the following tabs for effective u
 
     \[Omitted image "change-velocity-dashboard.gif"\] Alt text: Change Velocity dashboard view.
 
--   The **Process Optimization** tab provides change activity assessments that are based on the state model. This capability is available only with an ITSM Enterprise subscription. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md).
+-   The **Process Optimization** tab provides change activity assessments that are based on the state model. This capability is available only with an ITSM Enterprise subscription. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md).
 
     \[Omitted image "PO.gif"\] Alt text: Process Optimization view.
 

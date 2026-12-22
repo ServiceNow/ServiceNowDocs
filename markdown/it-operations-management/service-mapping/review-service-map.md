@@ -1,6 +1,6 @@
 ---
-title: Review application service maps
-description: As the application service owner for the application service map, you receive an email notification that the application service map is assigned to you for review. Review mapping results for correctness and either provide your feedback or approve the application service map. The review and approval process is available only for discovered and manually created service instances.
+title: Review service maps
+description: As the service instance owner for the service map, you receive an email notification that the service map is assigned to you for review. Review mapping results for correctness and either provide your feedback or approve the service map. The review and approval process is available only for discovered and manually created service instances.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/review-service-map.html
 release: brazil
@@ -8,13 +8,15 @@ product: Service Mapping
 classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-breadcrumb: [Review and approval of application service maps, Application service mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+reading_time_minutes: 4
+breadcrumb: [Review and approval of service maps, Service instance mapping using classic Service Mapping, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Review application service maps
+# Review service maps
 
-As the application service owner for the application service map, you receive an email notification that the application service map is assigned to you for review. Review mapping results for correctness and either provide your feedback or approve the application service map. The review and approval process is available only for discovered and manually created service instances.
+As the service instance owner for the service map, you receive an email notification that the service map is assigned to you for review. Review mapping results for correctness and either provide your feedback or approve the service map. The review and approval process is available only for discovered and manually created service instances.
 
 ## Before you begin
 
@@ -22,23 +24,23 @@ Role required: sm\_app\_owner
 
 ## About this task
 
-Ideally, only the application service owner reviews the planned application service, however, users with the sm\_app\_owner or service\_mapping\_admin role can also perform this task.
+Ideally, only the service instance owner reviews the planned service instance, however, users with the sm\_app\_owner or service\_mapping\_admin role can also perform this task.
 
-Reviewing application service maps is part of the [review and approval process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/business-service-approval.md). The process of application service review may take some time as it requires making changes and repeatedly running the mapping process on the application service. Typically, it takes several iterations to arrive at the desired result. Once you are satisfied with the discovery result, you approve the application service.
+Reviewing service maps is part of the [review and approval process](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/business-service-approval.md). The process of service instance review may take some time as it requires making changes and repeatedly running the mapping process on the service instance. Typically, it takes several iterations to arrive at the desired result. Once you are satisfied with the discovery result, you approve the service instance.
 
-After you request fixes or approve the application service, the service process task assigned to you closes.
+After you request fixes or approve the service instance, the service process task assigned to you closes.
 
 To see documentation for another review phase, click the relevant box in the diagram.
 
-![Approval flow for individual application services](../image/ApproveBSFlow.png)
+![Approval flow for individual service instances](../image/ApproveBSFlow.png)
 
 ## Procedure
 
-1.  Click the link to the application service map in the email notification.
+1.  Click the link to the service map in the email notification.
 
-    The map of the application service opens in the ServiceNow instance.
+    The map of the service instance opens in the ServiceNow instance.
 
-2.  Alternatively, open to the application service to review from the list of tasks assigned to you.
+2.  Alternatively, open to the service instance to review from the list of tasks assigned to you.
 
     1.  Navigate to **Service Mapping** &gt; **Administration** &gt; **My Tasks**.
 
@@ -50,17 +52,17 @@ To see documentation for another review phase, click the relevant box in the dia
 
     5.  Click **View map**.
 
-3.  On the application service map, check that all essential CIs comprising the application service are discovered and mapped correctly.
+3.  On the service map, check that all essential CIs comprising the service instance are discovered and mapped correctly.
 
-<table id="choicetable_zzx_gvd_ht"><thead><tr><th align="left" id="d318209e277">
+<table id="choicetable_zzx_gvd_ht"><thead><tr><th align="left" id="d327298e294">
 
 Purpose
 
-</th><th align="left" id="d318209e280">
+</th><th align="left" id="d327298e297">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d318209e286">
+</th></tr></thead><tbody><tr><td id="d327298e303">
 
 **Verify that there are no missing CI connections.**
 
@@ -70,15 +72,15 @@ Pay attention to CIs with no connectors from it to other CIs. For example, in th
 
  If connections and CIs to which they lead are missing, the map does not reflect the real state of the service instance and its operation. Inaccurate data can also be transferred to Event Management, causing imprecise monitoring.
 
-</td></tr><tr><td id="d318209e310">
+</td></tr><tr><td id="d327298e327">
 
 **Verify that there are no CIs that do not belong in the service.**
 
 </td><td>
 
-Check all CIs comprising the application service map to identify CIs not belonging to this application service. Typically, it is applications supporting internal services. For example, Microsoft Internet Information Services \(IIS\) connecting to Active Directory, may be not part of the application service.
+Check all CIs comprising the service map to identify CIs not belonging to this service instance. Typically, it is applications supporting internal services. For example, Microsoft Internet Information Services \(IIS\) connecting to Active Directory, may be not part of the service instance.
 
-</td></tr><tr><td id="d318209e319">
+</td></tr><tr><td id="d327298e336">
 
 **Check that the connections between CIs are correct.**
 
@@ -86,7 +88,7 @@ Check all CIs comprising the application service map to identify CIs not belongi
 
 [View CI connection attributes in Service Mapping](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/view-connector-properties.md).
 
-</td></tr><tr><td id="d318209e341">
+</td></tr><tr><td id="d327298e361">
 
 **Check that clusters are reflected correctly.**
 
@@ -114,7 +116,7 @@ This type of cluster appears as a CI with a plus sign and the number of CIs in t
 
 \[Omitted image "MapClustersOSClusters.png"\] Alt text: OS cluster
 
-</td></tr><tr><td id="d318209e396">
+</td></tr><tr><td id="d327298e416">
 
 **Check that inclusions are reflected correctly.**
 
@@ -133,19 +135,19 @@ Click the plus \(+\) icon next to a CI.In an inclusion, a server hosts applicati
 
     3.  In the Add Reject Message window, enter your comment, and click **Add**.
 
-        The new comment appears on the **Discovery Messages** tab under the map. The application service status changes to Rejected.
+        The new comment appears on the **Discovery Messages** tab under the map. The service instance status changes to Rejected.
 
     4.  If necessary, add more comments.
 
-5.  If you are satisfied with the results, approve this application service by clicking **Actions**, and then **Approve service**.
+5.  If you are satisfied with the results, approve this service instance by clicking **Actions**, and then **Approve service**.
 
-    The application service status changes to Approved and it appears in the list of completed application services on the **Home** page. The operational status changes to Operational. From this point, other applications can use data collected and organized by Service Mapping.
+    The service instance status changes to Approved and it appears in the list of completed service instances on the **Home** page. The operational status changes to Operational. From this point, other applications can use data collected and organized by Service Mapping.
 
 
-**Parent Topic:**[Review and approval of application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/business-service-approval.md)
+**Parent Topic:**[Review and approval of service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/business-service-approval.md)
 
 **Related topics**  
 
 
-[Fix errors in individual application service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
+[Fix errors in individual service maps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/fix-or-ignore-errors-business-service-map.md)
 

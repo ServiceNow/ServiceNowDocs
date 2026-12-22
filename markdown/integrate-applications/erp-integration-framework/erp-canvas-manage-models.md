@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 1
 keywords: [zero copy connector for erp, erp model management, manage erp model, model inputs and outputs, model field mapping, model manager]
 breadcrumb: [Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Managing Zero Copy Connector for ERP model inputs, outputs, and field mappings

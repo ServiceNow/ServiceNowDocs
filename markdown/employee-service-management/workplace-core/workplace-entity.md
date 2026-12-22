@@ -11,6 +11,8 @@ last_updated: "2026-11-15"
 reading_time_minutes: 7
 keywords: [workplace entity, workplace entity type, entity type, entity hierarchy, business hierarchy, allocation type, space allocation, push down]
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Workplace entities and entity types
@@ -21,7 +23,7 @@ The Workplace Core applications enable you to classify your workplace locations 
 
 To allocate locations by workplace entity, set the Allocation type \[**sn\_wsd\_core.ALLOCATION\_TYPE**\] system property to **Workplace entity**. The property determines the allocation type that the application uses for space searches, scenario planning, and space recommendations.
 
-As a workplace manager, you can manage space allocations based on their entity levels that are set and verify proper space utilization according to business. You can visualize data on the stack plan and floor map based on the workplace entities that you’ve configured. You can view the space allocations of a building based on workplace entities. At any time, you can select a space and know its hierarchy level, that is, the details of its parent and child if present. This business-based hierarchy model, that is, workplace entity-based allocation, enables you to control the space consumption of each business in your organization. The Space Optimization dashboard also enables you to visualize data based on the different workplace entities configured. For more information about how workplace entities and other allocations work, refer to [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+As a workplace manager, you can manage space allocations based on their entity levels that are set and verify proper space utilization according to business. You can visualize data on the stack plan and floor map based on the workplace entities that you’ve configured. You can view the space allocations of a building based on workplace entities. At any time, you can select a space and know its hierarchy level, that is, the details of its parent and child if present. This business-based hierarchy model, that is, workplace entity-based allocation, enables you to control the space consumption of each business in your organization. The Space Optimization dashboard also enables you to visualize data based on the different workplace entities configured. For more information about how workplace entities and other allocations work, refer to [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 
 **Important:** You can view and perform map-based space administration for workplace entities on a Scenario.
 
@@ -49,7 +51,7 @@ When you add or update workplace entity records, the following rules apply:
 -   You can rename an entity or an entity type. The new name is applied wherever the entity is used, including existing allocations. Entity type names must be unique, but entity names can be duplicated.
 -   You can’t delete an entity. To retire it, deactivate it from its form. If the entity is the parent of active entities, a warning is displayed. Deactivating a parent entity also deactivates its child entities and makes their location associations inactive.
 
-On each workplace entity record, specify the **Managed by** and **Managed by group** fields. These users are notified when the space allocations of the entity are about to expire. Child entities don’t inherit these fields. For more information about expiry notifications, refer to [Allocation - types, setting, and impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
+On each workplace entity record, specify the **Managed by** and **Managed by group** fields. These users are notified when the space allocations of the entity are about to expire. Child entities don’t inherit these fields. For more information about expiry notifications, refer to [Allocation types and their impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-space-management/setting-an-allocation-and-its-impact.md).
 
 -   **[Add a workplace entity type](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/add-a-workplace-entity-type.md)**  
 Create an entity type according to your organizational requirement. You can group your workplace entities under this entity type and perform various actions on all entities that belong to this type at a time.
@@ -63,7 +65,7 @@ Create workplace entities based on your organization's business structure. Speci
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

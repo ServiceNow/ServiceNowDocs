@@ -1,36 +1,46 @@
 ---
-title: AI Analytics Q and A agent
-description: Use the AI Analytics Q and A agent to get answers about AI analytics metrics, dashboard widgets, and calculations by asking questions in the ServiceNow Otto panel.
+title: AI Analytics Q and A Workflow \(Next Experience UI\)
+description: The AI Analytics Q and A Workflow answers questions about AI analytics metrics, dashboards, and calculations in the ServiceNow Otto panel.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/now-assist-center-ask-analytics-agent.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 2
+last_updated: "2026-12-14"
+reading_time_minutes: 3
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Using the ServiceNow Otto panel conversational experience, AI Admin Center, Getting started with AI, Enable AI Experiences]
 ---
 
-# AI Analytics Q and A agent
+# AI Analytics Q and A Workflow\(Next Experience UI\)
 
-Use the AI Analytics Q and A agent to get answers about AI analytics metrics, dashboard widgets, and calculations by asking questions in the ServiceNow Otto® panel.
+The AI Analytics Q and A Workflow answers questions about AI analytics metrics, dashboards, and calculations in the ServiceNow Otto® panel.
 
-## AI Analytics Q and A agent overview
+## Workflow purpose
 
-The AI Analytics Q and A agent answers natural-language questions about AI analytics in AI Admin Center. When you ask an analytics-related question in the ServiceNow Otto panel or in ServiceNow Otto for Virtual Agent, the AI Analytics Q and A Workflow is triggered first. This LLM-controlled agentic workflow has a single step that calls the AI Analytics Q and A agent to generate a response.
+The AI Analytics Q and A Workflow answers natural-language questions about AI analytics in AI Admin Center. When you ask an analytics-related question in the ServiceNow Otto panel or in ServiceNow Otto for Virtual Agent, this workflow is triggered first. It is an LLM-controlled agentic workflow with a single step that calls the AI Analytics Q and A agent to generate a response.
 
-**Note:** The AI Analytics Q and A agent is not listed in AI Admin Hub under AI skills. It is built into the ServiceNow Otto conversational experience and is not available for separate configuration. The agent does not consume any assists from your entitlements.
+**Note:** The AI Analytics Q and A Workflow is inactive by default. The AI Analytics Q and A skill is also inactive by default on new installations and where it was previously deactivated. If the skill was already active, it stays active after an upgrade. To use the workflow, activate the skill and the workflow, and set the **Otto panel** as the workflow channel. The skill is listed under **Platform skills** in AI Admin Hub. The skill consumes one assist.
 
-The AI Analytics Q and A agent may work with other AI agents to accomplish tasks. For more information on AI agents, see [AI Agent Studio \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/na-ai-agents.md).
+Responses from the AI Analytics Q and A Workflow are generated using AI and may be inaccurate or incomplete. Review a response before you act on it.
 
-Responses from the AI Analytics Q and A agent are generated using AI and may be inaccurate or incomplete. Review a response before you act on it.
+## Workflow structure
 
-## Agent uses
+The workflow contains one AI agent, and the agent uses one skill as a tool. When you open the workflow in AI Agent Studio, a map shows the workflow and its AI agent, and the agent's tool. Each component is described in the following table.
 
-Use the AI Analytics Q and A agent to ask about topics such as:
+|Component|Name|Description|
+|---------|----|-----------|
+|Agentic workflow|AI Analytics Q and A Workflow|Receives your analytics question and calls the AI agent.|
+|AI agent|AI Analytics Q and A|Passes your question to the skill as written and presents the answer unchanged, including identifiers and links.|
+|Skill \(agent tool\)|AI Analytics Q and A|Generates a grounded answer from platform documentation about metrics, dashboards, source tables, data flows, and scripts.|
 
--   KPI definitions in AI analytics dashboards, such as CSAT, deflection rate, and so on.
--   How a dashboard widget or metric is calculated
+The AI agent may work with other AI agents to accomplish tasks. For more information on AI agents, see [AI Agent Studio \(legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/na-ai-agents.md).
+
+## Workflow uses
+
+Use the AI Analytics Q and A Workflow to ask about the following topics:
+
+-   KPI definitions in AI analytics dashboards, such as CSAT and deflection rate
+-   Calculations for dashboard widgets and metrics
 -   Data flows and processing context for AI analytics
 -   Deflection log states and common deflection scenarios
 -   Changes to AI analytics dashboards between releases, such as updated or removed indicators and new dashboards
@@ -39,10 +49,28 @@ Use the AI Analytics Q and A agent to ask about topics such as:
 
 Role required: sn\_na\_analytics.viewer
 
+To open the ServiceNow Otto panel where the workflow runs, users also need the now\_assist\_panel\_user role.
+
+The AI Analytics Q and A Workflow and the AI Analytics Q and A skill must be active.
+
+## Activate the AI Analytics Q and A Workflow
+
+Activate the skill and the workflow, and set the **Otto panel** as the workflow channel. Both must be active for the workflow to run.
+
+1.  Activate the AI Analytics Q and A skill. The skill is listed under **Platform skills** in AI Admin Hub. For more information, see [Activate an AI skill in AI Admin Center \(Lux UI\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-admin-center-lux-activate-ai-skill.md).
+2.  Switch the application scope to **AI Analytics**.
+3.  Navigate to **All** &gt; **AI Agent Studio** &gt; **Agentic Solutions**.
+4.  On the **Agentic workflows** tab, select **AI Analytics Q and A Workflow**.
+5.  In the **Channels** section, turn on the **Otto panel** toggle switch.
+6.  Select **Activate**.
+
 ## How it works
 
-1.  Ask a question about AI analytics dashboards using the panel or in ServiceNow Otto for Virtual Agent, for example, what a metric means or how a KPI is calculated.
-2.  The AI Analytics Q and A Workflow is triggered. This LLM-controlled agentic workflow evaluates your question and calls the AI Analytics Q and A agent.
-3.  The AI Analytics Q and A agent searches AI analytics content and displays a response.
-4.  Review the response. Ask follow-up questions to get more detail.
+1.  A user asks a question about AI analytics dashboards in the panel or in ServiceNow Otto for Virtual Agent, for example, what a metric means or how a KPI is calculated.
+2.  The AI Analytics Q and A Workflow is triggered. It evaluates your question and calls the AI Analytics Q and A agent.
+3.  The agent passes your question to the AI Analytics Q and A skill without changing it.
+4.  The skill returns an answer based on AI analytics content, and the agent displays the answer as returned.
+5.  The user reviews the response and can ask follow-up questions to get more detail.
+
+If the skill returns no usable answer, the agent responds that there isn't enough information to answer accurately. It directs you to the documentation or your platform administrator.
 

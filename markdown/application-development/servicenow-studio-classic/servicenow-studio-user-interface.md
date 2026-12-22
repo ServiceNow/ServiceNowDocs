@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Explore, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # ServiceNow Studio user interface
@@ -38,8 +40,8 @@ The home page provides access to all tools and services in ServiceNow Studio.
     |----|---------------|-----------|
     |\[Omitted image "sn-studio-home-icon.png"\] Alt text:|Home|Return home to the ServiceNow Studio homepage from other tabs.|
     |\[Omitted image "sn-studio-explorer-icon.png"\] Alt text:|Explorer|Work on apps in source code.|
-    |\[Omitted image "sn-studio-conversations-icon.png"\] Alt text:|Conversations|Navigate to conversations you have had with Build Agent.|
-    |\[Omitted image "sn-studio-plans-icon.png"\] Alt text:|Plans|View all the plans Build Agent has created during conversations.|
+    |\[Omitted image "sn-studio-conversations-icon.png"\] Alt text:|Chats|Navigate to chats you have had with Build Agent.|
+    |\[Omitted image "sn-studio-plans-icon.png"\] Alt text:|Plans|View all the plans Build Agent has created during chats.|
     |\[Omitted image "sn-studio-search-icon.png"\] Alt text:|Search|Search for any file, app, metadata, or tool in any scope on the platform.|
     |\[Omitted image "sn-studio-create-icon.png"\] Alt text:|Create|Create an app or file.|
     |\[Omitted image "sn-studio-apps-icon.png"\] Alt text:|Apps|View all apps.|

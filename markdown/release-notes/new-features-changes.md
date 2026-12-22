@@ -1,26 +1,17 @@
 ---
-title: Features and changes by product
-description: Review the new features and changes in this release by product.
+title: Product release notes
+description: The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/new-features-changes.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-10"
 reading_time_minutes: 4
-breadcrumb: [Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
 ---
 
-# Features and changes by product
+# Product release notes
 
-Review the new features and changes in this release by product.
-
-## New products in Brazil
-
-The Brazil release includes new products.
-
-## Updated features and products
-
-Other products were changed and updated in the Brazil release. For more information, refer to the release notes topics, which are organized by product area.
+The release includes new products. Other products were changed and updated in the release. For more information, refer to the release notes topics, which are organized by product area.
 
 -   **[AI Experiences release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/intelligent-experiences-rn-landing.md)**  
 AI Experiences has new and updated features in the Brazil release.
@@ -56,15 +47,15 @@ IT Operations Management has new and updated features in the Brazil release.
 IT Service Management has new and updated features in the Brazil release.
 -   **[Manufacturing Commercial Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/manufacturing-commercial-operations-rn.md)**  
 The ServiceNow® Manufacturing Commercial Operations application updates warranty and quality workflows across Product Quality Investigation, Non-Conformance, and Remediation Core.
--   **[Mobile Platform release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/mobile-rn-landing.md)**  
-Mobile Platform product enhancements and updates in the Brazil release.
+-   **[Mobile Platform release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/mobile-static-rn.md)**  
+The ServiceNow® Mobile Platform application enables you to access your ServiceNow instance from anywhere. See the following sections for release notes by version.
 -   **[Operational Sustainability Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/operational-sustainability-management-rn.md)**  
 The ServiceNow® Operational Sustainability Management application helps organizations manage sustainability data, metrics, and reporting requirements. See the following sections for release notes by version.
 -   **[Operational Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/operational-technology-rn-landing.md)**  
 Operational Technology has new and updated features in the Brazil release.
 -   **[Platform Analytics release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/analytics-intel-report-rn-landing.md)**  
 Optimize processes and increase productivity with the Platform Analytics applications. These applications include Performance Analytics, Usage Insights, and Process Mining. Present data through either the Core UI or the Platform Analytics experience. Platform Analytics has new and updated features in the Brazil release.
--   **[Public Sector Digital Services release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/public-sector-digital-services-rn.md)**  
+-   **[Public Sector Digital Services release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/public-sector-digital-services-rn-landing.md)**  
 The ServiceNow® Public Sector Digital Services application enables government agencies to provide citizens, businesses, and other agencies with important services such as public records, licenses, permits, and social services. Public Sector Digital Services was enhanced and updated in the Brazil release.
 -   **[Retail release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/retail-rn.md)**  
 The ServiceNow® retail applications streamline frontline operations and customer experiences. See the following sections for release notes by version.
@@ -86,6 +77,4 @@ Source-to-Pay Operations has new and updated features in the Brazil release.
 Strategic Portfolio Management has new and updated features in the Brazil release.
 -   **[Telecommunications, Media, and Technology release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/technology-industry-rn-landing.md)**  
 ServiceNow® Telecommunications, Media, and Technology has new and updated applications and features in the Brazil release.
-
-**Parent Topic:**[Release notes for upgrading from Australia](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/rn-n-1-landing-page.md)
 

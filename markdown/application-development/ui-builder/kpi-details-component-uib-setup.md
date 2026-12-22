@@ -1,6 +1,6 @@
 ---
 title: KPI Details component setup
-description: The KPI Details component allows click-through from a data visualization or a key performance indicator \(KPI\) on an experience. You can configure which indicators and the breakdowns, dates, and domains of those indicators to display. Users can then analyze indicator trends over time, drill down to relevant records, set and monitor targets, and improve their process​.Select event handlers to configure the actions \(events\) provided with the KPI Details component.Select event handlers to configure the actions \(events\) provided with the KPI Details component.
+description: The component allows click-through from a data visualization or a key performance indicator \(KPI\) on an experience. You can configure which indicators and the breakdowns, dates, and domains of those indicators to display. Users can then analyze indicator trends over time, drill down to relevant records, set and monitor targets, and improve their process​.Select event handlers to configure the actions \(events\) provided with the component.Select event handlers to configure the actions \(events\) provided with the component.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/kpi-details-component-uib-setup.html
 release: brazil
@@ -8,34 +8,36 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 7
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # KPI Details component setup
 
-The KPI Details component allows click-through from a data visualization or a key performance indicator \(KPI\) on an experience. You can configure which indicators and the breakdowns, dates, and domains of those indicators to display. Users can then analyze indicator trends over time, drill down to relevant records, set and monitor targets, and improve their process​.
+The  component allows click-through from a data visualization or a key performance indicator \(KPI\) on an experience. You can configure which indicators and the breakdowns, dates, and domains of those indicators to display. Users can then analyze indicator trends over time, drill down to relevant records, set and monitor targets, and improve their process​.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your KPI Details component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "kpi-details-content-tree.png"\] Alt text: Content tree showing custom label for a KPI Details component
+    \[Omitted image "image.kpi-details-content-tree"\] Alt text: Content tree showing custom label for a KPI Details component
 
-2.  Select the KPI Details component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the KPI Details label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +45,7 @@ Role required: admin or ui\_builder\_admin
 
 ## KPI Details component properties
 
-Select event handlers to configure the actions \(events\) provided with the KPI Details component.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Select event handlers to configure the actions \(events\) provided with the  component.
 
 <table id="table_lkc_b1d_qnb"><thead><tr><th>
 
@@ -213,15 +210,13 @@ Displays a badge in the score summary to indicate whether the score is on track 
 </td></tr></tbody>
 </table>## KPI Details component events
 
-Select event handlers to configure the actions \(events\) provided with the KPI Details component.
+Select event handlers to configure the actions \(events\) provided with the  component.
 
-The Events tab shows the events used by the KPI Details component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
+The Events tab shows the events used by the  component. To view the available events, select **+ Add event mapping**. Select the event in the list to add one or more event handlers.
 
 ### Event handlers
 
-Event handlers work with data resources to link the KPI Details actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instructions on adding event handlers to an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Event descriptions
 
@@ -253,7 +248,7 @@ Formula component clicked
 
 </td><td>
 
-Enables links from the information pane for a formula indicator to the KPI Details for each of the contributing indicators.\[Omitted image "kpi-details-contributing-indicator-links.png"\] Alt text: Links to KPI Details for contributing indicators in info pane of formula indicator.
+Enables links from the information pane for a formula indicator to the KPI Details for each of the contributing indicators.\[Omitted image "image.kpi-details-contributing-indicator-links"\] Alt text: Links to KPI Details for contributing indicators in info pane of formula indicator.
 
  Payload contains:
 
@@ -280,7 +275,7 @@ Set the following properties to link the Record list row event in a KPI Details 
 
 In the following image, the Link to Destination event handler for a Record list row clicked event is configured to link to a page with the route /record.
 
-\[Omitted image "kpi-details-record-list-row-clicked-handler.png"\] Alt text: The configuration of the Link to destination event handler for a Record list row clicked event.
+\[Omitted image "image.kpi-details-record-list-row-clicked-handler"\] Alt text: The configuration of the Link to destination event handler for a Record list row clicked event.
 
 ### Linking Formula component event to KPI Details component
 
@@ -305,5 +300,5 @@ To link the Formula Component Clicked event in a KPI Details component to a KPI 
 
 In the following image, the Link to Destination event handler for a Formula Component Clicked event is configured to link to a page with the route ac\_kpi\_details. If this route is the originating page, the Link to Destination event reloads that KPI Details tab and shows that contributing indicator. If this route is another page with KPI Details, the Link to Destination event opens a new KPI Details tab that shows that contributing indicator.
 
-\[Omitted image "indicator-scorecard-event-handler-config.png"\] Alt text: Configuration of Link to destination event handler for an Indicator Overview component.
+\[Omitted image "image.indicator-scorecard-event-handler-config"\] Alt text: Configuration of Link to destination event handler for an Indicator Overview component.
 

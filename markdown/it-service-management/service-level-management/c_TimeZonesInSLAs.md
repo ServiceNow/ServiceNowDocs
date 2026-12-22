@@ -10,15 +10,17 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Service Level Management reference, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Time zones in SLAs
 
 You can specify the geographical time zone that is used for schedule calculation.
 
-Specify the time zone source to be used when creating task SLAs. The time zone selected is dependent on the requirements of the organization, making sure that teams are working to address a task or incident per the regular working hours or specified schedules defined for SLA.
+Specify the time zone source to use when creating task SLAs. The time zone you select depends on the organization's requirements. Teams must address tasks or incidents within the working hours or schedules defined for the SLA.
 
-The time zone addresses the requirements of the contractual requirements for the SLA.
+The time zone addresses the contractual requirements for the SLA.
 
 You can select one of the following options:
 

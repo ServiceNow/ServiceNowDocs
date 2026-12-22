@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Feedback in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create Feedback in Strategic Planning
@@ -28,15 +30,15 @@ Role required: pf\_user
 
 3.  Select **Feedback** and then choose one of these options to create a feedback.
 
-<table id="choicetable_psy_rgg_dbc"><thead><tr><th align="left" id="d251742e89">
+<table id="choicetable_psy_rgg_dbc"><thead><tr><th align="left" id="d258496e91">
 
 Choice
 
-</th><th align="left" id="d251742e92">
+</th><th align="left" id="d258496e94">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d251742e98">
+</th></tr></thead><tbody><tr><td id="d258496e100">
 
 **All feedback**
 
@@ -46,7 +48,7 @@ From the feedback page:-   Select **All feedback** card to view all the feedback
 -   Select **New feedback** from either the overview or list page.
 
 
-</td></tr><tr><td id="d251742e124">
+</td></tr><tr><td id="d258496e126">
 
 **New filter**
 
@@ -57,7 +59,7 @@ From the feedback page:-   Select **New filter** to create a new filter based on
 -   Select **New feedback** from either overview or list page.
 
 
-</td></tr><tr><td id="d251742e157">
+</td></tr><tr><td id="d258496e159">
 
 **Existing filter**
 

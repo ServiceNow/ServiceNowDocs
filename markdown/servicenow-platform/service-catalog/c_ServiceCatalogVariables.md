@@ -20,7 +20,7 @@ For example, you can define a variable called **Memory** to provide users with m
 
 Service Catalog provides several types of variables, which are also referred to as questions. Variables can be stored, accessed from multiple places, and passed between tasks in a process when fulfilling a request. They can be displayed on the Requested Item and Catalog Task forms after an item has been ordered.
 
-You can define service catalog variables with the catalog\_admin role.
+You can define service catalog variables with the admin, catalog\_admin, catalog\_manager, or catalog\_editor role.
 
 -   **[Types of service catalog variables](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/service-catalog/r_VariableTypes.md)**  
 Variables allow you to specify questions for a catalog item. Several types of service catalog variables are provided. Some variable types accept variable attributes.

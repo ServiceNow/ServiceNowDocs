@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aict-deactivate-trace-connection.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-11"
 reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configuring trace connections, Configuring integrations, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Deactivate a trace connection
@@ -21,21 +23,21 @@ Role required: sn\_ai\_governance.ai\_steward
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Integrations** &gt; **Traces**.
 
-2.  On the **Established** sub-tab, select the connection you want to deactivate.
+2.  On the **Established connections** sub-tab, select the connection you want to deactivate.
 
 3.  Deactivate the connection using one of the following methods.
 
-<table id="choicetable-deactivate"><thead><tr><th align="left" id="d46402e104">
+<table id="choicetable-deactivate"><thead><tr><th align="left" id="d47881e106">
 
 Method
 
-</th><th align="left" id="d46402e107">
+</th><th align="left" id="d47881e109">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d46402e113">
+</th></tr></thead><tbody><tr><td id="d47881e115">
 
 **Actions menu**
 
@@ -45,7 +47,7 @@ Steps
 2.  In the confirmation dialog, select **Deactivate**.
 
 
-</td></tr><tr><td id="d46402e141">
+</td></tr><tr><td id="d47881e143">
 
 **Edit form**
 
@@ -60,7 +62,7 @@ Steps
 </table>
 ## Result
 
-The connection remains on the **Established** sub-tab with a **State** of **Inactive**. Trace collection stops and no further observability metrics are generated from this connection until it is reactivated.
+The connection remains on the **Established connections** sub-tab with a **State** of **Inactive**. Trace collection stops and no further observability metrics are generated from this connection until it is reactivated.
 
 ## What to do next
 

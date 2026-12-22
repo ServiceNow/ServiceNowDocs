@@ -8,8 +8,12 @@ product: Configuration Compliance
 classification: configuration-compliance
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Explore, Configuration Compliance, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Creating CIs for Configuration Compliance using the Identification and Reconciliation Engine

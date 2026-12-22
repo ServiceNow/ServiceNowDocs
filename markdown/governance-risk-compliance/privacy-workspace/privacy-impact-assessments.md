@@ -1,5 +1,5 @@
 ---
-title: Privacy classic assessments
+title: Classic assessments in Privacy Management
 description: Privacy assessments are used to collect information from business owners. This information helps the privacy teams to understand how personal information \(PI\) is being used or stored in a processing activity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/privacy-workspace/privacy-impact-assessments.html
@@ -10,15 +10,17 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Privacy classic assessments
+# Classic assessments in Privacy Management
 
 Privacy assessments are used to collect information from business owners. This information helps the privacy teams to understand how personal information \(PI\) is being used or stored in a processing activity.
 
 Using the privacy assessment capability, you can configure various types of assessments and send those assessments to the business process or business application owners to collect their responses. Some examples of the assessments that you can configure are as follows:
 
--   Privacy screening initial assessments
+-   Privacy screening assessments
 -   Privacy impact assessments \(PIA\)
 -   Privacy readiness assessments
 

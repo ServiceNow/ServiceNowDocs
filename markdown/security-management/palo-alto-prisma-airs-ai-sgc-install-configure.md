@@ -9,6 +9,10 @@ last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Palo Alto Prisma AIRS, AI Service Graph Connector, configuration, installation]
 breadcrumb: [AI Service Graph Connector for Palo Alto Prisma AIRS, Integrate, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install the AI Service Graph Connector for Prisma AIRS

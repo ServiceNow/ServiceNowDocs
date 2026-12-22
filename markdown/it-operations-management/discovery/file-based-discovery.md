@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: concept
-last_updated: "2026-10-13"
+last_updated: "2026-11-19"
 reading_time_minutes: 7
 breadcrumb: [Running discoveries in your network, Using Discovery, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # File-based Discovery
@@ -18,7 +20,7 @@ File-based Discovery helps you identify what software is running on your Windows
 
 ## Required plugins
 
-The File-based Discovery \[com.snc.discovery.file\_based\_discovery\] plugin is required for file signature filtering. Your Discovery subscription includes this plugin, but you must [request activation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_RequestAPlugin.md). Once the File-based Discovery plugin is active, the Software Asset Management - File Signature Normalization \[com.snc.file\_signature\_normalization\] plugin is also activated. For more information on the File Signature Normalization plugin, see File Signature Normalization.
+The File-based Discovery \[com.snc.discovery.file\_based\_discovery\] plugin is required for file signature filtering. Your Discovery subscription includes this plugin, but you must [request activation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_RequestAPlugin.md). Once the File-based Discovery plugin is active, the Software Asset Management - File Signature Normalization \[com.snc.file\_signature\_normalization\] plugin is also activated. For more information on the File Signature Normalization plugin, see [File Signature Normalization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/sam-file-based-discovery.md).
 
 ## How File-based Discovery works
 
@@ -30,7 +32,7 @@ If SAMP is active on the instance, File-based Discovery creates or updates ident
 
 You can enable SWID tags in the [Discovery Configuration Console](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/c_DiscoveryConfigurationConsole.md). With SWID tag enabled, when running File-based Discovery, the SWID tag information then populates the Swid Tags \[cmdb\_swid\_tag\] table. Information about the software installed on a particular machine includes name, file information, publisher, version, installed on, and content. The software\_installation column in the Swid Tags \[cmdb\_swid\_tag\] table is a reference to the Software Installations \[cmdb\_sam\_sw\_install\] table.
 
-**Note:** Base64 package is a prerequisite for any UNIX or Linux servers to scan SWID tag files using File-based Discovery.
+**Note:** Either uuencode or base64 is a prerequisite for any UNIX or Linux servers to scan SWID tag files using File-based Discovery.
 
 File-based Discovery inserts any file not matched by the normalization process into the Unidentified File Set \[cmdb\_unidentified\_file\_set\] table. You can update the records in this table and provide additional details for previously unidentified files. If you provide values for the **Product** and **Publisher** fields for a file, SAMP settings can enable File-based Discovery to use that file for installed software matching in future discoveries.
 
@@ -39,7 +41,7 @@ You can disable File-based Discovery at any time by changing the setting in the 
 **Note:**
 
 -   File-based Discovery supports Windows, UNIX, and macOS devices. The UNIX probe is POSIX-compliant and should run on any Linux/Solaris server. Discovery supports Windows versions 2008, 2008R2, 2012R2, 2016, 2019, and later with PowerShell 3.0–7. Discovery also supports AIX versions 5.3, 6.1, and 7.1 and HP/UX 8.11.
--   -   To use File-based Discovery on target hosts that run PowerShell 7, configure the MID Server to prefer PowerShell 7. For more information, see [Configure MID Server parameters for PowerShell 7](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/config-mid-params-ps7.md).
+-   To use File-based Discovery on target hosts that run PowerShell 7, configure the MID Server to prefer PowerShell 7. For more information, see [Configure MID Server parameters for PowerShell 7](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery/config-mid-params-ps7.md).
 -   If you’re running File-based Discovery on Ubuntu version 20, modify the default Bourne shell \(sh\) to point to Bourne Again shell \(bash\).
 -   Version information is populated only for the files with version information returned from probes. Not all files have versions. On Windows devices, files with extensions such as .exe, .jar, and so on, have versions. On Linux and UNIX devices, the probe doesn't return version information. For more information, see the following section.
 
@@ -63,7 +65,7 @@ On Windows systems, File-based Discovery reads files with the NTFS permissions o
     |--------------------|-----------|
     |Read and execute \(traverse\) on the directories in the scan path|Enables the scan to move through the directory trees you select. Directories that the credential's account can't traverse are skipped, with no error reported.|
     |Read on the files that match the scan list|Enables File-based Discovery to read each file's size and details. Files that the account can't read are skipped, with no error reported.|
-    |Read and write on the temporary directory, /tmp by default|Enables the scan to write and read its working files on the target system.|
+    |Read and write on the temporary directory, `/tmp`|Enables the scan to write and read its working files on the target system.|
     |Read on SWID files, when SWID tag scanning is enabled|Enables File-based Discovery to read software identification details from SWID files.|
 
     **Note:** File-based Discovery scans the `/opt` and `/etc` directories on a Linux system. If the discovery credential's account doesn't have read and execute permissions on these directories, File-based Discovery skips them without reporting an error. It reports only the software in directories that the account can read.
@@ -75,8 +77,8 @@ On Windows systems, File-based Discovery reads files with the NTFS permissions o
     -   find, wc, awk, and grep
     -   ps and nohup
     -   sh or bash
-    -   sed, cat, mv, rm, chmod, tr, and head
-    When SWID tag scanning is enabled, base64 or uuencode must also be available. File-based Discovery uses uuencode first and falls back to base64.
+    -   sed, cat, rm, chmod, tr, and head
+    When SWID tag scanning is enabled, mv and either uuencode \(with tail\) or base64 must also be available. File-based Discovery uses uuencode first and falls back to base64.
 
 
 **Related topics**  

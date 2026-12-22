@@ -1,5 +1,5 @@
 ---
-title: Set access restrictions using an entity based record access update utility
+title: Set access restrictions using the entity based record access update utility
 description: Set access restrictions for the existing records in bulk by using the Entity based record access update utility guided-experience. Use the workflow to enable or disable access to record types.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/create-a-bulk-access-update-configuration.html
@@ -10,15 +10,21 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage Entity Based Access, Entity Based Access, Common GRC features, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Set access restrictions using an entity based record access update utility
+# Set access restrictions using the entity based record access update utility
 
 Set access restrictions for the existing records in bulk by using the Entity based record access update utility guided-experience. Use the workflow to enable or disable access to record types.
 
 ## Before you begin
 
+An active entity, entity type, or entity class access configuration must exist. For steps, see [Configure access to an entity's related records](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/grc-common-functions/create-an-entity-access-configuration.md).
+
 Role required: sn\_grc\_ent\_access.bulk\_access\_config\_admin
+
+The sn\_grc\_ent\_access.bulk\_access\_config\_admin role grants access to bulk access update configurations. It doesn't grant read access to the entity records or to the record types that you scope in this workflow. Ensure that you also have read access to those records.
 
 ## About this task
 

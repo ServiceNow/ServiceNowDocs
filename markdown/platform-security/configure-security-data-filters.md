@@ -88,7 +88,7 @@ Filter
 
 </td><td>
 
-The filter condition that determines which records the data filter applies to. To learn more, see [condition builder](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ConditionBuilder.md).
+The filter condition that determines which records the data filter applies to. To learn more, see condition builder.
 
 </td></tr><tr><td>
 

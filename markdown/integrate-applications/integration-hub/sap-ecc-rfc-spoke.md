@@ -26,7 +26,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-SAP ECC RFC spoke v2.12.0 is the latest version. For version history of the spoke, see [SAP ECC RFC spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-ecc-rfc.html).
+SAP ECC RFC spoke v2.13.0 is the latest version. For version history of the spoke, see [SAP ECC RFC spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-sap-ecc-rfc.html).
 
 ## Supported versions
 
@@ -43,7 +43,7 @@ This spoke was built for these SAP ECC RFC versions and the spoke is compatible 
     -   `sapjco3.jar`.
     -   `libsapjco3.so`: If your MID Server is installed on a Linux machine, obtain this file.
     -   `sapjco3.dll`: If your MID Server is installed on a Windows machine, obtain this file.
-    A JAR file, `sapConnector-1.0.1.jar` , is available along with the spoke to provide custom interface to interact and execute RFCs and IDocs in the SAP ECC RFC account. The JAR file is installed as part of the spoke in your ServiceNow instance.
+    A JAR file, `sapConnector-2.9.3.jar` , is available along with the spoke to provide custom interface to interact and execute RFCs and IDocs in the SAP ECC RFC account. The JAR file is installed as part of the spoke in your ServiceNow instance.
 
 -   Copy and record the client value of the target host where the SAP ECC RFC server is installed.
 -   Configure the values of these system properties:

@@ -1,6 +1,6 @@
 ---
 title: Create and edit shift in Service Operations Workspace
-description: A shift manager can create a shift using the Schedule menu or Teams menu in Service Operations Workspace.
+description: Create and edit a shift for a team using the Schedule or Teams menu in Service Operations Workspace. The rota\_manager or rota\_admin role is required.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/create-a-schedule-in-sow.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: task
 last_updated: "2026-09-21"
 reading_time_minutes: 2
 breadcrumb: [Configuring On-Call Scheduling in Service Operations Workspace, On-Call Scheduling in Service Operations Workspace, Managing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and edit shift in Service Operations Workspace
 
-A shift manager can create a shift using the **Schedule** menu or **Teams** menu in Service Operations Workspace.
+Create and edit a shift for a team using the **Schedule** or **Teams** menu in Service Operations Workspace. The rota\_manager or rota\_admin role is required.
 
 ## About this task
 

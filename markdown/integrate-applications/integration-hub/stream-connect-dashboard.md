@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 14
 breadcrumb: [Using Stream Connect for Apache Kafka, Import and stream data, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Using the Stream Connect Dashboard
@@ -237,7 +239,7 @@ You can select a producer from the list to view detailed information for that pr
 
 \[Omitted image "sc-dash-producer-page.png"\] Alt text: User interface for an individual producer page on the Stream Connect dashboard.
 
-Each individual consumer page has the following components.
+Each individual producer page has the following components.
 
 -   **20. Producer information section**
 

@@ -8,8 +8,10 @@ product: Insurance Claims
 classification: insurance-claims
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [Use, Individual Life Claims, Exploring insurance claims applications, Insurance applications, Financial Services Operations \(FSO\)]
+reading_time_minutes: 2
+breadcrumb: [Manage individual life claims, Insurance claims, Insurance, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Adjuster activities
@@ -42,4 +44,9 @@ By using the workspace cards, you can navigate through the following sections:
 ## Other case section tabs
 
 From the **claim workspace**, you can also access the tabs to view the task service level agreements \(SLAs\), emails, interactions, and document verifications in the case.
+
+**Related topics**  
+
+
+[Manage an Individual Life Claims case](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/insurance-claims/individual-life-claim-adjuster-tasks.md)
 

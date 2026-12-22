@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/pricing-management-properties.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-05"
-reading_time_minutes: 1
+last_updated: "2026-11-25"
+reading_time_minutes: 2
 breadcrumb: [Pricing Management reference, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Pricing Management properties
@@ -27,6 +29,18 @@ Property
 Description
 
 </th></tr></thead><tbody><tr><td>
+
+sn\_csm\_pricing.auto\_add\_target\_lines
+
+</td><td>
+
+Option to automatically add, update, and remove derived product lines on transactions during pricing. On quotes, auto-generation also requires **Auto create VLP lines** to be selected. The property isn't in the System Properties table by default; to turn off auto-generation, add it and set it to `false`. For more information, see [Turn off auto-generation of derived pricing lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-derived-pricing-auto-generation.md).
+
+ -   Type: Boolean
+-   Default value: true
+-   Role required: admin
+
+</td></tr><tr><td>
 
 sn\_csm\_pricing.db\_batch\_size
 

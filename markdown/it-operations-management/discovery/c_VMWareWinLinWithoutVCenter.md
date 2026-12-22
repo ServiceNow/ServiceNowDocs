@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [VMware workstation, VMware system]
 breadcrumb: [Discovery for VMware virtualization, Discovery for data-center virtualization, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # VMware Workstation

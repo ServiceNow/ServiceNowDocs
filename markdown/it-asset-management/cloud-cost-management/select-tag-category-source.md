@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create and update a tag category, Use, Cloud Cost Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Select a tag category source
@@ -30,15 +32,15 @@ The tag category source determines how spend tags are derived during billing dow
 
 2.  In the **Tag source category** field, select the tag category source that matches your environment.
 
-<table><thead><tr><th align="left" id="d195439e86">
+<table><thead><tr><th align="left" id="d199373e88">
 
 Tag category source
 
-</th><th align="left" id="d195439e89">
+</th><th align="left" id="d199373e91">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d195439e95">
+</th></tr></thead><tbody><tr><td id="d199373e97">
 
 **Cloud provider tags**
 
@@ -46,7 +48,7 @@ Description
 
 Uses native cloud provider resource tags that are defined and managed in the Cloud Cost Management application.
 
-</td></tr><tr><td id="d195439e107">
+</td></tr><tr><td id="d199373e109">
 
 **CMDB-driven cloud mapping**
 
@@ -61,7 +63,7 @@ Maps billing data to CMDB CI entities for cost attribution. You must take the fo
 -   **Select tags**: The tag name to look for in each billing line item. When this tag name is found, the Cloud Cost Management application looks up the matching entity in the selected table and column and associates it with the spend record.
 
 
-</td></tr><tr><td id="d195439e176">
+</td></tr><tr><td id="d199373e178">
 
 **ServiceNow-managed dimensions**
 

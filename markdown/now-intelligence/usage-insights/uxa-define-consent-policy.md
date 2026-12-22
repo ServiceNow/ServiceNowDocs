@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Types of tracking consent policies, User privacy, tracking, and consent, Configuring Usage Insights, Usage Insights, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Define consent policies according to country
@@ -34,15 +36,15 @@ This task details how to set the various tracking consent policy options you hav
 
 2.  Perform one of the following actions.
 
-<table id="choicetable_dgs_bbb_gyb"><thead><tr><th align="left" id="d64414e101">
+<table id="choicetable_dgs_bbb_gyb"><thead><tr><th align="left" id="d65531e103">
 
 User consent policy options
 
-</th><th align="left" id="d64414e104">
+</th><th align="left" id="d65531e106">
 
  
 
-</th></tr></thead><tbody><tr><td id="d64414e109">
+</th></tr></thead><tbody><tr><td id="d65531e111">
 
 **Action**
 
@@ -50,7 +52,7 @@ User consent policy options
 
 Procedure
 
-</td></tr><tr><td id="d64414e118">
+</td></tr><tr><td id="d65531e120">
 
 **Apply the same tracking consent policy to all countries.
 
@@ -63,7 +65,7 @@ Procedure
 3.  Select the confirmation check box and then select **Apply**.
 
 
-</td></tr><tr><td id="d64414e145">
+</td></tr><tr><td id="d65531e147">
 
 **Return to the default settings.
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 9
 keywords: [AI Agents, agentic AI]
 breadcrumb: [Fulfilling hardware asset requests, Procurement and fulfillment, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for Hardware Asset Management \(HAM\) AI agent collection Help manage hardware asset requests agentic workflow
@@ -20,6 +22,8 @@ Use the Help manage hardware asset requests agentic workflow, driven by AI agent
 \[Omitted video\] Description: Agentic AI for Hardware Asset Management
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
+
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Brazil Patch 4\), this agentic workflow is inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate it, along with its triggers, AI agents, and any dependencies, before use. Activate all related components together. To activate AI agents or agentic workflows, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 ## Help manage hardware asset requests agentic workflow overview
 
@@ -185,6 +189,8 @@ To modify the Help manage hardware asset request agentic workflow [duplicate it]
 ## AI agents used in the Help manage hardware asset requests agentic workflow
 
 The Help manage hardware asset requests agentic workflow uses specific AI agents to consume local stock, transfer assets between stockrooms, and procure assets from vendors.
+
+**Important:** Starting with the December 2026 release \(ServiceNow Otto for HAM version 5.3.0, Brazil Patch 4\), these AI agents are inactive by default. Administrators with the system administrator or sn\_aia.admin role must activate them before use. To activate AI agents, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
 
 <table id="table_hyw_1mh_y2c"><thead><tr><th>
 

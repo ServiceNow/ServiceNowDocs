@@ -11,6 +11,8 @@ last_updated: "2026-10-28"
 reading_time_minutes: 2
 audience: admin
 breadcrumb: [Managing stale targets, Configuring goals in Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Reset the check-in frequency of stale targets

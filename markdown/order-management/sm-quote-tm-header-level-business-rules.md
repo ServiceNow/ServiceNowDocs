@@ -1,6 +1,6 @@
 ---
 title: Header-level and line-level business rules for subscriptions
-description: Business rules for subscriptions are system-provided rules in Quote Experience that enforce the integrity and validity of subscription-related transaction fields.
+description: Business rules for subscriptions are rules in Quote Experience that enforce the integrity and validity of subscription-related transaction fields.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/sm-quote-tm-header-level-business-rules.html
 release: brazil
@@ -8,15 +8,19 @@ topic_type: reference
 last_updated: "2026-09-30"
 reading_time_minutes: 2
 breadcrumb: [Quote Experience configuration for subscriptions, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Header-level and line-level business rules for subscriptions
 
-Business rules for subscriptions are system-provided rules in Quote Experience that enforce the integrity and validity of subscription-related transaction fields.
+Business rules for subscriptions are rules in Quote Experience that enforce the integrity and validity of subscription-related transaction fields.
 
 ## Business rules for subscriptions
 
-Business rules are available through the Quote Experience administration interface. Navigate to **All** &gt; **CPQ Administration** &gt; **Transaction** &gt; **Rule Groupings** and select `txnSubscriptionsBRs`.
+Business rules for subscriptions must be imported into the transaction blueprint. See the [CPQ Subscription Business Rules \[KB3230725\]](https://support.servicenow.com/kb?sys_kb_id=124d33e697d4db980ed83bbe2153af66&id=kb_article_view) article in the Now Support knowledge base.
+
+After the import, business rules are available through the Quote Experience administration interface. Navigate to **All** &gt; **CPQ Administration** &gt; **Transaction** &gt; **Rule Groupings** and select `txnSubscriptionsBRs`.
 
 Business rules validate subscription dates, term, line type, and renewal adjustment transaction fields and provide defaults, where applicable. They are included in the transaction blueprint.
 

@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Schedule, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a shift plan
@@ -34,15 +36,15 @@ In the **Shifts** tab, the shifts are grouped by active and inactive shifts. The
 
 5.  Create a shift.
 
-<table id="choicetable_ynn_t3g_v4b"><thead><tr><th align="left" id="d231373e113">
+<table id="choicetable_ynn_t3g_v4b"><thead><tr><th align="left" id="d239112e115">
 
 To
 
-</th><th align="left" id="d231373e116">
+</th><th align="left" id="d239112e118">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d231373e122">
+</th></tr></thead><tbody><tr><td id="d239112e124">
 
 **Create a work shift**
 
@@ -75,7 +77,7 @@ For example, you can set the earliest start time as 11:00, the latest end time a
         4.  Click **Save**.
 You can view the number of agents for each hour or day on the shift span window.
 
-</td></tr><tr><td id="d231373e240">
+</td></tr><tr><td id="d239112e242">
 
 **Create an on-call shift**
 

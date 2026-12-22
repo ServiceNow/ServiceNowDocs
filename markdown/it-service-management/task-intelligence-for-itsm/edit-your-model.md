@@ -12,6 +12,9 @@ reading_time_minutes: 2
 keywords: [incident prediction model, Similar Incidents, Incident Categorization, Task Intelligence for ITSM, retrain model, redeploy model, prediction preferences, training results, machine learning, model configuration, edit prediction model, compare model results]
 audience: administrator
 breadcrumb: [Manage, Task Intelligence for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: Configuration
 ---
 
 # Edit an incident prediction model in Task Intelligence for ITSM

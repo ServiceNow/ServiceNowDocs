@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [integration, mapping, ServiceNow Otto, automatic, log context, ServiceNow, Health Log Analytics, HLA]
 breadcrumb: [Set up HLA on your instance, Configuring, Health Log Analytics, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Mapping logs for contextual alerts in Health Log Analytics

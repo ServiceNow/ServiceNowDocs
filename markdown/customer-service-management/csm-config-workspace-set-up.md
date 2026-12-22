@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up CRM Workspace
@@ -173,7 +175,7 @@ Forms
 
 </td><td>
 
-Configure the way forms appear for your agents or workers in a configurable workspace. You can also configure the fields that appear on the form to be different depending on the record type and user roles. For more information, see [Administering forms for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-forms-configurable-workspace.md).
+Configure the way forms appear for your agents or workers in a configurable workspace. You can also configure the fields that appear on the form to be different depending on the record type and user roles. For more information, see Administering forms for Configurable Workspace.
 
 </td></tr><tr><td>
 
@@ -181,7 +183,7 @@ Additional Forms Configuration
 
 </td><td>
 
-Configure templates that agents can use to pre-populate fields and UI actions to make a configurable workspace more interactive. For more information, see [Administering forms for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-forms-configurable-workspace.md).
+Configure templates that agents can use to pre-populate fields and UI actions to make a configurable workspace more interactive. For more information, see Administering forms for Configurable Workspace.
 
 </td></tr><tr><td>
 
@@ -189,7 +191,7 @@ Search
 
 </td><td>
 
-Define search sources that your agents can query in a configurable workspace. Agents can use these keywords to search for specific records or knowledge articles.-   [Configuring search in Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/using-search-next-experience.md)
+Define search sources that your agents can query in a configurable workspace. Agents can use these keywords to search for specific records or knowledge articles.-   Configuring search in Next Experience
 -   [AI search in Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-ai-search.md)
 
 </td></tr><tr><td>
@@ -206,7 +208,7 @@ Advanced Work Assignment \(AWA\)
 
 </td><td>
 
-Set up [Advanced Work Assignment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-application-landing-page.md) to automatically route tasks and interactions to the right agents.
+Set up  to automatically route tasks and interactions to the right agents.
 
 </td></tr><tr><td>
 
@@ -214,7 +216,7 @@ Configurable Workspace Agent Chat
 
 </td><td>
 
-Configure Agent Chat to enable live agents to chat with customers and manage various conversation features for agents and end users. For more information, see [Setting up Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-agent-chat.md).
+Configure Agent Chat to enable live agents to chat with customers and manage various conversation features for agents and end users. For more information, see Setting up Agent Chat.
 
 </td></tr><tr><td>
 
@@ -237,7 +239,7 @@ For more information, see the [Manage UI Builder pages and page variants](https:
 
 ## Set up communication channels and routing
 
-Enable agents to chat with customers or to receive and place customer calls. You can also set up routing that automatically directs chats to the appropriate agents. For more information, see [Setting up Agent Chat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/ac-configure-agent-chat.md).
+Enable agents to chat with customers or to receive and place customer calls. You can also set up routing that automatically directs chats to the appropriate agents. For more information, see Setting up Agent Chat.
 
 ## Set up additional CRM Workspace components
 

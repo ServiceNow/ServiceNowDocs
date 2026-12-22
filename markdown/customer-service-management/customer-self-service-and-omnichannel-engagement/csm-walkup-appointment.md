@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Walk-up Experience appointment booking, Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure appointment booking
@@ -98,7 +100,7 @@ Catalog item
 
 The service in the service catalog for which you are creating this appointment booking configuration. Click the lookup icon and select the associated service from the Record Producers list.
 
- You must create a record producer for each walk-up service location. For more information, see [Create a record producer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_DefRecProdInSCat.md).
+ You must create a record producer for each walk-up service location. For more information, see Create a record producer.
 
 **Note:** The catalog item must exist in the service catalog.
 

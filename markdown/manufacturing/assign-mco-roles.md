@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Assigning roles in Manufacturing Commercial Operations
@@ -16,7 +18,7 @@ Assign roles to control access to features, capabilities, and data in the Manufa
 
 ## Before you begin
 
-Set the application scope to Manufacturing Commercial Operations using the application picker. For more information, see Application picker.
+Set the application scope to Manufacturing Commercial Operations using the application picker. For more information, see [Application picker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationPicker.md).
 
 Role required: admin or sn\_mfg\_cmn.manufacturing\_operations\_admin
 
@@ -359,7 +361,7 @@ sn\_mfg\_qm.submitter.
 
 </td><td>
 
-Create, view, update, and cancel a non-conformance case. Create a correction action and add expense lines to it.
+Create a non-conformance case. View, update, and cancel the cases that you opened, that you're the contact for, or that belong to your dealership. Create a correction action and add expense lines to it.
 
 </td><td>
 
@@ -381,7 +383,7 @@ Create, view, update, and cancel a non-conformance case. Create a correction act
 
 -   Assign roles to users and groups using the ServiceNow AI Platform user administration feature.
 
-    -   To assign a role to a user, see Assign a role to a user.
+    -   To assign a role to a user, see [Assign a role to a user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignARoleToAUser.md).
     -   To assign a role to a group, see [Assign a role to a group](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AssignRoleToGroup.md).
 
 **Related topics**  

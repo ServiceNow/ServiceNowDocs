@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Applications in ServiceNow Studio, Use, ServiceNow Studio, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create an app file in ServiceNow Studio
@@ -34,7 +36,7 @@ Use this procedure to create files from anywhere in ServiceNow Studio. To add fi
 
 2.  Select either the create icon \[Omitted image "sn-studio-create-icon.png"\] Alt text: next to the Navigator panel or select **Create an app** under the Build Agent chat panel.
 
-    \[Omitted image "sn-studio-create-button-bs1.png"\] Alt text: Select Create in the activity bar to create an app manually, or start a conversation with Build Agent to create it using AI.
+    \[Omitted image "sn-studio-create-button-bs1.png"\] Alt text: Select Create in the activity bar to create an app manually, or start a chat with Build Agent to create it using AI.
 
 3.  If an app is already open in the Navigator panel, select the create icon **+** next to any file type to create a file of that type.
 

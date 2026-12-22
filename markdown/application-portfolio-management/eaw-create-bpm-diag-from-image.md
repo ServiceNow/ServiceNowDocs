@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Working with business process map, Working with Enterprise Modeling and Visualization, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Working with business process map, Working with Enterprise Modeling and Visualization, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a business process map diagram from an image
@@ -18,7 +20,7 @@ Upload an image of an existing process diagram to generate a new, editable busin
 
 **Note:** Depending on your license, you will have access to certain application features, generative AI skills, agentic workflows, and AI agents. For more information, see [ServiceNow product tiers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/ai-native-sku-overview.md).
 
-**Important:** This generative AI skill is turned on by default. The skill will be automatically available to appropriate role users for the application. For more information, see [AI agents, skills, and agentic workflows on by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills-on-by-default.md).
+**Important:** Beginning with the December 2026 release, this generative AI skill is turned OFF by default.
 
 The default AI model provider for this skill is Azure OpenAI.
 
@@ -27,7 +29,8 @@ Starting with the September 2026 release, Gemma 4 joins our growing portfolio of
 Verify the following conditions are met:
 
 -   The source image is in PNG or JPEG format and does not exceed 1 MB.
--   Role required: sn\_apm.apm\_user
+-   An administrator has activated both the Create diagram from image skill and the ServiceNow AI Lens skill. For information on activating the Create diagram from image skill, see [Configure ServiceNow Otto for Enterprise Architecture \(EA\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-now-assist-ea.md). For information on AI Lens, see [Configure ServiceNow AI Lens](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-sn-lens.md).
+-   Role required: sn\_apm.apm\_user. This role includes the lens\_user role, so you don't need lens\_user assigned separately.
 
 ## Procedure
 
@@ -36,6 +39,8 @@ Verify the following conditions are met:
 2.  Open the Modeling page by selecting the Enterprise Modeling and Visualization icon \(\[Omitted image "icon-modeling-logo.png"\] Alt text: Modeling\).
 
 3.  Select **Import image**.
+
+    If the Create diagram from image skill or the ServiceNow AI Lens skill is inactive, the **Import image** option isn’t displayed.
 
     \[Omitted image "create-diag-modal.png"\] Alt text: Import image to create diagram dialog, showing a drag-and-drop upload area, Link to business process field, Business process name field, and Artifact name field.
 

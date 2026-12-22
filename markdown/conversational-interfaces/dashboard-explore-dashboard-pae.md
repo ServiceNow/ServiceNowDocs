@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Virtual Agent, Conversational, Platform, Analytics, improve, deflection, rate, dashboard, experience]
 breadcrumb: [Conversational Analytics dashboard, Analyze Virtual Agent performance, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Exploring the Conversational Analytics dashboard in Platform Analytics experience

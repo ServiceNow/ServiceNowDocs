@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace, roadmap]
 breadcrumb: [Plan roadmaps, Portfolio Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add dependencies for roadmap items
@@ -33,15 +35,15 @@ The dependency for a planning item on your roadmap can be on an item from the sa
 
 1.  Navigate to **Workspaces** &gt; **Portfolio Planning Workspace** &gt; **Portfolio Planning** and open your roadmap.
 
-<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d159434e109">
+<table id="choicetable_ngc_1zz_5wb"><thead><tr><th align="left" id="d162585e111">
 
 Roadmap type
 
-</th><th align="left" id="d159434e112">
+</th><th align="left" id="d162585e114">
 
 Navigation
 
-</th></tr></thead><tbody><tr><td id="d159434e118">
+</th></tr></thead><tbody><tr><td id="d162585e120">
 
 **Portfolio plan roadmap**
 
@@ -51,7 +53,7 @@ Navigation
 2.  From the Planning section, select **Roadmap**.
 
 
-</td></tr><tr><td id="d159434e139">
+</td></tr><tr><td id="d162585e141">
 
 **Free-form roadmap**
 

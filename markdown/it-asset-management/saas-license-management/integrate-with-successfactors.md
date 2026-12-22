@@ -10,6 +10,26 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 22
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with SAP SuccessFactors
@@ -513,15 +533,15 @@ If you’re using Software Asset Workspace, the option to create the SuccessFact
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d49407e2351">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d50351e2371">
 
 Interface
 
-</th><th align="left" id="d49407e2354">
+</th><th align="left" id="d50351e2374">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d49407e2360">
+</th></tr></thead><tbody><tr><td id="d50351e2380">
 
 **Core UI**
 
@@ -532,7 +552,7 @@ Action
 3.  Select **SuccessFactors Integration Profile**.
 
 
-</td></tr><tr><td id="d49407e2402">
+</td></tr><tr><td id="d50351e2422">
 
 **Software Asset Workspace**
 

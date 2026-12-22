@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/list-of-related-party-configurations.html
 release: brazil
 topic_type: reference
-last_updated: "2026-11-19"
-reading_time_minutes: 2
+last_updated: "2026-12-22"
+reading_time_minutes: 3
 breadcrumb: [Create related party configurations, Configuring customer access management, User management, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # List of related party configurations provided with the base system
@@ -108,6 +110,21 @@ Types and responsibilities for service organizations are listed in the following
 |Location Manager Fulfiller|Location Manager Fulfiller|
 |Location Support Agent|Location Support Agent|
 |Listed Member|Not applicable|
+
+## Related party configurations for billing accounts
+
+Types and responsibilities for billing accounts are listed in the following table.
+
+|Type|Default Responsibility|
+|----|----------------------|
+|Authorized Account|Billing Authorized Account|
+|Authorized Contact|Billing Authorized Contact|
+|Authorized Consumer|Billing Authorized Consumer|
+|Listed Account|Not applicable|
+|Listed Contact|Not applicable|
+|Listed Consumer|Not applicable|
+
+For more information, see [Add related parties to a billing account](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/add-related-parties-to-a-billing-account.md).
 
 **Note:**
 

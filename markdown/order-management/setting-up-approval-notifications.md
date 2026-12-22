@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/setting-up-approval-notifications.html
 release: brazil
 topic_type: concept
-last_updated: "2026-11-13"
-reading_time_minutes: 5
+last_updated: "2026-12-15"
+reading_time_minutes: 6
 breadcrumb: [Create an approval configuration, Advanced Approval Management, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Notifications in Advanced Approval Management
@@ -19,6 +21,7 @@ In Advanced Approval Management, as an approval request moves through the approv
 The notification framework handles various approval scenarios in the approval process, including approvals for simple or consolidated approval requests, approval reminders, escalations, and approval overrides. The following system notifications are automatically activated with Advanced Approval Management:
 
 -   Advanced Approval Request
+-   Advance Approval Request - Rejection
 -   Approval Reminder
 -   Approval Escalation
 -   Approval Request for Override
@@ -42,6 +45,10 @@ The notification framework handles various approval scenarios in the approval pr
     Both simple and consolidated approval emails are handled through a single notification definition, with different rendering logic used to generate the appropriate message format. These approval request emails can be delivered as mobile push notifications, if approvers are using the ServiceNow Mobile app, and Advanced Approval push notifications is set as a push notification channel in their notification preferences.
 
     **Note:** Ad-hoc approvers receive a simple approval notification. Or they can approve or reject a request from a step in the General chain in the approval workflow interface. For more information on ad-hoc approvers, see [Add ad-hoc approvers to an approval request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/add-approver.md).
+
+-   **Advance Approval Request - Rejection**
+
+    When an approver rejects an approval, the approver receives an Advance Approval Request - Rejection email that confirms the rejection and includes the rejection reason.
 
 -   **Approval Reminder**
 
@@ -67,6 +74,12 @@ The notification framework handles various approval scenarios in the approval pr
 
     When changes in the state of an approval request occur, the Notify approval request notification informs requesters when the state changes to approved, rejected, or recalled.
 
+
+Approval emails include record details, such as the quote name, account, and totals, only for quotes.
+
+## Notification weight
+
+Several Advanced Approval Management notifications have a higher weight than the base system approval notifications. To compare notifications, check the **Weight** field of each notification.
 
 ## Notification prerequisites
 

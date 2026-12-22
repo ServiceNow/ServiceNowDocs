@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Explore, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # GRC Risk Workspace
@@ -17,6 +19,8 @@ breadcrumb: [Explore, Risk Management, Governance, Risk, and Compliance]
 The GRC Risk Workspace provides a simplified, single-pane user experience. In the workspace, you can perform the same functions as the classic environment, including risk assessments and risk event processing.
 
 The Risk Workspace is highly configurable and role-driven. Being role-driven means that the Risk Workspace is customized or unique for each user or role in your organization. In the workspace, different users with specific roles can perform different functions and have views that differ from each other. The workspace also reduces the number of apps that the users must install to use the Risk Management application. For example, if you need to manage your IT risks, you must install only one application. The workspace simplifies the management and installation of apps. To use the Risk Workspace, activate the GRC: Risk Management workspace plugin \(com.sn\_risk\_workspace\).
+
+To open the Risk Workspace, navigate to &gt; **All** &gt; **Risk** &gt; Risk Workspace.
 
 The starting point in the Risk Workspace is the Home page \[Omitted image "homepage\_risk\_workspace.jpg"\] Alt text:.
 

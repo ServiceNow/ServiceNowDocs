@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Working with Enterprise Architecture workspace home page
@@ -17,5 +19,5 @@ Enterprise Architecture Workspace home page serves as a personalized command cen
 -   **[Apply filters to the Portfolio Overview and Health section](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-apply-filters-portfolio-overview-and-health.md)**  
 You can apply filters to the Portfolio Overview and Health section in the Enterprise Architecture Workspace. Based on the applied filters, the interactive cards and graphs displayed in this section are updated, and you can view specific business applications and business capability data. Your filter preferences are saved and applied the next time you visit the page.
 
-**Parent Topic:**[Managing Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/eaw-managing-ea-workspace.md)
+**Parent Topic:**[Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/ea-workspace.md)
 

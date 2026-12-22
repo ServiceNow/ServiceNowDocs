@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [ITOM Cloud Accelerate, release notes, RN, Cloud Services Catalog, deprecation, CSC Content Pack, Cloud Services Catalog, deprecation, Cloud Services Catalog Terraform Connector, Terraform, deprecation, Cloud Configuration Governance, CCG, deprecation, CCG Content Pack, Cloud Configuration Governance, deprecation, Cloud Action Library, CAL, deprecation, Cloud Config Management, deprecation, Cloud Provisioning and Governance, deprecation]
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Operations Management release notes, Product release notes]
 ---
 
 # ITOM Cloud Accelerate release notes

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [configure Microsoft Teams CIM notifications, certificate expiration Teams channel, CIM Teams spoke setup]
 breadcrumb: [Certificate alerts and notifications, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Receive certificate notifications via Microsoft Teams
@@ -53,11 +55,11 @@ The Microsoft Teams integration uses the ServiceNow Microsoft Teams spoke to del
         The available notification types in the **Certificate notification policy** \[sn\_disco\_certmgmt\_notification\_policy\] table are:
 
         -   Auto-Renewal Failed notification
-        -   Certificate Completed Failed notification
+        -   Certificate Completed \| Failed Notification
         -   Certificate Expired notification
         -   Certificate Expiring notification
-        -   Certificate Renewal Task Created notification
-        -   Certificate Task Creation notification
+        -   Certificate Renewal Task Created Notification
+        -   Certificate Task Created notification
     2.  Select the Edit form icon \[Omitted image "edit-icon-workspace.png"\] Alt text: for the relevant notification type.
 
     3.  Enable Microsoft Teams channel notifications for the notification type by selecting the **MS Teams enabled** check box.

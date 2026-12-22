@@ -18,7 +18,7 @@ Create a product adoption roadmap \(PAR\) using either a predefined template or 
 
 ## Before you begin
 
--   Evaluate the capabilities currently in **Planning**, **Implementing**, **In Use**, **Not in Use**, **No Intent to Use**, and **Needs Validation**.  
+-   Evaluate the capabilities currently in **Planning**, **Implementing**, **In use**, **Not in use**, **No intent to use**, **No usage data**, and **Needs validation**.  
 -   Add or remove capabilities as needed to align with business outcomes specific to your organization.
 -   View notes specific to a capability that span across phases.
 -   View notes for a capability specific to that phase to see pre-requisites, plan training, and evaluate additional implementation considerations.
@@ -39,15 +39,15 @@ Role required: Impact admin, Platform Owner, Impact Portfolio Owner, and Impact 
 
 5.  In the **How do you want to start?** section, indicate whether you want to create the roadmap from a template or manually.
 
-<table id="choicetable_ncv_thk_s2c"><thead><tr><th align="left" id="d114297e200">
+<table id="choicetable_ncv_thk_s2c"><thead><tr><th align="left" id="d115434e203">
 
 How do you want to start?
 
-</th><th align="left" id="d114297e203">
+</th><th align="left" id="d115434e206">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d114297e209">
+</th></tr></thead><tbody><tr><td id="d115434e212">
 
 **Create from a Template**
 
@@ -58,7 +58,7 @@ Actions
 
 **Note:** You can access product adoption roadmap templates with pre-defined sequence of capabilities for ITSM, ITOM, Security Operations, Customer Service Management, Risk and Field Service Management.
 
-</td></tr><tr><td id="d114297e235">
+</td></tr><tr><td id="d115434e238">
 
 **Create a roadmap manually**
 
@@ -73,24 +73,40 @@ Actions
 
 7.  Select a capability to view its details page, and to view or edit phase level notes.
 
-8.  Select **Edit Roadmap Details** to edit the name, description and owner of the map.
+8.  Select **Edit roadmap details** to edit the name, description and owner of the map.
 
 9.  Select **Manage capabilities** for a phase to add or remove capabilities.
 
 10. Select the ellipsis icon for a phase to modify a phase and do the following. 
 
-    1.  Select **Add new phase** to add a phase to the selected capability.
+    1.  Select **Add new phase** to add a phase to the selected capability. The new phase has the title **Phase title** and an empty description.
 
     2.  Select **Delete phase** to delete a phase.
 
-    3.  Select **Edit Phase titles and descriptions** to edit phase titles and descriptions. 
+    3.  Select **Edit phase title and description** to edit phase titles and descriptions. 
 
     \[Omitted image "manage-capabilities-phase-pars.png"\] Alt text: Manage capability for a given phase by adding, deleting, edit phase titles and descriptions.
 
-11. Select **Publish**.
+11. Select **Publish version**.
 
     The product adoption roadmap is published and is available to other members on your account and the Impact squad. 
 
 12. Select **Edit** to edit a published roadmap to manage the adoption phases and capabilities.
 
+13. \(Optional\) To discard unpublished changes while you edit a roadmap, select **Discard changes**.
+
+14. \(Optional\) To create a new roadmap from a published roadmap, select **Copy**.
+
+15. \(Optional\) To delete a roadmap, select **Delete Roadmap**.
+
+16. \(Optional\) To narrow the capabilities that the roadmap displays, use the filters.
+
+    You can filter by the following:
+
+    -   **Business objectives**
+    -   **Usage status**
+    -   **Workflow**
+    -   **Product**
+    -   **Entitled**: all capabilities or only entitled capabilities
+    -   **Recommended**: all capabilities or only recommended capabilities
 

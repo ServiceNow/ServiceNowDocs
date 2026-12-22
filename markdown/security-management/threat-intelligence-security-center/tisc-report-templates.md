@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [report templates, case reports, Executive Summary report, Threat Intelligence Tipper, CTI reporting]
 breadcrumb: [Administer, Threat Intelligence Security Center, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Configure report templates

@@ -8,8 +8,10 @@ product: Work Order Management
 classification: work-order-management
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 1
+reading_time_minutes: 2
 breadcrumb: [Assign ad-hoc Service Locations, Prepare work orders, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Setting ad-hoc locations in work orders and work order tasks
@@ -47,4 +49,16 @@ The address information is entered in the required fields. The **Latitude** and 
  **Note:** If the default service location validation option has been set to Without map, the address is validated using the global.ServiceLocationAddressValidationExtPoint . If the option has been set to No validation, the address won’t be validated.
 
 </td></tr></tbody>
-</table>
+</table>**Related topics**  
+
+
+[Assign ad-hoc Service Locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/field-service-with-service-locations.md)
+
+[Configuring Field Service with Service Locations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/Configuring-service-location.md)
+
+[Field Service with Service Locations Support components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/service-locations-components.md)
+
+[Configuring work orders](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-orders.md)
+
+[Configuring work order tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/work-order-management/configure-work-order-task.md)
+

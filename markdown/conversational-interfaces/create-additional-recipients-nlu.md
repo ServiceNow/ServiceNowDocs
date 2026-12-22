@@ -9,6 +9,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Create, recipients, Virtual Agent, notifications, chat, messaging, channels]
 breadcrumb: [Configuring notifications for NLU, Configure NLU, \(Legacy\) Virtual Agent for NLU, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # \(Legacy\) Create additional recipients for Virtual Agent NLU notifications

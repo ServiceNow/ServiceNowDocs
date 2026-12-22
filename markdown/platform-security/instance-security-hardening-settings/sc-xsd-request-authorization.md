@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [API and web service, Hardening settings, Platform Security]
 ---
@@ -20,7 +20,7 @@ The **glide.basicauth.required.xsd** system property controls whether authentica
 
 Ensure the property **glide.basicauth.required.xsd** exists in the System Properties \[sys\_properties\] table and is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 
@@ -70,7 +70,7 @@ Default value
 
 </td><td>
 
-TRUE
+true
 
 </td></tr><tr><td>
 
@@ -107,7 +107,7 @@ Functional impact
 This remediation enforces a combination of authentication methods, in the form of basic authentication and system level access control. -   It performs this authentication while retrieving data from tables/pages in the form of XSD data on the instance.
 -   It restricts any guest users who are currently accessing this data. If applicable, you may need to create a new account for users who need access to this content, with necessary access control permissions.
 
- To learn more, see [Non-interactive sessions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/c_NonInteractiveSessions.md).
+ To learn more, see Non-interactive sessions.
 
 </td></tr><tr><td>
 

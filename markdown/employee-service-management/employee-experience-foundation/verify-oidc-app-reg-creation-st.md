@@ -52,7 +52,7 @@ For more information, see [Create a Microsoft Teams application registry entry t
 
     7.  For the **Redirect URL** valuesas **invalid\_value** \(This value is not relevant\).
 
-    8.  Right-click the form header and select **Save**.
+    8.  Open the context menu for the form header and select **Save**.
 
     By default, an OAuth Entity profile is created. Ensure the **Grant Type** is **Client Credentials**.
 
@@ -66,7 +66,7 @@ For more information, see [Create a Microsoft Teams application registry entry t
 
     3.  Enter `https://api.botframework.com/.default` as the OAuth scope.
 
-    4.  Right-click the form header and select **Save**.
+    4.  Open the context menu for the form header and select **Save**.
 
 
 ## What to do next

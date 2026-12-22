@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [CSM Walk-up Experience customer satisfaction surveys, Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Walk-up Experience surveys
@@ -34,6 +36,6 @@ Creating a customer satisfaction survey requires that you first define a new sur
 
 3.  If none of the base system surveys meet your needs, navigate to **Survey** &gt; **View Surveys** and select **New** to define a new survey.
 
-4.  To modify or complete the form, refer to [modify a survey definition](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ModifySurveyDefinitions.md).
+4.  To modify or complete the form, refer to modify a survey definition.
 
 

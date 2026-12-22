@@ -9,6 +9,16 @@ last_updated: "2026-09-17"
 reading_time_minutes: 4
 keywords: [Microsoft Fabric, collector, authentication, service principal, Azure, metadata scanning, Microsoft Fabric, collector, app registration, client secret, Azure, Microsoft Fabric, collector, service principal, authentication, workspace access, Microsoft Fabric, collector, metadata scanning, lineage, Fabric APIs, Microsoft Fabric, collector, report images, image harvesting]
 breadcrumb: [Microsoft Fabric metadata collector, Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Prepare to run the Microsoft Fabric collector

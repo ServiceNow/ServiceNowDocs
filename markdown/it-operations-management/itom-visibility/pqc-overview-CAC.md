@@ -11,6 +11,8 @@ last_updated: "2024-12-19"
 reading_time_minutes: 1
 keywords: [post-quantum cryptography, PQC, quantum threat, NIST standards]
 breadcrumb: [Explore, Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Post-quantum cryptography overview

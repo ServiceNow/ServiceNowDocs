@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [generative AI, generative AI for Customer Service Management, generative AI for customer service agents]
 breadcrumb: [CSM MCP Server, ServiceNow Otto for CSM, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # CSM MCP Server tools reference
@@ -19,8 +21,8 @@ Reference for all tools available in the CSM MCP Server, organized by functional
 
 **Important:**
 
--   Only the tools listed here are available. If any other tools are displayed in the Tools definition, you must review and resolve the skipped records for those tools. For information on reviewing and resolving skipped records, see [Review skipped records using related lists](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/uc-access-rl.md).
--   You need the sn\_mcp\_server.viewer role as the base role to access CSM MCP server tools. For more information, see [Configure an MCP client to connect to an MCP server](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-client-connect-server.md).
+-   Only the tools listed here are available. If any other tools are displayed in the Tools definition, you must review and resolve the skipped records for those tools. For information on reviewing and resolving skipped records, see Review skipped records using related lists.
+-   You need the sn\_mcp\_server.viewer role as the base role to access CSM MCP server tools. For more information, see Configure an MCP client to connect to an MCP server.
 
 ## Case management tools
 

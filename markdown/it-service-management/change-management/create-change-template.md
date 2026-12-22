@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [change template, normal change template, change model template]
 breadcrumb: [Create a Change model, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and propose a change template
@@ -34,15 +36,15 @@ You can create change templates for any change model, including the Normal, Stan
 
 1.  Access the Create a new change template form.
 
-<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d352824e79">
+<table id="choicetable_vrd_rrt_tsb"><thead><tr><th align="left" id="d418866e81">
 
 Source
 
-</th><th align="left" id="d352824e82">
+</th><th align="left" id="d418866e84">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d352824e88">
+</th></tr></thead><tbody><tr><td id="d418866e90">
 
 **Change Model**
 
@@ -54,7 +56,7 @@ Description
 
 **Note:** You can propose a new template only if you have access to the change model.
 
-</td></tr><tr><td id="d352824e125">
+</td></tr><tr><td id="d418866e127">
 
 **Create a change request page**
 
@@ -74,7 +76,7 @@ Description
 6.  Select **Create a new template**.
 
 
-</td></tr><tr><td id="d352824e182">
+</td></tr><tr><td id="d418866e184">
 
 **Templates tab**
 
@@ -101,6 +103,8 @@ Description
     1.  In the **Change Request Template** section select the required change request fields from the **Template** list.
 
     2.  Provide the field values to be populated by default when a change request record is created using the template.
+
+    **Warning:** Do not select the **Model** field in the **Change Request Template** section. The aligned change model sets this value, and selecting a different model can cause a conflict.
 
 6.  Configure the template field policies to set fields as mandatory, optional, or read-only.
 

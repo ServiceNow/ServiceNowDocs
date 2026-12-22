@@ -11,6 +11,8 @@ last_updated: "2026-07-23"
 reading_time_minutes: 1
 keywords: [certificate authorities, trusted CA, policies]
 breadcrumb: [Configure, Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure trusted certificate authorities

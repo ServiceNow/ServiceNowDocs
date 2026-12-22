@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [SAP HANA collector, metadata collector, authentication, database roles]
 breadcrumb: [SAP HANA metadata collector, Configuring metadata collectors, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Prepare to run the SAP HANA collector

@@ -359,6 +359,8 @@ The scim\_admin role is required to access the SCIM-specific tables and the priv
 
 The SCIM service has four ACLs for accessing the Sys Scim User \[sys\_scim\_user\] table and the Sys Scim Group \[sys\_scim\_group\] table that enable create, delete, read, and write. These ACLs are only mapped to the scim\_admin role.
 
+The scim\_config\_admin role is required to configure the SCIM custom schema and system properties. The scim\_client\_config\_admin role is required to configure the SCIM Client.
+
 **Parent Topic:**[REST API reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/api-rest.md)
 
 ## SCIM - DELETE /scim/Groups/\{group\_id\}
@@ -1998,7 +2000,7 @@ HTTP status code for the error response.Data type: String
 
 displayName
 
-</td><td id="d3128e862">
+</td><td id="d3191e862">
 
 Human-readable name of the group, such as HR Team.Data type: String
 
@@ -2006,7 +2008,7 @@ Human-readable name of the group, such as HR Team.Data type: String
 
 externalId
 
-</td><td id="d3128e874">
+</td><td id="d3191e874">
 
 Unique identifier assigned to the group by the entity provisioning it.Data type: String
 
@@ -2113,7 +2115,7 @@ SCIM Groups' resource type.Data type: String
 
 schemas
 
-</td><td id="d3128e1000">
+</td><td id="d3191e1000">
 
 List of URIs of the SCIM Group schemas used to process the request.
 
@@ -2478,7 +2480,7 @@ Description
 
 company
 
-</td><td id="d3128e808">
+</td><td id="d3191e808">
 
 Details about the group's company or organization.Data type: Object
 
@@ -2494,7 +2496,7 @@ Details about the group's company or organization.Data type: Object
 
 company.display
 
-</td><td id="d3128e821">
+</td><td id="d3191e821">
 
 Name of the company.Data type: String
 
@@ -2502,7 +2504,7 @@ Name of the company.Data type: String
 
 company.$ref
 
-</td><td id="d3128e832">
+</td><td id="d3191e832">
 
 Reference URI of the company.Format: `<host>/Companies/<company sys_id>`, such as: `http://instance-servicenow.com/api/now/scim/Companies/81fd65ecac1d55eb42a426568fc87a63`.
 
@@ -2512,7 +2514,7 @@ Data type: String
 
 company.value
 
-</td><td id="d3128e851">
+</td><td id="d3191e851">
 
 Sys\_id of the associated company.Data type: String
 
@@ -2528,7 +2530,7 @@ Human-readable name of the group, such as HR Team.Data type: String
 
 externalId
 
-</td><td id="d3128e874">
+</td><td id="d3191e874">
 
 Unique identifier assigned to the group by the entity provisioning it.Data type: String
 
@@ -2997,7 +2999,7 @@ Description
 
 company
 
-</td><td id="d3128e808">
+</td><td id="d3191e808">
 
 Details about the group's company or organization.Data type: Object
 
@@ -3013,7 +3015,7 @@ Details about the group's company or organization.Data type: Object
 
 company.display
 
-</td><td id="d3128e821">
+</td><td id="d3191e821">
 
 Name of the company.Data type: String
 
@@ -3021,7 +3023,7 @@ Name of the company.Data type: String
 
 company.$ref
 
-</td><td id="d3128e832">
+</td><td id="d3191e832">
 
 Reference URI of the company.Format: `<host>/Companies/<company sys_id>`, such as: `http://instance-servicenow.com/api/now/scim/Companies/81fd65ecac1d55eb42a426568fc87a63`.
 
@@ -3031,7 +3033,7 @@ Data type: String
 
 company.value
 
-</td><td id="d3128e851">
+</td><td id="d3191e851">
 
 Sys\_id of the associated company.Data type: String
 
@@ -3039,7 +3041,7 @@ Sys\_id of the associated company.Data type: String
 
 displayName
 
-</td><td id="d3128e862">
+</td><td id="d3191e862">
 
 Human-readable name of the group, such as HR Team.Data type: String
 
@@ -3096,7 +3098,7 @@ HTTP status code for the error response.Data type: String
 
 externalId
 
-</td><td id="d3128e874">
+</td><td id="d3191e874">
 
 Unique identifier assigned to the group by the entity provisioning it.Data type: String
 
@@ -7027,7 +7029,7 @@ Description
 
 active
 
-</td><td id="d3128e1058">
+</td><td id="d3191e1058">
 
 Flag that indicates whether the associated user is active within the ServiceNow instance.Possible values:
 
@@ -7040,7 +7042,7 @@ Data type: Boolean
 
 addresses
 
-</td><td id="d3128e1082">
+</td><td id="d3191e1082">
 
 Details of the user's current mailing address.Data type: Object
 
@@ -7059,7 +7061,7 @@ Details of the user's current mailing address.Data type: Object
 
 addresses.country
 
-</td><td id="d3128e1095">
+</td><td id="d3191e1095">
 
 Country name.Data type: String
 
@@ -7067,7 +7069,7 @@ Country name.Data type: String
 
 addresses.locality
 
-</td><td id="d3128e1106">
+</td><td id="d3191e1106">
 
 City or locality name.Data type: String
 
@@ -7075,7 +7077,7 @@ City or locality name.Data type: String
 
 addresses.postalCode
 
-</td><td id="d3128e1117">
+</td><td id="d3191e1117">
 
 Zip or postal code.Data type: String
 
@@ -7083,7 +7085,7 @@ Zip or postal code.Data type: String
 
 addresses.region
 
-</td><td id="d3128e1129">
+</td><td id="d3191e1129">
 
 State or region.Data type: String
 
@@ -7091,7 +7093,7 @@ State or region.Data type: String
 
 addresses.streetAddress
 
-</td><td id="d3128e1140">
+</td><td id="d3191e1140">
 
 Full street address. This can include the house number, street name, PO Box, and multi-line extended street address information.Data type: String
 
@@ -7099,7 +7101,7 @@ Full street address. This can include the house number, street name, PO Box, and
 
 addresses.type
 
-</td><td id="d3128e1151">
+</td><td id="d3191e1151">
 
 Type of address. Currently only supports `home`.Data type: String
 
@@ -7107,7 +7109,7 @@ Type of address. Currently only supports `home`.Data type: String
 
 displayName
 
-</td><td id="d3128e1165">
+</td><td id="d3191e1165">
 
 User display name. This value is auto-generated by concatenating the **name** fields. Data type: String
 
@@ -7115,7 +7117,7 @@ User display name. This value is auto-generated by concatenating the **name** fi
 
 emails
 
-</td><td id="d3128e1179">
+</td><td id="d3191e1179">
 
 List of email accounts associated with the user.Data type: Array of Objects
 
@@ -7132,7 +7134,7 @@ List of email accounts associated with the user.Data type: Array of Objects
 
 emails.type
 
-</td><td id="d3128e1192">
+</td><td id="d3191e1192">
 
 User email type. Currently only supports type of "work".Data type: String
 
@@ -7140,7 +7142,7 @@ User email type. Currently only supports type of "work".Data type: String
 
 emails.value
 
-</td><td id="d3128e1204">
+</td><td id="d3191e1204">
 
 User's email address. This is a unique key for the associated user.Data type: String
 
@@ -7197,7 +7199,7 @@ HTTP status code for the error response.Data type: String
 
 externalId
 
-</td><td id="d3128e1215">
+</td><td id="d3191e1215">
 
 Unique identifier assigned to the user by the entity provisioning it.Data type: String
 
@@ -7313,7 +7315,7 @@ SCIM Users' resource type.Data type: String
 
 name
 
-</td><td id="d3128e1353">
+</td><td id="d3191e1353">
 
 User's name information.Data type: Object
 
@@ -7330,7 +7332,7 @@ User's name information.Data type: Object
 
 name.familyName
 
-</td><td id="d3128e1366">
+</td><td id="d3191e1366">
 
 User's family or last name.Data type: String
 
@@ -7338,7 +7340,7 @@ User's family or last name.Data type: String
 
 name.givenName
 
-</td><td id="d3128e1377">
+</td><td id="d3191e1377">
 
 User's given or first name.Data type: String
 
@@ -7346,7 +7348,7 @@ User's given or first name.Data type: String
 
 name.honorificPrefix
 
-</td><td id="d3128e1388">
+</td><td id="d3191e1388">
 
 User's honorific name or title, such as Dr., Bishop, or Baron.Data type: String
 
@@ -7354,7 +7356,7 @@ User's honorific name or title, such as Dr., Bishop, or Baron.Data type: String
 
 name.middle
 
-</td><td id="d3128e1399">
+</td><td id="d3191e1399">
 
 User's middle name.Data type: String
 
@@ -7362,7 +7364,7 @@ User's middle name.Data type: String
 
 phoneNumbers
 
-</td><td id="d3128e1411">
+</td><td id="d3191e1411">
 
 List of phone numbers associated with the user.Data type: Array of Objects
 
@@ -7379,7 +7381,7 @@ List of phone numbers associated with the user.Data type: Array of Objects
 
 phoneNumbers.type
 
-</td><td id="d3128e1424">
+</td><td id="d3191e1424">
 
 Type of phone number.Possible values:
 
@@ -7393,7 +7395,7 @@ Data type: String
 
 phoneNumbers.value
 
-</td><td id="d3128e1448">
+</td><td id="d3191e1448">
 
 User's phone number.Data type: String
 
@@ -7401,7 +7403,7 @@ User's phone number.Data type: String
 
 preferredLanguage
 
-</td><td id="d3128e1459">
+</td><td id="d3191e1459">
 
 User's preferred spoken and written language.Data type: String
 
@@ -7417,7 +7419,7 @@ List of URIs of the SCIM User schemas used to process the request.Data type: Arr
 
 timezone
 
-</td><td id="d3128e1481">
+</td><td id="d3191e1481">
 
 User's time zone.Data type: String
 
@@ -7425,7 +7427,7 @@ User's time zone.Data type: String
 
 title
 
-</td><td id="d3128e1493">
+</td><td id="d3191e1493">
 
 User's title, such as CEO or President.Data type: String
 
@@ -7441,7 +7443,7 @@ Unique user name for the associated user. Data type: String
 
 userType
 
-</td><td id="d3128e1517">
+</td><td id="d3191e1517">
 
 User type. This value is used to identify the organization to user relationship.This can be any value, but typical values might include:
 
@@ -8077,7 +8079,7 @@ Description
 
 active
 
-</td><td id="d3128e1058">
+</td><td id="d3191e1058">
 
 Flag that indicates whether the associated user is active within the ServiceNow instance.Possible values:
 
@@ -8090,7 +8092,7 @@ Data type: Boolean
 
 addresses
 
-</td><td id="d3128e1082">
+</td><td id="d3191e1082">
 
 Details of the user's current mailing address.Data type: Object
 
@@ -8109,7 +8111,7 @@ Details of the user's current mailing address.Data type: Object
 
 addresses.country
 
-</td><td id="d3128e1095">
+</td><td id="d3191e1095">
 
 Country name.Data type: String
 
@@ -8117,7 +8119,7 @@ Country name.Data type: String
 
 addresses.locality
 
-</td><td id="d3128e1106">
+</td><td id="d3191e1106">
 
 City or locality name.Data type: String
 
@@ -8125,7 +8127,7 @@ City or locality name.Data type: String
 
 addresses.postalCode
 
-</td><td id="d3128e1117">
+</td><td id="d3191e1117">
 
 Zip or postal code.Data type: String
 
@@ -8133,7 +8135,7 @@ Zip or postal code.Data type: String
 
 addresses.region
 
-</td><td id="d3128e1129">
+</td><td id="d3191e1129">
 
 State or region.Data type: String
 
@@ -8141,7 +8143,7 @@ State or region.Data type: String
 
 addresses.streetAddress
 
-</td><td id="d3128e1140">
+</td><td id="d3191e1140">
 
 Full street address. This can include the house number, street name, PO Box, and multi-line extended street address information.Data type: String
 
@@ -8149,7 +8151,7 @@ Full street address. This can include the house number, street name, PO Box, and
 
 addresses.type
 
-</td><td id="d3128e1151">
+</td><td id="d3191e1151">
 
 Type of address. Currently only supports `home`.Data type: String
 
@@ -8157,7 +8159,7 @@ Type of address. Currently only supports `home`.Data type: String
 
 displayName
 
-</td><td id="d3128e1165">
+</td><td id="d3191e1165">
 
 User display name. This value is auto-generated by concatenating the **name** fields. Data type: String
 
@@ -8165,7 +8167,7 @@ User display name. This value is auto-generated by concatenating the **name** fi
 
 emails
 
-</td><td id="d3128e1179">
+</td><td id="d3191e1179">
 
 List of email accounts associated with the user.Data type: Array of Objects
 
@@ -8182,7 +8184,7 @@ List of email accounts associated with the user.Data type: Array of Objects
 
 emails.type
 
-</td><td id="d3128e1192">
+</td><td id="d3191e1192">
 
 User email type. Currently only supports type of "work".Data type: String
 
@@ -8190,7 +8192,7 @@ User email type. Currently only supports type of "work".Data type: String
 
 emails.value
 
-</td><td id="d3128e1204">
+</td><td id="d3191e1204">
 
 User's email address. This is a unique key for the associated user.Data type: String
 
@@ -8247,7 +8249,7 @@ HTTP status code for the error response.Data type: String
 
 externalId
 
-</td><td id="d3128e1215">
+</td><td id="d3191e1215">
 
 Unique identifier assigned to the user by the entity provisioning it.Data type: String
 
@@ -8363,7 +8365,7 @@ SCIM Users' resource type.Data type: String
 
 name
 
-</td><td id="d3128e1353">
+</td><td id="d3191e1353">
 
 User's name information.Data type: Object
 
@@ -8380,7 +8382,7 @@ User's name information.Data type: Object
 
 name.familyName
 
-</td><td id="d3128e1366">
+</td><td id="d3191e1366">
 
 User's family or last name.Data type: String
 
@@ -8388,7 +8390,7 @@ User's family or last name.Data type: String
 
 name.givenName
 
-</td><td id="d3128e1377">
+</td><td id="d3191e1377">
 
 User's given or first name.Data type: String
 
@@ -8396,7 +8398,7 @@ User's given or first name.Data type: String
 
 name.honorificPrefix
 
-</td><td id="d3128e1388">
+</td><td id="d3191e1388">
 
 User's honorific name or title, such as Dr., Bishop, or Baron.Data type: String
 
@@ -8404,7 +8406,7 @@ User's honorific name or title, such as Dr., Bishop, or Baron.Data type: String
 
 name.middle
 
-</td><td id="d3128e1399">
+</td><td id="d3191e1399">
 
 User's middle name.Data type: String
 
@@ -8412,7 +8414,7 @@ User's middle name.Data type: String
 
 phoneNumbers
 
-</td><td id="d3128e1411">
+</td><td id="d3191e1411">
 
 List of phone numbers associated with the user.Data type: Array of Objects
 
@@ -8429,7 +8431,7 @@ List of phone numbers associated with the user.Data type: Array of Objects
 
 phoneNumbers.type
 
-</td><td id="d3128e1424">
+</td><td id="d3191e1424">
 
 Type of phone number.Possible values:
 
@@ -8443,7 +8445,7 @@ Data type: String
 
 phoneNumbers.value
 
-</td><td id="d3128e1448">
+</td><td id="d3191e1448">
 
 User's phone number.Data type: String
 
@@ -8451,7 +8453,7 @@ User's phone number.Data type: String
 
 preferredLanguage
 
-</td><td id="d3128e1459">
+</td><td id="d3191e1459">
 
 User's preferred spoken and written language.Data type: String
 
@@ -8467,7 +8469,7 @@ List of URIs of the SCIM User schemas used to process the request.Data type: Arr
 
 timezone
 
-</td><td id="d3128e1481">
+</td><td id="d3191e1481">
 
 User's time zone.Data type: String
 
@@ -8475,7 +8477,7 @@ User's time zone.Data type: String
 
 title
 
-</td><td id="d3128e1493">
+</td><td id="d3191e1493">
 
 User's title, such as CEO or President.Data type: String
 
@@ -8491,7 +8493,7 @@ Unique user name for the associated user. Data type: String
 
 userType
 
-</td><td id="d3128e1517">
+</td><td id="d3191e1517">
 
 User type. This value is used to identify the organization to user relationship.This can be any value, but typical values might include:
 
@@ -8639,7 +8641,7 @@ Reference URI for the department.Data type: String
 
 employeeNumber
 
-</td><td id="d3128e1722">
+</td><td id="d3191e1722">
 
 Numeric or alphanumeric employee number.Data type: String
 
@@ -8647,7 +8649,7 @@ Numeric or alphanumeric employee number.Data type: String
 
 gender
 
-</td><td id="d3128e1733">
+</td><td id="d3191e1733">
 
 Gender of the user, such as male or female.Data type: String
 

@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Playbook for T1070 - Windows Events Logs Cleared, Flow-based Playbooks, Security Incident Response playbooks, Playbook Resources, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Use the T1070 - Windows Events Logs Cleared playbook
@@ -40,7 +44,7 @@ Role required:
     3.  In Action 6, if the user has not been identified from the CMDB, perform the following steps:
 
         1.  In Action 7, create an incident to identify the system owner and the individual who deleted the logs.
-        2.  In Action 8, check whether the user been identified after raising an incident or not.
+        2.  In Action 8, check whether the user has been identified after raising an incident or not.
 
             If the user has been identified after raising an incident, a manual response task is created in Action 8 and the flow ends.
 

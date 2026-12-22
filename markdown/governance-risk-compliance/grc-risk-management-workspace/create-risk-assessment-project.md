@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Risk assessment project, Use Risk Workspace, Risk Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Create a risk assessment project
@@ -18,7 +20,7 @@ Create a risk assessment project to perform assessments on multiple risks and co
 
 ## Before you begin
 
-Role required: sn\_risk\_advanced.risk\_asmt\_project\_user or sn\_risk\_advanced.risk\_asmt\_project\_manager, or sn\_risk\_workspace.operational\_risk\_manager or sn\_risk\_workspace.IT\_risk\_manager, or sn\_risk\_workspace.business\_op\_risk\_manager
+Role required: sn\_risk\_advanced.project\_user or sn\_risk\_workspace.operational\_risk\_manager or sn\_risk\_workspace.IT\_risk\_manager, or sn\_risk\_workspace.business\_op\_risk\_manager
 
 ## Procedure
 

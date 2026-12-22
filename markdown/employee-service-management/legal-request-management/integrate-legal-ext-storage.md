@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Configure an external storage system for legal requests and legal matters
@@ -51,15 +53,15 @@ Role required: sn\_lg\_ops.request\_config
 
 2.  Create or modify an external app configuration.
 
-<table id="choicetable_tdc_kmg_dtb"><thead><tr><th align="left" id="d457810e205">
+<table id="choicetable_tdc_kmg_dtb"><thead><tr><th align="left" id="d466820e207">
 
 Option
 
-</th><th align="left" id="d457810e208">
+</th><th align="left" id="d466820e210">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d457810e214">
+</th></tr></thead><tbody><tr><td id="d466820e216">
 
 **To create an external app configuration**
 
@@ -69,7 +71,7 @@ Steps
 2.  On the Integration Type page, select the **External Storage** link.
 
 
-</td></tr><tr><td id="d457810e238">
+</td></tr><tr><td id="d466820e240">
 
 **To modify an existing external app configuration**
 

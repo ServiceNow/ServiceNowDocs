@@ -8,7 +8,9 @@ topic_type: task
 last_updated: "2026-11-01"
 reading_time_minutes: 2
 keywords: [task modules, AI specialist, deflect, investigate, remediate, configure]
-breadcrumb: [Onboard the AIOps specialist, AIOps AI Specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+breadcrumb: [Onboard the AIOps specialist, AIOps AI specialist, ITOM AIOps specialists, AI in ITOM AIOps, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure task modules for the AIOps AI Specialist
@@ -48,11 +50,15 @@ Role required: evt\_mgmt\_admin or evt\_aiops\_manager
 
     3.  Enable **Impact Analysis** if you want the AI to assess which services and business services are affected.
 
-    4.  Under **Knowledge Sources**, select the knowledge bases you want the AI Specialist to reference during investigation.
+    4.  Enable **Investigate with observability tools** to gather additional context from the tool that generated the alert.
+
+        To use this option, configure your observability tools to work with the AIOps AI specialist. See [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+
+    5.  Under **Knowledge Sources**, select the knowledge bases you want the AI Specialist to reference during investigation.
 
         Including relevant knowledge sources improves the quality of the AI's probable cause assessment. Select the sources your operators already use for alert investigation.
 
-    5.  Select **Save**.
+    6.  Select **Save**.
 
 3.  Configure the Remediate module.
 

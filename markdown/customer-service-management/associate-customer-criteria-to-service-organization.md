@@ -1,18 +1,20 @@
 ---
-title: Define the configuration type for customers or business locations
-description: Define the configuration type to provide service to customers or business organizations within any service organization \(SO\) using the Customer Service Management \(CSM\) application.
+title: Define the configuration type for customers or business organizations
+description: Define the configuration type to provide service to customers or business organizations \(formerly business locations\) within any service organization \(SO\) using the Customer Service Management \(CSM\) application.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/associate-customer-criteria-to-service-organization.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-03-12"
 reading_time_minutes: 3
-breadcrumb: [Configuring business organizations, Setting up inter-organization support, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Configuring business organizations serviced by a business organization, Setting up inter-organization support, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Define the configuration type for customers or business locations
+# Define the configuration type for customers or business organizations
 
-Define the configuration type to provide service to customers or business organizations within any service organization \(SO\) using the Customer Service Management \(CSM\) application.
+Define the configuration type to provide service to customers or business organizations \(formerly business locations\) within any service organization \(SO\) using the Customer Service Management \(CSM\) application.
 
 ## Before you begin
 
@@ -22,21 +24,21 @@ Role required: admin, sn\_customerservice\_manager, sn\_customerservice.svc\_loc
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Customer Service** &gt; **Business Organizations** &gt; **Internal or External Business Organizations**.
+1.  Navigate to **All** &gt; **Customer Service** &gt; **Business Organizations** &gt; **Internal or External Organizations**.
 
-2.  Select the desired internal or external Organization record and go to the **Configurations** tab.
+2.  Select the desired internal or external organizations \(formerly internal or external business locations\) record and go to the **Configurations** tab.
 
 3.  Select the configuration type based on whether you intend to provide service to customers or business organizations within any service organization.
 
-<table id="choicetable_tgr_32q_1cc"><thead><tr><th align="left" id="d161718e113">
+<table id="choicetable_tgr_32q_1cc"><thead><tr><th align="left" id="d166830e164">
 
 Configuration type
 
-</th><th align="left" id="d161718e116">
+</th><th align="left" id="d166830e167">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d161718e122">
+</th></tr></thead><tbody><tr><td id="d166830e173">
 
 **Customers served**
 
@@ -46,16 +48,16 @@ Customers that are served at a business organization. The customers served can b
 -   **Criteria-based**: Enables service organization staff to create and resolve issues only for customers associated with the service organization using a criteria.
 
 
-</td></tr><tr><td id="d161718e143">
+</td></tr><tr><td id="d166830e224">
 
-**Business locations served**
+**Business organizations served**
 
 </td><td>
 
 Internal or external organizations that are served by a business organization. The business organizations served can be defined with three options:-   **None**: Exclude support for any other business organization.
 -   **Hierarchy-based**: Enables location support agents to create and resolve cases for service organizations through hierarchical relationships.
 
-In other words, it’s a service organization relationship where a business location serves every business organization within its hierarchy. For example, regional support agents.
+In other words, it’s a service organization relationship where a business organization serves every business organization within its hierarchy. For example, regional support agents.
 
 -   **Criteria-based**: Enables location support agents to create and resolve cases for service organizations that meet the defined criteria. For example, shared services.
 
@@ -74,5 +76,5 @@ In other words, it’s a service organization relationship where a business loca
 
 ## What to do next
 
-Once the configuration is defined, you can associate your customers or business locations to a service organization. For more information, see [Associate customers or business organizations to a service organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customers-or-bus-loc-to-so.md).
+Once the configuration is defined, you can associate your customers or business organizations to a service organization. For more information, see [Associate customers or business organizations to a service organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-customers-or-bus-loc-to-so.md).
 

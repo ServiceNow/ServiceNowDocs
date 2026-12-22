@@ -7,7 +7,7 @@ release: brazil
 topic_type: task
 last_updated: "2026-11-10"
 reading_time_minutes: 2
-breadcrumb: [Configuring Impact, Impact]
+breadcrumb: [Guided Setup \(Legacy\), Configuring Impact, Impact]
 ---
 
 # Activate Scan Engine and review settings
@@ -66,12 +66,10 @@ To further adjust Scan Engine behavior, review the additional scanning configura
 
 -   **[Scan Engine properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/scan-engine-properties-overview.md)**  
 Use Scan Engine properties to control when scans run, what they cover, who sees findings, and how your teams govern code before it moves to production.
+-   **[Preserve Scan Engine data during a clone](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/scan-engine-clone-preserve-task.md)**  
+Add the Scan Engine preservers and exclusions to your clone profile so that Scan Engine data on the target instance is kept after a clone.
 -   **[Scan Engine integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-integration-scan-engine.md)**  
 Scan Engine integrates with other ServiceNow instances and external agile systems to synchronize definitions, manage exception reasons, create user stories, and enforce governance over app deployments.
 
-**Parent Topic:**[Configuring Impact](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/configuring-impact-platform.md)
-
-**Previous topic:**[Create a development team](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/create-development-team.md)
-
-**Next topic:**[Scan Engine properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/scan-engine-properties-overview.md)
+**Parent Topic:**[Impact Guided Setup \(Legacy\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/guided-setup-impact-in-app.md)
 

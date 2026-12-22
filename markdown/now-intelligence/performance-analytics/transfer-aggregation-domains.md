@@ -9,7 +9,10 @@ classification: performance-analytics
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [update sets, aggregation domain, instance migration]
 breadcrumb: [Domain configurations, Domain separation, Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Transfer domain configuration with score aggregation
@@ -18,7 +21,7 @@ To transfer between instances a Performance Analytics domain configuration that 
 
 ## Before you begin
 
-Transfer the domain configuration with an update set. For more information about using update sets to transfer configurations between instances, see System update sets.
+Transfer the domain configuration with an update set. For more information about using update sets to transfer configurations between instances, see [System update sets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/system-update-sets.md).
 
 Role required: admin
 

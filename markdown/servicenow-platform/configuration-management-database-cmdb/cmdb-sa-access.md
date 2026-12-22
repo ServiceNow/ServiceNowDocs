@@ -7,10 +7,12 @@ release: brazil
 product: Configuration Management Database \(CMDB\)
 classification: configuration-management-database-cmdb
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 4
+last_updated: "2026-11-10"
+reading_time_minutes: 6
 keywords: [Access CMDB success advisor, CMDB success advisor entry points, Service Graph Workspace Governance view, CMDB workspace Management view, Get started dialog box, dashboard access roles]
 breadcrumb: [CMDB success advisor, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Access CMDB success advisor
@@ -19,7 +21,7 @@ You can access CMDB success advisor from the Service Graph Workspace, CMDB Works
 
 ## Before you begin
 
-**Important:** CMDB success advisor \(sn\_cmdb\_advisor\) is a Next Experience application. It requires CMDB Workspace \(sn\_cmdb\_ws\) and SGC Central \(sn\_sgc\_central\) to be installed on your instance. If the application is not visible, contact your administrator to confirm these dependencies are installed and that you have the sn\_cmdb\_admin role.
+**Important:** CMDB success advisor \(sn\_cmdb\_advisor\) is a Next Experience application. It requires CMDB Workspace \(sn\_cmdb\_ws\), SGC Central \(sn\_sgc\_central\), and Content Pack for CMDB \(sn\_cmdb\_cmn\_cont\) to be installed on your instance. If the application isn't visible, contact your administrator to confirm that these dependencies are installed and that you have the sn\_cmdb\_admin or sn\_cmdb\_user role.
 
 CMDB success advisor supports Data Foundations, Hardware Asset Management \(HAM\), and Software Asset Management \(SAM\).
 
@@ -27,6 +29,8 @@ Role access varies by entry point:
 
 -   Users with the sn\_cmdb\_user or sn\_cmdb\_editor role can access CMDB success advisor from the Insights view in Service Graph Workspace and view the Dashboard tab only.
 -   Users with the sn\_cmdb\_admin role can access CMDB success advisor from the CMDB Workspace with full access.
+-   Users with the sn\_cmdb\_user or sn\_cmdb\_editor role can also open CMDB success advisor from the Home and Management views in CMDB Workspace and view the Dashboard tab only.
+-   In the Management view, the Optimize link appears only when the Hardware Asset Management plugin \(sn\_hamp\) is active or a Hardware Asset Management license is present. The Home view doesn't have this requirement.
 -   Users with the sam\_user, sam\_admin, or sn\_cmdb\_admin role can access the CMDB success advisor for SAM advisor dashboard from the Software Asset Workspace.
 
 Role required: sn\_cmdb\_admin for full access to CMDB success advisor for HAM, CMDB success advisor for Data Foundations, and CMDB success advisor for SAM.
@@ -34,6 +38,29 @@ Role required: sn\_cmdb\_admin for full access to CMDB success advisor for HAM, 
 ## About this task
 
 You can access the CMDB success advisor app from Service Graph Workspace and CMDB Workspace.
+
+A role includes the access of every role that it contains. For example, the sn\_cmdb\_admin role contains the sn\_cmdb\_editor role, which contains the sn\_cmdb\_user role. The roles required for each action are listed in the following table.
+
+|Action|Roles required|
+|------|--------------|
+|View the Data Foundations advisor dashboard|sn\_cmdb\_user, sn\_cmdb\_editor, or sn\_cmdb\_admin|
+|View the HAM advisor dashboard|sn\_cmdb\_user, sn\_cmdb\_editor, sn\_cmdb\_admin, or sn\_hamp.ham\_user|
+|View the SAM advisor dashboard|sn\_cmdb\_user, sn\_cmdb\_editor, sn\_cmdb\_admin, sam\_user, or sam\_admin|
+|Open the CMDB success advisor entry points in the Home and Management views of CMDB Workspace|sn\_cmdb\_user, sn\_cmdb\_editor, or sn\_cmdb\_admin|
+|Set up or edit the scope of the Data Foundations or HAM advisor dashboard|sn\_cmdb\_admin|
+|Set up or edit the scope of the SAM advisor dashboard|sam\_admin or sn\_cmdb\_admin|
+|Use the dashboard filters, including **Reset filters**|pa\_viewer|
+|Open the **Settings** tab or the **Data integrations** tab on the Data Foundations or HAM advisor dashboard|sn\_cmdb\_admin|
+|Open a business rule from a **Settings** tab action|sn\_cmdb\_admin and business\_rule\_admin|
+|Open an asset mapping list from a **Settings** tab action on the HAM advisor dashboard|sn\_cmdb\_admin and asset|
+|Create a connection for a Service Graph Connector from the **Data integrations** tab|sn\_cmdb\_admin and cmdb\_inst\_admin|
+|Open Application Manager from **Install connector**, **Install plugin**, or **View available versions** on the **Data integrations** tab|sn\_cmdb\_admin|
+|View Discovery patterns from the **Data integrations** tab|sn\_cmdb\_admin and pd\_user, pd\_admin, or pd\_mid|
+|Modify a Discovery pattern from the **Data integrations** tab|sn\_cmdb\_admin and pd\_admin|
+
+Access to Application Manager is controlled by its own roles.
+
+**Note:** The sn\_cmdb\_user and sn\_cmdb\_editor roles don't include the pa\_viewer role, so dashboard filters aren't available to users who have only one of these roles. The sn\_cmdb\_admin role includes the pa\_viewer role.
 
 ## Procedure
 
@@ -73,7 +100,7 @@ You can access the CMDB success advisor app from Service Graph Workspace and CMD
         -   In the Home view, select the CMDB success advisor card in the Product highlights section. Then select an action based on your progress.
             -   On first access, select **Get started**, and then in the Get started with CMDB success advisor dialog box, select **Continue**.
             -   On subsequent visits, select **View details**.
-        -   In the Management view, select the CMDB success advisor link, available within the Optimize category in the Management tools section. Then select an action based on your progress.
+        -   In the Management view, select the CMDB success advisor link, available within the Optimize category in the Management tools section.The link appears only when the Hardware Asset Management plugin \(sn\_hamp\) is active or a Hardware Asset Management license is present. Then select an action based on your progress.
             -   On first access, select **Get started**, and then in the Get started with CMDB success advisor dialog box, select **Continue**.
 
                 **Tip:** Select the **Don't show again** check box to skip the dialog box in the future.

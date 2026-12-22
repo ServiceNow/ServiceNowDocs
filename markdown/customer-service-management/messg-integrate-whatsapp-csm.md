@@ -8,13 +8,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Integrating with consumer messaging apps, Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Integrating WhatsApp with Customer Service Management through Twilio
 
 Deliver a pre-integrated chat conversation experience with the WhatsApp messaging app for consumers and customer contacts. Integrate WhatsApp by using the ServiceNow® Conversational Integration with WhatsApp \(powered by Twilio\) application.
 
-After you configure the Conversational Integration with WhatsApp \(powered by Twilio\) application, customer contacts and consumers can initiate a WhatsApp chat conversation with a virtual agent or live agent. An agent can initiate or accept a conversation from a WhatsApp chat conversation. For more information, see [Configure Conversational Integration with WhatsApp \(powered by Twilio\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/messg-whatsapp-configure.md).
+After you configure the Conversational Integration with WhatsApp \(powered by Twilio\) application, customer contacts and consumers can initiate a WhatsApp chat conversation with a virtual agent or live agent. An agent can initiate or accept a conversation from a WhatsApp chat conversation. For more information, see Configure Conversational Integration with WhatsApp \(powered by Twilio\).
 
 **Note:** As an administrator, you can also use any predefined Customer Service Virtual Agent conversations to capture information from customer contacts or consumers. For more information, see [Customer Service Virtual Agent conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-virtual-agent-chatbot.md).
 

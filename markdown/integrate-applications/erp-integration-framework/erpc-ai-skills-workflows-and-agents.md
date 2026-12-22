@@ -11,6 +11,8 @@ last_updated: "2026-11-03"
 reading_time_minutes: 3
 keywords: [erp, zero, copy, connector, sap, ai, otto, skill, agentic, ai agent, reference, erp\_ai\_user]
 breadcrumb: [Reference, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Skills, agentic workflows, and AI agents in Zero Copy Connector for ERP

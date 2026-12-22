@@ -7,7 +7,9 @@ release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Document Processor, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Processing documentsUse, Common applications, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Work on a document verification task
@@ -42,15 +44,15 @@ Role required: sn\_doc\_processor.agent​
 
 7.  Select one of the following options.
 
-<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d140007e197">
+<table id="choicetable_t3f_5r1_wnb"><thead><tr><th align="left" id="d143137e193">
 
 Task
 
-</th><th align="left" id="d140007e200">
+</th><th align="left" id="d143137e196">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d140007e206">
+</th></tr></thead><tbody><tr><td id="d143137e202">
 
 **Verify**
 
@@ -58,7 +60,7 @@ Action
 
 Select **Verify** if the document details are sufficient.
 
-</td></tr><tr><td id="d140007e218">
+</td></tr><tr><td id="d143137e214">
 
 **Reject**
 
@@ -78,4 +80,6 @@ You can reject a document verification task if the details are insufficient.1.  
 ## Result
 
 If the task is verified, the document verification task state shows as **Verified**. If the task is rejected for verification, the document verification task state shows as **Not Submitted**.
+
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 

@@ -7,7 +7,7 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Product release notes]
 ---
 
 # IT Operations Management release notes
@@ -25,5 +25,5 @@ The ServiceNow® ITOM Visibility applications provide a unified, connected view 
 -   **[ITOM Cloud Accelerate release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/itom-cloud-accelerate-rn.md)**  
 The ServiceNow® ITOM Cloud Accelerate applications streamline cloud automation across the cloud adoption journey, using self-service catalogs and controlled workflows to expedite application migration, resource governance, and remediation. See the release notes of each individual ITOM Cloud Accelerate application.
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
 

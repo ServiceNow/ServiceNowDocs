@@ -7,10 +7,12 @@ release: brazil
 product: Search Administration
 classification: search-administration
 topic_type: concept
-last_updated: "2026-11-10"
+last_updated: "2026-11-17"
 reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Configure, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Webcrawler external content connector

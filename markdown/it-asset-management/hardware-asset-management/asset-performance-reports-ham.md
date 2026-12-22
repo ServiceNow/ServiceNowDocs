@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [asset performance reports, hardware assets efficiency]
 breadcrumb: [Explore, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Asset performance reports in the Hardware Asset Workspace

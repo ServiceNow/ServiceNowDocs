@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Search Suggestions, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring Search Suggestions
@@ -45,7 +47,7 @@ In this Search Suggestions workflow:
 |-------|-------|-----|
 |View and select relevant auto-complete suggestions when searching in AI Search applications.|[Auto-complete suggestions in AI Search applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/ai-search/auto-complete-ais.md)|AI Search users|
 |View and select relevant search suggestions when searching with the Zing text search engine.|[Zing displays search suggestions as users enter search terms](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/search-suggestions-zing.md)|Zing search users|
-|See the list of auto-complete suggestions and search suggestions created from searches by external users.|[Use the GraphQL REST API to view suggestions created from external user searches](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/view-ext-user-search-suggestions.md)|Non-authenticated guest user|
+|See the list of auto-complete suggestions and search suggestions created from searches by external users.|[View suggestions created from external user searches](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/view-ext-user-search-suggestions.md)|Non-authenticated guest user|
 |Control suggestion generation time by configuring how often the system builds auto-complete suggestions and search suggestions from user search strings.|[Schedule the Build Search Suggestions script](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/schedule-search-suggestion-builds.md)|Administrator|
 |Improve suggestion relevancy by configuring how often the system prunes the least relevant auto-complete suggestions and search suggestions from the Search Suggestion \[sys\_search\_suggestion\] table.|[Schedule suggestion pruning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/limit-number-of-suggestions.md)|Administrator|
 |Increase suggestion freshness by using only the most recent search event records to create auto-complete suggestions and search suggestions.|[Set maximum age for searches used in suggestion generation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-suggestions/set-maximum-number-of-search-strings.md)|Administrator|

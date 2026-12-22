@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [sow]
-breadcrumb: [IT Service Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [IT Service Management release notes, Product release notes]
 ---
 
 # Service Operations Workspace for ITSM release notes
@@ -39,7 +39,7 @@ See [Service Operations Workspace for ITSM](https://raw.githubusercontent.com/Se
 
 **Parent Topic:**[IT Service Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-service-management-rn-landing.md)
 
-## Version 9.5
+## Version 9.4
 
 The September 2026 release adds features to help in automatic application installation. Agents can find attached knowledge quickly because it is now a default related list in the Related records tab. This release also deprecates Migration Utility for Service Operations Workspace application. Agent Client Collector for Investigation and Microsoft Endpoint Configuration Manager for Investigation are prepared for future deprecation.
 

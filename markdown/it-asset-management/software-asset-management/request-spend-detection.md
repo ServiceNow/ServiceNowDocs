@@ -11,6 +11,8 @@ last_updated: "2026-03-12"
 reading_time_minutes: 2
 keywords: [request software spend detection, software asset workspace, software asset management spend detection, com.sn\_sam\_spend]
 breadcrumb: [Software Spend Detection, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request Software Spend Detection

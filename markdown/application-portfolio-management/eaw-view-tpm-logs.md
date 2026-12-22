@@ -1,19 +1,21 @@
 ---
 title: View Technology Lifecycle Management logs
-description: Track the progress of Technology Lifecycle Management \(TLM\) analysis by examining the TPM Discovered Technology Run Logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table.
+description: Track the progress of Technology Lifecycle Management \(TLM\) analysis by examining the TPM discovered technology run logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-portfolio-management/eaw-view-tpm-logs.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-keywords: [TPM logs, TLM logs, Technology Lifecycle Management logs, Technology Portfolio Management logs, TPM Discovered Technology Run Logs, sn\_apm\_tpm\_discovered\_technology\_run\_log, TPM analysis, Enterprise Architecture Workspace, view logs, analysis run logs]
-breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Managing Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+keywords: [TPM logs, TLM logs, Technology Lifecycle Management logs, Technology Portfolio Management logs, TPM discovered technology run logs, sn\_apm\_tpm\_discovered\_technology\_run\_log, TPM analysis, Enterprise Architecture Workspace, view logs, analysis run logs]
+breadcrumb: [Working with Technology Lifecycle Management \(TLM\) in EA Workspace, Manage, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # View Technology Lifecycle Management logs
 
-Track the progress of Technology Lifecycle Management \(TLM\) analysis by examining the TPM Discovered Technology Run Logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table.
+Track the progress of Technology Lifecycle Management \(TLM\) analysis by examining the TPM discovered technology run logs \[sn\_apm\_tpm\_discovered\_technology\_run\_log\] table. Each time the analysis is run, an entry is added to this table.
 
 ## Before you begin
 

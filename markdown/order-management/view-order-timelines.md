@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Order fulfillment, Order Management, Use, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # View an order timeline
@@ -34,15 +36,15 @@ Role required: order\_approver, order\_viewer, sn\_ind\_tmt\_orm.order-fulfillme
 
 6.  To change the information or elements displayed in the timeline view, use these options.
 
-<table id="choicetable_pwy_bnv_c1c"><thead><tr><th align="left" id="d36682e120">
+<table id="choicetable_pwy_bnv_c1c"><thead><tr><th align="left" id="d38733e122">
 
 Option
 
-</th><th align="left" id="d36682e123">
+</th><th align="left" id="d38733e125">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d36682e129">
+</th></tr></thead><tbody><tr><td id="d38733e131">
 
 **Add or change columns**
 
@@ -53,7 +55,7 @@ Description
 3.  Select **Apply**.
 
 
-</td></tr><tr><td id="d36682e161">
+</td></tr><tr><td id="d38733e163">
 
 **Change the timeline elements displayed**
 
@@ -64,7 +66,7 @@ Description
 3.  Select **Apply**.
 
 
-</td></tr><tr><td id="d36682e193">
+</td></tr><tr><td id="d38733e195">
 
 **Adjust the time scale used**
 

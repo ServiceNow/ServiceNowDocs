@@ -1,6 +1,6 @@
 ---
 title: Record List bundle
-description: Use the Record List bundle for a configurable group of components that enable you to display a list on your page.The Record List Header provides contextual information about a list.Properties in the Record List Header component have preset configuration values. You can accept these values or override them manually.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.The Presentational List component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.Configure the properties for Presentational List.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
+description: Use the bundle for a configurable group of components that enable you to display a list on your page.The provides contextual information about a list.Properties in the component have preset configuration values. You can accept these values or override them manually.If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.The component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.Configure the properties for .If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/record-list-bundle-component-setup.html
 release: brazil
@@ -8,94 +8,96 @@ product: UI Builder
 classification: ui-builder
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 24
+reading_time_minutes: 19
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Record List bundle
 
-Use the Record List bundle for a configurable group of components that enable you to display a list on your page.
+Use the  bundle for a configurable group of components that enable you to display a list on your page.
 
-The Record List bundle provides a List Controller data layer and a group of components which includes the Record List Header, Presentational List, and Pagination Control components.
+The  bundle provides a  data layer and a group of components which includes the , , and  components.
 
-You can drag the Record List bundle onto your page and receive expected functionality while simultaneously using detailed configurations for individual components. For example, if you have a use case for a list with a custom header, you can drag the Record List bundle onto the page, delete the Record Header, and build your own header.
+You can drag the  bundle onto your page and receive expected functionality while simultaneously using detailed configurations for individual components. For example, if you have a use case for a list with a custom header, you can drag the  bundle onto the page, delete the , and build your own header.
 
 ## List Controller data resource
 
-The List Controller data resource acts as the data layer for the Record List bundle. It fetches and formats data displayed on your list and handles the logic to integrate features by enabling presets.
+The  data resource acts as the data layer for the  bundle. It fetches and formats data displayed on your list and handles the logic to integrate features by enabling presets.
 
 ## Record List Header component
 
-The Record List Header component uses the List Controller data resource to provide a preset for contextual information about your list.
+The  component uses the  data resource to provide a preset for contextual information about your list.
 
 ## Presentational List component
 
-The Presentational List component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.
+The  component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.
 
 ## Pagination Control component
 
-Pagination Control component divides large sets of content into consolidated pages and enables you to navigate through pages with a navigation tool at the bottom of the page.
+ component divides large sets of content into consolidated pages and enables you to navigate through pages with a navigation tool at the bottom of the page.
 
-For information on configuring Pagination Control in UI Builder, see [Pagination Control component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/pagination-control-component-uib-setup.md).
+For information on configuring  in UI Builder, see [Pagination Control component setup](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/pagination-control-component-uib-setup.md).
 
 **Parent Topic:**[UIB Setup Information](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/uib-setup-information.md)
 
 ## Record List Header component setup
 
-The Record List Header provides contextual information about a list.
+The  provides contextual information about a list.
 
 ### Before you begin
-
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ### Procedure
 
-1.  Define a label for Record List Header that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    \[Omitted image "record-list-header-content-tree.png"\] Alt text: Record List Header in content tree
+    \[Omitted image "image.record-list-header-content-tree"\] Alt text: Record List Header in content tree
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the Record List Header component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component.
     -   Select the label you created for your component in the content tree.
     The preset selection panel appears in the pane on the right.
 
-    \[Omitted image "record-list-header-presets.png"\] Alt text: Record List Header presets
+    \[Omitted image "image.record-list-header-presets"\] Alt text: Record List Header presets
 
 3.  Either select **None** to configure the component properties manually, or select one of the available presets to use pre-configured properties and events for the component.
 
-    \[Omitted image "record-list-controller.png"\] Alt text: List Controller configuration panel
+    \[Omitted image "image.record-list-controller"\] Alt text: List Controller configuration panel
 
-    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see [Select a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md)
+    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see 
 
 4.  Supply the data that connects a preset to its controller and select **Use**.
 
-    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see [Add a controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
+    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see .
 
 
 ## Record List Header component properties
 
-Properties in the Record List Header component have preset configuration values. You can accept these values or override them manually.
-
-Presets are intended to suit a specific use case. However, you can override a property that has a preset value with a custom configuration if necessary for your design. For details on overriding and resetting presets, see [Override a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-**Important:** Preset values that you override aren't updated automatically when you upgrade the instance.
+Properties in the  component have preset configuration values. You can accept these values or override them manually.
 
 ### Available presets
 
 -   **__Record list header__**
 
-    This preset displays heading information and actions for a record list. This preset requires the List Controller.
+    This preset displays heading information and actions for a record list. This preset requires the .
 
     Properties included in this preset are:
 
@@ -322,22 +324,20 @@ The action configuration to use to populate the declarative actions.
 
 To configure properties manually, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ## Record List Header component events
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-\[Omitted image "record-list-header-events.png"\] Alt text: Record List Header Events tab
+\[Omitted image "image.record-list-header-events"\] Alt text: Record List Header Events tab
 
-The Events tab shows the events used by the Record List Header component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Record List Header actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Preset events
 
@@ -518,52 +518,40 @@ searchText: The submitted search text.
 </td></tr></tbody>
 </table>## Presentational List component setup
 
-The Presentational List component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.
+The  component acts as the list body and displays data from any data source in column and rows that you can sort, filter, and edit.
 
 ### Before you begin
-
-This component contains a preset configuration. Presets automatically configure properties and event handlers for a component, making the component ready to work when you add it to a page. You can apply one preset to a single instance of a component on a page. For more information, see [Automatically configure components using presets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-A preset connects to a controller, which acts as a data resource for the component. Controllers provide the configuration data and event binding the component needs to function in your experience. For more information see [Bind data to UI pages using controllers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ### Procedure
 
-1.  Define a label for Presentational List that differentiates it from other components in the content tree.
+1.  Define a label for  that differentiates it from other components in the content tree.
 
-    \[Omitted image "presentational-list-component-tree.png"\] Alt text: Presentational List in content tree
+    \[Omitted image "image.presentational-list-component-tree"\] Alt text: Presentational List in content tree
 
-    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A descriptive label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-2.  Select the Presentational List component using one of these methods:
+2.  Select the  component using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the Presentational List label you created for your component in the content tree.
-    \[Omitted image "presentational-list-presets.png"\] Alt text: Presentational List presetsThe preset selection panel appears in the pane on the right.
+    -   Select the  label you created for your component in the content tree.
+    \[Omitted image "image.presentational-list-presets"\] Alt text: Presentational List presetsThe preset selection panel appears in the pane on the right.
 
 3.  Either select **None** to configure the component properties manually, or select one of the available presets to use pre-configured properties and events for the component.
 
-    \[Omitted image "record-list-controller.png"\] Alt text: List Controller configuration panel
+    \[Omitted image "image.record-list-controller"\] Alt text: List Controller configuration panel
 
-    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see [Select a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md)
+    When you select the first preset on a page, a configuration panel appears with instructions for configuring the required controller for that preset. For more information, see 
 
 4.  Supply the data that connects a preset to its controller and select **Use**.
 
-    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see [Add a controller](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/controllers.md).
+    UI Builder automatically configures any other presets in the page to use the same controller with the same configuration. For more information, see .
 
 
 ## Presentational List component properties
 
-Configure the properties for Presentational List.
-
-Presets are intended to suit a specific use case. However, you can override a property that has a preset value with a custom configuration if necessary for your design. For details on overriding and resetting presets, see [Override a component preset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/presets.md).
-
-**Important:** Preset values that you override aren't updated automatically when you upgrade the instance.
+Configure the properties for .
 
 ### Available presets
 
@@ -998,22 +986,20 @@ Sets the maximum character limit for cell content before truncation. This can be
 
 To configure properties manually, enter either static or dynamic input. Enter dynamic input by selecting the input type.
 
--   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+-   **Data binding**: Enables you to create dynamic property values derived from multiple sources, such as state variables \(@state\) in the page, URL variables \(@context\), or payloads from a data resource \(@data\). For details, see .
+-   **Scripting**: Creates a scripted property value. For details on scripted values, see .
 
 ## Presentational List component events
 
 If you have chosen a preset containing events, data handlers for those events are pre-selected by the controller, and no manual configuration is required. If the component has events that aren't included in the preset, you must add data handlers manually to configure those events.
 
-\[Omitted image "presentational-list-events.png"\] Alt text: Presentational list events
+\[Omitted image "image.presentational-list-events"\] Alt text: Presentational list events
 
-The Events tab shows the events used by the Presentational List component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
+The Events tab shows the events used by the  component. Events with presets are marked with the **Preset** badge. To show events that do not have preset configurations, select **+ Add event mapping**. If the component has only one event and that event does not have a preset, the event is displayed and is ready for configuration.
 
 ### Event handlers
 
-Event handlers work with data resources to link the Presentational List actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
-
-For instruction on how to add and delete event handlers with presets and how to disable an event, see [Configure an event handler](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/event-handler.md) and [Disable preset event mappings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/disable-preset-event-mappings.md).
+Event handlers work with data resources to link the  actions to the data you want to display to your users. Select the event in the list to add one or more event handlers.
 
 ### Preset events
 

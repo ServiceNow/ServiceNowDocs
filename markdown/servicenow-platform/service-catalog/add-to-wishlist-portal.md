@@ -38,7 +38,7 @@ Role required: requester
 
 5.  If required, perform any of these actions.
 
-<table id="choicetable_nzw_4vd_5bb"><tbody><tr><td id="d278205e122">
+<table id="choicetable_nzw_4vd_5bb"><tbody><tr><td id="d282724e122">
 
 **Remove Item**
 
@@ -46,7 +46,7 @@ Role required: requester
 
 To remove an item from the wish list, click the Remove Item icon \( \[Omitted image "RemoveIcn.png"\] Alt text: Icon to remove item\).
 
-</td></tr><tr><td id="d278205e137">
+</td></tr><tr><td id="d282724e137">
 
 **Clear Wish List**
 
@@ -54,7 +54,7 @@ To remove an item from the wish list, click the Remove Item icon \( \[Omitted im
 
 To clear the wish list, click **Clear Wish List**.
 
-</td></tr><tr><td id="d278205e149">
+</td></tr><tr><td id="d282724e149">
 
 **View the Catalog**
 

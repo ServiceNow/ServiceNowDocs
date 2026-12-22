@@ -8,7 +8,9 @@ topic_type: concept
 last_updated: "2024-12-19"
 reading_time_minutes: 1
 keywords: [funding programs, grants management, portfolio management]
-breadcrumb: [Grants Management, Solutions, Use, Public Sector Digital Services \(PSDS\)]
+breadcrumb: [Grants Management, Playbooks, Use, Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Funding programs
@@ -39,4 +41,6 @@ The funding program establishes the overall budget and timeline within which all
 ## Integration with grants management workflow
 
 Funding programs integrate with the Grants Management workflow. When creating a grant program, agencies link it to an existing funding program during the **Define program** stage. This linkage ensures proper governance and enables portfolio-level tracking throughout the grants management lifecycle.
+
+Awards draw on the budget that the grant program allocates to each funded proposal. When a draft award is cancelled, or an applicant declines or doesn’t respond, the allocated amount returns to the grant program’s remaining budget.
 

@@ -1,14 +1,14 @@
 ---
 title: Project Workspace release notes
-description: The ServiceNow Project Workspace application provides an interactive UI to enable project managers to define, plan, track, and monitor projects from a single location.Keep project tasks and their resource assignments in sync by preventing task dates from moving earlier than logged actuals.Organize and access your work more efficiently with the new Lists view, which provides quick navigation to projects, RIDAC items, programs, and portfolios with customizable list options.
+description: The ServiceNow Project Workspace application provides an interactive UI to enable project managers to define, plan, track, and monitor projects from a single location.Project Workspace introduces a layout switcher on the homepage, replacing the previous grid and list view icons.Keep project tasks and their resource assignments in sync by preventing task dates from moving earlier than logged actuals.Organize and access your work more efficiently with the new Lists view, which provides quick navigation to projects, RIDAC items, programs, and portfolios with customizable list options.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/spm-project-workspace-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-keywords: [Project Workspace, project management, planning console, resource management, Project Workspace, date validation, task actuals, related list, HTML, resource assignment, planning, project types, module visibility, Enterprise-Wide Deployment, Lists view, navigation, custom lists, RIDAC]
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+keywords: [Project Workspace, project management, planning console, resource management, Project Workspace, layout switcher, Gallery view, List view, homepage, project card, Project Workspace, date validation, task actuals, related list, HTML, resource assignment, planning, project types, module visibility, Enterprise-Wide Deployment, Lists view, navigation, custom lists, RIDAC]
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Project Workspace release notes
@@ -33,6 +33,21 @@ See [Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowD
 
 
 **Parent Topic:**[Strategic Portfolio Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-business-management-rn-landing.md)
+
+## Version 7.8.0
+
+Project Workspace introduces a layout switcher on the homepage, replacing the previous grid and list view icons.
+
+### What's changed
+
+-   **[Managing projects with Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/use-projects-pw.md)**
+
+    Switch between List and Gallery views on the Project Workspace homepage using **Select a layout**, which replaces the previous grid and list view icons. In Gallery view, each card displays the project status, name, project manager, state, and planned start and end dates. Select a card to open the project.
+
+-   **AI skills in Project Workspace off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## Version 7.7.3
 

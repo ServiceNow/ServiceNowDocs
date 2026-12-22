@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/b2c-customer-and-household-data-model.html
 release: brazil
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-12-09"
 reading_time_minutes: 2
 breadcrumb: [Customer Data Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # B2C - Customer and household data model
@@ -32,16 +34,16 @@ In the B2C consumer and household data model diagram, consumer and household are
 
 |Label|Table name|Description|
 |-----|----------|-----------|
-|Consumer|csm\_consumer|Individual B2C customer. Extends `sys_user`. Can be extended for patients, constituents, and similar roles.|
+|Consumer|csm\_consumer|Individual B2C customer. csm\_consumer is a standalone table. A consumer links to a platform user only through the optional User field. Can be extended for patients, constituents, and similar roles.|
 |Consumer User \(linked\)|sys\_user|Platform user account associated with a consumer for login and self-service access.|
-|Consumer Profile| |A distinct context \(role, relationship, or product line\) under a single consumer. A consumer can have multiple profiles.|
-|Consumer Profile Location| |Many-to-many link from Consumer Profile to Location, classified by Address Type.|
-|Consumer Relationship| |Bi-directional link between two consumers. Types include Authorized Representative, Attorney, Guarantor, Power of Attorney, Beneficiary.|
+|Consumer Profile|sn\_csm\_consumer\_profile|A distinct context \(role, relationship, or product line\) under a single consumer. A consumer can have multiple profiles.|
+|Consumer Profile Location|sn\_csm\_consumer\_profile\_location|Many-to-many link from Consumer Profile to Location, classified by Address Type.|
+|Consumer Relationship|sn\_customer\_rel\_consumer\_to\_consumer|Bi-directional link between two consumers. Types include Authorized Representative, Attorney, Guarantor, Power of Attorney, Beneficiary.|
 |Consumer Team Member|sn\_customer\_rel\_consumer\_to\_user|Internal employee assigned to a consumer in a named role, such as relationship manager, care coordinator, or financial planner.|
-|Household|csm\_household|B2C customers grouped under a shared address or service arrangement. Extends `core_company`.|
-|Household Member|csm\_consumer|Individual member of a household. Uses the same table as Consumer.|
-|Household Member Relationship| |Relationship between two members of the same household. Types include Parent, Spouse, Child, Dependent, Guardian.|
-|Household Team Member| |Internal employee assigned to a household in a named role.|
+|Household|csm\_household|B2C customers grouped under a shared address or service arrangement. Delivered by CRM Base Entities \(com.snc.cs\_base\); the CRM Household Entities application adds head of household support.|
+|Household Member|csm\_household\_member|Links a consumer to a household through mandatory Consumer and Household references, with start and end dates. Each record has an auto-generated number that begins with HM. A consumer can belong to several households. The Household field on the consumer record is only the optional primary household. The Household Member table can be extended.|
+|Household Member Relationship|sn\_customer\_rel\_household\_member\_relationship|Relationship between two members of the same household. Types include Parent, Spouse, Child, Dependent, Guardian.|
+|Household Team Member|sn\_customer\_rel\_household\_to\_user|Internal employee assigned to a household in a named role.|
 
 **Related topics**  
 

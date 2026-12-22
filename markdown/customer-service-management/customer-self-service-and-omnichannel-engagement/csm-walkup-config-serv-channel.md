@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure Walk-up Experience service channel
@@ -32,8 +34,8 @@ The Walk-up Experience service channel is viewed and configured through Advanced
 
 2.  Select **Walk-up** to open the Walk-up Experience service channel.
 
-3.  Refer to [Create or configure a service channel](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-create-service-channel.md) for detailed information regarding the Service Channel Walk-up form values and conditions.
+3.  Refer to Create or configure a service channel for detailed information regarding the Service Channel Walk-up form values and conditions.
 
-    For more information regarding Advanced Work Assignment service channels configuring capacity and utilization, inbox layout, and overriding agent capacity for selected agents, see [Service channels](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/awa-service-channels.md).
+    For more information regarding Advanced Work Assignment service channels configuring capacity and utilization, inbox layout, and overriding agent capacity for selected agents, see Service channels.
 
 

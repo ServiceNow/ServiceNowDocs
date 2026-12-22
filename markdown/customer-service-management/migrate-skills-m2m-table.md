@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Mandatory skills, Configure Skills Management, Configure case routing and assignment, Route and assign cases, Configure case management, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Migrate skills to the Task Skill table
@@ -30,15 +32,15 @@ In the Field Service Management application, the work order task assignments don
 
 1.  [Add a system property](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddAPropertyUsingSysPropsList.md) with the following settings.
 
-<table id="choicetable_i5b_yht_wcb"><thead><tr><th align="left" id="d230493e86">
+<table id="choicetable_i5b_yht_wcb"><thead><tr><th align="left" id="d238220e88">
 
 Option
 
-</th><th align="left" id="d230493e89">
+</th><th align="left" id="d238220e91">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d230493e95">
+</th></tr></thead><tbody><tr><td id="d238220e97">
 
 **Create a system property for a table in the Customer Service Management application.**
 
@@ -50,7 +52,7 @@ Make sure that you are logged in to the Customer Service Management application.
 
 In the **Suffix** field, enter the name of the system property as follows:**com.snc.skills\_management.&lt;table\_name&gt;\_migrate\_skills**, where &lt;table\_name&gt; is the name of a case task table from which the skills need to be copied.
 
-</td></tr><tr><td id="d230493e120">
+</td></tr><tr><td id="d238220e122">
 
 **Create a system property for a table in the Field Service Management application.**
 

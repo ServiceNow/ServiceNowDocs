@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 3
 breadcrumb: [Integration Hub spokes, Build integrations, Integration Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Oracle Compute Engine Spoke
@@ -26,7 +28,7 @@ This spoke requires an Integration Hub subscription. For more information, see [
 
 ## Spoke version
 
-Oracle Compute Engine v1.0.4 is the latest version. For version history of the spoke, see [Oracle Compute Engine spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-compute-engine.html).
+Oracle Compute Engine v1.0.5 is the latest version. For version history of the spoke, see [Oracle Compute Engine spoke release notes](https://www.servicenow.com/docs/r/store-release-notes/store-integrationhub-rn-oracle-compute-engine.html).
 
 ## Supported versions
 

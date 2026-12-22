@@ -1,14 +1,14 @@
 ---
 title: Enterprise Architecture release notes
-description: The ServiceNow Enterprise Architecture application unites strategic and operational teams, enabling organizations to achieve their business objectives. See the following sections for release notes by version.This release makes MCP for Enterprise Architecture generally available and extends the query agent to infrastructure impact analysis. You can also associate AI systems with business applications independently of Enterprise Architecture Workspace.This release adds configurable technical debt criteria, persistent technical debt states, and domain separation for AI Control Tower integration. It also enhances Technology Reference Model \(TRM\) product and lifecycle request workflows in the Enterprise Architecture Workspace.
+description: The ServiceNow Enterprise Architecture application unites strategic and operational teams, enabling organizations to achieve their business objectives. See the following sections for release notes by version.This release turns off generative AI skills, AI agents, and agentic workflows in Enterprise Architecture by default, so administrators choose which AI assets to turn on.This release makes MCP for Enterprise Architecture generally available and extends the query agent to infrastructure impact analysis. You can also associate AI systems with business applications independently of Enterprise Architecture Workspace.This release adds configurable technical debt criteria, persistent technical debt states, and domain separation for AI Control Tower integration. It also enhances Technology Reference Model \(TRM\) product and lifecycle request workflows in the Enterprise Architecture Workspace.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/enterprise-architecture-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 7
-keywords: [enterprise architecture, application portfolio management, EA workspace, business capabilities, technology portfolio, MCP for Enterprise Architecture, Enterprise Architecture for AICT, AI Control Tower, business application insights, infrastructure impact analysis, technical debt, technical debt, AI Control Tower, domain separation, TRM product request, Business Planner]
-breadcrumb: [Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 8
+keywords: [enterprise architecture, application portfolio management, EA workspace, business capabilities, technology portfolio, AI assets off by default, generative AI skills, AI agents, agentic workflows, AI Admin Hub, AI Agent Studio, MCP for Enterprise Architecture, Enterprise Architecture for AICT, AI Control Tower, business application insights, infrastructure impact analysis, technical debt, technical debt, AI Control Tower, domain separation, TRM product request, Business Planner]
+breadcrumb: [Product release notes]
 ---
 
 # Enterprise Architecture release notes
@@ -36,7 +36,24 @@ See [Enterprise Architecture Workspace](https://raw.githubusercontent.com/Servic
     ServiceNow Otto features are available with activation of the ServiceNow Otto for Enterprise Architecture \(EA\) plugin. For more information, see [Install AI plugins in AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-now-assist-feature-plugins.md).
 
 
-**Parent Topic:**[Features and changes by product](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+**Parent Topic:**[Product release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/new-features-changes.md)
+
+## Brazil Patch 4
+
+This release turns off generative AI skills, AI agents, and agentic workflows in Enterprise Architecture by default, so administrators choose which AI assets to turn on.
+
+### What's changed
+
+-   **[AI assets off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/configure-now-assist-ea.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+    The following ServiceNow Otto for Enterprise Architecture assets are off by default:
+
+    -   Skills: ADR doc summarization, Business application insights, Refine text, Diagram change analysis, and Create diagram from image.
+    -   AI agents and agentic workflows: Enterprise Architecture query agent, Enterprise architecture diagrams AI agent, and the Generate enterprise architecture diagram agentic workflow.
+    While a skill is off, options that depend on it aren't displayed in Enterprise Architecture Workspace, such as **Compare versions** and **Import image**. To use Create diagram from image, an administrator must also turn on the ServiceNow AI Lens skill.
+
 
 ## Brazil Patch 1
 

@@ -1,14 +1,14 @@
 ---
 title: Discovery release notes
-description: The ServiceNow Discovery application automatically identifies and maps IT infrastructure across on-premises and cloud environments. It helps organizations maintain an accurate Configuration Management Database \(CMDB\), improve operational visibility, and reduce manual data collection efforts.The Brazil release expands Discovery's monitoring and scanning capabilities with daily performance snapshots for slow-pattern tables, PowerShell 7 support for MID Server configuration, and expanded credential-less scan options.Discovery Admin Workspace continues to centralize Discovery workflows with new certificate discovery capabilities, Kubernetes resource visibility, and integrated Shazzam insights. These updates help administrators manage discovery activities more efficiently without switching between multiple tools and dashboards.Discovery Admin Workspace now offers read-only access for Operator users and domain filtering for IP-based schedules and anomaly detection. Operators are limited in what they can do, while domain filtering limits which data users can see.
+description: The ServiceNow Discovery application automatically identifies and maps IT infrastructure across on-premises and cloud environments. It helps organizations maintain an accurate Configuration Management Database \(CMDB\), improve operational visibility, and reduce manual data collection efforts.The Brazil release expands Discovery's monitoring and scanning capabilities with daily performance snapshots for slow-pattern tables, PowerShell 7 support for MID Server configuration, and expanded credential-less scan options.Discovery Admin Workspace continues to centralize Discovery workflows with new certificate discovery capabilities, Kubernetes resource visibility, and integrated Shazzam insights. These updates help administrators manage discovery activities more efficiently without switching between multiple tools and dashboards.Discovery Admin Workspace now offers read-only access for Operator users and domain filtering for IP-based schedules and anomaly detection. Operators are limited in what they can do, while domain filtering limits which data users can see.Discovery Admin Workspace makes it easier to enter IP address lists in Quick Discovery and to find IP-based Discovery schedules on the Schedules page.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/discovery-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 5
-keywords: [Discovery, Discovery Admin Workspace, Discovery, Discovery Admin Workspace, Discovery, Discovery Admin Workspace]
-breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 6
+keywords: [Discovery, Discovery Admin Workspace, Discovery, Discovery Admin Workspace, Discovery, Discovery Admin Workspace, Discovery, Discovery Admin Workspace]
+breadcrumb: [ITOM Visibility release notes, IT Operations Management release notes, Product release notes]
 ---
 
 # Discovery release notes
@@ -95,7 +95,7 @@ Discovery Admin Workspace now offers read-only access for Operator users and dom
 
 ### What's new
 
--   **Monitor discovery with read-only access**
+-   **[Monitor discovery with read-only access](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/daw-discovery-operator-access.md)**
 
     The `discovery_operator` role gives team members read-only access to Discovery Admin Workspace so they can monitor Discovery health, investigate failures, and validate results. Operators can view schedules, diagnostics, anomaly detection, and IP inventory. They can run an existing schedule with **Discover now** and export data from the IP inventory and available insights. Available insights depend on installed plugins and instance configuration.
 
@@ -113,5 +113,20 @@ Discovery Admin Workspace now offers read-only access for Operator users and dom
 -   **Certificate Inventory and Management dependency**
 
     To use certificate discovery, install the application separately. Until it's installed, the **Certificate Discovery** tab on the Schedules page is disabled, and the certificate discovery tile doesn't appear when you create a new discovery schedule. If the application is already installed, upgrading Discovery Admin Workspace doesn't uninstall it.
+
+
+## Discovery Admin Workspace version 1.24.0
+
+Discovery Admin Workspace makes it easier to enter IP address lists in Quick Discovery and to find IP-based Discovery schedules on the Schedules page.
+
+### What's changed
+
+-   **[Use more IP separators in Quick Discovery](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-admin-workspace-home.md#section_rcb_5mn_xbc)**
+
+    In the **Enter IP list** field, separate IP addresses with commas, spaces, or new lines. You can enter a list or paste one copied from an exported list without reformatting it first. This change applies to Quick Discovery on the Home and Schedules pages and in the Missing compute resources from Discovery report.
+
+-   **[Filter the IP-based Discovery schedule list](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-admin-workspace-schedules.md)**
+
+    Find the IP-based Discovery schedules you need by filtering the schedule list with the condition builder. The filter is available on the **IP-based discovery** tab of the Schedules page. By default, the list shows active schedules that discover configuration items. To include inactive schedules, change or remove the **\[Active\] \[is\] \[true\]** condition.
 
 

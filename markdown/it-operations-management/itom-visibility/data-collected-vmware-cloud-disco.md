@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-11-16"
 reading_time_minutes: 32
 breadcrumb: [Cloud resource discovery references, Data collected by ITOM Visibility, ITOM Visibility reference, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Data collected for VMware Cloud Discovery

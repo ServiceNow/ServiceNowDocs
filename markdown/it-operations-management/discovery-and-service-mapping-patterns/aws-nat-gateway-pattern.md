@@ -11,6 +11,8 @@ last_updated: "2026-06-15"
 reading_time_minutes: 2
 keywords: [Amazon AWS NAT Gateway, AWS NAT Gateway discovery, AWS discovery, AWS patterns]
 breadcrumb: [AWS discovery, Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # AWS NAT Gateway pattern-based discovery

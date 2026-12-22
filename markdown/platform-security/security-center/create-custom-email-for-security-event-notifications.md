@@ -66,7 +66,7 @@ Select the field next to **Send when** label and select **Triggered**.
 
 </td><td>
 
-Create an email template.For instructions on creating an email template, see [Create an email template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_CreateAnEmailTemplate.md).
+Create an email template.For instructions on creating an email template, see .
 
 Enter fields of the event into **Message HTML** by using the `${event_id.FIELD_NAME}`. Here's an example:
 

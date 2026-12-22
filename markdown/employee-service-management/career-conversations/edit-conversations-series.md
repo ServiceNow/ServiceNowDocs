@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Using the Career Conversations application, Career Conversations, Growth Experiences, HR Service Delivery, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Edit a growth conversation series in Career Conversations
@@ -35,15 +37,15 @@ Role required: employee \[sn\_egd\_act.employee\] or manager \[sn\_egd\_act.mana
 
 3.  Use the widget that corresponds to your role within your organization to select the conversation that you want to update.
 
-<table id="choicetable_k4c_xgc_xzb"><thead><tr><th align="left" id="d331412e152">
+<table id="choicetable_k4c_xgc_xzb"><thead><tr><th align="left" id="d337863e154">
 
 Role
 
-</th><th align="left" id="d331412e155">
+</th><th align="left" id="d337863e157">
 
 Widget
 
-</th></tr></thead><tbody><tr><td id="d331412e161">
+</th></tr></thead><tbody><tr><td id="d337863e163">
 
 **Employee**
 
@@ -51,7 +53,7 @@ Widget
 
 Your conversations
 
-</td></tr><tr><td id="d331412e170">
+</td></tr><tr><td id="d337863e172">
 
 **Manager**
 

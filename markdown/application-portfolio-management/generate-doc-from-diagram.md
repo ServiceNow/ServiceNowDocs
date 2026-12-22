@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Exploring Enterprise Architecture Workspace, Enterprise Architecture Workspace, Enterprise Architecture]
+breadcrumb: [Explore, Enterprise Architecture Workspace, Enterprise Architecture]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Exploring generating documents from diagrams
@@ -28,8 +30,6 @@ Generating documents from diagrams helps you to:
 -   Ensure documents are generated from a specific diagram version and capture its associated metadata at the time of creation.
 -   Provides portfolio‑level visibility of diagram‑generated documents
 -   Supports review, approval, and distribution workflows
-
-**Parent Topic:**[Exploring Enterprise Architecture Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-portfolio-management/explore-eaw.md)
 
 **Related topics**  
 

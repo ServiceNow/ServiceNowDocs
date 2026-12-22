@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [monitoring, value, quality score]
 breadcrumb: [Explore, Monitoring and evaluating AI systems, Monitor AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # How monitoring scores contribute to AI value
@@ -33,7 +35,7 @@ A value template uses the quality score only when one exists for the asset. When
 
 ## Setting and tracking value with quality scores
 
-An asset owner selects **Quality Score** as the **Quality type** when creating or editing a value template. The asset owner then tracks the resulting productivity in the Value area, where the value reflects both how often and how well the AI system performs.
+An AI steward or AI product owner selects **Quality Score** as the **Quality type** when creating or editing a value template. They then track the resulting productivity in the Value area, where the value reflects both how often and how well the AI system performs.
 
 For more information about value templates and the dimensions they use, see [Measuring AI systems](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-measuring-ai-impact.md).
 

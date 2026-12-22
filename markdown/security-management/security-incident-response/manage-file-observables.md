@@ -1,24 +1,28 @@
 ---
 title: Manage file observables
-description: Manage file observables provides stringent security measures to store the suspicious files and enables the files type observables for sandbox integration.
+description: Manage file observables provides stringent security measures to store the suspicious files and enables the file type observables for sandbox integration.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/manage-file-observables.html
 release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 2
 breadcrumb: [Manage observables, Managing security incidents and inbound requests, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Manage file observables
 
-Manage file observables provides stringent security measures to store the suspicious files and enables the files type observables for sandbox integration.
+Manage file observables provides stringent security measures to store the suspicious files and enables the file type observables for sandbox integration.
 
 ## Before you begin
 
-Role required: sn\_ti\_malicious\_attachment\_access \(upload\)
+Role required: sn\_ti.malicious\_attachment\_access \(upload\)
 
 Upload the file type observables:
 
@@ -29,7 +33,7 @@ Upload the file type observables:
 
 ## About this task
 
-You can create and view file type observables for a security incident. The suspicious files which are part of the observables are stored in a specific location, which can be accessed by the security analyst to download the file only with a specific role.
+You can create and view file type observables for a security incident. The suspicious files which are part of the observables are stored in a specific location. These files can be accessed by the security analyst to download the file only with a specific role.
 
 ## Procedure
 
@@ -42,19 +46,19 @@ You can create and view file type observables for a security incident. The suspi
 3.  To upload the secure attachments manually:
 
     -   Select **Upload Secure Attachment**.
-    -   On the Upload Secure Attachments, select **Choose file** to upload one or more files. Each file is considered as a single observable record.
+    -   On the Upload Secure Attachments dialog, select **Add file** to upload one or more files. Each file is considered as a single observable record.
     -   Select **Create File Observables** to create the file type observables such as one is the file type and other one is the file hash which is a unique identifier.
     Select the file type observable to process for further integrations such as sandbox, threat lookup. In addition, you can also download the attachments from the file type observable.
 
     **Note:**
 
-    The threat lookup \(VirusTotal\) retrieves the file from the secured attachments for the new file type observables and the following system properties are not applicable for the new file type observables.
+    The threat lookup \(VirusTotal\) retrieves the file from the secured attachments for the new file type observables and the following system properties aren't applicable for the new file type observables.
 
     -   sn\_ti.scan.delete\_attachment\_after\_hash
     -   sn\_ti.scan.use\_file\_hash
     For a quick reference, the file type observable is mapped as a child to the hash observable and hash observable is mapped as a child to file observable.
 
-    If the phishing email attachments are exceeding more than the defined size then the observables are not created. You must modify the system properties to support the larger size files.
+    If the phishing email attachments are exceeding more than the defined size then the observables aren't created. You must modify the system properties to support the larger size files.
 
     |System property|Description|
     |---------------|-----------|

@@ -31,7 +31,7 @@ Installing the latest version of the  will auto-install the Data Privacy Store A
 
 Ensure that you have access to this configuration option if you are configuring regex data patterns for detection and masking. To add a Named Entity Recognition \(NER\) data pattern, you need a valid ServiceNow Vault license. You must also agree to additional terms acknowledging that the capability requires sending your data to a controlled ServiceNow environment.
 
-Role required: now\_assist\_data\_privacy\_admin
+Role required: now\_assist\_data\_privacy\_admin, data\_privacy\_admin
 
 ## Procedure
 
@@ -45,15 +45,15 @@ Role required: now\_assist\_data\_privacy\_admin
 
 4.  In the **Data Channel** field, select the data channel to be used.
 
-<table id="choicetable_ikl_yng_b2c"><thead><tr><th align="left" id="d82765e145">
+<table id="choicetable_ikl_yng_b2c"><thead><tr><th align="left" id="d83681e145">
 
 Channel
 
-</th><th align="left" id="d82765e148">
+</th><th align="left" id="d83681e148">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d82765e154">
+</th></tr></thead><tbody><tr><td id="d83681e154">
 
 **Data Kit**
 
@@ -61,7 +61,7 @@ Description
 
 Data, which AI models are using for evaluation, is sanitized by discovering and de-identifying sensitive data Data Extraction.
 
-</td></tr><tr><td id="d82765e163">
+</td></tr><tr><td id="d83681e163">
 
 **Data Extraction**
 
@@ -69,7 +69,7 @@ Data, which AI models are using for evaluation, is sanitized by discovering and 
 
 Data is sanitized before being sent for model training.
 
-</td></tr><tr><td id="d82765e175">
+</td></tr><tr><td id="d83681e175">
 
 **ServiceNow Otto \(AI Inference\)
 
@@ -79,7 +79,7 @@ Data is sanitized before being sent for model training.
 
 Data is sanitized before being sent from the  to the LLMs to help prevent plain text sensitive data from reaching any LLMs.
 
-</td></tr><tr><td id="d82765e194">
+</td></tr><tr><td id="d83681e194">
 
 **ServiceNow Otto \(Conversational\)**
 

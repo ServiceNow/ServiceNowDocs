@@ -1,49 +1,86 @@
 ---
 title: Configure users and roles
-description: Add and manage role to a user group to grant its members the corresponding permissions in Control Tower.
+description: Add users to or remove users from a persona user group to change the access that they have in Super Intelligence Control Tower.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/configure-users-and-roles.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
-reading_time_minutes: 1
+last_updated: "2026-12-02"
+reading_time_minutes: 2
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
-breadcrumb: [Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+breadcrumb: [Configuring users and roles, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Configure users and roles
 
-Add and manage role to a user group to grant its members the corresponding permissions in Control Tower.
+Add users to or remove users from a persona user group to change the access that they have in Super Intelligence Control Tower.
 
 ## Before you begin
 
-Role required: admin
+The **com.glide.role\_management.provision.enabled** system property must be set to true so that membership changes are allowed. The property is false by default, and only a user with the security\_admin role can change it.
 
-Confirm the following:
+Role required: user\_admin or admin
 
--   The role you want to assign must already exist in the system.
--   Identify which user group requires the role — AI Stewards, AI Product Owners, or AI Risk and Compliance Managers.
+## About this task
+
+Each persona in Control Tower has its own user group, so a person gets a persona's access by belonging to its group. Control Tower admins change membership. For descriptions of the personas and their user groups, see [Configuring users and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-users-and-roles.md).
 
 ## Procedure
 
-1.  Navigate to **Settings** &gt; **Users and roles**.
+1.  Navigate to **All** &gt; **Super Intelligence Control Tower** &gt; **Home** &gt; **Settings** &gt; **Users and roles**.
 
-    The Users and roles page displays AI Stewards, AI Product Owners, or AI Risk and Compliance Managers user groups with their current user and role counts.
+    The Users and roles page displays a card for each user group, with its current user and role counts.
 
-2.  To add a user, select **Add users**.
+2.  Change the membership of a user group.
 
-    1.  Select the user from the list to add.
+    To add a person, choose the group that matches the work they do. A person can belong to more than one group, and their access combines.
 
-    2.  Select **Add** to add the user.
+    |If the person needs to|Add them to this group|
+    |----------------------|----------------------|
+    |Set up Control Tower, connect AI platforms, and manage users|Control Tower Admin|
+    |Author policies, approve AI assets, and work security findings|AI Stewards|
+    |Follow governance posture and the value of AI, with read-only access|AI Executive|
+    |Keep the records for the AI systems that they own up to date|AI product owners|
+    |Manage AI risk assessments and compliance|AI Risk and Compliance Managers, plus one of the other groups so that they can open Control Tower|
 
-3.  To manage the users in the group, select **View group details**.
+<table id="choicetable_change_membership"><thead><tr><th align="left" id="d383949e216">
 
-    1.  Select the user from the list to add or remove.
+Scenario
 
-    2.  Select **Add** user to add or **Remove from group** to remove.
+</th><th align="left" id="d383949e219">
 
-        **Note:** You can't remove yourself from the group.
+Steps
+
+</th></tr></thead><tbody><tr><td id="d383949e225">
+
+**Adding users**
+
+</td><td>
+
+1.  On the card for the user group, select **Add users**.
+2.  Select the check box next to each user that you want to add.
+3.  Select **Add**.
 
 
-**Parent Topic:**[Configuring Super Intelligence Control Tower](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring.md)
+</td></tr><tr><td id="d383949e252">
+
+**Removing users**
+
+</td><td>
+
+1.  On the card for the user group, select **View group details**.
+2.  Select the check box next to each user that you want to remove. Another user must remove your own membership.
+3.  Select **Remove from group**.
+4.  In the confirmation dialog box, select **Remove**.
+
+
+</td></tr></tbody>
+</table>
+## Result
+
+A message confirms that the change started. The group's membership updates when processing finishes.
+
+**Parent Topic:**[Configuring users and roles](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aict-configuring-users-and-roles.md)
 

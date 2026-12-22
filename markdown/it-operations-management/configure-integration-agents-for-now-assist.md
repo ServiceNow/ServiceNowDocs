@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/configure-integration-agents-for-now-assist.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 8
-keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, AWS CloudWatch MCP, AWS CloudWatch API, Datadog, Dynatrace, Google Cloud, Google Gemini Cloud Assist agent, Google Gemini Cloud Assist skill, Kentik, LogicMonitor, Microsoft Azure, New Relic, Prometheus, SolarWinds, Splunk, ThousandEyes, AIOps AI specialist, Analyze alert impact agentic workflow]
+last_updated: "2026-12-11"
+reading_time_minutes: 10
+keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, AWS CloudWatch API, AWS CloudWatch MCP, Datadog, Dynatrace, Google Cloud, Google Gemini Cloud Assist agent, Google Gemini Cloud Assist skill, Kentik, LogicMonitor, Meraki, Microsoft Azure, New Relic, Prometheus, SolarWinds, Splunk, ThousandEyes, AIOps AI specialist, Analyze alert impact agentic workflow]
 breadcrumb: [Configure, ITOM AIOps, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Configure observability tool connections for ITOM AI
@@ -23,96 +25,13 @@ Before configuring the connections, you must do the following:
 -   [Integrate third-party alerts with Event Management \[KB2113973\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2113973).
 -   Gather the connection and credential information for the observability tool, as listed in the following tables.
 
+**Note:**
+
+The analyze alert impact agentic workflow supports all observability tools listed on this page except Meraki. The AIOps AI specialist supports all listed tools except Kentik.
+
 Role required: connection\_admin and credential\_admin
 
-## AWS CloudWatch MCP
-
-<table id="table_i2t_5th_gjc"><thead><tr><th>
-
-Connection information
-
-</th><th>
-
-Value
-
-</th></tr></thead><tbody><tr><td>
-
-Agent name
-
-</td><td>
-
-AWS CloudWatch MCP Server Agent
-
-</td></tr><tr><td>
-
-Overview of data returned
-
-</td><td>
-
-Alarm details, metric trend analysis, CloudWatch logs \(anomalies, error patterns, log insights queries\), CMDB resource context, correlated service metrics, and root cause analysis with recommended next steps
-
-</td></tr><tr><td>
-
-Credential &amp; Connection Alias name
-
-</td><td>
-
-AWS CloudWatch MCP server
-
-</td></tr><tr><td>
-
-Connection type
-
-</td><td>
-
-MCP
-
-</td></tr><tr><td>
-
-Returned data type
-
-</td><td>
-
-APM
-
-</td></tr><tr><td>
-
-Connection URL
-
-</td><td>
-
-`https://your-mcp-server-host/mcp`
-
- Use this URL if you deployed the CloudWatch MCP server using a MID Server instead of a publicly exposed EC2 instance. For more information about deploying the MCP server, see the [AWS CloudWatch MCP Server — MID Server Deployment Guide \[KB3030674\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3030674) article in the Now Support Knowledge Base.
-
-</td></tr><tr><td>
-
-Required credentials
-
-</td><td>
-
--   AWS access key ID
--   AWS secret access key
-
-</td></tr><tr><td>
-
-Required scope
-
-</td><td>
-
-AWS IAM permissions:
-
- -   `cloudwatch:Describe*`
--   `cloudwatch:Get*`
--   `cloudwatch:List*`
--   `logs:Describe*`
--   `logs:Get*`
--   `logs:StartQuery`
--   `logs:StopQuery`
--   `logs:GetQueryResults`
-
-</td></tr></tbody>
-</table>## AWS CloudWatch API
+## AWS CloudWatch API
 
 <table id="table_aws_api_gjc"><thead><tr><th>
 
@@ -129,6 +48,14 @@ Agent name
 </td><td>
 
 AWS CloudWatch API Agent
+
+</td></tr><tr><td>
+
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
 
 </td></tr><tr><td>
 
@@ -153,6 +80,14 @@ Connection type
 </td><td>
 
 API \(MCP fallback mechanism\)
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -213,6 +148,109 @@ AWS IAM permissions:
 -   `logs:GetQueryResults`
 
 </td></tr></tbody>
+</table>## AWS CloudWatch MCP
+
+<table id="table_i2t_5th_gjc"><thead><tr><th>
+
+Connection information
+
+</th><th>
+
+Value
+
+</th></tr></thead><tbody><tr><td>
+
+Agent name
+
+</td><td>
+
+AWS CloudWatch MCP Server Agent
+
+</td></tr><tr><td>
+
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
+Overview of data returned
+
+</td><td>
+
+Alarm details, metric trend analysis, CloudWatch logs \(anomalies, error patterns, log insights queries\), CMDB resource context, correlated service metrics, and root cause analysis with recommended next steps
+
+</td></tr><tr><td>
+
+Credential &amp; Connection Alias name
+
+</td><td>
+
+AWS CloudWatch MCP server
+
+</td></tr><tr><td>
+
+Connection type
+
+</td><td>
+
+MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Optional. For deployment steps, see the [AWS CloudWatch MCP Server — MID Server Deployment Guide \[KB3030674\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3030674) article in the Now Support Knowledge Base.
+
+</td></tr><tr><td>
+
+Returned data type
+
+</td><td>
+
+APM
+
+</td></tr><tr><td>
+
+Connection URL
+
+</td><td>
+
+`https://your-mcp-server-host/mcp`
+
+ Use this URL if you deployed the CloudWatch MCP server using a MID Server instead of a publicly exposed EC2 instance. For more information about deploying the MCP server, see the [AWS CloudWatch MCP Server — MID Server Deployment Guide \[KB3030674\]](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3030674) article in the Now Support Knowledge Base.
+
+</td></tr><tr><td>
+
+Required credentials
+
+</td><td>
+
+-   AWS access key ID
+-   AWS secret access key
+
+</td></tr><tr><td>
+
+Required scope
+
+</td><td>
+
+AWS IAM permissions:
+
+ -   `cloudwatch:Describe*`
+-   `cloudwatch:Get*`
+-   `cloudwatch:List*`
+-   `logs:Describe*`
+-   `logs:Get*`
+-   `logs:StartQuery`
+-   `logs:StopQuery`
+-   `logs:GetQueryResults`
+
+</td></tr></tbody>
 </table>## Datadog
 
 <table id="table_usq_mvh_gjc"><thead><tr><th>
@@ -230,6 +268,14 @@ Agent name
 </td><td>
 
 Datadog APM MCP Server Agent
+
+</td></tr><tr><td>
+
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
 
 </td></tr><tr><td>
 
@@ -254,6 +300,14 @@ Connection type
 </td><td>
 
 MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -322,6 +376,14 @@ Dynatrace MCP Server Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -343,6 +405,14 @@ Connection type
 </td><td>
 
 MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -376,15 +446,13 @@ Required scope
 
 </td><td>
 
-IAM policy and group assignment that allows the following scopes:
+The platform token must include the following scopes. The user who creates the token must also belong to a group with an IAM policy that grants the same permissions.
 
- -   `ai:operator:execute`
--   `davis-copilot:nl2dql:execute`
+ -   `davis-copilot:nl2dql:execute`
 -   `davis-copilot:dql2nl:execute`
 -   `davis-copilot:conversations:execute`
 -   `davis:analyzers:read`
 -   `davis:analyzers:execute`
--   `document:documents:read`
 -   `mcp-gateway:servers:invoke`
 -   `mcp-gateway:servers:read`
 -   `storage:buckets:read`
@@ -433,6 +501,14 @@ Gemini Cloud Assist A2A Investigation Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -454,6 +530,14 @@ Connection type
 </td><td>
 
 Agent-to-agent
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -514,6 +598,14 @@ Kentik analysis AI agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -535,6 +627,14 @@ Connection type
 </td><td>
 
 API
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -592,6 +692,14 @@ LogicMonitor API Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -613,6 +721,14 @@ Connection type
 </td><td>
 
 API
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -649,6 +765,110 @@ Required scope
 LogicMonitor API v3 read-only access: Devices \(view\), Alerts \(view\), Dashboards/Metrics \(view\), Collectors \(view\), SDTs \(view\), Device Groups \(view\). The API token inherits the creating user's role. Any user with the default read-only or administrator role has sufficient access.
 
 </td></tr></tbody>
+</table>## Meraki
+
+**Note:** To let the AIOps AI specialist investigate Meraki alerts, you must also add your Meraki source name to the list of eligible alert sources. See [Add a custom alert source name](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/add-custom-alert-source-names.md).
+
+<table id="table_dg1_dlh_dlc"><thead><tr><th>
+
+Connection information
+
+</th><th>
+
+Value
+
+</th></tr></thead><tbody><tr><td>
+
+Agent name
+
+</td><td>
+
+Meraki MCP Agent
+
+</td></tr><tr><td>
+
+Supported AI capabilities
+
+</td><td>
+
+AIOps AI specialist
+
+</td></tr><tr><td>
+
+Overview of data returned
+
+</td><td>
+
+Read-only Meraki Dashboard API data on network health, such as device status, uplink loss and latency, switch port status, wireless performance, and VPN tunnel status. Also includes network events, configuration changes, and firmware upgrade status.
+
+</td></tr><tr><td>
+
+Credential &amp; Connection Alias name
+
+</td><td>
+
+Meraki MCP Connection
+
+</td></tr><tr><td>
+
+Connection type
+
+</td><td>
+
+MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
+
+</td></tr><tr><td>
+
+Returned data type
+
+</td><td>
+
+NPM
+
+</td></tr><tr><td>
+
+Connection URL
+
+</td><td>
+
+`https://mcp.meraki.com/mcp`
+
+</td></tr><tr><td>
+
+Required credentials
+
+</td><td>
+
+-   Authorization value: Meraki Dashboard API key prefixed with `Bearer`. For example, `Bearer <api-key>`.
+-   Header name: `Authorization`.
+
+</td></tr><tr><td>
+
+Required scope
+
+</td><td>
+
+The API key inherits the permissions of the Meraki Dashboard admin who generated it. The admin needs at least organization-level read-only access to each organization they want to investigate.
+
+ Network-scoped admins can't retrieve organization-wide data such as uplink, VPN, and change log information.
+
+</td></tr><tr><td>
+
+Required Meraki settings
+
+</td><td>
+
+Dashboard API access enabled for the Meraki organization.
+
+</td></tr></tbody>
 </table>## Microsoft Azure
 
 <table id="table_pry_z4z_1kc"><thead><tr><th>
@@ -666,6 +886,14 @@ Agent name
 </td><td>
 
 Azure Monitor MCP Agent
+
+</td></tr><tr><td>
+
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
 
 </td></tr><tr><td>
 
@@ -690,6 +918,14 @@ Connection type
 </td><td>
 
 MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -757,6 +993,14 @@ New Relic MCP Server Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -778,6 +1022,14 @@ Connection type
 </td><td>
 
 MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -834,6 +1086,14 @@ Prometheus API Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -855,6 +1115,14 @@ Connection type
 </td><td>
 
 API
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Required
 
 </td></tr><tr><td>
 
@@ -911,6 +1179,14 @@ SolarWinds analysis AI agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -932,6 +1208,14 @@ Connection type
 </td><td>
 
 API
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Required
 
 </td></tr><tr><td>
 
@@ -988,6 +1272,14 @@ Splunk MCP Server Agent
 
 </td></tr><tr><td>
 
+Supported AI capabilities
+
+</td><td>
+
+Analyze alert impact agentic workflow and AIOps AI specialist
+
+</td></tr><tr><td>
+
 Overview of data returned
 
 </td><td>
@@ -1009,6 +1301,14 @@ Connection type
 </td><td>
 
 MCP
+
+</td></tr><tr><td>
+
+MID Server support
+
+</td><td>
+
+Not supported
 
 </td></tr><tr><td>
 
@@ -1053,9 +1353,11 @@ For Splunk token generation:
 |Connection information|Value|
 |----------------------|-----|
 |Agent name|ThousandEyes MCP Server Agent|
+|Supported AI capabilities|Analyze alert impact agentic workflow and AIOps AI specialist|
 |Overview of data returned|Test configuration and status, aggregated metrics \(response time, packet loss, latency, jitter, throughput, availability\), metric anomalies with deviation analysis, network events and routing changes, ISP/network outages with provider and ASN details, hop-by-hop path visualization, and root cause analysis with ranked probable causes and recommended next steps|
 |Credential &amp; Connection Alias name|ThousandEyes MCP Connection|
 |Connection type|MCP|
+|MID Server support|Not supported|
 |Returned data type|NPM|
 |Connection URL|`https://api.thousandeyes.com/mcp`|
 |Required credentials|API key prefixed with `Bearer`. For example, `Bearer <api-key>`.|
@@ -1071,8 +1373,12 @@ For Splunk token generation:
 
     Your connection appears in the **Connections** tab.
 
+6.  Turn on the AI agent associated with the connection and credential.
+    1.  Navigate to **AI Agent Studio** &gt; **Create and manage**.
+    2.  On the **AI agents** tab, select the relevant AI agent.
+    3.  On the **Select channels and status** page, turn on **This agent is active** and select **Save and test**.
 
-The configured connections are now available tothe AIOps AI specialist and the analyze alert impact agentic workflow. For more information, see[AIOps AI Specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md) and [Analyze alert impact agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/now-assist-itom-agentic-aia.md).
+The configured connections are now available tothe AIOps AI specialist and the analyze alert impact agentic workflow. For more information, see[AIOps AI specialist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/ai-specialist-aiops-overview.md) and [Analyze alert impact agentic workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/event-management/now-assist-itom-agentic-aia.md).
 
 **Parent Topic:**[Configuring Service Operations Workspace for ITOM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-sow-itom.md)
 

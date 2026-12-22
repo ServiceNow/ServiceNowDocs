@@ -23,7 +23,7 @@ AI Workflow Factory Prime enables you to discover, build, run, and extend on the
 
 ## Discover
 
--   **[Automation Center](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/automation-center-landing-page.md)**
+-   ****
 
     Use the ServiceNow Automation Center application to govern your end-to-end multi-vendor automation life cycles from one place. By using real-time dashboards, you can manage and measure the health of the automation and prevent automation failures across multiple vendors​.
 

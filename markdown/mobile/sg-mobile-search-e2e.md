@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/mobile/sg-mobile-search-e2e.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-10"
 reading_time_minutes: 3
 breadcrumb: [Configure search criteria, Global search, Launcher screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Create a search configuration
@@ -146,7 +148,9 @@ Whether photo search is available for your search bar. If the **glide.sg.image\_
 
 18. Repeat steps 9–12 to add item configurations for additional record types if you plan to include multiple tables in your search.
 
-19. Click **Save** when you have finished adding item configurations.
+19. Select **Save** when you have finished adding item configurations.
+
+    When the item configurations are added, you can view them in the Item configuration \[sys\_sg\_master\_item\] table.
 
 
 **Parent Topic:**[Configure search criteria](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/sg-create-custom-search.md)

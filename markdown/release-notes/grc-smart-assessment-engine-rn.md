@@ -1,14 +1,14 @@
 ---
 title: Smart Assessment Engine release notes
-description: The ServiceNow Smart Assessment Engine application enables you to create customizable assessment templates with instructions and questions to gather information from assessors.Smart Assessment Engine, version 23.0, introduces a centralized question bank, assessment delegation, question-level change history, and UX enhancements.
+description: The ServiceNow Smart Assessment Engine application enables you to create customizable assessment templates with instructions and questions to gather information from assessors.Smart Assessment Engine, version 23.0, introduces a centralized question bank, assessment delegation, question-level change history, and UX enhancements.ServiceNow Otto for Smart Assessment Engine \(SAE\), version 23.4.2, turns off the Smart Assessment Response Assist skill by default. An administrator must turn on the skill before it can be used on a template category.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/grc-smart-assessment-engine-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 3
-keywords: [smart assessment engine, smart assessment engine, question bank, delegation, change history]
-breadcrumb: [Governance, Risk, and Compliance release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 4
+keywords: [smart assessment engine, smart assessment engine, question bank, delegation, change history, smart assessment engine, ServiceNow Otto, Smart Assessment Response Assist, AI skills, template category]
+breadcrumb: [Governance, Risk, and Compliance release notes, Product release notes]
 ---
 
 # Smart Assessment Engine release notes
@@ -68,4 +68,17 @@ Smart Assessment Engine, version 23.0, introduces a centralized question bank, a
     -   [Drop-down list question](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/sae-q-drop-down-create.md) — With Smart Assessment Designer version 23.0.5, reopening a drop-down list question now shows all response options again, not just the ones you previously selected.
     -   [Reference question search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/sae-respond-to-asmnt.md) — With Smart Assessment Core version 23.0.2, for single-select and multi-select reference questions, when a table has more than 10 matching records, select the search icon to browse the full set. This replaces the default behavior of showing only the first 10 records.
     -   [Default focus when opening or reopening an assessment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/sae-respond-to-asmnt.md) — With Smart Assessment Core version 23.0.2, the view defaults to the assessment instructions, if configured, or the first question of the first section or subsection. This applies even if you, a collaborator, or response automation has already answered later questions.
+
+## December 2026
+
+ServiceNow Otto for Smart Assessment Engine \(SAE\), version 23.4.2, turns off the Smart Assessment Response Assist skill by default. An administrator must turn on the skill before it can be used on a template category.
+
+### What's changed
+
+-   **[Smart Assessment Response Assist skill turned off by default](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/activate-smart-assessment-response-assist-skill.md)**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
+    In ServiceNow Otto for Smart Assessment Engine \(SAE\), this applies to the Smart Assessment Response Assist skill. Previously, the skill was active after installation. To use the skill, an administrator must turn it on, and then select the **Is AI response enabled** option on each template category that uses it. You can't select this option on a template category while the skill is turned off.
+
 

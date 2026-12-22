@@ -8,7 +8,7 @@ topic_type: topic
 last_updated: "2026-04-06"
 reading_time_minutes: 1
 keywords: [claim summarization, NACM, AI Summary Card, claim workspace, claim summary, Now Assist, financial services]
-breadcrumb: [Financial Services Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Financial Services Operations release notes, Product release notes]
 ---
 
 # Financial Services Operations Core release notes

@@ -9,6 +9,8 @@ last_updated: "2026-10-05"
 reading_time_minutes: 4
 keywords: [inherent risk, control effectiveness, residual risk, risk rollup, rating bands, AI Risk and Compliance]
 breadcrumb: [Reference, Managing risk and compliance, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # AI risk score calculation reference

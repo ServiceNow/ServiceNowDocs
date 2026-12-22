@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [DMS integration, SOAP API, repair claims, warranty claims, data mapping]
 breadcrumb: [DMS integration, Integrate, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Set up inbound DMS integration

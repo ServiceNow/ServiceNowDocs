@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Third-party data integration for CSM, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure third-party data integration for CSM
@@ -26,7 +28,7 @@ Role required: admin
 
     2.  Follow the setup instructions specific to the spoke.
 
-        For example, for the Salesforce spoke, follow the instructions in the [Set up Salesforce spoke](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/setup-sf-spk.md) topic.
+        For example, for the Salesforce spoke, follow the instructions in the Set up Salesforce spoke topic.
 
 2.  Identify the spoke action that retrieves the desired third-party data.
 

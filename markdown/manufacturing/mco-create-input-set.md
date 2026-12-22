@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Set up Sales promotion, Configure, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create promotion questionnaire
@@ -52,7 +54,7 @@ Application
 
 </td><td>
 
-Configuration record details. You can’t edit the application.**Note:** To learn more about the Application file, see .
+Configuration record details. You can’t edit the application.**Note:** To learn more about the Application file, see [Application files](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationFiles.md).
 
 </td></tr></tbody>
 </table>6.  Select **Save**.

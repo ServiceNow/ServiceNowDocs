@@ -1,5 +1,5 @@
 ---
-title: Enable Now Assist Guardian in AI Agent Studio
+title: Enable AI Guardian for AI agents
 description: Identify and block offensive messages that are sent by human agents automatically by enabling AI Guardian in AI agents. With this capability, you can help reduce your agentic workflow or test from being exposed to harmful content.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/aia-guardian-new.html
@@ -10,7 +10,7 @@ reading_time_minutes: 1
 breadcrumb: [AI Agent Studio settings, Configure AI Agent Studio, AI Agent Studio, AI agents and agentic workflows, Enable AI Experiences]
 ---
 
-# Enable Now Assist Guardian in AI Agent Studio
+# Enable AI Guardian for AI agents
 
 Identify and block offensive messages that are sent by human agents automatically by enabling AI Guardian in AI agents. With this capability, you can help reduce your agentic workflow or test from being exposed to harmful content.
 
@@ -20,11 +20,11 @@ Role required: admin
 
 ## About this task
 
-The AI Guardian, which is a ServiceNow AI Platform capability in the Now Assist panel, is a set of guardrails that are designed to intercept and mitigate offensive, sensitive, or security-related issues that may arise during interactions with the Now Assist application.
+The AI Guardian, which is a ServiceNow AI Platform capability in the ServiceNow Otto panel, is a set of guardrails that are designed to intercept and mitigate offensive, sensitive, or security-related issues that may arise during interactions with the ServiceNow Otto application.
 
 For example, let's say that AI Guardian detects an offensive message in the execution plan of an agentic workflow. When you try to trigger the plan or test it, AI Guardian can step in to terminate the plan or test because it detected harmful content at the first step of the execution plan.
 
-For more information about the different guardrails, see Now Assist Guardian.
+For more information about the different guardrails, see [AI Guardian](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-guardian.md).
 
 ## Procedure
 

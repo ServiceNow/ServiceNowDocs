@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Manage, Workplace Core, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing workplace tasks
@@ -56,7 +58,7 @@ You can save a Workplace Core workplace task checklist as a template for easy re
 -   **[Configure a workplace task signing template](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/configure-workplace-pdf-document-template-wsd.md)**  
 Configure a signing template that you want to make available for signing the completed Workplace Core workplace tasks. You can configure the default signing template available with the application or create a new template.
 -   **[Create planned task definitions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/create-planned-task-definitions-wsd.md)**  
-Create planned task definitions in Workplace Core to help workplace managers easily generate tasks that are often repeated and independent of shifts such as cleaning coffee vending machines or cleaning floors. You can quickly specify the task details and the frequency at which the task is to be performed.
+Create planned task definitions in Workplace Core to help workplace managers generate recurring, shift-independent tasks such as cleaning coffee machines or floors. Specify the task details and the frequency at which the task is performed.
 -   **[Generate planned workplace tasks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/generate-planned-workplace-tasks-wsd.md)**  
 Using planned task definitions in Workplace Core to create planned tasks independent of shifts for recurring activities. For example, you can generate tasks for a selected number of days for cleaning all floors and buildings at midnight every day.
 -   **[Create an ad hoc workplace task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/workplace-core/create-adhoc-workplace-task-wsd.md)**  
@@ -77,7 +79,7 @@ Apply the archival policy for Workplace Core to archive old table records.
 
 [Import your workspaces data from an Excel spreadsheet]()
 
-[]()
+[Add a space type configuration]()
 
 [Configure a workplace card]()
 

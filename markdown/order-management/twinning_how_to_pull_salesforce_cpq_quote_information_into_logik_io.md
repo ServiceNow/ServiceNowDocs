@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-03-12"
 reading_time_minutes: 2
 breadcrumb: [ServiceNow CPQ integration with Salesforce B2B Commerce, ServiceNow CPQ with other apps, Integrate, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Twinning: pulling Salesforce CPQ quote information into ServiceNow CPQ
@@ -47,4 +49,6 @@ In the SFDC CPQ quote object \(SBQQ\_Quote\_c\), confirm that there is a field s
 When a user transitions from a SFDC quote into ServiceNow CPQ, the new field in ServiceNow CPQ, &lt;someName&gt;, will be populated with the data that SBQQ Quote\_c. &lt;someName&gt;LGK\_c stored in SFDC.
 
 In Salesforce, the ReferencedFields field set is a custom field set that can be created on the Quote, Quote Line, and Quote Line Group objects. For more information, see [SFDC: ReferencedFields Field Set in Salesforce CPQ](https://help.salesforce.com/s/articleView?id=000382259&type=1).
+
+**Parent Topic:**[ServiceNow CPQ integration with Salesforce B2B Commerce](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/logik_io_integration_with_salesforce_b2b_commerce.md)
 

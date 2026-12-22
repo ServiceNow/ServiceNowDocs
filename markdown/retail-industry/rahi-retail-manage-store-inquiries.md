@@ -1,5 +1,5 @@
 ---
-title: Manage store inquiries
+title: Create and manage store inquiries
 description: Manage your store inquiry cases by creating, managing, and resolving them by using the retail portal, CRM Workspace, or mobile app.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/retail-industry/rahi-retail-manage-store-inquiries.html
@@ -8,9 +8,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Manage store inquiries
+# Create and manage store inquiries
 
 Manage your store inquiry cases by creating, managing, and resolving them by using the retail portal, CRM Workspace, or mobile app.
 

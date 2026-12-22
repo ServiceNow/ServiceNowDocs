@@ -17,8 +17,6 @@ Arc builds ServiceNow apps for you with the Now SDK, from planning the app to in
 
 Arc includes the ServiceNow App Development skill, which it uses when you ask Arc to create, build, or change an app.
 
-**Note:** App development isn't supported on Windows.
-
 ## How Arc builds an app
 
 1.  Arc shows you a build plan and waits for your approval before it creates any files.

@@ -1,5 +1,5 @@
 ---
-title: Create or modify the people involved for a safety incident on the Mobile Agent app
+title: Create or modify people involved for an incident on Mobile Agent app
 description: Add a person involved or modify the information of an existing person involved in a safety incident using the Mobile Agent app.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/health-and-safety/hs-create-modify-peope-involved-incident-mobile-agent.html
@@ -7,12 +7,14 @@ release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 1
 breadcrumb: [Manage Health and Safety incident using the Mobile Agent app, Mobile experience for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Create or modify the people involved for a safety incident on the Mobile Agent app
+# Create or modify people involved for an incident on Mobile Agent app
 
 Add a person involved or modify the information of an existing person involved in a safety incident using the Mobile Agent app.
 
@@ -40,7 +42,7 @@ Role required: sn\_ohs\_im.manager, sn\_ohs\_im.agent
 
 6.  On the form, fill in the details.
 
-    For more details on field description, see [Inspection schedule form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-risk-management/hs-inspection-schedule-form.md).
+    For more information on field descriptions, see [People Involved form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety-incident-management/hs-people-involved-form.md).
 
 7.  Tap **Submit**.
 

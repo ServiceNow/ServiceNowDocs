@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Emergency Outreach, Emergency Response Management, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Send notifications for daily health verification
@@ -43,15 +45,15 @@ Role required: sn\_imt\_checkin.checkin\_admin or admin
 
 4.  On the **When to run** tab, specify when the outreach should be sent.
 
-<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d194080e168">
+<table id="eo-table-when-to-run"><thead><tr><th align="left" id="d197867e170">
 
 Option
 
-</th><th align="left" id="d194080e171">
+</th><th align="left" id="d197867e173">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d194080e177">
+</th></tr></thead><tbody><tr><td id="d197867e179">
 
 **To send the notification on demand**
 
@@ -59,7 +61,7 @@ Action
 
 Keep the default **Mode** value of **None**. The outreach is sent when you select **Send Notification**.
 
-</td></tr><tr><td id="d194080e195">
+</td></tr><tr><td id="d197867e197">
 
 **To schedule the notification**
 
@@ -84,15 +86,15 @@ The outreach messages reference a send time based on the time zone of the user s
 
 5.  Identify who will receive the outreach notification through either the Emergency Outreach or Safe Workplace application.
 
-<table id="choicetable_mxq_4sk_jmb"><thead><tr><th align="left" id="d194080e302">
+<table id="choicetable_mxq_4sk_jmb"><thead><tr><th align="left" id="d197867e304">
 
 App
 
-</th><th align="left" id="d194080e305">
+</th><th align="left" id="d197867e307">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d194080e311">
+</th></tr></thead><tbody><tr><td id="d197867e313">
 
 **Emergency Outreach standalone**
 
@@ -100,7 +102,7 @@ Action
 
 On the Select targeted audience tab, select the combination of users to send the outreach notification to. Choose from user lists, groups, departments, locations, or other search filters such as building, cost center, or country code.
 
-</td></tr><tr><td id="d194080e326">
+</td></tr><tr><td id="d197867e328">
 
 **Safe Workplace**
 
@@ -117,15 +119,15 @@ On the Safe Workplace **Audience** tab, select the name of the audience to send 
 
 8.  On the **Content configuration** tab, specify how to send the outreach notification.
 
-<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d194080e383">
+<table id="choicetable_frh_152_jmb"><thead><tr><th align="left" id="d197867e385">
 
 Option
 
-</th><th align="left" id="d194080e386">
+</th><th align="left" id="d197867e388">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d194080e392">
+</th></tr></thead><tbody><tr><td id="d197867e394">
 
 **Disable the email notification**
 
@@ -133,7 +135,7 @@ Action
 
 Clear the **Email** check box.
 
-</td></tr><tr><td id="d194080e404">
+</td></tr><tr><td id="d197867e406">
 
 **Select a different notification**
 
@@ -141,7 +143,7 @@ Clear the **Email** check box.
 
 Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon to look up a notification\) and select **Daily Health Verification**.
 
-</td></tr><tr><td id="d194080e423">
+</td></tr><tr><td id="d197867e425">
 
 **Review and edit the introductory message**
 
@@ -149,7 +151,7 @@ Click the lookup icon \(\[Omitted image "icon-lookup.png"\] Alt text: Click icon
 
 Modify the subject and body. The notification includes the link to the daily health verification form that the user can submit in the instance or mobile app.
 
-</td></tr><tr><td id="d194080e435">
+</td></tr><tr><td id="d197867e437">
 
 **Send a mobile push notification**
 
@@ -162,7 +164,7 @@ The check box is active if the ServiceNow NowMobile App Screens and Applet Launc
 2.  Modify the push message text as desired.
  Push notifications use the ServiceNow Request Application notification device. When mobile application is registered to an instance, this notification device is automatically created in the user's notification preferences. Ensure that this device is active for the users that you want to receive the push notification.
 
-</td></tr><tr><td id="d194080e465">
+</td></tr><tr><td id="d197867e467">
 
 **Send an SMS notification**
 
@@ -178,7 +180,7 @@ The check box is active if the ServiceNow NowMobile App Screens and Applet Launc
 
  SMS reply options are dynamically populated from the Response Options table \[sn\_imt\_checkin\_response\_option\].
 
-</td></tr><tr><td id="d194080e506">
+</td></tr><tr><td id="d197867e508">
 
 **Use a custom notification channel**
 

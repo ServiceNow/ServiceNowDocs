@@ -1,6 +1,6 @@
 ---
 title: Delete a client access policy
-description: Remove a client access policy and the access to tools that it grants a client.
+description: In Super Intelligence Control Tower, remove a client access policy and the access to tools that it grants a client.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-gw-delete-client-access-policy.html
 release: brazil
@@ -9,11 +9,13 @@ last_updated: "2026-10-26"
 reading_time_minutes: 1
 keywords: [client access policy, delete policy, access management]
 breadcrumb: [Control client access, Configure, AI Gateway, Configure, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+solution_area_id: SOLU014
+solution_area: Platform
 ---
 
 # Delete a client access policy
 
-Remove a client access policy and the access to tools that it grants a client.
+In Super Intelligence Control Tower, remove a client access policy and the access to tools that it grants a client.
 
 ## Before you begin
 

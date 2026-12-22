@@ -35,7 +35,7 @@ Grant types such as client credentials and JWT bearer grant aren’t supported w
 
 ## Personal authentication dashboard
 
-Use your personal credentials to connect to third-party integrations. View, authenticate, revoke, and renew your personal authentications through a single interface. For more information, see [Using the Personal Authentication dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/personal-auth-dashboard.md).
+Use your personal credentials to connect to third-party integrations. View, authenticate, revoke, and renew your personal authentications through a single interface. For more information, see .
 
 **Note:** The personal authentication dashboard can only be accessed by users who are assigned to the role: `sn_personal_auth.personal_auth_user`
 

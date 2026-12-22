@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Analytics and reporting for public sector digital services, PSDS Analytics and reporting]
 breadcrumb: [Public Sector Digital Services \(PSDS\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Analytics and Reporting Solutions for Public Sector Digital Services

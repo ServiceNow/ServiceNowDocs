@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Configuring AI search, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Map AI search results with guidance inputs in Recommended Actions
@@ -54,15 +56,15 @@ Role required: sn\_nb\_action.next\_best\_action\_author, admin
 
 7.  Configure the AI search result type.
 
-<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d41988e226">
+<table id="choicetable_dwg_dbj_zyb"><thead><tr><th align="left" id="d43013e228">
 
 Option
 
-</th><th align="left" id="d41988e229">
+</th><th align="left" id="d43013e231">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d41988e235">
+</th></tr></thead><tbody><tr><td id="d43013e237">
 
 **Map genius result: No**
 
@@ -73,7 +75,7 @@ Steps
 
 This field shows all the source tables mapped to the search profile of your search application configuration.
 
-</td></tr><tr><td id="d41988e264">
+</td></tr><tr><td id="d43013e266">
 
 **Map genius result: Yes**
 
@@ -82,7 +84,7 @@ This field shows all the source tables mapped to the search profile of your sear
 1.  In the **Map genius result** field, select **Yes** to enable genius result mapping to guidance inputs.
 2.  In the **Genius result configuration** field, select a genius result configuration to map the return fields to guidance inputs.
 
-This field shows return fields of the genius result configuration that is linked to the search profile of your search application configuration. For more information, see [AI Search Genius Result Configuration form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/genius-result-cfg-form-ais.md).
+This field shows return fields of the genius result configuration that is linked to the search profile of your search application configuration. For more information, see .
 
 </td></tr></tbody>
 </table>8.  Save the record.
@@ -93,15 +95,15 @@ This field shows return fields of the genius result configuration that is linked
 
     Action types and actions need inputs. These parameters enable agents to complete an action. You can choose static values for action inputs or you can use the pill picker to supply dynamic values.
 
-<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d41988e318">
+<table id="choicetable_o2j_nbj_zyb"><thead><tr><th align="left" id="d43013e319">
 
 Option
 
-</th><th align="left" id="d41988e321">
+</th><th align="left" id="d43013e322">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d41988e327">
+</th></tr></thead><tbody><tr><td id="d43013e328">
 
 **Use a static value**
 
@@ -109,7 +111,7 @@ Steps
 
 Enter a value in the input field or use the lookup icon to select a value from the list.
 
-</td></tr><tr><td id="d41988e336">
+</td></tr><tr><td id="d43013e337">
 
 **Use a pill picker**
 

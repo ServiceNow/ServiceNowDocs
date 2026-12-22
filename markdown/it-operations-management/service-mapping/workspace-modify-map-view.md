@@ -1,5 +1,5 @@
 ---
-title: Modify view for an application service map in legacy Agent Workspace
+title: Modify the map view in legacy Agent Workspace
 description: Customize a map view to display relevant information and increase clarity.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-mapping/workspace-modify-map-view.html
@@ -9,10 +9,12 @@ classification: service-mapping
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
-breadcrumb: [Application service analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+breadcrumb: [Service instance analysis and maintenance using legacy Agent Workspace, Using Service Mapping, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
-# Modify view for an application service map in legacy Agent Workspace
+# Modify the map view in legacy Agent Workspace
 
 Customize a map view to display relevant information and increase clarity.
 
@@ -118,13 +120,13 @@ The service instance map shows topology cycles.
 
 The map displays a service instance as a tree.
 
- \[Omitted image "ws-map-spanning-tree-enabled.png"\] Alt text: Map showing an application service in the spanning tree view.
+ \[Omitted image "ws-map-spanning-tree-enabled.png"\] Alt text: Map showing a service instance in the spanning tree view.
 
 </td><td>
 
 The map reflects the actual structure of a service instance.
 
- \[Omitted image "ws-map-spanning-tree-disabled.png"\] Alt text: Map showing an application service not in the spanning tree view.
+ \[Omitted image "ws-map-spanning-tree-disabled.png"\] Alt text: Map showing a service instance not in the spanning tree view.
 
 </td></tr><tr><td>
 
@@ -164,13 +166,13 @@ The service instance map shows CIs without related indicators.
 
 </td></tr><tr><td>
 
-If a record is associated with the application service itself, the indicator shows next to the application service name.
+If a record is associated with the service instance itself, the indicator shows next to the service instance name.
 
 </td><td>
 
-No map indicators appear next to the application service name.
+No map indicators appear next to the service instance name.
 
 </td></tr></tbody>
 </table>
-**Parent Topic:**[Application service analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
+**Parent Topic:**[Service instance analysis and maintenance using legacy Agent Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/service-mapping/service-analysis-maintenance-legacy-workspace.md)
 

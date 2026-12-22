@@ -9,7 +9,9 @@ classification: financial-services-customer-lifecycle-operations
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Customer Lifecycle Operations, Common applications, Financial Services Operations \(FSO\)]
+breadcrumb: [Manage customer lifecycle operations, Common applications, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Customer Lifecycle Operations workflows

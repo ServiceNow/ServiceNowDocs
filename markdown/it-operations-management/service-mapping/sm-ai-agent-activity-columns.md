@@ -11,6 +11,8 @@ last_updated: "2026-09-18"
 reading_time_minutes: 1
 keywords: [AI Agent activity, mapping results, ITOM, Business App Identification skill]
 breadcrumb: [Service Mapping reference, Service Mapping, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Service Mapping AI Agent activity list tables
@@ -46,61 +48,6 @@ The outcome of the mapping attempt:
 -   **Missing service context** – The agent could not identify a valid service from the candidate data.
 -   **Missing data** – Insufficient candidate data was available to create a map.
 -   **Failed** – The mapping attempt failed.
-
-</td></tr><tr><td>
-
-Created
-
-</td><td>
-
-The date and time the activity record was created.
-
-</td></tr></tbody>
-</table><table><thead><tr><th>
-
-Column
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Name
-
-</td><td>
-
-The name of the business application.
-
-</td></tr><tr><td>
-
-Application service mapped
-
-</td><td>
-
-The application service that the Agent identified as a match.
-
-</td></tr><tr><td>
-
-Mapping results
-
-</td><td>
-
-The outcome of the mapping attempt:
-
- -   **Linked** – The AI Agent found a matching application service for the business application and automatically created a "Uses::Used by" relationship between them.
--   **Already connected** – The relationship between the business application and the application service was created manually.
--   **Needs review** - The AI Agent identified a possible match between the business application and an application service. The confidence level was not high enough to create the relationship automatically.
--   **No match found** - The AI Agent did not find an application service that could be linked to the business application with sufficient confidence. No relationship was created.
--   **Failed** – The AI Agent has failed to link between the business application and the service instance.
-
-</td></tr><tr><td>
-
-Confidence
-
-</td><td>
-
-The AI confidence rating for the mapping: Very low, Low, Medium, High, or Very high.
 
 </td></tr><tr><td>
 

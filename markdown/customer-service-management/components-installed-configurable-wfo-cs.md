@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 25
 breadcrumb: [Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Workforce Optimization for Customer Service
@@ -610,7 +612,7 @@ Runs the job and collects historic data for all teams indicators.
 Runs the job weekly and collects data for all indicators in Manager Workspace.
 
 </td></tr></tbody>
-</table>**Setting the due date for time-off and shift-swap request approvals**: Administrators can configure the due date logic for the Time Off Request and Shift Swap Request approval flows. The approval due date is set as the number of days before the request start date. The default is set to two days which means if the approval is not approved two days before the request start date, it will be auto-rejected. For information on configuring flows, refer to [Build your first flow in Flow Designer](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/build-your-first-flow.md).
+</table>**Setting the due date for time-off and shift-swap request approvals**: Administrators can configure the due date logic for the Time Off Request and Shift Swap Request approval flows. The approval due date is set as the number of days before the request start date. The default is set to two days which means if the approval is not approved two days before the request start date, it will be auto-rejected. For information on configuring flows, refer to Build your first flow in Flow Designer.
 
 ## Demand forecast
 
@@ -686,6 +688,8 @@ Grants read access to forecast configuration tables.
 |Forecast Configuration \[sn\_agent\_forecast\_configuration\]|Define data collection definition and resource conversion formula configurations.|
 |Forecast Parameter \[sn\_agent\_forecast\_parameter\]|Define forecast parameters required for the formula.|
 |Forecast Configuration group \[sn\_agent\_forecast\_configuration\_m2m\_sys\_user\_group\]|Associate resource conversion formula with assignment groups.|
+|Manual Adjustment \[sn\_agent\_forecast\_adjustment\]|Adjust forecast values for a Forecast Configuration over a specified date range by applying a percentage or a fixed amount. The adjusted values are stored in a separate adjustment metric, preserving the original forecast values.|
+|Formula Parameter \[sn\_agent\_formula\_parameter\]|Store named constants or scripted values used in resource conversion formulas for Forecast Configurations. These values enable the use of business inputs, such as average handling time and shrinkage, without hard-coding numbers in the formulas.|
 
 By default, forecast configurations are available for the following groups:
 

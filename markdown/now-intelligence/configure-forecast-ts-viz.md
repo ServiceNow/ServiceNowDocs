@@ -6,8 +6,17 @@ canonical_url: https://www.servicenow.com/docs/r/now-intelligence/configure-fore
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 5
+reading_time_minutes: 6
+keywords: [time series forecasting, forecast configuration, forecasting, forecast methods, forecasting, statistical methods, forecast method selection, automatic forecasting, manual forecasting, forecast period lengths, default periods, data source frequency]
 breadcrumb: [Time series visualizations, Create, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Configure a forecast in a time series data visualization
@@ -91,7 +100,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 </td></tr></tbody>
 </table>5.  Select which data to base the forecast on.
 
-<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d54155e225">
+<table id="choicetable_jhq_bkr_5xb"><tbody><tr><td id="d55013e233">
 
 **Visualization date range**
 
@@ -99,7 +108,7 @@ The highest meaningful value of a forecast score. If a score higher than this va
 
 All data within the date range of the visualization
 
-</td></tr><tr><td id="d54155e234">
+</td></tr><tr><td id="d55013e242">
 
 **Previous periods**
 
@@ -107,7 +116,7 @@ All data within the date range of the visualization
 
 The number of data periods before the present to base forecasts on. These data periods are the same length as the ones in **Period length**.If you select Previous periods, also specify the number of periods in the **Number of periods to consider** field.
 
-</td></tr><tr><td id="d54155e251">
+</td></tr><tr><td id="d55013e259">
 
 **Specific starting date**
 

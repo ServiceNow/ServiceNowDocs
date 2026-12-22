@@ -8,6 +8,10 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Automating prioritization and triaging, Security Exposure Management workflow, Explore, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Associating finding with a configuration item using lookup rules
@@ -44,10 +48,10 @@ Each integration plugin includes its own set of rules:
 
 -   Qualys: Qualys HOST ID, FQDN, NetBIOS, DNS, IP
 -   Rapid7: MacAddress, FQDN, HostName, IP
--   Tenable.io: FQDN, NETBIOS, HOSTNAME, MacAddress, DNS
--   Tenable.sc: MacAddress, FQDN, NETBIOS
+-   Tenable Vulnerability Management: FQDN, NETBIOS, HOSTNAME, MacAddress, DNS
+-   Tenable Security Center: MacAddress, FQDN, NETBIOS
 
-    **Note:** Tenable.io lookup rules prioritize and populate the non-empty network interface values \(FQDN, IPV4, and MacAddress\) over the regular FQDN, IPV4, and MacAddress values for a discovered item. When these network interface values are empty, the regular FQDN, IPV4, and MacAddress values are populated for a discovered item.
+    **Note:** Tenable Vulnerability Management lookup rules prioritize and populate the non-empty network interface values \(FQDN, IPV4, and MacAddress\) over the regular FQDN, IPV4, and MacAddress values for a discovered item. When these network interface values are empty, the regular FQDN, IPV4, and MacAddress values are populated for a discovered item.
 
 
 **Managing Lookup rules**

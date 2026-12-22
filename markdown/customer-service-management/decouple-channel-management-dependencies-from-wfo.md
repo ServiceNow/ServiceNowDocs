@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Optimize workforce operations, Extend capabilities, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Decouple Channel Management dependencies from WFO
@@ -51,7 +53,7 @@ sn\_channel\_mgmt.user \(for the additional manager\)
 
 </td><td>
 
-The Manager can log into Agent Workspace and access the channel management module through role-based visibility, such as the sn\_channel\_mgmt.user role. The Manager can utilize Channel Management in Agent Workspace independently of the full WFO suite.For more details see [Configuring groups in Workforce Optimization for ITSM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/configuring-groups-wfo-itsm.md)
+The Manager can log into Agent Workspace and access the channel management module through role-based visibility, such as the sn\_channel\_mgmt.user role. The Manager can utilize Channel Management in Agent Workspace independently of the full WFO suite.For more details see 
 
 </td></tr></tbody>
 </table>## Channel Management \(New Menu in Agent Workspace\)

@@ -11,6 +11,8 @@ last_updated: "2026-11-17"
 reading_time_minutes: 1
 keywords: [risk assessment, vulnerability indicators, compliance, security metrics]
 breadcrumb: [Explore, Cryptographic Asset Compliance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Cryptographic risk indicators

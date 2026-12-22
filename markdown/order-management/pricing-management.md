@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/pricing-management.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-11-24"
 reading_time_minutes: 10
 breadcrumb: [Configure, price, quote, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Pricing Management
@@ -47,7 +49,7 @@ Cost books define the unit cost for product offerings. This information is used 
 
 \[Omitted image "costbook-quote-header-line.png"\] Alt text: Quote details tab that shows the cost book used, and quote line item that shows the unit cost and unit margin amount.
 
-Your pricing admins or managers create a cost book and add a cost book line to set the unit cost for each product offering. They can also copy a published cost book and its cost book lines to revise costs in the cost book \(update the copy\) or reuse a cost book without having to create a new one. For details on setting up cost books and cost book lines, see [Create and publish a cost book](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-books.md) and [Create a cost book line](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-book-lines.md). For information on activating the cost book and cost margin features in Quote Management, see [Configuring Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-quote-management.md).
+Your pricing admins or managers create a cost book and add a cost book line to set the unit cost for each product offering. They can also copy a published cost book and its cost book lines to revise costs in the cost book \(update the copy\) or reuse a cost book without having to create a new one. For details on setting up cost books and cost book lines, see [Create and publish cost books](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-books.md) and [Create cost book lines](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-cost-book-lines.md). For information on activating the cost book and cost margin features in Quote Management, see [Configuring Quote Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-quote-management.md).
 
 ## Cost-based attribute adjustments
 
@@ -87,7 +89,7 @@ Pricing extensions are integration points that your administrator can use to cus
 -   Get Product List Price \(ListPriceExtensionPoint\): Get pricing directly from another data source or extend the current price list derivation.
 -   Apply Attribute Adjustments \(AttributeAdjustmentExtensionPoint\): Get attribute adjustments from another data source, such as product manufacturers, or extend the current adjustment derivation logic.
 -   Get Cost \(CostExtensionPoint\): Get the unit cost for a product offering directly from another data source or extend the current cost book derivation logic.
--   Apply Pricing Adjustments \(PricingAdjustmentsExtensionPoint\): Get pricing adjustments for a product offering from another data source, or extend the pricing engine logic by not relying on the Standard Adjustment and Component Configuration Rule Matrices to get the adjustment values.
+-   Apply Pricing Adjustments \(PricingAdjustmentsExtensionPoint\): Get pricing adjustments for a product offering from another data source. You can also extend the pricing engine logic without relying on the Standard Price Adjustment Matrix or Configuration Component Price Adjustment Matrix.
 
-To learn more, see [Use extension points in Pricing Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/extension-points-som-pricing.md).
+To learn more, see [Extension points in Pricing Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/extension-points-som-pricing.md).
 

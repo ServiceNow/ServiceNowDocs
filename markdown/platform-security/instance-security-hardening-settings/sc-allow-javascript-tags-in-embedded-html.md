@@ -20,7 +20,7 @@ If **glide.ui.security.codetag.allow\_script** is not set to the recommended val
 
 Ensure that the **glide.ui.security.codetag.allow\_script** property exists in the System Properties \[sys\_properties\] table and is set to **false**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

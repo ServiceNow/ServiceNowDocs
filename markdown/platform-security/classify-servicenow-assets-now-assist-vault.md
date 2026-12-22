@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [classify assets, data classification, Data Catalog, agentic AI]
 breadcrumb: [Classifying ServiceNow assets with Vault agents agentic workflow, Use agentic AI, ServiceNow Vault]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Classify ServiceNow assets
@@ -87,7 +89,7 @@ The agent saves the recommended classifications to the ServiceNow classification
 
 If a recommended data class is already recorded against a column, no duplicate entry is created. If the recommended data class differs from an existing one, the recommended class is added and the existing class is retained.
 
-To check the applied classifications after the collector runs, see [View data asset details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/view-data-asset-details.md).
+To check the applied classifications after the collector runs, see .
 
 If the run completes with some columns skipped, check the system logs for the cause of the processing errors. Run the agent again for the skipped assets.
 
@@ -96,11 +98,11 @@ If the run completes with some columns skipped, check the system logs for the ca
 **Related topics**  
 
 
-[Explore data assets in Data catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/explore-data-assets-in-data-catalog.md)
+[bundle-crint.explore-data-assets-in-data-catalog]
 
-[Enable Vault classification for a metadata collector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/enable-vault-classification.md)
+[bundle-crint.enable-vault-classification]
 
-[Run metadata collectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/run-metadata-collectors-dc.md)
+[bundle-crint.run-metadata-collectors-dc]
 
-[Assign roles to Data catalog users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/assign-roles-to-data-catalog-users.md)
+[bundle-crint.assign-roles-to-data-catalog-users]
 

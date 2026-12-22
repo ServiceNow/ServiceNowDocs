@@ -11,6 +11,8 @@ last_updated: "2026-10-04"
 reading_time_minutes: 3
 keywords: [Amendment from contract, Contract record, Amend contract]
 breadcrumb: [Parent-linked contract requests, Use, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Initiate an amendment from a contract record
@@ -56,15 +58,15 @@ Role required: sn\_cm\_core.contract\_fulfiller
 
     -   For own paper amendments: Adding documents is optional. Attached documents are classified as supporting documents.
     -   For third-party paper amendments: Adding documents is required. You must classify the attached document as either a supporting document or the contract type selected.
-<table><thead><tr><th align="left" id="d690062e211">
+<table><thead><tr><th align="left" id="d705334e213">
 
 Method
 
-</th><th align="left" id="d690062e214">
+</th><th align="left" id="d705334e216">
 
 Actions
 
-</th></tr></thead><tbody><tr><td id="d690062e220">
+</th></tr></thead><tbody><tr><td id="d705334e222">
 
 **Choose a file**
 
@@ -74,7 +76,7 @@ Actions
 2.  Select the files to attach and select **Open**.
 
 
-</td></tr><tr><td id="d690062e244">
+</td></tr><tr><td id="d705334e246">
 
 **Drag and drop**
 

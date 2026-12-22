@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/som-create-context-variable.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-26"
 reading_time_minutes: 5
 breadcrumb: [Product pricing, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a custom context variable
@@ -22,7 +24,7 @@ For example, the system-defined context variables provided for non-product attri
 
 System-defined context variables for transaction lines include buyer organization and channel partner. Buyer Organization and Channel Partner context variables reference the Customer Service Organization \[sn\_customer\_service\_organization\] table. The Consumer context variable references the Consumer \[csm\_consumer\] table. In pricing requests, the consumer is identified by its External ID \[sn\_tmt\_core\_external\_id\] value.
 
-Role required: admin
+Role required: sn\_csm\_ctxrul\_mgt.context\_rule\_administrator or admin
 
 ## About this task
 
@@ -32,13 +34,15 @@ You create the variable name and define the variable type, so that the variable 
 
 ## Procedure
 
-1.  In the CRM Workspace, select the **List** \[Omitted image "list-outline-24.svg"\] Alt text: view.
+1.  Navigate to **Workspaces** &gt; **CRM Workspace**.
 
-2.  Navigate to **Context Rule Management** &gt; **Context Variables**.
+2.  Select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
 
-3.  In the Context Variables list, select **New**.
+3.  Navigate to **Context Rule Management** &gt; **Context Variables**.
 
-4.  On the form, fill in the fields.
+4.  In the Context Variables list, select **New**.
+
+5.  On the form, fill in the fields.
 
 <table id="table_fxl_wh5_g1c"><thead><tr><th>
 
@@ -147,21 +151,21 @@ Active
 Option that indicates the context variable is available for use in rule matrices.
 
 </td></tr></tbody>
-</table>5.  If you're using the external ID feature in the Sales CRM Pricing API, in the Reference Specification section, select the reference table for the context variable that defines an external ID to be used in a pricing request.
+</table>6.  If you're using the external ID feature in the Sales CRM Pricing API, in the Reference Specification section, select the reference table for the context variable that defines an external ID to be used in a pricing request.
 
     For more information on external IDs and custom context variables, see [External ID support in Sales CRM Pricing API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/external-ids-pricingapi.md).
 
-6.  If you're no longer testing product offerings in extended life cycle states, update the value in the **Reference qual condition** field to remove the in\_test and staged conditions.
+7.  If you're no longer testing product offerings in extended life cycle states, update the value in the **Reference qual condition** field to remove the in\_test and staged conditions.
 
     The in\_test and staged conditions are present in the **Reference qual condition** field by default. For more information about extended life cycle states, see [Validating product offerings before publishing](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/extended-product-lifecycle-states.md).
 
-7.  Select **Save**.
+8.  Select **Save**.
 
-    The tab \(related list\) for the **Type** that you selected in Step 4 and the **Variable Mapping** tab are displayed.
+    The tab \(related list\) for the **Type** that you selected earlier and the **Variable Mapping** tab are displayed.
 
-8.  Depending on the **Type** you selected, create the values for the type, then select **Save**.
+9.  Depending on the **Type** you selected, create the values for the type, then select **Save**.
 
-    For example, in Step 4, if you selected the Choice type, select **New** in the **Choices** tab and define the choices.
+    For example, if you selected the Choice type, select **New** in the **Choices** tab and define the choices.
 
 
 ## What to do next

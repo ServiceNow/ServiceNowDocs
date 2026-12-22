@@ -295,7 +295,7 @@ Recognize text from images and return it in the standard text format.
 
 [Automate repetitive tasks by auto-capturing steps in AI Desktop Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/auto-create-desktop-action-ad.md)
 
-[add-desktop-action-ai-agent]
+[Add a desktop action tool to an AI agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/add-desktop-action-new.md)
 
 [Examples of creating desktop actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/examples-of-agentic-desktop-automation.md)
 

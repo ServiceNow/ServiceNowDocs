@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 8
 breadcrumb: [Landing pages, CRM Workspace features, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Dashboard landing pages
@@ -57,6 +59,7 @@ By default, the Dashboard Overview landing page is available to users with the f
 -   sn\_customerservice\_agent
 -   sn\_customerservice.consumer\_agent
 -   sn\_customerservice\_manager
+-   sn\_mgr\_dashboard.user
 
 **Note:** Users with other roles, such as location agents or relationship agents, continue to see the **CSM landing page**.
 
@@ -226,7 +229,7 @@ Duplicate a dashboard
     -   Select **Open it** in the information message.
     -   Select the dashboard tile on the Dashboard Overview landing page.
 
- For more information, see [Duplicate a Platform Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/duplicate-db.md).
+ For more information, see .
 
 </td></tr><tr><td>
 
@@ -252,7 +255,7 @@ Share a dashboard
 6.  The selected users, groups, or roles are added to the Manage Access section. From here, you can change the permissions.
 7.  Select **Confirm**.
 
- For more information, see [Share a Platform Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/share-db-in-ac.md).
+ For more information, see .
 
 </td></tr><tr><td>
 
@@ -263,7 +266,7 @@ Create a dashboard
 1.  From the Dashboard Overview landing page, select **Create new dashboard**.
 2.  From the New dashboard pop-up window, select **In-line editor**.
 3.  Provide a **Name** and a **Description** and select **Create new dashboard**. The new dashboard opens in the editing mode.
-4.  Add new elements to the dashboard. For more information about this step, see [Create a dashboard with the in-line editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-db-in-ac.md).
+4.  Add new elements to the dashboard. For more information about this step, see [Create a Platform Analytics dashboard with the inline editor](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/create-db-in-ac.md).
 
  When you create a dashboard with the in-line editor, several elements are available to help you organize and populate the information on your dashboard. For more information, see [Exploring Platform Analytics dashboards](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/ac-elements.md).
 
@@ -276,7 +279,7 @@ Print a dashboard
 1.  Select the More actions menu \(\[Omitted image "csm-ws-dashboards-more-actions-icon.png"\] Alt text:\).
 2.  Select **Printer friendly**.
 
- For more information, see [Print a Platform Analytics dashboard](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/printer-friendly-db-ac.md).
+ For more information, see .
 
 </td></tr><tr><td>
 

@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/impact/scan-engine-platform-own
 release: brazil
 topic_type: concept
 last_updated: "2026-11-05"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Track Platform Health trends, Platform Health, Using Impact, Impact]
 ---
 
@@ -42,7 +42,7 @@ Health score
 -   Each check compares its findings to a fixed reference point established when the definition was authored, not to the largest finding count in the scan. This ensures that fixing one issue never distorts the weight of an unrelated finding or shifts a category's score.
 -   The score displays as a whole number, rounded to the nearest integer.
 
- For a complete explanation of the four-step calculation model, category weights, and formulas, see [Platform Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
+ For a complete explanation of the four-step calculation model, category weights, and formulas, see [Instance Health score calculation model](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/impact/instance-health-score-calculation.md).
 
 </td></tr><tr><td>
 
@@ -90,6 +90,18 @@ The Platform Owner dashboard includes the following trend charts.
 |Health Score trend|A trend line showing how your overall Platform Health score changes over time. The chart also displays the current individual category scores, so you can track which areas are improving or degrading.|
 |Outstanding findings trend|A trend line showing the total number of unresolved findings over time.|
 |Lines of code scanned trend|A trend line showing the volume of code analyzed by the Scan Engine over time.|
+
+## Score change explanations
+
+When your health score changes, the score change drilldown explains what drove the change. Instead of showing only a findings count, the drilldown traces the change back to the underlying cause. The drilldown explains both score drops and score increases.
+
+|Cause|What the drilldown shows|
+|-----|------------------------|
+|App release|A new app release that changed your score.|
+|Configuration change|A configuration change that changed your score.|
+|Files and scripts|The specific files and scripts that changed your score.|
+
+**Note:** If the Scan Engine finds no traceable release, configuration, or file change for the period, the drilldown shows the findings count summary instead.
 
 ## Platform Owner module data sources
 

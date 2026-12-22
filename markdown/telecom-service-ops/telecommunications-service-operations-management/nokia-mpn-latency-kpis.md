@@ -7,10 +7,10 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: reference
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 keywords: [Nokia MPN]
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Nokia MPN, Reference, Telecommunications Service Operations Management]
 ---
 
 # MPN latency KPIs
@@ -19,12 +19,12 @@ Reference for the latency KPIs collected by the MPN Pull Connector and the deriv
 
 ## Source KPIs
 
-The MPN Pull Connector collects the following latency KPIs from the `e2e-latency-collector-{env}` Elasticsearch index, filtered to round-trip-time samples \(`phase=rtt`\).
+The MPN Pull Connector collects the following latency KPIs from the `e2e-latency-collector-{env}` Elasticsearch index.
 
 |KPI|Description|
 |---|-----------|
-|`collector2ue`|Latency between the collector and the user equipment \(UE\).|
-|`collector2sw`|Latency between the collector and the switch.|
+|`collector2ue`|Latency between the collector and the user equipment \(UE\), in milliseconds.|
+|`collector2sw`|Latency between the collector and the switch, in milliseconds.|
 
 ## Derived KPI
 
@@ -32,7 +32,7 @@ TSOM calculates one additional KPI from the source KPIs. This value is not repor
 
 |KPI|Description|
 |---|-----------|
-|`ue2sw`|User-equipment-to-switch latency, calculated as `collector2sw` minus `collector2ue`. If a switch-side record is missing for a given DNN in a collection cycle, the calculation is skipped for that cycle.|
+|`ue2sw`|User-equipment-to-switch latency in milliseconds, calculated for each UE instance as `collector2ue` minus the `collector2sw` value of the switch in the same DNN. If either source value is missing for a DNN in a collection cycle, the calculation is skipped for that cycle. If the result is negative, TSOM sets it to 0.|
 
 **Parent Topic:**[Telecommunications Service Operations Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-service-ops/telecommunications-service-operations-management/components-installed-with-tsom.md)
 

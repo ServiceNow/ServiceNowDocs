@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 20
 breadcrumb: [Record pages, Record pages and page templates, CRM Workspace, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Front-line case page
@@ -76,7 +78,7 @@ For more information, see [Learn about audiences](https://raw.githubusercontent.
 
 1.  Navigate to **All** &gt; **Now Experience Framework** &gt; **UI Builder**.
 2.  Select the **CRM Workspace** experience.
-3.  In the Record section of the Pages and variants list, select **Front-line case page**.
+3.  In the Record section of the Pages and variants list, select **Front-line Case page**.
 4.  Select **Settings** at the top of the page.
 
 ## Roles
@@ -105,7 +107,7 @@ Form header
 
 </td><td>
 
-The form header displays the case short description. Agents can quickly glance at the form header to see what the case is about.Agents can edit the short description of a record directly from the record header field. For more information, see [Editable record headers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-workspace-agent-actions.md).
+The form header displays the case short description. Agents can quickly glance at the form header to see what the case is about.Agents can edit the short description of a record directly from the record header field. For more information, see [Editable record headers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/crm-workspace-editable-headers.md).
 
 </td></tr><tr><td>
 
@@ -200,13 +202,14 @@ Contextual side panel
 
 </td><td>
 
-The contextual side panel component includes different tools that agents can use to research and resolve customer issues. The contextual side panel in the Front-line case page includes the following tabs.-   Record information, including SLA details
--   Recommended Actions search
+The contextual side panel component includes different tools that agents can use to research and resolve customer issues. The contextual side panel in the Front-line case page includes the following tabs.-   Recommended Actions search
+-   Record information, including SLA details
 -   Attachments
 -   Form Templates
 -   Response Templates
 -   Email Templates
 -   Related Lists
+-   Customer History
 -   Collaborate
 
 For more information, see the following sections:
@@ -219,13 +222,13 @@ For more information, see the following sections:
 
 The Front-line case page supports actions from the following Customer Service Management and CRM Workspace plugins:
 
--   Case Management Core \(com.sn\_customerservice\)
--   CRM Workspace Core \(com.snc.agent\_workspace.csm\)
+-   Customer Service \(com.sn\_customerservice\)
+-   CSM Workspace \(com.snc.agent\_workspace.csm\)
 -   CRM Workspace \(com.snc.uib.csm\_agent\_workspace\)
 -   CRM Workspace Foundation \(com.snc.uib.cwf\_workspace\)
 -   Major Issue Management \(com.sn\_majorissue\_mgt\)
 -   Customer Service with Service Management \(com.sn\_cs\_sm\)
--   Customer Service with Request Management plugin \(com.sn\_cs\_sm\_request\)
+-   Customer Service with Request Management \(com.sn\_cs\_sm\_request\)
 -   Time Recording for Customer Service \(com.snc.csm\_time\_recording\)
 -   Omni-Experience Standard Feature Set
 
@@ -237,8 +240,8 @@ The Front-line case page action bar includes the **Follow** action in the More A
 
 You receive notifications in the Notifications menu at the top of the page according to your notification preferences. You can select the notification to open the record that was updated. For more information, see the following topics:
 
--   [Configure Next Experience notification preferences](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/next-experience-notifications-preferences.md)
--   [Follow records in Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/follow-records-in-next-experience.md)
+-   Configure Next Experience notification preferences
+-   Follow records in Next Experience
 
 When the **Follow** action is selected, the button toggles to **Unfollow**. To stop receiving notifications, select **Unfollow**.
 
@@ -264,7 +267,7 @@ After selecting a contact or consumer, users can perform the following actions f
 -   Remove a linked contact or consumer from a case record by selecting the more actions icon and then selecting **Unlink**.
 -   Edit and save a linked contact or consumer record by selecting the pencil icon, editing the information for the contact, and selecting **Save**.
 -   Select a reference field on a lookup card to open the referenced record in a subtab.
--   Select an email address on a lookup card to open to open the email composer in a subtab.
+-   Select an email address on a lookup card to open the email composer in a subtab.
 -   Select a phone number on a lookup card to make a phone call.
 -   Collapse the card to display more record content. When collapsed, users can see a link to the contact or consumer name.
 
@@ -375,7 +378,7 @@ Suggested Actions tab: This tab displays relevant actions to agents based on the
 
 For more information, see [Use AI search in Recommended Actions to resolve cases](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/nba-use-ai-search.md).
 
-**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/nba.md) application \(sn\_cs\_nb\_action\) which is included with the CRM Workspace application.
+**Note:** Using Recommended Actions in the contextual side panel requires the [Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/nba.md) for Service application \(sn\_cs\_nb\_action\) which is included with the CRM Workspace application.
 
 </td></tr><tr><td>
 
@@ -472,7 +475,7 @@ The user presence component displays an icon in the form header that shows the u
 -   Hover over an icon to see more information about a user.
 -   Select the number icon to see more information about the additional users.
 
-For more information about this feature, see [User presence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_UserPresence.md).
+For more information about this feature, see .
 
 ## Requesting information from customers
 
@@ -496,7 +499,7 @@ The system sets the case **State** field to Awaiting Info and displays the follo
 
 Agents can share articles with customers by using the **Attach and share article** knowledge guidance. This guidance recommends relevant knowledge articles to customer service agents and enables them to share the selected articles with customers in comments, work notes, or emails.
 
-From the Recommendations tab in the contextual side panel, agents can use [modeless dialogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-front-line-case-page-modeless-dialogs.md) to do the following:
+From the Recommended Actions tab in the contextual side panel, agents can use [modeless dialogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-front-line-case-page-modeless-dialogs.md) to do the following:
 
 -   Attach and add a link to a comment.
 -   Attach and add a link to an email.
@@ -512,7 +515,7 @@ To display the knowledge article links that are added to the modeless dialogs wi
 
 When the **glide.ui.journal.use\_html** is set to true, the Rich Text Editor is enabled by default for comments and work notes in the Activity Stream. A **Rich Text Editor** toggle appears in the upper-right corner of the message box, allowing users to switch between rich text and plain text as needed.
 
-The editor provides options such as bold, italics, lists, hyperlinks, and text alignment to help create structured, readable content. This setting does not affect email composition, which is managed  separately via **sys\_email\_client\_confguration**. The rich text editor and formatting options are available by default in email messages, but the toggle does not appear.
+The editor provides options such as bold, italics, lists, hyperlinks, and text alignment to help create structured, readable content. This setting does not affect email composition, which is managed separately via **sys\_email\_client\_configuration**. The rich text editor and formatting options are available by default in email messages, but the toggle doesn't appear.
 
 For more information about the knowledge guidance, see [Attach and share article guidance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-guidances-attach-share-article.md).
 

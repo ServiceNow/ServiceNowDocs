@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Configuring service definitions, Service definitions, Case management, Organize agent workspaces, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure catalog items for a service definition
@@ -48,5 +50,5 @@ A variable set for service definitions is available with the Customer Service Ca
 
 [Service Catalog items](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_IntroductionToCatalogItems.md)
 
-[Create or edit a catalog item](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_DefineACatalogItem.md)
+[bundle-platcap.t_DefineACatalogItem]
 

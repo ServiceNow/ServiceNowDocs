@@ -1,6 +1,6 @@
 ---
 title: Request Management
-description: Request Management allows employees to submit requests for services, products, or information through a self-service portal. It streamlines fulfillment workflows, reduces manual effort, and improves visibility into request status for both users and agents.
+description: Submit requests for services, products, or information through a self-service portal, and give users and agents visibility into request status.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/c\_RequestManagement.html
 release: brazil
@@ -10,11 +10,13 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Request Management
 
-Request Management allows employees to submit requests for services, products, or information through a self-service portal. It streamlines fulfillment workflows, reduces manual effort, and improves visibility into request status for both users and agents.
+Submit requests for services, products, or information through a self-service portal, and give users and agents visibility into request status.
 
 ## Get started
 
@@ -40,7 +42,7 @@ Request Management allows employees to submit requests for services, products, o
 </table>-   **[Exploring Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/exploring-request-management.md)**  
 Request Management allows catalog items to be requested and fulfilled based on defined flows.
 -   **[Configuring Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/configuring-request-management.md)**  
-Configure Request Management to enable the agents to efficiently manage multiple incidents, catalog requests, and catalog tasks.
+Configure Request Management to enable the agents to manage multiple incidents, catalog requests, and catalog tasks.
 -   **[Using Request Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/using-request-management.md)**  
 Request Management allows catalog items to be requested and fulfilled based on defined flows.
 -   **[Request Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/request-management-reference.md)**  

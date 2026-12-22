@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [CTI demo implementation, Integrating with Computer Telephony Integration \(CTI\), Integrate, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Associate a phone number with a workflow
@@ -47,7 +49,7 @@ Role required: admin
 **Related topics**  
 
 
-[Numbers and number groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/c_NumberGroups.md)
+[bundle-platcap.c_NumberGroups]
 
-[Configure Notify with\\n Twilio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/servicenow-platform/t_ConfigureNotifyWithTwilio.md)
+[bundle-platcap.t_ConfigureNotifyWithTwilio]
 

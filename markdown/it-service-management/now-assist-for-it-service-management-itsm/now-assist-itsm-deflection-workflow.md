@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [deflection, Now Assist for ITSM, self-service resolution]
 breadcrumb: [In-form deflection, Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Resolve issues using in-form deflection ServiceNow Otto for IT Service Management \(ITSM\)
@@ -20,6 +22,8 @@ Use the create incident form with ServiceNow Otto for IT Service Management \(IT
 ## Before you begin
 
 To get personalized results, the user context based on hardware and location context must be configured.
+
+**Note:** Deflection user context is enabled by default. To turn it off, set the **sn\_ais\_assist.AISearchUserContextProvider** extension points to inactive.
 
 Role required: none
 

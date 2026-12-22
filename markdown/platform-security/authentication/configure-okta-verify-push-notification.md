@@ -41,7 +41,7 @@ The push notification authentication factor on **Okta** must be enabled. To lear
 
     For example, `O0EYJEm|b34aYViOYaav3KnqxsItV_mPI9_p2N46Cc`.
 
-    **Note:** Create the token from a dedicated service account that has only the permissions push needs. A token has the same privileges as the admin who creates it, expires after 30 days without use, and stops working if that admin account is deactivated. If push goes unused for 30 days, create a new token.
+    **Note:** Create the token from a dedicated service account that has only the permissions push needs. A token has the same privileges as the admin who creates it, expires after 30 days without use, and stops working if that admin account is deactivated. If push goes unused for 30 days, create a new token. For additional guidance, see [Manage Okta API tokens](https://help.okta.com/en-us/content/topics/security/api.htm) in the Okta documentation.
 
 5.  On the instance, open the **Connection &amp; Credential Alias** record.
 

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Automate and optimize, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Otto conversational experience in self-service portals
@@ -16,7 +18,7 @@ Learn about the ServiceNow Otto enhanced chat feature in the Self-service portal
 
 ServiceNow Otto enhanced chat is a conversational support experience within a dynamic window that also includes the ability to have multiple active conversations and superior search capabilities.
 
-You can enable enhanced chat experience from the ServiceNow Otto in Virtual Agent guided setup. For details, see [Display your assistant on a portal, channel, or mobile app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/display-assistant-portal-channel.md).
+You can enable enhanced chat experience from the ServiceNow Otto in Virtual Agent guided setup. For details, see .
 
 ## Enhanced chat experience on self-service portal
 

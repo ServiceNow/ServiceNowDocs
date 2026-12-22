@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Collaboration with incident tasks, Work on incidents assigned to you, Managing incidents and tasks using the My Work applet, ITSM Mobile Agent, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add participants to a conference call from an incident task

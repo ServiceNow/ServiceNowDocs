@@ -1,5 +1,5 @@
 ---
-title: Getting started with the CrowdStrike Falcon Insight integration
+title: Prerequisites for the CrowdStrike Falcon Insight integration
 description: You can activate and set up the CrowdStrike Falcon Insight to interface with your ServiceNow AI Platform instance and Security Incident Response product.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/security-management/security-incident-response/get-started-with-the-crowdstrike-falcon-insight-integration.html
@@ -7,12 +7,17 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: concept
-last_updated: "2026-09-10"
+last_updated: "2026-12-02"
 reading_time_minutes: 3
+keywords: [CrowdStrike Falcon Insight prerequisites, Security Incident Response integration setup, IntegrationHub plugin requirements]
 breadcrumb: [CrowdStrike Falcon Insight integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
-# Getting started with the CrowdStrike Falcon Insight integration
+# Prerequisites for the CrowdStrike Falcon Insight integration
 
 You can activate and set up the CrowdStrike Falcon Insight to interface with your ServiceNow AI Platform instance and Security Incident Response product.
 
@@ -46,6 +51,11 @@ Verify that the ServiceNow core applications that are required to support the in
 
 The ServiceNow Integration Hub Enterprise Pack Installer \[com.glide.hub.integrations.enterprise\] plugin is required. This plugin enables the execution of IntegrationHub actions and flows:
 
+ The following plugins are also required:
+
+ -   ServiceNow IntegrationHub Runtime \[com.glide.hub.integration.runtime\]
+-   ServiceNow IntegrationHub Action Step - REST \[com.glide.hub.action\_step.rest\]
+
  The Security Incident Response plugin \(com.snc.security\_incident\) is required. This plugin automatically installs all the dependencies that are required to support the Security Incident Response product. Install and activate this plugin before you install and activate the other Security Operations applications that are required by the integration.
 
  Verify that the following Security Operations applications are installed and activated from the ServiceNow Store. If these applications are not already installed, you must install and activate each application one at a time in the following order to ensure a smooth installation:
@@ -55,9 +65,8 @@ The ServiceNow Integration Hub Enterprise Pack Installer \[com.glide.hub.integra
 3.  Security Support Common
 4.  Security Support Orchestration
 5.  Threat Intelligence Support Common
-6.  Trusted Security Circles
-7.  Security Operations Setup Assistant
-8.  Security Incident Response
+6.  Security Operations Setup Assistant
+7.  Security Incident Response
 
 </td></tr><tr><td>
 

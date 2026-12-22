@@ -9,14 +9,17 @@ classification: performance-analytics
 topic_type: concept
 last_updated: "2026-10-22"
 reading_time_minutes: 2
+keywords: [component hierarchy, change impact, deprecated feature]
 breadcrumb: [Configure advanced features, Performance Analytics \(Indicator data sources\), Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # \(Legacy\) Dependency Assessment
 
 Dependency Assessment enables you to view, analyze, and edit your performance analytics components including widgets, indicators, and breakdowns, from a single view. The component hierarchy shows relationships between components. Use it to identify who is impacted by a change and what the effects are.
 
-**Important:** Dependency Assessment is a deprecated feature that is not available on net new instances. It does not support Platform Analytics artifacts. It analyzes information only for Core UI Performance Analytics widgets but not Platform Analytics data visualizations. To analyze both Core UI and Platform Analytics experience artifacts, use .
+**Important:** Dependency Assessment is a deprecated feature that is not available on net new instances. It does not support Platform Analytics artifacts. It analyzes information only for Core UI Performance Analytics widgets but not Platform Analytics data visualizations. To analyze both Core UI and Platform Analytics experience artifacts, use [Data Catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/data-catalog.md).
 
 Dependency Assessment consists of several components:
 

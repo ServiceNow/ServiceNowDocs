@@ -1,6 +1,6 @@
 ---
 title: Sync chemical information with the 3E database
-description: You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to ensure that current information is accessible.
+description: You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to verify that current information is accessible.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/health-and-safety/hs-sync-chemical-data-with-3E.html
 release: brazil
@@ -10,15 +10,19 @@ topic_type: task
 last_updated: "2026-11-06"
 reading_time_minutes: 1
 breadcrumb: [3E Protect, 3E, Integration with third-party services, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Sync chemical information with the 3E database
 
-You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to ensure that current information is accessible.
+You can sync details of chemicals, such as hazard identification, chemical ingredients, and others, with the 3E database to verify that current information is accessible.
 
 ## Before you begin
 
 The 3E credentials must be configured in the application registry for the sync with the service provider to process successfully. For more information, see [Configure the application registry for the 3E service provider](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-application-registry-3E.md).
+
+Role required: sn\_hs\_connector\_co.user
 
 ## Procedure
 
@@ -41,8 +45,8 @@ The **Service provider requests** related list of the chemical record, displays 
 
 ## What to do next
 
--   Depending on the request, the data from 3E can be instantly available or it can take up to 30 days to obtain. When the data is available, the service provider request will be marked as **Complete** by 3E. Once the request is completed by 3E service provider, the fields in the record are automatically updated.
--   If there are any error or status message from 3E system \(for example, for synchronization issues\), the error message is added to the activity stream of the service provider request. If 3E service provider cannot locate the chemical data or metadata, the 3E staff manually intervenes and send messages that appear in the activity stream.
+-   Depending on the request, the data from 3E can be instantly available or it can take up to 30 days to obtain. When the data is available, the service provider request will be marked as **Complete** by 3E. After the request is completed by 3E service provider, the fields in the record are automatically updated.
+-   If there is any error or status message from 3E system \(for example, for synchronization issues\), it is added to the activity stream of the service provider request. If 3E service provider can't locate the chemical data or metadata, the 3E staff manually intervenes and send messages that appear in the activity stream.
 
 **Parent Topic:**[3E Protect](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-3e-protect.md)
 

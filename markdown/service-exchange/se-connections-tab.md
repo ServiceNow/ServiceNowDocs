@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [connections tab, connection cards, Provider Center, Consumer Center, registration status]
 breadcrumb: [Service Exchange Center, Explore, Service Exchange]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Connections tab

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Configure, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customize the ServiceNow Otto for IT Service Management \(ITSM\) change request summarization skill
@@ -153,15 +155,15 @@ Attachment added to the change request.
 
     Review and test the prompt for each input template configuration.
 
-<table id="choicetable_ipx_pkr_2hc"><thead><tr><th align="left" id="d226322e441">
+<table id="choicetable_ipx_pkr_2hc"><thead><tr><th align="left" id="d355085e443">
 
 To
 
-</th><th align="left" id="d226322e444">
+</th><th align="left" id="d355085e446">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d226322e450">
+</th></tr></thead><tbody><tr><td id="d355085e452">
 
 **Evaluate a prompt for each input template**
 
@@ -175,7 +177,7 @@ Do this
 2.  Select **Run Test**. \[Omitted image "now-assist-cust-prompt-change-summ-1.png"\] Alt text: Evaluate prompt output for the change request summarization skill
 Review and test the prompt for each input template configuration and make sure it meets your expectations.The prompt response is shown. You can make changes to the change state selections and retest as needed.
 
-</td></tr><tr><td id="d226322e489">
+</td></tr><tr><td id="d355085e491">
 
 **Edit the prompt in the Now Assist Skill Kit and then test the prompt**
 

@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [proactive engagement, proactive issue detection, employee self remediation, self solve issues, experience issues, alert actions, engagement admin, fallback options, proactive notifications]
 breadcrumb: [Explore, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Proactive Engagement

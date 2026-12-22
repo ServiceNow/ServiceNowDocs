@@ -6,9 +6,11 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/ba-supp
 release: brazil
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Reference, Build Agent, Build, AI Workflow Factory Prime, Agentic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Supported file types for Build Agent
@@ -35,11 +37,11 @@ You can also use MCP server connections, such as for Figma, to provide context f
 
 -   Upload text-based files to let Build Agent read and analyze the full content, then incorporate it into your app.
 -   Upload images or screenshots to provide UI mockups, error screenshots, or architecture diagrams as context for development.
--   If an attachment is not visible after a window reload, re-upload the file.
+-   Attachments stay available across follow-up messages and page reloads in the same chat.
 
 ## File uploads and your project
 
-Uploaded files are available only within the current conversation and aren't added to your ServiceNow project or application automatically.
+Uploaded files are available only within the current chat and aren't added to your ServiceNow project or application automatically.
 
 |Upload|What Build Agent can do|
 |------|-----------------------|
@@ -52,7 +54,6 @@ Uploaded files are available only within the current conversation and aren't add
 **Note:**
 
 -   Uploading a file does not add it to your app. To incorporate file content into your project, ask Build Agent to do so explicitly, for example, "Add this script to my app as a script include."
--   Uploaded files don't persist across sessions. If the window reloads, re-upload the file for Build Agent to access the content again.
 
 **Parent Topic:**[Build Agent reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/build-agent-reference-landing.md)
 

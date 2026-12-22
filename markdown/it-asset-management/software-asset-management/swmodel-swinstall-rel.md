@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Exploring Software Asset Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software model relationship to software installation
@@ -18,10 +20,12 @@ Associating each software installation with a software model lets you perform au
 
 ## Overview
 
-Software models are automatically created for licensable and non-licensable products if the following system properties are enabled:
+Software models are automatically created for licensable and non-licensable products if the system property for the product type is enabled:
 
--   **com.snc.samp.automaticsmrcreation**: for licensable products
--   **com.snc.samp.automaticsmcreation**: for non-licensable products
+-   Licensable products: **com.snc.samp.automaticsmrcreation**
+-   Non-licensable products: **com.snc.samp.automaticsmcreation**
+
+**Note:** These are two separate system properties whose names differ by only one letter.
 
 If the system properties are enabled and a discovery model match exists, even if the match is generic, a software model will not be created. If the system properties are not enabled, the software model is just matched to a discovery model; no software models are created.
 
@@ -91,7 +95,7 @@ SQL Server 2019 with install conditions \(Edition is anything\)​
 
 No match found.
 
- If the system property is enabled, a new software model will be created: SQL Server Enterprise \(Version is anything\)​.
+ If the system property for the product type is enabled, a new software model will be created: SQL Server Enterprise \(Version is anything\)​.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Exploring Software Asset Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/explore-sam-workspace.md)

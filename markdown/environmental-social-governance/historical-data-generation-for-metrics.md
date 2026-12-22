@@ -9,6 +9,8 @@ last_updated: "2026-09-30"
 reading_time_minutes: 3
 keywords: [historical data, historical start date, create historical data]
 breadcrumb: [Exploring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Historical data generation for metrics

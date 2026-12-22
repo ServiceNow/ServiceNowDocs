@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Edit a contract template in Microsoft Word, Manage clauses, tables, and contract templates, Manage, Contract Management Pro, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Edit or delete table mappings in a contract template using Microsoft Word add-in
@@ -40,15 +42,15 @@ Role required: sn\_cm\_core.contract\_config and canvas\_user
 
 6.  Either modify or delete the table mapping.
 
-<table id="choicetable_rvj_4rw_bcc"><thead><tr><th align="left" id="d139730e142">
+<table id="choicetable_rvj_4rw_bcc"><thead><tr><th align="left" id="d142467e144">
 
 Action
 
-</th><th align="left" id="d139730e145">
+</th><th align="left" id="d142467e147">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d139730e151">
+</th></tr></thead><tbody><tr><td id="d142467e153">
 
 **Delete the table mapping**
 
@@ -59,7 +61,7 @@ Steps
 
 The content controls related to the table mapping are removed from the Microsoft Word document.
 
-</td></tr><tr><td id="d139730e183">
+</td></tr><tr><td id="d142467e185">
 
 **Modify the table mapping**
 

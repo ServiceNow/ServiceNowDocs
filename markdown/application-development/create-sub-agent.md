@@ -25,7 +25,7 @@ Role required: sn\_app\_arc.user
 
 2.  Select the add icon.
 
-    The **New Sub-Agent** dialog opens.
+    The **New Sub-Agent** dialog box opens.
 
 3.  Enter the sub-agent details.
 
@@ -39,9 +39,9 @@ Role required: sn\_app\_arc.user
 
 4.  Select **Create**.
 
-5.  Select the refresh icon to reload the list after you add or change a sub-agent.
+5.  To reload the list after you add or change a sub-agent, select the refresh icon.
 
-6.  Select the folder icon to open the folder where sub-agents are stored.
+6.  To open the folder where sub-agents are stored, select the folder icon.
 
 
 ## Result

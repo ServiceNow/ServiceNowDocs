@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 7
 breadcrumb: [Recommended Actions, Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Resource generators in Recommended Actions
@@ -18,7 +20,7 @@ Resource generators provide resources such as a knowledge article, a set of case
 
 Another way to think of a resource generator is as a function with inputs and outputs. For example, you can create a resource generator that predicts a knowledge article and then use that knowledge article as a recommended action for a case.
 
-You can select a resource generator from the list or create a resource generator. For a complete list of resource generators that are included with the Recommended Actions application, see [Components installed with Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-installed-components.md).
+You can select a resource generator from the list or [create a resource generator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-resource-generators-create.md). For a complete list of resource generators that are included with the Recommended Actions application, see [Components installed with Recommended Actions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ra-csm-installed-components.md).
 
 ## Resource generator types
 
@@ -131,7 +133,7 @@ This resource generator type requires the following inputs:
 -   **Solution**: The solution contains configuration for recommended input fields and recommended output fields for prediction. The solution also contains preference whether the fields are auto-filled or a recommendation message is displayed. The Task Intelligence classification model predicts multiple values or record references for fields on a table.
 -   **Top N Results** - The number of values or records to return from the relevant records predicted by the solution definition.
 
-For example, you can configure the Task Intelligence classification solution to recommend a value for the category or assignment group based on the short description. For more information, see [Task Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/task-intelligence.md).
+For example, you can configure the Task Intelligence classification solution to recommend a value for the category or assignment group based on the short description. For more information, see .
 
 **Note:** The Task Intelligence Admin Console \(com.sn\_ti\_admin\) plugin must be installed for selecting the Task Intelligence Classification resource generator type.
 
@@ -155,7 +157,7 @@ Identifies existing records with similar values to a context record. Uses machin
 -   **Predicted value**: For non-reference type fields, the Task Intelligence Admin Solution returns a predicted value.
 -   **Predicted record**: For reference type fields, the Task Intelligence Admin Solution returns a predicted record.
 
-For more information, see [Task Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/task-intelligence.md).
+For more information, see .
 
 </td></tr><tr><td>
 
@@ -180,7 +182,7 @@ This resource generator evaluates the trend on the results of TI Similarity pred
 -   **Highest confidence record**: Reference of the highest confidence ML result record.
 -   **Qualified Records Sys IDs**: List of sys IDs of all qualified records.
 
-For more information, see [Task Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/task-intelligence.md).
+For more information, see .
 
 </td></tr></tbody>
 </table>## Timeout handling for resource generators
@@ -196,7 +198,7 @@ The subflow applies to the following ML-based resource generators:
 -   Similarity with Trend
 -   Task Intelligence Similarity with Trend
 
-The **sn\_nb\_action\_adv.similarity\_prediction.timeout** system property controls the timeout value of the subflow. The default value is set to 1000ms.
+The **sn\_nb\_action\_adv.similarity\_prediction.timeout** system property controls the timeout value of the subflow. The default value is set to 3s.
 
 **Related topics**  
 

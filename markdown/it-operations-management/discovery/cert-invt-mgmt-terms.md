@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Certificate Inventory and Management terms
@@ -24,21 +26,29 @@ The Certificate Inventory and Management glossary comprises a set of concise def
 
     Carries the unique information of the certificate, meta data.
 
--   **Discovery Method - CA \(Version 1.1.7 Certificate Inventory and Management\)**
+-   **Discovery Method - Local**
 
-    TLS certificates belonging to this category of discovery method are discovered from a Certificate Authority such as GoDaddy or DigiCert.
+    TLS certificates discovered from the local server during a Discovery scan.
 
--   **Discovery Method - Certificate Import \(Version 1.1.7 Certificate Inventory and Management\)**
+-   **Discovery Method - Remote**
 
-    TLS certificates belonging to this category of discovery method are discovered by importing the files into the system using pattern-based Discovery.
-
--   **Discovery Method - Port**
-
-    TLS certificates belonging to this category of discovery method are discovered from remote servers listening ports.
+    TLS certificates discovered from remote servers by scanning listening ports.
 
 -   **Discovery Method - URL**
 
-    TLS certificates belonging to this category of discovery method are discovered from URLs.
+    TLS certificates discovered from URLs.
+
+-   **Discovery Method - Import \(Version 1.1.7 Certificate Inventory and Management\)**
+
+    TLS certificates discovered by importing certificate files into the system using pattern-based Discovery.
+
+-   **Discovery Method - CA \(Version 1.1.7 Certificate Inventory and Management\)**
+
+    TLS certificates discovered from a Certificate Authority such as GoDaddy or DigiCert.
+
+-   **Discovery Method - Remote-Agent**
+
+    TLS certificates discovered from remote servers using an agent-based Discovery scan.
 
 -   **External Certificate**
 

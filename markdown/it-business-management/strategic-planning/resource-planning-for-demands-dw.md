@@ -11,6 +11,8 @@ last_updated: "2026-09-29"
 reading_time_minutes: 9
 keywords: [demand resources, resource planning for demands, demand resource grid]
 breadcrumb: [Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Manage resources for demands

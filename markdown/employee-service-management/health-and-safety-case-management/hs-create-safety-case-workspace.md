@@ -7,9 +7,11 @@ release: brazil
 product: Health and Safety Case Management
 classification: health-and-safety-case-management
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-01"
 reading_time_minutes: 1
 breadcrumb: [Submit cases, Health and Safety Case Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a safety case from Health and Safety Workspace
@@ -47,6 +49,7 @@ Role required: sn\_hs\_cm.case\_manager, sn\_hs\_cm.case\_writer, or sn\_hs\_cm.
 
 -   Based on the selected category, a safety case is created in the Open state.
 -   If it's a return to work case, **Leaves** and **Injury and illness** tabs appear in this case.
+-   The case appears in the **My Requests** list of the user in the **Requested for** field, in both the Employee Center and the Now Mobile app.
 
 ## What to do next
 

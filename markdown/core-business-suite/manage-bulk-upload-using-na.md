@@ -1,22 +1,22 @@
 ---
 title: Bulk upload
-description: Upload records in bulk for Core Business Suite business units through the Now Assist conversational experience.
+description: Upload records in bulk for Core Business Suite business units through the ServiceNow Otto conversational experience.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/core-business-suite/manage-bulk-upload-using-na.html
 release: brazil
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Configure Core Business Suite using Otto, Configure, Core Business Suite]
+breadcrumb: [ServiceNow Otto for Core Business Suite \(CBS\), Core Business Suite]
 ---
 
 # Bulk upload
 
-Upload records in bulk for Core Business Suite business units through the Now Assist conversational experience.
+Upload records in bulk for Core Business Suite business units through the ServiceNow Otto conversational experience.
 
 ## Before you begin
 
-Ensure that Now Assist in Virtual Agent is installed. For more information, see .
+Ensure that ServiceNow Otto in Virtual Agent is installed.
 
 Role required: admin, sn\_cbs.admin
 
@@ -34,11 +34,11 @@ Role required: admin, sn\_cbs.admin
 
     -   **Workplace locations** under Workplace Services
     -   **Supplier management**, or **Supplier contacts** under Source-to-Pay
-5.  Select **Configure with Now Assist**.
+5.  Select **Configure with ServiceNow Otto**.
 
-    Now Assist opens the conversational panel, detects the current page context, and invokes the CBS Bulk Upload Agent.
+    ServiceNow Otto opens the conversational panel, detects the current page context, and invokes the CBS Bulk Upload Agent.
 
-    **Note:** Now Assist guides you through follow‑up questions and requests confirmation before completing the bulk upload.
+    **Note:** ServiceNow Otto guides you through follow‑up questions and requests confirmation before completing the bulk upload.
 
 6.  Select an **Bulk upload** or enter a natural‑language prompt:
 
@@ -47,7 +47,7 @@ Role required: admin, sn\_cbs.admin
     -   `Bulk upload workplace locations`.
     -   `Upload multiple workplace locations using a template`.
     -   `Bulk upload records for workplace locations`.
-    Now Assist processes your request, identifies the relevant template based on the selection, and provides it for download.
+    ServiceNow Otto processes your request, identifies the relevant template based on the selection, and provides it for download.
 
 7.  Download the bulk template.
 
@@ -55,7 +55,7 @@ Role required: admin, sn\_cbs.admin
 
 9.  Upload the updated template when prompted.
 
-    Now Assist analyzes the uploaded file and validates the data.
+    ServiceNow Otto analyzes the uploaded file and validates the data.
 
 10. Review the validation results.
 
@@ -63,7 +63,7 @@ Role required: admin, sn\_cbs.admin
 
 12. If validation is successful, select **Process all rows**.
 
-    Now Assist processes the import and provides access to the import set.
+    ServiceNow Otto processes the import and provides access to the import set.
 
 13. Select **Import Set** to review the imported records.
 
@@ -71,10 +71,8 @@ Role required: admin, sn\_cbs.admin
 
 15. Select **Mark as configured** when prompted.
 
-    Now Assist confirms the bulk upload is completed with a success message.
+    ServiceNow Otto confirms the bulk upload is completed with a success message.
 
 16. Refresh the CBS Configuration Console to verify that the records were created successfully.
 
-
-**Parent Topic:**[ServiceNow Otto for Core Business Suite \(CBS\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/core-business-suite/now-assist-cbs.md)
 

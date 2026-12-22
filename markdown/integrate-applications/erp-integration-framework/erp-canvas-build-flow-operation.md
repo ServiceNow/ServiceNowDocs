@@ -11,6 +11,8 @@ last_updated: "2026-10-22"
 reading_time_minutes: 4
 keywords: [zero copy connector for erp, use erp data action, workflow studio, build erp flow, test flow action, flow input parameters, filter erp data, read or update erp data]
 breadcrumb: [Build applications and flows with ERP data, Using, Zero Copy Connector for ERP, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Building flows with the Zero Copy Connector for ERP Use ERP Data action

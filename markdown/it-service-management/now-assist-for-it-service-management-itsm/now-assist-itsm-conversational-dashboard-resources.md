@@ -12,6 +12,9 @@ reading_time_minutes: 3
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI, virtual agent, analytics, resources, knowledge articles, catalog items, deflections, escalations, ITSM]
 audience: administrator
 breadcrumb: [Track metrics, Use ITSM Virtual Agent analytics dashboard, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+category: analytics
 ---
 
 # ITSM Virtual Agent resources analytics

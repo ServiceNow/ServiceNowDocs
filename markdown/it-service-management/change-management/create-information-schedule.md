@@ -11,6 +11,8 @@ last_updated: "2026-10-14"
 reading_time_minutes: 2
 keywords: [information schedule, create information schedule, schedule category]
 breadcrumb: [Schedule types in conflict detection, Conflict detection, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an information schedule

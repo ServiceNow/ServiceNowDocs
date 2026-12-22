@@ -1,6 +1,6 @@
 ---
 title: Knowledge Graph
-description: The Knowledge Graph application, uses the structured and unstructured data from ServiceNow records, knowledge bases, and external sources to enhance the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills.
+description: The Knowledge Graph application uses the structured and unstructured data from ServiceNow records, knowledge bases, and external sources to enhance the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/knowledge-graph/knowledge-graph-landing.html
 release: brazil
@@ -12,11 +12,12 @@ reading_time_minutes: 1
 keywords: [Knowledge Graph, Enterprise Graph, Knowledge Graph schema, Graph Query Builder, natural language queries, generative AI, Gen AI, structured data, Knowledge Graph Designer, schemas]
 audience: administrator
 breadcrumb: [Managing data for AI, Enable AI Experiences]
+category: Artificial intelligence
 ---
 
 # Knowledge Graph
 
-The Knowledge Graph application, uses the structured and unstructured data from ServiceNow records, knowledge bases, and external sources to enhance the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills.
+The Knowledge Graph application uses the structured and unstructured data from ServiceNow records, knowledge bases, and external sources to enhance the performance of ServiceNow Otto for Virtual Agent, AI agents, and generative AI skills.
 
 \[Omitted video\] Description: Knowledge Graph overview video
 

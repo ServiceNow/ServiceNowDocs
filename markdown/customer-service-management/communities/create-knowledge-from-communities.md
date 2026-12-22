@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Moderate a community, Configuring communities, Communities, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Harvest knowledge from a community
@@ -56,15 +58,15 @@ You can only harvest solved questions with accepted solutions into a knowledge a
 
 6.  Perform one of the following actions.
 
-<table id="choicetable_xkp_y35_4bb"><thead><tr><th align="left" id="d57242e240">
+<table id="choicetable_xkp_y35_4bb"><thead><tr><th align="left" id="d58429e242">
 
 To
 
-</th><th align="left" id="d57242e243">
+</th><th align="left" id="d58429e245">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d57242e249">
+</th></tr></thead><tbody><tr><td id="d58429e251">
 
 **Publish**
 
@@ -76,7 +78,7 @@ Click **Publish** to initiate the workflow associated with the knowledge base. A
 
 **Note:** You can only see the links if you are a logged-in community user and have been assigned the correct permissions in the forum.
 
-</td></tr><tr><td id="d57242e269">
+</td></tr><tr><td id="d58429e271">
 
 **Save**
 
@@ -84,7 +86,7 @@ Click **Publish** to initiate the workflow associated with the knowledge base. A
 
 Click **Save** to save the knowledge article as a draft. To publish the knowledge article at a later point in time, navigate to the platform UI and then **Knowledge** &gt; **Articles** &gt; **Unpublished**.
 
-</td></tr><tr><td id="d57242e293">
+</td></tr><tr><td id="d58429e295">
 
 **Delete**
 

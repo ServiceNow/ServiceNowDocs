@@ -9,6 +9,8 @@ last_updated: "2026-08-04"
 reading_time_minutes: 1
 keywords: [campaigns, enable campaigns, bulk actions, approval mode]
 breadcrumb: [Configuring GRC: Metrics, GRC: Metrics, Operational Sustainability Management]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Enable campaigns

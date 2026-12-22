@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use ServiceNow Otto for OT Service Management, Use, Operational Technology Incident Management, Operational Technology]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Generate resolution notes for an Operational Technology incident
@@ -53,15 +55,15 @@ OT incident resolution notes are generated from the following information:
 
 8.  Manage the OT resolution notes using the available options.
 
-<table id="choicetable_oyw_3jm_ydc"><thead><tr><th align="left" id="d68209e195">
+<table id="choicetable_oyw_3jm_ydc"><thead><tr><th align="left" id="d69100e197">
 
 Option
 
-</th><th align="left" id="d68209e198">
+</th><th align="left" id="d69100e200">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d68209e204">
+</th></tr></thead><tbody><tr><td id="d69100e206">
 
 **Insert the resolution notes**
 
@@ -69,7 +71,7 @@ Procedure
 
 To insert the generated OT resolution notes in the **Resolution note** field, select **Insert**.
 
-</td></tr><tr><td id="d68209e219">
+</td></tr><tr><td id="d69100e221">
 
 **Refine the resolution notes by elaborating or shortening**
 
@@ -77,7 +79,7 @@ To insert the generated OT resolution notes in the **Resolution note** field, se
 
 To provide more details in the OT resolution notes, select **Refine** and then **Elaborate**. To shorten the resolution notes, select **Shorten**.
 
-</td></tr><tr><td id="d68209e237">
+</td></tr><tr><td id="d69100e239">
 
 **Provide feedback for the summary**
 
@@ -85,7 +87,7 @@ To provide more details in the OT resolution notes, select **Refine** and then *
 
 If the OT resolution notes were helpful, select the helpful icon \(\[Omitted image "icon-helpful.png"\] Alt text:\). If the resolution notes weren't helpful, select the not helpful icon \(\[Omitted image "icon-not-helpful.png"\] Alt text:\).**Note:** This feedback improves the generative AI model and can help improve future versions of this skill.
 
-</td></tr><tr><td id="d68209e258">
+</td></tr><tr><td id="d69100e260">
 
 **Copy the resolution notes**
 
@@ -93,7 +95,7 @@ If the OT resolution notes were helpful, select the helpful icon \(\[Omitted ima
 
 To reuse the OT resolution notes, select the copy to clipboard icon \(\[Omitted image "icon-copy.png"\] Alt text:\).
 
-</td></tr><tr><td id="d68209e273">
+</td></tr><tr><td id="d69100e275">
 
 **View the information about the resolution notes**
 

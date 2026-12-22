@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 1
 keywords: [modify collected metrics, edit metrics, metric collection, child policy, agent policy, turn off metric]
 breadcrumb: [Collecting DEX metrics, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Modify collected metrics under a child policy

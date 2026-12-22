@@ -9,6 +9,8 @@ last_updated: "2026-09-17"
 reading_time_minutes: 1
 keywords: [install, store application, Multi Instance Setup, AMF Core]
 breadcrumb: [Multi-Instance Setup, Multi-Instance Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Install Multi-Instance Setup and AMF Core

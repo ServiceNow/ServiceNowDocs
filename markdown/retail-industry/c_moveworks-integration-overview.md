@@ -8,6 +8,9 @@ topic_type: concept
 last_updated: "2025-07-01"
 reading_time_minutes: 1
 breadcrumb: [ServiceNow Otto for Break-Fix and Store Audit overview, ServiceNow Otto for Retail Service Management \(RSM\), Retail]
+category: translation-type:source
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Otto integration overview

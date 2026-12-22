@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # ServiceNow Otto for IT Service Management \(ITSM\)

@@ -10,6 +10,9 @@ topic_type: reference
 last_updated: "2026-10-05"
 reading_time_minutes: 19
 breadcrumb: [Testing assistant conversations, Test and improve, Build conversations, Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Data sets for conversation evaluations

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Manage incidents and observations, Manage, Health and Safety Incident Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a return to work case from an injury or illness
@@ -34,15 +36,15 @@ Role required: sn\_ohs\_im.manager, sn\_ohs\_im.agent, or sn\_ohs\_im.operations
 
 3.  Open an injury and illness record to add the return to work case to.
 
-<table id="choicetable_case"><thead><tr><th align="left" id="d141362e153">
+<table id="choicetable_case"><thead><tr><th align="left" id="d144223e155">
 
 Option
 
-</th><th align="left" id="d141362e156">
+</th><th align="left" id="d144223e158">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d141362e162">
+</th></tr></thead><tbody><tr><td id="d144223e164">
 
 **From a safety incident**
 
@@ -54,7 +56,7 @@ Steps
 4.  In the **Add injury and illness** activity, select the injury and illness report to add the case to.
 
 
-</td></tr><tr><td id="d141362e198">
+</td></tr><tr><td id="d144223e200">
 
 **From an injury and illness list**
 

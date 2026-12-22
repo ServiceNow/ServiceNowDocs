@@ -9,7 +9,7 @@ classification: telecommunications-service-operations-management
 topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Reference, Telecommunications Service Operations Management]
+breadcrumb: [Roles and access control, Reference, Telecommunications Service Operations Management]
 ---
 
 # System components installed with Telecommunications API notifications

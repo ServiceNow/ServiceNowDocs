@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [dex alert management, active alerts, alert severity, impacted services, impacted devices, impacted users, overview tab, details tab, related records tab, remediate issue on devices, remedial actions, bulk remediation, root cause of alert]
 breadcrumb: [Monitor application performance, Manage employee experience, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX alerts

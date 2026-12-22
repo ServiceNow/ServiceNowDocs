@@ -7,7 +7,7 @@ release: brazil
 topic_type: topic
 last_updated: "2026-09-28"
 reading_time_minutes: 5
-breadcrumb: [Platform Analytics release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+breadcrumb: [Platform Analytics release notes, Product release notes]
 ---
 
 # Platform Analytics experience release notes
@@ -44,7 +44,7 @@ External pages and UI Builder pages can now pass filter parameters via URL to pr
 
 -   **[Explore mode for read-only users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/editing-dv-in-line-db.md)**
 
-    Read-only users can temporarily reconfigure a visualization in-session — on inline dashboards or in the Visualization Designer — without saving changes. When Explore mode is active, an informational alert indicates that changes aren't persisted, and the Save action is not available. This enables dashboard consumers to explore data on their own terms without requiring edit access.
+    Read-only users can temporarily reconfigure a visualization in-session in the Visualization Designer — without saving changes. When Explore mode is active, an informational alert indicates that changes aren't persisted, and the Save action is not available. This enables visualization consumers to explore data on their own terms without requiring edit access.
 
 -   **[Share dashboard with all internal users](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/share-db-in-ac.md)**
 

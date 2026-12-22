@@ -7,9 +7,11 @@ release: brazil
 product: Time Card Management
 classification: time-card-management
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Time Card management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a rate type
@@ -37,15 +39,15 @@ For example:
 
 2.  Click **New** and fill the form.
 
-<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d115978e111">
+<table id="choicetable_vbp_jpj_l1b"><thead><tr><th align="left" id="d117962e113">
 
 Field
 
-</th><th align="left" id="d115978e114">
+</th><th align="left" id="d117962e116">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d115978e120">
+</th></tr></thead><tbody><tr><td id="d117962e122">
 
 **Name**
 
@@ -53,7 +55,7 @@ Description
 
 Provide a suitable name for the rate type.
 
-</td></tr><tr><td id="d115978e129">
+</td></tr><tr><td id="d117962e131">
 
 **Description**
 
@@ -61,7 +63,7 @@ Provide a suitable name for the rate type.
 
 \(Optional\) Summarize the purpose of the rate type.
 
-</td></tr><tr><td id="d115978e138">
+</td></tr><tr><td id="d117962e140">
 
 **Active**
 

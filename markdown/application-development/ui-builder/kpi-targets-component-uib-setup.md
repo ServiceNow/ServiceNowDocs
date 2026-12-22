@@ -1,6 +1,6 @@
 ---
 title: KPI Targets component setup
-description: The KPI Targets component enables users to set and review targets on Performance Analytics indicators from Next Experience. Configure the indicators you want to show and indicator targets you want to create. Then configure the information and controls to display.Define the indicator targets that your KPI Targets component should display. Set whether the component can be used to create targets and on which indicator. Configure what the component shows.Several configuration options affect whether a user can create or edit targets. These settings also affect which indicator targets they can create.Specify either the UUID of a single indicator in the Target UUID field or a JSON list of indicator id and label pairs in the KPI List field.You can specify a breakdown and element for KPI Targets. Users create targets on that breakdown and element. The breakdown can be first or second-level.No events are exposed for the KPI Targets component in the Brazil release.
+description: The component enables users to set and review targets on Performance Analytics indicators from Next Experience. Configure the indicators you want to show and indicator targets you want to create. Then configure the information and controls to display.Define the indicator targets that your component should display. Set whether the component can be used to create targets and on which indicator. Configure what the component shows.Several configuration options affect whether a user can create or edit targets. These settings also affect which indicator targets they can create.Specify either the UUID of a single indicator in the Target UUID field or a JSON list of indicator id and label pairs in the KPI List field.You can specify a breakdown and element for . Users create targets on that breakdown and element. The breakdown can be first or second-level.No events are exposed for the component in the Brazil release.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/application-development/ui-builder/kpi-targets-component-uib-setup.html
 release: brazil
@@ -8,34 +8,42 @@ product: UI Builder
 classification: ui-builder
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 9
+reading_time_minutes: 8
 breadcrumb: [UIB Setup Information, UI Builder, Builder library, Developing your application, Classic app development, Building applications]
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # KPI Targets component setup
 
-The KPI Targets component enables users to set and review targets on Performance Analytics indicators from Next Experience. Configure the indicators you want to show and indicator targets you want to create. Then configure the information and controls to display.
+The  component enables users to set and review targets on Performance Analytics indicators from Next Experience. Configure the indicators you want to show and indicator targets you want to create. Then configure the information and controls to display.
 
 ## Before you begin
-
-This task assumes you have placed the component on the page and are ready to configure the properties and events. For instructions on accessing and using features in UI Builder, see [Customize UI Builder pages using components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-components.md).
-
-**Note:** This document describes the latest component functionality. Go to the store to make sure you have the latest version of the component.
 
 Role required: admin or ui\_builder\_admin
 
 ## Procedure
 
-1.  Define a label for your KPI Targets component that differentiates it from other components in the content tree.
+1.  Define a label for your  component that differentiates it from other components in the content tree.
 
-    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see [Manage UI pages and page variants](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/work-pages.md).
+    A label makes finding the component easier in a large list of components. For instructions on using the content tree, see .
 
-    \[Omitted image "pa-targets-component-tree.png"\] Alt text: KPI Targets list connected component renamed KPI Targets for MyWorkspace
+    \[Omitted image "image.pa-targets-component-tree"\] Alt text: KPI Targets list connected component renamed KPI Targets for MyWorkspace
 
-2.  Select the KPI Targets component, using one of these methods:
+2.  Select the  component, using one of these methods:
 
     -   Click anywhere within the component.
-    -   Select the KPI Targets label you created for your component in the content tree.
+    -   Select the  label you created for your component in the content tree.
     The property fields appear in the **Config** tab in the setup panel on the right.
 
 
@@ -43,12 +51,7 @@ Role required: admin or ui\_builder\_admin
 
 ## KPI Targets component properties
 
-Define the indicator targets that your KPI Targets component should display. Set whether the component can be used to create targets and on which indicator. Configure what the component shows.
-
-To configure the properties, enter either static or dynamic input. Enter dynamic input by selecting the input type.
-
--   **Data binding**: Creates dynamic property values from multiple sources. Sources include state variables \(@state\), URL variables \(@context\), or data resource payloads \(@data\). For details, see [Add and configure data resources to a page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/add-data-resources.md).
--   **Scripting**: Creates a scripted property value. For details on scripted values, see [Create and bind a client state parameter to a component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/ui-builder/state-parameters.md).
+Define the indicator targets that your  component should display. Set whether the component can be used to create targets and on which indicator. Configure what the component shows.
 
 <table id="table_u4p_xyv_nnb"><thead><tr><th>
 
@@ -277,11 +280,11 @@ Several configuration options affect whether a user can create or edit targets. 
 
 There are two ways to let a user create and edit targets. First, is to let them change existing targets that the query returns. To do so, activate the **Enable editing** property. At runtime, the user can click a target card to open a dialog for setting a new target value. For a global \("For everyone"\) target, the user must be either an admin or a responsible user for that target. Clicking the following target card opens a dialog for changing the score:
 
-\[Omitted image "kpi-targets-tile-to-click.png"\] Alt text: Target tile in KPI Details component in runtime.
+\[Omitted image "image.kpi-targets-tile-to-click"\] Alt text: Target tile in KPI Details component in runtime.
 
 The second way is to let users add a new target value to specific indicators. For example, a user might want to add a personal target to an indicator that has no targets. Users add such targets by selecting Create Target.
 
-\[Omitted image "kpi-details-create-target.png"\] Alt text: Create target button..
+\[Omitted image "image.kpi-details-create-target"\] Alt text: Create target button..
 
 Enable the Create Target button by activating the **Enable editing** button. However, users can only add a target this way to indicators that you specify. Specify the UUID of at least one indicator. You can also specify a breakdown and element on that indicator.
 
@@ -319,7 +322,7 @@ Role required: ui\_builder\_admin
 
     The user then sees an indicator selector in runtime.
 
-    \[Omitted image "kpi-targets-indicator-picker.png"\] Alt text: Selection of indicators for the user to create a target for in runtime.
+    \[Omitted image "image.kpi-targets-indicator-picker"\] Alt text: Selection of indicators for the user to create a target for in runtime.
 
 
 #### What to do next
@@ -328,7 +331,7 @@ You can select a first-level or a second-level breakdown for the indicator or th
 
 ### Get and pass breakdown and element UUIDs
 
-You can specify a breakdown and element for KPI Targets. Users create targets on that breakdown and element. The breakdown can be first or second-level.
+You can specify a breakdown and element for . Users create targets on that breakdown and element. The breakdown can be first or second-level.
 
 #### Before you begin
 
@@ -364,7 +367,7 @@ For more information about breakdowns and elements, see [Automated breakdowns](h
 
 5.  If you want to specify a second-level breakdown, repeat these steps.
 
-6.  Navigate to the KPI Targets component you’re configuring in UI Builder.
+6.  Navigate to the  component you’re configuring in UI Builder.
 
 7.  Enter either a first-level or a second-level breakdown and element in the **Breakdowns : elements** field.
 
@@ -375,5 +378,5 @@ For more information about breakdowns and elements, see [Automated breakdowns](h
 
 ## KPI Targets component events
 
-No events are exposed for the KPI Targets component in the Brazil release.
+No events are exposed for the  component in the Brazil release.
 

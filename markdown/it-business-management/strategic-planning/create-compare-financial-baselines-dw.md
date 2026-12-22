@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage financials for demands, Use, Next Experience for Demand Management in Strategic Planning, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create and compare financial baselines for a demand
@@ -41,15 +43,15 @@ To create financial baselines, you can also use:
 
 5.  Create or compare financial baselines.
 
-<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d266574e125">
+<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d273846e127">
 
 Option
 
-</th><th align="left" id="d266574e128">
+</th><th align="left" id="d273846e130">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d266574e134">
+</th></tr></thead><tbody><tr><td id="d273846e136">
 
 **Create a baseline**
 
@@ -65,7 +67,7 @@ Create financial baseline window appears with the Name field is auto-populated w
 3.  Select **Save**.
  A baseline is created capturing the planned costs.
 
-</td></tr><tr><td id="d266574e172">
+</td></tr><tr><td id="d273846e174">
 
 **Compare baselines**
 

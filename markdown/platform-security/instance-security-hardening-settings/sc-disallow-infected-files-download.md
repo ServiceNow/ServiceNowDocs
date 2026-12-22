@@ -7,7 +7,7 @@ release: brazil
 product: Instance Security Hardening Settings
 classification: instance-security-hardening-settings
 topic_type: reference
-last_updated: "2026-09-10"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 breadcrumb: [File and resources, Hardening settings, Platform Security]
 ---
@@ -70,7 +70,7 @@ Default value
 
 </td><td>
 
-false
+false in Brazil and newer, true prior
 
 </td></tr><tr><td>
 
@@ -95,7 +95,7 @@ Security risk
 </td><td>
 
 -   Severity score: 6.7
--   CVSS score: Medium
+-   CVSS rating: Medium
 -   Security risk details: A user may download a malicious file to their desktop.
 
 </td></tr><tr><td>

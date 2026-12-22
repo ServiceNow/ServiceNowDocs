@@ -7,8 +7,8 @@ release: brazil
 product: Telecommunications Service Operations Management
 classification: telecommunications-service-operations-management
 topic_type: task
-last_updated: "2026-11-19"
-reading_time_minutes: 3
+last_updated: "2026-12-22"
+reading_time_minutes: 4
 keywords: [Nokia MPN, connector instance, Elastic, fault management, alarm collection]
 breadcrumb: [Configure event and metric connectors, Configure Telecom Assurance, Configure, Telecommunications Service Operations Management]
 ---
@@ -32,6 +32,17 @@ The MPN connector collects alarm and event data from managed network infrastruct
 You can create multiple connector instances, one per index, and assign each to a dedicated MID Server to distribute the polling workload across your deployment. A default index value is provided for each connector instance.
 
 The alarm collection instance also clears stale alarms: alarms that were cleared at the source but were missed during a normal collection cycle and would otherwise remain open in Event Management. At a regular interval, the connector rechecks the source for active alarms that have not been updated within a set time window. It then clears any that are no longer active. Default values are provided, so no action is required unless you want to tune this behavior.
+
+Some alarms are raised and cleared at the source between two collection cycles, so they first arrive already cleared. For these short-lived alarms, the connector creates an active event before the clear event, so the alarm is visible in Event Management. It doesn't create the active event if an alert for that alarm already exists. To turn off this behavior, set the **sn\_tsom\_em\_conns.short\_term\_alarm\_injection\_enabled** system property to **false**.
+
+When an alarm is cleared at the source, the connector sets the event severity to Clear, which closes the related alert. The severity reported by the source is kept in the `raw_severity` field of the alarm description. For more information, see .
+
+To change how alarms are handled before they reach Event Management, implement the `sn_tsom_em_conns.TSOMConnectorAlarmPreProcessorSEP` scripted extension point. Your implementation provides two functions:
+
+-   getVendor\(\): Returns the vendor name that the implementation handles.
+-   preProcessEvents\(events, context\): Receives each batch of raw alarms with the batch's `source`, `topic`, and `batchSize`, and returns the changed alarms.
+
+For each batch, only the first active implementation whose vendor matches runs, in order of the extension instance's **Order** field. Implementations don't run in sequence. The short-lived alarm handling described earlier is the default implementation, at order 100. An implementation for the same vendor with a lower order replaces it. If an implementation fails, the error is logged and the alarms continue unchanged. For more information, see [Extension points](https://www.servicenow.com/docs/r/governance-risk-compliance/grc-common-functions/extension-points.html).
 
 ## Procedure
 

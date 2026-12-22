@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Prioritize portfolio plan work, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Categorize work items using tags
@@ -36,15 +38,15 @@ Any tagging additions or removals made to a planning item are automatically sync
 
 3.  From the Prioritization or Scoring, add a tag for a planning item using one of the following options.
 
-<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d53133e126">
+<table id="choicetable_whk_swd_tw"><thead><tr><th align="left" id="d53595e128">
 
 Option
 
-</th><th align="left" id="d53133e129">
+</th><th align="left" id="d53595e131">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d53133e135">
+</th></tr></thead><tbody><tr><td id="d53595e137">
 
 **From the List view of Prioritization or Scoring**
 
@@ -59,7 +61,7 @@ You can add more tags.
 
  \[Omitted image "add-tags-to-planning-items-from-grid.gif"\] Alt text: Add tags to a planning item from the grid view.
 
-</td></tr><tr><td id="d53133e170">
+</td></tr><tr><td id="d53595e172">
 
 **From the Details page of a planning item**
 
@@ -86,7 +88,7 @@ You can add more tags.
 
     \[Omitted image "edit-tag-in-spw.png"\] Alt text: Edit tag in Strategic Planning.
 
-<table id="choicetable_n2j_xn4_c3b"><tbody><tr><td id="d53133e247">
+<table id="choicetable_n2j_xn4_c3b"><tbody><tr><td id="d53595e249">
 
 **Me**
 
@@ -94,7 +96,7 @@ You can add more tags.
 
 Tag is visible only to the person who created the tag. Only the user who created the tag can use the tag to search for planning items labeled with that tag. This setting is the default.
 
-</td></tr><tr><td id="d53133e256">
+</td></tr><tr><td id="d53595e258">
 
 **Groups and Users**
 
@@ -102,7 +104,7 @@ Tag is visible only to the person who created the tag. Only the user who created
 
 Tag is visible to specific groups or users. You can specify the groups and users who can view this tag.
 
-</td></tr><tr><td id="d53133e265">
+</td></tr><tr><td id="d53595e267">
 
 **Everyone**
 

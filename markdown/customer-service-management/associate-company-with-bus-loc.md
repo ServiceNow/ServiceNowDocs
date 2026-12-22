@@ -7,7 +7,11 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Create a business organization, Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Create a business organization, Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Adding and associating company records with a business organization
@@ -18,7 +22,7 @@ Create a company record and associate it to an internal or external organization
 
 |Task|Description|
 |----|-----------|
-|[Add a new company](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_AddANewCompany.md)|Create a company record that represents vendors, manufacturers, or customers with whom you do business.|
+||Create a company record that represents vendors, manufacturers, or customers with whom you do business.|
 |[Associate company records with a business organization](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/associate-company-with-bus-loc.md)|Associate company records with a business organization to indicate that a business organization is a company.|
 
 ## Associate company records with a business organization

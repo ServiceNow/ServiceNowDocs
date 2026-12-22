@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 4
 keywords: [Discovery, Admin, Workspace]
 breadcrumb: [Discovery for Microsoft Azure, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an Azure Discovery schedule in Discovery Admin Workspace
@@ -53,15 +55,15 @@ Role required: discovery\_admin
 
 8.  Select a cloud account.
 
-<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d610132e326">
+<table id="choicetable_bbl_3zw_zgc"><thead><tr><th align="left" id="d629998e328">
 
 Option
 
-</th><th align="left" id="d610132e329">
+</th><th align="left" id="d629998e331">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d610132e335">
+</th></tr></thead><tbody><tr><td id="d629998e337">
 
 **Existing cloud account**
 
@@ -69,7 +71,7 @@ Description
 
 Select an existing cloud account on your instance. Once an account is selected, the **Account name**, **Subscription ID / Management Group ID**, **Discover GovCloud regions**, and **URL** fields auto-populate.
 
-</td></tr><tr><td id="d610132e356">
+</td></tr><tr><td id="d629998e358">
 
 **New cloud account**
 

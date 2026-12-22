@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [glossary export bulk operations data catalog XLSX]
 breadcrumb: [Managing glossary terms, Data Catalog, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Bulk export glossary terms

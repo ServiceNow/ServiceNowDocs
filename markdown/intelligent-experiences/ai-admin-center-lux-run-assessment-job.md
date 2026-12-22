@@ -5,7 +5,7 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/ai-admin-center-lux-run-assessment-job.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-02"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
 keywords: [AI Admin Center, Now Assist Center, AI, AI setup]
 breadcrumb: [Increasing AI readiness, AI Admin Center, Getting started with AI, Enable AI Experiences]
@@ -37,7 +37,7 @@ Follow these steps to run the AI readiness assessment job. The job performs an a
 
     The AI Admin Center opens to the home page.
 
-2.  Select **Readiness** \(\[Omitted image "icon-aiac-lux-nav-readiness.png"\] Alt text: Readiness icon.\) in the side navigation panel.
+2.  Select **AI readiness** \(\[Omitted image "icon-aiac-lux-nav-readiness.png"\] Alt text: Readiness icon.\) in the side navigation panel.
 
     The AI readiness page opens.
 

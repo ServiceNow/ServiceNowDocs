@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workplace Concierge agentic workflow, Using AI agent workflows in ServiceNow Otto for WSD, ServiceNow Otto for Workplace Service Delivery \(WSD\), Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Use Workplace Concierge with email or calendar invite
@@ -28,15 +30,15 @@ Role required: sn\_wsd\_core.workplace\_user
 
     The email address for Workplace Concierge is configured by your admin.
 
-<table id="choicetable_lpt_w3n_r3c"><thead><tr><th align="left" id="d416848e77">
+<table id="choicetable_lpt_w3n_r3c"><thead><tr><th align="left" id="d424817e79">
 
 Choice
 
-</th><th align="left" id="d416848e80">
+</th><th align="left" id="d424817e82">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d416848e86">
+</th></tr></thead><tbody><tr><td id="d424817e88">
 
 **Calendar invite**
 
@@ -44,7 +46,7 @@ Description
 
 Add Workplace Concierge as a guest to the calendar invite.Workplace Concierge extracts the meeting date and time, host identity, location, and attendee email addresses.
 
-</td></tr><tr><td id="d416848e102">
+</td></tr><tr><td id="d424817e104">
 
 **Email thread**
 

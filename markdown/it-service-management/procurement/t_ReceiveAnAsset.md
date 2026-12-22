@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 5
 breadcrumb: [Receive assets, Procurement, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Receive an asset
@@ -32,15 +34,15 @@ When you receive assets:
 
 1.  View purchase orders.
 
-<table id="choicetable_jg3_j33_4xb"><thead><tr><th align="left" id="d197661e73">
+<table id="choicetable_jg3_j33_4xb"><thead><tr><th align="left" id="d337479e75">
 
 UI
 
-</th><th align="left" id="d197661e76">
+</th><th align="left" id="d337479e78">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d197661e82">
+</th></tr></thead><tbody><tr><td id="d337479e84">
 
 **Core UI**
 
@@ -48,7 +50,7 @@ Action
 
 Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders**.
 
-</td></tr><tr><td id="d197661e106">
+</td></tr><tr><td id="d337479e108">
 
 **Hardware Asset Workspace**
 
@@ -58,7 +60,7 @@ Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders*
 2.  Select the **Purchase orders** tab.
 
 
-</td></tr><tr><td id="d197661e139">
+</td></tr><tr><td id="d337479e141">
 
 **Enterprise Asset WorkWorkspace**
 
@@ -68,7 +70,7 @@ Navigate to **All** &gt; **Procurement** &gt; **Orders** &gt; **Purchase Orders*
 2.  Select the **Purchase orders** tab.
 
 
-</td></tr><tr><td id="d197661e172">
+</td></tr><tr><td id="d337479e174">
 
 **OT Asset Workspace**
 

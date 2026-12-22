@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Embedded Task Automation \(ETA\), Use, RPA Hub, Robotic Process Automation \(RPA\) Hub, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Delete an attended configuration record in RPA Hub
@@ -36,15 +38,15 @@ If you delete an attended configuration record, the associated mapping records a
 
 3.  Navigate to the Attended Configuration record either from the Attended Configuration menu list or from an attended bot process record's related list.
 
-<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d593433e142">
+<table id="choicetable_uqv_q52_vzb"><thead><tr><th align="left" id="d591609e144">
 
 Option
 
-</th><th align="left" id="d593433e145">
+</th><th align="left" id="d591609e147">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d593433e151">
+</th></tr></thead><tbody><tr><td id="d591609e153">
 
 **From an Attended Configuration menu list**
 
@@ -54,7 +56,7 @@ Action
 2.  Open an attended configuration record.
 
 
-</td></tr><tr><td id="d593433e178">
+</td></tr><tr><td id="d591609e180">
 
 **From an attended bot process record's related list**
 

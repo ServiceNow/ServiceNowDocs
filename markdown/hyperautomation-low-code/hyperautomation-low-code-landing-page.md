@@ -9,6 +9,7 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [low-code, no-code, app development, workflow automation, digital transformation, App Engine, App Engine Studio, App Engine Management Center, Automated Test Framework, Build Agent, Creator Studio, Guided Application Creator, Mobile App Builder, Now Assist for Creator, Performance Analytics, Predictive Intelligence, Playbooks, Service Portal, ServiceNow IDE, ServiceNow Studio, UI Builder, Virtual Agent, Workflow Studio, developer sandboxes, vibe coding, agentic development]
 audience: administrator
+category: App development
 ---
 
 # App development, agentic development, and low-code
@@ -50,9 +51,9 @@ The following table lists the products and features that you can use to develop 
 |[ServiceNow Otto for Creator](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/now-assist-for-creator-landing.md)|Improve developer productivity with AI-based flow generation and intelligent code recommendations.|
 |[Performance Analytics](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/pa-overview.md)|Anticipate and continuously improve with real-time analytics.|
 |[Prebuilt Templates](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/use-app-template.md)|Accelerate development with templates that satisfy a variety of use cases|
-|Predictive Intelligence|Simplify and accelerate everyday work with built-in machine learning.|
+|[Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/predictive-intelligence-landing.md)|Simplify and accelerate everyday work with built-in machine learning.|
 |[Playbooks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/process-automation-designer.md)|Build and manage multiple complex workflows with no-code playbooks.|
-|[Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md)|Improve outcomes by optimizing process flows to streamline work.|
+|[Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md)|Improve outcomes by optimizing process flows to streamline work.|
 |[ReleaseOps](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/releaseops-landing.md)|Automate deployment of changes across your pipeline, increase predictability and reliability of deployments, and reduce the risk of releasing changes to production.|
 |[Service Portal](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/c_ServicePortal.md)|Deliver mobile-friendly, self-service experiences to your customers and employees with an easy-to-use portal framework.|
 |[ServiceNow IDE](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-ide-landing.md)|Use a web-based integrated development environment to build, deploy, and manage your apps.|

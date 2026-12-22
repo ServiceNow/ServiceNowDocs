@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [DEX Content Playbook reference, Reference, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # DEX policies for Windows devices
@@ -18,7 +20,7 @@ Policy reference for DEX monitoring on Windows devices. The policies define the 
 
 To fetch the complete playbook data for a Windows device, the Agent Client Collector \(ACC\) must run as a local system account. For more information about how to set up the ACC service as a local system account, see [Run ACC as a local system account user](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/digital-end-user-experience-dex/run-acc-local-sys-account.md).
 
-## Application policies for Windows
+## Application policies
 
 DEX provides the following policies for applications.
 
@@ -80,14 +82,14 @@ Latest
 
 </td><td>
 
-Not applicable
+N/A
 
 </td></tr><tr><td colspan="5">
 
 **Important:** \* DEX Windows Apps Metrics with the uptime check instance parameter only runs with the Local System account.
 
 </td></tr></tbody>
-</table>## Application Network Experience policies for Windows
+</table>## Application Network Experience policies
 
 Before configuring the following policies, make sure that the Agent Client Collector is version 4.2 or later to display the network path for applications. Additionally, the DEX browser extension plugin must be installed and must be version 2.5.0 or later to fetch network metrics for web applications.
 
@@ -104,7 +106,7 @@ DEX provides the following policies for applications.
 |os.win.check-web-app-dom-net-historical|Collects Windows Web apps network monitoring metrics like latency, packet loss, and jitter and sends monitoring data to Metric Base and the ServiceNow instance.|10 minutes|Historical|domain\_network\_details|
 |os.win.check-app-dom-network-latest|Collects Windows Web apps network monitoring metrics like latency, packet loss, and jitter and sends monitoring data to Metric Base and the ServiceNow instance.|30 minutes|Latest|source\_details, domain\_network\_route\_details|
 
-## Device policies for Windows
+## Device policies
 
 DEX provides the following policies for devices.
 
@@ -210,7 +212,7 @@ Not applicable
 
 </td><td>
 
-Not applicable
+N/A
 
 </td></tr><tr><td>
 
@@ -230,7 +232,7 @@ Historical
 
 </td><td>
 
-Not applicable
+N/A
 
 </td></tr><tr><td>
 
@@ -250,7 +252,7 @@ Latest
 
 </td><td>
 
-Not applicable
+N/A
 
 </td></tr><tr><td>
 
@@ -292,14 +294,26 @@ Latest
 
 config\_file\_read
 
+</td></tr><tr><td>
+
+os.all.check.internal.get-device-configuration-on-change
+
+</td><td>
+
+Gets the device configuration whenever there’s a change. For example, sudo configured, agent user and so on.
+
+</td><td>
+
+24 hours
+
+</td><td>
+
+Latest
+
+</td><td>
+
+N/A
+
 </td></tr></tbody>
-</table>|Check instance|Description|Frequency|Historical or latest|Check instance parameters|
-|--------------|-----------|---------|--------------------|-------------------------|
-|os.win.check-system-custom-query-on-chan|Gets a logged-in user's data on a Windows device whenever there’s a change.|60 seconds|Latest|query,query\_sys\_id, query\_type|
-
-|Check instance|Description|Frequency|Historical or latest|Check instance parameters|
-|--------------|-----------|---------|--------------------|-------------------------|
-|os.all.check.internal.get-device-configu|Gets a logged-in user's device configuration whenever there’s a change.|60 seconds|Latest|Not applicable|
-
-**Note:** If you upgrade the DEX Content Playbook plugin on an instance and encounter unexpected policy update issues, see the [Troubleshooting: Policy update issues post DEX plugin upgrade \[KB1586917\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB1586917) article in the Now Support knowledge base.
+</table>**Note:** If you upgrade the DEX Content Playbook plugin on an instance and encounter unexpected policy update issues, see the [Troubleshooting: Policy update issues post DEX plugin upgrade \[KB1586917\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB1586917) article in the Now Support knowledge base.
 

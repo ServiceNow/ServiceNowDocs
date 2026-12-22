@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Configure and customize the migration to SOW, Migrate from ITSM Agent Workspace to Service Operations Workspace for ITSM, Migration from ITSM Agent Workspace to Service Operations Workspace for ITSM, Configuring Service Operations Workspace for ITSM, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Migration of form headers from ITSM Agent Workspace to Service Operations Workspace for ITSM
@@ -18,11 +20,11 @@ Migration of the form headers from ITSM Agent Workspace to Service Operations Wo
 
 ## Tables used for migration
 
-|Table Name|Description|
+|Table name|Description|
 |----------|-----------|
 |sys\_aw\_form\_header|Table that contains all the form headers.|
 |sys\_ux\_header\_config|Table that contains all the form header configurations mapped to a particular configurable workspace such as SOW Header Configuration.|
-|sys\_ux\_m2m\_workspace\_header\_ux\_header\_config|Table which contains the mapping information that exist between sys\_aw\_form\_header and sys\_ux\_header\_config tables. This enables you to define and identify which form headers are applicable to a particular workspace.|
+|sys\_ux\_m2m\_workspace\_header\_ux\_header\_config|Table which contains the mapping information that exists between sys\_aw\_form\_header and sys\_ux\_header\_config tables. This enables you to define and identify which form headers are applicable to a particular workspace.|
 
 ## How the migration utility identifies form headers for migration
 
@@ -30,7 +32,7 @@ The SOW migration utility identifies the eligible set of form headers to be migr
 
 1.  Filters all the form header records that have **Workspace** set to **Agent Workspace** from the sys\_aw\_form\_header table.
 2.  Filters all the form header records that are mapped to the SOW Header Configuration record from the sys\_ux\_m2m\_workspace\_header\_ux\_header\_config table.
-3.  Based on the above filtered records, all form header records that have **Workspace** set to **Agent Workspace** and are not mapped to SOW Header Configuration record is identified eligible for migration.
+3.  Based on the filtered records, all form header records that have **Workspace** set to **Agent Workspace** and are not mapped to SOW Header Configuration record are identified as eligible for migration.
 
 ## How the migration works
 
@@ -41,7 +43,7 @@ The SOW migration utility uses the following sequence to migrate the form header
 3.  Searches the form header which is mapped to the SOW Header Configuration record and that has the least order value.
 4.  If order value of the form header that is mapped to SOW Header Configuration record is less than the order value of the form header with **Workspace** set as **Agent Workspace**, update the order value of the form header mapped with SOW Header Configuration record with a lesser order value \(Example: Reduce the order value by 10\).
 
-    This ensures that the form header which is already applicable to ITSM Agent Workspace during runtime is applied to SOW as well.
+    This means that the form header which is already applicable to ITSM Agent Workspace during runtime is applied to SOW as well.
 
 
 -   **[Perform post-migration tasks for form headers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/verify-migration-status-form-headers-sow.md)**  

@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Machine learning solutions, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Estimated time to resolve a case
@@ -18,7 +20,7 @@ Machine learning predicts the estimated time to resolve a case \(ETTR\) based on
 
 ## Activation
 
-This feature is available with activation of the Predictive Intelligence for Customer Service Management plugin \(com.sn\_csm\_ml\). For more information, see [Install Predictive Intelligence](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/install-predictive-intelligence.md).
+This feature is available with activation of the Predictive Intelligence for Customer Service Management plugin \(com.sn\_csm\_ml\). For more information, see Install Predictive Intelligence.
 
 Agents must activate the **Time to resolve** ribbon component, which displays the ETTR, to view it in the CSM Agent Workspace or in the CSM Configurable Workspace. For more information, see [Display the time to resolve ribbon component](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/ettr-activate.md) and [CRM Workspace form ribbon and components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-agent-workspace-ribbon.md).
 

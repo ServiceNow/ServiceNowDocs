@@ -7,9 +7,11 @@ release: brazil
 product: Discovery
 classification: discovery
 topic_type: task
-last_updated: "2026-11-19"
+last_updated: "2026-12-22"
 reading_time_minutes: 1
 breadcrumb: [Discovery for Alibaba Cloud, Discovery for cloud environment, Discovery, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Set up Alibaba Cloud service accounts
@@ -26,7 +28,7 @@ Role required: discovery\_admin
 
 ## Procedure
 
-1.  In the navigation filter, enter `cmdb_ci_cloud_service_account.list`.
+1.  Select **All** and then enter `cmdb_ci_cloud_service_account.list` in the filter.
 
 2.  Select **New**.
 

@@ -8,8 +8,10 @@ product: Project Workspace
 classification: project-workspace
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 1
 breadcrumb: [Project Workspace reference, Project Workspace, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Form field information for Project Workspace
@@ -23,7 +25,7 @@ Use this form to create cost plans for your planning items.
 -   **[Create expense line form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-exp-line-form-prj-wrkspc.md)**  
 Use this form to create expense lines for your actual expense.
 -   **[Create status report form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-status-report-form.md)**  
-Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a new status report according to your requirement. The following are the heads in a report created using the Default status report template. A report created using the One-page status report template has fewer information heads.
+Learn about the fields on the Create status report form of the Project Workspace. Use this form to create a status report according to your requirement.
 -   **[Create document template form](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/create-new-document-template-form.md)**  
 Learn about the fields on the Create New Document Template form of the Project Workspace. Use this form to create a status report or docs template according to your requirement.
 -   **[Decision form on Project Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-business-management/project-workspace/decision-form-project-workspace.md)**  

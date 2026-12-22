@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Create a cloud policy, Policies for Cloud Provisioning, Cloud Admin Portal, Cloud Provisioning and Governance administration guide, Cloud Provisioning and Governance, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create an action for an 'on Resource Limit exceeded' policy
@@ -60,15 +62,15 @@ The **On resource limit exceeded** base system policy action has a default Servi
 
     2.  Click **Create** next to the action you want to occur when the quota is exceeded.
 
-<table id="choicetable_xpc_mhp_znb"><thead><tr><th align="left" id="d244223e264">
+<table id="choicetable_xpc_mhp_znb"><thead><tr><th align="left" id="d249674e266">
 
 Option
 
-</th><th align="left" id="d244223e267">
+</th><th align="left" id="d249674e269">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d244223e273">
+</th></tr></thead><tbody><tr><td id="d249674e275">
 
 **ServiceNow Approval**
 
@@ -79,7 +81,7 @@ Steps
 3.  Select the **Assignment group** to which this action applies.
 
 
-</td></tr><tr><td id="d244223e313">
+</td></tr><tr><td id="d249674e315">
 
 **Custom Approval**
 
@@ -89,7 +91,7 @@ Steps
 2.  Select an existing custom workflow in the **Subflow** field.
 
 
-</td></tr><tr><td id="d244223e344">
+</td></tr><tr><td id="d249674e346">
 
 **Send aNotification**
 

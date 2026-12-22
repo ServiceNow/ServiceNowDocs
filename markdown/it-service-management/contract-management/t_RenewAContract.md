@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Adjust a contract, Contracts, Contract Management use, Contract Management, Asset Management common applications, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Renew a contract
@@ -27,7 +29,7 @@ Role required: admin, contract\_manager\(core UI or Hardware Asset Workspace onl
 -   Contract information and history is retained when a contract is renewed. If the end date of the contract changes, the end date of any associated assets changes to match. You can renew a contract that meets the following conditions.
     -   **State** is **Active** or **Expired**
     -   **Substate** is **None** or **Rejected**
--   If the system property **sn\_contract\_enable\_renewal\_flow** is enabled, the contract renewal workflow is available for maintenance &amp; warranty contracts. For more information, see [Contract renewal workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/contract-management/cont-renew-wf.md).
+-   If the system property **sn\_contract\_enable\_renewal\_flow** is enabled, the contract renewal workflow is available for maintenance &amp; warranty contracts. For more information, see [Contract renewal workflow](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/contract-management/cont-renew-wf.md). This new system property and new renewal feature is only available when HAMP app is installed.
 
 ## Procedure
 

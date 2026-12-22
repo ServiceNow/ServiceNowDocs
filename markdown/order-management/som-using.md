@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Sales Customer Relationship Management applications
@@ -40,7 +42,7 @@ From the workspace you can access product catalogs to see the product offerings 
 
 </td><td>
 
-[Partner Relationship Management\[Omitted image "bus-partnering.svg"\] Alt text:Grow your partner ecosystem by onboarding partners, strengthening relationships, and enabling collaboration.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md)
+[Partner Relationship Management\[Omitted image "bus-partnering.svg"\] Alt text:Grow your partner ecosystem by onboarding partners, strengthening relationships, and enabling collaboration.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-prm.md)
 
 </td></tr><tr><td>
 
@@ -65,8 +67,8 @@ ServiceNow Order Management provides a centralized platform to create and manage
 Learn how to use order operations applications.
 -   **[Using post-sales engagement applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-post-sales-engagement.md)**  
 Learn how to use post-sales engagement applications.
--   **[https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-partner-relationship-management.md)**  
-
+-   **[Use Partner Relationship Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/use-prm.md)**  
+Partner Relationship Management gives enterprise teams and channel partners one place to register deals, manage opportunities and quotes, and resolve cases.
 -   **[Using lead-to-cash foundation applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-lead-cash-foundation.md)**  
 Learn how to use lead-to-cash foundation applications.
 -   **[Using Business Portal for self-service workflows in Sales CRM](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)**  

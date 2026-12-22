@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Bundling WOTs, Assigning tasks from Dispatcher Workspace, Scheduling and dispatching, Use, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Unbundle a work order task bundle
@@ -32,15 +34,15 @@ When you unbundle a work order task bundle, the work order task bundle enters a 
 
 3.  Select the bundle.
 
-<table id="choicetable_o4n_qvz_2wb"><thead><tr><th align="left" id="d86786e98">
+<table id="choicetable_o4n_qvz_2wb"><thead><tr><th align="left" id="d89800e100">
 
 Bundle
 
-</th><th align="left" id="d86786e101">
+</th><th align="left" id="d89800e103">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d86786e107">
+</th></tr></thead><tbody><tr><td id="d89800e109">
 
 **Single bundle**
 
@@ -48,7 +50,7 @@ Action
 
 Select the bundle.
 
-</td></tr><tr><td id="d86786e116">
+</td></tr><tr><td id="d89800e118">
 
 **Multiple bundles**
 

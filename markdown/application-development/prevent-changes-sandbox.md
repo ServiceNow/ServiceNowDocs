@@ -27,7 +27,7 @@ In affected releases, the file bridge doesn't prevent writes to the sandbox runt
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policy**.
+1.  Navigate to **All** &gt; **ServiceNow Arc** &gt; **Policies** &gt; **Arc Agent Policies**.
 
 2.  Open the policy assigned to your affected Arc users.
 
@@ -39,7 +39,7 @@ In affected releases, the file bridge doesn't prevent writes to the sandbox runt
 
 6.  Select **Submit**.
 
-7.  In the **Policy Sandbox Rules** tab, select the rule you created.
+7.  On the **Policy Sandbox Rules** tab, select the rule you created.
 
 8.  Configure the rule.
 
@@ -57,9 +57,9 @@ In affected releases, the file bridge doesn't prevent writes to the sandbox runt
 
 11. Verify the rule.
 
-    1.  Confirm the rule is active and linked to the correct policy.
+    1.  Confirm that the rule is active and linked to the correct policy.
 
-    2.  Confirm each affected client received the rule.
+    2.  Confirm that each affected client received the rule.
 
     3.  In a test environment, confirm that writes to the protected directory are denied.
 
@@ -74,7 +74,7 @@ In affected releases, the file bridge doesn't prevent writes to the sandbox runt
 
 ## Result
 
-Agent actions can't write to the sandbox runtime directory. Typical tasks are unaffected: users can open permitted documents, process them in the sandbox, and save results to permitted locations. Before wide deployment, validate your business critical workflows and any custom skills in a test environment.
+The rule helps prevent agent actions from writing to the sandbox runtime directory. Typical tasks are unaffected: users can open permitted documents, process them in the sandbox, and save results to permitted locations. Before wide deployment, validate your business critical workflows and any custom skills in a test environment.
 
 **Note:**
 

@@ -1,6 +1,6 @@
 ---
 title: Components installed with Advanced Approval Management
-description: Several types of components are installed with activation of the Advanced Approval Management plugin, including tables, scheduled jobs, and user roles.
+description: Several types of components are installed with activation of the Advanced Approval Management plugin \(com.sn\_adv\_appr\_mgmt\), including tables, scheduled jobs, and user roles.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/components-installed-advanced-approval-management-for-sales.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Advanced Approval Management reference, Configure, price, quote, Reference, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Components installed with Advanced Approval Management
 
-Several types of components are installed with activation of the Advanced Approval Management plugin, including tables, scheduled jobs, and user roles.
+Several types of components are installed with activation of the Advanced Approval Management plugin \(com.sn\_adv\_appr\_mgmt\), including tables, scheduled jobs, and user roles.
 
 ## Roles installed
 
@@ -38,7 +40,8 @@ Manages all aspects of approval workflows. Creates, updates, and deletes approva
 
 </td><td>
 
-sn\_adv\_appr\_mgmt.approval\_rule\_writer
+-   sn\_adv\_appr\_mgmt.approval\_rule\_writer
+-   sla\_admin
 
 </td></tr><tr><td>
 
@@ -50,7 +53,8 @@ Creates, updates, and views approval configurations, approval chains, approval t
 
 </td><td>
 
-sn\_adv\_appr\_mgmt.approval\_rule\_viewer
+-   sn\_adv\_appr\_mgmt.approval\_rule\_viewer
+-   sla\_manager
 
 </td></tr><tr><td>
 
@@ -62,7 +66,8 @@ Views approval configurations, approval chains, approval trigger conditions, app
 
 </td><td>
 
-None
+-   sn\_sla\_definition\_read
+-   canvas\_user
 
 </td></tr><tr><td>
 
@@ -75,7 +80,7 @@ Views approval steps and approves approval requests for which they are an approv
 </td><td>
 
 -   sn\_adv\_appr\_mgmt.approval\_request\_viewer
--   approver\_user \(if using My Approvals\)
+-   approver\_user
 
 </td></tr><tr><td>
 
@@ -87,7 +92,8 @@ Creates and views approval requests.
 
 </td><td>
 
-\[sn\_adv\_appr\_mgmt.approval\_request\_viewer\]
+-   sn\_adv\_appr\_mgmt.approval\_request\_viewer
+-   sn\_adv\_appr\_mgmt.approval\_request\_submitter
 
 </td></tr><tr><td>
 
@@ -99,7 +105,7 @@ Submits only requests for approval. Requesters with this role can submit approva
 
 </td><td>
 
-\[sn\_adv\_appr\_mgmt.approval\_rule\_viewer\]
+sn\_adv\_appr\_mgmt.approval\_rule\_viewer
 
 </td></tr><tr><td>
 
@@ -145,7 +151,7 @@ Description
 
 </th></tr></thead><tbody><tr><td>
 
-Approval Configurations\[sn\_adv\_appr\_mgmt\_approval\_configuration\]
+Approval Configuration\[sn\_adv\_appr\_mgmt\_approval\_configuration\]
 
 </td><td>
 
@@ -153,7 +159,7 @@ Details of an approval workflow entity, for example quotes that need approvals.
 
 </td></tr><tr><td>
 
-Approval Trigger Conditions\[sn\_adv\_appr\_mgmt\_approval\_trigger\_condition\]
+Approval Trigger Condition\[sn\_adv\_appr\_mgmt\_approval\_trigger\_condition\]
 
 </td><td>
 
@@ -161,7 +167,7 @@ Conditions that trigger one or more approval requests. Conditions map to one or 
 
 </td></tr><tr><td>
 
-Approval Rules\[sn\_adv\_appr\_mgmt\_approval\_rule\]
+Approval Rule\[sn\_adv\_appr\_mgmt\_approval\_rule\]
 
 </td><td>
 
@@ -170,7 +176,7 @@ One or more approval rules associated to an approval trigger condition. Rules de
 
 </td></tr><tr><td>
 
-Approval Chains\[sn\_adv\_appr\_mgmt\_approval\_chain\]
+Approval Chain\[sn\_adv\_appr\_mgmt\_approval\_chain\]
 
 </td><td>
 
@@ -178,7 +184,7 @@ A group of approval rules that run in a specified order sequentially. A chain ca
 
 </td></tr><tr><td>
 
-Approval Users\[sn\_adv\_appr\_mgmt\_approval\_user\]
+Approval User\[sn\_adv\_appr\_mgmt\_approval\_user\]
 
 </td><td>
 
@@ -186,7 +192,7 @@ A list of users who can approve requests.
 
 </td></tr><tr><td>
 
-Approval Groups\[sn\_adv\_appr\_mgmt\_approval\_group\]
+Approval Group\[sn\_adv\_appr\_mgmt\_approval\_group\]
 
 </td><td>
 
@@ -194,7 +200,7 @@ A list of groups that can approve requests.
 
 </td></tr><tr><td>
 
-Approval Reminders\[sn\_adv\_appr\_mgmt\_approval\_reminder\]
+Approval Reminder\[sn\_adv\_appr\_mgmt\_approval\_reminder\]
 
 </td><td>
 
@@ -202,7 +208,7 @@ A list of reminder durations for an approval workflow entity.
 
 </td></tr><tr><td>
 
-Approval Rule Reminders\[sn\_adv\_appr\_mgmt\_approval\_rule\_reminder\]
+Approval Rule Reminder\[sn\_adv\_appr\_mgmt\_approval\_rule\_reminder\]
 
 </td><td>
 
@@ -210,19 +216,27 @@ A list of reminder durations for approval rules.
 
 </td></tr><tr><td>
 
-Approval Requests\[sn\_adv\_appr\_mgmt\_approval\_request\]
+Approval Request\[sn\_adv\_appr\_mgmt\_approval\_request\]
 
 </td><td>
 
-The approval request records created when an approval request is submitted.
+The approval request records created when an approval request is submitted. Approval request numbers start with the prefix ARQ.
 
 </td></tr><tr><td>
 
-Approval Steps\[sn\_adv\_appr\_mgmt\_approval\_step\]
+Approval Step\[sn\_adv\_appr\_mgmt\_approval\_step\]
 
 </td><td>
 
-The approval step records created for an approval request. The records contain the relevant approval rules, conditions, and chain details defined for an approval configuration. The Approval Steps table is extended from the Task \[task\] table.
+The approval step records created for an approval request. The records contain the relevant approval rules, conditions, and chain details defined for an approval configuration. Approval step numbers start with APST. The Approval Step table extends the Task \[task\] table.
+
+</td></tr><tr><td>
+
+Approval Step Decision\[sn\_adv\_appr\_mgmt\_approval\_step\_decision\]
+
+</td><td>
+
+Records each approver's decision on an approval step.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[Advanced Approval Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/advanced-approval-management-reference.md)

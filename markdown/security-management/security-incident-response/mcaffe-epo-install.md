@@ -7,9 +7,14 @@ release: brazil
 product: Security Incident Response
 classification: security-incident-response
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 2
+keywords: [McAfee ePO, installation, configuration]
 breadcrumb: [McAfee ePO integration, Security Incident Response integrations, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Install the application and configure a server for the McAfee ePO integration
@@ -60,7 +65,7 @@ ePO Server Name
 
 </td><td>
 
-Name for the McAfee ePO server. If you use one server, an example is, `McAfee HQ` \(McAfee Head Quarters\). This name is how the server and related credentials are recognized.If your organization requires support for multiple servers, enter the name for each server and repeat the process.
+Name for the McAfee ePO server. If you use one server, an example is, `McAfee HQ` \(McAfee Headquarters\). This name is how the server and related credentials are recognized.If your organization requires support for multiple servers, enter the name for each server and repeat the process.
 
 </td></tr><tr><td>
 

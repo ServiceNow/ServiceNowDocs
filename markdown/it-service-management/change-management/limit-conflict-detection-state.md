@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Allow Conflict Detection, change model, model state attribute, conflict detection]
 breadcrumb: [Change lockdown conflict detection, Change lockdown, Configure, Change Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Limit conflict detection to a change model state

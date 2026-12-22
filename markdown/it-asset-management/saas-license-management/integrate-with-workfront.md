@@ -10,6 +10,12 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
 breadcrumb: [Integrate with SaaS applications, SaaS License Management, Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Integrating with Adobe Workfront
@@ -79,15 +85,15 @@ If you’re using Software Asset Workspace, the option to create the Workfront i
 
 1.  Navigate to the integration profile.
 
-<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d151554e383">
+<table id="choicetable_o3p_z3k_qtb"><thead><tr><th align="left" id="d154369e389">
 
 Interface
 
-</th><th align="left" id="d151554e386">
+</th><th align="left" id="d154369e392">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d151554e392">
+</th></tr></thead><tbody><tr><td id="d154369e398">
 
 **Core UI**
 
@@ -98,7 +104,7 @@ Action
 3.  Select **Workfront Integration Profile**.
 
 
-</td></tr><tr><td id="d151554e434">
+</td></tr><tr><td id="d154369e440">
 
 **Software Asset Workspace**
 

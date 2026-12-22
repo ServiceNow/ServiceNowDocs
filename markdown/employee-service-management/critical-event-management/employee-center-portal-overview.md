@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Explore, Critical Event Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Employee portal
 
 All employees in an organization can access the Employee portal using the Critical Event Management application.
 
-To access the employee portal, log in to the employee center and navigate to **Health and Safety** &gt; **Workplace Emergency**. All employees are assigned the sn\_critical.user role automatically. This role enables the employee to report an emergency and view emergency procedures.
+To access the employee portal, log in to the employee center and navigate to **Help center** &gt; **Health and Safety** &gt; **Workplace Emergency**. All employees are assigned the sn\_critical.user role automatically. This role enables the employee to report an emergency and view emergency procedures.
 
 To learn about reporting an emergency as an employee, see [Report a critical event as an employee](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/critical-event-management/report-a-critical-event-as-an-employee.md).
 

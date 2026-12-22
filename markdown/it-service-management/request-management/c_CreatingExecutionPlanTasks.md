@@ -1,6 +1,6 @@
 ---
 title: Creating execution plan tasks
-description: An execution plan contains one or more task templates. Each task template defines work that can be completed by a specific fulfillment group.Each execution plan contains one or more task templates that define actions that must be taken to fulfill a request.Administrators and catalog administrators can define conditions under which a particular execution plan task runs, or is skipped, when the relevant item is requested.Administrators can use a condition script in addition to or instead of any condition to determine whether a task runs.
+description: An execution plan contains one or more task templates. Each task template defines work that can be completed by a specific fulfillment group.Define the task templates in an execution plan, which generate the tasks needed to fulfill a request when the catalog item is ordered.Administrators and catalog administrators can define conditions that determine whether an execution plan task runs or is skipped.Administrators can use a condition script along with or instead of any condition to determine whether a task runs.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/request-management/c\_CreatingExecutionPlanTasks.html
 release: brazil
@@ -9,14 +9,22 @@ classification: request-management
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
-breadcrumb: [Execution Plans, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+breadcrumb: [Execution plans, Service Catalog request fulfillment, Configure, Request Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Creating execution plan tasks
 
 An execution plan contains one or more task templates. Each task template defines work that can be completed by a specific fulfillment group.
 
-Execution plans are associated with catalog items. When the relevant catalog item is requested, these task templates are used to generate tasks. That is, tasks to be performed as part of the request fulfillment process for that requested item. Each generated task within that requested item is assigned a catalog task number.
+Execution plans are associated with catalog items. When the relevant catalog item is requested, these task templates are used to generate tasks. These tasks are performed as part of the request fulfillment process for that requested item. Each generated task within that requested item is assigned a catalog task number.
 
 ## Example
 
@@ -38,11 +46,11 @@ Requested Item ITEM0004 -- 1 X executive desktop
 -   Catalog Task0003 -- Install standard corporate application
 -   Catalog Task0004 -- Deliver computer to requester
 
-**Parent Topic:**[Execution Plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/c_ExecutionPlans.md)
+**Parent Topic:**[Execution plans](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/request-management/c_ExecutionPlans.md)
 
 ## Define task templates
 
-Each execution plan contains one or more task templates that define actions that must be taken to fulfill a request.
+Define the task templates in an execution plan, which generate the tasks needed to fulfill a request when the catalog item is ordered.
 
 ### Before you begin
 
@@ -64,7 +72,7 @@ To define an execution plan task template:
 
 3.  In the **Execution Plan Tasks** related list, select **New**.
 
-4.  Fill in the fields on the Execution Plan Task form \(see table\).
+4.  Fill in the fields on the Execution Plan Task form \(see the following table\).
 
 5.  Select **Submit**.
 
@@ -90,7 +98,7 @@ Fulfillment group
 
 </td><td>
 
-The group that performs the task. Whenever a user requests a catalog item associated with this execution plan, the task is automatically assigned to the fulfillment group. Leave empty if automatic assignment to a group is not required.
+The group that performs the task. Whenever a user requests a catalog item associated with this execution plan, the task is automatically assigned to the fulfillment group. Field left empty when automatic assignment to a group is not required.
 
 </td></tr><tr><td>
 
@@ -98,7 +106,7 @@ Assigned to
 
 </td><td>
 
-The individual who performs the task. Leave empty if automatic assignment to a user is not required.
+The individual who performs the task. Field left empty when automatic assignment to a user is not required.
 
 </td></tr><tr><td>
 
@@ -162,13 +170,13 @@ Work notes
 
 </td><td>
 
-A journal field for entering comments about the task template. Note: this information is separate from the created task work notes field.
+A journal field for entering comments about the task template. Note: This information is separate from the created task work notes field.
 
 </td></tr></tbody>
 </table>
 ## Conditions to run execution plan tasks
 
-Administrators and catalog administrators can define conditions under which a particular execution plan task runs, or is skipped, when the relevant item is requested.
+Administrators and catalog administrators can define conditions that determine whether an execution plan task runs or is skipped.
 
 For example, an execution plan can contain the following tasks:
 
@@ -181,9 +189,9 @@ If the hardware requested is already on-site, it does not need to be ordered. Th
 
 **Note:** Skipped task records are still created, but are marked as skipped, and are not processed within the execution plan.
 
-### Conditional Tasks
+### Conditional tasks
 
-To make an execution plan task conditional, defining the conditions under which the task runs.
+To make an execution plan task conditional, define the conditions under which the task runs.
 
 1.  Navigate to **Service Catalog** &gt; **Execution Plans**.
 2.  Open an execution plan, and then open a task within that plan.
@@ -191,7 +199,7 @@ To make an execution plan task conditional, defining the conditions under which 
 
 If no conditions are set, the task runs every time a user orders an item associated with this execution plan.
 
-Here is an example of conditional task for an IT lab based in Atlanta:
+Here is an example of a conditional task for an IT lab based in Atlanta:
 
 \[Omitted image "image.ApplyConditionToTasks"\] Alt text:
 
@@ -199,11 +207,11 @@ In this example, the **Deliver to IT Labs** step does not run if the request its
 
 ## Condition scripts to run tasks
 
-Administrators can use a condition script in addition to or instead of any condition to determine whether a task runs.
+Administrators can use a condition script along with or instead of any condition to determine whether a task runs.
 
-**Note:** If you are using both a condition \(via the condition field\) and a condition script, both must be true before the task runs.
+**Note:** If you are using both a condition \( through the **condition** field\) and a condition script, both must be true before the task runs.
 
-To use a script, you must configure the Execution Plan Task form to add the "Condition script" field. If the script returns true, the task runs. If the script returns false, the task does not run.
+To use a script, you must configure the Execution Plan Task form to add the **Condition script** field. If the script returns true, the task runs. If the script returns false, the task does not run.
 
 Ensure that you add the variable used in the script to the execution plan task.
 

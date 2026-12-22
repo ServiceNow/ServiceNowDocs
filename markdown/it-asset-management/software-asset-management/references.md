@@ -8,8 +8,10 @@ product: Software Asset Management
 classification: software-asset-management
 topic_type: reference
 last_updated: "2026-09-10"
-reading_time_minutes: 6
+reading_time_minutes: 7
 breadcrumb: [Software Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Software Asset Management references
@@ -62,6 +64,8 @@ Entitlement Import Error form and related list field descriptions.
 Entitlement Import Error form action descriptions.
 -   **[Impact of different license types on software reconciliation](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/license-types-impact-reconciliation.md)**  
 Each license type has entitlements and conditions outlined on the entitlement form, and more importantly, these license types have a significant impact on the Software Asset Management \(SAM\) reconciliation process.
+-   **[Installs without a matching subscription](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/installs-without-matching-subs-report.md)**  
+Use the Installs Without a Matching Subscription report to view all the software installs that don't have a corresponding user subscription and support SaaS governance.
 -   **[Publisher optimizations for SAP](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/pub-opt-sap.md)**  
 Identify cost-saving opportunities for SAP licenses by reviewing usage data across users, engines, digital access, and cloud consumption.
 -   **[Publisher optimizations for Red Hat](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/pub-opt-redhat.md)**  
@@ -70,8 +74,8 @@ View licensing optimizations for Red Hat by selecting **Red Hat** from the **Pub
 View licensing optimizations for Microsoft by selecting **Microsoft** from the **Publisher** drop-down list.
 -   **[Publisher optimizations for Adobe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/pub-opt-adobe.md)**  
 View licensing optimizations for Adobe by selecting **Adobe** from the **Publisher** drop-down list.
--   **[Microsoft Core License Optimization Reports fields](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.md)**  
-Field descriptions for the Microsoft Core License Optimization Reports \[samp\_ms\_optimization\_report\] table.
+-   **[Microsoft core license optimization reports](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/microsoft-core-license-optimization-report-fields.md)**  
+Compares current Microsoft core-based license consumption and costs with recommended and conservative scenarios to identify potential savings.
 -   **[Maturity item details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-maturity-item-details.md)**  
 Fields on the Maturity item details form help you view and update the state and success goal of the maturity item.
 -   **[Maturity stages of your Software Asset Management program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sam-maturity-stages.md)**  
@@ -92,6 +96,12 @@ A sample payload that populates the Software Installation \[cmdb\_sam\_sw\_insta
 Fields on the SAM Success Activity form help you create success activities to track the success of your created goals.
 -   **[SaaS detection report](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/shadow-saas-analytics.md)**  
 Use the SaaS detection report to discover and manage all SaaS applications accessed via a browser and configured within the ServiceNow® Agent Client Collector for Visibility Content \(ACC-VC\) product. The SaaS applications that can be managed through this report can be paid or free ones.
+-   **[SaaS integration errors and resolutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/saas-integration-errors.md)**  
+Resolve common authentication, connection, job, and vendor service errors in SaaS integration profiles and scheduled jobs.
+-   **[SSO integration errors and resolutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sso-integration-errors.md)**  
+Resolve common authentication, connection, and license-related errors in SSO integration profiles and scheduled jobs.
+-   **[SAP objects read by the ABAP program](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/sap-abap-objects.md)**  
+The Advanced Business Application Programming \(ABAP\) program reads standard SAP tables, function modules, and function groups to collect data from your SAP systems.
 -   **[Scheduled jobs for Microsoft 365](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/m365-scheduled-jobs.md)**  
 Your Microsoft 365 integration profile is set to fetch subscription and usage information automatically from the Microsoft 365 Admin Center on a schedule. If needed, you can also manually run the following scheduled jobs to get this information. Each job must be complete before starting the next one.
 -   **[Scheduled jobs for Adobe](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-asset-management/software-asset-management/adobe-scheduled-jobs.md)**  

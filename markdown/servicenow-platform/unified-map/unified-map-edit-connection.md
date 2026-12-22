@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Editing a map, Use, Unified Map, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create or modify a connection using the map editor
@@ -42,15 +44,15 @@ The map editor does not support the following actions:
 
 1.  While editing a map, specify whether to create or modify a connection.
 
-<table id="choicetable_cb2_gjb_l2c"><thead><tr><th align="left" id="d478818e136">
+<table id="choicetable_cb2_gjb_l2c"><thead><tr><th align="left" id="d485600e138">
 
 Action
 
-</th><th align="left" id="d478818e139">
+</th><th align="left" id="d485600e141">
 
 Procedure
 
-</th></tr></thead><tbody><tr><td id="d478818e145">
+</th></tr></thead><tbody><tr><td id="d485600e147">
 
 **Create a connection**
 
@@ -62,7 +64,7 @@ Take one of the following actions:
 -   Select a CI for the connection \(either the parent or the child\) and then select the Manage connection icon \[Omitted image "icon-um-edit-connection.png"\].
 
 
-</td></tr><tr><td id="d478818e170">
+</td></tr><tr><td id="d485600e172">
 
 **Modify an existing connection**
 
@@ -74,7 +76,7 @@ Take one of the following actions:
 -   Select a CI for the connection \(either the parent or the child\) and then select the Attributes icon \[Omitted image "icon-um-attributes-panel.png"\]. All connections for the CI are listed in boxes. \[Omitted image "um-editor-attrib-card-cxn.png"\] Select **Change**.
 
 
-</td></tr><tr><td id="d478818e199">
+</td></tr><tr><td id="d485600e201">
 
 **Delete a connection**
 

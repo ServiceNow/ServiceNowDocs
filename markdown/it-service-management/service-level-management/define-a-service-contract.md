@@ -1,6 +1,6 @@
 ---
 title: Define a service contract
-description: A new table of SLA contracts is provided through the Service Level Management Service Contracts module. These contracts group together SLAs that relate to a single vendor or customer, as well as the CIs, locations, groups, users, and child contracts that are related to the contract.
+description: A table of SLA contracts is provided through the Service Level Management Service Contracts module. These contracts group together SLAs that relate to a single vendor or customer. Each contract also includes related CIs, locations, groups, users, and child contracts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-level-management/define-a-service-contract.html
 release: brazil
@@ -10,13 +10,15 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Exploring Service Level Management, Service Level Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Define a service contract
 
-A new table of SLA contracts is provided through the **Service Level Management** &gt; **Service Contracts** module. These contracts group together SLAs that relate to a single vendor or customer, as well as the CIs, locations, groups, users, and child contracts that are related to the contract.
+A table of SLA contracts is provided through the **Service Level Management** &gt; **Service Contracts** module. These contracts group together SLAs that relate to a single vendor or customer. Each contract also includes related CIs, locations, groups, users, and child contracts.
 
-The table Service Contract \[ast\_service\] extends the table Contract \[ast\_contract\]. It stores information about service contracts for asset management purposes. To get the service contract functionality, activate the Service Level Management - Contract Management Integration \[com.snc.sla.contract2\] plugin. Installing the SLA Contract Add-on plugin adds relations to this table to make it useful for Service Management purposes. Once the plugin is installed, the Service Contract record possesses related lists for:
+The table Service Contract \[ast\_service\] extends the table Contract \[ast\_contract\]. It stores information about service contracts for asset management purposes. To get the service contract functionality, activate the Service Level Management - Contract Management Integration plugin \(com.snc.sla.contract2\). Installing the SLA Contract Add-on plugin adds relations to this table to make it useful for Service Management purposes. After the plugin is installed, the Service Contract record possesses related lists for:
 
 -   SLAs
 -   Contract CIs
@@ -153,7 +155,7 @@ Short description
 
 </td><td>
 
-A short description of the Service Contract.
+A short description of the service contract.
 
 </td></tr><tr><td>
 
@@ -161,7 +163,7 @@ Description
 
 </td><td>
 
-A full description of the Service Contract.
+A full description of the service contract.
 
 </td></tr></tbody>
 </table>## Add contract field to task form

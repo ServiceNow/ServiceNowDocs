@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/telecom-media-technology/creati
 release: brazil
 topic_type: concept
 last_updated: "2026-11-08"
-reading_time_minutes: 3
+reading_time_minutes: 4
 breadcrumb: [Product offerings and catalogs, Configure, Sales Customer Relationship Management for Telecommunications, Telecommunications, Media, and Technology \(TMT\)]
 ---
 
@@ -17,6 +17,8 @@ As a product catalog manager, you can create and publish the product offering ve
 ## Overview of product offering versions
 
 You create versions of product offerings by combining new versions of product, service, and resource specifications. Proper versioning enables your customer service agents to know what the latest versions of your product and service offering. This information enables you to sell more expensive, complementary, upgraded, or related products to your customers.
+
+Customers with an active product offering can move to a new offering version through a change order. The new version must be based on a specification version that adds characteristics or characteristic options without removing any. To learn more, see [Changing a product offering within the same product family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/telecom-media-technology/change-offer-same-product-family-somt.md).
 
 ## Creating versions of product offerings
 

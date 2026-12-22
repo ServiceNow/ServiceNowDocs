@@ -8,8 +8,14 @@ product: Workplace Central
 classification: workplace-central
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 2
+reading_time_minutes: 3
 breadcrumb: [Working with Case management, Use, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing print case
@@ -37,6 +43,12 @@ Use one of the following options to proceed:
 [Print a workplace case]()
 
 [Cancel or delete a case]()
+
+[Manage workplace cases in calendar view in Workplace Central]()
+
+[Workplace cases in List view in Workplace Central]()
+
+[View facility assets in Workplace Central]()
 
 ## Print filtered cases
 

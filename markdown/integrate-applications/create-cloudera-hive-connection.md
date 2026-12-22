@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-11-17"
 reading_time_minutes: 1
 breadcrumb: [Cloudera Hive \(Preview\), Primary connectors, Manage zero copy connections, Zero Copy Connectors, Workflow Data Fabric]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Create a Cloudera Hive connection

@@ -11,6 +11,8 @@ last_updated: "2026-10-23"
 reading_time_minutes: 2
 keywords: [bulk deploy acc windows, mass deploy acc, intune acc deployment, microsoft intune, install acc multiple windows devices, line of business app, silent acc installation, agent client collector \(acc\)]
 breadcrumb: [Deploying DEX to employees, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Install Agent Client Collector on Windows using Microsoft Intune
@@ -40,7 +42,7 @@ To mass-deploy ACC using Microsoft Configuration Manager instead, see [Bulk depl
 
     2.  Download the MSI installer by selecting the download icon \[Omitted image "icon-download-blue.png"\] Alt text: under the Windows Downloads section.
 
-    3.  Copy the command from the Single-line installer commands section of **Agent Client Downloads**.
+    3.  Copy the command from the **Single-line Installer Commands** section, under **Commands without MID**, on the Agent Downloads page.
 
 2.  In Microsoft Intune, navigate to **Apps** &gt; **Windows**.
 

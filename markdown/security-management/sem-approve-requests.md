@@ -8,6 +8,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Use, Unified Security Exposure Management, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Approve or reject requests in the Security Exposure Management Workspace
@@ -137,15 +141,15 @@ The approval flow for risk reduction is same as the exception approvals \(deferr
 
 5.  Choose one of the following options to approve or reject the request.
 
-<table id="choicetable_p3t_h5x_wqb"><thead><tr><th align="left" id="d64403e328">
+<table id="choicetable_p3t_h5x_wqb"><thead><tr><th align="left" id="d65071e332">
 
 Option
 
-</th><th align="left" id="d64403e331">
+</th><th align="left" id="d65071e335">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d64403e337">
+</th></tr></thead><tbody><tr><td id="d65071e341">
 
 **Click the Details tab, enter text in the Comments field, and click Reject**
 
@@ -157,7 +161,7 @@ Description
 -   The Vulnerability State Change Approval record is no longer displayed on your Approvals list view in the workspace.
 
 
-</td></tr><tr><td id="d64403e361">
+</td></tr><tr><td id="d65071e365">
 
 **From either the __Request__ or __Details__ tabs, click Approve**
 

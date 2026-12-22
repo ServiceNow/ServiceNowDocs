@@ -1,75 +1,118 @@
 ---
-title: Product Catalog Management
-description: Product Catalog Management enables your organization to manage your product offerings by grouping them into catalogs and categories, which streamlines the ordering process and helps manage leads, opportunities, quotes, and orders in Sales Customer Relationship Management.
+title: Exploring Product Catalog Management
+description: Product Catalog Management provides a centralized catalog for defining, organizing, publishing, and maintaining the products and services that your organization sells. Catalog content can be used across lead, opportunity, quote, order, and post-sales processes in Sales Customer Relationship Management.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/product-catalog-managment.html
 release: brazil
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 5
+last_updated: "2026-12-10"
+reading_time_minutes: 7
+keywords: [explore]
 breadcrumb: [Lead-to-cash foundation, Explore, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
-# Product Catalog Management
+# Exploring Product Catalog Management
 
-Product Catalog Management enables your organization to manage your product offerings by grouping them into catalogs and categories, which streamlines the ordering process and helps manage leads, opportunities, quotes, and orders in Sales Customer Relationship Management.
+Product Catalog Management provides a centralized catalog for defining, organizing, publishing, and maintaining the products and services that your organization sells. Catalog content can be used across lead, opportunity, quote, order, and post-sales processes in Sales Customer Relationship Management.
 
-Product Catalog Management provides various features to implement product catalogs and categories in your organization.
+## Product Catalog Management overview
 
--   Product catalog user interface: Launch from anywhere in lead, opportunity, quote, and order capture workflows, enabling agents to browse and find products quickly with a full catalog search function.
--   Catalog category hierarchy: Use hierarchical structures of catalogs and categories to organize products and services logically.
--   Version control: Track changes made to product information over time, helping with transparency and auditability.
--   Product offer eligibility: Filter your product catalogs, product offering categories, and product offerings so that agents sell customers only the products for which they’re eligible.
+Use Product Catalog Management to model simple or configurable product offerings, organize them into catalogs and categories, control which offerings are available to each customer or sales channel and when, and manage catalog changes throughout the product life cycle. Product offerings can also reference product, service, and resource specifications when downstream configuration, order decomposition, fulfillment, inventory, or service operations require a more detailed product model.
 
-**Note:** Check your entitlements to determine if you have access to these features. Also, starting with the Yokohama release, customers can use the Business Portal with Order Management to create orders using the product catalog and product configurator. For more information on this self-service portal, see [Using the Business Portal.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/order-mgt-business-portal.md)
+ServiceNow Otto for Product Catalog Management \(com.sn\_prd\_pm\_ai\) provides AI assets to create and manage product offerings conversationally.
 
-To learn more about setting up product offering catalogs, see [Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md).
+## Product Catalog Management users
 
-## Product catalog UI
+|User|Description|
+|----|-----------|
+|Product catalog administrator|Configures supporting catalog data, including characteristics, characteristic options, offering relationships, categories, and administrative settings.|
+|Product catalog manager|Designs the catalog model and creates, versions, publishes, retires, and archives catalogs, specifications, product offerings, and related entities.|
+|Product manager or product line manager|Defines commercial requirements, product packaging, launch dates, channels, target customers, and life cycle changes.|
+|Pricing administrator|Defines price lists, prices, pricing rules, and other pricing information used with published product offerings. Catalog and pricing configuration are related but are managed as separate areas.|
+|Sales agent|Browses and searches eligible catalog content while working with leads, opportunities, quotes, and orders.|
+|Customer or partner user|Browses and configures products through supported self-service experiences, such as Business Portal, based on the applications and entitlements installed.|
+|Integration user|Reads or manages catalog data through supported catalog APIs. Advanced catalog API access uses separately assigned integration roles where applicable.|
 
-In the product offering catalog, agents and customers can do the following:
+## Product Catalog Management workflow
 
--   Browse and search product offerings by using keywords, descriptions, and industry codes​.
+The following workflow describes a typical implementation. The exact sequence depends on whether your organization uses specifications, advanced configuration, external CPQ, or downstream fulfillment.
 
-    Product catalog admins or managers can also [configure AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-ai-search-prod-catalog.md) in the product catalog interface, enabling agents and customers to find relevant product offerings or service specifications by using semantic queries.
+\[Omitted image "q4-som-catalog-pricing-workflow.svg"\] Alt text: Workflow infographic that shows the high-level product catalog configuration steps. For details, refer to the following description.
 
--   Review product offers that are organized by catalog category hierarchy, which streamlines catalog navigation.
+1.  Determine the commercial and technical scope of the catalog:
+    -   Identify the products and services to sell.
+    -   Determine whether each product requires only an offering or a complete product, service, and resource specification model.
+    -   Identify the sales channels, customer segments, geographies, currencies, and languages that the catalog must support.
+    -   Determine which systems own product definition, configuration, pricing, fulfillment, inventory, and life cycle data.
+2.  Activate the required applications and assign roles:
+    -   Activate Product Catalog Management Core.
+    -   Install optional applications needed for advanced catalog modeling, compatibility, attribute propagation, recommendations, import and export, pricing, or integration.
+    -   Assign catalog, pricing, and integration roles according to the responsibilities of each user.
+    -   Review application entitlements before planning the implementation.
+3.  Define reusable catalog data:
+    -   Create characteristics and characteristic options.
+    -   Create units of measure, distribution channels, visuals, specification categories, product offering families, and other reusable records.
+    -   If the implementation uses specifications, define product, service, and resource specifications and their relationships.
+    -   Align specification categories with the appropriate CMDB model categories when catalog records must connect to configuration items, assets, install base items, or service instances.
+4.  Create product offerings:
+    -   Define the offering name, description, effective dates, sellability, channel, and other commercial information.
+    -   Associate characteristics, specifications, categories, contracts, units of measure, visuals, and pricing information as required.
+    -   Define whether the offering can be sold independently or only as part of a bundle.
+    -   Create product offering families when common rules or attributes must apply to related offerings.
+5.  Create bundles and configuration relationships:
+    -   Create product offering relationships to package multiple offerings.
+    -   Use relationship groups to define how options appear and how many selections are required or allowed.
+    -   Use specification relationships when the implementation must represent technical composition or fulfillment dependencies.
+    -   Configure quantity cascading when child quantities must be calculated from the parent offering quantity.
+6.  Create the catalog hierarchy:
+    -   Create one or more product offering catalogs.
+    -   Create categories and subcategories.
+    -   Add offerings to the appropriate categories.
+    -   Define the display order for catalogs, categories, and offerings when the default alphabetical order does not meet the business requirement.
+7.  Configure pricing:
+    -   Create the price lists and pricing records required by the offerings.
+    -   Coordinate catalog effective dates, currencies, pricing validity, and customer-specific pricing.
+    -   Validate that published offerings have the pricing information required by the consuming sales or order process.
+8.  Configure catalog visibility:
+    -   Create eligibility rules for customer accounts, locations, contracts, or other contextual conditions.
+    -   Define sales-channel availability and channel-specific release dates where required.
+    -   Configure catalog search and, if licensed, AI Search.
+    -   Test the catalog with the same account, currency, channel, address, price list, and sales-agreement context that the sales process will supply.
+9.  Validate and publish the catalog:
+    -   Validate the offering and specification hierarchies.
+    -   Move records through the supported life cycle states.
+    -   Publish referenced specifications before publishing dependent offerings.
+    -   Verify that offerings appear in catalog browse and search experiences for the intended users and contexts.
+10. Promote and maintain catalog data:
+    -   Export catalog entities from a source instance and import them into a target instance.
+    -   Create new versions for changes that can't be made directly to a published record.
+    -   Retire and archive records that are no longer available.
 
-\[Omitted image "som-catalog-ui.png"\] Alt text: Product catalog interface that shows the product catalog hierarchy, product tiles with images, and search option.
+## Product Catalog Management benefits
 
-## Product offering catalogs and categories
-
-Product offering catalogs and categories offer a way to organize product offerings so that agents can easily find products to create orders.
-
--   Product offering catalog: Hierarchical product offering structures of categories and product offerings.
--   Product offering categories: Categories are a logical grouping of product offerings.
--   Product offerings: Physical goods or non-tangible services that are configurable.
--   Characteristic and Characteristic options: Product options that are created based on customer preferences.​
-
-\[Omitted image "l2c-product-catalog-hierarchy-2.svg"\] Alt text: Infographic shows how catalogs, categories, product offerings, product characteristics, and characteristic options are configured in Sales Customer Relationship Management
-
-## Product offering families
-
-A product family is a collection of product offerings that share similar or common features. You can use a product family to create a hierarchical classification of product offerings, like a category tree. A product family can have parent-child relationships, where each node in the family tree can have a parent, forming a multi-level hierarchy. With this structure, you can apply attributes, business rules, and product updates to a product family, rather than change products individually.
-
-After you create product families, you can assign a product family to a product offering. To learn more, see [Create a product offering family](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/create-product-offering-family.md).
-
-## Product offer bundling
-
-You can create product offer bundles with an offer hierarchy using product offer relationships and relationship groups. These bundle offers can have references to a product specification or specification hierarchy at any level in the bundle. For more information, see [Product offer bundling with product specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-offer-bundles-with-specs.md).
-
-## Product offer eligibility
-
-As a product catalog admin or manager, you can use business rules to filter the product catalog, product offering categories, and product offerings dynamically, displaying only the appropriate catalog, categories, and offerings for which a customer is eligible. These rules enable your sales agents to sell the correct products to customers based on context, such as specific customer accounts, customer location, sales contracts, and more. You define these rules using product eligibility matrices. To learn more about using the product eligibility matrices, see [Configuring product offer eligibility](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-sales-eligibility.md).
-
-## Product recommendations
-
-In Sales Customer Relationship Management, different types of product recommendations are available to your sales agents. Your agents can get product recommendations as they're generating or updating leads and opportunities, or updating quotes.
-
--   Product recommendations using needs analysis - When your sales agents are generating leads and opportunities, they can use product selection guides to help determine relevant products for their customers. For information on setting up needs analysis, including the product selection guides, see [Configuring needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-needs-analysis.md). For details on how your agents can get product recommendations for leads and opportunities, see [Get product recommendations for leads using needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/lead-management-use-needs-analysis.md) and [Get product recommendations for opportunities using needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/opp-mgmt-use-needs-analysis.md).
--   Product offering recommendations for quotes - When your sales agents are updating quotes, they can get product recommendations for upselling or cross-selling additional products for existing quote line items. For information on setting up these recommendations, see [Configuring product offering recommendations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-offer-recommendations.md). For details on how product offering recommendations work in quotes, see [Using product offering recommendations in quotes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-prod-recommendations-quote.md).
+|Benefit|Feature|Users|
+|-------|-------|-----|
+|Maintain consistent product information across selling, ordering, and fulfillment processes from a centralized catalog.|Product offering management|Product catalog manager, product manager|
+|Help users find relevant products by organizing offerings into catalogs, categories, subcategories, and product families.|[Catalog and category management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/plan-setup-catalog-structure.md)|Product catalog manager, sales agent, customer, partner|
+|Represent simple and configurable products by defining selectable characteristics and characteristic options.|[Configurable product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-create-configurable-prod-offerings.md)|Product catalog manager, product catalog administrator|
+|Package related products and services into bundles with required, optional, and selectable components.|[Product offering relationships and relationship groups](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/relating-bundling-product-offerings.md)|Product catalog manager|
+|Connect commercial offerings to the technical definitions required for configuration, decomposition, fulfillment, inventory, and service operations.|[Product, service, and resource specifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/building-technical-catalog-specs.md)|Product catalog manager, solution architect|
+|Introduce catalog changes without modifying the published definitions used by existing transactions.|[Catalog life cycle and versioning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/publishing-managing-catalog-entity-versions.md)|Product catalog manager|
+|Validate catalog entities before making them available for live selling processes.|[Extended life cycle states for product offerings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-extended-lifecycle-states.md)|Product catalog manager, product catalog administrator|
+|Control which products are available based on the customer, account, location, contract, or other selling conditions.|[Channel-specific availability](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/channel-specific-availability.md)|Product manager, product catalog manager|
+|Provide relevant product information to users in their preferred language while retaining default-language content as a fallback.|[Multilingual product catalog entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/enable-multi-locale-catalogs.md)|Product catalog administrator, localization administrator|
+|Help sales agents, customers, and partners locate eligible products by browsing or searching the catalog.|[AI search for Product catalog](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-ai-search-prod-catalog.md)|Sales agent, customer, partner|
+|Guide sales agents toward suitable products based on customer requirements and related product recommendations.|[Product recommendations and needs analysis](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configuring-offer-recommendations.md)|Sales agent, sales administrator|
+|Integrate product discovery with external configurators, commerce applications, portals, and custom sales experiences.|[Product Catalog Search API and Product Catalog Open APIs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/product-catalog-search-api.md)|Integration developer|
+|Promote catalog data between development, test, and production instances while preserving supported entity relationships.|[Product catalog export and import](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/export-import-product-catalog-entities.md)|Product catalog administrator, integration developer|
 
 ## What to explore next
 
-[Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md)
+To learn more about configuring and using Product Catalog Management, see:
+
+-   [Configuring Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/getting-started-prd-cat-mgmt.md)
+-   [Configuring product offerings and catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/som-managing-product-catalogs.md)
+-   [Product Catalog Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-management-reference.md)
 

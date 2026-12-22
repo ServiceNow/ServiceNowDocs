@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing Problems, Problem Management, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assess a problem task
@@ -34,15 +36,15 @@ Assessing a problem task involves analyzing the scale and extent of the task, as
 
 2.  After assessing the task, perform the action based on your option.
 
-<table id="choicetable_yjt_n3k_wfb"><thead><tr><th align="left" id="d200837e88">
+<table id="choicetable_yjt_n3k_wfb"><thead><tr><th align="left" id="d122714e90">
 
 Option
 
-</th><th align="left" id="d200837e91">
+</th><th align="left" id="d122714e93">
 
 Action to be taken
 
-</th></tr></thead><tbody><tr><td id="d200837e97">
+</th></tr></thead><tbody><tr><td id="d122714e99">
 
 **When you’re ready to work on the task**
 
@@ -50,7 +52,7 @@ Action to be taken
 
 Select **Start Work**. \[Omitted image "pm-task-start-work.png"\] Alt text: start stateThe problem task enters the **Work in Progress** state.
 
-</td></tr><tr><td id="d200837e120">
+</td></tr><tr><td id="d122714e122">
 
 **When you’re working on the task**
 
@@ -58,7 +60,7 @@ Select **Start Work**. \[Omitted image "pm-task-start-work.png"\] Alt text: star
 
 Select **Re-asses**.\[Omitted image "pm-task-reassess.png"\] Alt text: re-assess stateThe state of the problem task changes from **Work in Progress** back to **Assess**.
 
-</td></tr><tr><td id="d200837e145">
+</td></tr><tr><td id="d122714e147">
 
 **When you don’t want to work on the task, for example, the problem task is a duplicate or no longer needed**
 

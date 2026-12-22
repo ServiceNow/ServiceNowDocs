@@ -1,6 +1,6 @@
 ---
 title: Globalization Terminology Agent
-description: Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Localization Workspace.
+description: Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Language Governance Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/localization-workspace/lw-terminology-agent.html
 release: brazil
@@ -9,18 +9,20 @@ classification: localization-workspace
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Language Asset Management, Configuring Localization Workspace, Localization Workspace, Translation and localization, Configure core features, ServiceNow AI Platform]
+breadcrumb: [Language Asset Management, Configuring Localization Workspace, Language Governance Center \(formerly Localization Workspace\), Translation and localization, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Globalization Terminology Agent
 
-Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Localization Workspace.
+Generate a glossary of terms based on your English-language Knowledge Base articles. Use the glossary of terms to enhance language governance, quality, and consistency across the platform. Available from version 4.0 of Language Governance Center.
 
 ## Overview of the Globalization Terminology Agent
 
 The Globalization Terminology Agent uses the generate glossary skill to analyze your Knowledge Base content and create a suggested English glossary. The generate glossary skill identifies and extracts key terms, generates definitions for the terms, and enables you to edit or remove terms before approval.
 
-After approval your glossary is published to the list of glossaries in the Language Asset Management section of Localization Workspace.
+After approval your glossary is published to the list of glossaries in the Language Asset Management section of Language Governance Center.
 
 The generate glossary skill is located in the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/platform-now-assist-landing.md). It can also be accessed from [AI Skill Kit](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skill-kit-landing.md).
 
@@ -49,7 +51,7 @@ The maximum word count for scanning defaults to 25,000. The count of words does 
 
 \[Omitted image "lw-terminology-agent-aiadminhub.png"\] Alt text: The navigation to the AI Admin Hub. The category Other is highlighted because the Generate Glossary skill is found there.
 
-The generate glossary skill is included from version 4.0 of Localization Workspace, but it must be activated. The general procedure for activation of this skill is as follows.
+The generate glossary skill is included from version 4.0 of Language Governance Center, but it must be activated. The general procedure for activation of this skill is as follows.
 
 1.  Navigate to AI Admin Hub &gt; Skills.
 2.  In the navigation panel of the AI Skills tab, select the category **Other**.

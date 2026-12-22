@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Service locations]
 breadcrumb: [Service Locations, Set up workforce, Configure, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Add Service Locations functionality to a work order catalog item in the Customer Service Portal
@@ -36,5 +38,9 @@ Role required: catalog\_admin or admin
 
 ## Result
 
-Ad hoc locations can now be included in the modified work order or work order task catalog item.
+Ad hoc locations can now be included in the modified workAd-hoc locations can be included in the modified work order or work order task catalog item.
+
+## What to do next
+
+[Set the limit of maximum service locations added per day](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/set-max-locations-limit.md)
 

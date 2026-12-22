@@ -1,18 +1,20 @@
 ---
 title: Configure an icon UI section
-description: Use the icon UI section type to navigate to screens, launcher screens, and functions.
+description: Use the icon UI section type to create a quick link to screens, launcher screens, and functions.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/mobile/sg-ui-section-config-navig.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-14"
 reading_time_minutes: 3
 breadcrumb: [Launcher screen UI sections, Launcher screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure an icon UI section
 
-Use the icon UI section type to navigate to screens, launcher screens, and functions.
+Use the icon UI section type to create a quick link to screens, launcher screens, and functions.
 
 ## Before you begin
 

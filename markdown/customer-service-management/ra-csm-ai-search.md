@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Recommended Actions configuration, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # AI search in Recommended Actions
@@ -23,7 +25,7 @@ The search results from the configured search sources are displayed in the form 
 AI search harnesses advanced machine learning algorithms and natural language processing capabilities to comprehend user queries and provides the most relevant search results that can be employed to resolve issues effectively. For more information on:
 
 -   AI search and its features, see [AI Search](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/overview-ais.md).
--   enabling AI search for Next Experience, see [Enable AI Search for Next Experience](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/enable-ais-next-exp-app.md).
+-   enabling AI search for Next Experience, see .
 
 ## AI search features
 

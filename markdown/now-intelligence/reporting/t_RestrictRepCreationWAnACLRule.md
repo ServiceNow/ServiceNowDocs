@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Administering Core UI reports, Core UI Reporting, Reporting, dashboards, and Performance Analytics in the Core UI, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Restrict report creation with an ACL rule
@@ -28,7 +30,7 @@ Role required: security\_admin.
 
 2.  Add an access control record with the following information.
 
-<table id="choicetable_ojc_l32_s4"><tbody><tr><td id="d164818e112">
+<table id="choicetable_ojc_l32_s4"><tbody><tr><td id="d169029e114">
 
 **_Type_**
 
@@ -36,7 +38,7 @@ Role required: security\_admin.
 
 `record`
 
-</td></tr><tr><td id="d164818e127">
+</td></tr><tr><td id="d169029e129">
 
 **_Operation_**
 
@@ -44,7 +46,7 @@ Role required: security\_admin.
 
 ``report_on``
 
-</td></tr><tr><td id="d164818e145">
+</td></tr><tr><td id="d169029e147">
 
 **_Name_ \(table\)**
 

@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Visibility to TLS certificates, Configure, Certificate Inventory and Management, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Run Certificate Discovery via individual URL scans
@@ -42,7 +44,7 @@ Only the certificates that are available on the server during URL scans can be d
 
     2.  Select **Certificate Discovery Type**: **URL Certificate Discovery**.
 
-        Keep the batch size as is, unless there is a specific recommendation to change it.
+        The **cert\_discovery\_url\_batch\_size** property controls the number of URLs processed per batch. The default value is `1000`. Change this value only if specifically recommended.
 
 4.  To add or delete other URLs, from the **Certificate URLs** tab, select **Edit**.
 

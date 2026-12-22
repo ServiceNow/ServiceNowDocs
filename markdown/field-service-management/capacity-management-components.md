@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 12
 breadcrumb: [Components installed with additional plugins, Reference, Field Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Field Service Capacity and Reservations Management components
@@ -160,7 +162,7 @@ Validates the value of the provided capacity for the capacity definition. Capaci
 
 </td></tr><tr><td>
 
-Validate Effective to and Effective from
+Validate effective to and effective from
 
 </td><td>
 
@@ -168,7 +170,7 @@ Capacity Assignment \[wm\_capacity\_assignment\]
 
 </td><td>
 
-Validates the dates entered in the **Effective to** and **Effective from** fields in the capacity assignment table. The system calculates the **Effective to** date based on the value entered in the **Repeat for** field if the **Capacity by** value is not selected as for the agent schedule. The **Effective from** value should always be on or after the current date, and before or equal to the **Effective to** date. While updating the capacity assignment, the**Effective to** value cannot be set to a date before capacity usage exists.
+Validates the dates entered in the **Effective to** and **Effective from** fields in the capacity assignment table. The system calculates the **Effective to** date based on the value entered in the **Repeat for** field. The **Effective from** value should always be on or after the current date, and before or equal to the **Effective to** date. While updating the capacity assignment, the**Effective to** value cannot be set to a date before capacity usage exists.
 
 </td></tr><tr><td>
 
@@ -192,7 +194,7 @@ Capacity Assignment \[wm\_capacity\_assignment\]
 
 </td><td>
 
-The system assigns domains to records based on information in the **Type** field. If the Type is 'Territory internal agents' or 'Territory contractor group', the domain is set using the **Territory** field. For any other type, the domain is determined by the **Group** field.
+The system assigns domains to records based on information in the **Type** field. If the Type is **Territory Internal Agents** or **Territory Contractor Group**, the domain is set using the **Territory** field. For any other type, the domain is determined by the **Group** field.
 
 </td></tr><tr><td>
 
@@ -301,18 +303,6 @@ WorkOrder Task\[wm\_task\]
 </td><td>
 
 Removes capacity allocations from tasks that don't support capacity management.
-
-</td></tr><tr><td>
-
-Restrict changes to definition
-
-</td><td>
-
-Capacity Definition\[wm\_capacity\_definition\]
-
-</td><td>
-
-Prevents changing **Capacity by** value of capacity definition to Agent Schedule when there are capacity assignment override records.
 
 </td></tr><tr><td>
 
@@ -471,45 +461,6 @@ Capacity Assignment Override\[wm\_capacity\_override\]
 Validates the ranking order for capacity reservations to ensure proper priority.
 
 </td></tr></tbody>
-</table>Capacity management adds the following business rules for Shift Scheduling for Field Service. The com.snc.sn\_fsm\_shift\_schdlng plugin must be installed to enable these business rules.
-
-<table id="table_hcq_r2g_bgc"><thead><tr><th>
-
-Business rule
-
-</th><th>
-
-Table
-
-</th><th>
-
-Description
-
-</th></tr></thead><tbody><tr><td>
-
-Update Capacity For Demand
-
-</td><td>
-
-Agent Schedule \[sn\_shift\_planning\_agent\_schedule\]
-
-</td><td>
-
-Updates capacity when demand metrics is updated.
-
-</td></tr><tr><td>
-
-Update capacity demand metrics table
-
-</td><td>
-
-Agent Schedule Time Off Request \[sn\_shift\_planning\_agent\_schedule\_request\]
-
-</td><td>
-
-Updates demand metrics table for territory planning.
-
-</td></tr></tbody>
 </table>Capacity management adds the following business rules for Field Service Territory Planning. You must install the com.snc.fsm\_territory\_planning plugin to enable these business rules.
 
 <table id="table_kmx_rtj_bgc"><thead><tr><th>
@@ -658,7 +609,7 @@ Territory\[sn\_tp\_territory\]
 
 </td><td>
 
-Validates the value Aggregated agent schedule cutoff days or date field in the Territory table. The agent schedule cut off days must be a non-zero integer value greater than or equal to 0 and less than or equal to 30.
+Validates the value Aggregated agent schedule cutoff days or date field in the Territory table. The cut off days must be a non-zero integer value greater than or equal to 0 and less than or equal to 30.
 
 </td></tr></tbody>
 </table>**Note:** You must select **using dynamic scheduling** in the **Assignment method for tasks** configuration option to enable your application to distribute work based on the capacity management rules.
@@ -769,7 +720,7 @@ FSMCapacityDefinitionApiSNC
 
 </td><td>
 
-Provides API methods to calculate total capacity, handle overrides, and support different capacity calculation strategies based on assignment, agent schedule, or hours.
+Provides API methods to calculate total capacity, handle overrides, and support different capacity calculation strategies based on assignment, or hours.
 
 </td></tr><tr><td>
 
@@ -778,14 +729,6 @@ FSMCapacityManagement
 </td><td>
 
 Integrates with various Capacity and Reservation Management APIs to orchestrate capacity checks, calculations, and updates. It provides methods to manage capacity by determining the capacity for tasks and agent availability.
-
-</td></tr><tr><td>
-
-FSMCapacityQueryUtil
-
-</td><td>
-
-Utility class that provides query to find agent schedule assignments within a time window and retrieve all relevant assignments based on qualifiers and date ranges.
 
 </td></tr><tr><td>
 
@@ -857,5 +800,21 @@ The Capacity and Reservations Management adds the following roles. To find them,
 |sn\_fsm\_capacity\_mg.wm\_capacity\_write|Allows CRUD access to all the capacity related tables|
 |sn\_fsm\_capacity\_mg.wm\_capacity\_read|Allows read access to all the capacity related tables and Capacity console workspace|
 
+-   **[Capacity and Reservations Management components](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/advanced-capacity-components.md)**  
+Several types of components are installed with the Advanced Capacity and Reservations Management feature, including tables, and script includes.
+
 **Parent Topic:**[Components installed with additional plugins for Field Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/components-inst-additional-plugin.md)
+
+**Related topics**  
+
+
+[Capacity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/field-service-manager-workforce/capacity.md)
+
+[Configuring Field Service Capacity and Reservations Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-capacity-management.md)
+
+[Configuring Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/workforce-optimization-for-field-service/configuring-territory-planning-fsm.md)
+
+[Capacity and reservations management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/capacity-management.md)
+
+[Field Service Territory Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/territory-planning-fsm.md)
 

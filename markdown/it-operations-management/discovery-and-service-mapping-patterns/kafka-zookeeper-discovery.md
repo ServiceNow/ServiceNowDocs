@@ -10,6 +10,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Apache Kafka and Apache Zookeeper discovery
@@ -91,6 +93,14 @@ Kafka and Zookeeper process should be running on the host.
 ## CI Relationships
 
 The Kafka and Zookeeper pattern does not create any CI relationships.
+
+## Connections discovered by Service Mapping during the top-down discovery
+
+Service Mapping performs the top-down discovery of Kafka components in the context of service instances. It discovers the following connections:
+
+-   From Kafka brokers to ZooKeeper servers, Kafka topics, and Kafka consumers
+-   From Kafka consumers to Kafka brokers
+-   From Kafka Connect to Kafka brokers and IBM MQ queues
 
 **Parent Topic:**[Available on-premise discovery patterns](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/discovery-and-service-mapping-patterns/available-patterns.md)
 

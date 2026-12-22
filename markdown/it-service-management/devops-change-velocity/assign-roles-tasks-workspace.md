@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Configure, DevOps Change Velocity, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Assign roles and tasks using workspace
@@ -30,15 +32,15 @@ Role required: admin or sn\_devops.admin
     -   From the left navigation panel, navigate to **Administration** &gt; **Onboarding** and select the onboarding task.
 3.  Onboard users and groups by assigning them roles and tasks.
 
-<table id="choicetable_u1j_pcz_qwb"><thead><tr><th align="left" id="d367657e100">
+<table id="choicetable_u1j_pcz_qwb"><thead><tr><th align="left" id="d427544e102">
 
 Onboarding task
 
-</th><th align="left" id="d367657e103">
+</th><th align="left" id="d427544e105">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d367657e109">
+</th></tr></thead><tbody><tr><td id="d427544e111">
 
 **Assign user roles**
 
@@ -54,7 +56,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 5.  Select **Done**.
 
 
-</td></tr><tr><td id="d367657e157">
+</td></tr><tr><td id="d427544e159">
 
 **Assign group roles**
 
@@ -71,7 +73,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 6.  Select **Done**.
 
 
-</td></tr><tr><td id="d367657e212">
+</td></tr><tr><td id="d427544e214">
 
 **Assign user tasks**
 
@@ -85,7 +87,7 @@ For more information on the roles, see [Components installed with DevOps Change 
 6.  Select **Done**.
 
 
-</td></tr><tr><td id="d367657e258">
+</td></tr><tr><td id="d427544e260">
 
 **Assign group tasks**
 

@@ -1,13 +1,13 @@
 ---
 title: Strategic Planning release notes
-description: The ServiceNow Strategic Planning application helps you accomplish end-to-end planning using a single workspace. See the following sections for release notes by version.Version 4.20.0 adds fiscal calendar support for goals. You can set goal targets, breakdowns, and check-in due dates on Standard, 13-Period, 4-4-5, 4-5-4, and 5-4-4 fiscal calendars in the Strategic Planning workspace and the Goal Framework and Advanced Goal Framework features.The version 4.19.0 release adds capabilities for demand management and Enterprise Agile Planning \(EAP\). You can partition demand data by department or business unit and define demand experiences that control fields, modules, and layout. Scrum and Kanban teams can plan under the same Agile Release Train in EAP. Goal targets support Maintain types and unique numbers, and target type changes keep recorded actuals.The version 4.18.0 delivers dedicated RIDAC pages within portfolio plans to consolidate portfolio governance \(risks, issues, decisions, actions, requested changes\) in one interface. Programs enhanced experience provides automatic dedicated planning views for every program with zero setup required. Additional enhancements include automated cost recalculation, scenario approval notifications, automatic target status calculation, and Scrum configuration options in Enterprise Agile Planning.
+description: The ServiceNow Strategic Planning application helps you accomplish end-to-end planning using a single workspace. See the following sections for release notes by version.Version 4.20.1 turns off the generative AI skills and workflows in Next Experience for Demand Management, product feedback, and Enterprise Agile Planning \(EAP\) by default.Version 4.20.0 adds fiscal calendar support for goals. You can set goal targets, breakdowns, and check-in due dates on Standard, 13-Period, 4-4-5, 4-5-4, and 5-4-4 fiscal calendars in the Strategic Planning workspace and the Goal Framework and Advanced Goal Framework features.The version 4.19.0 release adds capabilities for demand management and Enterprise Agile Planning \(EAP\). You can partition demand data by department or business unit and define demand experiences that control fields, modules, and layout. Scrum and Kanban teams can plan under the same Agile Release Train in EAP. Goal targets support Maintain types and unique numbers, and target type changes keep recorded actuals.The version 4.18.0 delivers dedicated RIDAC pages within portfolio plans to consolidate portfolio governance \(risks, issues, decisions, actions, requested changes\) in one interface. Programs enhanced experience provides automatic dedicated planning views for every program with zero setup required. Additional enhancements include automated cost recalculation, scenario approval notifications, automatic target status calculation, and Scrum configuration options in Enterprise Agile Planning.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/strategic-planning-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 20
-breadcrumb: [Strategic Portfolio Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 21
+breadcrumb: [Strategic Portfolio Management release notes, Product release notes]
 ---
 
 # Strategic Planning release notes
@@ -31,6 +31,17 @@ See [Strategic Planning](https://raw.githubusercontent.com/ServiceNow/ServiceNow
 
 
 **Parent Topic:**[Strategic Portfolio Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-business-management-rn-landing.md)
+
+## Version 4.20.1
+
+Version 4.20.1 turns off the generative AI skills and workflows in Next Experience for Demand Management, product feedback, and Enterprise Agile Planning \(EAP\) by default.
+
+### What's changed
+
+-   **AI skills and workflows in Next Experience for Demand Management, product feedback, and EAP off by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## Version 4.20.0
 
@@ -286,6 +297,6 @@ The version 4.18.0 delivers dedicated RIDAC pages within portfolio plans to cons
 
 -   **Process Mining**
 
-    Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/process-mining.md) documentation.
+    Starting Brazil release, Process Mining Content Pack for SPM \(`com.snc.itbm_po`\) will be migrated to Process Mining Content Pack store application. Upgrade your instance to Brazil or higher releases. For more information, see [Process Mining](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/process-mining.md) documentation.
 
 

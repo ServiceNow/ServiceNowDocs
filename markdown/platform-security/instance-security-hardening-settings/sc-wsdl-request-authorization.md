@@ -16,7 +16,7 @@ breadcrumb: [API and web service, Hardening settings, Platform Security]
 
 Use the **glide.basicauth.required.wsdl** property to designate if incoming WSDL \(Web Services Description Language\) requests should require basic authentication.
 
-If **glide.basicauth.required.wsdl** system property is not set to the recommended value of **true**, then Basic Authentication for WSDL requests are turned off. WSDL is a protocol that is used to describe web services such as instance table schemas, and is not a mechanism for sharing the data within tables. Setting this property to **true** allows for disclosure of table schemas to unauthenticated users.
+If **glide.basicauth.required.wsdl** system property is not set to the recommended value of **true**, then Basic Authentication for WSDL requests are turned off. WSDL is a protocol that is used to describe web services such as instance table schema, and is not a mechanism for sharing the data within tables. Setting this property to **true** allows for disclosure of table schema to unauthenticated users.
 
 Ensure the property **glide.basicauth.required.wsdl** exists in the System Properties \[sys\_properties\] table and is set to **true**.
 
@@ -24,7 +24,7 @@ Ensure the property **glide.basicauth.required.wsdl** exists in the System Prope
 
 ## More information
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>
 
@@ -80,7 +80,7 @@ Fallback value
 
 </td><td>
 
-false
+true
 
 </td></tr><tr><td>
 
@@ -106,8 +106,9 @@ Functional impact
 
 </td><td>
 
-This remediation enforces a combination of authentication methods, in the form of basic authentication and system level access control. -   It performs this authentication while retrieving data from tables/pages in the form of WSDL data on the instance.
--   It restricts any guest users who are currently accessing this data. If applicable, you may need to create a new account for users who need access to this content, with necessary access control permissions.
+With the secure default value of **true**, WSDL requests require valid basic auth credentials before the document is generated. This is the standard for typical Simple Object Access Protocol \(SOAP\) workflows, and no configuration is needed. Setting this property to **false** removes the auth prompt for tooling that can't supply basic-auth headers, but you must update the corresponding access control list \(ACL\) rule to maintain proper access scoping. This property has no performance impact.
+
+ When the **glide.basicauth.required.wsdl** property doesn't exist, WSDL requests require authentication unless the **glide.security.httpauthprocessor.block.guest.user** property is set to **false**.
 
 </td></tr><tr><td>
 
@@ -115,7 +116,7 @@ Dependencies and prerequisites
 
 </td><td>
 
-None
+When the **glide.basicauth.required.wsdl** property doesn't exist, WSDL requests require authentication unless the **glide.security.httpauthprocessor.block.guest.user** property is set to **false**.
 
 </td></tr></tbody>
 </table>**Parent Topic:**[API and web service](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-security/instance-security-hardening-settings/sc-api-web-service.md)

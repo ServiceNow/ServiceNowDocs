@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [serial number lookup, dealer portal, asset lookup, claim lookup, recall, sales promotion claim, install base]
 breadcrumb: [Dealer portal, Use, Manufacturing Commercial Operations]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Look up an asset or claim by its serial number
@@ -34,4 +36,6 @@ Role required: sn\_dealer\_mgmt.dealer\_service\_advisor
     -   To view the claims submitted for that product or asset, select **Submitted claims**.
     -   To view a recall performed on the product or asset, select **Active recalls**.
     -   To view the install base form view, select **Details**.
+    **Note:** If your dealership is non-operational, you can view the asset details, but active recalls aren't shown and you can't create repair claims or pre-authorization requests from the install base item.
+
 

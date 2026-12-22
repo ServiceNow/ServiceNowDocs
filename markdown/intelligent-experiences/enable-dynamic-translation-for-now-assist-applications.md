@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, application, translation, dynamic, language]
 breadcrumb: [AI Admin Hub Settings, Exploring AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configure multilingual service for ServiceNow Otto applications
@@ -58,10 +60,10 @@ After you have enabled either Dynamic Translation or native translation, transla
 
 Multilingual service is enabled for ServiceNow Otto applications.
 
--   **[Multilingual service for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md)**  
-ServiceNow Otto applications use the multilingual capabilities of large language models \(LLMs\) to translate user-generated content.
--   **[Microsoft Azure OEM for Dynamic Translation in Now Assist](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/dynamic-translation-na-ms-azure-oem.md)**  
-Support multi-language input in Now Assist applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
+-   **[Multilingual service for AI applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/translation-for-now-assist.md)**  
+AI applications use the multilingual capabilities of large language models \(LLMs\) to translate user-generated content.
+-   **[Microsoft Azure OEM for Dynamic Translation in AI Applications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/dynamic-translation-na-ms-azure-oem.md)**  
+Support multi-language input in AI applications with the Microsoft Azure OEM translator service included in Generative AI Controller.
 
 **Parent Topic:**[AI Admin Hub Settings](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-now-assist-admin-settings.md)
 

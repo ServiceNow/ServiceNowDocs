@@ -1,20 +1,24 @@
 ---
 title: Configure customer product data management
-description: Learn how to use the sn\_ind\_tmt\_orm.enable\_prod\_invt\_for\_order\_management system property to either create sold products or product inventory records after an order is completed and fulfilled.
+description: Use the sn\_ind\_tmt\_orm.enable\_prod\_invt\_for\_order\_management system property to create sold products or product inventory records after an order is completed and fulfilled.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/order-management/configure-customer-product-data-management.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-11-26"
 reading_time_minutes: 1
 breadcrumb: [Configure order fulfillment, Order management, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Configure customer product data management
 
-Learn how to use the sn\_ind\_tmt\_orm.enable\_prod\_invt\_for\_order\_management system property to either create sold products or product inventory records after an order is completed and fulfilled.
+Use the sn\_ind\_tmt\_orm.enable\_prod\_invt\_for\_order\_management system property to create sold products or product inventory records after an order is completed and fulfilled.
 
 ## Before you begin
+
+The application scope must be set to Order Management. You can change the application scope using the application picker \[Omitted image "globe-outline-24.svg"\] Alt text: in the Unified Navigation bar.
 
 Role required: admin
 
@@ -33,17 +37,13 @@ The following table lists the values that you can set for the sn\_ind\_tmt\_orm.
 
 1.  Log in to the ServiceNow instance.
 
-2.  Select **All**.
+2.  Navigate to **All** and enter `sys_metadata.list` in the navigation filter.
 
-3.  Switch the application scope to Order Management.
+3.  On the Application Files list view, search and select the `sn_ind_tmt_orm.enable_prod_invt_for_order_management` property from the Display name column.
 
-4.  Enter `sys_metadata.list` in the Filter text box.
+4.  On the System Property form, specify a value in the **Value** depending on how you want to create inventory records.
 
-5.  On the Application Files list view, search and select the `sn_ind_tmt_orm.enable_prod_invt_for_order_management` property from the Display name column.
-
-6.  On the System Property form, specify a value in the **Value** depending on how you want to create inventory records.
-
-7.  Select **Update**.
+5.  Select **Update**.
 
 
 **Parent Topic:**[Configure order fulfillment](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/configure-order-fulfillment.md)

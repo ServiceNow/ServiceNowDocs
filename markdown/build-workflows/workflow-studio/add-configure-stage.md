@@ -9,7 +9,9 @@ classification: workflow-studio
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
-breadcrumb: [Stages and activities, Understanding the playbook components, Build Playbooks, Playbooks, Workflow Studio, Build workflows]
+breadcrumb: [Adding stages, Design playbooks, Playbooks, Workflow Studio, Build workflows]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Add and configure a stage in a playbook
@@ -20,21 +22,21 @@ Add and configure a stage in your playbook.
 
 Role required: playbook.admin or pd\_author
 
-Review [Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
+Review [Adding activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md).
 
 ## Procedure
 
 1.  Add a stage.
 
-<table id="choicetable_z1g_1yz_21c"><thead><tr><th align="left" id="d39487e77">
+<table id="choicetable_z1g_1yz_21c"><thead><tr><th align="left" id="d39471e79">
 
 View
 
-</th><th align="left" id="d39487e80">
+</th><th align="left" id="d39471e82">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d39487e86">
+</th></tr></thead><tbody><tr><td id="d39471e88">
 
 **Diagram**
 
@@ -44,7 +46,7 @@ Steps
 2.  In the mini-picker, select the dotted square icon. \[Omitted image "diagram-stage-icon.png"\] Alt text: Square dotted stage icon in Diagram view mini-picker.
 
 
-</td></tr><tr><td id="d39487e115">
+</td></tr><tr><td id="d39471e117">
 
 **Board**
 
@@ -98,7 +100,7 @@ Choose when you want your stage to start running. Options include:-   **When pla
 
         **Warning:** Changing the advanced property fields of an activity can potentially break your automation. Make sure you understand how the playbook and its activities flow before you make changes.
 
-<table id="choicetable_ffz_mct_vlb"><tbody><tr><td id="d39487e259">
+<table id="choicetable_ffz_mct_vlb"><tbody><tr><td id="d39471e261">
 
 **Display order**
 
@@ -106,7 +108,7 @@ Choose when you want your stage to start running. Options include:-   **When pla
 
 When there are multiple stages running at the same time, define the order in which stages appear during a playbook run.**Note:** In Workflow Studio, this can also be helpful when viewing parallel activities in Diagram view.
 
-</td></tr><tr><td id="d39487e279">
+</td></tr><tr><td id="d39471e281">
 
 **Start with delay**
 
@@ -114,7 +116,7 @@ When there are multiple stages running at the same time, define the order in whi
 
 Specify a duration of time to wait before running an stage whose start rule and conditions have been met. For more information, see [Start with delay input properties](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/start-with-delay-properties.md).
 
-</td></tr><tr><td id="d39487e302">
+</td></tr><tr><td id="d39471e304">
 
 **Restart rules**
 
@@ -139,5 +141,5 @@ For more information, see [Configure restart for Playbooks](https://raw.githubus
 
 [Add and configure your activities.](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/add-configure-activity.md)
 
-**Parent Topic:**[Stages and activities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/process-automation-designer-lanes-activities.md)
+**Parent Topic:**[Adding stages](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/workflow-studio/adding-stages.md)
 

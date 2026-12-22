@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Use Business Portal, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Get help using virtual agent conversations from Business Portal
@@ -46,15 +48,15 @@ ServiceNow NLU enables discovery of the chatbot topics based on either the keywo
 
 4.  Use
 
-<table id="choicetable_cfq_4xm_rgb"><thead><tr><th align="left" id="d338717e135">
+<table id="choicetable_cfq_4xm_rgb"><thead><tr><th align="left" id="d352273e137">
 
 To
 
-</th><th align="left" id="d338717e138">
+</th><th align="left" id="d352273e140">
 
 Follow these steps
 
-</th></tr></thead><tbody><tr><td id="d338717e144">
+</th></tr></thead><tbody><tr><td id="d352273e146">
 
 **Check the status of a case**
 
@@ -74,7 +76,7 @@ Follow these steps
     -   Contact an agent.
 
 
-</td></tr><tr><td id="d338717e192">
+</td></tr><tr><td id="d352273e194">
 
 **Get help with a product**
 
@@ -94,7 +96,7 @@ Enter a keyword for your issue. The chatbot returns a list of related knowledge 
 -   Contact an agent
 
 
-</td></tr><tr><td id="d338717e235">
+</td></tr><tr><td id="d352273e237">
 
 **Get help**
 
@@ -102,7 +104,7 @@ Enter a keyword for your issue. The chatbot returns a list of related knowledge 
 
 If you’re an anonymous user not logged in to the application, enter keywords for your issue. The chatbot returns a list of related knowledge articles that have been made public. If there are no matching articles that would help resolve the issue, you can choose to be transferred to a live agent.
 
-</td></tr><tr><td id="d338717e247">
+</td></tr><tr><td id="d352273e249">
 
 **Submit Request**
 
@@ -111,14 +113,14 @@ If you’re an anonymous user not logged in to the application, enter keywords f
 1.  Initiate submitting your request for one of the catalog items.
     -   If you’re using the virtual agent conversation without enabling NLU, select **Show Me Everything** and then select **Submit a request**.
     -   If you’re using NLU in your virtual agent conversation, enter an utterance for example open a request, that will identify that there is a NLU and intent associated.
-2.  Select the catalog item. The Search Catalog Item topic block searches for the catalog item and displays a link based on your search. For more information about search catalog item, see [ITSM Virtual Agent](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/itsm-virtual-agent.md)
+2.  Select the catalog item. The Search Catalog Item topic block searches for the catalog item and displays a link based on your search. For more information about search catalog item, see ITSM Virtual Agent
 
 **Note:** Wherever the topic is opened, the records will display on the same portal.
 
 3.  Click on the link displayed and exit the virtual agent if you do not have any further request.
 
 
-</td></tr><tr><td id="d338717e289">
+</td></tr><tr><td id="d352273e291">
 
 **Create Case**
 
@@ -133,7 +135,7 @@ Creates a case from Virtual Agent. You need the following fields to create a cas
 -   consumer\_sys\_id
 The values of these can be empty. If the account, contact, and consumer fields are empty, the logged in user details are populated. The topic block returns the variable case\_sys\_id from the toic block.
 
-</td></tr><tr><td id="d338717e319">
+</td></tr><tr><td id="d352273e321">
 
 **Update Case**
 
@@ -158,5 +160,5 @@ The topic block returns the variable case\_sys\_id
 
 [Customer Service Virtual Agent conversations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/csm-virtual-agent-chatbot.md)
 
-[Maximizing code reuse with topic blocks](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/topic-blocks-overview.md)
+[bundle-convint.topic-blocks-overview]
 

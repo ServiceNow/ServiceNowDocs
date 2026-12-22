@@ -8,6 +8,14 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 6
 breadcrumb: [Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Managing user criteria for event types in Workforce Optimization for Customer Service
@@ -89,15 +97,15 @@ Role required: sn\_shift\_planning.admin​
 
 3.  Exclude or Include specific CRUD access for users to events.
 
-<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d251987e442">
+<table id="choicetable_s5n_mmr_pwb"><thead><tr><th align="left" id="d260317e448">
 
 To
 
-</th><th align="left" id="d251987e445">
+</th><th align="left" id="d260317e451">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d251987e451">
+</th></tr></thead><tbody><tr><td id="d260317e457">
 
 **Exclude users for which you do not want to enable specific access to event types.__Important:__ For exclusion, a __Create__ access will deny the user from creating events because it excludes that access for the user. The same principle applies to any of the CRUD operations.
 
@@ -116,7 +124,7 @@ Do this
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d251987e508">
+</td></tr><tr><td id="d260317e514">
 
 **Include users for which you want to enable specific access to event types.__Important:__
 
@@ -162,15 +170,15 @@ Role required: sn\_shift\_planning.admin
 
 5.  Do any of the following.
 
-<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d251987e692">
+<table id="choicetable_oxp_qm1_xwb"><thead><tr><th align="left" id="d260317e700">
 
 To
 
-</th><th align="left" id="d251987e695">
+</th><th align="left" id="d260317e703">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d251987e701">
+</th></tr></thead><tbody><tr><td id="d260317e709">
 
 **Verify user access for all your groups**
 
@@ -178,7 +186,7 @@ Do this
 
 Select **All my groups**.
 
-</td></tr><tr><td id="d251987e713">
+</td></tr><tr><td id="d260317e721">
 
 **Specific groups and team members**
 

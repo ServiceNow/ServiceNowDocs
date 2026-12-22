@@ -1,6 +1,6 @@
 ---
-title: Configure auto-fill inputs on input form screens
-description: Streamline form completion on input form screens by configuring auto-filled inputs based on one or more user inputs. Auto-fill inputs are configured by using mobile client scripts.
+title: Configure client scripts on input form screens
+description: Streamline form completion on input form screens by configuring client script inputs based on one or more user inputs. Client script inputs are configured by using mobile client scripts.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/mobile/config-autofil-inputs-nptfrmscrn.html
 release: brazil
@@ -8,11 +8,13 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Input form screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
-# Configure auto-fill inputs on input form screens
+# Configure client scripts on input form screens
 
-Streamline form completion on input form screens by configuring auto-filled inputs based on one or more user inputs. Auto-fill inputs are configured by using mobile client scripts.
+Streamline form completion on input form screens by configuring client script inputs based on one or more user inputs. Client script inputs are configured by using mobile client scripts.
 
 ## Before you begin
 
@@ -20,11 +22,11 @@ Role required: admin
 
 ## About this task
 
-Auto-fill inputs are configured by using mobile client scripts that run as a UI rule action in the UI rule of an input form screen. These scripts run in UI rules with an **OnChange** trigger type. For more information about UI rules and UI rule actions, see [Mobile UI Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-ui-rules.md).
+Client script inputs are configured by using mobile client scripts that run as a UI rule action in the UI rule of an input form screen. These scripts run in UI rules with an **OnChange** trigger type. For more information about UI rules and UI rule actions, see [Mobile UI Rules](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/mobile/mobile-ui-rules.md).
 
 **Note:**
 
--   Auto-fill inputs are not supported in offline mode.
+-   Client script inputs are not supported in offline mode.
 -   Only one **Run client script** UI rule action can be configured for each mobile UI rule.
 -   Input form screens were formerly called parameter screens. However, the name **Parameter Screen** is still used in the Mobile UI Rule form.
 
@@ -32,7 +34,7 @@ Auto-fill inputs are configured by using mobile client scripts that run as a UI 
 
 1.  Navigate to **All** &gt; **System Mobile** &gt; **Mobile UI** &gt; **Mobile UI Rules**.
 
-2.  In the Mobile UI Rules list, either select **New** to create a new mobile UI rule or select an existing mobile UI rule to configure it for auto-fill inputs.
+2.  In the Mobile UI Rules list, either select **New** to create a mobile UI rule or select an existing mobile UI rule to configure it for client script input.
 
     **Important:**
 
@@ -40,7 +42,7 @@ Auto-fill inputs are configured by using mobile client scripts that run as a UI 
 
     -   **Parent Table** is set to **Parameter Screen**.
     -   At least one of the **Triggers** is **OnChange**.
-3.  Configure a mobile UI rule for auto-fill inputs on input form screens by completing one of the following options.
+3.  Configure a mobile UI rule for client script input on input form screens by completing one of the following options.
 
     -   **If you selected __New__ in Step 2:**
         1.  In the Mobile UI Rule form, fill in the fields as follows:
@@ -113,7 +115,7 @@ User Action Id
 
 A unique value that identifies this action record. It's needed to associate the action with a UI rule.
 
-**Important:** This option doesn't apply to configuring auto-fill inputs on input form screens. Don't set a value for this field.
+**Important:** This option doesn't apply to configuring client script input on input form screens. Don't set a value for this field.
 
 </td></tr><tr><td>
 
@@ -123,7 +125,7 @@ Order
 
 Order in which the mobile UI rule runs.
 
-**Important:** This option doesn't apply to configuring auto-fill inputs on input form screens. Don't set a value for this field.
+**Important:** This option doesn't apply to configuring client script inputs on input form screens. Don't set a value for this field.
 
 </td></tr><tr><td>
 
@@ -137,7 +139,7 @@ When this field is selected, the mobile UI rule actions are reversed if the cond
 
 </td></tr></tbody>
 </table>        2.  Select **Submit**.
-    -   **If you selected an existing mobile UI rule to configure it for auto-fill inputs in Step 2:**
+    -   **If you selected an existing mobile UI rule to configure it for client script inputs in Step 2:**
         1.  In the Mobile UI Rule form, fill in the fields as follows:
 
 <table id="table_egk_dxf_3bc"><thead><tr><th>
@@ -178,7 +180,7 @@ Make sure that at least one of the **Triggers** is set to **onChange**.
 
 </td></tr></tbody>
 </table>        2.  Select and hold \(or right-click\) the banner and select **Save**.
-4.  Navigate to the mobile UI rule that you configured in Step 3 to configure the mobile UI rule action for auto-fill inputs on your input form screen.
+4.  Navigate to the mobile UI rule that you configured in Step 3 to configure the mobile UI rule action for client script inputs on your input form screen.
 
 5.  In the Mobile UI Rule Actions section of the mobile UI rule form, select **New**.
 

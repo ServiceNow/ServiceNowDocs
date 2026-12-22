@@ -5,9 +5,11 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/customer-service-management/remove-legacy-contributor-roles-from-loc-mgr-contrib.html
 release: brazil
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-04"
 reading_time_minutes: 1
-breadcrumb: [Configure Service Model Foundation, Data models, Set up your environment, Configure, Customer Service Management]
+breadcrumb: [Service Model Foundation overview, Data models, Set up your environment, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Enable restricted customer access for Business Organizations
@@ -37,6 +39,8 @@ For new customers, this configuration is available by default.
 3.  Select the **Execute Now** button on the form.
 
     The job removes the Account contributor and Consumer contributor roles from Location Manager Contributor.
+
+    **Important:** Account contributor and Consumer contributor are bypass roles for the responsibility write guard. After the job runs, Location Manager Contributor users can save account and consumer records only through a relationship and responsibility that grants write access. Saves that aren't granted fail without an error.
 
     **Note:** Run this job once. Running it again has no additional effect once the roles have already been swapped.
 

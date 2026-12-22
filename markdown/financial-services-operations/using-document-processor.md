@@ -7,7 +7,9 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Document Processor, Integrate, Financial Services Operations \(FSO\)]
+breadcrumb: [Common applications, Use, Financial Services Operations \(FSO\)]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Using Document Processor
@@ -34,4 +36,6 @@ Several predefined workflows for Document Processor are available with the appli
 When a customer requests a financial service, a service case is created and assigned to an agent. After the agent updates the case details, a workflow is triggered. The flow triggers various tasks from the case and route these tasks to document service.
 
 For more information, see [Document Processor workflows](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/document-processor-workflows.md).
+
+**Parent Topic:**[Using Financial Services Operations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/financial-services-operations/using-fso-applications.md)
 

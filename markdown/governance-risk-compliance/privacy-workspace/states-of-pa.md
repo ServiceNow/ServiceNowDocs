@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Reference, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Uses of a processing activity in Privacy Management
@@ -28,7 +30,7 @@ The following image shows the Overview tab of a processing activity.
 
 \[Omitted image "processing-activity-prm-hr-onboarding-sample.png"\] Alt text: A processing activity record.
 
--   **[Workflow of a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/stages-pa.md)**  
+-   **[Life cycle of a processing activity](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/stages-pa.md)**  
 A processing activity workflow helps the privacy analysts to manage the life cycle of a processing activity.
 
 **Parent Topic:**[Privacy Management reference](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/privacy-mgmt-reference.md)

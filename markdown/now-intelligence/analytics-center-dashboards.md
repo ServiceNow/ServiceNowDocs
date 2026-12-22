@@ -7,7 +7,10 @@ release: brazil
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
+keywords: [Platform Analytics, dashboards, data visualizations, library]
 breadcrumb: [Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Dashboards in Platform Analytics
@@ -46,6 +49,6 @@ Dashboards are canvasses for organizing and sharing data visually. They contain 
 </table>## Troubleshoot and get help
 
 -   [Ask questions and explore other resources for dashboards and Platform Analytics in general in the ServiceNow Community](https://www.servicenow.com/community/)
--   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477)
+-   [Search the Known Error Portal for known error articles](https://support.servicenow.com/kb?id=known_error_portal)
 -   [Contact Customer Service and Support](https://support.servicenow.com/now)
 

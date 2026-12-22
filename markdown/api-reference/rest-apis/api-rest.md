@@ -8,7 +8,7 @@ product: REST APIs
 classification: rest-apis
 topic_type: concept
 last_updated: "2026-09-10"
-reading_time_minutes: 17
+reading_time_minutes: 19
 breadcrumb: [API reference, API implementation and reference]
 ---
 
@@ -25,7 +25,7 @@ The Agent Client Collector API provides endpoints to manage actions on available
 -   **[Agent Mapping API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/agent-mapping-api.md)**  
 The Agent Mapping API provides an endpoint to map external agent IDs from Contact Center as a Service \(CCaaS\) systems to internal agent IDs in the ServiceNow AI Platform.
 -   **[Aggregate API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/c_AggregateAPI.md)**  
-The Aggregate API provides endpoints that allow you to compute aggregate statistics about existing table and column data.
+The Aggregate API provides endpoints for computing aggregate statistics about existing table and column data.
 -   **[AI Assets API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/ai-assets-api.md)**  
 AI Assets API provides endpoints to retrieve, update, and create several types of AI assets, such as systems, data sets, prompts, and models.
 -   **[AI Assets Inventory API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/ai-assets-inventory-api.md)**  
@@ -64,6 +64,10 @@ The AWA Routing API provides endpoints to route a document to a queue.
 The Batch API provides endpoints to send a single request containing multiple REST API calls, and returns a stream of response payloads.
 -   **[Case API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/case-api.md)**  
 The Case API provides endpoints that enable you to retrieve and update Customer Service Management \(CSM\) case records.
+-   **[Catalog Export API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/catalog-export-api.md)**  
+The Catalog Export Scripted REST API exports a product catalog record, together with the records under it, as a signed JSON payload. Use it with the Catalog Import API to move catalog content between instances from a CI/CD pipeline instead of the user interface.
+-   **[Catalog Import API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/catalog-import-api.md)**  
+The Catalog Import Scripted REST API imports a signed payload from the Catalog Export API into the target instance and reports the outcome of each record. Use it in a CI/CD pipeline to move catalog content between instances without the user interface.
 -   **[CCCIF Media Resource API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/cccif-api.md)**  
 The Custom Chat Chatbot Interoperability Framework \(CCCIF\) Media Resource API provides endpoints that enable a primary bot to upload attachments to the associated ServiceNow instance.
 -   **[CdmApplicationsApi](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/applications-api.md)**  
@@ -122,6 +126,10 @@ The Custom Connector Gateway \(XCC\) API provides an asynchronous ingest endpoin
 The Customer Central API provides endpoints to access customer information and configuration details.
 -   **[Data Classification API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/data-classification-api.md)**  
 The Data Classification API provides endpoints to group data by type.
+-   **[Data Catalog Classification API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/dcg_data-class-api.md)**  
+The Data Catalog Classification Scripted REST API lets data security tools send their sensitive-data scan results to ServiceNow Data Catalog. Use it to classify catalog resources such as databases, schemas, tables, and columns.
+-   **[Data Quality API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/dq-api.md)**  
+The Data Quality Scripted REST API lets data quality tools send their results to ServiceNow Data Catalog. Use it to publish check results, health badges, and check deletions for catalog resources such as databases, tables, and columns.
 -   **[DCIM Metric Data Feed API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/dcim-metric-data-feed-api.md)**  
 The DCIM Metric Data Feed API provides an endpoint to accept Data Center Infrastructure Management \(DCIM\) metric data from an external system and store the data in a MetricBase database.
 -   **[Developer Sandbox Management API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/developer-sandbox-management-api.md)**  
@@ -168,6 +176,8 @@ The MetricBase Time Series API provides endpoints to insert data into, retrieve 
 The Omnichannel Callback API provides methods for creating, updating, and initiating a callback request for live agent conversations.
 -   **[openframe API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/openframe-api.md)**  
 The openframe API provides endpoints that provide Contact Center as a Service \(CCaaS\) the ability to create and update interaction records without using the Operation Handler.
+-   **[Opportunity Management Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/opportunity-management-api.md)**  
+The Opportunity Management Open API provides endpoints to create, update, and retrieve sales opportunity data from external systems.
 -   **[Order API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/order_csm-api.md)**  
 The Order API provides endpoints for retrieving and creating orders with order line items for the Customer Service Management application.
 -   **[Party Management Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/tmf-party-management-open-api.md)**  
@@ -200,6 +210,8 @@ The Reassign Assessment API provides an endpoint to reassign an assessment insta
 The Remote help request API provides endpoints to create, view, and fetch lists of IT service requests and their details from an electronic medical record \(EMR\) system. An IT service request is associated with a task type such as an incident in the ServiceNow instance.
 -   **[Resource Inventory Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/resource-inventory-api.md)**  
 The Resource Inventory Open API provides endpoints to create, retrieve, and delete resources.
+-   **[Resource Pool Management Open API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/resource-pool-management-api.md)**  
+The Resource Pool Management Open API provides endpoints to check the capacity of a telephone number block, reserve numbers from the block, and release reserved numbers back to the block.
 -   **[Response Templates API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/response-templates-api.md)**  
 The Response Templates API provides endpoints to handle records in the Response Templates \[sn\_templated\_snip\_note\_template\] table.
 -   **[Sales Agreement API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/sales_agreement-api.md)**  
@@ -230,6 +242,8 @@ The Service Order Open API provides endpoints that enable a standardized mechani
 The Service Test Management Open API provides endpoints to create and retrieve service test definitions and service tests.
 -   **[SG Services API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/sg_services-api.md)**  
 The SG Services API provides endpoints to create and manage application services and the upstream relationships between them.
+-   **[Shift Planning API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/shift-planning-api.md)**  
+The Shift Planning Scripted REST API provides an endpoint that returns the number of agents scheduled to work in each time bucket for an assignment group. Use it to plot scheduled staffing alongside forecast demand.
 -   **[Spendint API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/spendint-api.md)**  
 The Spendint API provides endpoints that push the catalog, price, availability, order, shipment, and invoice information from a third party to the ServiceNow instance. This API is part of the Source-to-Pay Integration Framework application.
 -   **[SyntheticsAsyncBulkCreate API](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/api-reference/rest-apis/synth-async-api.md)**  

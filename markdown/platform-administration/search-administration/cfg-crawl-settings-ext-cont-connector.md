@@ -1,21 +1,23 @@
 ---
 title: Configuring crawl settings for external content connectors
-description: Connector administrators can configure crawl settings for each external content connector, such as which source system locations it crawls and which types of content it sends to AI Search for indexing.
+description: Connector administrators can configure crawl settings for each external content connector. Crawl settings typically include options such as which source system locations the connector crawls and which types of content it sends to AI Search for indexing.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/platform-administration/search-administration/cfg-crawl-settings-ext-cont-connector.html
 release: brazil
 product: Search Administration
 classification: search-administration
 topic_type: concept
-last_updated: "2026-09-10"
-reading_time_minutes: 8
+last_updated: "2026-12-15"
+reading_time_minutes: 7
 keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI]
 breadcrumb: [Explore, External Content Connectors, Search administration, Configure core features, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Configuring crawl settings for external content connectors
 
-Connector administrators can configure crawl settings for each external content connector, such as which source system locations it crawls and which types of content it sends to AI Search for indexing.
+Connector administrators can configure crawl settings for each external content connector. Crawl settings typically include options such as which source system locations the connector crawls and which types of content it sends to AI Search for indexing.
 
 **Parent Topic:**[Exploring External Content Connectors](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/exploring-ext-cont-connectors.md)
 
@@ -43,8 +45,6 @@ Connector administrators can configure crawl settings for each external content 
 [Configure crawl settings for a Docusign external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-docusign-external-content-connector.md)
 
 [Configure crawl settings for a Dropbox external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-dropbox-external-content-connector.md)
-
-[Configure crawl settings for a Fluid Topics external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-fluid-topics-external-content-connector.md)
 
 [Configure crawl settings for a GitHub Enterprise Cloud external content connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/search-administration/configure-crawl-settings-github-enterprise-cloud-external-content-connector.md)
 

@@ -23,7 +23,7 @@ This AI agent investigates Google Cloud alerts by driving a Gemini Cloud Assist 
 2.  Use Gemini Cloud Assist to investigate the alert and gather relevant information.
 3.  Return the findings, including root-cause hypotheses and recommended actions.
 
-For more information about configuring this AI agent, see [Configure observability agents for ServiceNow Otto](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
+For more information about configuring this AI agent, see [Configure observability tool connections for ITOM AI](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/configure-integration-agents-for-now-assist.md).
 
 <table><thead><tr><th>
 

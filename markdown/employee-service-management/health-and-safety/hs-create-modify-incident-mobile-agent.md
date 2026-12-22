@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage Health and Safety incident using the Mobile Agent app, Mobile experience for Health and Safety, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create or modify a safety incident on the Mobile Agent app
@@ -49,8 +51,8 @@ Easily create safety incident records. Assign the new incident records to yourse
     To update the related list, see,
 
     -   [Create or modify root cause analysis of a safety incident on the Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-rca-incident-mobile-agent.md)
-    -   [Create or modify actions of a safety incident on the Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-actions-safety-incidents-mobile-agent.md)
-    -   [Create or modify the people involved for a safety incident on the Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-peope-involved-incident-mobile-agent.md)
+    -   [Create or modify actions for an incident on Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-actions-safety-incidents-mobile-agent.md)
+    -   [Create or modify people involved for an incident on Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-peope-involved-incident-mobile-agent.md)
     -   [Create or modify injury and illness record of a safety incident on the Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-modify-injury-illness-incidents-mobile-agent.md)
 
 **Parent Topic:**[Manage Health and Safety incident using the Mobile Agent app](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-manage-safety-incident-mobile-agent.md)

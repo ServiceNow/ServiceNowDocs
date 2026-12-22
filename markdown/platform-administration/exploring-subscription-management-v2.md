@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 4
 breadcrumb: [Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Exploring Subscription Management
@@ -39,7 +41,7 @@ In this workflow:
 
 1.  The chief information officer or service owner works with the ServiceNow platform owner to purchase new subscriptions.
 2.  After the purchase is complete, the platform owner views the products and applications in Impact.
-3.  The usage admin views the new product subscriptions in Subscription Management on the production instance. For more information, see [Product subscriptions overview](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscriptions-overview-v2.md).
+3.  The usage admin views the new product subscriptions in Subscription Management on the production instance. For more information, see [Managing your subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/subscriptions-overview-v2.md).
 4.  The usage admin performs the following tasks in Subscription Management:
     -   Allocates per-user subscriptions by adding groups to a product subscription, which grants entitlement to all group members. For more information, see [Managing per-user subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/managing-user-subscriptions-v2.md).
     -   Maps custom tables and custom applications to subscriptions with available entitlements to maximize subscription usage and stay in compliance. For more information, see [Managing custom tables and applications in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/allocating-custom-tables-subscr-apps-v2.md).

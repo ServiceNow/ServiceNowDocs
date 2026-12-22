@@ -7,8 +7,8 @@ release: brazil
 product: Now Assist Data Kit
 classification: now-assist-data-kit
 topic_type: task
-last_updated: "2026-10-09"
-reading_time_minutes: 3
+last_updated: "2026-12-11"
+reading_time_minutes: 4
 keywords: [dataset, instance table, Now Assist Data Kit]
 breadcrumb: [Using AI Data Kit, AI Data Kit, Managing data for AI, Enable AI Experiences]
 ---
@@ -75,14 +75,28 @@ Dataset records keep the access controls of the source table. Anyone who views t
 
     **Add data** isn't available until you select this check box.
 
-12. Select **Add data**.
+12. Choose whether to replace sensitive data.
 
-    The dataset page opens with a state of In progress. Adding the records can take a few minutes. When it finishes, the state changes to Active.
+    The **Scan for sensitive data and replace it before creating the dataset** check box is selected by default.
+
+    -   To replace sensitive data, leave the check box selected. Under **How do you want to replace sensitive data?**, select **AI recast** or **Vault service**. For help choosing, see [Protecting sensitive data in datasets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/protecting-sensitive-data.md).
+    -   To create the dataset without replacing sensitive data, clear the check box. You can scan and cleanse the dataset later.
+    If a skill that AI recast needs isn't active, a message appears, and **Add data** isn't available until you activate the skill. For details, see [Activate AI Data Kit skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/activate-data-kit-skills.md).
+
+    The **Vault service** option appears only if the Data Privacy plugins are installed.
+
+13. Select **Add data**.
+
+    The dataset page opens with a state of In progress. When the records are added, the state changes to Active.
+
+    If you selected AI recast, scoring starts when the dataset is Active. A banner shows the progress, and the actions on the dataset aren't available until scoring finishes.
 
     If a message says that a dataset must contain from 1 to 10,000 records, select **Back** and adjust the filter conditions.
 
 
 ## What to do next
 
-After the dataset is Active, you can [scan it for sensitive data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/sensitive-data.md), [create a derived dataset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-derived-dataset.md), [add ground truth](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-ground-truth.md), or [add it to a data collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-data-collection.md).
+If you used AI recast, review the records that failed recasting or that need review before you use the dataset. Banners on the dataset show how many there are. These records can contain sensitive values that weren't replaced. For details, see [Protecting sensitive data in datasets](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/protecting-sensitive-data.md).
+
+After the dataset is Active, you can [create a derived dataset](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-derived-dataset.md), [add ground truth](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/add-ground-truth.md), or [add it to a data collection](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/create-data-collection.md). If you used AI recast, you can also [push it to another instance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/push-dataset-instance.md). If you didn't recast the dataset when you created it, you can [scan it for sensitive data](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-data-kit/sensitive-data.md).
 

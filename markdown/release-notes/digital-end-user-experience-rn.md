@@ -1,13 +1,16 @@
 ---
 title: Digital End-User Experience release notes
-description: The ServiceNow Digital End-User Experience application is a cloud-based tool providing IT with comprehensive visibility and monitoring for user applications, networks, and devices. See the following sections for release notes by version.This release includes updates to Digital End User Experience features and functionality.
+description: The ServiceNow Digital End-User Experience application is a cloud-based tool providing IT with comprehensive visibility and monitoring for user applications, networks, and devices. See the following sections for release notes by version.Th 5.4.0 version restricts root-level access on macOS devices monitored by DEX to specific scripts.This release includes updates to Digital End User Experience features and functionality.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/digital-end-user-experience-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-17"
-reading_time_minutes: 2
-breadcrumb: [IT Operations Management release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 3
+keywords: [macos sudoers configuration, root access restriction, macos agent security, remedial actions, sudoers file, dex macos agent, end process, kill zombie processes, restart microsoft onedrive, clear application cache, reset google chrome browser settings, arbitrary command execution, upgrade]
+audience: administrator
+breadcrumb: [IT Operations Management release notes, Product release notes]
+category: Release notes
 ---
 
 # Digital End-User Experience release notes
@@ -42,6 +45,19 @@ See [Digital End-User Experience](https://raw.githubusercontent.com/ServiceNow/S
 
 
 **Parent Topic:**[IT Operations Management release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/it-operations-management-rn-landing.md)
+
+## Version 5.4.0
+
+Th 5.4.0 version restricts root-level access on macOS devices monitored by DEX to specific scripts.
+
+### What's changed
+
+-   **[macOS sudoers configuration](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/dex-policies-mac.md)**
+
+    The sudoers configuration for the DEX macOS agent no longer grants unrestricted root access to the `rm`, `ls`, `find`, `pgrep`, and `kill` commands. It grants access only to the agent scripts that remedial actions and checks use, which reduces the risk of arbitrary command execution with root privileges.
+
+    After you upgrade, update the sudoers file on your managed macOS devices. Otherwise, the End process, Kill zombie or orphan processes, Restart Microsoft OneDrive, Clear application cache, and Reset Google Chrome browser settings remedial actions don't work as expected.
+
 
 ## Version 5.3.0
 

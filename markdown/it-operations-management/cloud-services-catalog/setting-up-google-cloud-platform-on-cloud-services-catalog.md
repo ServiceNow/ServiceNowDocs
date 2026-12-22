@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Setup for the Day 1 configuration task, Configure, Cloud Services Catalog, ITOM Cloud Accelerate, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Setting up Google Cloud Platform on Cloud Services Catalog

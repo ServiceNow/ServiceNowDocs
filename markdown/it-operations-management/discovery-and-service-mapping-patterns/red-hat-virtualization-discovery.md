@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 8
 keywords: [Oracle Linux Virtualization Manager discovery, OLVM discovery, Oracle Linux Virtualization Manager patterns, OLVM patterns, Red Hat Virtualization discovery, Red Hat Virtualization patterns, RHV discovery, RHV patterns]
 breadcrumb: [Available on-premise discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Oracle Linux Virtualization Manager and Red Hat Virtualization discovery
@@ -267,7 +269,7 @@ On the Dependency Views map, you can view all discovered OLVM or RHV resources i
 
 \[Omitted image "ovirt-dependency-view.png"\] Alt text: OLVM or RHV CIs and connections on a Dependency Views map
 
-## CI relationships
+## CI relationships and references
 
 The OLVM and RHV patterns create the following relationships and references to support OLVM and RHV discovery. References link to records in other tables and don't appear in the CI Relationship \[cmdb\_rel\_ci\] table.
 

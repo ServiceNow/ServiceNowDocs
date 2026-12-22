@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Learning path and course item discovery in Service Operations Workspace, Service Operations Workspace - Learning, Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Enroll in Learning to take a learning course or complete a learning path
@@ -28,15 +30,15 @@ Role required: sn\_wfo\_cfg\_itsm.employee
 
 3.  Select the **Discover** tab.
 
-<table id="choicetable_ktw_2dd_3vb"><thead><tr><th align="left" id="d420182e103">
+<table id="choicetable_ktw_2dd_3vb"><thead><tr><th align="left" id="d235158e105">
 
 To enroll in a course or a path by browsing
 
-</th><th align="left" id="d420182e106">
+</th><th align="left" id="d235158e108">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d420182e112">
+</th></tr></thead><tbody><tr><td id="d235158e114">
 
 **The full catalog**
 
@@ -51,7 +53,7 @@ Enter a name or a description in the search field.**Note:** You can also narrow 
 -   State—completed, in-progress, or unassigned or not enrolled
 
 
-</td></tr><tr><td id="d420182e141">
+</td></tr><tr><td id="d235158e143">
 
 **Recommended learning**
 

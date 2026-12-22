@@ -7,8 +7,10 @@ release: brazil
 topic_type: reference
 last_updated: "2026-10-01"
 reading_time_minutes: 5
-keywords: [What data can I base my visualization on]
+keywords: [data sources, visualization data source, table data source, indicator data source]
 breadcrumb: [Reference, Data visualizations, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Data sources for data visualizations
@@ -93,7 +95,7 @@ Base system
 
 Zero Copy Connector Hub provides a view where you can browse data sources, establish connections, and create data fabric tables that provide access to data from external sources. Workflow Data Fabric tables are found in the same list as other tables when you create a visualization. Data from Workflow Data Fabric tables does not load automatically when you select it as a data source. Select **Run** to load the data in the preview. Select **Apply** to add the table as the data source.
 
-For more information, see .
+For more information, see [Workflow Data Fabric Home](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/integrate-applications/wdf.md).
 
 </td></tr><tr><td>
 

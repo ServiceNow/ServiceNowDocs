@@ -20,6 +20,8 @@ When the **glide.authenticate.only.allow.active.user.login** system property is 
 
 Set the **glide.authenticate.only.allow.active.user.login** property value to the recommended value of **true** \(recommended\), to ensures the users in the User \[sys\_user\] table marked inactive can't log in to the instance and are locked out.
 
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
+
 ## More information
 
 <table id="table_ajc_b43_3kb"><thead><tr><th>

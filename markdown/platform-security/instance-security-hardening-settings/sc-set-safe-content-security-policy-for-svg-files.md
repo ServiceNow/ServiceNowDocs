@@ -20,7 +20,7 @@ The **com.glide.csp.self\_script\_src\_svg** system property adds **script-src n
 
 Ensure that the property **com.glide.csp.self\_script\_src\_svg** is set to **true**.
 
-**Warning:** This is a safe harbor property, meaning the value can't be altered once it's changed. It is non-revertible.
+**Warning:** This property's value can't be altered after it's changed. It is non-revertible.
 
 ## More information
 

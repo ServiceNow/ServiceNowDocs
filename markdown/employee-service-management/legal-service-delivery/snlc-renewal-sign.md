@@ -11,6 +11,8 @@ last_updated: "2026-10-06"
 reading_time_minutes: 1
 keywords: [Renewal signature, Send for signature, Offline signature, Resend signature request, Cancel signature, Upload signed contract]
 breadcrumb: [Contract renewals, Use, Contract Management Pro for Legal Service Delivery, Integration with ServiceNow applications, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Manage the signature of a renewal request

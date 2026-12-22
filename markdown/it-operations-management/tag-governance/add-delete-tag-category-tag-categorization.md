@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Tag Governance, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Add or delete tag categories for Tag Categorization
@@ -34,15 +36,15 @@ Role required: tag\_governance\_admin
 
 3.  Add or delete a tag category.
 
-<table id="choicetable_eks_y2x_yfc"><thead><tr><th align="left" id="d733361e131">
+<table id="choicetable_eks_y2x_yfc"><thead><tr><th align="left" id="d756838e133">
 
 Action
 
-</th><th align="left" id="d733361e134">
+</th><th align="left" id="d756838e136">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d733361e140">
+</th></tr></thead><tbody><tr><td id="d756838e142">
 
 **Add a tag category**
 
@@ -61,7 +63,7 @@ Description
 8.  Select **Submit** on the CI tag category - New Record page.
 
 
-</td></tr><tr><td id="d733361e201">
+</td></tr><tr><td id="d756838e203">
 
 **Delete a tag category**
 

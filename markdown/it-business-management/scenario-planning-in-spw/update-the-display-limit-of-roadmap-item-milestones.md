@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [alignment planner workspace, portfolio planning workspace, portfolio planner, strategic planner, strategic planning workspace]
 breadcrumb: [Prioritization display settings in Strategic Planning, Configure, Portfolio Planning in Strategic Planning Workspace, Strategic Planning, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Update the display limit of Prioritization and Roadmap items
@@ -48,15 +50,15 @@ If the total number exceeds these default limits, the additional number of plann
 
 3.  On the form, fill in the fields.
 
-<table id="choicetable_ygd_pdb_3rb"><thead><tr><th align="left" id="d338563e161">
+<table id="choicetable_ygd_pdb_3rb"><thead><tr><th align="left" id="d348190e163">
 
 Field
 
-</th><th align="left" id="d338563e164">
+</th><th align="left" id="d348190e166">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d338563e170">
+</th></tr></thead><tbody><tr><td id="d348190e172">
 
 **Name**
 
@@ -67,7 +69,7 @@ Description
 -   **sn\_align\_ws.kanban\_lanes\_max\_limit** for Kanban view lanes limit \(Prioritization, portfolio roadmap and free-form roadmap\). This is applicable only for reference fields.
 
 
-</td></tr><tr><td id="d338563e196">
+</td></tr><tr><td id="d348190e198">
 
 **Type**
 
@@ -75,7 +77,7 @@ Description
 
 Integer
 
-</td></tr><tr><td id="d338563e205">
+</td></tr><tr><td id="d348190e207">
 
 **Value**
 

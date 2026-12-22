@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Manage access requests, API Insights, Configuration Management Database \(CMDB\), Configuration Management, Extend ServiceNow AI Platform capabilities]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Manage requests sent for API access in API Insights
@@ -32,15 +34,15 @@ Role required: sn\_api\_insights\_ws.api\_mgmt\_architect
 
 5.  Manage the sent requests.
 
-<table id="choicetable_jwj_2my_mcc"><thead><tr><th align="left" id="d147390e103">
+<table id="choicetable_jwj_2my_mcc"><thead><tr><th align="left" id="d149648e105">
 
 Decision
 
-</th><th align="left" id="d147390e106">
+</th><th align="left" id="d149648e108">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d147390e112">
+</th></tr></thead><tbody><tr><td id="d149648e114">
 
 **Send a reminder.**
 
@@ -48,7 +50,7 @@ Action
 
 Select **Send reminder**.A confirmation message appears indicating that the reminder has been sent.
 
-</td></tr><tr><td id="d147390e126">
+</td></tr><tr><td id="d149648e128">
 
 **Withdraw a request.**
 

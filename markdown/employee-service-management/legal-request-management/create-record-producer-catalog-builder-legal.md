@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Managing record producers for legal services, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Create or modify a record producer for legal services through Catalog Builder
@@ -33,15 +35,15 @@ For more information about catalog item templates and catalog items, see [Catalo
 
 1.  Open Catalog Builder from the application navigator or from an intake form.
 
-<table id="choicetable_umx_jtg_cvb"><thead><tr><th align="left" id="d611774e99">
+<table id="choicetable_umx_jtg_cvb"><thead><tr><th align="left" id="d623819e101">
 
 Option
 
-</th><th align="left" id="d611774e102">
+</th><th align="left" id="d623819e104">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d611774e108">
+</th></tr></thead><tbody><tr><td id="d623819e110">
 
 **From an Intake form**
 
@@ -51,7 +53,7 @@ Steps
 2.  Click the **Edit in Catalog Builder** related link.
 
 
-</td></tr><tr><td id="d611774e135">
+</td></tr><tr><td id="d623819e137">
 
 **From the application navigator**
 

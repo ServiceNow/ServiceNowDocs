@@ -6,7 +6,7 @@ canonical_url: https://www.servicenow.com/docs/r/application-development/install
 release: brazil
 topic_type: task
 last_updated: "2026-10-26"
-reading_time_minutes: 1
+reading_time_minutes: 2
 keywords: [install on Windows, Windows Hypervisor Platform, virtualization, MSI, agent sandbox]
 breadcrumb: [Configure, ServiceNow Arc, Extend, AI Workflow Factory Prime, Agentic app development, Building applications]
 ---
@@ -42,7 +42,7 @@ Role required: sn\_app\_arc.admin or sn\_app\_arc.user
 
 6.  Select **Install**, and approve the administrator prompt.
 
-    The setup wizard installs ServiceNow Arc. If the Windows Hypervisor Platform isn't on yet, the installer shows **Enabling Windows Hypervisor Platform**, which can take a few minutes, and asks you to restart the computer when it finishes.
+    The setup wizard installs ServiceNow Arc. If the Windows Hypervisor Platform isn't on yet, the installer shows `Enabling Windows Hypervisor Platform`, which can take a few minutes, and asks you to restart the computer when it finishes.
 
 7.  On the completed screen, select **Finish**.
 
@@ -50,9 +50,9 @@ Role required: sn\_app\_arc.admin or sn\_app\_arc.user
 
 8.  To open Arc later, double-click its desktop icon, or select **Start**, search for `Arc`, and select the app.
 
-9.  Sign in with your ServiceNow credentials.
+9.  Log in with your ServiceNow credentials.
 
-    The first time you sign in, Arc downloads the sandbox image and sets up the sandbox, and the sidebar shows **Provisioning sandbox**. This happens once, and later launches are faster. To follow the progress, select **Provisioning sandbox**.
+    The first time you log in, Arc downloads the sandbox image and sets up the sandbox, and the sidebar shows **Provisioning sandbox**. This happens once, and later launches are faster. To follow the progress, select **Provisioning sandbox**.
 
 
 ## Result
@@ -65,7 +65,9 @@ To finish setting up Arc, see [Set up ServiceNow Arc](https://raw.githubusercont
 
 For more information about resolving common issues, see [Troubleshoot Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/troubleshoot-arc.md).
 
-After you install Arc, it keeps itself up to date. It checks for updates at startup, and when you check for updates from **Settings**.
+After you install Arc, it keeps itself up to date. It checks for updates at startup and whenever you check for updates in **Settings**.
+
+If your organization deploys Arc through MDM and turns off automatic updates, your organization delivers new versions instead, and **Settings** &gt; **About** shows **Managed by your organization**. For more information, see [Deploying Arc to managed computers](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/deploy-arc-mdm.md).
 
 **Parent Topic:**[Configuring ServiceNow Arc](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/servicenow-cowork-configuring.md)
 

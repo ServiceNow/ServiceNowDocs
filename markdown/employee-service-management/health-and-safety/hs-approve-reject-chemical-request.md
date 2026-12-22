@@ -1,24 +1,28 @@
 ---
 title: Approve or reject a chemical request
-description: The approver or the chemical manager can approve or reject the chemical request in the Employee Center.
+description: The approver assigned to the chemical request can approve or reject it in the Employee Center.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/employee-service-management/health-and-safety/hs-approve-reject-chemical-request.html
 release: brazil
 product: Health and Safety
 classification: health-and-safety
 topic_type: task
-last_updated: "2026-09-10"
+last_updated: "2026-12-07"
 reading_time_minutes: 1
 breadcrumb: [Chemical management, Use, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Approve or reject a chemical request
 
-The approver or the chemical manager can approve or reject the chemical request in the Employee Center.
+The approver assigned to the chemical request can approve or reject it in the Employee Center.
 
 ## Before you begin
 
 Role required: sn\_hs\_chm.manager or approver
+
+You must be the approver assigned to the chemical request. Approvers are assigned from the **Chemical request location approvers** decision table based on the request's location. The Chemical manager role \[sn\_hs\_chm.manager\] alone doesn't assign you the approval. For more information, see [Configure the chemical request approver based on location](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-configure-approver-by-location.md).
 
 ## About this task
 
@@ -30,7 +34,7 @@ The approver can also choose to approve the chemical request from the Health and
 
 2.  Select **My Tasks**.
 
-3.  View the **Approve request** record.
+3.  Select to review the **Approve request** record.
 
     You can view and verify the details of the request and choose to approve or reject a chemical request.
 

@@ -8,9 +8,11 @@ product: Legal Request Management
 classification: legal-request-management
 topic_type: task
 last_updated: "2026-09-10"
-reading_time_minutes: 4
+reading_time_minutes: 5
 keywords: [Now Assist, ServiceNow Otto, generative AI]
-breadcrumb: [Configure agentic workflow, Configure AI capabilities for LSD, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+breadcrumb: [Configure Triage request agentic workflow, Configure AI capabilities, Configure, Legal Request Management, Legal Service Delivery, Legal and Contract Operations, Employee Service Management]
+solution_area: Employee Experience
+solution_area_id: SOLU034
 ---
 
 # Add restricted caller access privileges for accessing the legal request table
@@ -22,6 +24,10 @@ Create restricted caller access \(RCA\) privileges to ensure authorized access t
 Set the application scope to **Legal Request Management** in the application picker. For more information, see [Application picker](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/application-development/c_ApplicationPicker.md).
 
 Role required: admin
+
+## About this task
+
+Before creating RCAs, verify whether they already exist. Navigate to **All** &gt; **System Applications** &gt; **Application Restricted Caller Access** and check the list. If the required RCAs are present, skip the following steps.
 
 ## Procedure
 
@@ -163,7 +169,7 @@ Source
 </td><td>
 
 Cross-scope record that is accessing a restricted application resource.-   Select Lookup Documents by using the list icon \(\[Omitted image "lookup-using-list.png"\] Alt text: Lookup Documents using list icon\).
--   In the field document, search and set the value as **58d70eff2bb0ea50099bfd2cce91bf1d**.
+-   In the field document, search and set the value as **ebc48f5f3ba0e2108090d02c95e45adb**.
 
 
 </td></tr><tr><td>
@@ -254,7 +260,7 @@ Source
 </td><td>
 
 Cross-scope record that is accessing a restricted application resource.-   Select Lookup Documents by using the list icon \(\[Omitted image "lookup-using-list.png"\] Alt text: Lookup Documents using list icon\).
--   In the field document, search and set the value as **58d70eff2bb0ea50099bfd2cce91bf1d**.
+-   In the field document, search and set the value as **ebc48f5f3ba0e2108090d02c95e45adb**.
 
 
 </td></tr><tr><td>
@@ -345,7 +351,7 @@ Source
 </td><td>
 
 Cross-scope record that is accessing a restricted application resource.-   Select Lookup Documents by using the list icon \(\[Omitted image "lookup-using-list.png"\] Alt text: Lookup Documents using list icon\).
--   In the field document, search and set the value as **58d70eff2bb0ea50099bfd2cce91bf1d**.
+-   In the field document, search and set the value as **ebc48f5f3ba0e2108090d02c95e45adb**.
 
 
 </td></tr><tr><td>
@@ -436,7 +442,7 @@ Source
 </td><td>
 
 Cross-scope record that is accessing a restricted application resource.-   Select Lookup Documents by using the list icon \(\[Omitted image "lookup-using-list.png"\] Alt text: Lookup Documents using list icon\).
--   In the field document, search and set the value as **58d70eff2bb0ea50099bfd2cce91bf1d**.
+-   In the field document, search and set the value as **ebc48f5f3ba0e2108090d02c95e45adb**.
 
 
 </td></tr><tr><td>

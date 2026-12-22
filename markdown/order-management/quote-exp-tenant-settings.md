@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-23"
 reading_time_minutes: 1
 breadcrumb: [Without guided setup, Setting up ServiceNow CPQ, Configure, price, quote apps, Configure, Sales Customer Relationship Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # ServiceNow Quote Experience tenant settings
@@ -21,6 +23,7 @@ Set all of the following settings to `true`, except where noted:
 -   All ServiceNow CPQ Transaction Manager standard settings
 -   **Transaction.oneQuoting.enabled**
 -   **allowDynamicFieldOptions**
+-   **features.sourceLines**
 -   **optionPaginationLimit** - set to a positive number. This setting takes a numeric value. Otherwise, options do not appear in dynamic picklist fields.
 -   **connections.auth.type.jwtOAuth**
 -   **enableTheme**

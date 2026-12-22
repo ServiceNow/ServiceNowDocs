@@ -11,6 +11,9 @@ last_updated: "2026-09-10"
 reading_time_minutes: 1
 keywords: [Virtual, Agent, Microsoft, Teams, GCC, Government Community Cloud, Deactivate, Activate, GCC-DoD, GCC-H, Streaming, Now Assist]
 breadcrumb: [Specialized VA integrations for Teams, Integrate VA with Teams, Microsoft Teams, Integrate VA with messaging apps, Conversational Integration apps for Virtual Agent, Conversational Interfaces]
+category: translation-type:source
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Deactivate streaming for all GCC customers in Microsoft Teams

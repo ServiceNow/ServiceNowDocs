@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Managing mobile experience for GRC Policy and Compliance, Use, Policy and Compliance Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Reassign overdue Policy and Compliance Management attestations with the GRC Mobile application
@@ -58,15 +60,15 @@ Reassign a record from the list. Alternatively, view the details of the record p
 
     \[Omitted image "mobile-attest-record.jpg"\] Alt text: Attestation record.
 
-<table id="choicetable_y2s_tlz_xhb"><thead><tr><th align="left" id="d366596e226">
+<table id="choicetable_y2s_tlz_xhb"><thead><tr><th align="left" id="d370443e228">
 
 Option
 
-</th><th align="left" id="d366596e229">
+</th><th align="left" id="d370443e231">
 
 Description
 
-</th></tr></thead><tbody><tr><td id="d366596e235">
+</th></tr></thead><tbody><tr><td id="d370443e237">
 
 **Tap the top menu icon**
 
@@ -74,7 +76,7 @@ Description
 
 Tap the menu icon \(\[Omitted image "mobile-top-menu.png"\] Alt text: Top menu icon.\) to reassign the attestation.
 
-</td></tr><tr><td id="d366596e250">
+</td></tr><tr><td id="d370443e252">
 
 **Screen icons at the bottom of the screen.**
 

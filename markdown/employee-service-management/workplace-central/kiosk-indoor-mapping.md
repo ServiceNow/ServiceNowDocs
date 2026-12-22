@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 2
 breadcrumb: [Explore, Workplace Central, Workplace Service Delivery, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Kiosk Indoor Mapping
@@ -80,4 +82,6 @@ To access the Kiosk Indoor Mapping module, navigate to **All** &gt; **Workplace 
 [Move Management]()
 
 [Case management]()
+
+[Workplace entities in Workplace Central]()
 

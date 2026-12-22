@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 20
 breadcrumb: [Configure inputs, Configure an input form screen, Input form screen, Mobile screen types, Mobile screens, Mobile app components, Building mobile apps, Mobile Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Input form screen attributes for inputs
@@ -187,6 +189,10 @@ Displays the input as a toggle.
 Use choice inputs to give your users options to select from. You can create these choices manually or use an existing table and field to provide the choices.
 
  Configure a choice input to enable users to select a single choice, or multiple choices. The option to select more than one chip in a category is marked by a + sign on the chips.
+
+ When a choice input is selected, the user can't deselect it. To change the choice input, the user needs to select a different option. "None" is available only when the list includes it. Selecting "None" saves "None" as the choice.
+
+**Note:** If the list does not include "None," the user must select one of the available options before submitting the form.
 
  Define the number of chips to display, enabling the user to see all options available on a single input form screen. If the defined number of chips to display exceed the defined amount, a **See all** button is displayed. Tap on the **See all** button to open a page with all the options listed.
 

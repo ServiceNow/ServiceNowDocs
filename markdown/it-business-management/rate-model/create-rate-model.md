@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Rate Models, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create or modify a rate model
@@ -26,15 +28,15 @@ Create or modify a rate model that can be linked to a project or demand to deter
 
 1.  Create a rate model.
 
-<table id="create-rate-model-option"><thead><tr><th align="left" id="d189762e73">
+<table id="create-rate-model-option"><thead><tr><th align="left" id="d193803e75">
 
 Option
 
-</th><th align="left" id="d189762e76">
+</th><th align="left" id="d193803e78">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d189762e82">
+</th></tr></thead><tbody><tr><td id="d193803e84">
 
 **From Project Administration**
 
@@ -44,7 +46,7 @@ Steps
 2.  Click **New**.
 
 
-</td></tr><tr><td id="d189762e118">
+</td></tr><tr><td id="d193803e120">
 
 **From Time Sheets**
 

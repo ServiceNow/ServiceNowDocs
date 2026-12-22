@@ -9,7 +9,10 @@ classification: proactive-analytics
 topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 8
+keywords: [proactive analytics, insights on dashboards, automated insights]
 breadcrumb: [Dashboards, Platform Analytics experience, Platform Analytics]
+solution_area: Data and Analytics
+solution_area_id: SOLU028
 ---
 
 # Proactive analytics insights on dashboards
@@ -125,7 +128,7 @@ While key contributor events are also based on KPI Signals, they do not require 
 **Related topics**  
 
 
-[bundle-crworkflow.create-flow-proactive-analytics]
+[Create a flow with a Proactive Analytics trigger](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/build-workflows/create-flow-proactive-analytics.md)
 
 [Indicator targets and thresholds in KPI Details](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/now-intelligence/kpi-details-targets.md)
 

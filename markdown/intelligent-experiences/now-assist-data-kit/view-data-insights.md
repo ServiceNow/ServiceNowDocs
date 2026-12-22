@@ -7,7 +7,7 @@ release: brazil
 product: Now Assist Data Kit
 classification: now-assist-data-kit
 topic_type: task
-last_updated: "2026-10-19"
+last_updated: "2026-11-23"
 reading_time_minutes: 1
 keywords: [data insights, data quality, Now Assist Data Kit]
 breadcrumb: [Using AI Data Kit, AI Data Kit, Managing data for AI, Enable AI Experiences]
@@ -24,6 +24,8 @@ Role required: sn\_data\_kit.admin or sn\_data\_kit.analyst
 ## About this task
 
 Datasets and data collections each have a Data insights tab, but the tab shows different information for each.
+
+Data insights aren't available for datasets that you create with AI recast.
 
 ## Procedure
 

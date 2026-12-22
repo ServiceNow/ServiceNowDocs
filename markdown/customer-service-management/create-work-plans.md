@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Install base work plans, Schedules and sites, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Create a work plan with Customer Service Management \(CSM\)
@@ -73,5 +75,5 @@ One or more product catalog items that you can select to identify the configurat
 
 ## Result
 
-A draft of the work plan is created. Next, you can create a planned work schedule to make the work plan active and ready for an agent. To configure a planned work schedule, see [Configure a work schedule](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/field-service-management/configure-work-plan.md).
+A draft of the work plan is created. Next, you can create a planned work schedule to make the work plan active and ready for an agent. To configure a planned work schedule, see .
 

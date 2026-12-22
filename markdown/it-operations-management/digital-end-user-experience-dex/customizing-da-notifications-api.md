@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 3
 keywords: [desktop assistant notifications, custom notifications, send notifications, notification api, desktopappnotificationutils, senddanotification, script include, notification parameters]
 breadcrumb: [Setting up Desktop Assistant, Configure, Digital End-User Experience, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Customizing Desktop Assistant notifications using API parameters

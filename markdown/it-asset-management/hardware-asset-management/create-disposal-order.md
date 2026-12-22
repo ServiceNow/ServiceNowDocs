@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 6
 keywords: [Dispose hardware assets, Hardware disposal, Retire asset, Scrap hardware, Decommission asset]
 breadcrumb: [Asset lifecycle and disposal, Use, Hardware Asset Management, IT Asset Management, Asset Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a disposal order
@@ -39,15 +41,15 @@ Starting with Hardware Asset Management 15.0.0 version, the asset resale option 
 
 1.  Navigate to **All** &gt; **Hardware Asset Workspace** &gt; **Inventory view**.
 
-<table id="choicetable_l5h_scg_kyb"><thead><tr><th align="left" id="d372001e149">
+<table id="choicetable_l5h_scg_kyb"><thead><tr><th align="left" id="d381151e151">
 
 Interface
 
-</th><th align="left" id="d372001e152">
+</th><th align="left" id="d381151e154">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d372001e158">
+</th></tr></thead><tbody><tr><td id="d381151e160">
 
 **Core UI**
 
@@ -55,7 +57,7 @@ Action
 
 Navigate to **All** &gt; **Inventory** &gt; **Create Disposal Order**.
 
-</td></tr><tr><td id="d372001e179">
+</td></tr><tr><td id="d381151e181">
 
 **Hardware Asset Workspace**
 

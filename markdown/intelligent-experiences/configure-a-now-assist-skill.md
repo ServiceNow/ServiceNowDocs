@@ -5,10 +5,12 @@ locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/configure-a-now-assist-skill.html
 release: brazil
 topic_type: task
-last_updated: "2026-10-05"
+last_updated: "2026-12-03"
 reading_time_minutes: 5
 keywords: [Activate, Now Assist, skill, panel, ServiceNow AI Platform, admin, features]
 breadcrumb: [Using AI Admin Hub, AI Admin Hub, Generative AI skills, Enable AI Experiences]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Activate an AI skill
@@ -35,7 +37,7 @@ From the Brazil Patch 1 release, one-step activation is available for default sk
 
     To review a list of available skills and their classifications, see [Generative AI skills](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/now-assist-skills/now-assist-skills.md). \[Omitted image "activate-skill-step-1.png"\] Alt text: On the AI Skills tab of AI Admin Hub, the Technology workflow is expanded in the navigation panel. Two example cards for AI skills are visible in the work pane.
 
-3.  On the card for the skill you'd like to activate, select **Activate Skill**.
+3.  On the card for the skill you'd like to activate, select **Activate Skill** \(or, depending on the workflow, **Turn on**\).
 
     You can choose between one-step activation or Advanced setup on the modal window.
 

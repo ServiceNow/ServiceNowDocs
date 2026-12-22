@@ -9,6 +9,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [summarize email interaction, AI summary, email interaction]
 breadcrumb: [Using Email Interaction for CSM, Customer communication, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Summarize an email interaction

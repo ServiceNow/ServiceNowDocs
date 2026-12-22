@@ -1,13 +1,13 @@
 ---
 title: Notifications release notes
-description: The ServiceNow Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. See the following sections for release notes by version.This release enhances the Intent to Action framework, adds an inbound email channel for sensitive data redaction, includes source mailbox information in inbound email headers, and enables viewing original emails associated with bounced email addresses.
+description: The ServiceNow Notifications application enables you to create, manage, and send custom notifications in workflows for important events, actions, and alerts. See the following sections for release notes by version.An update to the Intent to Action agentic workflow.This release enhances the Intent to Action framework, adds an inbound email channel for sensitive data redaction, includes source mailbox information in inbound email headers, and enables viewing original emails associated with bounced email addresses.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/notifications-rn-static.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 1
-breadcrumb: [ServiceNow AI Platform administration release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 2
+breadcrumb: [ServiceNow AI Platform administration release notes, Product release notes]
 ---
 
 # Notifications release notes
@@ -34,6 +34,17 @@ See [Notifications](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/
 
 
 **Parent Topic:**[ServiceNow AI Platform administration release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/now-platform-admin-rn-landing.md)
+
+## December 2026
+
+An update to the Intent to Action agentic workflow.
+
+### What's changed
+
+-   **Intent to Action agentic workflow no longer active by default**
+
+    Starting with the December 2026 release, many AI assets \(generative AI skills, AI agents, agentic workflows, and AI specialists\) will be OFF by default. If you're actively using AI assets, those will remain ON after the upgrade. To turn on generative AI skills use the [AI Admin Hub](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/configure-a-now-assist-skill.md). To turn on AI agents, agentic workflows, or AI specialists, use [AI Agent Studio](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/aias-landing.md).
+
 
 ## Brazil Early Availability
 

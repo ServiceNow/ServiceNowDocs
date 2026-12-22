@@ -8,6 +8,8 @@ topic_type: reference
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Similar case recommendations, Machine learning solutions, Implement Intelligence, Configure, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Similar case user actions
@@ -100,5 +102,5 @@ The current case is added as a child to the major case.
 </table>**Related topics**  
 
 
-[Similarity solutions](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/word-collection-similarity-solution.md)
+[bundle-itom.word-collection-similarity-solution]
 

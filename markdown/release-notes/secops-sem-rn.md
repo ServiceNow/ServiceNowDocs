@@ -1,14 +1,14 @@
 ---
 title: Unified Security Exposure Management \(USEM\) release notes
-description: The ServiceNow Unified Security Exposure Management \(USEM\) \(USEM\) application enhances exposure management with role-based views, enabling faster decision-making, efficient task handling, and streamlined approvals. See the following sections for release notes by release.The ServiceNow Unified Security Exposure Management \(USEM\) application enhances exposure management with role-based views, enabling faster decision-making, efficient task handling, and streamlined approvals. It centralizes workflows, improves visibility across exposures, and enforces governance through configurable rules. With consistent navigation and integrated configuration, USEM boosts productivity, collaboration, and control across security operations, delivering a unified experience for exposures across assets. USEM was enhanced and updated in the Brazil release.This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.This release rolls up SSVC decision values from CVEs to third-party entries, automatically re-evaluates remediation tasks when a finding's preferred solution changes, and adds support for deploying multiple patches in a single Microsoft SCCM or HCL BigFix deployment.
+description: The ServiceNow Unified Security Exposure Management \(USEM\) \(USEM\) application enhances exposure management with role-based views, enabling faster decision-making, efficient task handling, and streamlined approvals. See the following sections for release notes by release.This release adds priority ratings with prioritization rules, lets you recalculate remediation target dates when a finding is reassigned to a different assignment group, adds Qualys Host Detection V2 integrations that use the Qualys Host List Detection API, changes how assignment groups are updated on findings and remediation tasks, and disables support for few scanner capabilities when the unified exposure pipeline is configured.The ServiceNow Unified Security Exposure Management \(USEM\) application enhances exposure management with role-based views, enabling faster decision-making, efficient task handling, and streamlined approvals. It centralizes workflows, improves visibility across exposures, and enforces governance through configurable rules. With consistent navigation and integrated configuration, USEM boosts productivity, collaboration, and control across security operations, delivering a unified experience for exposures across assets. USEM was enhanced and updated in the Brazil release.This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.This release rolls up SSVC decision values from CVEs to third-party entries, automatically re-evaluates remediation tasks when a finding's preferred solution changes, and adds support for deploying multiple patches in a single Microsoft SCCM or HCL BigFix deployment.
 locale: en-US
 canonical_url: https://www.servicenow.com/docs/r/release-notes/secops-sem-rn.html
 release: brazil
 topic_type: topic
 last_updated: "2026-09-10"
-reading_time_minutes: 8
-keywords: [usem release notes, Unified Security Exposure Management, USEM, Patch Orchestration, Risk modification, Exception Management, Unified Security Exposure Management, USEM, SSVC, Patch Orchestration]
-breadcrumb: [Security Operations release notes, Features and changes by product, Release notes for upgrading from Australia, Learn about the Brazil release, Brazil release notes]
+reading_time_minutes: 12
+keywords: [usem release notes, Unified Security Exposure Management, USEM, Unified Security Exposure Management, USEM, Patch Orchestration, Risk modification, Exception Management, Unified Security Exposure Management, USEM, SSVC, Patch Orchestration]
+breadcrumb: [Security Operations release notes, Product release notes]
 ---
 
 # Unified Security Exposure Management \(USEM\) release notes
@@ -37,8 +37,55 @@ See [Unified Security Exposure Management \(USEM\)](https://raw.githubuserconten
 
     The Security Support Common plugin is activated automatically when any of the plugins for the main Security Operations applications are activated. These applications include Unified Security Exposure Management \(USEM\), Security Incident Response, Threat Intelligence, and Configuration Compliance.
 
+    Depending on your license, you can download and install Unified Security Exposure Management \(USEM\) Foundation, Advanced, or Prime applications from the ServiceNow Store. The ServiceNow Otto for Unified Security Exposure Management application \(sn\_vul\_ai\) is listed in the ServiceNow Store, but installs automatically when you download one of the Unified Security Exposure Management \(USEM\) product tiers: Foundation, Advanced, or Prime. Before the product tiers were introduced, you had to download and install the ServiceNow Otto for Unified Security Exposure Management application from the ServiceNow Store directly. When you update the ServiceNow Otto for Unified Security Exposure Management application, its dependency applications are automatically updated.
+
 
 **Parent Topic:**[Security Operations release notes](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/release-notes/security-operations-rn-landing.md)
+
+## December 2026
+
+This release adds priority ratings with prioritization rules, lets you recalculate remediation target dates when a finding is reassigned to a different assignment group, adds Qualys Host Detection V2 integrations that use the Qualys Host List Detection API, changes how assignment groups are updated on findings and remediation tasks, and disables support for few scanner capabilities when the unified exposure pipeline is configured.
+
+### What's new
+
+-   **[Prioritize remediation based on your organization's urgency](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-prioritization-rules.md)**
+
+    The Priority Calculator enables Vulnerability Managers to dynamically assign remediation priorities based on configurable prioritization rules that consider multiple risk factors and business context. For example, two findings with High severity may receive different priorities \(P1 and P2\) depending on factors such as internet exposure, Cybersecurity and Infrastructure Security Agency \(CISA\) Known Exploited Vulnerabilities \(KEV\) status, and asset criticality. Prioritization rules help your organization align remediation urgency with business risk and service level agreement \(SLA\) requirements.
+
+-   **[Recalculate remediation target date on assignment group change](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-configure-remediation-target-rules.md)**
+
+    Vulnerability Managers can now configure the remediation target dates to automatically recalculate when a finding is reassigned to a different assignment group. This ensures that the newly assigned team receives an updated remediation target date based on the applicable SLA, avoiding inherited overdue or unrealistic target dates and providing sufficient time to remediate the finding.
+
+-   **[Retrieve Qualys host detections using the Host Detection V2 integrations](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/c_QualysVulnIntegration.md)**
+
+    Host Detection Integration V2 and Comprehensive Host Detection Integration V2 retrieve host vulnerability detections from Qualys through the Qualys VMRS Host List Detection API. They support the same filters and workflows as the original integrations and write the same records, so your downstream rules keep working. V2 continues from the last run of the original integration, so you don't need to run a full pull. Comprehensive V2 retrieves detections of all statuses on a weekly schedule. V2 reduces the page size automatically when a page is too large, and fails a run instead of skipping data. It holds detections for hosts that aren't in your instance yet and applies them in a later run. V2 is optional, and the V2 integrations are inactive after you upgrade, so your existing integrations keep running until you choose to switch.
+
+-   **[Data flow diagram for scanner integrations in the unified exposure pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/review-usem-integrations.md)**
+
+    Get a visual insight into your scanner integrations and track the data across multiple ingestion stages. Each scanner is displayed as a node with its findings and asset counts.
+
+-   **[Wiz AI Service Graph Connector](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/wiz-ai-sgc.md)**
+
+    This integration imports AI inventory data from Wiz and populates the CMDB in your ServiceNow AI Platform instance. In addition to inventory data, this integration imports critical security metrics related to AI vulnerabilities and configuration issues into AI control tower.
+
+
+### What's changed
+
+-   **[Unassign a finding or remediation task](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/sem-unassign-finding.md)**
+
+    Vulnerability Managers and Remediation Owners can now reassign findings and remediation tasks to the correct assignment group when they are incorrectly assigned to them or routed to the wrong group. Reassignment is supported directly from the Findings page and through Bulk Edit, helping ensure findings are routed to the appropriate teams for remediation.
+
+-   **[Unsupported capabilities for unified exposure pipeline](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/security-management/integrating-usem.md)**
+
+    The following capabilities available with direct scanner integrations aren't supported in the unified exposure pipeline. Scanner data is delivered as normalized and deduplicated exports from Unified Security Exposure Management \(USEM\), rather than through direct connections to scanners from the instance.
+
+    -   Rescan: On-demand rescans can't be triggered from the instance because scanner connections are managed upstream by USEM.
+    -   Granularity: Custom detection and vulnerable item keys can't be configured, including for container images. The pipeline uses predefined keys.
+    -   Criticality Mapping: Custom criticality mappings aren't supported. Findings are consolidated by USEM rather than received from individual scanner sources.
+    -   Technologies: The Technologies library is not populated because technology data is not imported through the pipeline.
+    -   Reapply Lookup Rules: You can't re-run CI lookup rules on existing discovered items because they aren't associated with individual scanner integrations. CI lookup rules are applied automatically when assets are imported.
+    -   Simulate CI Lookup Rules: You can't simulate CI matching for individual discovered items because matching is performed automatically during asset import, rather than through scanner-specific integrations.
+    -   Get More Details: Additional details for application vulnerable items can't be fetched from scanners because the instance does not have direct scanner connectivity.
 
 ## November 2026
 
@@ -63,7 +110,7 @@ The ServiceNow® Unified Security Exposure Management \(USEM\) application enhan
     **Note:** It is available only when scanner integrations are configured using the unified exposure pipeline.
 
 
-## Brazil Early Availability
+## October 2026
 
 This release adds a Change Request approval path to scheduled patch deployments, and separates risk modification from exception requests.
 
@@ -85,7 +132,7 @@ This release adds a Change Request approval path to scheduled patch deployments,
     Changing a risk rating is no longer available from the Request Exception dialog, or from the Bulk Edit dialog by selecting **Mitigating Control in Place** as a deferral reason. Risk rating and compensating control fields have been removed from both. Use **Modify risk** or **Request risk modification**, according to your role, to change a risk rating instead for individual records or in bulk.
 
 
-## Brazil Early Availability
+## September 2026
 
 This release rolls up SSVC decision values from CVEs to third-party entries, automatically re-evaluates remediation tasks when a finding's preferred solution changes, and adds support for deploying multiple patches in a single Microsoft SCCM or HCL BigFix deployment.
 

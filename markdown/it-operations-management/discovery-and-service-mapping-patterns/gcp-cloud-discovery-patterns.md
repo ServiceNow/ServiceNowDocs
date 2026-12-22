@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 7
 keywords: [GCP discovery, GCP patterns, Google Cloud Platform discovery, Google Cloud Platform patterns]
 breadcrumb: [Available cloud discovery patterns, Discovery patterns used by ITOM Visibility, ITOM Visibility, IT Operations Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Google Cloud Platform \(GCP\) Cloud discovery using Patterns
@@ -66,6 +68,10 @@ Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!
 -   **\(Optional\) Populate Service Account and Logical Datacenter fields in cloud CIs**
 
     Starting with Discovery and Service Mapping Patterns version 1.30.2, you can improve query performance by populating Service Account and Logical Datacenter fields directly in cloud CIs. For more information, see [Improved query performance with direct field population in CI tables]().
+
+-   **\(Optional\) Discover datacenters only for new members**
+
+    Starting with Zurich Patch 2, you can discover datacenters only for new members added since the last discovery. For more information, see [Discover datacenters only for new cloud accounts]().
 
 
 ## Verify the REST API permissions

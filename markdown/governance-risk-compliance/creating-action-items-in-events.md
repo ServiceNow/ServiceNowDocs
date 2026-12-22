@@ -8,6 +8,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 3
 breadcrumb: [Structured workflows for exercises, Manage, Business Continuity Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Creating action items in events
@@ -42,8 +44,6 @@ The states associated with action items are listed in the table.
 |-----|-----------|
 |**Open**|First state of the action item.|
 |**Work in progress**|State of the action item when its work begins. When an action item moves to the **Work in progress** state, the system auto-captures its start time.|
-|**Skipped**|Assigned state of the action item when it is not relevant. When an action item is skipped and considered not relevant, its time fields are removed, resulting in a total time of 0.|
-|**Closed \(complete, incomplete\)**|Final state of the action item task. When an action item has been completed, the system auto-captures its end time.|
 
 BCM managers or planners can update the action items and can re-open the ad-hoc tasks associated with them.
 

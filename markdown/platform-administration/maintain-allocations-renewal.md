@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Managing per-user subscriptions, Subscription Management, Get started, ServiceNow AI Platform]
+solution_area: Platform
+solution_area_id: SOLU014
 ---
 
 # Maintain per-user subscription allocations in Subscription Management at renewal
@@ -38,4 +40,6 @@ If you haven't manually allocated user-based subscriptions before, allocations a
 ## What to do next
 
 Continue to monitor subscription renewal dates to ensure that your allocations are accurate throughout each renewal.
+
+**Parent Topic:**[Managing per-user subscriptions in Subscription Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/managing-user-subscriptions-v2.md)
 

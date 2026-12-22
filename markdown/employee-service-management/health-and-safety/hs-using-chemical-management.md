@@ -10,6 +10,8 @@ topic_type: concept
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Use, Health and Safety Environmental Management, Health and Safety, Employee Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Chemical management
@@ -23,7 +25,7 @@ Employees can request a chemical available in the chemical library or initiate a
 -   **[Submit a chemical request for approval](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-submit-chemical-request-approval.md)**  
 A chemical manager reviews a chemical request received from the employee and submits it for approval by the approver.
 -   **[Approve or reject a chemical request](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-approve-reject-chemical-request.md)**  
-The approver or the chemical manager can approve or reject the chemical request in the Employee Center.
+The approver assigned to the chemical request can approve or reject it in the Employee Center.
 -   **[Create a chemical record for a chemical](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-create-chemical-record-new-chemical.md)**  
 The chemical manager can create a chemical record for the new chemical request that has been approved.
 -   **[Complete a chemical record manually](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/employee-service-management/health-and-safety/hs-complete-chemical-record-manually.md)**  

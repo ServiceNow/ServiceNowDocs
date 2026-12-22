@@ -9,7 +9,9 @@ classification: privacy-workspace
 topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
-breadcrumb: [Use, Privacy Management, Governance, Risk, and Compliance]
+breadcrumb: [Use smart assessments, Use, Privacy Management, Governance, Risk, and Compliance]
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # Respond to a privacy screening assessment
@@ -26,21 +28,25 @@ While responding to an assessment, you can reassign the assessment to another us
 
 ## Procedure
 
-1.  Navigate to **All** &gt; **Self Service** &gt; **Employee Center** &gt; **My active items** &gt; **GRC tasks** &gt; **My to-dos**.
+1.  Navigate to **All** &gt; **Self-Service** &gt; **Employee Center**.
 
-2.  Open the assessment assigned to you.
+2.  On the Employee Center home page, select **GRC tasks**.
 
-3.  Perform one of the following actions.
+3.  Navigate to **Tasks** &gt; **My pending tasks** &gt; **Privacy assessments**.
 
-<table id="choicetable_o5d_vrr_xxb"><thead><tr><th align="left" id="d263628e101">
+4.  Select the assessment assigned to you.
+
+5.  Perform one of the following actions.
+
+<table id="choicetable_o5d_vrr_xxb"><thead><tr><th align="left" id="d265991e123">
 
 Choice
 
-</th><th align="left" id="d263628e104">
+</th><th align="left" id="d265991e126">
 
 Action
 
-</th></tr></thead><tbody><tr><td id="d263628e110">
+</th></tr></thead><tbody><tr><td id="d265991e132">
 
 **To take the assessment**
 
@@ -60,7 +66,7 @@ Action
 6.  Select **Submit**.
 
 
-</td></tr><tr><td id="d263628e160">
+</td></tr><tr><td id="d265991e182">
 
 **To reassign the assessment**
 
@@ -81,5 +87,5 @@ Action
 
 The responses are captured in the respective entity and the processing activity. The responses are then reviewed by the privacy teams.
 
-**Parent Topic:**[Using Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/using-privacy-mgmt.md)
+**Parent Topic:**[Using smart assessments in Privacy Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/governance-risk-compliance/privacy-workspace/use-smart-assessments-prm.md)
 

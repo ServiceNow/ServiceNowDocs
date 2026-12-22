@@ -10,6 +10,10 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [View SIR Workspace Dashboards, Security Incident Response Workspace, Security Incident Response, Enterprise security case management applications, Security Operations]
+solution_area: Security and Risk
+solution_area_id: SOLU048
+solution_area: Security and Risk
+solution_area_id: SOLU048
 ---
 
 # View Security Analyst Overview dashboard
@@ -26,7 +30,7 @@ Role required: sn\_si.analyst \(Read\), sn\_si.manager or sn\_si.admin \(Write\)
 
 1.  Navigate to **Workspaces** &gt; **Security Incident Response**.
 
-2.  Click **SIR Dashboards** icon, displayed on the left side of the workspace home page.
+2.  Select **SIR Dashboards** icon, displayed on the left side of the workspace home page.
 
 3.  Select **Security Analyst Overview** from the drop down list.
 

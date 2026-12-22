@@ -11,6 +11,8 @@ last_updated: "2026-09-10"
 reading_time_minutes: 2
 keywords: [Now Assist, Agentic AI, generative AI, Gen AI]
 breadcrumb: [Use generative AI skills, ServiceNow Otto for IT Service Management \(ITSM\), IT Service Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Generate suggested steps in ServiceNow Otto for IT Service Management \(ITSM\)
@@ -21,7 +23,7 @@ Generate suggested steps automatically by analyzing clusters of closed incidents
 
 **Important:**
 
--   Starting with the ServiceNow Otto for IT Service Management \(ITSM\) version 15.0, the Suggested steps skill is deprecated. It will be hidden and no longer installed on new instances but will continue to be supported. For details, see the [Deprecation Process \[KB0867184\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support Knowledge Base. This feature is being replaced with [Learning Enhanced Automation Platform \(LEAP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap.md). For information on how to get started see, [How to get started with LEAP](https://www.servicenow.com/community/itom-articles/leap-learning-enhanced-automation-platform-how-to-get-started/ta-p/3555322).
+-   Starting with the ServiceNow Otto for IT Service Management \(ITSM\) version 15.0.1, the Suggested steps skill is deprecated. It will be hidden and no longer installed on new instances but will continue to be supported. For details, see the [Deprecation Process \[KB0867184\]](https://support.servicenow.com/kb_view.do?sysparm_article=KB0867184) article in the Now Support Knowledge Base. This feature is being replaced with [Learning Enhanced Automation Platform \(LEAP\)](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/aiops-leap.md). For information on how to get started see, [How to get started with LEAP](https://www.servicenow.com/community/itom-articles/leap-learning-enhanced-automation-platform-how-to-get-started/ta-p/3555322).
 -   Starting Zurich Patch 12, Now Assist is renamed to ServiceNow Otto.
 
 To transition to LEAP:
@@ -57,15 +59,15 @@ Data from the short description field and the filter conditions set in the incid
 
     The steps to resolve the incident appear in a **Recommendations** pop-up window in the incident record. This action may take a few minutes.
 
-<table id="choicetable_mpv_t1l_ljc"><thead><tr><th align="left" id="d204266e250">
+<table id="choicetable_mpv_t1l_ljc"><thead><tr><th align="left" id="d123578e252">
 
 If
 
-</th><th align="left" id="d204266e253">
+</th><th align="left" id="d123578e255">
 
 Then
 
-</th></tr></thead><tbody><tr><td id="d204266e259">
+</th></tr></thead><tbody><tr><td id="d123578e261">
 
 **You're using LEAP**
 
@@ -73,7 +75,7 @@ Then
 
 The LEAP Resolution Steps Recommendation will appear.\[Omitted image "now-assist-itsm-recommended-actions-leap.png"\] Alt text: LEAP recommended actions
 
-</td></tr><tr><td id="d204266e276">
+</td></tr><tr><td id="d123578e278">
 
 **You're using Suggested steps**
 

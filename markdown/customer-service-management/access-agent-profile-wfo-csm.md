@@ -8,6 +8,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Workforce Optimization for CSM Agent Workspace, Workforce Optimization for Customer Service, Agent management, Use, Customer Service Management]
+solution_area: CRM and Industry
+solution_area_id: SOLU001
 ---
 
 # Access your profile from CSM Agent Workspace
@@ -36,15 +38,15 @@ Access your profile to analyze information such as:
 
 2.  Click the Lists icon.
 
-<table id="choicetable_sy3_vzm_vnb"><thead><tr><th align="left" id="d291498e136">
+<table id="choicetable_sy3_vzm_vnb"><thead><tr><th align="left" id="d302863e138">
 
 To
 
-</th><th align="left" id="d291498e139">
+</th><th align="left" id="d302863e141">
 
 Do this
 
-</th></tr></thead><tbody><tr><td id="d291498e145">
+</th></tr></thead><tbody><tr><td id="d302863e147">
 
 **Access your profile from a case record**
 
@@ -54,7 +56,7 @@ Do this
 2.  In the **Assigned** column, select your name.
 The profile page appears. In that page, you can access all the information related to your profile.
 
-</td></tr><tr><td id="d291498e172">
+</td></tr><tr><td id="d302863e174">
 
 **Create your profile for centralized access**
 
@@ -69,7 +71,7 @@ The profile page appears. In that page, you can access all the information relat
 7.  Click **Create**.
  The workspace adds your profile to the **My Lists** tab.
 
-For information on creating a list, see [Administering lists for Configurable Workspace](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-user-interface/administer-lists-configurable-workspace.md)
+For information on creating a list, see 
 
 </td></tr></tbody>
 </table>

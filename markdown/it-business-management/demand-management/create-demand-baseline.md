@@ -10,6 +10,8 @@ topic_type: task
 last_updated: "2026-09-10"
 reading_time_minutes: 1
 breadcrumb: [Create a demand, Use, Demand Management, Project Portfolio Management, Strategic Portfolio Management]
+solution_area: IT
+solution_area_id: SOLU055
 ---
 
 # Create a baseline of a demand
@@ -30,15 +32,15 @@ Role required: it\_demand\_manager
 
 3.  To create a financial baseline of a demand, use either of the options.
 
-<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d364558e88">
+<table id="choicetable_zvg_42n_1cb"><thead><tr><th align="left" id="d374776e90">
 
 Option
 
-</th><th align="left" id="d364558e91">
+</th><th align="left" id="d374776e93">
 
 Steps
 
-</th></tr></thead><tbody><tr><td id="d364558e97">
+</th></tr></thead><tbody><tr><td id="d374776e99">
 
 **From a related link**
 
@@ -49,7 +51,7 @@ Steps
 3.  Select **Save**.
 
 
-</td></tr><tr><td id="d364558e124">
+</td></tr><tr><td id="d374776e126">
 
 **From a related list**
 
